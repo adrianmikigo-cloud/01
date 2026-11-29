@@ -17,6 +17,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www09/              # Projekt 09 — Atlas 30 Wymagających Asan, Miniatury (AI + Foto 1-Ton), Kompendium i Encyklopedia Jogi A–Ż
 ├── www11/              # Projekt 11 — EVENTO: Nowoczesny Portal i Interaktywny Kalendarz Wydarzeń w Polsce (3 warianty stylów, 16 województw, 40 wydarzeń DEMO)
 ├── www13/              # Projekt 13 — KINETIC / 13: Atelier Motion Design, Światła i Interakcji (Emil Kowalski Motion, fizyka sprężyn, 3 światy: Dark Future / Creative Studio / Premium Motion)
+├── www14/              # Projekt 14 — EVENTO (Rozszerzona Edycja): 5 wariantów stylów + 29 zescrapowanych wydarzeń ze Starogardu Gdańskiego (starogard.pl + naszemiasto.pl) + 40 wydarzeń DEMO
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -115,6 +116,14 @@ Ekspozycja kreatywnego Motion Designu (70% doświadczenia wizualnego i ruchu / 3
 - [`www13/css/themes.css`](www13/css/themes.css) + [`www13/css/picker.css`](www13/css/picker.css) + [`www13/css/style.css`](www13/css/style.css) — **3 kompletne warianty stylistyczne**: `1. DARK FUTURE` (domyślny), `2. CREATIVE STUDIO`, `3. PREMIUM MOTION` przełączane z pływającego paska `.proto-picker` (klawisze `1–3`, `←`/`→`, `R` dla powtórzenia wejścia) lub kart podglądu
 - [`www13/js/`](www13/js/) — własny silnik sprężyn zachowujących pęd przy przerwaniu (`spring-engine.js`), dwuwarstwowy Custom Cursor, przyciski magnetyczne i karty `3D Tilt` ze światłem spekularnym (`cursor-magnetic.js`), nieblokujące Intro, odsłanianie słów z niejednorodnym staggerem, WAAPI `clip-path` image reveals, płynny poziomy tor i Sticky Storytelling (`scroll-choreography.js`), zduplikowane zakładki `clip-path`, Lightbox z gestem `drag-to-dismiss` i asymetryczny przycisk `Hold-to-Confirm` (`interactions.js`)
 
+### `www14/` — EVENTO: Portal i Interaktywny Kalendarz Wydarzeń w Polsce — 5 wariantów stylów + Starogard Gdański (`www14/index.html`)
+
+Rozbudowana edycja projektu `www11/` zapisana w katalogu `www14/`:
+
+- **5 kompletnych wariantów stylistycznych** (`www14/css/themes.css`, przełączanych z górnego paska, parametrów URL `?theme=...` / `?v=1..5` oraz klawiszami `1–5`): `1. Dark Premium`, `2. Modern Light`, `3. Colorful Event`, `4. Editorial Ivory` (szeryf `Instrument Serif` na kości słoniowej) oraz `5. Cyber Baltic` (pomorski nokturn ze szmaragdem i błękitem)
+- **29 zescrapowanych wydarzeń ze Starogardu Gdańskiego** (`www14/js/starogard-scraped-data.js`) pobranych z serwisów [`starogard.pl/kalendarz-wydarzen/`](https://starogard.pl/kalendarz-wydarzen/) (`18` wydarzeń UM i SCK) oraz [`starogardgdanski.naszemiasto.pl/kalendarz-imprez`](https://starogardgdanski.naszemiasto.pl/kalendarz-imprez) (`11` wydarzeń), połączonych z 40 ogólnopolskimi wydarzeniami DEMO (`69` wydarzeń łącznie)
+- Dedykowany panel szybkiego filtrowania źródeł ze Starogardu Gdańskiego, pełna obsługa dzielnic/okolic miasta (`Śródmieście / SCK`, `Rynek / Stare Miasto`, `Stadion / Centrum Deyny`, `Osiedle 60-lecia ONP / ODK`, `Park Miejski / Wierzyca`) oraz bezpośrednie odnośniki do ogłoszeń źródłowych
+
 **Podgląd lokalny:**
 
 ```bash
@@ -130,9 +139,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www09/joga.html
 # http://localhost:8080/www11/
 # http://localhost:8080/www13/
+# http://localhost:8080/www14/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/` oraz `/www13/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/` oraz `/www14/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
