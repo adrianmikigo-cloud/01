@@ -1,15 +1,16 @@
 /* =============================================================
-   REKSIO FIGHT TEAM — script.js (www03 · Emil Kowalski + Real Media)
+   REKSIO FIGHT TEAM — script.js (www03 · v2 Enhanced)
    Moduły:
-   1. Sonner-style Toast (pauza przy ukrytej karcie/hoverze + swipe-to-dismiss)
-   2. Navbar (stan po scrollu + aktywna sekcja)
-   3. Mobilny drawer z gestem drag-to-dismiss, rubber-bandingiem i velocity > 0.11
-   4. Slider Hero z autentycznymi kadrami (pauza gdy karta nieaktywna)
-   5. Choreografia wejścia (clip-path reveal + niejednorodny stagger)
-   6. Zakładki grafiku z clip-path: inset(...) + blur-masking + wybór terminu
-   7. Liczniki osiągnięć (tabular-nums, ease-out, szacunek dla reduced-motion)
-   8. Lightbox (0ms dla klawiatury ←/→, asymetryczne wyjście, drag-to-dismiss)
-   9. Walidacja formularza + blur-masked button transition
+   1. Sonner-style Toast (pauza na hover/ukrytej karcie + swipe-to-dismiss)
+   2. Pasek postępu scrolla + lekka paralaksa GPU + stan navbaru
+   3. Niezależny Mobilny Drawer (#mobileDrawer poza <header>) — 100% pewny na telefonach
+   4. Slider Hero z 4 miniaturami zdjęciowymi i animowanym paskiem postępu
+   5. Split-word reveal nagłówków, kurtyna zdjęciowa (photo-curtain) i stagger
+   6. Kursorowy Spotlight 3D na kartach + przyciski magnetyczne (desktop)
+   7. Zakładki grafiku clip-path: inset(...) + wybór terminu do formularza
+   8. Liczniki osiągnięć (tabular-nums) + animowane pierścienie SVG
+   9. Lightbox galerii (8 zdjęć, 0ms klawiatura ←/→, drag-to-dismiss)
+   10. Walidacja formularza zapisów
 ============================================================== */
 
 "use strict";
@@ -17,9 +18,11 @@
 const prefersReducedMotion = () =>
   window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
+const hasFinePointer = () =>
+  window.matchMedia("(hover: hover) and (pointer: fine)").matches;
+
 const DRAWER_BREAKPOINT = 980;
 
-/* Funkcja tłumienia przy krawędziach (Apple rubber-banding z apple-design §9) */
 function rubberband(overshoot, dimension, constant = 0.55) {
   return (
     (overshoot * dimension * constant) /
@@ -121,11 +124,8 @@ function showToast({ title, description = "", duration = 3800 }) {
     toast.style.transform = "";
     drag = null;
 
-    if (shouldDismiss) {
-      dismissToast(toast);
-    } else {
-      startTimer();
-    }
+    if (shouldDismiss) dismissToast(toast);
+    else startTimer();
   };
 
   toast.addEventListener("pointerup", endToastDrag);
@@ -138,19 +138,55 @@ function dismissToast(toast) {
   if (!toast || toast.dataset.closing === "true") return;
   if (toast._cleanup) toast._cleanup();
   toast.dataset.closing = "true";
-  setTimeout(() => {
-    toast.remove();
-  }, 250);
+  setTimeout(() => toast.remove(), 250);
 }
 
-/* ---------- 2. Navbar: stan po scrollu + aktywna sekcja ---------- */
+/* ---------- 2. Pasek postępu scrolla + Paralaksa + Navbar ---------- */
 const navbar = document.getElementById("navbar");
+const scrollProgress = document.getElementById("scrollProgress");
+const parallaxItems = [...document.querySelectorAll("[data-parallax]")];
 
-const onScroll = () => {
-  navbar.classList.toggle("scrolled", window.scrollY > 28);
-};
-window.addEventListener("scroll", onScroll, { passive: true });
-onScroll();
+let scrollRaf = false;
+
+function updateScrollEffects() {
+  scrollRaf = false;
+  const scrollY = window.scrollY;
+
+  navbar.classList.toggle("scrolled", scrollY > 24);
+
+  if (scrollProgress) {
+    const maxScroll = Math.max(
+      1,
+      document.documentElement.scrollHeight - window.innerHeight
+    );
+    const ratio = Math.min(1, Math.max(0, scrollY / maxScroll));
+    scrollProgress.style.setProperty("--scroll-p", ratio.toFixed(4));
+  }
+
+  if (!prefersReducedMotion() && parallaxItems.length) {
+    const vh = window.innerHeight;
+    parallaxItems.forEach((el) => {
+      const rect = el.getBoundingClientRect();
+      if (rect.bottom < -120 || rect.top > vh + 120) return;
+      const speed = Number(el.dataset.parallax || 0);
+      const centerOffset = rect.top + rect.height * 0.5 - vh * 0.5;
+      const offsetPx = Math.max(-42, Math.min(42, -centerOffset * speed));
+      el.style.setProperty("--parallax-y", `${offsetPx.toFixed(1)}px`);
+    });
+  }
+}
+
+window.addEventListener(
+  "scroll",
+  () => {
+    if (!scrollRaf) {
+      scrollRaf = true;
+      requestAnimationFrame(updateScrollEffects);
+    }
+  },
+  { passive: true }
+);
+updateScrollEffects();
 
 const navLinks = document.querySelectorAll(".nav-link");
 const sections = [...navLinks]
@@ -169,71 +205,107 @@ const sectionObserver = new IntersectionObserver(
       );
     });
   },
-  { rootMargin: "-40% 0px -55% 0px" }
+  { rootMargin: "-38% 0px -55% 0px" }
 );
 sections.forEach((section) => sectionObserver.observe(section));
 
-/* ---------- 3. Mobilny drawer z gestem przeciągania ---------- */
+/* ---------- 3. Niezależny Mobilny Drawer (#mobileDrawer) ---------- */
 const hamburger = document.getElementById("hamburger");
-const navMenu = document.getElementById("navLinks");
+const mobileDrawer = document.getElementById("mobileDrawer");
+const drawerClose = document.getElementById("drawerClose");
 const navScrim = document.getElementById("navScrim");
 let menuCloseTimer = null;
 
+function isMenuOpen() {
+  return mobileDrawer.classList.contains("open");
+}
+
 function openMenu() {
+  if (isMenuOpen()) return;
   clearTimeout(menuCloseTimer);
-  navMenu.classList.remove("closing");
+  mobileDrawer.classList.remove("closing");
   navScrim.hidden = false;
   void navScrim.offsetWidth;
   navScrim.classList.add("open");
-  navMenu.classList.add("open");
+  mobileDrawer.classList.add("open");
+  mobileDrawer.setAttribute("aria-hidden", "false");
   hamburger.classList.add("open");
-  document.body.style.overflow = "hidden";
   hamburger.setAttribute("aria-expanded", "true");
-  hamburger.setAttribute("aria-label", "Zamknij menu");
+  hamburger.setAttribute("aria-label", "Zamknij menu nawigacji");
+  document.body.style.overflow = "hidden";
 }
 
 function closeMenu() {
-  if (!navMenu.classList.contains("open")) return;
-  navMenu.classList.add("closing");
-  navMenu.classList.remove("open");
+  if (!isMenuOpen()) return;
+  mobileDrawer.classList.add("closing");
+  mobileDrawer.classList.remove("open");
+  mobileDrawer.setAttribute("aria-hidden", "true");
   navScrim.classList.remove("open");
   hamburger.classList.remove("open");
-  document.body.style.overflow = "";
   hamburger.setAttribute("aria-expanded", "false");
-  hamburger.setAttribute("aria-label", "Otwórz menu");
+  hamburger.setAttribute("aria-label", "Otwórz menu nawigacji");
+  document.body.style.overflow = "";
 
   clearTimeout(menuCloseTimer);
   menuCloseTimer = setTimeout(() => {
     navScrim.hidden = true;
-    navMenu.classList.remove("closing");
-  }, 260);
+    mobileDrawer.classList.remove("closing");
+  }, 270);
 }
 
-hamburger.addEventListener("click", () => {
-  if (navMenu.classList.contains("open")) closeMenu();
+hamburger.addEventListener("click", (e) => {
+  e.stopPropagation();
+  if (isMenuOpen()) closeMenu();
   else openMenu();
 });
 
-navScrim.addEventListener("click", closeMenu);
-navMenu.querySelectorAll("a").forEach((link) =>
-  link.addEventListener("click", closeMenu)
-);
+drawerClose.addEventListener("click", () => {
+  closeMenu();
+});
+
+navScrim.addEventListener("click", () => {
+  closeMenu();
+});
+
+mobileDrawer.querySelectorAll("a[href^='#']").forEach((link) => {
+  link.addEventListener("click", (e) => {
+    const href = link.getAttribute("href");
+    const target = href && href.length > 1 ? document.querySelector(href) : null;
+    if (target) {
+      e.preventDefault();
+      closeMenu();
+      requestAnimationFrame(() => {
+        target.scrollIntoView({
+          behavior: prefersReducedMotion() ? "auto" : "smooth",
+        });
+        if (history.replaceState) {
+          history.replaceState(null, "", href);
+        }
+      });
+    } else {
+      closeMenu();
+    }
+  });
+});
 
 document.addEventListener("keydown", (e) => {
-  if (e.key === "Escape" && navMenu.classList.contains("open")) {
+  if (e.key === "Escape" && isMenuOpen()) {
     closeMenu();
     hamburger.focus();
   }
 });
 
 window.addEventListener("resize", () => {
-  if (window.innerWidth > DRAWER_BREAKPOINT) closeMenu();
+  if (window.innerWidth > DRAWER_BREAKPOINT && isMenuOpen()) {
+    closeMenu();
+  }
 });
 
+/* Bezpieczny gest przeciągnięcia w prawo (nie blokuje klikania w linki!) */
 let drawerDrag = null;
-navMenu.addEventListener("pointerdown", (e) => {
-  if (window.innerWidth > DRAWER_BREAKPOINT || !navMenu.classList.contains("open")) return;
-  if (drawerDrag || e.button > 0) return;
+
+mobileDrawer.addEventListener("pointerdown", (e) => {
+  if (!isMenuOpen() || drawerDrag || e.button > 0) return;
   drawerDrag = {
     id: e.pointerId,
     startX: e.clientX,
@@ -244,80 +316,74 @@ navMenu.addEventListener("pointerdown", (e) => {
   };
 });
 
-navMenu.addEventListener("pointermove", (e) => {
+mobileDrawer.addEventListener("pointermove", (e) => {
   if (!drawerDrag || e.pointerId !== drawerDrag.id) return;
   const rawX = e.clientX - drawerDrag.startX;
   const rawY = e.clientY - drawerDrag.startY;
 
   if (!drawerDrag.locked) {
-    if (Math.hypot(rawX, rawY) < 10) return;
-    if (Math.abs(rawY) > Math.abs(rawX)) {
+    if (Math.hypot(rawX, rawY) < 22) return;
+    if (Math.abs(rawY) * 1.2 >= Math.abs(rawX) || rawX < 0) {
       drawerDrag = null;
       return;
     }
     drawerDrag.locked = true;
-    navMenu.setPointerCapture(e.pointerId);
-    navMenu.classList.add("dragging");
+    mobileDrawer.setPointerCapture(e.pointerId);
+    mobileDrawer.classList.add("dragging");
   }
 
-  drawerDrag.dx = rawX >= 0 ? rawX : -rubberband(Math.abs(rawX), 90);
-  navMenu.style.transform = `translateX(${drawerDrag.dx}px)`;
+  drawerDrag.dx = rawX >= 0 ? rawX : -rubberband(Math.abs(rawX), 80);
+  mobileDrawer.style.transform = `translate3d(${drawerDrag.dx}px, 0, 0)`;
 });
 
 const finishDrawerDrag = (e) => {
   if (!drawerDrag || e.pointerId !== drawerDrag.id) return;
-  const wasLocked = drawerDrag.locked;
-  const dx = drawerDrag.dx;
-  const elapsed = Math.max(1, performance.now() - drawerDrag.startTime);
+  const { locked, dx, startTime } = drawerDrag;
+  const elapsed = Math.max(1, performance.now() - startTime);
   const velocity = dx / elapsed;
 
-  navMenu.classList.remove("dragging");
-  navMenu.style.transform = "";
+  mobileDrawer.classList.remove("dragging");
+  mobileDrawer.style.transform = "";
   drawerDrag = null;
 
-  if (wasLocked && (dx > 80 || velocity > 0.11)) {
+  if (locked && (dx > 75 || velocity > 0.14)) {
     closeMenu();
   }
 };
 
-navMenu.addEventListener("pointerup", finishDrawerDrag);
-navMenu.addEventListener("pointercancel", finishDrawerDrag);
+mobileDrawer.addEventListener("pointerup", finishDrawerDrag);
+mobileDrawer.addEventListener("pointercancel", finishDrawerDrag);
 
-/* ---------- 4. Slider tła w Hero ---------- */
+/* ---------- 4. Slider Hero z miniaturami i paskiem czasu ---------- */
 const slides = document.querySelectorAll(".hero-slide");
-const dotsWrap = document.getElementById("heroDots");
-const slideLabels = [
-  "Drużyna REKSIO Fight Team na macie w Skarszewach",
-  "Przemysław Reksio Rekowski w ringu GROMDA",
-  "Ogólnopolski Puchar DFN w Skarszewach",
-];
+const heroThumbs = document.querySelectorAll(".hero-thumb");
 let currentSlide = 0;
 let slideTimer = null;
 
-slides.forEach((_, i) => {
-  const dot = document.createElement("button");
-  dot.className = `hero-dot${i === 0 ? " active" : ""}`;
-  dot.type = "button";
-  dot.setAttribute("role", "tab");
-  dot.setAttribute("aria-selected", String(i === 0));
-  dot.setAttribute("aria-label", slideLabels[i] || `Kadr tła ${i + 1}`);
-  dot.addEventListener("click", () => goToSlide(i));
-  dotsWrap.appendChild(dot);
-});
-const dots = dotsWrap.querySelectorAll(".hero-dot");
-
 function goToSlide(index) {
   slides[currentSlide].classList.remove("active");
-  dots[currentSlide].classList.remove("active");
-  dots[currentSlide].setAttribute("aria-selected", "false");
+  heroThumbs[currentSlide].classList.remove("active");
+  heroThumbs[currentSlide].setAttribute("aria-selected", "false");
 
   currentSlide = (index + slides.length) % slides.length;
 
+  /* Restart animacji paska postępu w miniaturze */
+  const bar = heroThumbs[currentSlide].querySelector(".hero-thumb-bar");
+  if (bar) {
+    bar.style.animation = "none";
+    void bar.offsetWidth;
+    bar.style.animation = "";
+  }
+
   slides[currentSlide].classList.add("active");
-  dots[currentSlide].classList.add("active");
-  dots[currentSlide].setAttribute("aria-selected", "true");
+  heroThumbs[currentSlide].classList.add("active");
+  heroThumbs[currentSlide].setAttribute("aria-selected", "true");
   restartSlider();
 }
+
+heroThumbs.forEach((thumb, i) => {
+  thumb.addEventListener("click", () => goToSlide(i));
+});
 
 function restartSlider() {
   clearInterval(slideTimer);
@@ -332,8 +398,50 @@ document.addEventListener("visibilitychange", () => {
 
 restartSlider();
 
-/* ---------- 5. Choreografia wejścia (niejednorodny stagger + clip-path) ---------- */
-const NON_UNIFORM_DELAYS = [0, 55, 95, 125, 145, 160];
+/* ---------- 5. Split-word nagłówki + kurtyna zdjęć + stagger ---------- */
+function prepareSplitHeadings() {
+  if (prefersReducedMotion()) return;
+  document.querySelectorAll("[data-split-reveal]").forEach((heading) => {
+    let wordIndex = 0;
+    const nodes = [...heading.childNodes];
+    heading.innerHTML = "";
+
+    nodes.forEach((node) => {
+      if (node.nodeType === Node.TEXT_NODE) {
+        const parts = node.textContent.split(/(\s+)/);
+        parts.forEach((part) => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) {
+            heading.appendChild(document.createTextNode(" "));
+          } else {
+            const mask = document.createElement("span");
+            mask.className = "split-mask";
+            const word = document.createElement("span");
+            word.className = "split-word";
+            word.style.setProperty("--word-delay", `${wordIndex * 34}ms`);
+            word.textContent = part;
+            mask.appendChild(word);
+            heading.appendChild(mask);
+            wordIndex++;
+          }
+        });
+      } else if (node.nodeType === Node.ELEMENT_NODE) {
+        const mask = document.createElement("span");
+        mask.className = "split-mask";
+        const clone = node.cloneNode(true);
+        clone.classList.add("split-word");
+        clone.style.setProperty("--word-delay", `${wordIndex * 34}ms`);
+        mask.appendChild(clone);
+        heading.appendChild(mask);
+        wordIndex++;
+      }
+    });
+  });
+}
+
+prepareSplitHeadings();
+
+const NON_UNIFORM_DELAYS = [0, 55, 105, 145, 180, 210, 235, 255];
 
 document.querySelectorAll("[data-stagger]").forEach((group) => {
   [...group.children].forEach((child, idx) => {
@@ -344,7 +452,7 @@ document.querySelectorAll("[data-stagger]").forEach((group) => {
 });
 
 const ioTargets = document.querySelectorAll(
-  ".reveal-group, .stagger-group, [data-clip-reveal]"
+  ".reveal-group, .stagger-group, [data-photo-reveal], [data-split-reveal]"
 );
 
 const entranceObserver = new IntersectionObserver(
@@ -355,12 +463,50 @@ const entranceObserver = new IntersectionObserver(
       observer.unobserve(entry.target);
     });
   },
-  { threshold: 0.14, rootMargin: "0px 0px -48px 0px" }
+  { threshold: 0.12, rootMargin: "0px 0px -40px 0px" }
 );
 
 ioTargets.forEach((el) => entranceObserver.observe(el));
 
-/* ---------- 6. Zakładki grafiku z clip-path: inset(...) ---------- */
+/* ---------- 6. Spotlight 3D na kartach + Przyciski magnetyczne ---------- */
+if (hasFinePointer() && !prefersReducedMotion()) {
+  document.querySelectorAll("[data-spotlight]").forEach((card) => {
+    card.addEventListener("pointermove", (e) => {
+      const rect = card.getBoundingClientRect();
+      const x = e.clientX - rect.left;
+      const y = e.clientY - rect.top;
+      const px = x / rect.width - 0.5;
+      const py = y / rect.height - 0.5;
+
+      card.style.setProperty("--mx", `${x.toFixed(0)}px`);
+      card.style.setProperty("--my", `${y.toFixed(0)}px`);
+      card.style.setProperty("--spot-alpha", "1");
+      card.style.setProperty("--rx", `${(-py * 3.2).toFixed(2)}deg`);
+      card.style.setProperty("--ry", `${(px * 3.2).toFixed(2)}deg`);
+    });
+
+    card.addEventListener("pointerleave", () => {
+      card.style.setProperty("--spot-alpha", "0");
+      card.style.setProperty("--rx", "0deg");
+      card.style.setProperty("--ry", "0deg");
+    });
+  });
+
+  document.querySelectorAll("[data-magnetic]").forEach((btn) => {
+    btn.addEventListener("pointermove", (e) => {
+      const rect = btn.getBoundingClientRect();
+      const dx = (e.clientX - (rect.left + rect.width / 2)) * 0.16;
+      const dy = (e.clientY - (rect.top + rect.height / 2)) * 0.22;
+      btn.style.transform = `translate3d(${dx.toFixed(1)}px, ${dy.toFixed(1)}px, 0)`;
+    });
+
+    btn.addEventListener("pointerleave", () => {
+      btn.style.transform = "";
+    });
+  });
+}
+
+/* ---------- 7. Zakładki grafiku z clip-path: inset(...) ---------- */
 const filterTabsWrap = document.getElementById("filterTabsWrap");
 const filterBar = document.getElementById("filterBar");
 const filterOverlay = document.getElementById("filterOverlay");
@@ -557,7 +703,8 @@ if (selectedSlotClear) {
   });
 }
 
-/* ---------- 7. Liczniki osiągnięć (tabular-nums) ---------- */
+/* ---------- 8. Liczniki osiągnięć + pierścienie SVG ---------- */
+const statsShowcase = document.querySelector(".stats-showcase");
 const statNumbers = document.querySelectorAll(".stat-number");
 
 const animateCounter = (el) => {
@@ -568,7 +715,7 @@ const animateCounter = (el) => {
     return;
   }
 
-  const duration = 1100;
+  const duration = 1250;
   const start = performance.now();
 
   const tick = (now) => {
@@ -581,19 +728,22 @@ const animateCounter = (el) => {
   requestAnimationFrame(tick);
 };
 
-const statsObserver = new IntersectionObserver(
-  (entries, observer) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      animateCounter(entry.target);
-      observer.unobserve(entry.target);
-    });
-  },
-  { threshold: 0.45 }
-);
-statNumbers.forEach((num) => statsObserver.observe(num));
+if (statsShowcase) {
+  const statsObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        statsShowcase.classList.add("rings-animated");
+        statNumbers.forEach((num) => animateCounter(num));
+        observer.unobserve(entry.target);
+      });
+    },
+    { threshold: 0.3 }
+  );
+  statsObserver.observe(statsShowcase);
+}
 
-/* ---------- 8. Lightbox galerii (0ms klawiatura, drag-to-dismiss) ---------- */
+/* ---------- 9. Lightbox galerii (8 zdjęć, 0ms klawiatura, drag-to-dismiss) ---------- */
 const galleryItems = document.querySelectorAll(".gallery-item");
 const lightbox = document.getElementById("lightbox");
 const lbBackdrop = document.getElementById("lbBackdrop");
@@ -609,11 +759,15 @@ let lbIndex = 0;
 let lastFocused = null;
 let lbCloseTimer = null;
 
-const galleryData = [...galleryItems].map((item) => ({
-  src: item.querySelector("img").getAttribute("src"),
-  alt: item.querySelector("img").alt,
-  caption: item.querySelector("figcaption span").textContent.trim(),
-}));
+const galleryData = [...galleryItems].map((item) => {
+  const img = item.querySelector("img");
+  const titleEl = item.querySelector("figcaption strong");
+  return {
+    src: img.getAttribute("src"),
+    alt: img.alt,
+    caption: titleEl ? titleEl.textContent.trim() : img.alt,
+  };
+});
 
 function showLightbox(index, { instant = false } = {}) {
   lbIndex = (index + galleryData.length) % galleryData.length;
@@ -776,7 +930,7 @@ const endLbDrag = (e) => {
 lbFigure.addEventListener("pointerup", endLbDrag);
 lbFigure.addEventListener("pointercancel", endLbDrag);
 
-/* ---------- 9. Walidacja formularza zapisów ---------- */
+/* ---------- 10. Walidacja formularza zapisów ---------- */
 const successBox = document.getElementById("formSuccess");
 const resetBtn = document.getElementById("formReset");
 const submitBtnContent = document.getElementById("submitBtnContent");
@@ -899,5 +1053,5 @@ resetBtn.addEventListener("click", () => {
   form.elements.name.focus();
 });
 
-/* ---------- 10. Aktualny rok w stopce ---------- */
+/* ---------- 11. Aktualny rok w stopce ---------- */
 document.getElementById("currentYear").textContent = new Date().getFullYear();
