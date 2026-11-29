@@ -426,14 +426,23 @@ function prepareSplitHeadings() {
           }
         });
       } else if (node.nodeType === Node.ELEMENT_NODE) {
-        const mask = document.createElement("span");
-        mask.className = "split-mask";
-        const clone = node.cloneNode(true);
-        clone.classList.add("split-word");
-        clone.style.setProperty("--word-delay", `${wordIndex * 34}ms`);
-        mask.appendChild(clone);
-        heading.appendChild(mask);
-        wordIndex++;
+        const parts = node.textContent.split(/(\s+)/);
+        parts.forEach((part) => {
+          if (!part) return;
+          if (/^\s+$/.test(part)) {
+            heading.appendChild(document.createTextNode(" "));
+          } else {
+            const mask = document.createElement("span");
+            mask.className = "split-mask";
+            const word = document.createElement(node.tagName.toLowerCase());
+            word.className = `${node.className} split-word`.trim();
+            word.style.setProperty("--word-delay", `${wordIndex * 34}ms`);
+            word.textContent = part;
+            mask.appendChild(word);
+            heading.appendChild(mask);
+            wordIndex++;
+          }
+        });
       }
     });
   });

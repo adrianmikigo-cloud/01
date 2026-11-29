@@ -36,9 +36,9 @@ Udoskonalona wersja zbudowana wg zasad pakietu **`emilkowalski/skills`** (`emil-
 Wersja oparta na architekturze `www02`, zasilona oryginalnymi zdjęciami, rolkami i danymi **Stowarzyszenia REKSIO Fight Team Skarszewy** z oficjalnego profilu [Facebook](https://www.facebook.com/profile.php?id=100095186708608), [Instagram (`@reksio_fight_team`)](https://www.instagram.com/reksio_fight_team/) oraz licencji PZKb:
 
 - [`www03/index.html`](www03/index.html) — sylwetki trenerów Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek, realne sekcje (Kickboxing PZKb, Boks, Fitness & Kettlebell, Grupy Dziecięce), grafik Skarszewy + Starogard Gdański, wyniki turniejowe (Puchar DFN, MP PZKb, Fight Mode 2, GROMDA), sekcja `#media` z rolkami Instagram i kanałem Facebook oraz kontakt (Skarszewskie Centrum Sportu)
-- [`www03/style.css`](www03/style.css) — system animacji i mikrointerakcji z `www02` rozbudowany o karty mediów społecznościowych, pasmo wyników turniejowych, dwukolumnową kartę głównych trenerów i kadrowanie zdjęć klubowych
-- [`www03/script.js`](www03/script.js) — pełna obsługa zakładek `clip-path`, Lightboxa, formularza zapisów, drawer-gestures oraz Sonner toast
-- [`www03/assets/`](www03/assets/) — 9 lokalnych fotografii klubowych i turniejowych REKSIO Fight Team
+- [`www03/style.css`](www03/style.css) — widescreen desktop layout (`1320px`, dwukolumnowy Hero ze showcase’em i pieczęcią PZKb, karty sekcji 2×2 w układzie poziomym, bezlukowa 12-kolumnowa siatka Bento galerii, poziome karty kanałów społecznościowych) z zachowaniem dedykowanego widoku mobilnego i wysuwanego panelu `#mobileDrawer`
+- [`www03/script.js`](www03/script.js) — obsługa zakładek `clip-path`, Lightboxa (0 ms klawiatura, drag-to-dismiss), formularza zapisów, `#mobileDrawer`, animacji split-word i Sonner toast
+- [`www03/assets/`](www03/assets/) — 15 oryginalnych fotografii klubowych, ringowych i turniejowych REKSIO Fight Team (wyłącznie autentyczne zdjęcia, 0 grafik generowanych przez AI)
 
 **Podgląd lokalny:**
 

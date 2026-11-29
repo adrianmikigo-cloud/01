@@ -3,11 +3,11 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#070709" />
-  <meta name="description" content="REKSIO Fight Team — licencjonowany klub PZKb w Skarszewach i Starogardzie Gdańskim. Boks, Kickboxing, Kettlebell i Fitness pod okiem Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek. Pierwszy trening próbny 0 zł!" />
+  <meta name="theme-color" content="#07070a" />
+  <meta name="description" content="REKSIO Fight Team — licencjonowany klub PZKb w Skarszewach i Starogardzie Gdańskim. Boks, Kickboxing, Kettlebell i Fitness pod okiem Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek." />
   <title>REKSIO FIGHT TEAM — Boks · Kickboxing · Kettlebell | Skarszewy &amp; Starogard Gdański</title>
 
-  <!-- Nowoczesne fonty: Unbounded (display / DRUKOWANE) + Plus Jakarta Sans (UI/body) + JetBrains Mono (techniczne) -->
+  <!-- Nowoczesne fonty z pełnym wsparciem polskich znaków (latin-ext) -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Unbounded:wght@500;600;700;800;900&display=swap" rel="stylesheet" />
@@ -19,7 +19,7 @@
 </head>
 <body>
 
-  <!-- Górny pasek postępu scrollowania -->
+  <!-- Górny pasek postępu przewijania -->
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
   <!-- Dekoracyjne tło taktyczne i świetlne -->
@@ -64,7 +64,7 @@
           </a>
         </div>
         <a href="#zapisy" class="btn btn-primary btn-sm nav-cta btn-shimmer">
-          <span>TRENING 0 ZŁ</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          <span>DOŁĄCZ DO KLUBU</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
         </a>
       </nav>
 
@@ -82,7 +82,7 @@
   </header>
 
   <!-- =========================================================
-       NIEZALEŻNY MOBILNY DRAWER (poza <header>, 100% pewny na iOS/Android)
+       NIEZALEŻNY MOBILNY DRAWER (poza <header>, 100% pewny na telefonach)
   ========================================================== -->
   <div class="nav-scrim" id="navScrim" hidden aria-hidden="true"></div>
 
@@ -102,14 +102,13 @@
       </button>
     </div>
 
-    <!-- Karta wizualna ze zdjęciem klubu wewnątrz menu mobilnego -->
     <div class="drawer-hero-card" style="--item-idx: 0">
-      <img src="assets/hero-team.jpg" alt="Drużyna REKSIO Fight Team" loading="lazy" />
+      <img src="assets/hero-team.jpg" alt="Drużyna REKSIO Fight Team w Skarszewach" loading="lazy" />
       <div class="drawer-hero-overlay">
         <img src="assets/logo-pzkb.png" alt="Logo PZKb" class="drawer-pzkb" />
         <div>
-          <span class="drawer-live-tag"><span class="status-dot"></span> NABÓR OTWARTY</span>
-          <p>Pierwszy trening próbny <strong>0 zł</strong></p>
+          <span class="drawer-live-tag"><span class="status-dot"></span> NABÓR DO SEKCJI</span>
+          <p>Boks · Kickboxing · Kettlebell · Dzieci</p>
         </div>
       </div>
     </div>
@@ -118,38 +117,38 @@
       <a href="#o-klubie" class="drawer-link" style="--item-idx: 1">
         <span class="drawer-num">01</span>
         <span class="drawer-text">O KLUBIE &amp; TRENERZY</span>
-        <i class="fa-solid fa-arrow-up-right-from-square drawer-arrow" aria-hidden="true"></i>
+        <i class="fa-solid fa-chevron-right drawer-arrow" aria-hidden="true"></i>
       </a>
       <a href="#treningi" class="drawer-link" style="--item-idx: 2">
         <span class="drawer-num">02</span>
         <span class="drawer-text">NASZE SEKCJE</span>
-        <i class="fa-solid fa-arrow-up-right-from-square drawer-arrow" aria-hidden="true"></i>
+        <i class="fa-solid fa-chevron-right drawer-arrow" aria-hidden="true"></i>
       </a>
       <a href="#grafik" class="drawer-link" style="--item-idx: 3">
         <span class="drawer-num">03</span>
         <span class="drawer-text">GRAFIK TYGODNIA</span>
-        <i class="fa-solid fa-arrow-up-right-from-square drawer-arrow" aria-hidden="true"></i>
+        <i class="fa-solid fa-chevron-right drawer-arrow" aria-hidden="true"></i>
       </a>
       <a href="#galeria" class="drawer-link" style="--item-idx: 4">
         <span class="drawer-num">04</span>
         <span class="drawer-text">WYNIKI &amp; GALERIA</span>
-        <i class="fa-solid fa-arrow-up-right-from-square drawer-arrow" aria-hidden="true"></i>
+        <i class="fa-solid fa-chevron-right drawer-arrow" aria-hidden="true"></i>
       </a>
       <a href="#media" class="drawer-link" style="--item-idx: 5">
         <span class="drawer-num">05</span>
         <span class="drawer-text">MEDIA FB &amp; IG</span>
-        <i class="fa-solid fa-arrow-up-right-from-square drawer-arrow" aria-hidden="true"></i>
+        <i class="fa-solid fa-chevron-right drawer-arrow" aria-hidden="true"></i>
       </a>
       <a href="#zapisy" class="drawer-link" style="--item-idx: 6">
         <span class="drawer-num">06</span>
         <span class="drawer-text">KONTAKT &amp; ZAPISY</span>
-        <i class="fa-solid fa-arrow-up-right-from-square drawer-arrow" aria-hidden="true"></i>
+        <i class="fa-solid fa-chevron-right drawer-arrow" aria-hidden="true"></i>
       </a>
     </nav>
 
     <div class="drawer-footer" style="--item-idx: 7">
       <a href="#zapisy" class="btn btn-primary btn-block btn-shimmer">
-        <span>ODBIERZ TRENING 0 ZŁ</span> <i class="fa-solid fa-bolt" aria-hidden="true"></i>
+        <span>ZAPISZ SIĘ NA TRENING</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
       </a>
       <div class="drawer-quick-row">
         <a href="tel:+48507730970" class="drawer-quick-btn">
@@ -168,25 +167,23 @@
   <main>
 
     <!-- =========================================================
-         2. HERO — 4 kadry + obracający się emblemat PZKb + miniatury
+         2. HERO — 4 prawdziwe zdjęcia klubowe + karta showcase na monitorze
     ========================================================== -->
     <section class="hero" id="hero">
       <div class="hero-slides" aria-hidden="true">
         <div class="hero-slide slide-pos-team active" style="background-image:url('assets/hero-team.jpg')"></div>
         <div class="hero-slide slide-pos-ring" style="background-image:url('assets/hero-ring.jpg')"></div>
         <div class="hero-slide slide-pos-gala" style="background-image:url('assets/hero-gala.jpg')"></div>
-        <div class="hero-slide slide-pos-gym" style="background-image:url('assets/grafik-sala.jpg')"></div>
+        <div class="hero-slide slide-pos-gym" style="background-image:url('assets/druzyna-worki.jpg')"></div>
       </div>
 
-      <!-- Graficzna siatka HUD i geometria ringu w tle Hero -->
+      <!-- Graficzna siatka taktyczna HUD -->
       <div class="hero-overlay" aria-hidden="true">
-        <svg class="hero-hud-svg" viewBox="0 0 1200 800" fill="none" preserveAspectRatio="xMidYMid slice">
-          <circle cx="960" cy="340" r="250" stroke="rgba(230,57,70,0.16)" stroke-width="1" stroke-dasharray="6 8" />
-          <circle cx="960" cy="340" r="330" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
-          <line x1="960" y1="40" x2="960" y2="640" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
-          <line x1="660" y1="340" x2="1200" y2="340" stroke="rgba(255,255,255,0.04)" stroke-width="1" />
-          <path d="M60 130 H95 M60 130 V165" stroke="rgba(230,57,70,0.45)" stroke-width="2" />
-          <path d="M1140 690 H1105 M1140 690 V655" stroke="rgba(230,57,70,0.45)" stroke-width="2" />
+        <svg class="hero-hud-svg" viewBox="0 0 1440 900" fill="none" preserveAspectRatio="xMidYMid slice">
+          <circle cx="1090" cy="410" r="280" stroke="rgba(230,57,70,0.16)" stroke-width="1" stroke-dasharray="6 9" />
+          <circle cx="1090" cy="410" r="375" stroke="rgba(255,255,255,0.05)" stroke-width="1" />
+          <path d="M72 132 H112 M72 132 V172" stroke="rgba(230,57,70,0.5)" stroke-width="2" />
+          <path d="M1368 780 H1328 M1368 780 V740" stroke="rgba(230,57,70,0.5)" stroke-width="2" />
         </svg>
       </div>
 
@@ -195,7 +192,7 @@
           <div class="hero-content">
             <div class="hero-eyebrow hero-enter-deco">
               <span class="status-dot" aria-hidden="true"></span>
-              <span class="mono-kicker">LICENCJA PZKB · SKARSZEWY &amp; STAROGARD GDAŃSKI</span>
+              <span class="mono-kicker">LICENCJONOWANY KLUB PZKB · SKARSZEWY &amp; STAROGARD GD.</span>
             </div>
 
             <h1 class="hero-title hero-enter-lead">
@@ -207,28 +204,28 @@
             <p class="hero-desc hero-enter-sub">
               Boks, kickboxing, kettlebell i fitness pod okiem <strong>Przemysława „Reksia” Rekowskiego</strong>
               (18× Mistrza Polski, zwycięzcy GROMDA 9 i Fight Mode 2) oraz <strong>Mariny Marzeny Soczek</strong>.
-              Od pierwszych kroków na macie po medale Mistrzostw Polski i Kadrę Narodową.
+              Trenuj z nami od podstaw aż po starty na Mistrzostwach Polski i w Kadrze Narodowej.
             </p>
 
             <div class="hero-actions hero-enter-cta">
               <a href="#zapisy" class="btn btn-primary btn-lg btn-shimmer" data-magnetic>
-                <span>UMÓW DARMOWY TRENING</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                <span>ZAPISZ SIĘ NA TRENING</span> <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
               </a>
-              <a href="#treningi" class="btn btn-secondary btn-lg" data-magnetic>
-                <i class="fa-solid fa-layer-group" aria-hidden="true"></i> <span>ZOBACZ SEKCJE</span>
+              <a href="#grafik" class="btn btn-secondary btn-lg" data-magnetic>
+                <i class="fa-regular fa-calendar" aria-hidden="true"></i> <span>SPRAWDŹ GRAFIK</span>
               </a>
             </div>
           </div>
 
-          <!-- Animowany obracający się stempel graficzny z oficjalnym logo PZKb i portretem trenera -->
-          <div class="hero-emblem-col hero-enter-deco">
+          <!-- Prawa kolumna Hero: efektowna karta fotograficzna + obracający się stempel PZKb -->
+          <div class="hero-showcase hero-enter-deco">
             <div class="orbital-stamp">
               <svg class="orbital-svg" viewBox="0 0 220 220" aria-hidden="true">
                 <defs>
                   <path id="orbitTextPath" d="M 110, 110 m -84, 0 a 84,84 0 1,1 168,0 a 84,84 0 1,1 -168,0" />
                 </defs>
-                <circle cx="110" cy="110" r="102" stroke="rgba(255,255,255,0.12)" stroke-width="1" fill="rgba(10,10,14,0.55)" />
-                <circle cx="110" cy="110" r="64" stroke="rgba(230,57,70,0.45)" stroke-width="1.5" stroke-dasharray="4 5" fill="none" />
+                <circle cx="110" cy="110" r="102" stroke="rgba(255,255,255,0.16)" stroke-width="1" fill="rgba(10,10,15,0.78)" />
+                <circle cx="110" cy="110" r="64" stroke="rgba(230,57,70,0.5)" stroke-width="1.5" stroke-dasharray="4 5" fill="none" />
                 <text class="orbital-text">
                   <textPath href="#orbitTextPath" startOffset="0%">
                     REKSIO FIGHT TEAM • LICENCJA PZKB • SKARSZEWY •
@@ -240,56 +237,60 @@
               </div>
             </div>
 
-            <div class="hero-floating-card">
-              <img src="assets/reksio-profil.png" alt="Przemysław Reksio Rekowski" />
-              <div>
-                <span class="mono-tag">HEAD COACH</span>
-                <strong>P. „REKSIO” REKOWSKI</strong>
-                <span>18× Mistrz Polski · GROMDA Winner</span>
+            <div class="hero-showcase-frame">
+              <img src="assets/reksio-puchar-gromda.jpg" alt="Przemysław Reksio Rekowski z trofeum GROMDA" />
+              <div class="hero-showcase-caption">
+                <div class="hero-showcase-avatar">
+                  <img src="assets/reksio-profil.png" alt="Przemysław Rekowski" />
+                </div>
+                <div>
+                  <span class="mono-tag">ZAŁOŻYCIEL &amp; GŁÓWNY TRENER</span>
+                  <strong>PRZEMYSŁAW „REKSIO” REKOWSKI</strong>
+                  <span>18× Mistrz Polski · Brąz MŚ · GROMDA 9 &amp; 12 · Fight Mode 2</span>
+                </div>
               </div>
             </div>
           </div>
         </div>
 
-        <!-- Dolny pasek Hero z klikalnymi miniaturami kadrów i paskiem czasu -->
+        <!-- Dolny pasek Hero z metadanymi i naturalnymi miniaturami 16:9 -->
         <div class="hero-bar hero-enter-deco">
           <div class="hero-meta">
             <div class="hero-meta-item">
-              <span class="hero-meta-label">LOKALIZACJE</span>
-              <span class="hero-meta-val">Skarszewy · Starogard Gd.</span>
+              <span class="hero-meta-label">SALE TRENINGOWE</span>
+              <span class="hero-meta-val">Skarszewy · Starogard Gdański</span>
             </div>
             <span class="hero-meta-sep" aria-hidden="true"></span>
             <div class="hero-meta-item">
-              <span class="hero-meta-label">TRENERZY</span>
+              <span class="hero-meta-label">KADRA TRENERSKA</span>
               <span class="hero-meta-val">P. Rekowski &amp; M. Soczek</span>
             </div>
             <span class="hero-meta-sep" aria-hidden="true"></span>
             <div class="hero-meta-item">
-              <span class="hero-meta-label">PIERWSZE WEJŚCIE</span>
-              <span class="hero-meta-val text-accent-bright">0 ZŁ — BEZ ZOBOWIĄZAŃ</span>
+              <span class="hero-meta-label">ZAPISY DO GRUP</span>
+              <span class="hero-meta-val text-accent-bright">DZIECI · MŁODZIEŻ · DOROŚLI</span>
             </div>
           </div>
 
-          <!-- Wizualny przełącznik slajdów ze zdjęciami i animowanym paskiem postępu -->
           <div class="hero-thumbs" id="heroDots" role="tablist" aria-label="Wybór kadru tła">
             <button type="button" class="hero-thumb active" role="tab" aria-selected="true" data-slide="0" aria-label="Drużyna REKSIO Fight Team">
               <img src="assets/hero-team.jpg" alt="" />
               <span class="hero-thumb-label">01 DRUŻYNA</span>
               <span class="hero-thumb-bar"></span>
             </button>
-            <button type="button" class="hero-thumb" role="tab" aria-selected="false" data-slide="1" aria-label="Ring GROMDA">
+            <button type="button" class="hero-thumb" role="tab" aria-selected="false" data-slide="1" aria-label="Walka w ringu GROMDA">
               <img src="assets/hero-ring.jpg" alt="" />
               <span class="hero-thumb-label">02 RING</span>
               <span class="hero-thumb-bar"></span>
             </button>
-            <button type="button" class="hero-thumb" role="tab" aria-selected="false" data-slide="2" aria-label="Gala Puchar DFN">
+            <button type="button" class="hero-thumb" role="tab" aria-selected="false" data-slide="2" aria-label="Puchar DFN Skarszewy">
               <img src="assets/hero-gala.jpg" alt="" />
-              <span class="hero-thumb-label">03 TURNIEJE</span>
+              <span class="hero-thumb-label">03 TURNIEJ</span>
               <span class="hero-thumb-bar"></span>
             </button>
-            <button type="button" class="hero-thumb" role="tab" aria-selected="false" data-slide="3" aria-label="Hala treningowa">
-              <img src="assets/grafik-sala.jpg" alt="" />
-              <span class="hero-thumb-label">04 HALA</span>
+            <button type="button" class="hero-thumb" role="tab" aria-selected="false" data-slide="3" aria-label="Sala treningowa z workami">
+              <img src="assets/druzyna-worki.jpg" alt="" />
+              <span class="hero-thumb-label">04 SALA</span>
               <span class="hero-thumb-bar"></span>
             </button>
           </div>
@@ -298,7 +299,7 @@
     </section>
 
     <!-- =========================================================
-         ANIMOWANY PAS MARQUEE #1 (DRUKOWANE + ikony graficzne)
+         ANIMOWANY PAS MARQUEE #1 (DRUKOWANE + ikony)
     ========================================================== -->
     <div class="marquee-band" aria-hidden="true">
       <div class="marquee-track marquee-left">
@@ -322,17 +323,16 @@
     </div>
 
     <!-- =========================================================
-         3. O KLUBIE I GŁÓWNI TRENERZY (kolaż 2 zdjęć + portrety + grafika SVG)
+         3. O KLUBIE I GŁÓWNI TRENERZY (prawdziwe zdjęcia + układ 2-kolumnowy)
     ========================================================== -->
     <section class="section about" id="o-klubie">
-      <div class="section-watermark" data-parallax="-0.08" aria-hidden="true">FIGHT TEAM</div>
+      <div class="section-watermark" data-parallax="-0.07" aria-hidden="true">FIGHT TEAM</div>
 
       <div class="container about-grid">
-        <!-- Wielowarstwowy kolaż fotograficzny z paralaksą i grafiką wektorową -->
         <div class="about-collage">
           <svg class="collage-deco-svg" viewBox="0 0 180 180" fill="none" aria-hidden="true">
-            <rect x="8" y="8" width="164" height="164" rx="22" stroke="rgba(230,57,70,0.35)" stroke-width="1.5" stroke-dasharray="8 8" />
-            <circle cx="90" cy="90" r="54" stroke="rgba(255,255,255,0.12)" stroke-width="1" />
+            <rect x="8" y="8" width="164" height="164" rx="22" stroke="rgba(230,57,70,0.38)" stroke-width="1.5" stroke-dasharray="8 8" />
+            <circle cx="90" cy="90" r="54" stroke="rgba(255,255,255,0.14)" stroke-width="1" />
           </svg>
 
           <div class="about-img-main photo-curtain" data-photo-reveal>
@@ -345,7 +345,7 @@
             </div>
           </div>
 
-          <div class="about-img-secondary photo-curtain" data-photo-reveal data-parallax="0.06">
+          <div class="about-img-secondary photo-curtain" data-photo-reveal data-parallax="0.05">
             <img src="assets/galeria-gromda-win.jpg"
                  alt="Przemysław Reksio Rekowski — zwycięstwo w ringu GROMDA"
                  loading="lazy" />
@@ -363,41 +363,41 @@
           </div>
 
           <h2 class="section-title split-heading" data-split-reveal>
-            Kuźnia charakteru — <span class="caps-accent">JEDNA DRUŻYNA</span> na Kociewiu.
+            Kuźnia charakteru — <span class="caps-accent">JEDNA DRUŻYNA</span> na Kociewiu
           </h2>
 
           <p class="about-lead">
             <strong>REKSIO Fight Team</strong> to oficjalnie licencjonowany klub Polskiego Związku Kickboxingu,
-            w którym autentyczne doświadczenie z ringów międzynarodowych spotyka się z rodzinną atmosferą,
-            nowoczesną metodyką i szacunkiem do każdego trenującego.
+            w którym autentyczne doświadczenie z ringów ogólnopolskich i międzynarodowych łączy się z rodzinną
+            atmosferą i szacunkiem do każdego zawodnika.
           </p>
           <p class="about-body">
-            Nieważne, czy zakładasz rękawice po raz pierwszy w życiu, wracasz do formy przy odważnikach kettlebell,
-            czy celujesz w podium Mistrzostw Polski — prowadzimy Cię krok po kroku w salach w
+            Niezależnie od tego, czy stawiasz pierwsze kroki w rękawicach, budujesz siłę z odważnikami kettlebell,
+            czy przygotowujesz się pod starty turniejowe PZKb — prowadzimy regularne sekcje w
             <strong>Skarszewach</strong> oraz <strong>Starogardzie Gdańskim</strong>.
           </p>
 
-          <!-- Karty głównych trenerów ze zdjęciami portretowymi i efektem spotlight -->
+          <!-- Na monitorze 2 karty obok siebie, na telefonie pod sobą -->
           <div class="coaches-cards stagger-group" data-stagger>
             <div class="coach-card spotlight-card" data-spotlight>
               <div class="coach-card-head">
                 <img src="assets/reksio-profil.png" alt="Przemysław Reksio Rekowski" class="coach-avatar" loading="lazy" />
                 <div>
-                  <span class="coach-tag">GŁÓWNY TRENER · ZAŁOŻYCIEL</span>
+                  <span class="coach-tag">ZAŁOŻYCIEL · TRENER GŁÓWNY</span>
                   <h3>Przemysław <span class="caps-inline">„REKSIO”</span> Rekowski</h3>
                 </div>
                 <a href="https://www.instagram.com/przemyslawreksiorekowski/" target="_blank" rel="noopener noreferrer" class="coach-ig" aria-label="Instagram Przemysława Rekowskiego">
                   <i class="fa-brands fa-instagram" aria-hidden="true"></i>
                 </a>
               </div>
-              <p>Brązowy medalista Mistrzostw Świata w kickboxingu, 18× Mistrz Polski, reprezentant Kadry Narodowej, triumfator turnieju GROMDA 9, GROMDA 12 oraz gali Fight Mode 2. Wyróżniony w plebiscycie <em>Trener Roku 2025</em>.</p>
+              <p>Brązowy medalista Mistrzostw Świata w kickboxingu, 18× Mistrz Polski, reprezentant Kadry Narodowej, zwycięzca GROMDA 9, GROMDA 12 oraz Fight Mode 2. Wyróżniony w plebiscycie <em>Trener Roku 2025</em>.</p>
             </div>
 
             <div class="coach-card spotlight-card" data-spotlight>
               <div class="coach-card-head">
                 <img src="assets/trenerzy-reksio-marina.jpg" alt="Marina Marzena Soczek" class="coach-avatar coach-avatar-marina" loading="lazy" />
                 <div>
-                  <span class="coach-tag">TRENERKA FITNESS &amp; KETTLEBELL</span>
+                  <span class="coach-tag">TRENERKA KETTLEBELL &amp; FITNESS</span>
                   <h3>Marina Marzena <span class="caps-inline">SOCZEK</span></h3>
                 </div>
                 <a href="https://www.instagram.com/maariinaa.maryyy/" target="_blank" rel="noopener noreferrer" class="coach-ig" aria-label="Instagram Mariny Soczek">
@@ -412,51 +412,51 @@
     </section>
 
     <!-- =========================================================
-         4. SEKCJE TRENINGOWE — KAŻDA KARTA ZE ZDJĘCIEM + BANER PERSONALNY
+         4. SEKCJE TRENINGOWE — 2×2 SZEROKIE KARTY Z PRAWDZIWYMI ZDJĘCIAMI
     ========================================================== -->
     <section class="section trainings" id="treningi">
-      <div class="section-watermark" data-parallax="0.07" aria-hidden="true">SEKCJE</div>
+      <div class="section-watermark" data-parallax="0.06" aria-hidden="true">DYSCYPLINY</div>
 
       <div class="container">
         <div class="section-head reveal-group">
           <div class="section-kicker-row center">
-            <span class="round-pill">RUNDA 02 // DYSCYPLINY</span>
+            <span class="round-pill">RUNDA 02 // SEKCJE</span>
             <span class="section-kicker">Skarszewy · Starogard Gdański</span>
           </div>
           <h2 class="section-title split-heading" data-split-reveal>
             <span class="caps-accent">WYBIERZ SEKCJĘ</span> dopasowaną do Twojego celu
           </h2>
           <p class="section-sub">
-            Kliknij wybraną kartę, aby od razu przefiltrować grafik tygodniowy i sprawdzić godziny treningów.
+            Kliknij wybraną dyscyplinę, aby od razu przefiltrować grafik tygodniowy i sprawdzić godziny zajęć.
           </p>
         </div>
 
         <div class="cards-grid stagger-group" data-stagger>
-          <!-- Karta 01: Kickboxing -->
+          <!-- Karta 01: Kickboxing (prawdziwe zdjęcie z MP PZKb) -->
           <article class="card spotlight-card" data-spotlight data-select-filter="kickboxing" tabindex="0" role="button" aria-label="Pokaż grafik zajęć Kickboxing">
             <div class="card-photo">
-              <img src="assets/sekcja-kickboxing.jpg" alt="Trening kickboxingu na tarczach w REKSIO Fight Team" loading="lazy" />
+              <img class="img-pos-top" src="assets/galeria-mistrzostwa.jpg" alt="Zawodnik i trenerzy REKSIO Fight Team na Mistrzostwach Polski Low Kick" loading="lazy" />
               <span class="card-num">01</span>
-              <span class="card-pill">START + ZAWODNICY</span>
+              <span class="card-pill">REKREACJA &amp; KADRA</span>
             </div>
             <div class="card-body">
               <div class="card-title-row">
                 <h3><span class="caps-inline">KICKBOXING</span> PZKb</h3>
                 <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-fire-flame-curved"></i></span>
               </div>
-              <p>Formuły Light Contact, Kick Light, Low Kick i Full Contact. Kompleksowy trening stójkowy rozwijający dynamikę, timing i przygotowanie pod starty PZKb.</p>
+              <p>Formuły Light Contact, Kick Light, Low Kick i Full Contact. Kompleksowy trening stójkowy rozwijający dynamikę, timing i przygotowanie turniejowe.</p>
               <ul class="card-list">
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Wyjazdy na Puchar DFN i Mistrzostwa Polski</li>
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Podział na rekreację i grupę startową</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Wyjazdy na Puchar DFN i Mistrzostwa Polski PZKb</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Grupa dla początkujących oraz sekcja zawodnicza</li>
               </ul>
-              <span class="card-more">FILTRUJ GRAFIK <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+              <span class="card-more">SPRAWDŹ GODZINY <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
             </div>
           </article>
 
-          <!-- Karta 02: Boks -->
+          <!-- Karta 02: Boks (prawdziwe zdjęcie walki Przemysława Rekowskiego w ringu) -->
           <article class="card card-featured spotlight-card" data-spotlight data-select-filter="boks" tabindex="0" role="button" aria-label="Pokaż grafik zajęć Boks">
             <div class="card-photo">
-              <img src="assets/sekcja-boks.jpg" alt="Boks klasyczny — owijki i rękawice przy linach ringu" loading="lazy" />
+              <img src="assets/reksio-akcja-ring.jpg" alt="Przemysław Reksio Rekowski podczas walki w ringu" loading="lazy" />
               <span class="card-num">02</span>
               <span class="card-pill card-pill-accent">NAJPOPULARNIEJSZE</span>
             </div>
@@ -465,19 +465,19 @@
                 <h3><span class="caps-inline">BOKS</span> KLASYCZNY</h3>
                 <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-hand-fist"></i></span>
               </div>
-              <p>Praca nóg, szczelna garda, kombinacje na tarczach i zadaniowe sparingi prowadzone przez mistrza ringów zawodowych i walk na gołe pięści.</p>
+              <p>Praca nóg, szczelna garda, kombinacje na tarczach i workach oraz zadaniowe sparingi prowadzone przez doświadczonego zawodnika ringowego.</p>
               <ul class="card-list">
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Technika od zera oraz grupa zaawansowana</li>
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Bezpieczne sparingi w pełnym sprzęcie</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Nauka techniki od podstaw oraz grupa open</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Kontrolowane sparingi w pełnym ochraniaczu</li>
               </ul>
-              <span class="card-more">FILTRUJ GRAFIK <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+              <span class="card-more">SPRAWDŹ GODZINY <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
             </div>
           </article>
 
-          <!-- Karta 03: Kettlebell & Fitness -->
+          <!-- Karta 03: Kettlebell & Fitness (prawdziwe zdjęcie klubu z Mariną Soczek na sali) -->
           <article class="card spotlight-card" data-spotlight data-select-filter="fitness" tabindex="0" role="button" aria-label="Pokaż grafik zajęć Kettlebell i Fitness">
             <div class="card-photo">
-              <img src="assets/sekcja-kettlebell.jpg" alt="Trening Kettlebell i Fitness dla kobiet" loading="lazy" />
+              <img src="assets/druzyna-worki.jpg" alt="Trenerka Marina Soczek i drużyna na sali treningowej w Skarszewach" loading="lazy" />
               <span class="card-num">03</span>
               <span class="card-pill">STREFA KOBIET &amp; SIŁY</span>
             </div>
@@ -486,19 +486,19 @@
                 <h3><span class="caps-inline">KETTLEBELL</span> &amp; FITNESS</h3>
                 <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-dumbbell"></i></span>
               </div>
-              <p>Autorskie treningi z Mariną Soczek: technika odważników kulowych, Full Body Workout, BUP (brzuch–uda–pośladki) oraz Zdrowy Kręgosłup.</p>
+              <p>Zajęcia z Mariną Soczek: technika odważników kulowych, Full Body Workout, BUP (brzuch–uda–pośladki) oraz Zdrowy Kręgosłup.</p>
               <ul class="card-list">
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Siła funkcjonalna, mobilność i sylwetka</li>
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Kameralne grupy w Skarszewach i Starogardzie</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Siła funkcjonalna, kondycja i zdrowa sylwetka</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Grupy w Skarszewach oraz Starogardzie Gdańskim</li>
               </ul>
-              <span class="card-more">FILTRUJ GRAFIK <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+              <span class="card-more">SPRAWDŹ GODZINY <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
             </div>
           </article>
 
-          <!-- Karta 04: Dzieci i młodzież -->
+          <!-- Karta 04: Dzieci i młodzież (prawdziwe zdjęcie sekcji dziecięcej REKSIO Fight Team) -->
           <article class="card spotlight-card" data-spotlight data-select-filter="mlodziez" tabindex="0" role="button" aria-label="Pokaż grafik zajęć Dzieci i młodzież">
             <div class="card-photo">
-              <img src="assets/galeria-dzieci.jpg" alt="Trening dzieci i młodzieży na macie w Skarszewach" loading="lazy" />
+              <img src="assets/galeria-dzieci.jpg" alt="Dzieci trenujące na tarczach z trenerami REKSIO Fight Team" loading="lazy" />
               <span class="card-num">04</span>
               <span class="card-pill">KADECI &amp; JUNIORZY</span>
             </div>
@@ -507,73 +507,73 @@
                 <h3><span class="caps-inline">DZIECI</span> &amp; MŁODZIEŻ</h3>
                 <span class="card-icon" aria-hidden="true"><i class="fa-solid fa-shield-heart"></i></span>
               </div>
-              <p>Zajęcia ogólnorozwojowe z elementami boksu i kickboxingu budujące koordynację, dyscyplinę i pewność siebie w przyjaznym środowisku.</p>
+              <p>Treningi ogólnorozwojowe z elementami boksu i kickboxingu kształtujące koordynację, dyscyplinę i pewność siebie najmłodszych.</p>
               <ul class="card-list">
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Zero agresji — zabawa, ruch i zasady fair play</li>
-                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Pierwsze medale na turniejach kadetów PZKb</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Bezpieczne zajęcia poprzez ruch i zasady fair play</li>
+                <li><i class="fa-solid fa-check" aria-hidden="true"></i> Przygotowanie kadetów do pierwszych zawodów PZKb</li>
               </ul>
-              <span class="card-more">FILTRUJ GRAFIK <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+              <span class="card-more">SPRAWDŹ GODZINY <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
             </div>
           </article>
         </div>
 
-        <!-- Dodatkowy szeroki baner ze zdjęciem: Treningi Personalne 1:1 -->
+        <!-- Szeroki baner: Treningi Personalne 1:1 (prawdziwe zdjęcie ringowe) -->
         <div class="personal-banner spotlight-card reveal-group" data-spotlight data-select-filter="personalne" tabindex="0" role="button" aria-label="Pokaż treningi personalne 1 na 1">
           <div class="personal-banner-media">
-            <img src="assets/hero-ring.jpg" alt="Treningi indywidualne 1 na 1 z trenerami REKSIO Fight Team" loading="lazy" />
-            <div class="personal-banner-badge">VIP 1:1</div>
+            <img src="assets/hero-ring.jpg" alt="Przemysław Reksio Rekowski w ringu" loading="lazy" />
+            <div class="personal-banner-badge">INDYWIDUALNIE 1:1</div>
           </div>
           <div class="personal-banner-content">
-            <span class="mono-tag">INDYWIDUALNA PRACA NA TARCZACH LUB KETTLEBELL</span>
+            <span class="mono-tag">TARCZE BOKSERSKIE · KICKBOXING · KETTLEBELL</span>
             <h3>TRENINGI PERSONALNE <span class="text-accent">1 NA 1</span></h3>
-            <p>100% uwagi trenera dopasowane do Twoich godzin pracy: korekta techniki bokserskiej i kickbokserskiej, redukcja wagi, przygotowanie motoryczne lub przygotowanie pod konkretną walkę.</p>
+            <p>Indywidualna współpraca z Przemysławem Rekowskim lub Mariną Soczek — godziny dopasowane do Twojego kalendarza, analiza techniki i plan pod konkretny cel sportowy lub sylwetkowy.</p>
           </div>
           <div class="personal-banner-cta">
-            <span class="btn btn-secondary">SPRAWDŹ TERMINY <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
+            <span class="btn btn-secondary">ZOBACZ TERMINY <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
           </div>
         </div>
       </div>
     </section>
 
     <!-- =========================================================
-         5. GRAFIK ZAJĘĆ — WIZUALNY BANER 2 SAL + INTERAKTYWNE ZAKŁADKI
+         5. GRAFIK ZAJĘĆ — 2 PRAWDZIWE ZDJĘCIA SAL (16:9) + TABELA
     ========================================================== -->
     <section class="section schedule" id="grafik">
       <div class="container">
         <div class="section-head reveal-group">
           <div class="section-kicker-row center">
-            <span class="round-pill">RUNDA 03 // ROZKŁAD TYGODNIA</span>
-            <span class="section-kicker">2 lokalizacje treningowe</span>
+            <span class="round-pill">RUNDA 03 // PLAN TYGODNIA</span>
+            <span class="section-kicker">Skarszewy &amp; Starogard Gdański</span>
           </div>
           <h2 class="section-title split-heading" data-split-reveal>
-            <span class="caps-accent">GRAFIK TYGODNIA</span> — kliknij termin i zarezerwuj wejście
+            <span class="caps-accent">GRAFIK TYGODNIA</span> — wybierz dzień i sekcję
           </h2>
           <p class="section-sub">
-            Trenujemy w <strong>Skarszewskim Centrum Sportu</strong> (ul. Kościerska 11D) oraz w filii w <strong>Starogardzie Gdańskim</strong> (ul. Wodna 4).
+            Kliknij dowolne zajęcia w tabeli, aby automatycznie przenieść wybrany termin do formularza zgłoszeniowego.
           </p>
         </div>
 
-        <!-- Wizualny dwukolumnowy pokaz sal treningowych ze zdjęciami i grafiką taktyczną -->
+        <!-- 2 karty sal w naturalnej proporcji 16:9 z autentycznymi zdjęciami -->
         <div class="venues-showcase stagger-group" data-stagger>
           <div class="venue-card photo-curtain" data-photo-reveal>
-            <img src="assets/grafik-sala.jpg" alt="Główna sala sportów walki — worki, mata i ring" loading="lazy" />
+            <img src="assets/hero-gala.jpg" alt="Skarszewskie Centrum Sportu podczas zawodów REKSIO Fight Team" loading="lazy" />
             <div class="venue-overlay">
               <div class="venue-top-badges">
-                <span class="venue-live"><span class="status-dot"></span> BAZA GŁÓWNA</span>
-                <span class="venue-code">54°04'N 18°26'E</span>
+                <span class="venue-live"><span class="status-dot"></span> SALA GŁÓWNA</span>
+                <span class="venue-code">PONIEDZIAŁEK – SOBOTA</span>
               </div>
               <div class="venue-info">
                 <h3>SKARSZEWSKIE CENTRUM SPORTU</h3>
-                <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ul. Kościerska 11D, Skarszewy · Poniedziałek – Sobota</p>
+                <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ul. Kościerska 11D, 83-250 Skarszewy</p>
               </div>
             </div>
           </div>
 
           <div class="venue-card photo-curtain" data-photo-reveal>
-            <img src="assets/galeria-druzyna.jpg" alt="Grupa treningowa REKSIO Fight Team na macie" loading="lazy" />
+            <img class="img-pos-upper" src="assets/galeria-druzyna.jpg" alt="Drużyna REKSIO Fight Team po treningu na macie" loading="lazy" />
             <div class="venue-overlay">
               <div class="venue-top-badges">
-                <span class="venue-live venue-live-alt"><span class="status-dot"></span> DRUGA SALA</span>
+                <span class="venue-live"><span class="status-dot"></span> DRUGA LOKALIZACJA</span>
                 <span class="venue-code">WTORKI &amp; CZWARTKI</span>
               </div>
               <div class="venue-info">
@@ -793,15 +793,14 @@
     </section>
 
     <!-- =========================================================
-         6. LICZBY (ZE ZDJĘCIEM W TLE I PIERŚCIENIAMI SVG) + WYNIKI + GALERIA 8 ZDJĘĆ
+         6. LICZBY + SUKCESY + SYMETRYCZNA GALERIA BENTO (12 KOLUMN, 8 PRAWDZIWYCH ZDJĘĆ)
     ========================================================== -->
     <section class="section achievements" id="galeria">
       <div class="section-watermark" data-parallax="-0.06" aria-hidden="true">CHAMPIONS</div>
 
       <div class="container">
-        <!-- Pasmo liczników na tle fotografii ringowej z animowanymi pierścieniami SVG -->
         <div class="stats-showcase">
-          <img src="assets/hero-ring.jpg" alt="" class="stats-bg-img" aria-hidden="true" loading="lazy" />
+          <img src="assets/ring-widok-gora.jpg" alt="" class="stats-bg-img" aria-hidden="true" loading="lazy" />
           <div class="stats-grid stagger-group" data-stagger aria-label="REKSIO Fight Team w liczbach">
             <div class="stat-item">
               <div class="stat-ring-wrap">
@@ -849,12 +848,11 @@
           </div>
         </div>
 
-        <!-- Pasmo ostatnich wyników turniejowych ze zdjęciami miniatur -->
         <div class="results-strip reveal-group">
           <div class="results-strip-head">
-            <span class="results-badge"><i class="fa-solid fa-trophy" aria-hidden="true"></i> OSTATNIE SUKCESY KLUBU</span>
+            <span class="results-badge"><i class="fa-solid fa-trophy" aria-hidden="true"></i> OSTATNIE WYNIKI TURNIEJOWE</span>
             <a href="https://www.instagram.com/reksio_fight_team/" target="_blank" rel="noopener noreferrer" class="results-link">
-              PEŁNE RELACJE NA INSTAGRAMIE <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              RELACJE NA INSTAGRAMIE <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
             </a>
           </div>
           <div class="results-items">
@@ -866,14 +864,14 @@
               </div>
             </div>
             <div class="result-pill">
-              <img src="assets/galeria-mistrzostwa.jpg" alt="Mistrzostwa Polski PZKb" loading="lazy" />
+              <img class="img-pos-top" src="assets/galeria-mistrzostwa.jpg" alt="Mistrzostwa Polski PZKb" loading="lazy" />
               <div>
                 <strong>Mistrzostwa Polski &amp; Kadra Narodowa</strong>
                 <span>Piotr Zakrocki — wicemistrz Polski Kick Light (Konin) i powołanie do Kadry Narodowej PZKb</span>
               </div>
             </div>
             <div class="result-pill">
-              <img src="assets/galeria-gromda-win.jpg" alt="Gale zawodowe GROMDA i Fight Mode 2" loading="lazy" />
+              <img src="assets/reksio-puchar-gromda.jpg" alt="Trofeum GROMDA i Fight Mode 2" loading="lazy" />
               <div>
                 <strong>Fight Mode 2 &amp; Gale Zawodowe</strong>
                 <span>Zwycięstwo P. „Reksia” Rekowskiego na Fight Mode 2, wygrana D. Trzebiatowskiego (Full Contact) i start P. Kozickiego</span>
@@ -885,19 +883,19 @@
         <div class="section-head reveal-group">
           <div class="section-kicker-row center">
             <span class="round-pill">RUNDA 04 // FOTOREPORTAŻ</span>
-            <span class="section-kicker">Prawdziwe kadry z życia klubu</span>
+            <span class="section-kicker">100% autentyczne zdjęcia klubowe i ringowe</span>
           </div>
           <h2 class="section-title split-heading" data-split-reveal>
-            <span class="caps-accent">RING &amp; HALA</span> — zobacz REKSIO Fight Team w akcji
+            <span class="caps-accent">RING &amp; HALA</span> — prawdziwe kadry REKSIO Fight Team
           </h2>
           <p class="section-sub">
-            Kliknij wybrane zdjęcie, aby otworzyć pełnoekranowy podgląd z obsługą klawiatury i gestów dotykowych.
+            Kliknij wybrane zdjęcie, aby otworzyć pełnoekranowy podgląd z obsługą strzałek klawiatury i gestów.
           </p>
         </div>
 
-        <!-- Rozbudowana galeria Bento — 8 zdjęć -->
+        <!-- Symetryczny 12-kolumnowy układ Bento bez pustych pól: Rząd 1 (7+5), Rząd 2 (4+4+4), Rząd 3 (4+4+4) -->
         <div class="gallery-grid stagger-group" data-stagger>
-          <figure class="gallery-item gallery-item-wide" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Drużyna REKSIO Fight Team na macie">
+          <figure class="gallery-item bento-7" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Pełny skład REKSIO Fight Team">
             <img src="assets/hero-team.jpg"
                  alt="Cała drużyna REKSIO Fight Team z trenerami na macie w Skarszewach" loading="lazy" />
             <figcaption>
@@ -909,10 +907,22 @@
             </figcaption>
           </figure>
 
-          <figure class="gallery-item" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Młodzieżowe Mistrzostwa Polski Low Kick">
+          <figure class="gallery-item bento-5" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Sekcja na sali z workami bokserskimi">
+            <img src="assets/druzyna-worki.jpg"
+                 alt="Zawodnicy i zawodniczki REKSIO Fight Team na sali z workami bokserskimi" loading="lazy" />
+            <figcaption>
+              <div>
+                <span class="gallery-tag">SALA SKARSZEWY</span>
+                <strong>Wspólny trening sekcji boksu, kickboxingu i fitness</strong>
+              </div>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item bento-4" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Młodzieżowe Mistrzostwa Polski Low Kick">
             <img class="img-pos-top"
                  src="assets/galeria-mistrzostwa.jpg"
-                 alt="Młodzieżowe Mistrzostwa Polski Low Kick — podium z trenerami REKSIO Fight Team" loading="lazy" />
+                 alt="Młodzieżowe Mistrzostwa Polski Low Kick — medalista z Mariną Soczek i Przemysławem Rekowskim" loading="lazy" />
             <figcaption>
               <div>
                 <span class="gallery-tag">MP PZKB</span>
@@ -922,7 +932,7 @@
             </figcaption>
           </figure>
 
-          <figure class="gallery-item" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Sekcja dziecięca REKSIO Fight Team">
+          <figure class="gallery-item bento-4" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Sekcja dziecięca REKSIO Fight Team">
             <img src="assets/galeria-dzieci.jpg"
                  alt="Trening sekcji dziecięcej z Przemysławem Rekowskim i Mariną Soczek" loading="lazy" />
             <figcaption>
@@ -934,62 +944,49 @@
             </figcaption>
           </figure>
 
-          <figure class="gallery-item" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Zwycięstwo Przemysława Rekowskiego w GROMDA">
-            <img class="img-pos-upper"
-                 src="assets/galeria-gromda-win.jpg"
-                 alt="Sędzia unosi rękę Przemysława Reksia Rekowskiego po zwycięstwie w ringu GROMDA" loading="lazy" />
-            <figcaption>
-              <div>
-                <span class="gallery-tag">GROMDA</span>
-                <strong>Triumf Przemysława „Reksia” Rekowskiego</strong>
-              </div>
-              <i class="fa-solid fa-expand" aria-hidden="true"></i>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-item" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Wieczorna grupa boksu i kickboxingu">
-            <img src="assets/galeria-druzyna.jpg"
-                 alt="Wieczorny trening grupowy REKSIO Fight Team w Skarszewach" loading="lazy" />
-            <figcaption>
-              <div>
-                <span class="gallery-tag">TRENING OPEN</span>
-                <strong>Wieczorna sekcja boksu i kickboxingu</strong>
-              </div>
-              <i class="fa-solid fa-expand" aria-hidden="true"></i>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-item" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Trofea i medale Pucharu DFN">
+          <figure class="gallery-item bento-4" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Puchary i medale Pucharu DFN">
             <img src="assets/galeria-puchary-dfn.jpg"
                  alt="Puchary i medale podczas turnieju kickboxingu Puchar DFN w Skarszewach" loading="lazy" />
             <figcaption>
               <div>
                 <span class="gallery-tag">TROFEA</span>
-                <strong>Puchary i medale Pucharu DFN Skarszewy</strong>
+                <strong>Puchary i medale turnieju Puchar DFN</strong>
               </div>
               <i class="fa-solid fa-expand" aria-hidden="true"></i>
             </figcaption>
           </figure>
 
-          <figure class="gallery-item gallery-item-wide" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Hala Skarszewskiego Centrum Sportu podczas gali">
+          <figure class="gallery-item bento-4" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Przemysław Rekowski z pucharem GROMDA">
+            <img src="assets/reksio-puchar-gromda.jpg"
+                 alt="Przemysław Reksio Rekowski z trofeum turniejowym GROMDA" loading="lazy" />
+            <figcaption>
+              <div>
+                <span class="gallery-tag">GROMDA</span>
+                <strong>Przemysław „Reksio” Rekowski z trofeum</strong>
+              </div>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item bento-4" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Wieczorna grupa boksu i kickboxingu">
+            <img src="assets/galeria-druzyna.jpg"
+                 alt="Wieczorny trening grupowy REKSIO Fight Team w Skarszewach" loading="lazy" />
+            <figcaption>
+              <div>
+                <span class="gallery-tag">SEKCJA OPEN</span>
+                <strong>Wieczorna grupa boksu i kickboxingu</strong>
+              </div>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item bento-4" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Hala Skarszewskiego Centrum Sportu podczas Pucharu DFN">
             <img src="assets/hero-gala.jpg"
                  alt="Hala Skarszewskiego Centrum Sportu z ringiem i planszami tatami podczas Pucharu DFN" loading="lazy" />
             <figcaption>
               <div>
-                <span class="gallery-tag">GALA DFN</span>
+                <span class="gallery-tag">GALA SKARSZEWY</span>
                 <strong>284 zawodników w Skarszewskim Centrum Sportu</strong>
-              </div>
-              <i class="fa-solid fa-expand" aria-hidden="true"></i>
-            </figcaption>
-          </figure>
-
-          <figure class="gallery-item" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Trening kombinacji kickbokserskich">
-            <img src="assets/sekcja-kickboxing.jpg"
-                 alt="Dynamiczne kopnięcie na tarcze podczas treningu stójkowego" loading="lazy" />
-            <figcaption>
-              <div>
-                <span class="gallery-tag">TECHNIKA</span>
-                <strong>Praca na tarczach — Low Kick &amp; K-1</strong>
               </div>
               <i class="fa-solid fa-expand" aria-hidden="true"></i>
             </figcaption>
@@ -1006,14 +1003,14 @@
         <div class="marquee-group">
           <span class="marquee-outline">PUCHAR DFN SKARSZEWY</span><i class="fa-solid fa-medal"></i>
           <span>KADRA NARODOWA PZKB</span><i class="fa-solid fa-bolt"></i>
-          <span class="marquee-outline">PIERWSZY TRENING 0 ZŁ</span><i class="fa-solid fa-fire-flame-curved"></i>
+          <span class="marquee-outline">TRWA NABÓR DO SEKCJI</span><i class="fa-solid fa-fire-flame-curved"></i>
           <span>@REKSIO_FIGHT_TEAM</span><i class="fa-brands fa-instagram"></i>
           <span class="marquee-outline">JEDNO MIASTO · JEDNA DRUŻYNA</span><i class="fa-solid fa-hand-fist"></i>
         </div>
         <div class="marquee-group" aria-hidden="true">
           <span class="marquee-outline">PUCHAR DFN SKARSZEWY</span><i class="fa-solid fa-medal"></i>
           <span>KADRA NARODOWA PZKB</span><i class="fa-solid fa-bolt"></i>
-          <span class="marquee-outline">PIERWSZY TRENING 0 ZŁ</span><i class="fa-solid fa-fire-flame-curved"></i>
+          <span class="marquee-outline">TRWA NABÓR DO SEKCJI</span><i class="fa-solid fa-fire-flame-curved"></i>
           <span>@REKSIO_FIGHT_TEAM</span><i class="fa-brands fa-instagram"></i>
           <span class="marquee-outline">JEDNO MIASTO · JEDNA DRUŻYNA</span><i class="fa-solid fa-hand-fist"></i>
         </div>
@@ -1021,7 +1018,7 @@
     </div>
 
     <!-- =========================================================
-         7. MEDIA SPOŁECZNOŚCIOWE — KARTY FB/IG ZE ZDJĘCIAMI + ROLKI VIDEO
+         7. MEDIA SPOŁECZNOŚCIOWE — KARTY POZIOME NA MONITORZE + 3 ROLKI
     ========================================================== -->
     <section class="section social-feed" id="media">
       <div class="container">
@@ -1034,11 +1031,11 @@
             Społeczność w <span class="caps-accent">RUCHU</span> — rolki, kulisy i wyjazdy
           </h2>
           <p class="section-sub">
-            Śledź oficjalne kanały <strong>REKSIO Fight Team</strong> na Facebooku oraz Instagramie, gdzie publikujemy wideo ze sparingów, komunikaty wyjazdowe i relacje z ringu.
+            Śledź oficjalne kanały <strong>REKSIO Fight Team</strong> na Facebooku oraz Instagramie, gdzie publikujemy wideo ze sparingów, relacje z ringu i komunikaty klubowe.
           </p>
         </div>
 
-        <!-- Karty kanałów społecznościowych z tłami fotograficznymi -->
+        <!-- Na monitorze poziome karty z nieprzyciętymi zdjęciami, na telefonie układ pionowy -->
         <div class="social-channels-grid stagger-group" data-stagger>
           <a href="https://www.facebook.com/profile.php?id=100095186708608"
              target="_blank" rel="noopener noreferrer" class="channel-card channel-fb spotlight-card" data-spotlight>
@@ -1047,39 +1044,33 @@
               <span class="channel-platform-pill"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i> FACEBOOK</span>
             </div>
             <div class="channel-content">
-              <div class="channel-icon" aria-hidden="true">
-                <i class="fa-brands fa-facebook-f"></i>
-              </div>
               <div class="channel-body">
                 <span class="channel-label">OFICJALNY PROFIL KLUBOWY</span>
                 <h3>REKSIO Fight Team — Facebook</h3>
-                <p>Galerie z zawodów, nabory dla dzieci i dorosłych, komunikaty organizacyjne i wydarzenia w Skarszewach.</p>
+                <p>Fotorelacje z turniejów, aktualne nabory dla dzieci i dorosłych oraz wydarzenia sportowe w Skarszewach.</p>
+                <span class="channel-cta">OTWÓRZ FACEBOOKA <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
               </div>
-              <span class="channel-cta">OTWÓRZ PROFIL <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
             </div>
           </a>
 
           <a href="https://www.instagram.com/reksio_fight_team/"
              target="_blank" rel="noopener noreferrer" class="channel-card channel-ig spotlight-card" data-spotlight>
             <div class="channel-cover">
-              <img src="assets/trenerzy-reksio-marina.jpg" alt="@reksio_fight_team na Instagramie" class="img-pos-upper" loading="lazy" />
+              <img class="img-pos-top" src="assets/trenerzy-reksio-marina.jpg" alt="@reksio_fight_team na Instagramie" loading="lazy" />
               <span class="channel-platform-pill channel-platform-ig"><i class="fa-brands fa-instagram" aria-hidden="true"></i> INSTAGRAM</span>
             </div>
             <div class="channel-content">
-              <div class="channel-icon" aria-hidden="true">
-                <i class="fa-brands fa-instagram"></i>
-              </div>
               <div class="channel-body">
                 <span class="channel-label">@REKSIO_FIGHT_TEAM · 600+ OBSERWUJĄCYCH</span>
                 <h3>Instagram &amp; Rolki Treningowe</h3>
-                <p>Skróty walk, urywki z tarcz, sekcja kettlebell Mariny Soczek oraz relacje prosto z narożnika.</p>
+                <p>Skróty walk, praca na tarczach, zajęcia kettlebell Mariny Soczek oraz relacje prosto z narożnika.</p>
+                <span class="channel-cta">OBSERWUJ PROFIL <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
               </div>
-              <span class="channel-cta">OBSERWUJ <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
             </div>
           </a>
         </div>
 
-        <!-- 3 karty wyróżnionych rolek z animowanym equalizerem i pulsującym przyciskiem Play -->
+        <!-- 3 karty wyróżnionych rolek z autentycznymi zdjęciami -->
         <div class="reels-grid stagger-group" data-stagger>
           <a href="https://www.instagram.com/p/DfXuM3sthBq/"
              target="_blank" rel="noopener noreferrer" class="reel-card spotlight-card" data-spotlight>
@@ -1102,7 +1093,7 @@
              target="_blank" rel="noopener noreferrer" class="reel-card spotlight-card" data-spotlight>
             <div class="reel-thumb">
               <img class="img-pos-upper" src="assets/galeria-gromda-win.jpg" alt="Zwycięstwo Przemysława Rekowskiego na gali Fight Mode 2" loading="lazy" />
-              <span class="reel-badge"><i class="fa-solid fa-bolt" aria-hidden="true"></i> FIGHT MODE 2</span>
+              <span class="reel-badge"><i class="fa-solid fa-bolt" aria-hidden="true"></i> FIGHT MODE 2 · 25,4 TYS.</span>
               <span class="reel-play-pulse" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
               <div class="reel-eq" aria-hidden="true">
                 <span></span><span></span><span></span><span></span>
@@ -1110,7 +1101,7 @@
             </div>
             <div class="reel-body">
               <span class="reel-meta">@reksio_fight_team × @przemyslawreksiorekowski</span>
-              <h4>Zwycięstwo „Reksia” w heksagonie Fight Mode 2 — kulisy przygotowań i wyjścia do walki</h4>
+              <h4>Zwycięstwo „Reksia” w heksagonie Fight Mode 2 — kulisy przygotowań i podziękowania dla drużyny</h4>
               <span class="reel-link">ZOBACZ RELACJĘ <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></span>
             </div>
           </a>
@@ -1157,32 +1148,32 @@
     </div>
 
     <!-- =========================================================
-         8. KONTAKT, ZDJĘCIE NAROŻNIKA + MAPA + FORMULARZ ZE ZDJĘCIEM
+         8. KONTAKT I ZAPISY — TYLKO PRAWDZIWE ZDJĘCIA KLUBU
     ========================================================== -->
     <section class="section contact" id="zapisy">
-      <div class="section-watermark" data-parallax="0.06" aria-hidden="true">START NOW</div>
+      <div class="section-watermark" data-parallax="0.05" aria-hidden="true">KONTAKT</div>
 
       <div class="container contact-grid">
 
         <div class="contact-info reveal-group">
           <div class="section-kicker-row">
-            <span class="round-pill">RUNDA 06 // DOŁĄCZ DO NAS</span>
+            <span class="round-pill">RUNDA 06 // ZAPISY</span>
             <span class="section-kicker">Skarszewy · Starogard Gdański</span>
           </div>
 
           <h2 class="section-title split-heading" data-split-reveal>
-            Wejdź na matę — <span class="caps-accent">TRENING PRÓBNY 0 ZŁ</span>
+            Wejdź na matę — <span class="caps-accent">DOŁĄCZ DO DRUŻYNY</span>
           </h2>
           <p class="contact-lead">
-            Wystarczy wygodny strój sportowy, butelka wody i otwarta głowa. Rękawice i sprzęt udostępniamy bezpłatnie na sali podczas pierwszych zajęć.
+            Zabierz ze sobą strój sportowy i wodę. Pomożemy dobrać odpowiednią grupę wiekową oraz poziom zaawansowania w Skarszewach lub Starogardzie Gdańskim.
           </p>
 
-          <!-- Fotografia narożnika w sekcji Kontakt -->
+          <!-- Prawdziwe zdjęcie drużyny REKSIO Fight Team na sali -->
           <div class="contact-photo-banner photo-curtain" data-photo-reveal>
-            <img src="assets/zapisy-naroznik.jpg" alt="Trener wiążący rękawice zawodnikowi przy linach ringu" loading="lazy" />
+            <img src="assets/druzyna-worki.jpg" alt="Drużyna REKSIO Fight Team z trenerami na sali w Skarszewach" loading="lazy" />
             <div class="contact-photo-caption">
-              <span class="mono-tag">BEZPŁATNE WYPOŻYCZENIE SPRZĘTU</span>
-              <strong>Rękawice i kaski czekają na Ciebie na sali</strong>
+              <span class="mono-tag">SKARSZEWSKIE CENTRUM SPORTU &amp; FILIA STG</span>
+              <strong>Trenuj w grupach początkujących, open lub zawodniczych</strong>
             </div>
           </div>
 
@@ -1234,18 +1225,18 @@
           </div>
         </div>
 
-        <!-- Karta formularza z fotograficznym nagłówkiem -->
+        <!-- Karta formularza z prawdziwym zdjęciem ringowym -->
         <div class="form-card reveal-group">
           <div class="form-card-cover">
-            <img src="assets/sekcja-boks.jpg" alt="Rękawice bokserskie i owijki przed treningiem" loading="lazy" />
+            <img src="assets/ring-widok-gora.jpg" alt="Walka w ringu Przemysława Reksia Rekowskiego" loading="lazy" />
             <div class="form-card-cover-overlay">
-              <span class="form-free-pill"><i class="fa-solid fa-bolt" aria-hidden="true"></i> WEJŚCIÓWKA 0 ZŁ</span>
-              <h3>ZAREZERWUJ MIEJSCE NA MACIE</h3>
+              <span class="form-open-pill"><i class="fa-solid fa-bolt" aria-hidden="true"></i> TRWA NABÓR DO GRUP</span>
+              <h3>ZAPISZ SIĘ NA TRENING</h3>
             </div>
           </div>
 
           <div class="form-card-inner">
-            <p class="form-sub">Zostaw kontakt — oddzwonimy lub napiszemy SMS, dobierzemy odpowiednią grupę i potwierdzimy dzień treningu.</p>
+            <p class="form-sub">Zostaw numer telefonu — oddzwonimy lub napiszemy SMS, odpowiemy na pytania dotyczące sekcji, karnetów i najbliższego terminu.</p>
 
             <div class="selected-slot" id="selectedSlot" hidden>
               <div class="selected-slot-body">
@@ -1298,14 +1289,14 @@
               <div class="form-group form-check">
                 <input type="checkbox" id="consent" name="consent" required />
                 <label for="consent">
-                  Wyrażam zgodę na kontakt telefoniczny lub SMS ze strony Stowarzyszenia REKSIO Fight Team w celu umówienia treningu próbnego. <span class="req">*</span>
+                  Wyrażam zgodę na kontakt telefoniczny lub SMS ze strony Stowarzyszenia REKSIO Fight Team w celu zapisu na zajęcia. <span class="req">*</span>
                 </label>
                 <span class="field-error" aria-live="polite"></span>
               </div>
 
               <button type="submit" class="btn btn-primary btn-block btn-lg btn-shimmer" id="submitBtn">
                 <span class="btn-content" id="submitBtnContent">
-                  <span>ODBIERZ DARMOWY TRENING</span> <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                  <span>WYŚLIJ ZGŁOSZENIE</span> <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
                 </span>
               </button>
             </form>
@@ -1313,7 +1304,7 @@
             <div class="form-success" id="formSuccess" hidden aria-live="polite">
               <div class="success-icon" aria-hidden="true"><i class="fa-solid fa-check"></i></div>
               <h4>ZGŁOSZENIE PRZYJĘTE!</h4>
-              <p>Dziękujemy! Odezwie się do Ciebie trener REKSIO Fight Team i potwierdzi najbliższy termin na sali.</p>
+              <p>Dziękujemy! Skontaktuje się z Tobą trener REKSIO Fight Team i przekaże szczegóły najbliższych zajęć.</p>
               <button type="button" class="btn btn-secondary btn-sm" id="formReset">Wyślij kolejne zgłoszenie</button>
             </div>
           </div>
@@ -1324,7 +1315,7 @@
   </main>
 
   <!-- =========================================================
-       9. STOPKA Z GIGANTYCZNYM ZNAKIEM WODNYM I LOGO PZKb
+       9. STOPKA Z ZNAKIEM WODNYM I LOGO PZKb
   ========================================================== -->
   <footer class="footer">
     <div class="footer-giant-type" aria-hidden="true">REKSIO FIGHT TEAM</div>
@@ -1371,7 +1362,7 @@
         <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ul. Wodna 4, Starogard Gdański</p>
         <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+48507730970">+48 507 730 970</a></p>
         <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:reksiofight@icloud.com">reksiofight@icloud.com</a></p>
-        <a href="#zapisy" class="btn btn-primary btn-sm footer-cta btn-shimmer"><span>DARMOWY TRENING</span></a>
+        <a href="#zapisy" class="btn btn-primary btn-sm footer-cta btn-shimmer"><span>ZAPISZ SIĘ</span></a>
       </div>
     </div>
 
