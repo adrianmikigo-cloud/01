@@ -1,6 +1,6 @@
 ---
 name: web-deploy
-description: Wdrażanie statycznych stron www (HTML/CSS/JS) na GitHub Pages i Vercel — konfiguracja, typowe błędy, weryfikacja po publikacji. Używaj gdy trzeba opublikować stronę, włączyć hosting, naprawić 404/403 na adresie, dodać domenę lub zdeployować projekt ze GitHuba. Also matches: deploy, publish, hosting, GitHub Pages, Vercel, strona nie działa.
+description: 'Wdrażanie statycznych stron www (HTML/CSS/JS) na GitHub Pages i Vercel — konfiguracja, typowe błędy, weryfikacja po publikacji. Używaj gdy trzeba opublikować stronę, włączyć hosting, naprawić 404/403 na adresie, dodać domenę lub zdeployować projekt ze GitHuba. Also matches: deploy, publish, hosting, GitHub Pages, Vercel, strona nie działa.'
 license: MIT
 metadata:
   author: kowalski

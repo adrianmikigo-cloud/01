@@ -1,6 +1,6 @@
 ---
 name: strony-www
-description: Budowa nowoczesnych stron www (one-page, wizytówki firm, landing pages, portfolia) w czystym HTML5/CSS3/JavaScript lub z lekkimi narzędziami. Używaj gdy użytkownik chce stworzyć, przebudować lub zaktualizować stronę internetową, landing page, stronę klubu/firmy albo portfolio — od struktury sekcji, przez design, po animacje i formularze. Also matches: website, landing page, one-pager, business site, portfolio site.
+description: 'Budowa nowoczesnych stron www (one-page, wizytówki firm, landing pages, portfolia) w czystym HTML5/CSS3/JavaScript lub z lekkimi narzędziami. Używaj gdy użytkownik chce stworzyć, przebudować lub zaktualizować stronę internetową, landing page, stronę klubu/firmy albo portfolio — od struktury sekcji, przez design, po animacje i formularze. Also matches: website, landing page, one-pager, business site, portfolio site.'
 license: MIT
 metadata:
   author: kowalski
