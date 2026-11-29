@@ -6,8 +6,8 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 
 ```
 .
-├── www01/              # Projekt 01 — Strona Reksio Team
-├── www02/              # Kolejne strony www (www02, www03, …)
+├── www01/              # Projekt 01 — Strona Reksio Team (wersja bazowa)
+├── www02/              # Projekt 02 — Reksio Team (Emil Kowalski Design Engineering)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -16,19 +16,26 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 
 ## 1. Projekty stron WWW
 
-### `www01/` — Strona Reksio Team (one-page)
+### `www01/` — Strona Reksio Team (wersja bazowa)
 
-Nowoczesna, responsywna strona klubu sportowego — czysty **HTML5 + CSS3 + Vanilla JS**, bez frameworków.
-
-- [`www01/index.html`](www01/index.html) — struktura (navbar, hero, oferta, grafik, osiągnięcia, kontakt, stopka)
+- [`www01/index.html`](www01/index.html) — struktura one-page
 - [`www01/style.css`](www01/style.css) — ciemny motyw, akcent `#e63946`, animacje, RWD
-- [`www01/script.js`](www01/script.js) — hamburger, slider hero, filtr grafiku, liczniki, lightbox, walidacja formularza
+- [`www01/script.js`](www01/script.js) — nawigacja, slider hero, filtr grafiku, liczniki, lightbox, formularz
+
+### `www02/` — Strona Reksio Team (Emil Kowalski Design Engineering)
+
+Udoskonalona wersja zbudowana wg zasad pakietu **`emilkowalski/skills`** (`emil-design-eng`, `animate`, `choreograph`, `remove-animations`, `mobile-native`, `apple-design`):
+
+- [`www02/index.html`](www02/index.html) — typografia `Space Grotesk` + `Inter`, zakładki z duplikowaną warstwą `clip-path`, interaktywne sloty grafiku, Sonner-style toast
+- [`www02/style.css`](www02/style.css) — krzywe `--ease-out` / `--ease-in-out` / `--ease-drawer`, półprzezroczyste krawędzie świetlne, size-specific tracking, `tabular-nums`, `:hover` zamknięte w `@media (hover: hover) and (pointer: fine)`, pełny `mobile-native`
+- [`www02/script.js`](www02/script.js) — płynny filtr `clip-path: inset(...)`, 0 ms na akcjach klawiatury (`←`/`→`), gesty `drag-to-dismiss` z `rubber-bandingiem` i progiem prędkości `> 0.11`, niejednorodny stagger
 
 **Podgląd lokalny:**
 
 ```bash
 python3 -m http.server 8080
 # http://localhost:8080/www01/
+# http://localhost:8080/www02/
 ```
 
 **Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/` itd.
