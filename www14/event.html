@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark-premium">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Szczegóły wydarzenia | EVENTO Polska</title>
+  <meta
+    name="description"
+    content="Szczegółowe informacje o wydarzeniu w portalu EVENTO: data, godzina, dokładny adres, program, bilety demonstracyjne oraz podobne rekomendacje."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#standalone-event-mount" class="skip-link">Przejdź do opisu wydarzenia</a>
+
+  <div class="style-ribbon">
+    <div class="container style-ribbon__inner">
+      <div class="style-ribbon__notice">
+        <span class="style-ribbon__dot" aria-hidden="true"></span>
+        <span>Karta szczegółowa wydarzenia <strong>EVENTO</strong> (`www14`) — 5 wariantów stylów</span>
+      </div>
+
+      <div class="theme-switcher" role="group" aria-label="Wybierz jeden z 5 wariantów stylistycznych interfejsu">
+        <button type="button" class="theme-switcher__btn is-active" data-theme-set="dark-premium" aria-pressed="true">
+          <span>1. Dark Premium</span>
+        </button>
+        <button type="button" class="theme-switcher__btn" data-theme-set="modern-light" aria-pressed="false">
+          <span>2. Modern Light</span>
+        </button>
+        <button type="button" class="theme-switcher__btn" data-theme-set="colorful-event" aria-pressed="false">
+          <span>3. Colorful Event</span>
+        </button>
+        <button type="button" class="theme-switcher__btn" data-theme-set="editorial-ivory" aria-pressed="false">
+          <span>4. Editorial Ivory</span>
+        </button>
+        <button type="button" class="theme-switcher__btn" data-theme-set="cyber-baltic" aria-pressed="false">
+          <span>5. Cyber Baltic</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header" data-site-header>
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="Wróć do strony głównej EVENTO">
+        <span class="brand__mark" aria-hidden="true">
+          <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
+            <path d="M5 7h14M5 12h10M5 17h14" />
+            <circle cx="19" cy="12" r="1.6" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span>EVENTO</span>
+        <span class="brand__tag">Polska</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Nawigacja">
+        <a href="index.html#wydarzenia" class="main-nav__link">Wszystkie wydarzenia</a>
+        <a href="index.html#kategorie" class="main-nav__link">Kategorie</a>
+        <a href="index.html#kalendarz" class="main-nav__link">Kalendarz</a>
+        <a href="index.html#miasta" class="main-nav__link">Miasta</a>
+        <a href="index.html#ulubione" class="main-nav__link">Ulubione</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html#ulubione" class="fav-header-btn" aria-label="Przejdź do ulubionych">
+          <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+          </svg>
+          <span class="fav-header-btn__text">Ulubione</span>
+          <span class="fav-count-badge" data-fav-count>0</span>
+        </a>
+
+        <a href="index.html" class="btn btn--outline btn--sm">
+          <span>Strona główna</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container" id="standalone-event-mount"></div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__bottom">
+      <span>© <span data-current-year>2026</span> EVENTO Polska — Portal wydarzeń ze Starogardem Gdańskim i 5 stylami (`www14/`).</span>
+      <a href="index.html" class="btn btn--ghost btn--xs">Powrót do kalendarza głównego</a>
+    </div>
+  </footer>
+
+  <!-- MODAL SYMULATORA BILETÓW DEMO -->
+  <div id="ticket-demo-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Symulator wyboru biletu">
+    <div class="modal-sheet modal-sheet--narrow">
+      <div class="modal-sheet__top">
+        <span class="section-eyebrow">System biletowy DEMO</span>
+        <button type="button" class="icon-btn" data-close-ticket-modal aria-label="Zamknij symulator biletów">
+          <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div id="ticket-demo-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/event-page.js"></script>
+</body>
+</html>
