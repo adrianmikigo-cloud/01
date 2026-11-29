@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+
+  --pr-bg: #f8fafc;
+  --pr-surface: #ffffff;
+  --pr-navy: #0b1220;
+  --pr-cobalt: #1d4ed8;
+  --pr-emerald: #059669;
+  --pr-border: #e2e8f0;
+}
+
+html {
+  background-color: var(--pr-bg);
+  color: #0f172a;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans Variable', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  background-color: var(--pr-bg);
+  color: #0f172a;
+  -webkit-font-smoothing: antialiased;
+}
+
+.tabular-price {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: -0.02em;
+}
+
+.mono-code {
+  font-family: 'JetBrains Mono Variable', 'JetBrains Mono', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile Emil Kowalski button & card micro-interactions (explicit GPU properties only!) */
+.pr-btn {
+  touch-action: manipulation;
+  transition:
+    transform 150ms var(--ease-out),
+    background-color 170ms var(--ease-out),
+    border-color 170ms var(--ease-out),
+    color 170ms var(--ease-out);
+}
+
+.pr-btn:active {
+  transform: scale(0.98);
+}
+
+.pr-card {
+  transition:
+    transform 210ms var(--ease-out),
+    border-color 200ms var(--ease-out);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .pr-card:hover {
+    transform: translateY(-3px);
+    border-color: #93c5fd;
+  }
+}
+
+/* Mobile native: prevent iOS zoom on inputs */
+@media (max-width: 767px) {
+  input,
+  select,
+  textarea {
+    font-size: 16px !important;
+  }
+}
+
+/* WCAG Focus ring */
+:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+/* Reduced motion compliance */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

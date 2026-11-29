@@ -1,0 +1,321 @@
+// ============================================================================
+// PRICERADAR.PL — Relacyjny schemat PostgreSQL / Supabase (Prisma ORM)
+// Produkty istnieją niezależnie od ofert poszczególnych sklepów.
+// Klucze API nigdy nie są zapisywane w bazie — wyłącznie referencja env_key_name.
+// ============================================================================
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model User {
+  id           String           @id
+  email        String           @unique
+  passwordHash String           @map("password_hash")
+  role         String           @default("USER")
+  createdAt    DateTime         @default(now()) @map("created_at")
+  favorites    Favorite[]
+  priceAlerts  PriceAlert[]
+  clickEvents  ClickEvent[]
+  auditLogs    AdminAuditLog[]
+
+  @@map("users")
+}
+
+model Brand {
+  id          String    @id
+  name        String
+  slug        String    @unique
+  logoUrl     String?   @map("logo_url")
+  description String?
+  products    Product[]
+
+  @@map("brands")
+}
+
+model Category {
+  id             String                  @id
+  parentId       String?                 @map("parent_id")
+  name           String
+  slug           String                  @unique
+  description    String?
+  imageUrl       String?                 @map("image_url")
+  iconName       String?                 @map("icon_name")
+  seoTitle       String?                 @map("seo_title")
+  seoDescription String?                 @map("seo_description")
+  filterSchema   Json                    @default("[]") @map("filter_schema")
+  sortOrder      Int                     @default(0) @map("sort_order")
+  parent         Category?               @relation("CategoryHierarchy", fields: [parentId], references: [id], onDelete: SetNull)
+  children       Category[]              @relation("CategoryHierarchy")
+  products       Product[]
+  sourceMappings CategorySourceMapping[]
+
+  @@index([parentId])
+  @@map("categories")
+}
+
+model CategorySourceMapping {
+  id             String   @id
+  sourceCategory String   @unique @map("source_category")
+  categoryId     String   @map("category_id")
+  category       Category @relation(fields: [categoryId], references: [id], onDelete: Cascade)
+
+  @@map("category_source_mappings")
+}
+
+model Product {
+  id              String              @id
+  name            String
+  slug            String              @unique
+  model           String?
+  brandId         String              @map("brand_id")
+  description     String
+  categoryId      String              @map("category_id")
+  imageUrl        String              @map("image_url")
+  galleryUrls     Json                @default("[]") @map("gallery_urls")
+  specifications  Json                @default("{}")
+  condition       String              @default("NEW")
+  isDemo          Boolean             @default(true) @map("is_demo")
+  popularityScore Int                 @default(0) @map("popularity_score")
+  searchCount     Int                 @default(0) @map("search_count")
+  status          String              @default("ACTIVE")
+  createdAt       DateTime            @default(now()) @map("created_at")
+  updatedAt       DateTime            @updatedAt @map("updated_at")
+  brand           Brand               @relation(fields: [brandId], references: [id])
+  category        Category            @relation(fields: [categoryId], references: [id])
+  identifiers     ProductIdentifier[]
+  offers          Offer[]
+  favorites       Favorite[]
+  priceAlerts     PriceAlert[]
+
+  @@index([categoryId])
+  @@index([brandId])
+  @@index([status])
+  @@map("products")
+}
+
+model ProductIdentifier {
+  id              String  @id
+  productId       String  @map("product_id")
+  identifierType  String  @map("identifier_type")
+  identifierValue String  @map("identifier_value")
+  product         Product @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([identifierType, identifierValue])
+  @@index([productId])
+  @@map("product_identifiers")
+}
+
+model Store {
+  id                String             @id
+  name              String
+  slug              String             @unique
+  logoUrl           String?            @map("logo_url")
+  websiteUrl        String             @map("website_url")
+  status            String             @default("ACTIVE")
+  rating            Decimal            @default(4.8) @db.Decimal(3, 2)
+  isDemo            Boolean            @default(true) @map("is_demo")
+  createdAt         DateTime           @default(now()) @map("created_at")
+  offers            Offer[]
+  feedSources       FeedSource[]
+  affiliatePrograms AffiliateProgram[]
+
+  @@map("stores")
+}
+
+model AffiliateNetwork {
+  id              String             @id
+  name            String
+  slug            String             @unique
+  website         String
+  integrationType String             @map("integration_type")
+  envKeyName      String             @map("env_key_name")
+  configuration   Json               @default("{}")
+  programs        AffiliateProgram[]
+  feedSources     FeedSource[]
+  conversions     Conversion[]
+
+  @@map("affiliate_networks")
+}
+
+model AffiliateProgram {
+  id                String           @id
+  networkId         String           @map("network_id")
+  storeId           String           @map("store_id")
+  programIdentifier String           @map("program_identifier")
+  status            String           @default("ACTIVE")
+  commissionModel   String           @map("commission_model")
+  commissionRate    Decimal          @default(0) @map("commission_rate") @db.Decimal(5, 2)
+  configuration     Json             @default("{}")
+  network           AffiliateNetwork @relation(fields: [networkId], references: [id])
+  store             Store            @relation(fields: [storeId], references: [id])
+  offers            Offer[]
+
+  @@unique([networkId, storeId])
+  @@map("affiliate_programs")
+}
+
+model FeedSource {
+  id            String            @id
+  storeId       String            @map("store_id")
+  networkId     String?           @map("network_id")
+  name          String
+  sourceType    String            @map("source_type")
+  sourceUrl     String            @map("source_url")
+  format        String
+  contentHash   String?           @map("content_hash")
+  lastCheckedAt DateTime?         @map("last_checked_at")
+  lastSuccessAt DateTime?         @map("last_success_at")
+  status        String            @default("ACTIVE")
+  store         Store             @relation(fields: [storeId], references: [id])
+  network       AffiliateNetwork? @relation(fields: [networkId], references: [id])
+  imports       FeedImport[]
+  offers        Offer[]
+
+  @@map("feed_sources")
+}
+
+model Offer {
+  id                 String            @id
+  productId          String            @map("product_id")
+  storeId            String            @map("store_id")
+  affiliateProgramId String?           @map("affiliate_program_id")
+  feedSourceId       String?           @map("feed_source_id")
+  externalProductId  String            @map("external_product_id")
+  productUrl         String            @map("product_url")
+  affiliateUrl       String            @map("affiliate_url")
+  price              Decimal           @db.Decimal(12, 2)
+  previousPrice      Decimal?          @map("previous_price") @db.Decimal(12, 2)
+  currency           String            @default("PLN")
+  shippingPrice      Decimal?          @map("shipping_price") @db.Decimal(10, 2)
+  availability       String            @default("IN_STOCK")
+  stockStatus        String            @default("AVAILABLE") @map("stock_status")
+  matchMethod        String            @default("EAN") @map("match_method")
+  matchConfidence    Decimal           @default(1.0) @map("match_confidence") @db.Decimal(4, 3)
+  fetchedAt          DateTime          @default(now()) @map("fetched_at")
+  lastSeenAt         DateTime          @default(now()) @map("last_seen_at")
+  lastUpdatedAt      DateTime          @default(now()) @map("last_updated_at")
+  status             String            @default("ACTIVE")
+  product            Product           @relation(fields: [productId], references: [id])
+  store              Store             @relation(fields: [storeId], references: [id])
+  affiliateProgram   AffiliateProgram? @relation(fields: [affiliateProgramId], references: [id])
+  feedSource         FeedSource?       @relation(fields: [feedSourceId], references: [id])
+  priceHistory       PriceHistory[]
+  clickEvents        ClickEvent[]
+  conversions        Conversion[]
+
+  @@unique([storeId, externalProductId])
+  @@index([productId, status])
+  @@index([price])
+  @@map("offers")
+}
+
+model PriceHistory {
+  id            String   @id
+  offerId       String   @map("offer_id")
+  price         Decimal  @db.Decimal(12, 2)
+  shippingPrice Decimal? @map("shipping_price") @db.Decimal(10, 2)
+  currency      String   @default("PLN")
+  recordedAt    DateTime @default(now()) @map("recorded_at")
+  offer         Offer    @relation(fields: [offerId], references: [id], onDelete: Restrict)
+
+  @@index([offerId, recordedAt])
+  @@map("price_history")
+}
+
+model FeedImport {
+  id            String     @id
+  feedSourceId  String     @map("feed_source_id")
+  startedAt     DateTime   @default(now()) @map("started_at")
+  finishedAt    DateTime?  @map("finished_at")
+  importedCount Int        @default(0) @map("imported_count")
+  updatedCount  Int        @default(0) @map("updated_count")
+  skippedCount  Int        @default(0) @map("skipped_count")
+  errorCount    Int        @default(0) @map("error_count")
+  status        String
+  errorLog      String?    @map("error_log")
+  feedSource    FeedSource @relation(fields: [feedSourceId], references: [id])
+
+  @@index([feedSourceId, startedAt])
+  @@map("feed_imports")
+}
+
+model ClickEvent {
+  id          String       @id
+  offerId     String       @map("offer_id")
+  userId      String?      @map("user_id")
+  sessionId   String       @map("session_id")
+  clickedAt   DateTime     @default(now()) @map("clicked_at")
+  sourcePage  String       @map("source_page")
+  campaignId  String?      @map("campaign_id")
+  offer       Offer        @relation(fields: [offerId], references: [id])
+  user        User?        @relation(fields: [userId], references: [id])
+  conversions Conversion[]
+
+  @@index([offerId, clickedAt])
+  @@map("click_events")
+}
+
+model Conversion {
+  id                    String           @id
+  affiliateNetworkId    String           @map("affiliate_network_id")
+  offerId               String           @map("offer_id")
+  clickEventId          String?          @map("click_event_id")
+  externalTransactionId String           @unique @map("external_transaction_id")
+  commission            Decimal          @db.Decimal(12, 2)
+  currency              String           @default("PLN")
+  status                String           @default("PENDING")
+  transactionDate       DateTime         @map("transaction_date")
+  affiliateNetwork      AffiliateNetwork @relation(fields: [affiliateNetworkId], references: [id])
+  offer                 Offer            @relation(fields: [offerId], references: [id])
+  clickEvent            ClickEvent?      @relation(fields: [clickEventId], references: [id])
+
+  @@map("conversions")
+}
+
+model PriceAlert {
+  id          String    @id
+  userId      String?   @map("user_id")
+  email       String
+  productId   String    @map("product_id")
+  targetPrice Decimal   @map("target_price") @db.Decimal(12, 2)
+  isActive    Boolean   @default(true) @map("is_active")
+  triggeredAt DateTime? @map("triggered_at")
+  createdAt   DateTime  @default(now()) @map("created_at")
+  user        User?     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product     Product   @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@index([productId, isActive])
+  @@map("price_alerts")
+}
+
+model Favorite {
+  id        String   @id
+  userId    String   @map("user_id")
+  productId String   @map("product_id")
+  createdAt DateTime @default(now()) @map("created_at")
+  user      User     @relation(fields: [userId], references: [id], onDelete: Cascade)
+  product   Product  @relation(fields: [productId], references: [id], onDelete: Cascade)
+
+  @@unique([userId, productId])
+  @@map("favorites")
+}
+
+model AdminAuditLog {
+  id         String   @id
+  adminId    String   @map("admin_id")
+  action     String
+  entityType String   @map("entity_type")
+  entityId   String   @map("entity_id")
+  details    String?
+  createdAt  DateTime @default(now()) @map("created_at")
+  admin      User     @relation(fields: [adminId], references: [id])
+
+  @@index([createdAt])
+  @@map("admin_audit_logs")
+}
