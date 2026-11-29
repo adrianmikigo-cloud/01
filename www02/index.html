@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="description" content="Reksio Team – klub sportowy trenera Marka Rekowskiego w Warszawie. Treningi siłowe, kondycyjne, sztuki walki, treningi personalne i zajęcia dla młodzieży. Bezpłatny trening próbny." />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#09090b" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#09090b" />
+  <meta name="color-scheme" content="dark" />
+
+  <title>Reksio Team — Siła, charakter, determinacja | Klub sportowy Warszawa</title>
+
+  <!-- Fonty: Space Grotesk (display) + Inter (UI & tekst) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Ikony Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <!-- Arkusz stylów (Emil Kowalski Design Engineering edition) -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       1. NAWIGACJA — półprzezroczysta warstwa (backdrop-filter)
+  ========================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+
+      <a href="#hero" class="logo" aria-label="Reksio Team – strona główna">
+        <span class="logo-mark" aria-hidden="true"><i class="fa-solid fa-dumbbell"></i></span>
+        <span class="logo-wordmark">REKSIO<span class="logo-accent">TEAM</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Nawigacja główna">
+        <a href="#o-nas" class="nav-link">O nas</a>
+        <a href="#treningi" class="nav-link">Treningi</a>
+        <a href="#grafik" class="nav-link">Grafik</a>
+        <a href="#osiagniecia" class="nav-link">Osiągnięcia</a>
+        <a href="#kontakt" class="nav-link">Kontakt</a>
+        <a href="#zapisy" class="btn btn-primary btn-sm nav-cta">
+          Trening próbny <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" type="button"
+              aria-label="Otwórz menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Scrim pod mobilnym drawerem -->
+  <div class="nav-scrim" id="navScrim" hidden aria-hidden="true"></div>
+
+  <main>
+
+    <!-- =========================================================
+         2. HERO — choreografia wejścia (Lead → Support → Decoration)
+    ========================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide active" style="background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1920&q=80')"></div>
+        <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1920&q=80')"></div>
+        <div class="hero-slide" style="background-image:url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?auto=format&fit=crop&w=1920&q=80')"></div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <!-- Decoration: fade only, together with title (0ms) -->
+          <div class="hero-eyebrow hero-enter-deco">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Klub sportowy · Warszawa · Od 2014</span>
+          </div>
+
+          <!-- Lead: moves first, 12px rise (0ms) -->
+          <h1 class="hero-title hero-enter-lead">
+            Siła, charakter,<br />
+            <span class="text-accent">determinacja</span> —<br />
+            trenuj z Reksio Team.
+          </h1>
+
+          <!-- Support: 8px rise (70ms overlap) -->
+          <p class="hero-desc hero-enter-sub">
+            Pod okiem trenera Marka Rekowskiego budujemy sprawność, dyscyplinę i pewność siebie.
+            Kameralne grupy, mierzalny progres i trening dopasowany do Twojego poziomu.
+          </p>
+
+          <!-- Support: 6px rise (120ms overlap) -->
+          <div class="hero-actions hero-enter-cta">
+            <a href="#zapisy" class="btn btn-primary btn-lg">
+              Umów bezpłatny trening <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#grafik" class="btn btn-secondary btn-lg">
+              Sprawdź grafik zajęć
+            </a>
+          </div>
+        </div>
+
+        <!-- Dolny pasek hero: kontrola tła + szybkie fakty zamiast skaczącej myszki -->
+        <div class="hero-bar hero-enter-deco">
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Lokalizacja</span>
+              <span class="hero-meta-val">ul. Sportowa 12, Warszawa</span>
+            </div>
+            <span class="hero-meta-sep" aria-hidden="true"></span>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Pierwsze wejście</span>
+              <span class="hero-meta-val">0 zł — trening próbny</span>
+            </div>
+            <span class="hero-meta-sep" aria-hidden="true"></span>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Godziny dziś</span>
+              <span class="hero-meta-val">06:00 – 22:00</span>
+            </div>
+          </div>
+
+          <div class="hero-controls" aria-label="Wybór kadru tła">
+            <div class="hero-dots" id="heroDots" role="tablist" aria-label="Kadry sali treningowej"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. O KLUBIE I TRENERZE (clip-path reveal na portrecie)
+    ========================================================== -->
+    <section class="section" id="o-nas">
+      <div class="container about-grid">
+
+        <div class="about-media">
+          <div class="about-img-wrap clip-reveal" data-clip-reveal>
+            <img src="https://images.unsplash.com/photo-1594381898411-846e7d193883?auto=format&fit=crop&w=900&q=80"
+                 alt="Trener Marek Rekowski podczas prowadzenia treningu"
+                 width="720" height="900" loading="lazy" />
+          </div>
+          <!-- Statyczny, architektoniczny badge — bez pętli float infinite -->
+          <div class="about-badge">
+            <span class="about-badge-num">10+</span>
+            <span class="about-badge-txt">lat pracy na<br />macie i sali</span>
+          </div>
+        </div>
+
+        <div class="about-text reveal-group">
+          <p class="section-kicker">O klubie</p>
+          <h2 class="section-title">Reksio Team — <span class="text-accent">więcej niż sala treningowa</span></h2>
+
+          <p class="about-lead">
+            Wierzymy, że sport to najlepsza inwestycja w siebie. Naszą misją jest przygotowanie
+            nie tylko motoryczne, ale też mentalne — bo prawdziwa siła zaczyna się w głowie.
+          </p>
+
+          <ul class="about-points">
+            <li>
+              <span class="point-check" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+              <span>Indywidualna korekta techniki na każdej jednostce treningowej</span>
+            </li>
+            <li>
+              <span class="point-check" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+              <span>Programowanie oparte na sprawdzonych metodach przygotowania motorycznego</span>
+            </li>
+            <li>
+              <span class="point-check" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+              <span>Kameralna atmosfera wzajemnego szacunku — bez presji i oceniania</span>
+            </li>
+          </ul>
+
+          <div class="coach-card">
+            <div class="coach-card-head">
+              <span class="coach-avatar" aria-hidden="true">MR</span>
+              <div>
+                <h3>Marek Rekowski</h3>
+                <p>Główny trener i założyciel Reksio Team</p>
+              </div>
+            </div>
+            <p class="coach-bio">
+              Certyfikowany trener przygotowania motorycznego z ponad 10-letnim stażem.
+              Były zawodnik sportów walki, który pomaga dorosłym i młodzieży budować
+              sprawność na lata. <em>„Nie szukam wymówek — szukam rozwiązań."</em>
+            </p>
+            <div class="coach-tags">
+              <span>Przygotowanie motoryczne</span>
+              <span>MMA &amp; Boks</span>
+              <span>Prewencja kontuzji</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. OFERTA TRENINGOWA — karty z subtelnym obramowaniem i akcją
+    ========================================================== -->
+    <section class="section section-alt" id="treningi">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Oferta treningowa</p>
+            <h2 class="section-title">Wybierz swój <span class="text-accent">tor treningu</span></h2>
+          </div>
+          <p class="section-sub">Cztery ścieżki prowadzone w małych grupach lub indywidualnie. Kliknij wybrany kierunek, aby od razu wyfiltrować grafik.</p>
+        </div>
+
+        <div class="cards-grid stagger-group" data-stagger>
+          <article class="card" data-select-filter="sila" tabindex="0" role="button" aria-label="Pokaż w grafiku: Treningi siłowe i kondycyjne">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-dumbbell"></i></div>
+              <span class="card-index">01</span>
+            </div>
+            <h3>Treningi siłowe i kondycyjne</h3>
+            <p>
+              Funkcjonalne jednostki budujące siłę bazową, wydolność i stabilizację.
+              Skalowane obciążenia — od pierwszego dnia na sali.
+            </p>
+            <span class="card-more">
+              <span>Zobacz terminy</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </article>
+
+          <article class="card" data-select-filter="walka" tabindex="0" role="button" aria-label="Pokaż w grafiku: Sztuki walki i sporty wytrzymałościowe">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-hand-fist"></i></div>
+              <span class="card-index">02</span>
+            </div>
+            <h3>Sztuki walki i wytrzymałość</h3>
+            <p>
+              Boks, MMA oraz elementy kickboxingu. Praca na tarczach, refleks, praca nóg
+              i bezpieczne sparingi zadaniowe pod okiem trenera.
+            </p>
+            <span class="card-more">
+              <span>Zobacz terminy</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </article>
+
+          <article class="card" data-select-filter="personalne" tabindex="0" role="button" aria-label="Pokaż w grafiku: Treningi personalne">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-user-check"></i></div>
+              <span class="card-index">03</span>
+            </div>
+            <h3>Treningi personalne 1:1</h3>
+            <p>
+              Indywidualna współpraca z trenerem Rekowskim: diagnostyka ruchu, plan
+              pod Twój cel, redukcja, powrót po urazie lub przygotowanie startowe.
+            </p>
+            <span class="card-more">
+              <span>Zobacz terminy</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </article>
+
+          <article class="card" data-select-filter="mlodziez" tabindex="0" role="button" aria-label="Pokaż w grafiku: Zajęcia dla młodzieży">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-people-group"></i></div>
+              <span class="card-index">04</span>
+            </div>
+            <h3>Zajęcia dla młodzieży</h3>
+            <p>
+              Ogólnorozwojowy ruch, koordynacja, zdrowa postawa i sportowa dyscyplina
+              dla dzieci i nastolatków w wspierającej grupie.
+            </p>
+            <span class="card-more">
+              <span>Zobacz terminy</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. INTERAKTYWNY GRAFIK — zakładki z clip-path (Emil Kowalski)
+    ========================================================== -->
+    <section class="section" id="grafik">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Grafik tygodniowy</p>
+            <h2 class="section-title">Zaplanuj swój <span class="text-accent">tydzień</span></h2>
+          </div>
+          <p class="section-sub">Poniedziałek – Sobota. Kliknij dowolne zajęcia z listy, aby od razu wybrać je w formularzu zapisów.</p>
+        </div>
+
+        <div class="schedule-toolbar">
+          <!-- Duplikowana lista zakładek z clip-path dla idealnego przejścia koloru -->
+          <div class="filter-tabs-wrap" id="filterTabsWrap">
+            <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filtruj zajęcia po kategorii">
+              <button type="button" role="tab" aria-selected="true" class="filter-btn active" data-filter="all">Wszystkie</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="sila">Siła</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="kondycja">Kondycja</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="personalne">Personalne</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="walka">Sztuki walki</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="mlodziez">Młodzież</button>
+            </div>
+
+            <!-- Warstwa aktywna przycinana przez clip-path: inset(...) -->
+            <div class="filter-bar filter-bar-overlay" id="filterOverlay" aria-hidden="true">
+              <span class="filter-btn">Wszystkie</span>
+              <span class="filter-btn">Siła</span>
+              <span class="filter-btn">Kondycja</span>
+              <span class="filter-btn">Personalne</span>
+              <span class="filter-btn">Sztuki walki</span>
+              <span class="filter-btn">Młodzież</span>
+            </div>
+          </div>
+
+          <p class="schedule-count" id="scheduleCount" aria-live="polite">17 treningów w tygodniu</p>
+        </div>
+
+        <!-- Siatka dni tygodnia -->
+        <div class="schedule-grid" id="scheduleGrid">
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Poniedziałek</span>
+              <span class="day-short">PON</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="sila" data-day="Poniedziałek">
+                <div class="class-row">
+                  <span class="class-time">17:00 – 18:30</span>
+                  <span class="class-cat cat-sila">Siła</span>
+                </div>
+                <span class="class-name">Siła + Core</span>
+              </button>
+              <button type="button" class="class-item" data-category="walka" data-day="Poniedziałek">
+                <div class="class-row">
+                  <span class="class-time">19:00 – 20:30</span>
+                  <span class="class-cat cat-walka">Walka</span>
+                </div>
+                <span class="class-name">Boks – grupa open</span>
+              </button>
+              <button type="button" class="class-item" data-category="personalne" data-day="Poniedziałek">
+                <div class="class-row">
+                  <span class="class-time">20:30 – 21:30</span>
+                  <span class="class-cat cat-personalne">Personalne</span>
+                </div>
+                <span class="class-name">PT – trening 1:1</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Wtorek</span>
+              <span class="day-short">WT</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="kondycja" data-day="Wtorek">
+                <div class="class-row">
+                  <span class="class-time">06:30 – 07:30</span>
+                  <span class="class-cat cat-kondycja">Kondycja</span>
+                </div>
+                <span class="class-name">Poranna kondycja</span>
+              </button>
+              <button type="button" class="class-item" data-category="mlodziez" data-day="Wtorek">
+                <div class="class-row">
+                  <span class="class-time">16:30 – 17:30</span>
+                  <span class="class-cat cat-mlodziez">Młodzież</span>
+                </div>
+                <span class="class-name">Kids &amp; Teens Sport</span>
+              </button>
+              <button type="button" class="class-item" data-category="sila" data-day="Wtorek">
+                <div class="class-row">
+                  <span class="class-time">18:00 – 19:30</span>
+                  <span class="class-cat cat-sila">Siła</span>
+                </div>
+                <span class="class-name">Trening siłowy</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Środa</span>
+              <span class="day-short">ŚR</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="walka" data-day="Środa">
+                <div class="class-row">
+                  <span class="class-time">17:00 – 18:30</span>
+                  <span class="class-cat cat-walka">Walka</span>
+                </div>
+                <span class="class-name">MMA – technika</span>
+              </button>
+              <button type="button" class="class-item" data-category="kondycja" data-day="Środa">
+                <div class="class-row">
+                  <span class="class-time">19:00 – 20:00</span>
+                  <span class="class-cat cat-kondycja">Kondycja</span>
+                </div>
+                <span class="class-name">CrossFlow</span>
+              </button>
+              <button type="button" class="class-item" data-category="personalne" data-day="Środa">
+                <div class="class-row">
+                  <span class="class-time">20:00 – 21:30</span>
+                  <span class="class-cat cat-personalne">Personalne</span>
+                </div>
+                <span class="class-name">PT – analiza sylwetki</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Czwartek</span>
+              <span class="day-short">CZW</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="sila" data-day="Czwartek">
+                <div class="class-row">
+                  <span class="class-time">17:00 – 18:30</span>
+                  <span class="class-cat cat-sila">Siła</span>
+                </div>
+                <span class="class-name">Hypertrophy Lab</span>
+              </button>
+              <button type="button" class="class-item" data-category="mlodziez" data-day="Czwartek">
+                <div class="class-row">
+                  <span class="class-time">18:30 – 19:30</span>
+                  <span class="class-cat cat-mlodziez">Młodzież</span>
+                </div>
+                <span class="class-name">Sprawność &amp; koordynacja</span>
+              </button>
+              <button type="button" class="class-item" data-category="kondycja" data-day="Czwartek">
+                <div class="class-row">
+                  <span class="class-time">19:45 – 20:45</span>
+                  <span class="class-cat cat-kondycja">Kondycja</span>
+                </div>
+                <span class="class-name">Interwały &amp; bieg</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Piątek</span>
+              <span class="day-short">PT</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="sila" data-day="Piątek">
+                <div class="class-row">
+                  <span class="class-time">17:00 – 18:30</span>
+                  <span class="class-cat cat-sila">Siła</span>
+                </div>
+                <span class="class-name">Martwy ciąg / przysiad</span>
+              </button>
+              <button type="button" class="class-item" data-category="walka" data-day="Piątek">
+                <div class="class-row">
+                  <span class="class-time">19:00 – 20:30</span>
+                  <span class="class-cat cat-walka">Walka</span>
+                </div>
+                <span class="class-name">Sparingi bokserskie</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Sobota</span>
+              <span class="day-short">SOB</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="kondycja" data-day="Sobota">
+                <div class="class-row">
+                  <span class="class-time">09:00 – 10:30</span>
+                  <span class="class-cat cat-kondycja">Kondycja</span>
+                </div>
+                <span class="class-name">Bootcamp teamowy</span>
+              </button>
+              <button type="button" class="class-item" data-category="mlodziez" data-day="Sobota">
+                <div class="class-row">
+                  <span class="class-time">11:00 – 12:00</span>
+                  <span class="class-cat cat-mlodziez">Młodzież</span>
+                </div>
+                <span class="class-name">Kids Athletics</span>
+              </button>
+              <button type="button" class="class-item" data-category="personalne" data-day="Sobota">
+                <div class="class-row">
+                  <span class="class-time">12:00 – 15:00</span>
+                  <span class="class-cat cat-personalne">Personalne</span>
+                </div>
+                <span class="class-name">PT – blok sobotni</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="filter-empty" id="filterEmpty" hidden>
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Brak zajęć w tej kategorii — wybierz inną lub skontaktuj się z nami.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. OSIĄGNIĘCIA — tabular-nums + galeria z obsługą gestów
+    ========================================================== -->
+    <section class="section section-alt" id="osiagniecia">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Liczby i społeczność</p>
+            <h2 class="section-title">Wyniki, które <span class="text-accent">robią robotę</span></h2>
+          </div>
+          <p class="section-sub">Ponad dekada konsekwentnej pracy z zawodnikami amatorskimi, młodzieżą i osobami trenującymi dla zdrowia.</p>
+        </div>
+
+        <div class="stats-grid stagger-group" id="statsGrid" data-stagger>
+          <div class="stat">
+            <span class="stat-number" data-target="500" data-suffix="+">500+</span>
+            <span class="stat-label">Zadowolonych klubowiczów</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="50" data-suffix="+">50+</span>
+            <span class="stat-label">Zdobytych medali</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="10" data-suffix="+">10+</span>
+            <span class="stat-label">Lat doświadczenia</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="3200" data-suffix="+">3 200+</span>
+            <span class="stat-label">Zrealizowanych treningów</span>
+          </div>
+        </div>
+
+        <div class="gallery-head">
+          <h3 class="gallery-title">Z sali i zawodów</h3>
+          <span class="gallery-hint">Kliknij zdjęcie, aby powiększyć · strzałki ←/→ przełączają natychmiast</span>
+        </div>
+
+        <div class="gallery-grid stagger-group" id="galleryGrid" data-stagger>
+          <figure class="gallery-item" data-index="0" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Padwork z trenerem">
+            <img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?auto=format&fit=crop&w=800&q=80"
+                 alt="Trening bokserski w Reksio Team" width="800" height="600" loading="lazy" />
+            <figcaption>
+              <span>Padwork z trenerem</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-index="1" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Trening siłowy ze sztangą">
+            <img src="https://images.unsplash.com/photo-1517838277536-f5f99be501cd?auto=format&fit=crop&w=800&q=80"
+                 alt="Trening siłowy ze sztangą" width="800" height="600" loading="lazy" />
+            <figcaption>
+              <span>Sesja siły maksymalnej</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-index="2" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Biegowy challenge">
+            <img src="https://images.unsplash.com/photo-1461896836934-ffe607ba8211?auto=format&fit=crop&w=800&q=80"
+                 alt="Zawodnicy podczas biegu na stadionie" width="800" height="600" loading="lazy" />
+            <figcaption>
+              <span>Biegowy challenge</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-index="3" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Interwały Battle Rope">
+            <img src="https://images.unsplash.com/photo-1552674605-db6ffd4facb5?auto=format&fit=crop&w=800&q=80"
+                 alt="Zajęcia z linami Battle Rope" width="800" height="600" loading="lazy" />
+            <figcaption>
+              <span>Interwały Battle Rope</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-index="4" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Starty zawodnicze">
+            <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?auto=format&fit=crop&w=800&q=80"
+                 alt="Sportowiec podczas zawodów" width="800" height="600" loading="lazy" />
+            <figcaption>
+              <span>Starty zawodnicze</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+          <figure class="gallery-item" data-index="5" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Sobotni bootcamp teamowy">
+            <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?auto=format&fit=crop&w=800&q=80"
+                 alt="Grupowe zajęcia fitness" width="800" height="600" loading="lazy" />
+            <figcaption>
+              <span>Sobotni bootcamp teamowy</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. KONTAKT + FORMULARZ ZAPISÓW
+    ========================================================== -->
+    <section class="section" id="kontakt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Kontakt i zapisy</p>
+            <h2 class="section-title">Wpadnij na <span class="text-accent">pierwszy trening</span></h2>
+          </div>
+          <p class="section-sub">Pierwsze wejście próbne jest bezpłatne — zostaw numer, a oddzwonimy w ciągu 24 godzin i dobierzemy grupę.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <div class="info-grid">
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <h4>Adres sali</h4>
+                  <p>ul. Sportowa 12<br />00-001 Warszawa</p>
+                </div>
+              </div>
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+                <div>
+                  <h4>Telefon</h4>
+                  <p><a href="tel:+48500100200">+48 500 100 200</a></p>
+                </div>
+              </div>
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+                <div>
+                  <h4>E-mail</h4>
+                  <p><a href="mailto:trening@reksio-team.pl">trening@reksio-team.pl</a></p>
+                </div>
+              </div>
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true"><i class="fa-regular fa-clock"></i></span>
+                <div>
+                  <h4>Godziny otwarcia</h4>
+                  <p>Pon – Pt: 06:00 – 22:00<br />Sob: 08:00 – 16:00</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="map-wrap" role="img" aria-label="Mapa dojazdu: ul. Sportowa 12, Warszawa">
+              <iframe
+                title="Mapa – Reksio Team, ul. Sportowa 12, Warszawa"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=20.98%2C52.22%2C21.06%2C52.26&amp;layer=mapnik&amp;marker=52.24%2C21.02"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <!-- Formularz zapisu (16px inputy bez auto-zoomu na iOS) -->
+          <div class="form-card" id="zapisy">
+            <div class="form-card-head">
+              <h3>Zapisz się na trening próbny</h3>
+              <p class="form-sub">Bez zobowiązań i bez opłat za pierwsze wejście.</p>
+            </div>
+
+            <div class="selected-slot" id="selectedSlot" hidden>
+              <span class="selected-slot-text" id="selectedSlotText"></span>
+              <button type="button" class="selected-slot-clear" id="selectedSlotClear" aria-label="Usuń wybrany termin">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <form id="signupForm" novalidate>
+              <div class="form-group">
+                <label for="name">Imię i nazwisko <span class="req">*</span></label>
+                <input type="text" id="name" name="name" placeholder="np. Jan Kowalski"
+                       autocomplete="name" enterkeyhint="next" />
+                <small class="field-error" data-for="name" aria-live="polite"></small>
+              </div>
+
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="phone">Telefon <span class="req">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="500 100 200"
+                         autocomplete="tel" inputmode="tel" enterkeyhint="next" />
+                  <small class="field-error" data-for="phone" aria-live="polite"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">E-mail <span class="optional">(opcjonalnie)</span></label>
+                  <input type="email" id="email" name="email" placeholder="jan@przyklad.pl"
+                         autocomplete="email" autocapitalize="none" autocorrect="off" enterkeyhint="next" />
+                  <small class="field-error" data-for="email" aria-live="polite"></small>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="training">Rodzaj treningu <span class="req">*</span></label>
+                <div class="select-wrap">
+                  <select id="training" name="training">
+                    <option value="">— wybierz ścieżkę treningową —</option>
+                    <option value="sila">Treningi siłowe i kondycyjne</option>
+                    <option value="kondycja">Kondycja / CrossFlow / Bootcamp</option>
+                    <option value="walka">Sztuki walki (Boks / MMA)</option>
+                    <option value="personalne">Trening personalny 1:1</option>
+                    <option value="mlodziez">Zajęcia dla młodzieży</option>
+                    <option value="nie-wiem">Jeszcze nie wiem — pomóżcie wybrać</option>
+                  </select>
+                  <i class="fa-solid fa-chevron-down select-chevron" aria-hidden="true"></i>
+                </div>
+                <small class="field-error" data-for="training" aria-live="polite"></small>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="consent" name="consent" />
+                  <span class="checkmark" aria-hidden="true">
+                    <i class="fa-solid fa-check"></i>
+                  </span>
+                  <span>Wyrażam zgodę na kontakt telefoniczny w sprawie umówienia treningu próbnego *</span>
+                </label>
+                <small class="field-error" data-for="consent" aria-live="polite"></small>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitBtn">
+                <span class="btn-content" id="submitBtnContent">
+                  Wyślij zgłoszenie <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </span>
+              </button>
+            </form>
+
+            <!-- Potwierdzenie z łagodnym przejściem scale(0.96) -> scale(1) -->
+            <div class="form-success" id="formSuccess" hidden role="status" aria-live="polite">
+              <span class="success-icon" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+              <h4>Zgłoszenie przyjęte</h4>
+              <p>Trener Marek Rekowski oddzwoni w ciągu 24 godzin, aby potwierdzić termin pierwszego wejścia.</p>
+              <button type="button" class="btn btn-secondary" id="formReset">Wyślij kolejne zgłoszenie</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       8. STOPKA
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a href="#hero" class="logo">
+          <span class="logo-mark" aria-hidden="true"><i class="fa-solid fa-dumbbell"></i></span>
+          <span class="logo-wordmark">REKSIO<span class="logo-accent">TEAM</span></span>
+        </a>
+        <p>Siła, charakter, determinacja. Trenujemy w Warszawie nieprzerwanie od 2014 roku.</p>
+        <div class="socials">
+          <a href="#kontakt" aria-label="Facebook Reksio Team"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#kontakt" aria-label="Instagram Reksio Team"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+          <a href="#kontakt" aria-label="TikTok Reksio Team"><i class="fa-brands fa-tiktok" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Szybka nawigacja">
+        <h4>Nawigacja</h4>
+        <a href="#o-nas">O nas</a>
+        <a href="#treningi">Treningi</a>
+        <a href="#grafik">Grafik</a>
+        <a href="#osiagniecia">Osiągnięcia</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="footer-nav">
+        <h4>Ścieżki</h4>
+        <a href="#treningi" data-footer-filter="sila">Siła i kondycja</a>
+        <a href="#treningi" data-footer-filter="walka">Sztuki walki</a>
+        <a href="#treningi" data-footer-filter="personalne">Treningi personalne</a>
+        <a href="#treningi" data-footer-filter="mlodziez">Zajęcia dla młodzieży</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Kontakt</h4>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> ul. Sportowa 12, Warszawa</p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+48500100200">+48 500 100 200</a></p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:trening@reksio-team.pl">trening@reksio-team.pl</a></p>
+        <a href="#zapisy" class="btn btn-primary btn-sm footer-cta">
+          Zapisz się <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="currentYear">2026</span> <strong>Reksio Team</strong> — wszystkie prawa zastrzeżone.</p>
+        <p class="footer-made">Design Engineering · <strong>Kowalski Edition (www02)</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       LIGHTBOX — modal (scale 0.96 -> 1), gest drag-to-dismiss,
+       brak animacji przy nawigacji klawiaturą ←/→ (Emil rule #1)
+  ========================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia" hidden>
+    <div class="lightbox-backdrop" id="lbBackdrop"></div>
+    <button class="lightbox-btn lightbox-close" id="lbClose" type="button" aria-label="Zamknij podgląd">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <button class="lightbox-btn lightbox-prev" id="lbPrev" type="button" aria-label="Poprzednie zdjęcie">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <figure class="lightbox-figure" id="lbFigure">
+      <img id="lbImage" src="" alt="" draggable="false" />
+      <figcaption class="lightbox-bar">
+        <span id="lbCaption"></span>
+        <span class="lightbox-counter" id="lbCounter">1 / 6</span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-btn lightbox-next" id="lbNext" type="button" aria-label="Następne zdjęcie">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- =========================================================
+       SONNER-STYLE TOAST — potwierdzenia interakcji (400ms ease,
+       obsługa swipe-to-dismiss, pauza timera gdy karta nieaktywna)
+  ========================================================== -->
+  <div class="toast-viewport" id="toastViewport" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
