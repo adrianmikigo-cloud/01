@@ -1,0 +1,8 @@
+node_modules/
+.next/
+data/pgdata/
+.env
+.env.local
+coverage/
+*.tsbuildinfo
+

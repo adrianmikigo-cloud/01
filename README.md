@@ -20,6 +20,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www14/              # Projekt 14 — EVENTO (Rozszerzona Edycja): 5 wariantów stylów + 29 zescrapowanych wydarzeń ze Starogardu Gdańskiego (starogard.pl + naszemiasto.pl) + 40 wydarzeń DEMO
 ├── www15/              # Projekt 15 — OKAZJA LOKALNIE: Portal lokalnych promocji i okazji (3 warianty: Modern Market / Local Deals / Premium Local, 18 sklepów, 48 promocji DEMO, panel sprzedawcy)
 ├── www16/              # Projekt 16 — AETHER / 16: Flagship Motion Design & Interactive Engineering Studio (GSAP 3.15 + Motion 14.14 + Lenis 1.3 + React Bits & Magic UI, 3 warianty: Dark Future / Creative Studio / Premium Editorial)
+├── www17/              # Projekt 17 — PRICERADAR.PL: Polska porównywarka cen full-stack (Next.js 16 + TypeScript + PostgreSQL 17 + Recharts, 21 tabel SQL, silnik dopasowań EAN/MPN, XML/CSV/JSON importer, /go/{offerId}, Panel Admin)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -142,6 +143,15 @@ Flagowa realizacja **Motion Design (70% doświadczenie wizualne i ruch / 30% min
 - [`www16/src/`](www16/src/) — czysty podział modularny na `animations/`, `components/`, `sections/`, `styles/`, `hooks/`, `utilities/`
 - **Zaawansowane silniki animacji:** GSAP (`ScrollTrigger` z przypinaną galerią poziomą, `SplitText` z maskowaniem linii i falowym staggerem, `MorphSVGPlugin`, `Flip` do reorganizacji archiwum, `MotionPathPlugin` prowadzący satelitę po orbicie Béziera), Motion (`useSpring`, `useMotionValue` 1:1 dla talii gestów, `AnimatePresence`, współdzielony `layoutId` dla modalnego Case Study), Lenis zsynchronizowany z `gsap.ticker`, a także `AuroraCanvas`, `BlurText`, `ShinyText`, `GradientText`, `Magnetic`, `ShimmerButton`, `SpotlightBentoCard`, `BorderBeam`, `AnimatedBeamMatrix`, `PixelTransitionCard` (siatka CAD ⇄ ciekły chrom) i asymetryczny przycisk `Hold-to-Launch`
 - **3 warianty stylistyczne** (`0 ms` na klawiszach `1–3` lub parametr `?theme=`): `1. DARK FUTURE`, `2. CREATIVE STUDIO`, `3. PREMIUM EDITORIAL`
+
+### `www17/` — PRICERADAR.PL: Polska porównywarka cen produktów, świeżości ofert i historii cen (Full-Stack Next.js 16 + PostgreSQL 17)
+
+Kompletna aplikacja full-stack e-commerce / price-intelligence zbudowana w oparciu o **Next.js 16 (App Router, SSR)**, **React 19**, **TypeScript**, **Tailwind CSS 4**, **Recharts 3** oraz relacyjną bazę **PostgreSQL 17** (`@electric-sql/pglite` lokalnie / `pg` dla zewnętrznego klastra PostgreSQL / Supabase):
+
+- [`www17/prisma/schema.prisma`](www17/prisma/schema.prisma) + [`www17/prisma/migrations/0001_init/migration.sql`](www17/prisma/migrations/0001_init/migration.sql) — 21 tabel relacyjnych PostgreSQL (`PRODUCTS`, `PRODUCT_IDENTIFIERS`, `CATEGORIES`, `BRANDS`, `STORES`, `AFFILIATE_NETWORKS`, `AFFILIATE_PROGRAMS`, `FEED_SOURCES`, `OFFERS`, `PRICE_HISTORY`, `FEED_IMPORTS`, `CLICK_EVENTS`, `CONVERSIONS`, `PRICE_ALERTS`, `FAVORITES`, `USERS`, `ADMIN_AUDIT_LOGS`, `PRODUCT_MATCH_QUEUE` i powiązane)
+- [`www17/backend/`](www17/backend/) — moduły domenowe (`catalog`, `pricing/freshness` wykluczający oferty `STALE >24h` z bieżącego rankingu, 5-poziomowy silnik dopasowań `EAN -> MPN -> Marka+Model -> Warianty -> Kolejka`, wyszukiwarka z tolerancją literówek, bezpieczny redirect `/go/{offerId}` odporny na Open Redirect), parsery feedów `XML/CSV/JSON`, adaptery sieci afiliacyjnych (`awin`, `webepartners`, `ceneo` w uczciwym statusie `PENDING_AUTHORIZATION` bez kluczy API) oraz 12-etapowy worker importu z wyzwalaniem `PRICE_ALERTS`
+- [`www17/src/`](www17/src/) — strony SSR (`/`, `/szukaj`, `/produkt/[slug]`, `/kategoria/[slug]`, `/marka/[slug]`, `/porownaj`, `/ulubione`, `/logowanie`, `/admin`, `/info/[slug]`, `sitemap.xml`, `robots.txt`), wykres historii cen **Recharts** (`7d`–`12m`) oraz zabezpieczony rolą RBAC `ADMIN` 9-zakładkowy Panel Administratora
+- [`www17/tests/`](www17/tests/) — zestaw testów jednostkowych, integracyjnych PostgreSQL 17 oraz HTTP E2E (`vitest`)
 
 **Podgląd lokalny:**
 
