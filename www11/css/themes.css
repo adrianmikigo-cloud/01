@@ -1,0 +1,167 @@
+/**
+ * EVENTO — 3 Kompletne Warianty Stylistyczne (Theme System)
+ * 1. DARK PREMIUM   — ciemne tło, duże zdjęcia, wysoki kontrast, szlachetne detale
+ * 2. MODERN LIGHT   — jasne tło, minimalistyczny układ, stonowane kolory i miękkie cienie
+ * 3. COLORFUL EVENT — energetyczny, festiwalowy styl z odważnymi akcentami kolorystycznymi
+ */
+
+:root,
+[data-theme="dark-premium"] {
+  --font-display: 'Syne', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --bg-page: #090a0f;
+  --bg-subtle: #0f111a;
+  --bg-surface: #141722;
+  --bg-surface-elevated: #1b1f2e;
+  --bg-glass: rgba(14, 16, 24, 0.82);
+  --bg-input: #10131d;
+
+  --text-primary: #f6f7fb;
+  --text-secondary: #a7aec2;
+  --text-muted: #727a92;
+  --text-on-accent: #ffffff;
+
+  --border-subtle: rgba(255, 255, 255, 0.085);
+  --border-strong: rgba(255, 255, 255, 0.17);
+  --ring-focus: rgba(255, 62, 108, 0.48);
+
+  --accent: #ff3e6c;
+  --accent-hover: #ff577f;
+  --accent-secondary: #ff8a3d;
+  --accent-soft: rgba(255, 62, 108, 0.14);
+  --btn-primary-bg: linear-gradient(135deg, #ff3e6c 0%, #ff6b3d 100%);
+  --btn-primary-shadow: 0 10px 28px -8px rgba(255, 62, 108, 0.52);
+
+  --free-color: #19d39c;
+  --free-bg: rgba(25, 211, 156, 0.14);
+  --kids-color: #38bdf8;
+  --kids-bg: rgba(56, 189, 248, 0.15);
+
+  --hero-scrim: linear-gradient(
+    112deg,
+    rgba(7, 8, 13, 0.94) 0%,
+    rgba(9, 10, 16, 0.8) 52%,
+    rgba(12, 13, 22, 0.56) 100%
+  );
+  --page-glow: radial-gradient(circle at 18% 0%, rgba(255, 62, 108, 0.14), transparent 44%),
+    radial-gradient(circle at 85% 12%, rgba(124, 77, 255, 0.12), transparent 40%);
+
+  --shadow-card: 0 16px 38px -16px rgba(0, 0, 0, 0.65);
+  --shadow-card-hover: 0 24px 48px -14px rgba(0, 0, 0, 0.82);
+  --shadow-modal: 0 32px 80px rgba(0, 0, 0, 0.78);
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-card: 18px;
+  --radius-pill: 999px;
+}
+
+/* ==========================================================================
+   WARIANT 2: MODERN LIGHT — jasny, architektoniczny, minimalistyczny
+   ========================================================================== */
+[data-theme="modern-light"] {
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --bg-page: #f6f7fb;
+  --bg-subtle: #edf0f7;
+  --bg-surface: #ffffff;
+  --bg-surface-elevated: #ffffff;
+  --bg-glass: rgba(255, 255, 255, 0.88);
+  --bg-input: #f3f5fa;
+
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --text-on-accent: #ffffff;
+
+  --border-subtle: rgba(15, 23, 42, 0.08);
+  --border-strong: rgba(15, 23, 42, 0.16);
+  --ring-focus: rgba(37, 99, 235, 0.32);
+
+  --accent: #1d4ed8;
+  --accent-hover: #1e40af;
+  --accent-secondary: #e11d48;
+  --accent-soft: rgba(29, 78, 216, 0.09);
+  --btn-primary-bg: linear-gradient(135deg, #1d4ed8 0%, #2563eb 100%);
+  --btn-primary-shadow: 0 10px 24px -8px rgba(29, 78, 216, 0.38);
+
+  --free-color: #047857;
+  --free-bg: rgba(16, 185, 129, 0.14);
+  --kids-color: #0369a1;
+  --kids-bg: rgba(14, 165, 233, 0.14);
+
+  --hero-scrim: linear-gradient(
+    108deg,
+    rgba(12, 18, 34, 0.88) 0%,
+    rgba(15, 23, 42, 0.72) 55%,
+    rgba(15, 23, 42, 0.44) 100%
+  );
+  --page-glow: radial-gradient(circle at 12% 0%, rgba(37, 99, 235, 0.07), transparent 42%),
+    radial-gradient(circle at 88% 8%, rgba(225, 29, 72, 0.05), transparent 36%);
+
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04), 0 12px 28px -12px rgba(15, 23, 42, 0.1);
+  --shadow-card-hover: 0 4px 10px rgba(15, 23, 42, 0.05), 0 22px 42px -14px rgba(15, 23, 42, 0.16);
+  --shadow-modal: 0 28px 70px rgba(15, 23, 42, 0.24);
+
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-card: 16px;
+  --radius-pill: 999px;
+}
+
+/* ==========================================================================
+   WARIANT 3: COLORFUL EVENT — energetyczny, festiwalowy, odważne akcenty
+   ========================================================================== */
+[data-theme="colorful-event"] {
+  --font-display: 'Syne', 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+
+  --bg-page: #120822;
+  --bg-subtle: #1a0d31;
+  --bg-surface: #22123d;
+  --bg-surface-elevated: #2c184d;
+  --bg-glass: rgba(25, 12, 46, 0.84);
+  --bg-input: #190c30;
+
+  --text-primary: #fff8fc;
+  --text-secondary: #d7c6f2;
+  --text-muted: #9e87c4;
+  --text-on-accent: #ffffff;
+
+  --border-subtle: rgba(255, 168, 226, 0.15);
+  --border-strong: rgba(255, 196, 112, 0.34);
+  --ring-focus: rgba(255, 77, 157, 0.55);
+
+  --accent: #ff3d8b;
+  --accent-hover: #ff5ca0;
+  --accent-secondary: #ffb703;
+  --accent-soft: rgba(255, 61, 139, 0.2);
+  --btn-primary-bg: linear-gradient(130deg, #ff2e93 0%, #ff7b00 52%, #8b5cf6 100%);
+  --btn-primary-shadow: 0 12px 30px -6px rgba(255, 46, 147, 0.58);
+
+  --free-color: #00f5d4;
+  --free-bg: rgba(0, 245, 212, 0.16);
+  --kids-color: #ffd166;
+  --kids-bg: rgba(255, 209, 102, 0.18);
+
+  --hero-scrim: linear-gradient(
+    112deg,
+    rgba(18, 6, 36, 0.92) 0%,
+    rgba(42, 11, 69, 0.76) 52%,
+    rgba(255, 46, 147, 0.34) 100%
+  );
+  --page-glow: radial-gradient(circle at 14% 4%, rgba(255, 46, 147, 0.28), transparent 44%),
+    radial-gradient(circle at 86% 10%, rgba(0, 245, 212, 0.18), transparent 40%),
+    radial-gradient(circle at 50% 48%, rgba(255, 183, 3, 0.1), transparent 50%);
+
+  --shadow-card: 0 18px 40px -16px rgba(6, 2, 15, 0.72);
+  --shadow-card-hover: 0 24px 52px -12px rgba(255, 46, 147, 0.28);
+  --shadow-modal: 0 32px 84px rgba(5, 1, 14, 0.85);
+
+  --radius-sm: 12px;
+  --radius-md: 16px;
+  --radius-card: 22px;
+  --radius-pill: 999px;
+}

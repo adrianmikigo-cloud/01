@@ -1,0 +1,723 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark-premium">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EVENTO — Kalendarz Wydarzeń w Polsce | Koncerty, Teatr, Festiwale, Sport</title>
+  <meta
+    name="description"
+    content="EVENTO to nowoczesny portal i interaktywny kalendarz wydarzeń w Polsce. Odkrywaj koncerty, spektakle teatralne, premiery kinowe, mecze, festiwale, stand-up i atrakcje rodzinne we wszystkich 16 województwach."
+  />
+  <meta property="og:title" content="EVENTO — Znajdź wydarzenia, które warto przeżyć" />
+  <meta
+    property="og:description"
+    content="Interaktywny kalendarz wydarzeń w całej Polsce: 8 kategorii, 16 województw, szybkie filtry i zapisywanie ulubionych bez logowania."
+  />
+  <meta property="og:image" content="assets/images/hero-concert.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Przejdź do głównej treści</a>
+
+  <!-- Pasek wyboru 3 wariantów stylistycznych + informacja o trybie demonstracyjnym -->
+  <div class="style-ribbon">
+    <div class="container style-ribbon__inner">
+      <div class="style-ribbon__notice">
+        <span class="style-ribbon__dot" aria-hidden="true"></span>
+        <span>Portal pokazowy <strong>EVENTO</strong> — 40 przykładowych wydarzeń demonstracyjnych (gotowy pod REST API)</span>
+      </div>
+
+      <div class="theme-switcher" role="group" aria-label="Wybierz wariant stylistyczny interfejsu">
+        <button type="button" class="theme-switcher__btn is-active" data-theme-set="dark-premium" aria-pressed="true">
+          <span>Dark Premium</span>
+        </button>
+        <button type="button" class="theme-switcher__btn" data-theme-set="modern-light" aria-pressed="false">
+          <span>Modern Light</span>
+        </button>
+        <button type="button" class="theme-switcher__btn" data-theme-set="colorful-event" aria-pressed="false">
+          <span>Colorful Event</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="site-header" data-site-header>
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="EVENTO — strona główna">
+        <span class="brand__mark" aria-hidden="true">
+          <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
+            <path d="M5 7h14M5 12h10M5 17h14" />
+            <circle cx="19" cy="12" r="1.6" fill="currentColor" stroke="none" />
+          </svg>
+        </span>
+        <span>EVENTO</span>
+        <span class="brand__tag">Polska</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Główna nawigacja">
+        <a href="#wydarzenia" class="main-nav__link">Wydarzenia</a>
+        <a href="#kategorie" class="main-nav__link">Kategorie</a>
+        <a href="#kalendarz" class="main-nav__link">Kalendarz</a>
+        <a href="#miasta" class="main-nav__link">Miasta</a>
+        <a href="#ulubione" class="main-nav__link">Ulubione</a>
+      </nav>
+
+      <div class="header-actions">
+        <form id="header-search-form" class="header-search" role="search" aria-label="Szybkie wyszukiwanie">
+          <span class="header-search__icon" aria-hidden="true">
+            <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="11" cy="11" r="7.5" />
+              <path d="m20 20-3.8-3.8" />
+            </svg>
+          </span>
+          <input
+            type="search"
+            id="header-quick-search"
+            class="header-search__input"
+            placeholder="Szukaj wydarzenia..."
+            aria-label="Szukaj wydarzenia po nazwie lub mieście"
+          />
+        </form>
+
+        <button
+          type="button"
+          class="loc-pill-btn"
+          data-open-location-modal
+          aria-label="Wybierz miasto lub województwo"
+        >
+          <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+            <circle cx="12" cy="10" r="3" />
+          </svg>
+          <span data-location-label>Cała Polska</span>
+        </button>
+
+        <button
+          type="button"
+          class="fav-header-btn"
+          data-open-favorites-drawer
+          aria-label="Otwórz zapisane ulubione wydarzenia"
+        >
+          <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" />
+          </svg>
+          <span class="fav-header-btn__text">Ulubione</span>
+          <span class="fav-count-badge" data-fav-count>0</span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          data-mobile-menu-toggle
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Otwórz menu nawigacji"
+        >
+          <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7" />
+            <line x1="4" y1="12" x2="20" y2="12" />
+            <line x1="4" y1="17" x2="20" y2="17" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Szuflada menu mobilnego -->
+  <div class="drawer-backdrop" data-mobile-backdrop></div>
+  <aside id="mobile-nav-drawer" class="side-drawer" data-mobile-drawer aria-label="Menu mobilne">
+    <div class="side-drawer__head">
+      <strong class="brand">EVENTO</strong>
+      <button type="button" class="icon-btn" data-mobile-close aria-label="Zamknij menu">
+        <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <nav class="side-drawer__body" aria-label="Linki mobilne">
+      <a href="#wydarzenia" class="btn btn--ghost btn--block">Wydarzenia i wyszukiwarka</a>
+      <a href="#kategorie" class="btn btn--ghost btn--block">Kategorie (8)</a>
+      <a href="#kalendarz" class="btn btn--ghost btn--block">Kalendarz wydarzeń</a>
+      <a href="#miasta" class="btn btn--ghost btn--block">Miasta i 16 województw</a>
+      <a href="#ulubione" class="btn btn--ghost btn--block">Ulubione wydarzenia</a>
+      <button type="button" class="btn btn--outline btn--block" data-open-location-modal data-mobile-close>
+        Zmień lokalizację (<span data-location-label>Cała Polska</span>)
+      </button>
+    </nav>
+  </aside>
+
+  <main id="main-content">
+    <!-- SEKCJA HERO -->
+    <section id="top" class="hero">
+      <div class="hero__bg" aria-hidden="true">
+        <img
+          src="assets/images/hero-concert.jpg"
+          alt=""
+          class="hero__bg-img"
+          width="1800"
+          height="1195"
+          fetchpriority="high"
+        />
+        <div class="hero__scrim"></div>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <div class="hero__eyebrow">
+            <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2.5" />
+              <line x1="16" y1="2" x2="16" y2="6" />
+              <line x1="8" y1="2" x2="8" y2="6" />
+              <line x1="3" y1="10" x2="21" y2="10" />
+            </svg>
+            <span>Ogólnopolski Kalendarz Wydarzeń · 16 województw</span>
+          </div>
+
+          <h1 class="hero__title">
+            Znajdź wydarzenia, <span>które warto przeżyć</span>
+          </h1>
+          <p class="hero__lead">
+            Koncerty pod gołym niebem, premiery teatralne, wielkie mecze przy jupiterach, stand-up, wystawy immersyjne i rodzinne weekendy. Wybierz miasto, datę i zaplanuj wolny czas w kilka sekund.
+          </p>
+        </div>
+
+        <!-- Duża wyszukiwarka wydarzeń w Hero -->
+        <form id="hero-search-form" class="hero-search-dock" aria-label="Główna wyszukiwarka wydarzeń">
+          <div class="hero-search-dock__grid">
+            <div class="search-cell">
+              <label for="hero-query">Co chcesz przeżyć?</label>
+              <input
+                type="search"
+                id="hero-query"
+                class="ev-input"
+                placeholder="Koncert, spektakl, festiwal, stand-up..."
+              />
+            </div>
+
+            <div class="search-cell">
+              <label for="hero-city">Miasto</label>
+              <select id="hero-city" class="ev-input">
+                <option value="">Cała Polska</option>
+              </select>
+            </div>
+
+            <div class="search-cell">
+              <label for="hero-category">Kategoria</label>
+              <select id="hero-category" class="ev-input">
+                <option value="">Wszystkie kategorie</option>
+              </select>
+            </div>
+
+            <div class="search-cell">
+              <label for="hero-date">Data</label>
+              <input type="date" id="hero-date" class="ev-input" />
+            </div>
+
+            <div class="hero-search-dock__submit">
+              <button type="submit" class="btn btn--primary btn--block">
+                <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true">
+                  <circle cx="11" cy="11" r="7.5" />
+                  <path d="m20 20-3.8-3.8" />
+                </svg>
+                <span>Szukaj wydarzeń</span>
+              </button>
+            </div>
+          </div>
+        </form>
+
+        <div class="hero-stats" aria-label="Podsumowanie katalogu">
+          <div class="hero-stats__item">
+            <strong>40</strong>
+            <span>wydarzeń w katalogu DEMO</span>
+          </div>
+          <div class="hero-stats__item">
+            <strong>8</strong>
+            <span>kategorii tematycznych</span>
+          </div>
+          <div class="hero-stats__item">
+            <strong>16</strong>
+            <span>województw i największe miasta</span>
+          </div>
+          <div class="hero-stats__item">
+            <strong>3</strong>
+            <span>warianty stylistyczne interfejsu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATEGORIE WYDARZEŃ (8 KAFELKÓW GRAFICZNYCH) -->
+    <section id="kategorie" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Odkrywaj według nastroju</span>
+            <h2 class="section-title">Kategorie wydarzeń</h2>
+            <p class="section-sub">
+              Kliknij wybrany kafelek, aby natychmiast przefiltrować katalog wydarzeń w wybranej dziedzinie.
+            </p>
+          </div>
+        </div>
+
+        <div id="categories-grid" class="categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- POLECANE WYDARZENIA -->
+    <section id="polecane" class="section section--alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Wyróżnione w tym sezonie</span>
+            <h2 class="section-title">Polecane wydarzenia</h2>
+            <p id="featured-scope-note" class="section-sub">
+              Redakcyjny wybór najciekawszych wydarzeń w Polsce
+            </p>
+          </div>
+          <a href="#wydarzenia" class="btn btn--outline">
+            <span>Pełna lista wydarzeń</span>
+          </a>
+        </div>
+
+        <div id="featured-grid" class="featured-grid"></div>
+      </div>
+    </section>
+
+    <!-- INTERAKTYWNY KALENDARZ WYDARZEŃ -->
+    <section id="kalendarz" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Planuj dzień po dniu</span>
+            <h2 class="section-title">Interaktywny kalendarz wydarzeń</h2>
+            <p class="section-sub">
+              Przełączaj szybkie widoki („Dzisiaj”, „Ten tydzień”, „Weekend”, „Ten miesiąc”) lub kliknij konkretny dzień na siatce miesiąca, aby zobaczyć harmonogram.
+            </p>
+          </div>
+        </div>
+
+        <div id="calendar-module" class="calendar-shell">
+          <div class="calendar-toolbar">
+            <div class="calendar-presets" role="tablist" aria-label="Szybki zakres czasu kalendarza">
+              <button type="button" class="cal-preset-btn" data-cal-preset="today" role="tab" aria-selected="false">
+                Dzisiaj
+              </button>
+              <button type="button" class="cal-preset-btn is-active" data-cal-preset="week" role="tab" aria-selected="true">
+                Ten tydzień
+              </button>
+              <button type="button" class="cal-preset-btn" data-cal-preset="weekend" role="tab" aria-selected="false">
+                Weekend
+              </button>
+              <button type="button" class="cal-preset-btn" data-cal-preset="month" role="tab" aria-selected="false">
+                Ten miesiąc
+              </button>
+            </div>
+
+            <div class="calendar-date-jump">
+              <label for="cal-arbitrary-date">Wybierz dowolną datę:</label>
+              <input type="date" id="cal-arbitrary-date" class="ev-input" data-cal-date-picker />
+            </div>
+          </div>
+
+          <div class="calendar-categories" data-cal-categories aria-label="Filtr kategorii w kalendarzu"></div>
+
+          <div class="calendar-body">
+            <div class="calendar-month-card">
+              <div class="calendar-month-head">
+                <button type="button" class="cal-nav-btn" data-cal-nav="prev" aria-label="Poprzedni miesiąc">
+                  <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="15 18 9 12 15 6" />
+                  </svg>
+                </button>
+                <h3 class="calendar-month-title" data-cal-month-title>Listopad 2026</h3>
+                <button type="button" class="cal-nav-btn" data-cal-nav="next" aria-label="Następny miesiąc">
+                  <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polyline points="9 18 15 12 9 6" />
+                  </svg>
+                </button>
+              </div>
+
+              <div class="calendar-weekdays" aria-hidden="true">
+                <span>Pon</span>
+                <span>Wt</span>
+                <span>Śr</span>
+                <span>Czw</span>
+                <span>Pt</span>
+                <span>Sob</span>
+                <span>Ndz</span>
+              </div>
+
+              <div class="calendar-days-grid" data-cal-grid></div>
+            </div>
+
+            <div class="calendar-agenda">
+              <div class="calendar-agenda__head">
+                <h3 data-cal-agenda-title>Najbliższe 7 dni</h3>
+                <span class="calendar-agenda__count" data-cal-agenda-count>0 wydarzeń</span>
+              </div>
+              <div class="calendar-agenda__list" data-cal-agenda-list></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MIASTA I 16 WOJEWÓDZTW POLSKI -->
+    <section id="miasta" class="section section--alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Wielopoziomowy system lokalizacji</span>
+            <h2 class="section-title">Wydarzenia w Twoim mieście i województwie</h2>
+            <p class="section-sub">
+              Wybierz jedno z głównych miast Polski, wskaż dowolne z 16 województw lub zawęź obszar aż do konkretnej dzielnicy — zapiszemy Twój wybór w przeglądarce.
+            </p>
+          </div>
+          <button type="button" class="btn btn--primary" data-open-location-modal>
+            <span>Wybór z dzielnicą / okolicą</span>
+          </button>
+        </div>
+
+        <div id="cities-explorer-grid" class="cities-grid"></div>
+
+        <div class="voivodeships-wrap">
+          <span class="voivodeships-wrap__label">Wszystkie 16 województw Polski:</span>
+          <div id="voivodeships-pills" class="voivodeships-pills"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAJBLIŻSZE WYDARZENIA — WYSZUKIWARKA, FILTRY I SORTOWANIE -->
+    <section id="wydarzenia" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Katalog i filtrowanie</span>
+            <h2 class="section-title">Najbliższe wydarzenia</h2>
+            <p class="section-sub">
+              Łącz wyszukiwanie tekstowe z lokalizacją, zakresem dat, ceną biletu oraz filtrami wydarzeń darmowych i rodzinnych.
+            </p>
+          </div>
+        </div>
+
+        <div class="filters-panel" role="region" aria-label="Filtry i sortowanie wydarzeń">
+          <div class="filters-panel__grid">
+            <div class="filter-group filter-group--wide">
+              <label for="filter-query">Wyszukiwarka tekstowa</label>
+              <input
+                type="search"
+                id="filter-query"
+                class="ev-input"
+                placeholder="Wpisz tytuł, artystę, miejsce, dzielnicę lub tag (np. jazz, IMAX, jarmark)..."
+              />
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-category">Kategoria</label>
+              <select id="filter-category" class="ev-input"></select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-voivodeship">Województwo</label>
+              <select id="filter-voivodeship" class="ev-input"></select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-city">Miasto</label>
+              <select id="filter-city" class="ev-input"></select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-district">Dzielnica / okolica (opcjonalnie)</label>
+              <select id="filter-district" class="ev-input" disabled></select>
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-date-from">Data od</label>
+              <input type="date" id="filter-date-from" class="ev-input" />
+            </div>
+
+            <div class="filter-group">
+              <label for="filter-date-to">Data do</label>
+              <input type="date" id="filter-date-to" class="ev-input" />
+            </div>
+
+            <div class="filter-group filter-group--wide">
+              <label for="filter-max-price">
+                <span>Maksymalna cena podstawowa</span>
+                <strong id="filter-price-value">Dowolna cena (250+ zł)</strong>
+              </label>
+              <input
+                type="range"
+                id="filter-max-price"
+                class="price-range-slider"
+                min="0"
+                max="250"
+                step="10"
+                value="250"
+              />
+            </div>
+
+            <div class="filter-group filter-group--wide">
+              <label for="filter-sort">Sortowanie wyników</label>
+              <select id="filter-sort" class="ev-input">
+                <option value="nearest">Najbliższe wydarzenia (chronologicznie)</option>
+                <option value="popular">Najpopularniejsze</option>
+                <option value="cheapest">Najtańsze (od 0 zł)</option>
+                <option value="newest">Najnowsze w katalogu</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filters-panel__bottom">
+            <div class="filter-toggles">
+              <label class="toggle-check">
+                <input type="checkbox" id="filter-only-free" />
+                <span>Tylko darmowe wydarzenia (0 zł)</span>
+              </label>
+
+              <label class="toggle-check">
+                <input type="checkbox" id="filter-for-kids" />
+                <span>Wydarzenia dla dzieci i rodzin</span>
+              </label>
+            </div>
+
+            <div class="catalog-controls-right">
+              <button type="button" class="btn btn--ghost btn--sm" data-reset-all-filters>
+                Resetuj filtry
+              </button>
+
+              <div class="view-switcher" role="group" aria-label="Tryb wyświetlania kart">
+                <button
+                  type="button"
+                  class="view-switcher__btn is-active"
+                  data-view-mode="grid"
+                  aria-pressed="true"
+                  aria-label="Widok siatki"
+                >
+                  <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="3" width="7" height="7" rx="1.5" />
+                    <rect x="14" y="14" width="7" height="7" rx="1.5" />
+                    <rect x="3" y="14" width="7" height="7" rx="1.5" />
+                  </svg>
+                </button>
+                <button
+                  type="button"
+                  class="view-switcher__btn"
+                  data-view-mode="list"
+                  aria-pressed="false"
+                  aria-label="Widok listy"
+                >
+                  <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+                    <line x1="8" y1="6" x2="21" y2="6" />
+                    <line x1="8" y1="12" x2="21" y2="12" />
+                    <line x1="8" y1="18" x2="21" y2="18" />
+                    <line x1="3" y1="6" x2="3.01" y2="6" />
+                    <line x1="3" y1="12" x2="3.01" y2="12" />
+                    <line x1="3" y1="18" x2="3.01" y2="18" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div id="active-filters-bar" class="active-filters-bar" hidden></div>
+
+        <div class="results-meta-bar">
+          <span id="events-results-count">Ładowanie wydarzeń...</span>
+        </div>
+
+        <div id="events-results-container" class="events-grid"></div>
+      </div>
+    </section>
+
+    <!-- ULUBIONE WYDARZENIA (LOCALSTORAGE BEZ LOGOWANIA) -->
+    <section id="ulubione" class="section section--alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Twój osobisty schowek</span>
+            <h2 class="section-title">Ulubione wydarzenia (<span data-fav-count>0</span>)</h2>
+            <p class="section-sub">
+              Zapisane wydarzenia przechowujemy lokalnie w Twojej przeglądarce (LocalStorage) — bez konta i bez zbędnych formularzy.
+            </p>
+          </div>
+          <button type="button" class="btn btn--ghost btn--sm" data-clear-favorites>
+            Wyczyść ulubione
+          </button>
+        </div>
+
+        <div id="favorites-section-grid" class="events-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a href="#top" class="brand">
+            <span class="brand__mark" aria-hidden="true">
+              <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round">
+                <path d="M5 7h14M5 12h10M5 17h14" />
+              </svg>
+            </span>
+            <span>EVENTO</span>
+          </a>
+          <p class="site-footer__desc">
+            Nowoczesny polski portal i kalendarz wydarzeń kulturalnych, muzycznych, sportowych i rodzinnych. Modularna architektura gotowa do integracji z zewnętrznymi systemami biletowymi i API.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h3>Nawigacja</h3>
+          <ul class="footer-links">
+            <li><a href="#polecane">Polecane wydarzenia</a></li>
+            <li><a href="#kategorie">Kategorie (8)</a></li>
+            <li><a href="#kalendarz">Kalendarz interaktywny</a></li>
+            <li><a href="#miasta">Miasta i województwa</a></li>
+            <li><a href="#ulubione">Zapisane ulubione</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Warianty stylistyczne</h3>
+          <ul class="footer-links">
+            <li><a href="?theme=dark-premium">1. Dark Premium (koncertowy)</a></li>
+            <li><a href="?theme=modern-light">2. Modern Light (minimalistyczny)</a></li>
+            <li><a href="?theme=colorful-event">3. Colorful Event (festiwalowy)</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h3>Informacja o danych</h3>
+          <p class="site-footer__desc">
+            Prezentowany katalog 40 wydarzeń stanowi zestaw danych demonstracyjnych (DEMO) zaprojektowany na potrzeby makiety funkcjonalnej portalu EVENTO.
+          </p>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>© <span data-current-year>2026</span> EVENTO Polska — Projekt demonstracyjny portalu wydarzeń (`www11/`).</span>
+        <span>Stworzone w czystym HTML5, CSS3 i modularnym ES JavaScript.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: WIELOPOZIOMOWY WYBÓR LOKALIZACJI -->
+  <div id="location-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="loc-modal-title">
+    <div class="modal-sheet modal-sheet--Medium">
+      <div class="modal-sheet__top">
+        <div>
+          <span class="section-eyebrow">4 poziomy lokalizacji</span>
+          <h2 id="loc-modal-title">Wybierz obszar w Polsce</h2>
+        </div>
+        <button type="button" class="icon-btn" data-close-location-modal aria-label="Zamknij wybór lokalizacji">
+          <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+
+      <div class="loc-breadcrumb" data-loc-breadcrumb>1. Polska</div>
+
+      <span class="voivodeships-wrap__label">Szybki wybór największych miast:</span>
+      <div class="loc-quick-cities" data-loc-quick-cities></div>
+
+      <div class="loc-levels-grid">
+        <div class="form-field">
+          <label for="modal-voivodeship">Poziom 2: Województwo</label>
+          <select id="modal-voivodeship" class="ev-input" data-loc-voivodeship></select>
+        </div>
+
+        <div class="form-field">
+          <label for="modal-city">Poziom 3: Miasto</label>
+          <select id="modal-city" class="ev-input" data-loc-city></select>
+        </div>
+
+        <div class="form-field">
+          <label for="modal-district">Poziom 4: Dzielnica / okolica</label>
+          <select id="modal-district" class="ev-input" data-loc-district></select>
+        </div>
+      </div>
+
+      <div class="modal-actions-row">
+        <button type="button" class="btn btn--ghost" data-loc-reset>Cała Polska (reset)</button>
+        <button type="button" class="btn btn--primary" data-loc-apply>Zapisz lokalizację</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- SZUFLADA ULUBIONYCH Z HEADERA -->
+  <div id="favorites-drawer-backdrop" class="drawer-backdrop"></div>
+  <aside id="favorites-drawer" class="side-drawer" aria-hidden="true" aria-label="Zapisane ulubione wydarzenia">
+    <div class="side-drawer__head">
+      <div>
+        <span class="section-eyebrow">LocalStorage</span>
+        <h3>Ulubione (<span data-fav-count>0</span>)</h3>
+      </div>
+      <button type="button" class="icon-btn" data-close-favorites-drawer aria-label="Zamknij ulubione">
+        <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <div id="favorites-drawer-list" class="side-drawer__body"></div>
+    <div class="modal-actions-row">
+      <button type="button" class="btn btn--ghost btn--sm" data-clear-favorites>Wyczyść listę</button>
+      <a href="#ulubione" class="btn btn--primary btn--sm" data-close-favorites-drawer>Pełna sekcja Ulubione</a>
+    </div>
+  </aside>
+
+  <!-- MODAL 2: WIDOK SZCZEGÓŁÓW WYDARZENIA -->
+  <div id="event-detail-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Szczegóły wydarzenia">
+    <div class="modal-sheet">
+      <div class="modal-sheet__top">
+        <span class="section-eyebrow">Karta wydarzenia EVENTO</span>
+        <button type="button" class="icon-btn" data-close-event-modal aria-label="Zamknij kartę wydarzenia">
+          <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div id="event-detail-modal-body"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: SYMULATOR REZERWACJI BILETU (DEMO) -->
+  <div id="ticket-demo-modal" class="modal-overlay" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Symulator wyboru biletu">
+    <div class="modal-sheet modal-sheet--narrow">
+      <div class="modal-sheet__top">
+        <span class="section-eyebrow">System biletowy DEMO</span>
+        <button type="button" class="icon-btn" data-close-ticket-modal aria-label="Zamknij symulator biletów">
+          <svg class="ev-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="18" y1="6" x2="6" y2="18" />
+            <line x1="6" y1="6" x2="18" y2="18" />
+          </svg>
+        </button>
+      </div>
+      <div id="ticket-demo-body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

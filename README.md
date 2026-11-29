@@ -15,6 +15,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www07/              # Projekt 07 — Anna Mikulewicz Ekspozycja Wizualna (pełnoekranowa fotografia 100svh na stronie głównej)
 ├── www08/              # Projekt 08 — Biblioteka Łagodnej Jogi i Ćwiczeń Regulacji (joga.html, 24 ilustrowane pozycje w jednym tonie)
 ├── www09/              # Projekt 09 — Atlas 30 Wymagających Asan, Miniatury (AI + Foto 1-Ton), Kompendium i Encyklopedia Jogi A–Ż
+├── www11/              # Projekt 11 — EVENTO: Nowoczesny Portal i Interaktywny Kalendarz Wydarzeń w Polsce (3 warianty stylów, 16 województw, 40 wydarzeń DEMO)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -94,7 +95,16 @@ Rozbudowana, kolekcjonerska edycja encyklopedyczno-treningowa w pliku głównym 
 
 - **2 spójne zestawy wizualne do wyboru + tryb Duet (`AI & Art` / `Foto 1-Ton` / `Duet`)**: 30 studyjnych fotografii pozycji pobranych z sieci i zharmonizowanych w jednym ciepłym tonie (`www09/assets/web-poses/` i `thumbs/`) oraz zestaw grafik artystycznych i wygenerowanych AI Studio w identycznym tonie (`www09/assets/ai-poses/`)
 - **Ściana 30 Miniatur (`#atlas-miniatur`) + Katalog 30 Asan I–IV stopnia (`#katalog-pozycji`)**: wymagające balanse na rękach (*Bakasana*, *Astavakrasana*, *Vasisthasana*, *Chaturanga*, *Navasana*), pozycje odwrócone (*Salamba Sirsasana*, *Pincha Mayurasana*, *Sarvangasana*, *Halasana*), wygięcia (*Urdhva Dhanurasana*, *Natarajasana*, *Eka Pada Rajakapotasana*, *Dhanurasana*, *Ustrasana*) oraz szpagat *Hanumanasana* i *Padmasana*
-- **Kompendium Wiedzy o Jodze (`#kompendium`) + Encyklopedia Pojęć A–Ż z wyszukiwarką (`#encyklopedia`)**: 8 członów Patańdżalego, porównanie 8 stylów jogi, biomechanika Bandh i Drishti, mapa 7 Czakr oraz **62 hasła encyklopedyczne** z natychmiastowym wyszukiwaniem, podświetlaniem fraz i klikalnymi miniaturami powiązanych asan
+- **Kompendium Wiedzy o Jodze (`#kompendium`) + Encyklopedia Pojęć A–Ż z wyszukiwarką (`#encyklopedia`)**: 8 członów Patańdżalego, porównanie 8 stylów jogi, biomechanika Bandh i Drishti, mapa 7 Czakr oraz **64 hasła encyklopedyczne** z natychmiastowym wyszukiwaniem, podświetlaniem fraz i klikalnymi miniaturami powiązanych asan
+
+### `www11/` — EVENTO: Nowoczesny Portal i Interaktywny Kalendarz Wydarzeń w Polsce (`www11/index.html`)
+
+Nowoczesny, modularny portal wydarzeń kulturalnych, muzycznych, teatralnych, sportowych i rodzinnych inspirowany najlepszymi wzorcami (Eventbrite, Going, Fever), zaprojektowany zgodnie ze skillami **`emilkowalski/skills`**:
+
+- [`www11/index.html`](www11/index.html) + [`www11/event.html`](www11/event.html) — strona główna portalu z wyszukiwarką Hero, 8 graficznymi kafelkami kategorii, sekcją *Polecane wydarzenia*, interaktywnym kalendarzem miesięcznym, eksploratorem miast i województw, szufladą *Ulubione* oraz dedykowaną podstroną szczegółów wydarzenia (`event.html?id=...`)
+- [`www11/css/themes.css`](www11/css/themes.css) + [`www11/css/style.css`](www11/css/style.css) — **3 przełączane warianty stylistyczne** (`1. Dark Premium`, `2. Modern Light`, `3. Colorful Event` z zapisem w `localStorage` i podglądem URL `?theme=...`), krzywe `--ease-out` / `--ease-drawer`, zero `transition: all` i pełny RWD (`mobile-native`)
+- [`www11/js/`](www11/js/) — czysta architektura modularna ES (`events-data.js` z 40 przykładowymi wydarzeniami DEMO i adapterem pod REST API, `locations-data.js` dla 4 poziomów lokalizacji `Polska -> 16 województw -> Miasto -> Dzielnica`, `filters.js`, `calendar.js`, `favorites.js`, `ui-components.js`, `navigation.js`, `app.js`, `event-page.js`)
+- [`www11/assets/images/`](www11/assets/images/) — 32 zweryfikowane, zoptymalizowane fotografie wydarzeń i kategorii bez znaków wodnych
 
 **Podgląd lokalny:**
 
@@ -109,9 +119,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www07/
 # http://localhost:8080/www08/joga.html
 # http://localhost:8080/www09/joga.html
+# http://localhost:8080/www11/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html` oraz `/www09/joga.html`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html` oraz `/www11/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
