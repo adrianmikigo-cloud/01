@@ -12,6 +12,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www04/              # Projekt 04 — Anna Mikulewicz Personal Portfolio · Digital Business Card · CV
 ├── www05/              # Projekt 05 — Anna Mikulewicz Przestrzeń Uważności (styl organiczny)
 ├── www06/              # Projekt 06 — Anna Mikulewicz Architektura Siatki 0px (nowoczesny układ bez zaokrągleń, koncepcja na dole)
+├── www07/              # Projekt 07 — Anna Mikulewicz Ekspozycja Wizualna (pełnoekranowa fotografia 100svh na stronie głównej)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -69,6 +70,14 @@ Modernistyczna wersja bez zaokrągleń (`border-radius: 0` w całym systemie), o
 - [`www06/css/themes.css`](www06/css/themes.css) + [`www06/css/style.css`](www06/css/style.css) — 5 palet architektonicznych (`Surowy Kamień`, `Czarny Monolit`, `Chłodny Beton`, `Wapienny Tynk`, `Leśny Atrament`), 3 ostre układy (`Siatka Szwajcarska`, `Magazyn Asymetryczny`, `Galeria Szeroka`) i 3 geometryczne przejścia zdjęć (`Przysłona Pozioma`, `Kurtyna Pionowa`, `Cichy Kadr`)
 - [`www06/js/`](www06/js/) + [`www06/assets/`](www06/assets/) — pełna biblioteka spotkań, 8 praktyk jogi/oddechu/somatyki, 8 esejów w Czytelni, FAQ i galeria — każdy wpis z autentyczną przesłaną fotografią
 
+### `www07/` — Anna Mikulewicz — Ekspozycja Wizualna i Fotograficzna (Fotografia w roli głównej)
+
+Wersja wystawowo-fotograficzna zaprojektowana pod maksymalne wyeksponowanie przesłanych fotografii na stronie głównej:
+
+- [`www07/index.html`](www07/index.html) — pełnoekranowa scena Hero `100svh` z interaktywnym filmstripem **5 panoram 3-kadrowych** (15 kadrów w pełnej wysokości bez ucinania portretów na szerokich monitorach), rozwijana wstęga **7 wielkoformatowych fotografii (`#visualShowcase`)**, plakatowe karty obszarów `3:4`, panoramiczny dyptyk plenerowy, fotograficzny przewodnik oddechu i **16-zdjęciowa ściana galeryjna**
+- [`www07/css/themes.css`](www07/css/themes.css) + [`www07/css/style.css`](www07/css/style.css) — 5 palet galeryjnych (`Ciemnia Galeryjna` jako domyślna, `Muzealne Passe-Partout`, `Analogowy Bursztyn`, `Bałtyckie Światło`, `Naturalny Len`), 3 tryby ekspozycji (`Panorama Pełnoekranowa`, `Okładka Magazynu`, `Ściana Galeryjna`) i panel koncepcji na dole strony
+- [`www07/assets/photos/`](www07/assets/photos/) — 22 zoptymalizowane fotografie i kadry wyłącznie z przesłanych zdjęć Anny Mikulewicz (0 grafik generowanych AI)
+
 **Podgląd lokalny:**
 
 ```bash
@@ -79,9 +88,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www04/
 # http://localhost:8080/www05/
 # http://localhost:8080/www06/
+# http://localhost:8080/www07/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/`, `/www04/`, `/www05/`, `/www06/` itd.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/`, `/www04/`, `/www05/`, `/www06/`, `/www07/` itd.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
