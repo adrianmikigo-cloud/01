@@ -18,6 +18,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www11/              # Projekt 11 — EVENTO: Nowoczesny Portal i Interaktywny Kalendarz Wydarzeń w Polsce (3 warianty stylów, 16 województw, 40 wydarzeń DEMO)
 ├── www13/              # Projekt 13 — KINETIC / 13: Atelier Motion Design, Światła i Interakcji (Emil Kowalski Motion, fizyka sprężyn, 3 światy: Dark Future / Creative Studio / Premium Motion)
 ├── www14/              # Projekt 14 — EVENTO (Rozszerzona Edycja): 5 wariantów stylów + 29 zescrapowanych wydarzeń ze Starogardu Gdańskiego (starogard.pl + naszemiasto.pl) + 40 wydarzeń DEMO
+├── www15/              # Projekt 15 — OKAZJA LOKALNIE: Portal lokalnych promocji i okazji (3 warianty: Modern Market / Local Deals / Premium Local, 18 sklepów, 48 promocji DEMO, panel sprzedawcy)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -124,6 +125,14 @@ Rozbudowana edycja projektu `www11/` zapisana w katalogu `www14/`:
 - **29 zescrapowanych wydarzeń ze Starogardu Gdańskiego** (`www14/js/starogard-scraped-data.js`) pobranych z serwisów [`starogard.pl/kalendarz-wydarzen/`](https://starogard.pl/kalendarz-wydarzen/) (`18` wydarzeń UM i SCK) oraz [`starogardgdanski.naszemiasto.pl/kalendarz-imprez`](https://starogardgdanski.naszemiasto.pl/kalendarz-imprez) (`11` wydarzeń), połączonych z 40 ogólnopolskimi wydarzeniami DEMO (`69` wydarzeń łącznie)
 - Dedykowany panel szybkiego filtrowania źródeł ze Starogardu Gdańskiego, pełna obsługa dzielnic/okolic miasta (`Śródmieście / SCK`, `Rynek / Stare Miasto`, `Stadion / Centrum Deyny`, `Osiedle 60-lecia ONP / ODK`, `Park Miejski / Wierzyca`) oraz bezpośrednie odnośniki do ogłoszeń źródłowych
 
+### `www15/` — OKAZJA LOKALNIE: Portal lokalnych promocji i okazji (`www15/index.html`)
+
+Platforma informacyjno-promocyjna łącząca małe lokalne sklepy z klientami szukającymi przecen, krótkich terminów, nadwyżek i ofert dnia w swojej okolicy (bez koszyka zakupowego i płatności online):
+
+- [`www15/index.html`](www15/index.html), [`www15/deal.html`](www15/deal.html), [`www15/shop.html`](www15/shop.html) — strona główna, samodzielna karta szczegółów oferty oraz wizytówka i panel lokalnego sklepu
+- [`www15/css/themes.css`](www15/css/themes.css) + [`www15/css/style.css`](www15/css/style.css) — **3 warianty graficzne** oparte o jeden spójny system komponentów: `A — MODERN MARKET`, `B — LOCAL DEALS`, `C — PREMIUM LOCAL` (klawisze `1–3`, URL `?theme=...`, `LocalStorage`) i zasady `emilkowalski/skills`
+- [`www15/js/`](www15/js/) — 11 kategorii branżowych, 7 typów okazji, 18 lokalnych sklepów DEMO i 48 promocji DEMO, lokalizacja `Polska -> 16 województw -> Miasto -> Okolica` z promieniem `5/10/20/50 km`, interaktywna mapa okazji, kalendarz promocji (`Dzisiaj`, `Jutro`, `Weekend`, `Ten tydzień`, `Ten miesiąc`), sekcja *Ostatnia szansa*, ulubione z architekturą powiadomień oraz błyskawiczny formularz dodawania/edycji/duplikowania promocji z obsługą aparatu smartfona i automatycznym wygasaniem po terminie
+
 **Podgląd lokalny:**
 
 ```bash
@@ -140,9 +149,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www11/
 # http://localhost:8080/www13/
 # http://localhost:8080/www14/
+# http://localhost:8080/www15/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/` oraz `/www14/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/` oraz `/www15/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
