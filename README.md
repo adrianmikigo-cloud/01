@@ -10,7 +10,8 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www02/              # Projekt 02 — Reksio Team (Emil Kowalski Design Engineering)
 ├── www03/              # Projekt 03 — REKSIO Fight Team Skarszewy (autentyczne zdjęcia i media FB/IG)
 ├── www04/              # Projekt 04 — Anna Mikulewicz Personal Portfolio · Digital Business Card · CV
-├── www05/              # Projekt 05 — Anna Mikulewicz Przestrzeń Uważności (Psychologia · Natura · Joga)
+├── www05/              # Projekt 05 — Anna Mikulewicz Przestrzeń Uważności (styl organiczny)
+├── www06/              # Projekt 06 — Anna Mikulewicz Architektura Siatki 0px (nowoczesny układ bez zaokrągleń, koncepcja na dole)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -60,6 +61,14 @@ Autorska strona holistyczna z przełącznikiem układów, palet kolorystycznych,
 - [`www05/js/data.js`](www05/js/data.js), [`www05/js/studio-switcher.js`](www05/js/studio-switcher.js), [`www05/js/animations.js`](www05/js/animations.js), [`www05/js/main.js`](www05/js/main.js) — 3 warianty treści głównej, 4 filary, 6 form spotkań i plenerów, 8 ćwiczeń jogi/oddechu/somatyki, interaktywny zegar oddechu `4–2–6`, 8 pełnych artykułów w Dzienniku Uważności, FAQ i 12-zdjęciowa galeria
 - [`www05/assets/`](www05/assets/) — 20 zoptymalizowanych fotografii i dedykowanych kadrów z przesłanych zdjęć Anny Mikulewicz (0 grafik generowanych AI) oraz [`Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf`](www05/assets/Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf)
 
+### `www06/` — Anna Mikulewicz — Nowoczesna Architektura Siatki 0px (Psychologia · Natura · Joga)
+
+Modernistyczna wersja bez zaokrągleń (`border-radius: 0` w całym systemie), oparta na szwajcarskiej siatce konstrukcyjnej `1px`, z wyborem koncepcji treści i układu na dole strony:
+
+- [`www06/index.html`](www06/index.html) — typografia `Space Grotesk` + `Newsreader` + `IBM Plex Mono`, szwajcarski tryptyk fotograficzny w Hero, geometryczny kwadratowy moduł oddechu oraz sekcja **Studio Koncepcji (`#koncepcja`)** i zwijany dolny pasek **`#bottomDock`**
+- [`www06/css/themes.css`](www06/css/themes.css) + [`www06/css/style.css`](www06/css/style.css) — 5 palet architektonicznych (`Surowy Kamień`, `Czarny Monolit`, `Chłodny Beton`, `Wapienny Tynk`, `Leśny Atrament`), 3 ostre układy (`Siatka Szwajcarska`, `Magazyn Asymetryczny`, `Galeria Szeroka`) i 3 geometryczne przejścia zdjęć (`Przysłona Pozioma`, `Kurtyna Pionowa`, `Cichy Kadr`)
+- [`www06/js/`](www06/js/) + [`www06/assets/`](www06/assets/) — pełna biblioteka spotkań, 8 praktyk jogi/oddechu/somatyki, 8 esejów w Czytelni, FAQ i galeria — każdy wpis z autentyczną przesłaną fotografią
+
 **Podgląd lokalny:**
 
 ```bash
@@ -69,9 +78,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www03/
 # http://localhost:8080/www04/
 # http://localhost:8080/www05/
+# http://localhost:8080/www06/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/`, `/www04/`, `/www05/` itd.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/`, `/www04/`, `/www05/`, `/www06/` itd.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 

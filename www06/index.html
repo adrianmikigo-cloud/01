@@ -1,0 +1,873 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="stone" data-layout="swiss" data-transition="shutter">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anna Mikulewicz — Psychologia · Spotkania · Natura · Joga (Architektura 0px)</title>
+  <meta
+    name="description"
+    content="Anna Mikulewicz — nowoczesna przestrzeń psychologii, uważnej rozmowy, spotkań w naturze, łagodnej jogi i pracy z oddechem."
+  />
+  <meta name="author" content="Anna Mikulewicz" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:title" content="Anna Mikulewicz — Psychologia · Spotkania · Natura · Joga" />
+  <meta
+    property="og:description"
+    content="Uważna rozmowa, regulacja układu nerwowego, spacery w naturze, kręgi i praktyki oddechowo-somatyczne."
+  />
+  <meta property="og:image" content="assets/photos/coastal-portrait.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- FOUC Guard: natychmiastowy odczyt palety, układu i przejść (am-w06-*) -->
+  <script>
+    (function () {
+      try {
+        var root = document.documentElement;
+        var t = localStorage.getItem("am-w06-theme");
+        var l = localStorage.getItem("am-w06-layout");
+        var tr = localStorage.getItem("am-w06-transition");
+        if (t && ["stone", "obsidian", "concrete", "plaster", "pine-ink"].indexOf(t) !== -1) {
+          root.setAttribute("data-theme", t);
+        }
+        if (l && ["swiss", "asymmetric", "monolith"].indexOf(l) !== -1) {
+          root.setAttribute("data-layout", l);
+        }
+        if (tr && ["shutter", "curtain", "minimal-pan"].indexOf(tr) !== -1) {
+          root.setAttribute("data-transition", tr);
+        }
+      } catch (_) {}
+    })();
+  </script>
+
+  <!-- Nowoczesna typografia architektoniczna z pełnym wsparciem polskich znaków -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body class="dock-active">
+  <a href="#mainContent" class="skip-link">Przejdź bezpośrednio do treści</a>
+
+  <!-- Pasek postępu przewijania GPU -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ==================== ARCHITEKTONICZNA NAWIGACJA GÓRNA ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="nav-frame">
+      <a href="#hero" class="brand" aria-label="Anna Mikulewicz — strona główna">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span class="brand-text">
+          <span class="brand-name">ANNA MIKULEWICZ</span>
+          <span class="brand-sub">PSYCHOLOGIA · NATURA · JOGA</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Nawigacja główna">
+        <a href="#about" class="nav-link">01 Podejście</a>
+        <a href="#pillars" class="nav-link">02 Obszary</a>
+        <a href="#sessions" class="nav-link">03 Spotkania</a>
+        <a href="#practices" class="nav-link">04 Ćwiczenia</a>
+        <a href="#journal" class="nav-link">05 Dziennik</a>
+        <a href="#gallery" class="nav-link">06 Galeria</a>
+        <a href="#koncepcja" class="nav-link">08 Koncepcja</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="nav-swatch-bar" id="navThemeSwatches" role="radiogroup" aria-label="Szybki wybór palety kolorów">
+          <!-- Renderowane przez studio-switcher.js (5 kwadratowych próbek 0px) -->
+        </div>
+
+        <a href="#contact" class="btn btn-primary nav-cta">
+          <span>UMÓW ROZMOWĘ</span>
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+        </a>
+
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="Otwórz menu nawigacji"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Scrim i szuflada mobilna (0px zaokrągleń) -->
+  <div class="drawer-scrim" id="drawerScrim" hidden></div>
+  <aside class="mobile-drawer" id="mobileDrawer" aria-label="Menu mobilne" aria-hidden="true">
+    <div class="drawer-head">
+      <span class="mono-label">MENU // ANNA MIKULEWICZ</span>
+      <button type="button" class="icon-square-btn" id="drawerClose" aria-label="Zamknij menu">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <nav class="drawer-nav" aria-label="Sekcje strony">
+      <a href="#about" class="drawer-link"><span>01</span> O podejściu</a>
+      <a href="#pillars" class="drawer-link"><span>02</span> Cztery obszary wsparcia</a>
+      <a href="#sessions" class="drawer-link"><span>03</span> Spotkania, kręgi i plenery</a>
+      <a href="#practices" class="drawer-link"><span>04</span> Joga, oddech i ćwiczenia</a>
+      <a href="#journal" class="drawer-link"><span>05</span> Dziennik uważności</a>
+      <a href="#gallery" class="drawer-link"><span>06</span> Galeria i częste pytania</a>
+      <a href="#contact" class="drawer-link"><span>07</span> Kontakt i zapisy</a>
+      <a href="#koncepcja" class="drawer-link"><span>08</span> Koncepcja treści i wygląd</a>
+    </nav>
+
+    <div class="drawer-studio">
+      <p class="mono-label">KONCEPCJA TREŚCI</p>
+      <div class="drawer-btn-stack" id="drawerVariantBtns"></div>
+
+      <p class="mono-label">UKŁAD ARCHITEKTONICZNY</p>
+      <div class="drawer-btn-grid" id="drawerLayoutBtns"></div>
+
+      <p class="mono-label">PALETA KOLORYSTYCZNA</p>
+      <div class="drawer-swatch-row" id="drawerThemeBtns"></div>
+    </div>
+  </aside>
+
+  <main id="mainContent">
+    <!-- ==================== 00 // HERO (ARCHITEKTONICZNY PODZIAŁ BEZ PASKA NA GÓRZE) ==================== -->
+    <section class="hero" id="hero">
+      <div class="arch-container hero-frame">
+        <!-- Lewa kolumna: czysta typografia modernistyczna -->
+        <div class="hero-copy-cell">
+          <div class="hero-meta-top">
+            <span class="mono-index">00 // PRZESTRZEŃ HOLISTYCZNA</span>
+            <span class="hero-active-concept" id="heroBadgeText">
+              PRZESTRZEŃ ROZMOWY, UWAŻNOŚCI I REGULACJI EMOCJI
+            </span>
+          </div>
+
+          <h1 class="hero-title" id="heroTitle">
+            <span id="heroTitleMain">Miejsce, w którym możesz</span>
+            <em id="heroTitleItalic">odetchnąć i usłyszeć siebie</em>
+          </h1>
+
+          <p class="hero-lead" id="heroLead">
+            Łączę wiedzę psychologiczną, uważną rozmowę, pracę z układem nerwowym oraz łagodne praktyki ciała i kontaktu z naturą. Bez pośpiechu, bez oceniania i bez gotowych schematów — w tempie, które służy Twojej wewnętrznej równowadze.
+          </p>
+
+          <blockquote class="hero-quote" id="heroQuote">
+            „Prawdziwa zmiana zaczyna się nie wtedy, gdy zmuszamy się do działania, lecz wtedy, gdy czujemy się wystarczająco bezpiecznie, by się zatrzymać.”
+          </blockquote>
+
+          <div class="hero-cta-row">
+            <a href="#contact" class="btn btn-primary btn-lg" data-magnetic>
+              <span id="heroPrimaryCta">Umów rozmowę lub spotkanie</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="#practices" class="btn btn-outline btn-lg">
+              <span id="heroSecondaryCta">Poznaj praktyki i ćwiczenia</span>
+            </a>
+          </div>
+
+          <div class="hero-stats-strip stagger-group" id="heroStats" data-stagger>
+            <!-- Renderowane z js/data.js -->
+          </div>
+        </div>
+
+        <!-- Prawa kolumna: Szwajcarski Tryptyk Fotograficzny (0px zaokrągleń, linie 1px) -->
+        <div class="hero-triptych">
+          <figure class="triptych-main photo-frame" data-photo-reveal>
+            <img
+              src="assets/photos/coastal-portrait.jpg"
+              alt="Anna Mikulewicz — naturalny portret nadmorski"
+              id="heroMainImg"
+              width="818"
+              height="1028"
+              fetchpriority="high"
+            />
+            <figcaption class="frame-caption">
+              <span class="mono-tag">FOT. 01</span>
+              <span id="heroMainCaption">Obecność, uważna rozmowa i bezpieczna relacja</span>
+            </figcaption>
+          </figure>
+
+          <div class="triptych-side">
+            <figure class="triptych-sub photo-frame" data-photo-reveal>
+              <img
+                src="assets/photos/tea-conversation.jpg"
+                alt="Anna Mikulewicz z filiżanką naparu"
+                id="heroDetailImg"
+                width="642"
+                height="812"
+              />
+              <figcaption class="frame-caption">
+                <span class="mono-tag">FOT. 02</span>
+                <span id="heroDetailCaption">Ciepło spokojnego spotkania 1:1</span>
+              </figcaption>
+            </figure>
+
+            <figure class="triptych-sub photo-frame" data-photo-reveal>
+              <img
+                src="assets/photos/heart-stone-close.jpg"
+                alt="Dłoń trzymająca naturalny kamień w kształcie serca"
+                id="heroThirdImg"
+                width="760"
+                height="760"
+              />
+              <figcaption class="frame-caption">
+                <span class="mono-tag">FOT. 03</span>
+                <span>Uważność, granice i życzliwość</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 01 // O MNIE I FILOZOFIA PRACY ==================== -->
+    <section class="section" id="about">
+      <div class="arch-container">
+        <div class="section-blueprint reveal-up">
+          <div class="blueprint-index">
+            <span class="mono-index">01 // PODEJŚCIE</span>
+            <span class="mono-sub">INTEGRACJA UMYSŁU I CIAŁA</span>
+          </div>
+          <div class="blueprint-head">
+            <h2 class="section-title" id="aboutHeading">
+              Psychologia, która widzi całego człowieka — myśli, emocje i ciało
+            </h2>
+          </div>
+        </div>
+
+        <div class="about-arch-grid">
+          <div class="about-portrait-col reveal-up">
+            <figure class="about-frame photo-frame" data-photo-reveal>
+              <img
+                src="assets/photos/meadow-reflection.jpg"
+                alt="Anna Mikulewicz pośród zielonej łąki"
+                id="aboutImg"
+                width="550"
+                height="940"
+                loading="lazy"
+              />
+              <figcaption class="frame-caption">
+                <span class="mono-tag">PORTRET</span>
+                <span>Anna Mikulewicz · Psychologia, Natura i Praca z Ciałem</span>
+              </figcaption>
+            </figure>
+          </div>
+
+          <div class="about-text-col reveal-up">
+            <div class="about-prose" id="aboutParagraphs">
+              <p>
+                Nazywam się Anna Mikulewicz. Tworzę kameralną przestrzeń wsparcia dla osób, które czują się przebodźcowane tempem codzienności, stoją w progu życiowej zmiany lub chcą lepiej rozumieć sygnały płynące z własnych emocji i ciała.
+              </p>
+              <p>
+                W pracy łączę perspektywę psychologiczną, uważność (mindfulness), regulację układu nerwowego oraz łagodny ruch, oddech i kontakt z przyrodą. Wierzę, że rozmowa otwiera zrozumienie, a praca z ciałem i naturą pozwala temu zrozumieniu naprawdę zakorzenić się w codziennym życiu.
+              </p>
+            </div>
+
+            <div class="about-highlights" id="aboutHighlights">
+              <div class="highlight-row">
+                <span class="mono-num">01</span>
+                <span>Empatyczna, nieoceniająca obecność i jasne granice pracy</span>
+              </div>
+              <div class="highlight-row">
+                <span class="mono-num">02</span>
+                <span>Praktyczne narzędzia regulacji stresu i napięcia psychofizycznego</span>
+              </div>
+              <div class="highlight-row">
+                <span class="mono-num">03</span>
+                <span>Możliwość spotkań w gabinecie, online lub w formie spaceru w naturze</span>
+              </div>
+            </div>
+
+            <div class="about-cta-bar">
+              <a href="#sessions" class="btn btn-primary">
+                <span>SPRAWDŹ FORMY SPOTKAŃ</span>
+                <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a
+                href="assets/Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf"
+                download="Anna-Mikulewicz-Przewodnik-Uwaznosci.pdf"
+                class="btn btn-outline"
+              >
+                <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+                <span>POBIERZ PRZEWODNIK PDF</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4 Etapy współpracy — każdy z prawdziwą fotografią -->
+        <div class="sub-bar reveal-up">
+          <span class="mono-index">01.B // ŚCIEŻKA SPOTKAŃ</span>
+          <span class="mono-sub">CZTERY PRZEJRZYSTE ETAPY WSPÓŁPRACY</span>
+        </div>
+        <div class="journey-grid stagger-group" id="journeyGrid" data-stagger>
+          <!-- Renderowane z js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02 // CZTERY OBSZARY PRACY ==================== -->
+    <section class="section section-alt" id="pillars">
+      <div class="arch-container">
+        <div class="section-blueprint reveal-up">
+          <div class="blueprint-index">
+            <span class="mono-index">02 // FILARY PRACY</span>
+            <span class="mono-sub">CZTERY WYMIARY RÓWNOWAGI</span>
+          </div>
+          <div class="blueprint-head">
+            <h2 class="section-title" data-split-reveal>
+              Cztery uzupełniające się ścieżki: <em>umysł, relacja, natura i ciało</em>
+            </h2>
+            <p class="section-lead">
+              Każdy obszar opiera się na uważnej obserwacji układu nerwowego i realnych narzędziach, które możesz stosować między spotkaniami.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars-grid stagger-group" id="pillarsGrid" data-stagger>
+          <!-- 4 karty ze zdjęciami z js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03 // SPOTKANIA, KRĘGI I PLENERY ==================== -->
+    <section class="section" id="sessions">
+      <div class="arch-container">
+        <div class="section-blueprint reveal-up">
+          <div class="blueprint-index">
+            <span class="mono-index">03 // SPOTKANIA</span>
+            <span class="mono-sub">SESJE 1:1 · KRĘGI · PLENERY</span>
+          </div>
+          <div class="blueprint-head">
+            <h2 class="section-title" data-split-reveal>
+              Wybierz formułę spotkania dopasowaną do <em>Twojego aktualnego momentu</em>
+            </h2>
+            <p class="section-lead">
+              Kliknij wybraną kartę, aby otworzyć pełny opis przebiegu spotkania, dla kogo jest przeznaczone oraz przejść bezpośrednio do rezerwacji.
+            </p>
+          </div>
+        </div>
+
+        <div class="sessions-grid stagger-group" id="sessionsGrid" data-stagger>
+          <!-- 6 kart spotkań ze zdjęciami z js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04 // JOGA, ODDECH I ĆWICZENIA ==================== -->
+    <section class="section section-alt" id="practices">
+      <div class="arch-container">
+        <div class="section-blueprint reveal-up">
+          <div class="blueprint-index">
+            <span class="mono-index">04 // PRAKTYKI CIAŁA</span>
+            <span class="mono-sub">ODDECH · JOGA · SOMATYKA · LAS</span>
+          </div>
+          <div class="blueprint-head">
+            <h2 class="section-title" data-split-reveal>
+              Biblioteka <em>łagodnej jogi, oddechu i ćwiczeń regulacji</em>
+            </h2>
+            <p class="section-lead">
+              Osiem sprawdzonych mikro-praktyk z instrukcją krok po kroku oraz interaktywny geometryczny rytm oddechu do natychmiastowego wyciszenia.
+            </p>
+          </div>
+        </div>
+
+        <!-- Interaktywny Geometryczny Moduł Oddechu (0px zaokrągleń — koncentryczne kwadraty GPU) -->
+        <div class="breath-widget reveal-up" id="breathWidget">
+          <div class="breath-info">
+            <div class="breath-top-meta">
+              <span class="mono-index">NARZĘDZIE INTERAKTYWNE // RYTM ODDECHU</span>
+            </div>
+            <h3>Zatrzymaj się na 60 sekund świadomego oddechu</h3>
+            <p id="breathSubtitle">
+              Wydłużony wydech stymuluje nerw błędny i obniża napięcie współczulne w mniej niż 2 minuty.
+            </p>
+
+            <div class="breath-modes" id="breathModeBtns" role="tablist" aria-label="Wybierz rytm oddechu">
+              <!-- Renderowane przez animations.js -->
+            </div>
+
+            <div class="breath-controls">
+              <button type="button" class="btn btn-primary" id="breathToggleBtn">
+                <i class="fa-solid fa-play" aria-hidden="true" id="breathToggleIcon"></i>
+                <span id="breathToggleLabel">ROZPOCZNIJ ODDECH</span>
+              </button>
+              <span class="breath-cycle-meta" id="breathCycleCount">CYKL: 00 · GOTOWOŚĆ</span>
+            </div>
+          </div>
+
+          <div class="breath-stage" aria-live="polite">
+            <div class="breath-frame-outer" id="breathOrbRing" aria-hidden="true"></div>
+            <div class="breath-frame-core" id="breathOrb">
+              <span class="corner-tick tl" aria-hidden="true"></span>
+              <span class="corner-tick tr" aria-hidden="true"></span>
+              <span class="corner-tick bl" aria-hidden="true"></span>
+              <span class="corner-tick br" aria-hidden="true"></span>
+              <span class="breath-phase-label" id="breathPhaseLabel">SPOKOJNY ODDECH</span>
+              <span class="breath-timer-val" id="breathTimerVal">4–2–6</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Zakładki filtrowania ćwiczeń (prostokątne clip-path 0px) -->
+        <div class="filter-bar-row reveal-up">
+          <span class="mono-label">FILTRUJ PRAKTYKI:</span>
+          <div class="tabs-shell" id="practiceTabsShell">
+            <div class="tabs-bar" id="practiceFilterBar" role="tablist" aria-label="Kategorie ćwiczeń"></div>
+            <div class="tabs-overlay" id="practiceFilterOverlay" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="practices-grid stagger-group" id="practicesGrid" data-stagger>
+          <!-- 8 kart ćwiczeń ze zdjęciami z js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 05 // DZIENNIK UWAŻNOŚCI I ESEJE ==================== -->
+    <section class="section" id="journal">
+      <div class="arch-container">
+        <div class="section-blueprint reveal-up">
+          <div class="blueprint-index">
+            <span class="mono-index">05 // CZYTELNIA</span>
+            <span class="mono-sub">8 ESEJÓW I MIKRO-ĆWICZEŃ</span>
+          </div>
+          <div class="blueprint-head">
+            <h2 class="section-title" data-split-reveal>
+              Dziennik Uważności: <em>psychologia, natura i mądrość ciała</em>
+            </h2>
+            <p class="section-lead">
+              Każdy wpis zawiera autentyczną fotografię, pogłębiony tekst psychologiczny oraz krótkie ćwiczenie do wypróbowania od razu po lekturze.
+            </p>
+          </div>
+        </div>
+
+        <div class="filter-bar-row reveal-up">
+          <span class="mono-label">TEMATYKA WPISÓW:</span>
+          <div class="tabs-shell" id="journalTabsShell">
+            <div class="tabs-bar" id="journalFilterBar" role="tablist" aria-label="Kategorie dziennika"></div>
+            <div class="tabs-overlay" id="journalFilterOverlay" aria-hidden="true"></div>
+          </div>
+        </div>
+
+        <div class="journal-grid stagger-group" id="journalGrid" data-stagger>
+          <!-- 8 kart artykułów ze zdjęciami z js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 06 // GALERIA FOTOGRAFII I FAQ ==================== -->
+    <section class="section section-alt" id="gallery">
+      <div class="arch-container">
+        <div class="section-blueprint reveal-up">
+          <div class="blueprint-index">
+            <span class="mono-index">06 // OBRAZY NATURY</span>
+            <span class="mono-sub">12 AUTENTYCZNYCH FOTOGRAFII</span>
+          </div>
+          <div class="blueprint-head">
+            <h2 class="section-title" data-split-reveal>
+              Galeria kadrów: <em>światło, pory roku i uważna obecność</em>
+            </h2>
+            <p class="section-lead">
+              Wyłącznie prawdziwe fotografie z lasu, nadmorskich wydm, łąki i codziennej praktyki. Kliknij dowolne zdjęcie, aby otworzyć pełny kadr.
+            </p>
+          </div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <!-- 12 fotografii z js/data.js -->
+        </div>
+
+        <!-- Częste pytania — każde pytanie z własną kwadratową miniaturą fotograficzną -->
+        <div class="faq-block">
+          <div class="sub-bar reveal-up">
+            <span class="mono-index">06.B // PYTANIA I ODPOWIEDZI</span>
+            <span class="mono-sub">PRZED PIERWSZYM SPOTKANIEM</span>
+          </div>
+
+          <div class="faq-list" id="faqList">
+            <!-- 6 pytań FAQ ze zdjęciami z js/data.js -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 07 // KONTAKT I REZERWACJA ==================== -->
+    <section class="section" id="contact">
+      <div class="arch-container">
+        <div class="section-blueprint reveal-up">
+          <div class="blueprint-index">
+            <span class="mono-index">07 // KONTAKT</span>
+            <span class="mono-sub">SPOTKANIA STACJONARNE · PLENER · ONLINE</span>
+          </div>
+          <div class="blueprint-head">
+            <h2 class="section-title" data-split-reveal>
+              Napisz kilka zdań — <em>wspólnie dobierzemy spokojną formę pracy</em>
+            </h2>
+          </div>
+        </div>
+
+        <!-- Kanały społecznościowe — 4 ostre karty ze zdjęciami -->
+        <div class="social-grid stagger-group" id="socialGrid" data-stagger>
+          <!-- Renderowane z js/data.js -->
+        </div>
+
+        <div class="contact-arch-grid">
+          <div class="contact-card-left reveal-up">
+            <div class="contact-photo-strip photo-frame">
+              <img
+                src="assets/photos/tea-conversation.jpg"
+                alt="Anna Mikulewicz — zaproszenie do rozmowy"
+                loading="lazy"
+              />
+              <div class="frame-caption">
+                <span class="mono-tag">KONTAKT BEZPOŚREDNI</span>
+                <span>Odpowiadam osobiście w ciągu 24–48 godzin roboczych</span>
+              </div>
+            </div>
+
+            <div class="contact-details-table">
+              <div class="detail-cell">
+                <span class="mono-label">E-MAIL</span>
+                <div class="detail-val-row">
+                  <a href="mailto:kontakt@annamikulewicz.pl" id="contactEmailLink">kontakt@annamikulewicz.pl</a>
+                  <button type="button" class="mini-square-btn" id="copyEmailBtn">KOPIUJ</button>
+                </div>
+              </div>
+
+              <div class="detail-cell">
+                <span class="mono-label">TELEFON / SMS</span>
+                <a href="tel:+48600000000" id="contactPhoneLink">+48 600 000 000</a>
+              </div>
+
+              <div class="detail-cell">
+                <span class="mono-label">MIEJSCE I FORMAT</span>
+                <span id="contactLocationText">Gabinet stacjonarny · Spacery w naturze · Spotkania online</span>
+              </div>
+
+              <div class="detail-cell">
+                <span class="mono-label">TERMINY SPOTKAŃ</span>
+                <span id="contactHoursText">Wtorek – Piątek: 9:00–19:00 · Wybrane soboty: kręgi i warsztaty</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="contact-card-right reveal-up">
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-head">
+                <span class="mono-index">FORMULARZ WIADOMOŚCI</span>
+                <h3>Opowiedz krótko, czego dziś potrzebujesz</h3>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="senderName">IMIĘ I NAZWISKO</label>
+                  <input
+                    type="text"
+                    id="senderName"
+                    name="name"
+                    autocomplete="name"
+                    placeholder="np. Katarzyna Wiśniewska"
+                    required
+                  />
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+
+                <div class="form-field">
+                  <label for="senderEmail">ADRES E-MAIL</label>
+                  <input
+                    type="email"
+                    id="senderEmail"
+                    name="email"
+                    autocomplete="email"
+                    placeholder="np. katarzyna@domena.pl"
+                    required
+                  />
+                  <span class="field-error" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="senderTopic">OBSZAR SPOTKANIA</label>
+                <select id="senderTopic" name="topic">
+                  <option value="Uważna Rozmowa Indywidualna 1:1">Uważna Rozmowa Indywidualna 1:1</option>
+                  <option value="Spacer Psychologiczny Walk & Talk w Naturze">Spacer Psychologiczny Walk &amp; Talk w Naturze</option>
+                  <option value="Łagodna Joga Powięziowa i Oddech">Łagodna Joga Powięziowa i Oddech</option>
+                  <option value="Wieczorne Kręgi Kobiet i Uważnej Obecności">Wieczorne Kręgi Kobiet i Uważnej Obecności</option>
+                  <option value="Kąpiel Leśna Shinrin-yoku / Plener Nadmorski">Kąpiel Leśna Shinrin-yoku / Plener Nadmorski</option>
+                  <option value="Inne pytanie / współpraca">Inne pytanie / współpraca</option>
+                </select>
+              </div>
+
+              <div class="form-field">
+                <label for="senderMessage">TWOJA WIADOMOŚĆ</label>
+                <textarea
+                  id="senderMessage"
+                  name="message"
+                  rows="5"
+                  placeholder="Napisz kilka słów o tym, jaka forma spotkania Cię interesuje oraz jakie dni lub pory dnia są dla Ciebie dogodne..."
+                  required
+                ></textarea>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-full" id="contactSubmitBtn">
+                <span class="btn-inner" id="contactSubmitContent">
+                  <span>PRZYGOTUJ WIADOMOŚĆ</span>
+                  <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </span>
+              </button>
+
+              <p class="form-note">
+                Walidacja odbywa się lokalnie w przeglądarce — po zatwierdzeniu otworzysz gotowy szkic e-mail lub skopiujesz sformatowaną wiadomość jednym kliknięciem.
+              </p>
+            </form>
+
+            <div class="form-ready-panel" id="formReadyPanel" hidden aria-live="polite">
+              <div class="ready-badge">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                <span id="formReadyStatus">WIADOMOŚĆ ZWERYFIKOWANA</span>
+              </div>
+              <h3 id="formReadyTitle">Twoja wiadomość do Anny jest gotowa</h3>
+              <p id="formReadyDesc">
+                Kliknij poniżej, aby otworzyć domyślny program pocztowy z uzupełnionym tematem i treścią lub skopiować tekst wiadomości.
+              </p>
+              <div class="ready-actions">
+                <a href="mailto:kontakt@annamikulewicz.pl" class="btn btn-primary" id="mailtoActionBtn">
+                  <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                  <span>OTWÓRZ W PROGRAMIE POCZTOWYM</span>
+                </a>
+                <button type="button" class="btn btn-outline" id="copyMessageActionBtn">
+                  <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                  <span>SKOPIUJ TREŚĆ WIADOMOŚCI</span>
+                </button>
+              </div>
+              <button type="button" class="text-link-btn" id="resetFormBtn">
+                ← Wróć i edytuj wiadomość
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 08 // KONCEPCJA TREŚCI, UKŁAD I KOLORYSTYKA (NA DOLE STRONY) ==================== -->
+    <section class="section section-concept-bottom" id="koncepcja">
+      <div class="arch-container">
+        <div class="section-blueprint reveal-up">
+          <div class="blueprint-index">
+            <span class="mono-index">08 // STUDIO KONCEPCJI</span>
+            <span class="mono-sub">WYBÓR WARIANTU NA DOLE STRONY</span>
+          </div>
+          <div class="blueprint-head">
+            <h2 class="section-title">
+              Wybierz <em>koncepcję treści, układ siatki i kolorystykę</em>
+            </h2>
+            <p class="section-lead">
+              Porównaj trzy warianty narracji głównej (Psychologia, Natura, Joga i Ciało), trzy ostre układy architektoniczne oraz pięć palet kolorystycznych. Wybór zapisuje się automatycznie.
+            </p>
+          </div>
+        </div>
+
+        <!-- 3 Karty Koncepcji Treści (każda z autentycznym zdjęciem i przyciskiem przełączenia) -->
+        <div class="concept-cards-grid" id="bottomConceptCards" role="radiogroup" aria-label="Wybierz koncepcję treści strony">
+          <!-- Renderowane z js/studio-switcher.js -->
+        </div>
+
+        <!-- Dolna matryca wyboru układu, palety i przejść -->
+        <div class="studio-matrix">
+          <div class="matrix-col">
+            <span class="mono-label">A // UKŁAD ARCHITEKTONICZNY (0PX)</span>
+            <div class="matrix-options" id="bottomLayoutOptions" role="radiogroup" aria-label="Układ strony"></div>
+          </div>
+
+          <div class="matrix-col">
+            <span class="mono-label">B // PALETA KOLORYSTYCZNA (5 WARIANTÓW)</span>
+            <div class="matrix-options" id="bottomThemeOptions" role="radiogroup" aria-label="Paleta kolorów"></div>
+          </div>
+
+          <div class="matrix-col">
+            <span class="mono-label">C // STYL PRZEJŚĆ ZDJĘĆ</span>
+            <div class="matrix-options" id="bottomTransitionOptions" role="radiogroup" aria-label="Przejścia zdjęć"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== STOPKA ==================== -->
+  <footer class="footer">
+    <div class="arch-container footer-frame">
+      <div class="footer-brand">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <div>
+          <strong>ANNA MIKULEWICZ</strong>
+          <p>Psychologia · Spotkania · Natura · Joga i Ćwiczenia Oddechowe</p>
+        </div>
+      </div>
+
+      <div class="footer-links">
+        <a href="#hero">Góra ↑</a>
+        <a href="#sessions">Spotkania</a>
+        <a href="#practices">Ćwiczenia</a>
+        <a href="#journal">Dziennik</a>
+        <a href="#koncepcja">Koncepcja</a>
+        <a href="#contact">Kontakt</a>
+      </div>
+
+      <p class="footer-copy">
+        © <span id="currentYear">2026</span> Anna Mikulewicz · Architektura Siatki 0px (www06)
+      </p>
+    </div>
+  </footer>
+
+  <!-- ==================== DOLNY PASEK SZYBKIEGO WYBORU KONCEPCJI (DOKOWANY NA DOLE) ==================== -->
+  <aside class="bottom-dock" id="bottomDock" aria-label="Szybki wybór koncepcji treści i układu na dole ekranu">
+    <div class="bottom-dock-inner">
+      <div class="dock-group">
+        <span class="dock-label">KONCEPCJA TREŚCI:</span>
+        <div class="dock-pills" id="dockVariantBtns" role="radiogroup" aria-label="Koncepcja treści"></div>
+      </div>
+
+      <div class="dock-divider" aria-hidden="true"></div>
+
+      <div class="dock-group dock-group-layouts">
+        <span class="dock-label">SIATKA:</span>
+        <div class="dock-pills" id="dockLayoutBtns" role="radiogroup" aria-label="Układ siatki"></div>
+      </div>
+
+      <div class="dock-right">
+        <a href="#koncepcja" class="dock-studio-link">PEŁNY PANEL ↓</a>
+        <button type="button" class="dock-toggle-btn" id="dockMinimizeBtn" aria-label="Zwiń dolny pasek koncepcji">
+          <span>ZWIŃ</span>
+        </button>
+      </div>
+    </div>
+  </aside>
+
+  <button type="button" class="dock-reopen-btn" id="dockReopenBtn" hidden aria-label="Pokaż pasek wyboru koncepcji na dole">
+    <span>KONCEPCJA TREŚCI ↑</span>
+  </button>
+
+  <!-- ==================== MODAL SZCZEGÓŁÓW SPOTKANIA LUB ĆWICZENIA ==================== -->
+  <div class="modal-overlay" id="detailModal" role="dialog" aria-modal="true" aria-labelledby="detailModalTitle" hidden>
+    <div class="modal-backdrop" id="detailModalBackdrop"></div>
+    <div class="modal-card">
+      <button type="button" class="icon-square-btn modal-close" id="detailModalClose" aria-label="Zamknij szczegóły">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <div class="modal-media">
+        <img src="assets/photos/tea-conversation.jpg" alt="" id="detailModalImg" />
+        <span class="modal-badge" id="detailModalBadge">SPOTKANIE</span>
+      </div>
+
+      <div class="modal-body">
+        <p class="mono-index" id="detailModalMeta"></p>
+        <h3 class="modal-title" id="detailModalTitle">Szczegóły</h3>
+        <p class="modal-lead" id="detailModalLead"></p>
+
+        <div class="modal-info-box" id="detailModalBox">
+          <h4 id="detailModalBoxTitle">Informacje</h4>
+          <p id="detailModalBoxText"></p>
+        </div>
+
+        <h4 class="modal-subhead" id="detailModalListTitle">Przebieg krok po kroku</h4>
+        <ol class="modal-steps" id="detailModalList"></ol>
+
+        <div class="modal-footer-actions">
+          <a href="#contact" class="btn btn-primary" id="detailModalCta">
+            <span>ZAPISZ SIĘ / ZADAJ PYTANIE</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CZYTNIK ARTYKUŁÓW DZIENNIKA UWAŻNOŚCI ==================== -->
+  <div class="modal-overlay reader-overlay" id="readerModal" role="dialog" aria-modal="true" aria-labelledby="readerTitle" hidden>
+    <div class="modal-backdrop" id="readerBackdrop"></div>
+    <article class="reader-card">
+      <div class="reader-topbar">
+        <span class="mono-index" id="readerCategory">DZIENNIK UWAŻNOŚCI</span>
+        <div class="reader-top-actions">
+          <span class="mono-sub" id="readerTime">6 MIN CZYTANIA</span>
+          <button type="button" class="icon-square-btn" id="readerClose" aria-label="Zamknij artykuł">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="reader-hero-media">
+        <img src="assets/photos/forest-bathing.jpg" alt="" id="readerImg" />
+      </div>
+
+      <div class="reader-content">
+        <h2 class="reader-title" id="readerTitle">Tytuł wpisu</h2>
+        <blockquote class="reader-quote" id="readerQuote"></blockquote>
+        <div class="reader-prose" id="readerProse"></div>
+
+        <div class="reader-practice-box">
+          <span class="mono-index">PRAKTYKA DO WYPRÓBOWANIA DZIŚ</span>
+          <p id="readerTip"></p>
+        </div>
+
+        <div class="reader-nav-row">
+          <button type="button" class="btn btn-outline" id="readerPrevBtn">
+            <i class="fa-solid fa-arrow-left" aria-hidden="true"></i>
+            <span>POPRZEDNI WPIS</span>
+          </button>
+          <button type="button" class="btn btn-outline" id="readerNextBtn">
+            <span>KOLEJNY WPIS</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- ==================== LIGHTBOX GALERII ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd fotografii" hidden>
+    <div class="lb-backdrop" id="lbBackdrop"></div>
+    <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Zamknij podgląd (Esc)">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Poprzednie zdjęcie">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <figure class="lb-figure" id="lbFigure">
+      <img src="assets/photos/coastal-portrait.jpg" alt="" class="lb-image" id="lbImage" draggable="false" />
+      <figcaption class="lb-caption-row">
+        <span id="lbCaption"></span>
+        <span class="lb-counter" id="lbCounter">1 / 12</span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Następne zdjęcie">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- Sonner Toast -->
+  <div class="toast-viewport" id="toastViewport" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/data.js" defer></script>
+  <script src="js/studio-switcher.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

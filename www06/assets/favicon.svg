@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Anna Mikulewicz — Przestrzeń Uważności">
+  <rect width="64" height="64" fill="#111312"/>
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#F3F2EE" stroke-opacity="0.35" stroke-width="1.2"/>
+  <path d="M17 46L27 18H31L41 46M21 36H37" fill="none" stroke="#F3F2EE" stroke-width="2.3" stroke-linecap="square"/>
+  <rect x="45" y="18" width="4" height="28" fill="#8EB8A2"/>
+</svg>
