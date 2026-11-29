@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pl" data-variant="dark-future">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Studium Przypadku — KINETIC / 13</title>
+  <meta
+    name="description"
+    content="Studium przypadku projektu interaktywnego KINETIC / 13 z płynnymi przejściami między podstronami."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/picker.css" />
+</head>
+<body>
+  <div id="k-scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <div id="k-page-transition" class="page-transition-curtain" aria-hidden="true"></div>
+
+  <div id="k-cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="k-cursor-ring" class="cursor-ring" aria-hidden="true">
+    <span id="k-cursor-label" class="cursor-ring__label"></span>
+  </div>
+  <div id="k-ambient-spotlight" class="ambient-spotlight" aria-hidden="true"></div>
+
+  <header id="k-header" class="k-header">
+    <div class="container k-header__inner">
+      <a href="index.html" class="k-logo" data-page-link data-magnetic="0.18">
+        <span class="k-logo__orb" aria-hidden="true"></span>
+        <span data-magnetic-inner>KINETIC / 13</span>
+      </a>
+
+      <nav class="k-nav" aria-label="Nawigacja powrotna">
+        <a href="index.html#hero" class="k-nav__link" data-page-link>Start</a>
+        <a href="index.html#works" class="k-nav__link is-active" data-page-link>Wszystkie dzieła</a>
+        <a href="index.html#experience" class="k-nav__link" data-page-link>Doświadczenie</a>
+        <a href="index.html#contact" class="k-nav__link" data-page-link>Kontakt</a>
+      </nav>
+
+      <a href="index.html" class="btn-pill btn-pill--ghost" data-page-link data-magnetic="0.24">
+        <span data-magnetic-inner>← Strona główna</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="work-case-mount"></main>
+
+  <footer class="k-footer">
+    <div class="container k-footer__inner">
+      <span>© <span data-year>2026</span> KINETIC / 13 — Studium Przypadku (`www13/work.html`).</span>
+      <a href="index.html#works" class="btn-pill btn-pill--ghost" data-page-link style="min-height:36px;padding:6px 16px;">Powrót do ekspozycji</a>
+    </div>
+  </footer>
+
+  <nav class="proto-picker" aria-label="Warianty stylistyczne strony">
+    <span class="proto-picker-highlight" aria-hidden="true"></span>
+    <button class="proto-picker-item" data-active aria-current="true">Dark Future</button>
+    <button class="proto-picker-item">Creative Studio</button>
+    <button class="proto-picker-item">Premium Motion</button>
+    <span class="proto-picker-divider" aria-hidden="true"></span>
+    <button class="proto-picker-item proto-picker-replay" aria-label="Powtórz animację wejścia (klawisz R)" title="Powtórz animację wejścia (R)">↻</button>
+  </nav>
+
+  <script type="module" src="js/work-page.js"></script>
+</body>
+</html>

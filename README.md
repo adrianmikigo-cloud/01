@@ -16,6 +16,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www08/              # Projekt 08 — Biblioteka Łagodnej Jogi i Ćwiczeń Regulacji (joga.html, 24 ilustrowane pozycje w jednym tonie)
 ├── www09/              # Projekt 09 — Atlas 30 Wymagających Asan, Miniatury (AI + Foto 1-Ton), Kompendium i Encyklopedia Jogi A–Ż
 ├── www11/              # Projekt 11 — EVENTO: Nowoczesny Portal i Interaktywny Kalendarz Wydarzeń w Polsce (3 warianty stylów, 16 województw, 40 wydarzeń DEMO)
+├── www13/              # Projekt 13 — KINETIC / 13: Atelier Motion Design, Światła i Interakcji (Emil Kowalski Motion, fizyka sprężyn, 3 światy: Dark Future / Creative Studio / Premium Motion)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -106,6 +107,14 @@ Nowoczesny, modularny portal wydarzeń kulturalnych, muzycznych, teatralnych, sp
 - [`www11/js/`](www11/js/) — czysta architektura modularna ES (`events-data.js` z 40 przykładowymi wydarzeniami DEMO i adapterem pod REST API, `locations-data.js` dla 4 poziomów lokalizacji `Polska -> 16 województw -> Miasto -> Dzielnica`, `filters.js`, `calendar.js`, `favorites.js`, `ui-components.js`, `navigation.js`, `app.js`, `event-page.js`)
 - [`www11/assets/images/`](www11/assets/images/) — 32 zweryfikowane, zoptymalizowane fotografie wydarzeń i kategorii bez znaków wodnych
 
+### `www13/` — KINETIC / 13: Atelier Motion Design, Światła i Interakcji (`www13/index.html`)
+
+Ekspozycja kreatywnego Motion Designu (70% doświadczenia wizualnego i ruchu / 30% minimalistycznej treści) oparta o pełny pakiet skilli **`emilkowalski/skills`** (`emil-design-eng`, `animate`, `choreograph`, `animation-performance`, `gestures`, `apple-design`, `mobile-native`, `prototype`):
+
+- [`www13/index.html`](www13/index.html) + [`www13/work.html`](www13/work.html) — 6 sekcji One-Page (*Hero*, *Manifest + Trzy Światy*, *Dzieła + Taśma Pozioma*, *4-rozdziałowe Sticky Scroll Storytelling*, *Liczby + Pulse Lab*, *Finał / Kontakt*) oraz podstrona studium przypadku połączona płynnymi przejściami `clip-path` (*Page Transitions*)
+- [`www13/css/themes.css`](www13/css/themes.css) + [`www13/css/picker.css`](www13/css/picker.css) + [`www13/css/style.css`](www13/css/style.css) — **3 kompletne warianty stylistyczne**: `1. DARK FUTURE` (domyślny), `2. CREATIVE STUDIO`, `3. PREMIUM MOTION` przełączane z pływającego paska `.proto-picker` (klawisze `1–3`, `←`/`→`, `R` dla powtórzenia wejścia) lub kart podglądu
+- [`www13/js/`](www13/js/) — własny silnik sprężyn zachowujących pęd przy przerwaniu (`spring-engine.js`), dwuwarstwowy Custom Cursor, przyciski magnetyczne i karty `3D Tilt` ze światłem spekularnym (`cursor-magnetic.js`), nieblokujące Intro, odsłanianie słów z niejednorodnym staggerem, WAAPI `clip-path` image reveals, płynny poziomy tor i Sticky Storytelling (`scroll-choreography.js`), zduplikowane zakładki `clip-path`, Lightbox z gestem `drag-to-dismiss` i asymetryczny przycisk `Hold-to-Confirm` (`interactions.js`)
+
 **Podgląd lokalny:**
 
 ```bash
@@ -120,9 +129,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www08/joga.html
 # http://localhost:8080/www09/joga.html
 # http://localhost:8080/www11/
+# http://localhost:8080/www13/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html` oraz `/www11/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/` oraz `/www13/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
