@@ -1,0 +1,108 @@
+:root {
+  /* Emil Kowalski Canonical Curves */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Layout & Radii */
+  --container-max: 1360px;
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-pill: 999px;
+
+  /* Default Variant 01: DARK FUTURE */
+  --bg-primary: #05070d;
+  --bg-secondary: #0a0e1a;
+  --surface-card: #0e1322;
+  --surface-elevated: #141b2e;
+  --surface-glass: rgba(14, 19, 34, 0.72);
+  --header-glass: rgba(5, 7, 13, 0.78);
+
+  --text-primary: #f4f7ff;
+  --text-secondary: #9aa6c4;
+  --text-muted: #687596;
+  --text-on-accent: #04070e;
+
+  --accent: #38f2ff;
+  --accent-secondary: #8b5cf6;
+  --accent-soft: rgba(56, 242, 255, 0.14);
+  --spotlight-glow: rgba(56, 242, 255, 0.13);
+
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.16);
+  --grid-line: rgba(255, 255, 255, 0.035);
+
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Space Grotesk', 'Plus Jakarta Sans', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  --display-weight: 800;
+  --display-tracking: -0.035em;
+  --display-line: 0.98;
+}
+
+/* Variant 02: CREATIVE STUDIO (Light Architectural Paper + Vermilion & Cobalt) */
+[data-theme='creative-studio'] {
+  --bg-primary: #f4f0e8;
+  --bg-secondary: #ebe4d7;
+  --surface-card: #fcfaf5;
+  --surface-elevated: #efe9dd;
+  --surface-glass: rgba(252, 250, 245, 0.82);
+  --header-glass: rgba(244, 240, 232, 0.84);
+
+  --text-primary: #121318;
+  --text-secondary: #454854;
+  --text-muted: #6e7280;
+  --text-on-accent: #ffffff;
+
+  --accent: #ff3b1f;
+  --accent-secondary: #1e40af;
+  --accent-soft: rgba(255, 59, 31, 0.12);
+  --spotlight-glow: rgba(255, 59, 31, 0.11);
+
+  --border-subtle: rgba(18, 19, 24, 0.09);
+  --border-strong: rgba(18, 19, 24, 0.18);
+  --grid-line: rgba(18, 19, 24, 0.045);
+
+  --font-display: 'Syne', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --display-weight: 800;
+  --display-tracking: -0.038em;
+  --display-line: 0.98;
+}
+
+/* Variant 03: PREMIUM EDITORIAL (Gallery Charcoal-Bronze + Ivory & Burnished Gold) */
+[data-theme='premium-editorial'] {
+  --bg-primary: #11100e;
+  --bg-secondary: #171512;
+  --surface-card: #1b1815;
+  --surface-elevated: #24201b;
+  --surface-glass: rgba(27, 24, 21, 0.78);
+  --header-glass: rgba(17, 16, 14, 0.84);
+
+  --text-primary: #f6f1e7;
+  --text-secondary: #bfb5a4;
+  --text-muted: #8a8070;
+  --text-on-accent: #14110d;
+
+  --accent: #d6b278;
+  --accent-secondary: #a67c52;
+  --accent-soft: rgba(214, 178, 120, 0.15);
+  --spotlight-glow: rgba(214, 178, 120, 0.13);
+
+  --border-subtle: rgba(246, 241, 231, 0.09);
+  --border-strong: rgba(214, 178, 120, 0.26);
+  --grid-line: rgba(246, 241, 231, 0.03);
+
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-line: 0.96;
+}
+
+/* 0ms instant response when switching themes via keyboard shortcuts 1/2/3 */
+[data-instant-switch='true'] *,
+[data-instant-switch='true'] {
+  transition-duration: 0ms !important;
+}

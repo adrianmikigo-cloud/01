@@ -19,6 +19,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www13/              # Projekt 13 — KINETIC / 13: Atelier Motion Design, Światła i Interakcji (Emil Kowalski Motion, fizyka sprężyn, 3 światy: Dark Future / Creative Studio / Premium Motion)
 ├── www14/              # Projekt 14 — EVENTO (Rozszerzona Edycja): 5 wariantów stylów + 29 zescrapowanych wydarzeń ze Starogardu Gdańskiego (starogard.pl + naszemiasto.pl) + 40 wydarzeń DEMO
 ├── www15/              # Projekt 15 — OKAZJA LOKALNIE: Portal lokalnych promocji i okazji (3 warianty: Modern Market / Local Deals / Premium Local, 18 sklepów, 48 promocji DEMO, panel sprzedawcy)
+├── www16/              # Projekt 16 — AETHER / 16: Flagship Motion Design & Interactive Engineering Studio (GSAP 3.15 + Motion 14.14 + Lenis 1.3 + React Bits & Magic UI, 3 warianty: Dark Future / Creative Studio / Premium Editorial)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -133,6 +134,15 @@ Platforma informacyjno-promocyjna łącząca małe lokalne sklepy z klientami sz
 - [`www15/css/themes.css`](www15/css/themes.css) + [`www15/css/style.css`](www15/css/style.css) — **3 warianty graficzne** oparte o jeden spójny system komponentów: `A — MODERN MARKET`, `B — LOCAL DEALS`, `C — PREMIUM LOCAL` (klawisze `1–3`, URL `?theme=...`, `LocalStorage`) i zasady `emilkowalski/skills`
 - [`www15/js/`](www15/js/) — 11 kategorii branżowych, 7 typów okazji, 18 lokalnych sklepów DEMO i 48 promocji DEMO, lokalizacja `Polska -> 16 województw -> Miasto -> Okolica` z promieniem `5/10/20/50 km`, interaktywna mapa okazji, kalendarz promocji (`Dzisiaj`, `Jutro`, `Weekend`, `Ten tydzień`, `Ten miesiąc`), sekcja *Ostatnia szansa*, ulubione z architekturą powiadomień oraz błyskawiczny formularz dodawania/edycji/duplikowania promocji z obsługą aparatu smartfona i automatycznym wygasaniem po terminie
 
+### `www16/` — AETHER / 16: Spatial Motion Design & Interactive Engineering Studio (`www16/index.html`)
+
+Flagowa realizacja **Motion Design (70% doświadczenie wizualne i ruch / 30% minimalistyczna treść)** zbudowana w modularnej architekturze **React 19 + GSAP 3.15 + Motion 14.14 + Lenis 1.3** z wykorzystaniem wzorców **React Bits**, **Magic UI**, **Motion Primitives** oraz pełnego zestawu skilli **`emilkowalski/skills`** (`animate`, `choreograph`, `review-animations`, `improve-animations`, `find-animation-opportunities`, `animation-performance`, `gestures`):
+
+- [`www16/index.html`](www16/index.html) + [`www16/static/`](www16/static/) + [`www16/media/`](www16/media/) — gotowy statyczny build produkcyjny działający od razu na GitHub Pages oraz lokalnym serwerze HTTP
+- [`www16/src/`](www16/src/) — czysty podział modularny na `animations/`, `components/`, `sections/`, `styles/`, `hooks/`, `utilities/`
+- **Zaawansowane silniki animacji:** GSAP (`ScrollTrigger` z przypinaną galerią poziomą, `SplitText` z maskowaniem linii i falowym staggerem, `MorphSVGPlugin`, `Flip` do reorganizacji archiwum, `MotionPathPlugin` prowadzący satelitę po orbicie Béziera), Motion (`useSpring`, `useMotionValue` 1:1 dla talii gestów, `AnimatePresence`, współdzielony `layoutId` dla modalnego Case Study), Lenis zsynchronizowany z `gsap.ticker`, a także `AuroraCanvas`, `BlurText`, `ShinyText`, `GradientText`, `Magnetic`, `ShimmerButton`, `SpotlightBentoCard`, `BorderBeam`, `AnimatedBeamMatrix`, `PixelTransitionCard` (siatka CAD ⇄ ciekły chrom) i asymetryczny przycisk `Hold-to-Launch`
+- **3 warianty stylistyczne** (`0 ms` na klawiszach `1–3` lub parametr `?theme=`): `1. DARK FUTURE`, `2. CREATIVE STUDIO`, `3. PREMIUM EDITORIAL`
+
 **Podgląd lokalny:**
 
 ```bash
@@ -150,9 +160,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www13/
 # http://localhost:8080/www14/
 # http://localhost:8080/www15/
+# http://localhost:8080/www16/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/` oraz `/www15/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/` oraz `/www16/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
