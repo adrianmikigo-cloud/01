@@ -13,6 +13,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www05/              # Projekt 05 — Anna Mikulewicz Przestrzeń Uważności (styl organiczny)
 ├── www06/              # Projekt 06 — Anna Mikulewicz Architektura Siatki 0px (nowoczesny układ bez zaokrągleń, koncepcja na dole)
 ├── www07/              # Projekt 07 — Anna Mikulewicz Ekspozycja Wizualna (pełnoekranowa fotografia 100svh na stronie głównej)
+├── www08/              # Projekt 08 — Biblioteka Łagodnej Jogi i Ćwiczeń Regulacji (joga.html, 24 ilustrowane pozycje w jednym tonie)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -78,6 +79,14 @@ Wersja wystawowo-fotograficzna zaprojektowana pod maksymalne wyeksponowanie prze
 - [`www07/css/themes.css`](www07/css/themes.css) + [`www07/css/style.css`](www07/css/style.css) — 5 palet galeryjnych (`Ciemnia Galeryjna` jako domyślna, `Muzealne Passe-Partout`, `Analogowy Bursztyn`, `Bałtyckie Światło`, `Naturalny Len`), 3 tryby ekspozycji (`Panorama Pełnoekranowa`, `Okładka Magazynu`, `Ściana Galeryjna`) i panel koncepcji na dole strony
 - [`www07/assets/photos/`](www07/assets/photos/) — 22 zoptymalizowane fotografie i kadry wyłącznie z przesłanych zdjęć Anny Mikulewicz (0 grafik generowanych AI)
 
+### `www08/` — Biblioteka Łagodnej Jogi i Ćwiczeń Regulacji (`www08/joga.html`)
+
+Rozbudowany, oddzielny system praktyki domowej i plenerowej w pliku głównym [`www08/joga.html`](www08/joga.html) (z przekierowaniem z [`www08/index.html`](www08/index.html)):
+
+- [`www08/joga.html`](www08/joga.html) — samodzielny system zawierający **24 pozycje jogi powięziowej (Yin), oddechu i regulacji somatycznej**, **5 gotowych sekwencji**, filtr samopoczucia układu nerwowego, kreator własnej praktyki oraz prowadzony odtwarzacz sesji z zegarem i dźwiękiem misy (`432 Hz`)
+- [`www08/js/pose-illustrations.js`](www08/js/pose-illustrations.js) + [`www08/css/themes.css`](www08/css/themes.css) — **24 ręcznie rysowane, wektorowe ilustracje pozycji w jednym spójnym tonie**, dynamicznie reagujące na wybór jednej z 5 palet tonalnych (`Szałwia i Glinka`, `Ciepły Piasek`, `Leśny Mech Nocą`, `Kwarc Różany`, `Bałtycki Kamień` — 0 grafik generowanych AI)
+- [`www08/js/joga-data.js`](www08/js/joga-data.js) + [`www08/js/joga-app.js`](www08/js/joga-app.js) — pełne instrukcje krok po kroku, mechanizmy regulacji układu nerwowego, łagodne modyfikacje, zapis osobistej sekwencji w `localStorage` oraz 5-trybowe Studio Oddechu (`4–2–6`, `Westchnienie fizjologiczne`, `4–4–4–4`, `Koherencja 5–5`, `Wieczorny 4–6–8`)
+
 **Podgląd lokalny:**
 
 ```bash
@@ -89,9 +98,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www05/
 # http://localhost:8080/www06/
 # http://localhost:8080/www07/
+# http://localhost:8080/www08/joga.html
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/`, `/www04/`, `/www05/`, `/www06/`, `/www07/` itd.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/`, `/www04/`, `/www05/`, `/www06/`, `/www07/` oraz `/www08/joga.html`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 

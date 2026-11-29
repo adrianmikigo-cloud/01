@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Biblioteka Łagodnej Jogi i Regulacji">
+  <rect width="64" height="64" rx="14" fill="#2E4A3E"/>
+  <circle cx="32" cy="18" r="5" fill="#EDE6DA"/>
+  <path d="M20 44C24 34 28 28 32 28C36 28 40 34 44 44" fill="none" stroke="#EDE6DA" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M15 45H49" stroke="#C8A287" stroke-width="2.6" stroke-linecap="round"/>
+</svg>
