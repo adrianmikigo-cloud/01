@@ -1,0 +1,146 @@
+/* ==========================================================================
+   OKAZJA LOKALNIE (www15) — 3 Warianty Graficzne (jeden spójny system komponentów)
+   Wariant A: MODERN MARKET  (data-theme="modern-market")
+   Wariant B: LOCAL DEALS    (data-theme="local-deals")
+   Wariant C: PREMIUM LOCAL  (data-theme="premium-local")
+   Krzywe ruchu zgodne z filozofią Design Engineering Emila Kowalskiego.
+   ========================================================================== */
+
+:root {
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+}
+
+/* --------------------------------------------------------------------------
+   WARIANT A — MODERN MARKET (Domyślny: jasne tło, delikatne kolory, elegancja)
+   -------------------------------------------------------------------------- */
+:root,
+[data-theme="modern-market"] {
+  color-scheme: light;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --bg-page: #faf8f5;
+  --bg-subtle: #f2efe9;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-header: rgba(250, 248, 245, 0.88);
+  --bg-hero-card: #f4f0e8;
+
+  --text-primary: #18201d;
+  --text-secondary: #4e5b55;
+  --text-muted: #717f78;
+  --text-on-accent: #ffffff;
+
+  --accent: #1d7857;
+  --accent-hover: #166045;
+  --accent-soft: rgba(29, 120, 87, 0.1);
+
+  --deal-badge-bg: #d95338;
+  --deal-badge-text: #ffffff;
+  --free-bg: rgba(20, 132, 96, 0.12);
+  --free-color: #116e4e;
+  --urgent-bg: rgba(217, 83, 56, 0.12);
+  --urgent-color: #bf3b20;
+
+  --border-subtle: rgba(24, 32, 29, 0.09);
+  --border-strong: rgba(24, 32, 29, 0.18);
+
+  --radius-card: 18px;
+  --radius-sm: 11px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 10px 28px -12px rgba(24, 32, 29, 0.09), 0 2px 6px rgba(24, 32, 29, 0.04);
+  --shadow-hover: 0 20px 40px -14px rgba(24, 32, 29, 0.15), 0 4px 10px rgba(24, 32, 29, 0.05);
+  --heading-weight: 700;
+  --heading-tracking: -0.025em;
+}
+
+/* --------------------------------------------------------------------------
+   WARIANT B — LOCAL DEALS (Dynamiczny marketplace, mocne kontrasty i rabaty)
+   -------------------------------------------------------------------------- */
+[data-theme="local-deals"] {
+  color-scheme: light;
+  --font-display: "Space Grotesk", "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --bg-page: #f3f4f8;
+  --bg-subtle: #e6e9f2;
+  --bg-surface: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-header: rgba(255, 255, 255, 0.94);
+  --bg-hero-card: #0f172a;
+
+  --text-primary: #0f172a;
+  --text-secondary: #334155;
+  --text-muted: #64748b;
+  --text-on-accent: #ffffff;
+
+  --accent: #e11d48;
+  --accent-hover: #be123c;
+  --accent-soft: rgba(225, 29, 72, 0.11);
+
+  --deal-badge-bg: #ffbe0b;
+  --deal-badge-text: #0f172a;
+  --free-bg: rgba(5, 150, 105, 0.15);
+  --free-color: #047857;
+  --urgent-bg: rgba(225, 29, 72, 0.14);
+  --urgent-color: #be123c;
+
+  --border-subtle: rgba(15, 23, 42, 0.14);
+  --border-strong: rgba(15, 23, 42, 0.28);
+
+  --radius-card: 12px;
+  --radius-sm: 8px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 6px 0 rgba(15, 23, 42, 0.06), 0 10px 24px -10px rgba(15, 23, 42, 0.12);
+  --shadow-hover: 0 8px 0 rgba(225, 29, 72, 0.18), 0 18px 34px -10px rgba(15, 23, 42, 0.2);
+  --heading-weight: 700;
+  --heading-tracking: -0.03em;
+}
+
+/* --------------------------------------------------------------------------
+   WARIANT C — PREMIUM LOCAL (Grafit i obsydian, szampańskie złoto, minimalizm)
+   -------------------------------------------------------------------------- */
+[data-theme="premium-local"] {
+  color-scheme: dark;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+
+  --bg-page: #101216;
+  --bg-subtle: #161920;
+  --bg-surface: #181c24;
+  --bg-elevated: #202530;
+  --bg-header: rgba(16, 18, 22, 0.88);
+  --bg-hero-card: #181c24;
+
+  --text-primary: #f4f3ef;
+  --text-secondary: #b5bac6;
+  --text-muted: #848b9b;
+  --text-on-accent: #121316;
+
+  --accent: #e5a93c;
+  --accent-hover: #f0ba56;
+  --accent-soft: rgba(229, 169, 60, 0.14);
+
+  --deal-badge-bg: #e5a93c;
+  --deal-badge-text: #121316;
+  --free-bg: rgba(52, 211, 153, 0.15);
+  --free-color: #34d399;
+  --urgent-bg: rgba(251, 113, 133, 0.16);
+  --urgent-color: #fda4af;
+
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.2);
+
+  --radius-card: 16px;
+  --radius-sm: 10px;
+  --radius-pill: 999px;
+
+  --shadow-card: 0 16px 36px -14px rgba(0, 0, 0, 0.55);
+  --shadow-hover: 0 24px 48px -12px rgba(0, 0, 0, 0.75);
+  --heading-weight: 600;
+  --heading-tracking: -0.02em;
+}

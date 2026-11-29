@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="modern-market">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf8f5" />
+  <title>Szczegóły promocji — OKAZJA LOKALNIE</title>
+  <meta name="description" content="Sprawdź cenę promocyjną, rabat, adres i godziny otwarcia lokalnego sklepu w portalu OKAZJA LOKALNIE." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#standalone-deal-mount" class="skip-link">Przejdź do opisu okazji</a>
+
+  <div class="theme-ribbon">
+    <div class="container theme-ribbon__inner">
+      <div class="theme-ribbon__info">
+        <span class="theme-ribbon__dot" aria-hidden="true"></span>
+        <span>Karta szczegółowa promocji · <strong>OKAZJA LOKALNIE</strong> (`www15`)</span>
+      </div>
+      <div class="theme-switcher" role="group" aria-label="Przełącz wariant graficzny">
+        <button type="button" class="theme-pill-btn is-active" data-theme-set="modern-market" aria-pressed="true">A · Modern Market</button>
+        <button type="button" class="theme-pill-btn" data-theme-set="local-deals" aria-pressed="false">B · Local Deals</button>
+        <button type="button" class="theme-pill-btn" data-theme-set="premium-local" aria-pressed="false">C · Premium Local</button>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-logo__mark" aria-hidden="true">OL</span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__title">OKAZJA LOKALNIE</span>
+          <span class="brand-logo__sub">Powrót do wszystkich promocji</span>
+        </span>
+      </a>
+      <div class="header-tools">
+        <a href="index.html#promocje" class="btn btn--outline btn--sm">← Wszystkie okazje</a>
+        <a href="index.html#panel-sprzedawcy" class="btn btn--primary btn--sm">+ Dodaj promocję</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="section">
+    <div class="container">
+      <div id="standalone-deal-mount"></div>
+
+      <section style="margin-top:48px;">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Podobne okazje</span>
+            <h2 class="section-title">Inne promocje w tej kategorii lub okolicy</h2>
+          </div>
+        </div>
+        <div id="standalone-related-deals" class="deals-grid"></div>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__bottom">
+      <span>© 2026 OKAZJA LOKALNIE — Portal lokalnych promocji i okazji (`www15/`).</span>
+      <a href="index.html" class="btn btn--ghost btn--xs">Strona główna</a>
+    </div>
+  </footer>
+
+  <script type="module" src="js/deal-page.js"></script>
+</body>
+</html>

@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="modern-market">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#faf8f5" />
+  <title>OKAZJA LOKALNIE — Portal lokalnych promocji, wyprzedaży i okazji w Twojej okolicy</title>
+  <meta
+    name="description"
+    content="OKAZJA LOKALNIE łączy małe lokalne sklepy z klientami szukającymi aktualnych promocji, krótkich terminów, ofert dnia i przecen w Twojej okolicy."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Przejdź do głównej treści</a>
+
+  <!-- Pasek 3 wariantów stylistycznych (A / B / C) + informacja o portalu DEMO -->
+  <div class="theme-ribbon">
+    <div class="container theme-ribbon__inner">
+      <div class="theme-ribbon__info">
+        <span class="theme-ribbon__dot" aria-hidden="true"></span>
+        <span><strong>OKAZJA LOKALNIE</strong> (`www15`) — portal informacyjno-promocyjny (bez koszyka online) · Dane DEMO · Motywy A/B/C (klawisze 1–3)</span>
+      </div>
+
+      <div class="theme-switcher" role="group" aria-label="Przełącz wariant graficzny portalu">
+        <button type="button" class="theme-pill-btn is-active" data-theme-set="modern-market" aria-pressed="true">
+          A · Modern Market
+        </button>
+        <button type="button" class="theme-pill-btn" data-theme-set="local-deals" aria-pressed="false">
+          B · Local Deals
+        </button>
+        <button type="button" class="theme-pill-btn" data-theme-set="premium-local" aria-pressed="false">
+          C · Premium Local
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER GŁÓWNY -->
+  <header id="site-header" class="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand-logo" aria-label="OKAZJA LOKALNIE — strona główna">
+        <span class="brand-logo__mark" aria-hidden="true">OL</span>
+        <span class="brand-logo__text">
+          <span class="brand-logo__title">OKAZJA LOKALNIE</span>
+          <span class="brand-logo__sub">Promocje z sąsiedztwa</span>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Główna nawigacja portalu">
+        <a href="#promocje">Promocje</a>
+        <a href="#kategorie">Kategorie</a>
+        <a href="#mapa-okazji">Mapa okazji</a>
+        <a href="#kalendarz">Kalendarz</a>
+        <a href="#panel-sprzedawcy" data-jump-add-shop>Dodaj sklep</a>
+      </nav>
+
+      <div class="header-tools">
+        <button type="button" class="header-icon-btn" data-focus-search aria-label="Przejdź do wyszukiwarki ofert">
+          <span>🔍</span>
+          <span class="hide-xs">Szukaj</span>
+        </button>
+
+        <button type="button" class="header-icon-btn" data-open-location-modal aria-label="Wybierz miasto i promień wyszukiwania">
+          <span>📍</span>
+          <span data-current-location-label>Cała Polska</span>
+        </button>
+
+        <button type="button" class="header-icon-btn" data-open-favorites aria-label="Otwórz zapisane promocje i obserwowane sklepy">
+          <span>♥ Ulubione</span>
+          <span class="counter-pill" data-saved-count hidden>0</span>
+        </button>
+
+        <button type="button" class="btn btn--primary btn--sm" data-jump-add-promo>
+          <span>+ Dodaj promocję</span>
+        </button>
+
+        <button
+          type="button"
+          id="mobile-menu-toggle"
+          class="mobile-burger"
+          aria-expanded="false"
+          aria-controls="mobile-nav-drawer"
+          aria-label="Otwórz menu nawigacji"
+        >
+          ☰
+        </button>
+      </div>
+    </div>
+
+    <div id="mobile-nav-drawer" class="mobile-nav-drawer" hidden>
+      <div class="container mobile-nav-drawer__links">
+        <a href="#promocje">🏷️ Promocje i wyszukiwarka</a>
+        <a href="#kategorie">🧺 Kategorie (11 branż)</a>
+        <a href="#mapa-okazji">🗺️ Mapa okazji</a>
+        <a href="#kalendarz">📅 Kalendarz promocji</a>
+        <a href="#ostatnia-szansa">⏱ Ostatnia szansa</a>
+        <a href="#panel-sprzedawcy" data-jump-add-shop>🏪 Dodaj sklep / Panel sprzedawcy</a>
+        <button type="button" class="btn btn--outline" data-open-location-modal>📍 Zmień miasto i promień km</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- HERO SECTION -->
+    <section id="top" class="hero">
+      <div class="container hero__grid">
+        <div class="hero__copy">
+          <div class="hero__kicker">
+            <span>🏪 Wspieraj małe sklepy ze swojej ulicy · Bez pośredników i prowizji</span>
+          </div>
+
+          <h1 class="hero__title">Dobre okazje są bliżej, niż myślisz.</h1>
+
+          <p class="hero__subtitle">
+            Odkrywaj lokalne promocje, produkty w obniżonych cenach i wyjątkowe okazje w sklepach w Twojej okolicy.
+          </p>
+
+          <!-- Główna wyszukiwarka Hero -->
+          <form id="hero-search-form" class="hero-search" role="search" aria-label="Wyszukaj lokalne okazje">
+            <div class="hero-search__field">
+              <label for="hero-query">Co chcesz znaleźć?</label>
+              <input
+                type="search"
+                id="hero-query"
+                class="ol-input"
+                placeholder="np. chleb na zakwasie, sery, kawa, sweter..."
+                enterkeyhint="search"
+              />
+            </div>
+
+            <div class="hero-search__field">
+              <label for="hero-city">Wybierz miasto</label>
+              <select id="hero-city" class="ol-input"></select>
+            </div>
+
+            <div class="hero-search__field">
+              <label for="hero-category">Wybierz kategorię</label>
+              <select id="hero-category" class="ol-input"></select>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--lg">
+              <span>Szukaj okazji</span>
+            </button>
+          </form>
+
+          <div class="hero-stats" aria-label="Statystyki platformy">
+            <div class="hero-stats__item">
+              <strong data-stat-deals>47</strong>
+              <span>aktywnych okazji DEMO</span>
+            </div>
+            <div class="hero-stats__item">
+              <strong data-stat-shops>18</strong>
+              <span>lokalnych sklepów i pracowni</span>
+            </div>
+            <div class="hero-stats__item">
+              <strong>16</strong>
+              <span>województw + promień km</span>
+            </div>
+            <div class="hero-stats__item">
+              <strong>30 s</strong>
+              <span>czas dodania nowej promocji</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-collage" aria-label="Przykładowe lokalne sklepy i przecenione produkty">
+          <div class="hero-collage__main">
+            <img
+              src="assets/images/hero-bakery-staff.jpg"
+              alt="Rzemieślnicza piekarnia lokalna z wypiekami dnia w obniżonej cenie"
+              width="720"
+              height="540"
+            />
+            <div class="hero-collage__overlay">
+              <span class="promo-pill promo-pill--violet">OFERTA DNIA · -54%</span>
+              <strong>Piekarnia „Ziarno i Żar” — Paczka Wieczorna wypieków</strong>
+              <span>Sprawdź w aplikacji → podejdź na miejsce lub zadzwoń do sklepu</span>
+            </div>
+          </div>
+
+          <div class="hero-collage__side">
+            <div class="hero-mini-card">
+              <img
+                src="assets/images/produce-crates.jpg"
+                alt="Świeże warzywa i owoce w drewnianych skrzynkach w lokalnym warzywniaku"
+                width="420"
+                height="280"
+              />
+              <div class="hero-mini-card__caption">
+                <span>Warzywniaki i sady</span>
+                <b>do -55%</b>
+              </div>
+            </div>
+
+            <div class="hero-mini-card">
+              <img
+                src="assets/images/home-ceramics-floral.jpg"
+                alt="Ceramika i wyposażenie domu z małego sklepu lokalnego"
+                width="420"
+                height="280"
+              />
+              <div class="hero-mini-card__caption">
+                <span>Butiki i rzemiosło</span>
+                <b>Ostatnie szt.</b>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PODGLĄD I WYBÓR 3 WARIANTÓW GRAFICZNYCH (A / B / C) -->
+    <section id="warianty-designu" class="section section--alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">3 kierunki stylistyczne · Jeden spójny system komponentów</span>
+            <h2 class="section-title">Wybierz i przetestuj wariant graficzny</h2>
+            <p class="section-sub">
+              Przełączaj wygląd całej platformy jednym kliknięciem (lub klawiszami <strong>1</strong>, <strong>2</strong>, <strong>3</strong>). Wybór zostaje zapamiętany automatycznie.
+            </p>
+          </div>
+        </div>
+
+        <div class="variants-showcase" role="group" aria-label="Karty wyboru 3 wariantów graficznych">
+          <button type="button" class="variant-card is-active" data-theme-set="modern-market" aria-pressed="true">
+            <div class="variant-card__swatches" aria-hidden="true">
+              <span class="swatch" style="background:#faf8f5;"></span>
+              <span class="swatch" style="background:#1d7857;"></span>
+              <span class="swatch" style="background:#d95338;"></span>
+              <span class="swatch" style="background:#18201d;"></span>
+            </div>
+            <strong class="variant-card__title">Wariant A — MODERN MARKET</strong>
+            <span class="variant-card__desc">Jasne ciepłe tło, szlachetna typografia, duże zdjęcia produktów, szałwiowa zieleń i eleganckie, czytelne karty.</span>
+            <span class="variant-card__status">Kliknij, aby aktywować Wariant A (klawisz 1)</span>
+          </button>
+
+          <button type="button" class="variant-card" data-theme-set="local-deals" aria-pressed="false">
+            <div class="variant-card__swatches" aria-hidden="true">
+              <span class="swatch" style="background:#f3f4f8;"></span>
+              <span class="swatch" style="background:#e11d48;"></span>
+              <span class="swatch" style="background:#ffbe0b;"></span>
+              <span class="swatch" style="background:#0f172a;"></span>
+            </div>
+            <strong class="variant-card__title">Wariant B — LOCAL DEALS</strong>
+            <span class="variant-card__desc">Dynamiczny styl nowoczesnego marketplace'u, mocne kontrasty, żółto-karmazynowe oznaczenia rabatów i wyraziste ramki.</span>
+            <span class="variant-card__status">Kliknij, aby aktywować Wariant B (klawisz 2)</span>
+          </button>
+
+          <button type="button" class="variant-card" data-theme-set="premium-local" aria-pressed="false">
+            <div class="variant-card__swatches" aria-hidden="true">
+              <span class="swatch" style="background:#101216;"></span>
+              <span class="swatch" style="background:#181c24;"></span>
+              <span class="swatch" style="background:#e5a93c;"></span>
+              <span class="swatch" style="background:#34d399;"></span>
+            </div>
+            <strong class="variant-card__title">Wariant C — PREMIUM LOCAL</strong>
+            <span class="variant-card__desc">Minimalistyczny grafit i obsydian, złoto-bursztynowe akcenty, duże fotografie, subtelne animacje i butikowy charakter.</span>
+            <span class="variant-card__status">Kliknij, aby aktywować Wariant C (klawisz 3)</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- NAJLEPSZE OKAZJE (WYRÓŻNIONE DUŻE KARTY) -->
+    <section id="najlepsze-okazje" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Polecane przez lokalnych sprzedawców</span>
+            <h2 class="section-title">Najlepsze okazje</h2>
+            <p class="section-sub">
+              Najmocniejsze dzisiejsze obniżki, pakiety zero-waste, końcówki kolekcji oraz darmowe inicjatywy sąsiedzkie.
+            </p>
+          </div>
+          <a href="#promocje" class="btn btn--outline btn--sm">Wszystkie promocje →</a>
+        </div>
+
+        <div id="featured-deals-grid" class="deals-grid deals-grid--featured"></div>
+      </div>
+    </section>
+
+    <!-- OSTATNIA SZANSA — PROMOCJE KOŃCZĄCE SIĘ WKRÓTCE -->
+    <section id="ostatnia-szansa" class="section reveal">
+      <div class="container">
+        <div class="last-chance-banner">
+          <div class="last-chance-banner__head">
+            <div>
+              <span class="section-eyebrow">Nie przegap terminu odbioru</span>
+              <h2 class="section-title">Ostatnia szansa – promocje kończące się wkrótce</h2>
+              <p class="section-sub">Oferty lokalnych sklepów, które wygasają dzisiaj wieczorem lub jutro.</p>
+            </div>
+            <span id="last-chance-count" class="urgent-pill-badge">Pilne okazje</span>
+          </div>
+
+          <div id="last-chance-grid" class="deals-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KATEGORIE (11 GRAFICZNYCH KAFELKÓW ZE ZDJĘCIAMI) -->
+    <section id="kategorie" class="section section--alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">11 kategorii branżowych</span>
+            <h2 class="section-title">Przeglądaj okazje według kategorii</h2>
+            <p class="section-sub">
+              Kliknij wybrany kafelek, aby przefiltrować oferty, lub oznacz gwiazdką ★ swoje ulubione branże.
+            </p>
+          </div>
+        </div>
+
+        <div id="categories-grid" class="categories-grid"></div>
+      </div>
+    </section>
+
+    <!-- NAJNOWSZE PROMOCJE — WYSZUKIWANIE, FILTRY I SORTOWANIE -->
+    <section id="promocje" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Pełna lista ofert · Filtry na żywo</span>
+            <h2 class="section-title">Najnowsze promocje</h2>
+            <p class="section-sub">
+              Filtruj według województwa, miasta, promienia km, kategorii, 7 rodzajów okazji, ceny i minimalnego rabatu.
+            </p>
+          </div>
+          <strong id="catalog-results-count" class="urgent-pill-badge">Ładowanie...</strong>
+        </div>
+
+        <div class="filters-card" role="region" aria-label="Zaawansowane filtry i sortowanie promocji">
+          <div class="filters-card__grid">
+            <div class="filter-field filter-field--span-2">
+              <label for="filter-query">Szukaj produktu, sklepu lub ulicy</label>
+              <input
+                type="search"
+                id="filter-query"
+                class="ol-input"
+                placeholder="Wpisz np. zakwas, oliwa, słuchawki, kołocz, merino, Gdańsk..."
+              />
+            </div>
+
+            <div class="filter-field">
+              <label for="filter-voivodeship">Województwo</label>
+              <select id="filter-voivodeship" class="ol-input"></select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filter-city">Miasto</label>
+              <select id="filter-city" class="ol-input"></select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filter-district">Okolica / dzielnica</label>
+              <select id="filter-district" class="ol-input" disabled></select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filter-radius">Promień od miasta</label>
+              <select id="filter-radius" class="ol-input">
+                <option value="5">+ 5 km</option>
+                <option value="10">+ 10 km</option>
+                <option value="20" selected>+ 20 km</option>
+                <option value="50">+ 50 km</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filter-category">Kategoria</label>
+              <select id="filter-category" class="ol-input"></select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filter-promo-type">Rodzaj promocji</label>
+              <select id="filter-promo-type" class="ol-input"></select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filter-min-discount">Minimalny rabat</label>
+              <select id="filter-min-discount" class="ol-input">
+                <option value="0">Dowolny rabat</option>
+                <option value="30">Min. -30%</option>
+                <option value="40">Min. -40%</option>
+                <option value="50">Min. -50% i więcej</option>
+                <option value="70">Min. -70% / Darmowe</option>
+              </select>
+            </div>
+
+            <div class="filter-field">
+              <label for="filter-max-price">
+                <span>Maksymalna cena</span>
+                <strong id="filter-price-label">Dowolna cena (400+ zł)</strong>
+              </label>
+              <input
+                type="range"
+                id="filter-max-price"
+                class="range-slider"
+                min="0"
+                max="400"
+                step="10"
+                value="400"
+              />
+            </div>
+
+            <div class="filter-field filter-field--span-2">
+              <label for="filter-sort">Sortowanie wyników</label>
+              <select id="filter-sort" class="ol-input">
+                <option value="biggest-discount">Największy rabat (%)</option>
+                <option value="lowest-price">Najniższa cena (od 0 zł)</option>
+                <option value="newest">Najnowsze promocje</option>
+                <option value="ending-soon">Najbliższe zakończenia</option>
+                <option value="nearest">Najbliżej mnie (wg km)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filters-card__bottom">
+            <div class="filter-checks">
+              <label class="toggle-check">
+                <input type="checkbox" id="filter-ending-today" />
+                <span>Promocje kończące się dzisiaj</span>
+              </label>
+
+              <label class="toggle-check">
+                <input type="checkbox" id="filter-short-expiry" />
+                <span>Krótki termin przydatności</span>
+              </label>
+
+              <label class="toggle-check">
+                <input type="checkbox" id="filter-only-free" />
+                <span>Darmowe oferty (0 zł)</span>
+              </label>
+            </div>
+
+            <button type="button" class="btn btn--ghost btn--xs" data-reset-all-filters>
+              Wyczyść wszystkie filtry
+            </button>
+          </div>
+        </div>
+
+        <div id="catalog-deals-grid" class="deals-grid"></div>
+
+        <div id="catalog-load-more-wrap" class="load-more-wrap" hidden>
+          <button type="button" id="catalog-load-more-btn" class="btn btn--outline btn--lg">
+            Pokaż kolejne promocje
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- OKAZJE W TWOJEJ OKOLICY -->
+    <section id="okazje-w-okolicy" class="section section--alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Sąsiedzki radar okazji</span>
+            <h2 class="section-title">Okazje w Twojej okolicy: <span id="nearby-city-name">Warszawa i okolica</span></h2>
+            <p class="section-sub">
+              Promocje w wybranym mieście oraz w pobliskich miejscowościach z przeliczonym dystansem w kilometrach.
+            </p>
+          </div>
+          <button type="button" class="btn btn--outline btn--sm" data-open-location-modal>
+            📍 Zmień miasto / promień
+          </button>
+        </div>
+
+        <div id="nearby-towns-strip" class="nearby-towns"></div>
+        <div id="nearby-deals-grid" class="deals-grid"></div>
+      </div>
+    </section>
+
+    <!-- INTERAKTYWNA MAPA PROMOCJI (#mapa-okazji) -->
+    <section id="mapa-okazji" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Geolokalizacja lokalnych sklepów</span>
+            <h2 class="section-title">Mapa promocji i sklepów</h2>
+            <p class="section-sub">
+              Kliknij punkt sklepu na mapie Polski, aby sprawdzić dokładny adres, liczbę aktualnych promocji, najciekawszą ofertę oraz otworzyć plan ulic.
+            </p>
+          </div>
+        </div>
+
+        <div class="map-layout">
+          <div id="poland-map-canvas" class="poland-map-stage" role="region" aria-label="Interaktywna mapa lokalnych sklepów w Polsce"></div>
+
+          <div class="map-side">
+            <div id="map-shop-inspector"></div>
+            <div>
+              <h3 style="font-size:0.92rem; margin-bottom:8px;">Szybki wybór sklepu na mapie:</h3>
+              <div id="map-shops-quicklist" class="map-shops-quicklist"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- KALENDARZ PROMOCJI (#kalendarz) -->
+    <section id="kalendarz" class="section section--alt reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Planuj zakupy w okolicy</span>
+            <h2 class="section-title">Kalendarz promocji</h2>
+            <p class="section-sub">
+              Sprawdź oferty ważne dzisiaj, jutro, w najbliższy weekend, w tym tygodniu lub w całym miesiącu.
+            </p>
+          </div>
+          <strong id="calendar-results-count" class="urgent-pill-badge">Dzisiaj</strong>
+        </div>
+
+        <div class="calendar-bar">
+          <div id="calendar-range-tabs" class="calendar-tabs" role="group" aria-label="Zakres czasowy kalendarza promocji"></div>
+
+          <div class="calendar-filters">
+            <select id="cal-voivodeship" class="ol-input ol-input--sm" aria-label="Filtruj kalendarz wg województwa"></select>
+            <select id="cal-city" class="ol-input ol-input--sm" aria-label="Filtruj kalendarz wg miasta"></select>
+            <select id="cal-category" class="ol-input ol-input--sm" aria-label="Filtruj kalendarz wg kategorii"></select>
+            <select id="cal-promo-type" class="ol-input ol-input--sm" aria-label="Filtruj kalendarz wg typu promocji"></select>
+          </div>
+        </div>
+
+        <div id="calendar-deals-grid" class="deals-grid"></div>
+      </div>
+    </section>
+
+    <!-- PANEL LOKALNEGO SKLEPU + DODAWANIE PROMOCJI W 30 SEKUND (#panel-sprzedawcy) -->
+    <section id="panel-sprzedawcy" class="section reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-eyebrow">Strefa właściciela małego sklepu</span>
+            <h2 class="section-title">Panel lokalnego sklepu i szybkie dodawanie promocji</h2>
+            <p class="section-sub">
+              Zaprojektowany tak prosto, by piekarz, kwiaciarka czy właściciel warzywniaka dodał promocję ze smartfona w kilkadziesiąt sekund — z automatycznym wyliczaniem rabatu %, duplikowaniem ofert i automatycznym wygasaniem po terminie.
+            </p>
+          </div>
+        </div>
+
+        <div id="seller-panel-mount"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STOPKA -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <h3>OKAZJA LOKALNIE (`www15/`)</h3>
+          <p class="muted-note">
+            Platforma informacyjno-promocyjna wspierająca lokalny handel stacjonarny. Bez koszyka zakupowego, prowizji i pośredników — klient znajduje okazję i odwiedza sklep na swojej ulicy.
+          </p>
+        </div>
+
+        <div>
+          <h3>Nawigacja</h3>
+          <ul class="footer-links">
+            <li><a href="#najlepsze-okazje">Najlepsze okazje</a></li>
+            <li><a href="#ostatnia-szansa">Ostatnia szansa (dziś i jutro)</a></li>
+            <li><a href="#kategorie">11 kategorii branżowych</a></li>
+            <li><a href="#mapa-okazji">Interaktywna mapa okazji</a></li>
+            <li><a href="#kalendarz">Kalendarz promocji</a></li>
+            <li><a href="#panel-sprzedawcy">Panel sprzedawcy / Dodaj promocję</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>3 Warianty Designu</h3>
+          <ul class="footer-links">
+            <li><a href="?theme=modern-market">Wariant A — MODERN MARKET</a></li>
+            <li><a href="?theme=local-deals">Wariant B — LOCAL DEALS</a></li>
+            <li><a href="?theme=premium-local">Wariant C — PREMIUM LOCAL</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Dane demonstracyjne</h3>
+          <p class="muted-note" style="margin-bottom:10px;">
+            Katalog zawiera 18 lokalnych sklepów DEMO oraz 48 promocji DEMO w osobnych modułach ES gotowych pod podłączenie bazy danych i REST API.
+          </p>
+          <button type="button" id="reset-demo-data-btn" class="btn btn--ghost btn--xs">
+            ↺ Przywróć domyślne dane DEMO
+          </button>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>© <span data-current-year>2026</span> OKAZJA LOKALNIE — Portal lokalnych promocji i okazji (`www15/`).</span>
+        <span>Modularny HTML5 + CSS3 + Vanilla ES6+ · Design Engineering: Emil Kowalski.</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: SZCZEGÓŁY PROMOCJI -->
+  <div id="deal-detail-modal" class="ol-modal" role="dialog" aria-modal="true" aria-labelledby="deal-modal-heading" hidden>
+    <div class="ol-modal__dialog">
+      <div class="ol-modal__head">
+        <strong id="deal-modal-heading">Szczegóły lokalnej okazji</strong>
+        <button type="button" class="btn btn--ghost btn--xs" data-close-modal aria-label="Zamknij okno szczegółów">✕ Zamknij</button>
+      </div>
+      <div id="deal-detail-mount" class="ol-modal__body"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: PROFIL SKLEPU -->
+  <div id="shop-profile-modal" class="ol-modal" role="dialog" aria-modal="true" aria-labelledby="shop-modal-heading" hidden>
+    <div class="ol-modal__dialog">
+      <div class="ol-modal__head">
+        <strong id="shop-modal-heading">Wizytówka lokalnego sklepu</strong>
+        <button type="button" class="btn btn--ghost btn--xs" data-close-modal aria-label="Zamknij wizytówkę sklepu">✕ Zamknij</button>
+      </div>
+      <div id="shop-profile-mount" class="ol-modal__body"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: WYBÓR MIASTA, WOJEWÓDZTWA I PROMIENIA KM -->
+  <div id="location-picker-modal" class="ol-modal" role="dialog" aria-modal="true" aria-labelledby="loc-modal-heading" hidden>
+    <div class="ol-modal__dialog ol-modal__dialog--md">
+      <div class="ol-modal__head">
+        <strong id="loc-modal-heading">📍 Wybierz lokalizację i promień wyszukiwania</strong>
+        <button type="button" class="btn btn--ghost btn--xs" data-close-modal aria-label="Zamknij wybór lokalizacji">✕ Zamknij</button>
+      </div>
+      <div id="location-picker-mount" class="ol-modal__body"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: ULUBIONE PROMOCJE, SKLEPY, KATEGORIE I POWIADOMIENIA -->
+  <div id="favorites-modal" class="ol-modal" role="dialog" aria-modal="true" aria-labelledby="fav-modal-heading" hidden>
+    <div class="ol-modal__dialog">
+      <div class="ol-modal__head">
+        <strong id="fav-modal-heading">♥ Twoje zapisane okazje, obserwowane sklepy i alerty</strong>
+        <button type="button" class="btn btn--ghost btn--xs" data-close-modal aria-label="Zamknij ulubione">✕ Zamknij</button>
+      </div>
+      <div id="favorites-mount" class="ol-modal__body"></div>
+    </div>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
