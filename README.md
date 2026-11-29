@@ -10,6 +10,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www02/              # Projekt 02 — Reksio Team (Emil Kowalski Design Engineering)
 ├── www03/              # Projekt 03 — REKSIO Fight Team Skarszewy (autentyczne zdjęcia i media FB/IG)
 ├── www04/              # Projekt 04 — Anna Mikulewicz Personal Portfolio · Digital Business Card · CV
+├── www05/              # Projekt 05 — Anna Mikulewicz Przestrzeń Uważności (Psychologia · Natura · Joga)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -50,6 +51,15 @@ Strona osobista w estetyce **Dark Editorial + Minimal Premium**, zbudowana zgodn
 - [`www04/js/data.js`](www04/js/data.js), [`www04/js/theme-switcher.js`](www04/js/theme-switcher.js), [`www04/js/animations.js`](www04/js/animations.js), [`www04/js/main.js`](www04/js/main.js) — centralny plik danych (z wyraźnym oznaczeniem przykładowych wpisów `DEMO`), zakładki `clip-path`, podgląd projektów, Lightbox `0 ms` klawiatura + `drag-to-dismiss` oraz uczciwy formularz kontaktowy bez udawania backendu
 - [`www04/assets/`](www04/assets/) — 11 zoptymalizowanych fotografii portretowych i lifestyle Anny Mikulewicz, `favicon.svg` oraz szablon CV do pobrania [`Anna-Mikulewicz-CV-DEMO.pdf`](www04/assets/Anna-Mikulewicz-CV-DEMO.pdf)
 
+### `www05/` — Anna Mikulewicz — Przestrzeń Psychologii, Spotkań, Natury, Jogi i Uważności
+
+Autorska strona holistyczna z przełącznikiem układów, palet kolorystycznych, stylów przejść oraz wariantów narracji, w której **każdy wpis, praktyka, spotkanie, artykuł i pytanie FAQ posiada autentyczne zdjęcie z przesłanych fotografii**:
+
+- [`www05/index.html`](www05/index.html) — typografia `Cormorant Garamond` + `Plus Jakarta Sans`, pasek wyboru koncepcji i układu, interaktywny przewodnik oddechu, czytnik artykułów, modal spotkań i Lightbox
+- [`www05/css/themes.css`](www05/css/themes.css) + [`www05/css/style.css`](www05/css/style.css) — 5 palet organicznych (`Szałwia i Piasek`, `Leśny Zmierzch`, `Kwiat Magnolii`, `Wydmy i Bałtyk`, `Złota Godzina`), 3 układy kompozycyjne (`Magazynowy`, `Mozaika Bento`, `Harmonia i Łuki`) oraz 3 style przejść kadrów (`Kurtyna Świetlna`, `Organiczny Oddech`, `Botaniczne Łuki`)
+- [`www05/js/data.js`](www05/js/data.js), [`www05/js/studio-switcher.js`](www05/js/studio-switcher.js), [`www05/js/animations.js`](www05/js/animations.js), [`www05/js/main.js`](www05/js/main.js) — 3 warianty treści głównej, 4 filary, 6 form spotkań i plenerów, 8 ćwiczeń jogi/oddechu/somatyki, interaktywny zegar oddechu `4–2–6`, 8 pełnych artykułów w Dzienniku Uważności, FAQ i 12-zdjęciowa galeria
+- [`www05/assets/`](www05/assets/) — 20 zoptymalizowanych fotografii i dedykowanych kadrów z przesłanych zdjęć Anny Mikulewicz (0 grafik generowanych AI) oraz [`Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf`](www05/assets/Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf)
+
 **Podgląd lokalny:**
 
 ```bash
@@ -58,9 +68,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www02/
 # http://localhost:8080/www03/
 # http://localhost:8080/www04/
+# http://localhost:8080/www05/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/`, `/www04/` itd.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/`, `/www04/`, `/www05/` itd.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
