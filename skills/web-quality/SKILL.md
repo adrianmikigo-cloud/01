@@ -1,6 +1,6 @@
 ---
 name: web-quality
-description: Checklista jakości i audyt stron www przed publikacją — walidacja HTML/CSS/JS, dostępność (a11y), wydajność, SEO podstawowe, RWD i formularze. Używaj gdy użytkownik prosi o przegląd, test, audyt lub „sprawdź stronę" albo gdy kończysz projekt strony i chcesz go zweryfikować. Also matches: code review strony, accessibility, performance, Lighthouse, test strony.
+description: 'Checklista jakości i audyt stron www przed publikacją — walidacja HTML/CSS/JS, dostępność (a11y), wydajność, SEO podstawowe, RWD i formularze. Używaj gdy użytkownik prosi o przegląd, test, audyt lub „sprawdź stronę" albo gdy kończysz projekt strony i chcesz go zweryfikować. Also matches: code review strony, accessibility, performance, Lighthouse, test strony.'
 license: MIT
 metadata:
   author: kowalski
