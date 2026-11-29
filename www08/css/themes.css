@@ -1,0 +1,218 @@
+/* ==========================================================================
+   ANNA MIKULEWICZ — BIBLIOTEKA ŁAGODNEJ JOGI I REGULACJI (www08/css/themes.css)
+   5 spójnych palet tonalnych („w jednym tonie”) sterujących jednocześnie
+   interfejsem oraz wszystkimi 24 ilustracjami pozycji jogi i somatyki:
+   1. sage-clay     — Szałwia i Ciepła Glinka (domyślny kojący ton studyjny)
+   2. warm-sand     — Piaskowy Alabaster i Oliwa (jasny ton słonecznego poranka)
+   3. moss-night    — Nocne Sanktuarium Mchu (wyciszający ciemny ton wieczorny)
+   4. rose-quartz   — Mglisty Kwarc i Drzewo Różane (łagodny ton regeneracji)
+   5. baltic-stone  — Nadmorski Kamień i Mgła (chłodny ton oddechu i przestrzeni)
+   ========================================================================== */
+
+:root,
+[data-theme="sage-clay"] {
+  color-scheme: light;
+  --bg-primary: #f4efe7;
+  --bg-secondary: #ebe4d8;
+  --bg-surface: #fbf9f5;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(244, 239, 231, 0.88);
+  --bg-glass-strong: rgba(251, 249, 245, 0.96);
+
+  --text-primary: #1e2823;
+  --text-secondary: #48564f;
+  --text-muted: #728079;
+  --text-on-accent: #fbf9f5;
+
+  --accent: #355849;
+  --accent-hover: #274337;
+  --accent-warm: #b57357;
+  --accent-soft: rgba(53, 88, 73, 0.1);
+  --accent-warm-soft: rgba(181, 115, 87, 0.12);
+  --accent-border: rgba(53, 88, 73, 0.3);
+
+  /* Spójna paleta ilustracji 24 pozycji („w jednym tonie”) */
+  --pose-bg: #efe8dc;
+  --pose-aura: #e2d8c7;
+  --pose-mat: #d4c6b2;
+  --pose-prop: #c6b49d;
+  --pose-body: #d9b59c;
+  --pose-garment: #476b5b;
+  --pose-ink: #24382f;
+  --pose-flow: #b57357;
+
+  --border-subtle: rgba(30, 40, 35, 0.1);
+  --border-strong: rgba(30, 40, 35, 0.22);
+  --shadow-card: 0 18px 40px -24px rgba(26, 38, 32, 0.16);
+  --shadow-float: 0 28px 64px -20px rgba(26, 38, 32, 0.26);
+  --scrim: rgba(15, 22, 18, 0.62);
+  --danger: #b83b32;
+  --success: #2b6b4f;
+}
+
+[data-theme="warm-sand"] {
+  color-scheme: light;
+  --bg-primary: #f7f2e9;
+  --bg-secondary: #efe7da;
+  --bg-surface: #fdfbf7;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(247, 242, 233, 0.88);
+  --bg-glass-strong: rgba(253, 251, 247, 0.96);
+
+  --text-primary: #26201a;
+  --text-secondary: #574c41;
+  --text-muted: #827466;
+  --text-on-accent: #fdfbf7;
+
+  --accent: #7a5c43;
+  --accent-hover: #5e4531;
+  --accent-warm: #586c4d;
+  --accent-soft: rgba(122, 92, 67, 0.1);
+  --accent-warm-soft: rgba(88, 108, 77, 0.12);
+  --accent-border: rgba(122, 92, 67, 0.3);
+
+  --pose-bg: #f1e8da;
+  --pose-aura: #e5d8c3;
+  --pose-mat: #d6c3a8;
+  --pose-prop: #c5ae90;
+  --pose-body: #deb899;
+  --pose-garment: #7a5c43;
+  --pose-ink: #34291f;
+  --pose-flow: #586c4d;
+
+  --border-subtle: rgba(38, 32, 26, 0.1);
+  --border-strong: rgba(38, 32, 26, 0.22);
+  --shadow-card: 0 18px 40px -24px rgba(42, 30, 18, 0.16);
+  --shadow-float: 0 28px 64px -20px rgba(42, 30, 18, 0.25);
+  --scrim: rgba(22, 17, 12, 0.62);
+  --danger: #b5382e;
+  --success: #466c42;
+}
+
+[data-theme="moss-night"] {
+  color-scheme: dark;
+  --bg-primary: #101714;
+  --bg-secondary: #16201c;
+  --bg-surface: #1b2722;
+  --bg-elevated: #22312b;
+  --bg-glass: rgba(16, 23, 20, 0.88);
+  --bg-glass-strong: rgba(27, 39, 34, 0.96);
+
+  --text-primary: #eef2ed;
+  --text-secondary: #b9c5bc;
+  --text-muted: #829388;
+  --text-on-accent: #101714;
+
+  --accent: #95bfa8;
+  --accent-hover: #afd3bf;
+  --accent-warm: #d9a77c;
+  --accent-soft: rgba(149, 191, 168, 0.13);
+  --accent-warm-soft: rgba(217, 167, 124, 0.14);
+  --accent-border: rgba(149, 191, 168, 0.36);
+
+  --pose-bg: #16211c;
+  --pose-aura: #21312a;
+  --pose-mat: #2c4037;
+  --pose-prop: #385146;
+  --pose-body: #cfa88c;
+  --pose-garment: #7aa68e;
+  --pose-ink: #e9efe9;
+  --pose-flow: #d9a77c;
+
+  --border-subtle: rgba(238, 242, 237, 0.11);
+  --border-strong: rgba(238, 242, 237, 0.24);
+  --shadow-card: 0 20px 44px -22px rgba(0, 0, 0, 0.65);
+  --shadow-float: 0 30px 68px -18px rgba(0, 0, 0, 0.8);
+  --scrim: rgba(6, 9, 8, 0.8);
+  --danger: #ef7b72;
+  --success: #7fd1a7;
+}
+
+[data-theme="rose-quartz"] {
+  color-scheme: light;
+  --bg-primary: #f8f2f0;
+  --bg-secondary: #efe5e2;
+  --bg-surface: #fdfafa;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(248, 242, 240, 0.88);
+  --bg-glass-strong: rgba(253, 250, 250, 0.96);
+
+  --text-primary: #291f22;
+  --text-secondary: #5c4b50;
+  --text-muted: #88747a;
+  --text-on-accent: #fdfafa;
+
+  --accent: #854c59;
+  --accent-hover: #6c3b46;
+  --accent-warm: #a87b64;
+  --accent-soft: rgba(133, 76, 89, 0.1);
+  --accent-warm-soft: rgba(168, 123, 100, 0.12);
+  --accent-border: rgba(133, 76, 89, 0.3);
+
+  --pose-bg: #f2e7e4;
+  --pose-aura: #e7d6d2;
+  --pose-mat: #d8c2bd;
+  --pose-prop: #c8ada7;
+  --pose-body: #dcb7a6;
+  --pose-garment: #854c59;
+  --pose-ink: #38262b;
+  --pose-flow: #a87b64;
+
+  --border-subtle: rgba(41, 31, 34, 0.1);
+  --border-strong: rgba(41, 31, 34, 0.22);
+  --shadow-card: 0 18px 40px -24px rgba(45, 25, 31, 0.15);
+  --shadow-float: 0 28px 64px -20px rgba(45, 25, 31, 0.24);
+  --scrim: rgba(24, 15, 18, 0.62);
+  --danger: #b83535;
+  --success: #3e6b58;
+}
+
+[data-theme="baltic-stone"] {
+  color-scheme: light;
+  --bg-primary: #eef2f4;
+  --bg-secondary: #e2e9ec;
+  --bg-surface: #f9fbfc;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(238, 242, 244, 0.88);
+  --bg-glass-strong: rgba(249, 251, 252, 0.96);
+
+  --text-primary: #17232b;
+  --text-secondary: #425460;
+  --text-muted: #6d808c;
+  --text-on-accent: #f9fbfc;
+
+  --accent: #2c576b;
+  --accent-hover: #1f4050;
+  --accent-warm: #a97852;
+  --accent-soft: rgba(44, 87, 107, 0.1);
+  --accent-warm-soft: rgba(169, 120, 82, 0.12);
+  --accent-border: rgba(44, 87, 107, 0.3);
+
+  --pose-bg: #e4ecef;
+  --pose-aura: #d4e0e6;
+  --pose-mat: #bfd0d8;
+  --pose-prop: #abc0ca;
+  --pose-body: #d8b59c;
+  --pose-garment: #2c576b;
+  --pose-ink: #1c2e38;
+  --pose-flow: #a97852;
+
+  --border-subtle: rgba(23, 35, 43, 0.1);
+  --border-strong: rgba(23, 35, 43, 0.22);
+  --shadow-card: 0 18px 40px -24px rgba(20, 35, 46, 0.15);
+  --shadow-float: 0 28px 64px -20px rgba(20, 35, 46, 0.24);
+  --scrim: rgba(12, 20, 26, 0.64);
+  --danger: #b5382e;
+  --success: #26695b;
+}
+
+html.theme-transitioning,
+html.theme-transitioning body,
+html.theme-transitioning .pose-card,
+html.theme-transitioning .sequence-card,
+html.theme-transitioning .navbar {
+  transition:
+    background-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}

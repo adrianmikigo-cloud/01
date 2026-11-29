@@ -1,0 +1,489 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="sage-clay">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Biblioteka Łagodnej Jogi i Ćwiczeń Regulacji — Anna Mikulewicz</title>
+  <meta
+    name="description"
+    content="Interaktywny system 24 pozycji łagodnej jogi powięziowej, oddechu i ćwiczeń regulacji układu nerwowego z ilustracjami w jednym spójnym tonie, kreatorem sekwencji i zegarem praktyki."
+  />
+  <meta name="author" content="Anna Mikulewicz" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- FOUC Guard: natychmiastowy odczyt spójnego tonu kolorystycznego (am-w08-theme) -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("am-w08-theme");
+        if (t && ["sage-clay", "warm-sand", "moss-night", "rose-quartz", "baltic-stone"].indexOf(t) !== -1) {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/joga.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Przejdź bezpośrednio do biblioteki ćwiczeń</a>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ==================== NAWIGACJA SYSTEMU JOGI I REGULACJI ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Biblioteka Łagodnej Jogi i Regulacji — początek">
+        <span class="brand-mark" aria-hidden="true">AM</span>
+        <span class="brand-text">
+          <span class="brand-title">Biblioteka Jogi i Regulacji</span>
+          <span class="brand-sub">Anna Mikulewicz · 24 Pozycje i Sekwencje</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Nawigacja systemu">
+        <a href="#sekwencje" class="nav-link">Gotowe sekwencje</a>
+        <a href="#biblioteka" class="nav-link">24 Pozycje</a>
+        <a href="#kreator" class="nav-link">Moja praktyka</a>
+        <a href="#oddech" class="nav-link">Studio oddechu</a>
+        <a href="#prowadzaca" class="nav-link">O przestrzeni</a>
+      </nav>
+
+      <div class="nav-actions">
+        <div class="tone-swatches" id="navThemeSwatches" role="radiogroup" aria-label="Wybierz ton kolorystyczny ilustracji i strony"></div>
+
+        <a href="#kreator" class="btn btn-routine-pill" id="navRoutineBtn">
+          <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+          <span>Moja sekwencja</span>
+          <span class="routine-badge" id="routineCountBadge">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- ==================== HERO SYSTEMU BIBLIOTEKI JOGI ==================== -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-eyebrow-row">
+            <span class="pill-tag">SYSTEM PRAKTYKI DOMOWEJ I PLENEROWEJ</span>
+            <span class="muted-meta">24 ilustrowane asany i ćwiczenia · 5 sekwencji</span>
+          </div>
+
+          <h1 class="hero-title">
+            Biblioteka <em>łagodnej jogi, oddechu i ćwiczeń regulacji</em>
+          </h1>
+
+          <p class="hero-lead">
+            Spokojny przewodnik po 24 pozycjach jogi powięziowej (Yin), ćwiczeniach nerwu błędnego oraz praktykach somatycznych. Wszystkie ilustracje pozycji zostały utrzymane w jednym spójnym, kojącym tonie — wybierz jak się dziś czujesz, ułóż własną sekwencję lub włącz prowadzoną sesję z zegarem.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#biblioteka" class="btn btn-primary btn-lg">
+              <span>Otwórz 24 pozycje i ćwiczenia</span>
+              <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+            </a>
+            <button type="button" class="btn btn-outline btn-lg" id="heroQuickStartBtn">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+              <span>Włącz wieczorne wyciszenie (18 min)</span>
+            </button>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="metric-item">
+              <strong>24</strong>
+              <span>ilustrowane pozycje w jednym tonie</span>
+            </div>
+            <div class="metric-item">
+              <strong>5</strong>
+              <span>gotowych programów z zegarem</span>
+            </div>
+            <div class="metric-item">
+              <strong>5</strong>
+              <span>rytmów oddechu regulującego</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prawa kolumna Hero: Wizytówka wizualna z ilustracją asany + autentycznym zdjęciem Anny -->
+        <div class="hero-showcase">
+          <div class="showcase-main-plate">
+            <div class="showcase-svg-stage" id="heroFeaturedSvg"></div>
+            <div class="showcase-plate-footer">
+              <div>
+                <span class="plate-kicker" id="heroFeaturedSanskrit">02 · Sukhasana · Anjali Mudra</span>
+                <strong id="heroFeaturedTitle">Uważny Siad z Dłońmi przy Sercu</strong>
+              </div>
+              <div class="showcase-plate-dots" id="heroPlateSwitch" role="tablist" aria-label="Podgląd wybranych ilustracji pozycji"></div>
+            </div>
+          </div>
+
+          <div class="showcase-author-strip">
+            <img
+              src="assets/photos/yoga-meditation.jpg"
+              alt="Anna Mikulewicz podczas medytacji i praktyki jogi"
+              width="120"
+              height="84"
+            />
+            <div>
+              <strong>Anna Mikulewicz</strong>
+              <p>Łagodna praca z ciałem bez presji, rywalizacji i forsowania granic.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 1. GOTOWE SEKWENCJE PROWADZONE Z ZEGAREM ==================== -->
+    <section class="section section-alt" id="sekwencje">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Gotowe programy krok po kroku</span>
+            <h2 class="section-title">
+              Pięć ułożonych sekwencji <em>na różne momenty dnia</em>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Każda sekwencja łączy 3 lub 4 uzupełniające się pozycje. Kliknij „Rozpocznij sesję”, aby otworzyć spokojny odtwarzacz z ilustracją, instrukcją i odliczaniem czasu.
+          </p>
+        </div>
+
+        <div class="sequences-grid" id="sequencesGrid">
+          <!-- Renderowane z js/joga-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. GŁÓWNY KATALOG 24 POZYCJI I ĆWICZEŃ ==================== -->
+    <section class="section" id="biblioteka">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Pełny katalog ilustrowanych praktyk</span>
+            <h2 class="section-title">
+              24 pozycje łagodnej jogi, <em>somatyki i regulacji</em>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Dobierz ćwiczenia do aktualnego stanu układu nerwowego, filtruj według kategorii lub dodaj wybrane karty do swojej własnej sekwencji.
+          </p>
+        </div>
+
+        <!-- Filtr stanu układu nerwowego: „Jak się dziś czujesz?” -->
+        <div class="mood-panel">
+          <span class="mood-label">Jakiej regulacji dziś potrzebujesz?</span>
+          <div class="mood-chips" id="stateFilterBar" role="radiogroup" aria-label="Filtruj według samopoczucia">
+            <!-- Renderowane z js/joga-data.js -->
+          </div>
+        </div>
+
+        <!-- Pasek zakładek kategorii (clip-path) + wyszukiwarka -->
+        <div class="toolbar-row">
+          <div class="tabs-shell" id="catTabsShell">
+            <div class="tabs-bar" id="catFilterBar" role="tablist" aria-label="Kategorie ćwiczeń"></div>
+            <div class="tabs-overlay" id="catFilterOverlay" aria-hidden="true"></div>
+          </div>
+
+          <div class="search-and-saved">
+            <div class="search-box">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input
+                type="search"
+                id="poseSearchInput"
+                placeholder="Szukaj pozycji (np. motyl, ściana, psoas, oddech)..."
+                aria-label="Szukaj pozycji lub obszaru ciała"
+              />
+            </div>
+
+            <button type="button" class="btn btn-outline saved-filter-btn" id="onlySavedBtn" aria-pressed="false">
+              <i class="fa-regular fa-bookmark" aria-hidden="true"></i>
+              <span>W mojej sekwencji</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="results-meta-row">
+          <span id="resultsCounter">Wyświetlono 24 z 24 pozycji</span>
+          <button type="button" class="reset-filters-link" id="resetFiltersBtn" hidden>
+            Wyczyść filtry i pokaż wszystkie (24)
+          </button>
+        </div>
+
+        <div class="poses-grid" id="posesGrid">
+          <!-- 24 karty z autorskimi ilustracjami pozycji w jednym tonie -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. KREATOR WŁASNEJ SEKWENCJI PRAKTYKI ==================== -->
+    <section class="section section-alt" id="kreator">
+      <div class="container">
+        <div class="routine-builder-card">
+          <div class="routine-builder-head">
+            <div>
+              <span class="eyebrow">Twój osobisty plan praktyki</span>
+              <h2 class="section-title">
+                Moja sekwencja <em>łagodnej regulacji</em>
+              </h2>
+              <p class="routine-sub" id="customRoutineMeta">
+                Dodaj dowolne pozycje z katalogu powyżej lub wczytaj gotowy szablon, aby uruchomić własną prowadzoną sesję.
+              </p>
+            </div>
+
+            <div class="routine-head-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="startCustomRoutineBtn" disabled>
+                <i class="fa-solid fa-play" aria-hidden="true"></i>
+                <span>Uruchom moją sekwencję</span>
+              </button>
+              <button type="button" class="btn btn-outline" id="clearCustomRoutineBtn" hidden>
+                <span>Wyczyść listę</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="custom-routine-list" id="customRoutineList">
+            <!-- Renderowane dynamicznie -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. INTERAKTYWNE STUDIO ODDECHU ==================== -->
+    <section class="section" id="oddech">
+      <div class="container">
+        <div class="breath-studio-card">
+          <div class="breath-studio-left">
+            <span class="eyebrow">5 terapeutycznych rytmów oddechowych</span>
+            <h2 class="section-title">
+              Studio <em>świadomego oddechu i nerwu błędnego</em>
+            </h2>
+            <p id="breathSubtitle" class="breath-desc">
+              Klasyczny rytm stymulujący nerw błędny i obniżający tętno spoczynkowe.
+            </p>
+
+            <div class="breath-mode-pills" id="breathModeBtns" role="tablist" aria-label="Wybierz protokół oddechowy"></div>
+
+            <div class="breath-controls-row">
+              <button type="button" class="btn btn-primary btn-lg" id="breathToggleBtn">
+                <i class="fa-solid fa-play" aria-hidden="true" id="breathToggleIcon"></i>
+                <span id="breathToggleLabel">Rozpocznij oddech</span>
+              </button>
+              <span class="breath-cycle-label" id="breathCycleCount">Cykl: 0 · Gotowość</span>
+            </div>
+          </div>
+
+          <div class="breath-studio-right" aria-live="polite">
+            <div class="breath-ring-outer" id="breathOrbRing" aria-hidden="true"></div>
+            <div class="breath-ring-inner" id="breathOrb">
+              <span class="breath-phase-txt" id="breathPhaseLabel">Spokojny oddech</span>
+              <span class="breath-sec-txt" id="breathTimerVal">4–2–6</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. O PRZESTRZENI + PALETY TONALNE NA DOLE ==================== -->
+    <section class="section section-alt" id="prowadzaca">
+      <div class="container author-and-tones-grid">
+        <div class="author-card">
+          <div class="author-photo-wrap">
+            <img
+              src="assets/photos/coastal-portrait.jpg"
+              alt="Anna Mikulewicz"
+              loading="lazy"
+            />
+          </div>
+          <div class="author-copy">
+            <span class="eyebrow">Anna Mikulewicz · Psychologia, Natura i Joga</span>
+            <h3>Bezpieczna praca z ciałem w Twoim własnym tempie</h3>
+            <p>
+               Każde ćwiczenie w tej bibliotece jest zaproszeniem, a nie obowiązkiem. Jeśli podczas którejkolwiek pozycji pojawi się dyskomfort, wybierz łagodną modyfikację opisaną w karcie lub przejdź do spokojnego odpoczynku.
+            </p>
+            <div class="author-links">
+              <a
+                href="assets/Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf"
+                download="Anna-Mikulewicz-Przewodnik-Uwaznosci.pdf"
+                class="btn btn-primary"
+              >
+                <i class="fa-solid fa-download" aria-hidden="true"></i>
+                <span>Pobierz Przewodnik PDF</span>
+              </a>
+              <a href="../www07/index.html" class="btn btn-outline">
+                <span>Strona główna Anny Mikulewicz →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tone-selector-card">
+          <span class="eyebrow">Spójny ton grafik i interfejsu</span>
+          <h3>Wybierz ton kolorystyczny biblioteki</h3>
+          <p>
+            Wszystkie 24 ilustracje pozycji dostosowują się automatycznie do wybranej palety, zachowując jednolity nastrój wizualny.
+          </p>
+          <div class="bottom-tone-list" id="bottomToneList" role="radiogroup" aria-label="Paleta tonalna"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="currentYear">2026</span> Anna Mikulewicz · Biblioteka Łagodnej Jogi i Ćwiczeń Regulacji (`www08/joga.html`)</span>
+      <div class="footer-nav">
+        <a href="#top">Góra ↑</a>
+        <a href="#sekwencje">Sekwencje</a>
+        <a href="#biblioteka">24 Pozycje</a>
+        <a href="#oddech">Oddech</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL SZCZEGÓŁÓW POZYCJI (#poseModal) ==================== -->
+  <div class="modal-overlay" id="poseModal" role="dialog" aria-modal="true" aria-labelledby="poseModalTitle" hidden>
+    <div class="modal-backdrop" id="poseModalBackdrop"></div>
+    <div class="modal-card">
+      <button type="button" class="icon-btn modal-close" id="poseModalClose" aria-label="Zamknij kartę pozycji">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <div class="pose-modal-illustration" id="poseModalSvg"></div>
+
+      <div class="modal-body">
+        <div class="pose-modal-meta-top">
+          <span class="eyebrow" id="poseModalCategory"></span>
+          <span class="pill-tag" id="poseModalTime"></span>
+        </div>
+
+        <h3 class="modal-title" id="poseModalTitle">Nazwa pozycji</h3>
+        <p class="pose-modal-sanskrit" id="poseModalSanskrit"></p>
+        <p class="modal-lead" id="poseModalSummary"></p>
+
+        <div class="pose-specs-grid">
+          <div class="spec-box">
+            <span>Obszar działania</span>
+            <strong id="poseModalFocus"></strong>
+          </div>
+          <div class="spec-box">
+            <span>Pomoce do praktyki</span>
+            <strong id="poseModalProps"></strong>
+          </div>
+          <div class="spec-box">
+            <span>Wskazówka oddechowa</span>
+            <strong id="poseModalBreath"></strong>
+          </div>
+        </div>
+
+        <div class="mechanism-box">
+          <h4>Dlaczego ta pozycja reguluje układ nerwowy</h4>
+          <p id="poseModalMechanism"></p>
+        </div>
+
+        <h4 class="steps-heading">Wykonanie krok po kroku</h4>
+        <ol class="pose-steps-list" id="poseModalSteps"></ol>
+
+        <div class="mod-box">
+          <strong><i class="fa-solid fa-feather-pointed" aria-hidden="true"></i> Łagodna modyfikacja:</strong>
+          <span id="poseModalMod"></span>
+        </div>
+
+        <div class="modal-footer-row">
+          <button type="button" class="btn btn-primary" id="poseModalPlayBtn">
+            <i class="fa-solid fa-play" aria-hidden="true"></i>
+            <span>Ćwicz tę pozycję z zegarem</span>
+          </button>
+          <button type="button" class="btn btn-outline" id="poseModalSaveBtn">
+            <i class="fa-solid fa-plus" aria-hidden="true"></i>
+            <span>Dodaj do mojej sekwencji</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== ODTWARZACZ PROWADZONEJ SESJI Z ZEGAREM (#playerModal) ==================== -->
+  <div class="modal-overlay player-overlay" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="playerPoseTitle" hidden>
+    <div class="modal-backdrop" id="playerBackdrop"></div>
+    <div class="player-card">
+      <div class="player-topbar">
+        <div>
+          <span class="eyebrow" id="playerSequenceName">Sesja prowadzona</span>
+          <strong class="player-step-indicator" id="playerStepCounter">Pozycja 1 z 4</strong>
+        </div>
+
+        <div class="player-top-actions">
+          <button type="button" class="bell-toggle-btn" id="playerBellBtn" aria-pressed="true" title="Delikatny dźwięk misy na koniec pozycji">
+            <i class="fa-solid fa-bell" aria-hidden="true"></i>
+            <span>Dźwięk misy: WŁ.</span>
+          </button>
+          <button type="button" class="icon-btn" id="playerCloseBtn" aria-label="Zakończ sesję">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="player-progress-track" aria-hidden="true">
+        <div class="player-progress-fill" id="playerProgressBar"></div>
+      </div>
+
+      <div class="player-main-grid">
+        <div class="player-visual-col">
+          <div class="player-svg-frame" id="playerSvgStage"></div>
+
+          <div class="player-timer-panel">
+            <div class="timer-clock" id="playerClock">04:00</div>
+            <div class="timer-controls">
+              <button type="button" class="icon-btn" id="playerPrevBtn" aria-label="Poprzednia pozycja">
+                <i class="fa-solid fa-backward-step" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="btn btn-primary player-play-btn" id="playerPlayPauseBtn">
+                <i class="fa-solid fa-pause" aria-hidden="true" id="playerPlayIcon"></i>
+                <span id="playerPlayLabel">Pauza</span>
+              </button>
+              <button type="button" class="btn btn-outline" id="playerPlus30Btn">+30s</button>
+              <button type="button" class="icon-btn" id="playerNextBtn" aria-label="Następna pozycja">
+                <i class="fa-solid fa-forward-step" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="player-guide-col">
+          <span class="pill-tag" id="playerSanskrit">Salamba Balasana</span>
+          <h3 class="player-pose-title" id="playerPoseTitle">Pozycja Dziecka na Wałku</h3>
+          <p class="player-breath-banner" id="playerBreathCue"></p>
+
+          <ol class="pose-steps-list compact" id="playerStepsList"></ol>
+
+          <div class="mod-box">
+            <strong>Wskazówka łagodności:</strong>
+            <span id="playerModText"></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-viewport" id="toastViewport" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/pose-illustrations.js" defer></script>
+  <script src="js/joga-data.js" defer></script>
+  <script src="js/joga-app.js" defer></script>
+</body>
+</html>
