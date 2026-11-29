@@ -1,6 +1,6 @@
 # 01 — Projekty WWW + Wspólne Skille
 
-Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkatalogach (`www01/`, `www02/`, …) oraz wspólne skille AI zainstalowane w katalogu głównym dla wszystkich projektów.
+Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkatalogach (`www01/`, `www02/`, `www03/`, …) oraz wspólne skille AI zainstalowane w katalogu głównym dla wszystkich projektów.
 
 ## Struktura repozytorium
 
@@ -8,6 +8,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 .
 ├── www01/              # Projekt 01 — Strona Reksio Team (wersja bazowa)
 ├── www02/              # Projekt 02 — Reksio Team (Emil Kowalski Design Engineering)
+├── www03/              # Projekt 03 — REKSIO Fight Team Skarszewy (autentyczne zdjęcia i media FB/IG)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -30,17 +31,27 @@ Udoskonalona wersja zbudowana wg zasad pakietu **`emilkowalski/skills`** (`emil-
 - [`www02/style.css`](www02/style.css) — krzywe `--ease-out` / `--ease-in-out` / `--ease-drawer`, półprzezroczyste krawędzie świetlne, size-specific tracking, `tabular-nums`, `:hover` zamknięte w `@media (hover: hover) and (pointer: fine)`, pełny `mobile-native`
 - [`www02/script.js`](www02/script.js) — płynny filtr `clip-path: inset(...)`, 0 ms na akcjach klawiatury (`←`/`→`), gesty `drag-to-dismiss` z `rubber-bandingiem` i progiem prędkości `> 0.11`, niejednorodny stagger
 
+### `www03/` — REKSIO Fight Team Skarszewy (Design Engineering + autentyczne media FB/IG)
+
+Wersja oparta na architekturze `www02`, zasilona oryginalnymi zdjęciami, rolkami i danymi **Stowarzyszenia REKSIO Fight Team Skarszewy** z oficjalnego profilu [Facebook](https://www.facebook.com/profile.php?id=100095186708608), [Instagram (`@reksio_fight_team`)](https://www.instagram.com/reksio_fight_team/) oraz licencji PZKb:
+
+- [`www03/index.html`](www03/index.html) — sylwetki trenerów Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek, realne sekcje (Kickboxing PZKb, Boks, Fitness & Kettlebell, Grupy Dziecięce), grafik Skarszewy + Starogard Gdański, wyniki turniejowe (Puchar DFN, MP PZKb, Fight Mode 2, GROMDA), sekcja `#media` z rolkami Instagram i kanałem Facebook oraz kontakt (Skarszewskie Centrum Sportu)
+- [`www03/style.css`](www03/style.css) — system animacji i mikrointerakcji z `www02` rozbudowany o karty mediów społecznościowych, pasmo wyników turniejowych, dwukolumnową kartę głównych trenerów i kadrowanie zdjęć klubowych
+- [`www03/script.js`](www03/script.js) — pełna obsługa zakładek `clip-path`, Lightboxa, formularza zapisów, drawer-gestures oraz Sonner toast
+- [`www03/assets/`](www03/assets/) — 9 lokalnych fotografii klubowych i turniejowych REKSIO Fight Team
+
 **Podgląd lokalny:**
 
 ```bash
 python3 -m http.server 8080
 # http://localhost:8080/www01/
 # http://localhost:8080/www02/
+# http://localhost:8080/www03/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/` itd.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/` itd.
 
-## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, …)
+## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
 W katalogu głównym (`.agents/skills/` oraz `.claude/skills/`) zainstalowane są dwa zestawy skilli działające we wszystkich podprojektach:
 
