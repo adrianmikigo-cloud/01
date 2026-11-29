@@ -14,6 +14,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www06/              # Projekt 06 — Anna Mikulewicz Architektura Siatki 0px (nowoczesny układ bez zaokrągleń, koncepcja na dole)
 ├── www07/              # Projekt 07 — Anna Mikulewicz Ekspozycja Wizualna (pełnoekranowa fotografia 100svh na stronie głównej)
 ├── www08/              # Projekt 08 — Biblioteka Łagodnej Jogi i Ćwiczeń Regulacji (joga.html, 24 ilustrowane pozycje w jednym tonie)
+├── www09/              # Projekt 09 — Atlas 30 Wymagających Asan, Miniatury (AI + Foto 1-Ton), Kompendium i Encyklopedia Jogi A–Ż
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -87,6 +88,14 @@ Rozbudowany, oddzielny system praktyki domowej i plenerowej w pliku głównym [`
 - [`www08/js/pose-illustrations.js`](www08/js/pose-illustrations.js) + [`www08/css/themes.css`](www08/css/themes.css) — **24 ręcznie rysowane, wektorowe ilustracje pozycji w jednym spójnym tonie**, dynamicznie reagujące na wybór jednej z 5 palet tonalnych (`Szałwia i Glinka`, `Ciepły Piasek`, `Leśny Mech Nocą`, `Kwarc Różany`, `Bałtycki Kamień` — 0 grafik generowanych AI)
 - [`www08/js/joga-data.js`](www08/js/joga-data.js) + [`www08/js/joga-app.js`](www08/js/joga-app.js) — pełne instrukcje krok po kroku, mechanizmy regulacji układu nerwowego, łagodne modyfikacje, zapis osobistej sekwencji w `localStorage` oraz 5-trybowe Studio Oddechu (`4–2–6`, `Westchnienie fizjologiczne`, `4–4–4–4`, `Koherencja 5–5`, `Wieczorny 4–6–8`)
 
+### `www09/` — Atlas 30 Wymagających Pozycji Jogi, Kompendium Wiedzy i Encyklopedia Pojęć A–Ż (`www09/joga.html`)
+
+Rozbudowana, kolekcjonerska edycja encyklopedyczno-treningowa w pliku głównym [`www09/joga.html`](www09/joga.html) (z przekierowaniem z [`www09/index.html`](www09/index.html)):
+
+- **2 spójne zestawy wizualne do wyboru + tryb Duet (`AI & Art` / `Foto 1-Ton` / `Duet`)**: 30 studyjnych fotografii pozycji pobranych z sieci i zharmonizowanych w jednym ciepłym tonie (`www09/assets/web-poses/` i `thumbs/`) oraz zestaw grafik artystycznych i wygenerowanych AI Studio w identycznym tonie (`www09/assets/ai-poses/`)
+- **Ściana 30 Miniatur (`#atlas-miniatur`) + Katalog 30 Asan I–IV stopnia (`#katalog-pozycji`)**: wymagające balanse na rękach (*Bakasana*, *Astavakrasana*, *Vasisthasana*, *Chaturanga*, *Navasana*), pozycje odwrócone (*Salamba Sirsasana*, *Pincha Mayurasana*, *Sarvangasana*, *Halasana*), wygięcia (*Urdhva Dhanurasana*, *Natarajasana*, *Eka Pada Rajakapotasana*, *Dhanurasana*, *Ustrasana*) oraz szpagat *Hanumanasana* i *Padmasana*
+- **Kompendium Wiedzy o Jodze (`#kompendium`) + Encyklopedia Pojęć A–Ż z wyszukiwarką (`#encyklopedia`)**: 8 członów Patańdżalego, porównanie 8 stylów jogi, biomechanika Bandh i Drishti, mapa 7 Czakr oraz **62 hasła encyklopedyczne** z natychmiastowym wyszukiwaniem, podświetlaniem fraz i klikalnymi miniaturami powiązanych asan
+
 **Podgląd lokalny:**
 
 ```bash
@@ -99,9 +108,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www06/
 # http://localhost:8080/www07/
 # http://localhost:8080/www08/joga.html
+# http://localhost:8080/www09/joga.html
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/`, `/www04/`, `/www05/`, `/www06/`, `/www07/` oraz `/www08/joga.html`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html` oraz `/www09/joga.html`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 

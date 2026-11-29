@@ -1,0 +1,637 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="travertine-sage" data-media-mode="ai">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atlas & Kompendium Jogi — 30 Pozycji, Miniatury i Encyklopedia A–Ż (www09)</title>
+  <meta
+    name="description"
+    content="Rozbudowany Atlas 30 pozycji jogi (balanse na rękach, inwersje, wygięcia, klasyczna Hatha i Vinyasa) z wyborem grafik AI oraz fotografii w jednym tonie, ścianą 30 miniatur, Kompendium Wiedzy o Jodze i Encyklopedią Pojęć A–Ż z wyszukiwarką."
+  />
+  <meta name="author" content="Anna Mikulewicz" />
+
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- FOUC Guard: natychmiastowy odczyt motywu kolorystycznego i trybu grafik -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("am-w09-theme");
+        if (t && ["travertine-sage", "obsidian-gold", "linen-clay", "mist-cedar", "lotus-silk"].indexOf(t) !== -1) {
+          document.documentElement.setAttribute("data-theme", t);
+        }
+        var m = localStorage.getItem("am-w09-media");
+        if (m && ["ai", "web", "duet"].indexOf(m) !== -1) {
+          document.documentElement.setAttribute("data-media-mode", m);
+        }
+      } catch (_) {}
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,600&family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/joga.css" />
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">Przejdź bezpośrednio do Atlasu i Kompendium Jogi</a>
+
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ==================== GÓRNA BELKA STUDYJNA ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Atlas i Kompendium Jogi — początek">
+        <span class="brand-mark" aria-hidden="true">ॐ</span>
+        <span class="brand-text">
+          <span class="brand-title">Atlas &amp; Kompendium Jogi</span>
+          <span class="brand-sub">30 Pozycji · Miniatury · Encyklopedia A–Ż</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" aria-label="Nawigacja główna">
+        <a href="#atlas-miniatur" class="nav-link">30 Miniatur</a>
+        <a href="#katalog-pozycji" class="nav-link">Pozycje</a>
+        <a href="#sekwencje" class="nav-link">Sekwencje</a>
+        <a href="#kompendium" class="nav-link">Kompendium</a>
+        <a href="#encyklopedia" class="nav-link">Encyklopedia A–Ż</a>
+        <a href="#pranajama" class="nav-link">Pranajama</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Globalny przełącznik trybu grafik pozycji (AI vs Fotografie z sieci w 1 tonie vs Duet) -->
+        <div class="media-seg" id="navMediaSwitch" role="radiogroup" aria-label="Wybierz rodzaj grafik pozycji">
+          <button type="button" class="media-seg-btn" role="radio" data-media-set="ai" aria-checked="true" title="Grafiki wygenerowane AI i ryciny artystyczne w jednym tonie">
+            <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+            <span>AI &amp; Art</span>
+          </button>
+          <button type="button" class="media-seg-btn" role="radio" data-media-set="web" aria-checked="false" title="Fotografie studyjne pobrane z sieci i zharmonizowane w jednym tonie">
+            <i class="fa-solid fa-camera" aria-hidden="true"></i>
+            <span>Foto 1-Ton</span>
+          </button>
+          <button type="button" class="media-seg-btn" role="radio" data-media-set="duet" aria-checked="false" title="Porównanie obok siebie: Fotografia + Grafika AI/Art">
+            <i class="fa-solid fa-columns" aria-hidden="true"></i>
+            <span>Duet</span>
+          </button>
+        </div>
+
+        <div class="tone-swatches" id="navThemeSwatches" role="radiogroup" aria-label="Wybierz ton kolorystyczny"></div>
+
+        <a href="#sekwencje" class="btn btn-routine-pill" id="navRoutineBtn">
+          <i class="fa-solid fa-layer-group" aria-hidden="true"></i>
+          <span>Plan</span>
+          <span class="routine-badge" id="routineCountBadge">0</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="mainContent">
+    <!-- ==================== HERO MONOGRAFICZNY ==================== -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker-row">
+            <span class="pill-tag">WYDANIE ROZSZERZONE · WWW09</span>
+            <span class="mono-meta">SANSKRYT · BIOMECHANIKA · FILOZOFIA</span>
+          </div>
+
+          <h1 class="hero-title">
+            Atlas <em>wymagających asan, kompendium wiedzy</em> i encyklopedia jogi
+          </h1>
+
+          <p class="hero-lead">
+            Kompletny przewodnik obejmujący <strong>30 szczegółowo rozpisanych pozycji</strong> — od fundamentalnych postaw i lotosu po wymagające balanse na rękach (<em>Bakasana, Astavakrasana</em>), inwersje (<em>Sirsasana, Pincha Mayurasana</em>) oraz głębokie wygięcia (<em>Urdhva Dhanurasana, Natarajasana</em>). Jednym kliknięciem przełączaj cały atlas pomiędzy <strong>grafikami AI/Art</strong> a <strong>fotografiami studyjnymi w jednym spójnym tonie</strong>.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#atlas-miniatur" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-grip" aria-hidden="true"></i>
+              <span>Zobacz 30 miniatur pozycji</span>
+            </a>
+            <a href="#encyklopedia" class="btn btn-outline btn-lg">
+              <i class="fa-solid fa-book-open" aria-hidden="true"></i>
+              <span>Encyklopedia pojęć A–Ż</span>
+            </a>
+            <button type="button" class="btn btn-ghost btn-lg" id="heroStartArmBalanceBtn">
+              <i class="fa-solid fa-play" aria-hidden="true"></i>
+              <span>Sesja Balansów i Siły</span>
+            </button>
+          </div>
+
+          <p class="ai-limit-note">
+            <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+            <span>
+              <strong>Zestaw grafik w jednym tonie:</strong> 30 fotografii studyjnych z sieci ujednoliconych kolorystycznie + 10 autorskich plansz wygenerowanych AI Studio (limit 10 generacji AI na turę) uzupełnionych 20 dopasowanymi rycinami gwaszowo-tuszowymi w identycznej tonacji.
+            </span>
+          </p>
+
+          <div class="hero-stats-grid">
+            <div class="stat-box">
+              <strong>30</strong>
+              <span>pozycji i miniatur (I–IV stopień)</span>
+            </div>
+            <div class="stat-box">
+              <strong>2 + Duet</strong>
+              <span>tryby wizualne (AI/Art i Foto 1-Ton)</span>
+            </div>
+            <div class="stat-box">
+              <strong>4</strong>
+              <span>działy Kompendium Wiedzy</span>
+            </div>
+            <div class="stat-box">
+              <strong>64</strong>
+              <span>hasła w Encyklopedii z wyszukiwarką</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Prawa kolumna Hero: Ekspozycja wybranych wymagających pozycji z natychmiastowym przełącznikiem AI / Foto -->
+        <div class="hero-showcase">
+          <div class="hero-stage-card">
+            <div class="hero-stage-media" id="heroStageMedia">
+              <img
+                id="heroMainImg"
+                src="assets/ai-poses/bakasana.jpg"
+                alt="Bakasana — Pozycja Kruka"
+                width="960"
+                height="720"
+              />
+              <span class="stage-corner-badge" id="heroStageBadge">AI STUDIO · POZIOM III</span>
+              <button type="button" class="stage-open-btn" id="heroOpenModalBtn">
+                <span>Anatomia i kroki</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <div class="hero-stage-caption">
+              <div>
+                <span class="mono-meta" id="heroPoseSanskrit">01 · Bakāsana · बकासन</span>
+                <h2 class="hero-pose-name" id="heroPoseTitle">Pozycja Kruka</h2>
+              </div>
+              <div class="hero-mini-mode-btns">
+                <button type="button" class="mini-pill" data-media-set="ai">Grafika AI</button>
+                <button type="button" class="mini-pill" data-media-set="web">Zdjęcie 1-Ton</button>
+              </div>
+            </div>
+
+            <!-- Pasek 6 miniatur szybkiego podglądu w Hero -->
+            <div class="hero-thumbs-row" id="heroThumbsRow" role="tablist" aria-label="Wybrane wymagające pozycje"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 1. WIZUALNY ATLAS 30 MINIATUR POZYCJI ==================== -->
+    <section class="section section-alt" id="atlas-miniatur">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Szybki przegląd wizualny · Contact Sheet</span>
+            <h2 class="section-title">
+              Ściana <em>30 miniatur pozycji jogi</em> w jednym tonie
+            </h2>
+          </div>
+
+          <div class="atlas-head-controls">
+            <div class="density-group" id="thumbDensitySwitch" role="radiogroup" aria-label="Rozmiar miniatur">
+              <button type="button" class="density-btn" role="radio" data-density="compact" aria-checked="false">
+                Drobne (10 w rzędzie)
+              </button>
+              <button type="button" class="density-btn" role="radio" data-density="regular" aria-checked="true">
+                Klasyczne (6 w rzędzie)
+              </button>
+              <button type="button" class="density-btn" role="radio" data-density="large" aria-checked="false">
+                Większe (5 w rzędzie)
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="thumbnails-wall density-regular" id="thumbnailsWall">
+          <!-- 30 interaktywnych miniatur renderowanych z js/poses-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 2. GŁÓWNY KATALOG 30 SZCZEGÓŁOWYCH POZYCJI ==================== -->
+    <section class="section" id="katalog-pozycji">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Szczegółowa biomechanika, Bandhy i Drishti</span>
+            <h2 class="section-title">
+              Katalog <em>30 asan — od fundamentów po mistrzostwo</em>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Przełączaj widok kart pomiędzy ilustracjami AI/Art, ujednoliconymi fotografiami z sieci oraz trybem porównawczym Duet. Filtruj według trudności (I–IV), grupy anatomicznej lub wyszukaj po nazwie polskiej i sanskryckiej.
+          </p>
+        </div>
+
+        <!-- Pasek trybu wizualnego + poziomów zaawansowania -->
+        <div class="filter-bar-top">
+          <div class="level-pills" id="levelFilterBar" role="radiogroup" aria-label="Poziom trudności"></div>
+
+          <div class="special-toggles">
+            <button type="button" class="chip-toggle" id="onlyPureAiBtn" aria-pressed="false">
+              <i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i>
+              <span>Tylko wygenerowane AI Studio (10)</span>
+            </button>
+            <button type="button" class="chip-toggle" id="onlySavedBtn" aria-pressed="false">
+              <i class="fa-regular fa-bookmark" aria-hidden="true"></i>
+              <span>W moim planie</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Zakładki rodzin anatomicznych z animowanym clip-path + wyszukiwarka -->
+        <div class="toolbar-row">
+          <div class="tabs-shell" id="catTabsShell">
+            <div class="tabs-bar" id="catFilterBar" role="tablist" aria-label="Grupy anatomiczne asan"></div>
+            <div class="tabs-overlay" id="catFilterOverlay" aria-hidden="true"></div>
+          </div>
+
+          <div class="search-box">
+            <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+            <input
+              type="search"
+              id="poseSearchInput"
+              placeholder="Szukaj asany, mięśni lub sanskrytu (np. kruk, psoas, sirsasana)..."
+              aria-label="Szukaj pozycji w katalogu"
+            />
+          </div>
+        </div>
+
+        <div class="results-meta-row">
+          <span id="poseResultsCounter">Wyświetlono 30 z 30 pozycji</span>
+          <button type="button" class="reset-link" id="resetPoseFiltersBtn" hidden>
+            Wyczyść filtry i pokaż wszystkie 30 pozycji
+          </button>
+        </div>
+
+        <div class="poses-grid" id="posesGrid">
+          <!-- 30 kart pozycji renderowanych dynamicznie -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 3. SEKWENCJE PROGRESYWNE + WŁASNY PLAN ==================== -->
+    <section class="section section-alt" id="sekwencje">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Praktyka krok po kroku z zegarem i misą</span>
+            <h2 class="section-title">
+              6 ułożonych sekwencji <em>oraz Twój osobisty plan</em>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Każdy program wyświetla pasek pięciu miniatur wchodzących w skład sesji. Uruchom odtwarzacz krok po kroku lub zbuduj własny zestaw treningowy.
+          </p>
+        </div>
+
+        <div class="sequences-grid" id="sequencesGrid">
+          <!-- 6 kart sekwencji z paskiem 5 miniatur -->
+        </div>
+
+        <!-- Kreator własnej sekwencji -->
+        <div class="routine-panel" id="kreator">
+          <div class="routine-panel-head">
+            <div>
+              <span class="eyebrow">Twój zestaw praktyki</span>
+              <h3 class="routine-title">Moja wybrana sekwencja asan</h3>
+              <p class="routine-meta" id="customRoutineMeta"></p>
+            </div>
+            <div class="routine-actions">
+              <button type="button" class="btn btn-primary" id="startCustomRoutineBtn">
+                <i class="fa-solid fa-play" aria-hidden="true"></i>
+                <span>Uruchom moją sekwencję</span>
+              </button>
+              <button type="button" class="btn btn-outline" id="clearCustomRoutineBtn">
+                <span>Wyczyść</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="routine-strip" id="customRoutineList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 4. KOMPENDIUM WIEDZY O JODZE ==================== -->
+    <section class="section" id="kompendium">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Teoria, tradycja i nauka o ruchu</span>
+            <h2 class="section-title">
+              Kompendium <em>wiedzy o jodze</em>
+            </h2>
+          </div>
+          <p class="section-lead">
+            Cztery filary głębokiego rozumienia praktyki: 8 członów Patańdżalego, porównanie 8 głównych stylów jogi z miniaturami reprezentatywnych asan, biomechanika Bandh i Drishti oraz mapa 7 Czakr.
+          </p>
+        </div>
+
+        <div class="compendium-nav" id="compendiumTabBar" role="tablist" aria-label="Działy Kompendium Wiedzy"></div>
+
+        <div class="compendium-stage" id="compendiumStage">
+          <!-- Renderowane dynamicznie z js/compendium-data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 5. ENCYKLOPEDIA POJĘĆ JOGI A–Ż Z WYSZUKIWARKĄ ==================== -->
+    <section class="section section-alt" id="encyklopedia">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="eyebrow">Leksykon sanskrycki, filozoficzny i anatomiczny</span>
+            <h2 class="section-title">
+              Encyklopedia <em>pojęć jogi A–Ż</em> z wyszukiwarką
+            </h2>
+          </div>
+          <p class="section-lead">
+            64 opracowane hasła od <em>Adho</em> i <em>Ahimsy</em> po <em>Uddiyana Bandhę</em> i <em>Ujjayi</em>. Naucz się rozszyfrowywać sanskryckie nazwy pozycji i klikaj miniatury powiązanych asan bezpośrednio w hasłach.
+          </p>
+        </div>
+
+        <!-- Panel wyszukiwarki encyklopedycznej + indeks A-Ż + dziedziny -->
+        <div class="encyclopedia-controls">
+          <div class="ency-search-row">
+            <div class="ency-search-input-wrap">
+              <i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+              <input
+                type="search"
+                id="encySearchInput"
+                placeholder="Wpisz pojęcie, rdzeń sanskrycki lub temat (np. bandha, kumbhaka, parivrtta, psoas, sutry)..."
+                aria-label="Przeszukaj Encyklopedię Jogi"
+              />
+              <button type="button" class="ency-clear-btn" id="encyClearBtn" hidden aria-label="Wyczyść wyszukiwanie">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+              </button>
+            </div>
+            <span class="ency-count-badge" id="encyCountLabel">64 z 64 haseł</span>
+          </div>
+
+          <div class="ency-domains-row" id="encyDomainBar" role="radiogroup" aria-label="Dziedziny encyklopedii"></div>
+
+          <div class="ency-alpha-bar" id="encyAlphaBar" role="radiogroup" aria-label="Indeks alfabetyczny A–Ż"></div>
+        </div>
+
+        <div class="encyclopedia-grid" id="encyclopediaGrid">
+          <!-- 62 karty haseł z podświetleniem wyszukiwanej frazy i miniaturami asan -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 6. STUDIO KLASYCZNEJ PRANAJAMY ==================== -->
+    <section class="section" id="pranajama">
+      <div class="container">
+        <div class="breath-card">
+          <div class="breath-left">
+            <span class="eyebrow">Prāṇāyāma · Czwarty człon jogi</span>
+            <h2 class="section-title">
+              Interaktywne <em>studio oddechu i retencji Kumbhaka</em>
+            </h2>
+            <p class="breath-sanskrit" id="breathSanskritLabel">Ujjāyī Prāṇāyāma</p>
+            <p class="breath-desc" id="breathSubtitle">
+              Lekko zwężona głośnia tworzy oceaniczny szum, rozgrzewa wnętrze ciała i stabilizuje trudne asany.
+            </p>
+
+            <div class="breath-pills" id="breathModeBtns" role="tablist" aria-label="Wybierz technikę Pranajamy"></div>
+
+            <div class="breath-actions">
+              <button type="button" class="btn btn-primary btn-lg" id="breathToggleBtn">
+                <i class="fa-solid fa-play" aria-hidden="true" id="breathToggleIcon"></i>
+                <span id="breathToggleLabel">Rozpocznij praktykę oddechu</span>
+              </button>
+              <span class="mono-meta" id="breathCycleCount">Cykl: 0 · Gotowość</span>
+            </div>
+          </div>
+
+          <div class="breath-right" aria-live="polite">
+            <div class="breath-mandala-ring" id="breathOrbRing" aria-hidden="true"></div>
+            <div class="breath-orb" id="breathOrb">
+              <span class="breath-phase" id="breathPhaseLabel">Ujjayi</span>
+              <span class="breath-timer" id="breathTimerVal">5–5</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 7. PALETY TONALNE I PROWADZĄCA ==================== -->
+    <section class="section section-alt" id="palety">
+      <div class="container bottom-studio-grid">
+        <div class="curator-card">
+          <div class="curator-photo">
+            <img src="assets/photos/yoga-meditation.jpg" alt="Anna Mikulewicz — praktyka jogi i uważności" loading="lazy" />
+          </div>
+          <div class="curator-copy">
+            <span class="eyebrow">Kurator Przestrzeni · Anna Mikulewicz</span>
+            <h3>Mądrość ruchu: siła <em>Sthira</em> i łagodność <em>Sukha</em></h3>
+            <p>
+              Niezależnie od tego, czy praktykujesz regeneracyjny skłon, czy budujesz balans na przedramionach — prawdziwym wyznacznikiem zaawansowania w jodze jest spokojny oddech i życzliwość wobec własnego ciała.
+            </p>
+            <div class="curator-btns">
+              <a
+                href="assets/Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf"
+                download="Anna-Mikulewicz-Przewodnik-Uwaznosci.pdf"
+                class="btn btn-primary"
+              >
+                <i class="fa-solid fa-download" aria-hidden="true"></i>
+                <span>Pobierz Przewodnik PDF</span>
+              </a>
+              <a href="../www08/joga.html" class="btn btn-outline">
+                <span>Łagodna wersja wektorowa (www08) →</span>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="tones-card">
+          <span class="eyebrow">Harmonizacja kolorystyczna</span>
+          <h3>5 palet wspólnego tonu</h3>
+          <p>
+            Zmiana motywu przełącza jednocześnie kolorystykę interfejsu oraz subtelny filtr tonalny wszystkich fotografii i grafik AI.
+          </p>
+          <div class="bottom-tone-list" id="bottomToneList" role="radiogroup" aria-label="Paleta tonalna"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>© <span id="currentYear">2026</span> Anna Mikulewicz · Atlas, Kompendium i Encyklopedia Jogi (`www09/joga.html`)</span>
+      <div class="footer-links">
+        <a href="#top">Góra ↑</a>
+        <a href="#atlas-miniatur">30 Miniatur</a>
+        <a href="#katalog-pozycji">Pozycje</a>
+        <a href="#kompendium">Kompendium</a>
+        <a href="#encyklopedia">Encyklopedia</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL SZCZEGÓŁÓW I PORÓWNANIA GRAFIK POZYCJI (#poseModal) ==================== -->
+  <div class="modal-overlay" id="poseModal" role="dialog" aria-modal="true" aria-labelledby="poseModalTitle" hidden>
+    <div class="modal-backdrop" id="poseModalBackdrop"></div>
+    <div class="modal-card">
+      <button type="button" class="icon-btn modal-close" id="poseModalClose" aria-label="Zamknij kartę pozycji">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+
+      <!-- Podwójna prezentacja wizualna w jednym tonie: Grafika AI/Art + Fotografia Studyjna -->
+      <div class="pose-modal-dual-media">
+        <figure class="modal-media-pane">
+          <img id="poseModalAiImg" src="" alt="" />
+          <figcaption id="poseModalAiCaption">Ilustracja AI Studio</figcaption>
+        </figure>
+        <figure class="modal-media-pane">
+          <img id="poseModalWebImg" src="" alt="" class="web-toned-img" />
+          <figcaption>Fotografia studyjna (wspólny ton)</figcaption>
+        </figure>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-top-badges">
+          <span class="eyebrow" id="poseModalCategory"></span>
+          <span class="pill-tag" id="poseModalLevel"></span>
+        </div>
+
+        <h3 class="modal-title" id="poseModalTitle">Nazwa pozycji</h3>
+        <p class="modal-sanskrit-line">
+          <strong id="poseModalSanskrit"></strong> · <span id="poseModalDevanagari"></span> — <em id="poseModalMeaning"></em>
+        </p>
+
+        <p class="modal-lead" id="poseModalSummary"></p>
+
+        <div class="anatomy-specs-grid">
+          <div class="spec-item">
+            <span>Punkt wzroku (Drishti)</span>
+            <strong id="poseModalDrishti"></strong>
+          </div>
+          <div class="spec-item">
+            <span>Zamki (Bandha)</span>
+            <strong id="poseModalBandha"></strong>
+          </div>
+          <div class="spec-item">
+            <span>Centrum (Czakra)</span>
+            <strong id="poseModalChakra"></strong>
+          </div>
+          <div class="spec-item">
+            <span>Zaangażowane struktury</span>
+            <strong id="poseModalMuscles"></strong>
+          </div>
+          <div class="spec-item">
+            <span>Pozycja przygotowawcza</span>
+            <strong id="poseModalPrep"></strong>
+          </div>
+          <div class="spec-item">
+            <span>Kontr-pozycja (Pratikriyasana)</span>
+            <strong id="poseModalCounter"></strong>
+          </div>
+        </div>
+
+        <h4 class="steps-heading">Technika wejścia i oś anatomiczna krok po kroku</h4>
+        <ol class="pose-steps-list" id="poseModalSteps"></ol>
+
+        <div class="safety-box">
+          <strong><i class="fa-solid fa-shield-heart" aria-hidden="true"></i> Bezpieczeństwo i wskazówki biomechaniczne:</strong>
+          <p id="poseModalSafety"></p>
+        </div>
+
+        <div class="modal-footer-btns">
+          <button type="button" class="btn btn-primary" id="poseModalPlayBtn">
+            <i class="fa-solid fa-play" aria-hidden="true"></i>
+            <span>Praktykuj pozycję z zegarem</span>
+          </button>
+          <button type="button" class="btn btn-outline" id="poseModalSaveBtn">
+            <i class="fa-solid fa-plus" aria-hidden="true"></i>
+            <span>Dodaj do mojego planu</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== MODAL ODTWARZACZA SESJI Z ZEGAREM (#playerModal) ==================== -->
+  <div class="modal-overlay" id="playerModal" role="dialog" aria-modal="true" aria-labelledby="playerPoseTitle" hidden>
+    <div class="modal-backdrop" id="playerBackdrop"></div>
+    <div class="player-card">
+      <div class="player-topbar">
+        <div>
+          <span class="eyebrow" id="playerSequenceName">Sesja prowadzona</span>
+          <strong class="player-step-txt" id="playerStepCounter">Pozycja 1 z 5</strong>
+        </div>
+        <div class="player-top-actions">
+          <button type="button" class="chip-toggle" id="playerBellBtn" aria-pressed="true">
+            <i class="fa-solid fa-bell" aria-hidden="true"></i>
+            <span>Dźwięk misy: WŁ.</span>
+          </button>
+          <button type="button" class="icon-btn" id="playerCloseBtn" aria-label="Zamknij odtwarzacz">
+            <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="player-progress-track" aria-hidden="true">
+        <div class="player-progress-fill" id="playerProgressBar"></div>
+      </div>
+
+      <div class="player-grid">
+        <div class="player-visual-col">
+          <div class="player-img-wrap">
+            <img id="playerPoseImg" src="" alt="" />
+          </div>
+          <div class="player-timer-box">
+            <div class="timer-clock" id="playerClock">01:15</div>
+            <div class="timer-controls">
+              <button type="button" class="icon-btn" id="playerPrevBtn" aria-label="Poprzednia pozycja">
+                <i class="fa-solid fa-backward-step" aria-hidden="true"></i>
+              </button>
+              <button type="button" class="btn btn-primary" id="playerPlayPauseBtn">
+                <i class="fa-solid fa-pause" aria-hidden="true" id="playerPlayIcon"></i>
+                <span id="playerPlayLabel">Pauza</span>
+              </button>
+              <button type="button" class="btn btn-outline" id="playerPlus30Btn">+30s</button>
+              <button type="button" class="icon-btn" id="playerNextBtn" aria-label="Następna pozycja">
+                <i class="fa-solid fa-forward-step" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="player-guide-col">
+          <span class="pill-tag" id="playerSanskrit">01 · Bakāsana</span>
+          <h3 class="player-pose-title" id="playerPoseTitle">Pozycja Kruka</h3>
+          <p class="player-drishti-bar" id="playerMetaCue"></p>
+          <ol class="pose-steps-list compact" id="playerStepsList"></ol>
+          <div class="safety-box">
+            <strong>Wskazówka bezpieczeństwa:</strong>
+            <p id="playerSafetyText"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-viewport" id="toastViewport" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="js/poses-data.js" defer></script>
+  <script src="js/compendium-data.js" defer></script>
+  <script src="js/joga-app.js" defer></script>
+</body>
+</html>
