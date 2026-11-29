@@ -1,0 +1,190 @@
+/* ==========================================================================
+   ANNA MIKULEWICZ — ARCHITEKTURA SIATKI 0PX (www06/css/themes.css)
+   5 nowoczesnych palet architektonicznych (zero zaokrągleń, czyste linie 1px):
+   1. stone    — Surowy Kamień i Grafit (domyślny modernistyczny jasny)
+   2. obsidian — Czarny Monolit (galeryjna czerń i mineralna szałwia)
+   3. concrete — Chłodny Beton i Stal (nordycki łupek i głęboki błękit)
+   4. plaster  — Wapienny Tynk i Terakota (architektura śródziemnomorska)
+   5. pine-ink — Leśny Atrament i Mosiądz (nocna zieleń i szczotkowany metal)
+   ========================================================================== */
+
+:root,
+[data-theme="stone"] {
+  color-scheme: light;
+  --bg-primary: #f3f2ee;
+  --bg-secondary: #e8e6df;
+  --bg-surface: #faf9f6;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(243, 242, 238, 0.92);
+  --bg-glass-strong: rgba(250, 249, 246, 0.98);
+
+  --text-primary: #111312;
+  --text-secondary: #3b413e;
+  --text-muted: #666e69;
+  --text-on-accent: #faf9f6;
+
+  --accent: #1d4437;
+  --accent-hover: #132f26;
+  --accent-warm: #9e553b;
+  --accent-soft: rgba(29, 68, 55, 0.08);
+  --accent-warm-soft: rgba(158, 85, 59, 0.1);
+  --accent-border: rgba(29, 68, 55, 0.38);
+
+  --border-subtle: rgba(17, 19, 18, 0.14);
+  --border-strong: rgba(17, 19, 18, 0.32);
+  --shadow-card: 0 16px 36px -22px rgba(17, 19, 18, 0.16);
+  --shadow-float: 0 28px 60px -18px rgba(17, 19, 18, 0.28);
+  --photo-tint: rgba(17, 19, 18, 0.03);
+  --scrim: rgba(10, 12, 11, 0.68);
+  --danger: #b4322a;
+  --success: #1d6348;
+}
+
+[data-theme="obsidian"] {
+  color-scheme: dark;
+  --bg-primary: #0c0e0d;
+  --bg-secondary: #131715;
+  --bg-surface: #171c1a;
+  --bg-elevated: #1e2522;
+  --bg-glass: rgba(12, 14, 13, 0.92);
+  --bg-glass-strong: rgba(23, 28, 26, 0.98);
+
+  --text-primary: #f1f3f0;
+  --text-secondary: #b6beb9;
+  --text-muted: #7c8680;
+  --text-on-accent: #0b0f0d;
+
+  --accent: #8eb8a2;
+  --accent-hover: #a7ccb9;
+  --accent-warm: #d49b6a;
+  --accent-soft: rgba(142, 184, 162, 0.12);
+  --accent-warm-soft: rgba(212, 155, 106, 0.13);
+  --accent-border: rgba(142, 184, 162, 0.4);
+
+  --border-subtle: rgba(241, 243, 240, 0.14);
+  --border-strong: rgba(241, 243, 240, 0.32);
+  --shadow-card: 0 18px 40px -20px rgba(0, 0, 0, 0.65);
+  --shadow-float: 0 28px 64px -16px rgba(0, 0, 0, 0.8);
+  --photo-tint: rgba(0, 0, 0, 0.12);
+  --scrim: rgba(4, 6, 5, 0.82);
+  --danger: #ef766d;
+  --success: #79cfa4;
+}
+
+[data-theme="concrete"] {
+  color-scheme: light;
+  --bg-primary: #eceff1;
+  --bg-secondary: #dfe5e8;
+  --bg-surface: #f7f9fa;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(236, 239, 241, 0.92);
+  --bg-glass-strong: rgba(247, 249, 250, 0.98);
+
+  --text-primary: #10171d;
+  --text-secondary: #3a4954;
+  --text-muted: #647581;
+  --text-on-accent: #f7f9fa;
+
+  --accent: #1b4357;
+  --accent-hover: #12303f;
+  --accent-warm: #9e6f43;
+  --accent-soft: rgba(27, 67, 87, 0.09);
+  --accent-warm-soft: rgba(158, 111, 67, 0.11);
+  --accent-border: rgba(27, 67, 87, 0.36);
+
+  --border-subtle: rgba(16, 23, 29, 0.14);
+  --border-strong: rgba(16, 23, 29, 0.32);
+  --shadow-card: 0 16px 36px -22px rgba(16, 23, 29, 0.16);
+  --shadow-float: 0 28px 60px -18px rgba(16, 23, 29, 0.26);
+  --photo-tint: rgba(16, 23, 29, 0.03);
+  --scrim: rgba(9, 15, 20, 0.68);
+  --danger: #b4322a;
+  --success: #1f6659;
+}
+
+[data-theme="plaster"] {
+  color-scheme: light;
+  --bg-primary: #f4ede3;
+  --bg-secondary: #e9dfd1;
+  --bg-surface: #fbf8f3;
+  --bg-elevated: #ffffff;
+  --bg-glass: rgba(244, 237, 227, 0.92);
+  --bg-glass-strong: rgba(251, 248, 243, 0.98);
+
+  --text-primary: #1a1411;
+  --text-secondary: #4c4038;
+  --text-muted: #78695e;
+  --text-on-accent: #fbf8f3;
+
+  --accent: #96422b;
+  --accent-hover: #793320;
+  --accent-warm: #43573b;
+  --accent-soft: rgba(150, 66, 43, 0.09);
+  --accent-warm-soft: rgba(67, 87, 59, 0.11);
+  --accent-border: rgba(150, 66, 43, 0.36);
+
+  --border-subtle: rgba(26, 20, 17, 0.14);
+  --border-strong: rgba(26, 20, 17, 0.32);
+  --shadow-card: 0 16px 36px -22px rgba(38, 24, 16, 0.17);
+  --shadow-float: 0 28px 60px -18px rgba(38, 24, 16, 0.27);
+  --photo-tint: rgba(26, 20, 17, 0.03);
+  --scrim: rgba(18, 13, 10, 0.68);
+  --danger: #b02d25;
+  --success: #356644;
+}
+
+[data-theme="pine-ink"] {
+  color-scheme: dark;
+  --bg-primary: #0f1714;
+  --bg-secondary: #14201b;
+  --bg-surface: #192721;
+  --bg-elevated: #20322a;
+  --bg-glass: rgba(15, 23, 20, 0.92);
+  --bg-glass-strong: rgba(25, 39, 33, 0.98);
+
+  --text-primary: #edf1ec;
+  --text-secondary: #b4c2b8;
+  --text-muted: #7e9084;
+  --text-on-accent: #0f1714;
+
+  --accent: #cca068;
+  --accent-hover: #dfc693;
+  --accent-warm: #87b398;
+  --accent-soft: rgba(204, 160, 104, 0.13);
+  --accent-warm-soft: rgba(135, 179, 152, 0.13);
+  --accent-border: rgba(204, 160, 104, 0.4);
+
+  --border-subtle: rgba(237, 241, 236, 0.14);
+  --border-strong: rgba(237, 241, 236, 0.32);
+  --shadow-card: 0 18px 40px -20px rgba(0, 0, 0, 0.62);
+  --shadow-float: 0 28px 64px -16px rgba(0, 0, 0, 0.78);
+  --photo-tint: rgba(0, 0, 0, 0.12);
+  --scrim: rgba(6, 10, 8, 0.8);
+  --danger: #ef786f;
+  --success: #7fd1a6;
+}
+
+html.theme-transitioning,
+html.theme-transitioning body,
+html.theme-transitioning .navbar,
+html.theme-transitioning .pillar-card,
+html.theme-transitioning .session-card,
+html.theme-transitioning .practice-card,
+html.theme-transitioning .journal-card,
+html.theme-transitioning .journey-card,
+html.theme-transitioning .faq-item,
+html.theme-transitioning .concept-card,
+html.theme-transitioning .bottom-dock {
+  transition:
+    background-color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    color 220ms cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 220ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root,
+  [data-theme] {
+    --bg-glass: var(--bg-surface);
+    --bg-glass-strong: var(--bg-elevated);
+  }
+}
