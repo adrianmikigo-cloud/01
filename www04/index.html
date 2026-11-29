@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" id="metaThemeColor" content="#09090b" />
+  <title>Anna Mikulewicz — Personal Portfolio · Digital Business Card · CV</title>
+  <meta
+    name="description"
+    content="Anna Mikulewicz — nowoczesna wizytówka cyfrowa, portfolio osobiste, interaktywne CV oraz centrum profili społecznościowych w stylistyce Dark Editorial & Minimal Premium."
+  />
+  <meta property="og:title" content="Anna Mikulewicz — Personal Portfolio & Online CV" />
+  <meta
+    property="og:description"
+    content="Poznaj profil, umiejętności, przykładowe projekty (DEMO) oraz kanały kontaktu Anny Mikulewicz."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/photos/hero-portrait.jpg" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <!-- Zapobieganie migotaniu motywu (FOUC) przed pierwszym renderowaniem -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem("am-portfolio-theme");
+        var allowed = ["dark", "light", "midnight", "warm", "electric"];
+        var theme = allowed.indexOf(saved) !== -1 ? saved : "dark";
+        document.documentElement.setAttribute("data-theme", theme);
+        var colors = {
+          dark: "#09090b",
+          light: "#fafafa",
+          midnight: "#070e1c",
+          warm: "#f5efe6",
+          electric: "#0d0f13"
+        };
+        var meta = document.getElementById("metaThemeColor");
+        if (meta && colors[theme]) meta.setAttribute("content", colors[theme]);
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Google Fonts: Syne (Display Uppercase) + Manrope (Body & Tabular UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Ikony Font Awesome 6 -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css"
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#about">Przejdź do treści głównej</a>
+
+  <!-- Górny wskaźnik postępu przewijania -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Subtelne tło editorial (delikatna siatka architektoniczna + miękkie światło) -->
+  <div class="ambient-bg" aria-hidden="true">
+    <div class="ambient-grid"></div>
+    <div class="ambient-orb ambient-orb-1"></div>
+    <div class="ambient-orb ambient-orb-2"></div>
+  </div>
+
+  <!-- ==================== NAWIGACJA (STICKY GLASSMORPHISM) ==================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand" aria-label="Anna Mikulewicz — powrót na górę strony">
+        <span class="brand-monogram" aria-hidden="true">AM</span>
+        <span class="brand-text">
+          <span class="brand-name">ANNA MIKULEWICZ</span>
+          <span class="brand-sub">PORTFOLIO · CV</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Nawigacja główna">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#portfolio" class="nav-link">Portfolio</a>
+        <a href="#links" class="nav-link">Links</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Przełącznik 5 motywów kolorystycznych -->
+        <div class="theme-switcher" id="themeSwitcher">
+          <button
+            type="button"
+            class="theme-trigger"
+            id="themeTrigger"
+            aria-haspopup="listbox"
+            aria-expanded="false"
+            aria-controls="themeMenu"
+            aria-label="Zmień motyw kolorystyczny strony"
+          >
+            <span class="theme-swatch-dot" id="themeActiveDot" aria-hidden="true"></span>
+            <span class="theme-trigger-label" id="themeActiveLabel">Dark</span>
+            <i class="fa-solid fa-chevron-down theme-chevron" aria-hidden="true"></i>
+          </button>
+
+          <div
+            class="theme-popover"
+            id="themeMenu"
+            role="listbox"
+            aria-label="Wybór motywu kolorystycznego"
+            hidden
+          >
+            <div class="theme-popover-head">
+              <span>MOTYW KOLORYSTYCZNY</span>
+              <span class="theme-count">5</span>
+            </div>
+            <div class="theme-options" id="themeOptions">
+              <!-- Wypełniane z js/theme-switcher.js -->
+            </div>
+          </div>
+        </div>
+
+        <a
+          href="assets/Anna-Mikulewicz-CV-DEMO.pdf"
+          download="Anna-Mikulewicz-CV-DEMO.pdf"
+          class="btn btn-outline btn-sm nav-cv-btn"
+        >
+          <i class="fa-solid fa-arrow-down" aria-hidden="true"></i>
+          <span>CV PDF</span>
+        </a>
+
+        <!-- Przycisk Hamburger (Mobile) -->
+        <button
+          type="button"
+          class="hamburger"
+          id="hamburger"
+          aria-label="Otwórz menu nawigacji"
+          aria-expanded="false"
+          aria-controls="mobileDrawer"
+        >
+          <span class="hamburger-bar"></span>
+          <span class="hamburger-bar"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Niezależny mobilny panel nawigacji (poza <header> dla 100% płynności na iOS/Android) -->
+  <div class="drawer-scrim" id="drawerScrim" hidden></div>
+  <aside
+    class="mobile-drawer"
+    id="mobileDrawer"
+    aria-label="Menu mobilne"
+    aria-hidden="true"
+  >
+    <div class="drawer-top">
+      <div class="brand">
+        <span class="brand-monogram" aria-hidden="true">AM</span>
+        <span class="brand-text">
+          <span class="brand-name">ANNA MIKULEWICZ</span>
+          <span class="brand-sub">DIGITAL PORTFOLIO</span>
+        </span>
+      </div>
+      <button
+        type="button"
+        class="drawer-close"
+        id="drawerClose"
+        aria-label="Zamknij menu nawigacji"
+      >
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+    </div>
+
+    <nav class="drawer-links" aria-label="Sekcje strony">
+      <a href="#about" class="drawer-link"><span>01</span> About</a>
+      <a href="#skills" class="drawer-link"><span>02</span> Skills</a>
+      <a href="#experience" class="drawer-link"><span>03</span> Experience</a>
+      <a href="#portfolio" class="drawer-link"><span>04</span> Portfolio</a>
+      <a href="#links" class="drawer-link"><span>05</span> Links</a>
+      <a href="#contact" class="drawer-link"><span>06</span> Contact</a>
+    </nav>
+
+    <div class="drawer-themes">
+      <p class="drawer-kicker">MOTYW KOLORYSTYCZNY</p>
+      <div class="drawer-theme-pills" id="drawerThemePills">
+        <!-- Wypełniane z js/theme-switcher.js -->
+      </div>
+    </div>
+
+    <div class="drawer-footer">
+      <a
+        href="assets/Anna-Mikulewicz-CV-DEMO.pdf"
+        download="Anna-Mikulewicz-CV-DEMO.pdf"
+        class="btn btn-primary btn-block"
+      >
+        <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+        <span>DOWNLOAD CV (PDF)</span>
+      </a>
+    </div>
+  </aside>
+
+  <main id="mainContent">
+    <!-- ==================== 00 / HERO ==================== -->
+    <section class="hero" id="hero" aria-labelledby="heroHeading">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-status hero-enter hero-enter-1">
+            <span class="status-pulse" aria-hidden="true"></span>
+            <span id="heroStatusText">AVAILABLE FOR OPPORTUNITIES</span>
+          </div>
+
+          <p class="hero-overline hero-enter hero-enter-2">
+            PERSONAL PORTFOLIO · DIGITAL BUSINESS CARD · ONLINE CV
+          </p>
+
+          <h1 class="hero-title hero-enter hero-enter-2" id="heroHeading">
+            <span class="hero-name">ANNA MIKULEWICZ</span>
+            <span class="hero-statement">CREATIVE VISION. <span class="text-accent">MODERN CRAFT.</span></span>
+          </h1>
+
+          <p class="hero-lead hero-enter hero-enter-3">
+            Łączę estetykę <strong>Dark Editorial</strong>, uważną komunikację oraz nowoczesne narzędzia cyfrowe.
+            Poznaj moje podejście, umiejętności, przykładowe projekty i najważniejsze profile w jednym miejscu.
+          </p>
+
+          <div class="hero-cta hero-enter hero-enter-4">
+            <a href="#about" class="btn btn-primary btn-lg" data-magnetic>
+              <span>ABOUT ME</span>
+              <i class="fa-solid fa-arrow-down-long" aria-hidden="true"></i>
+            </a>
+            <a
+              href="assets/Anna-Mikulewicz-CV-DEMO.pdf"
+              download="Anna-Mikulewicz-CV-DEMO.pdf"
+              class="btn btn-glass btn-lg"
+              data-magnetic
+            >
+              <i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i>
+              <span>DOWNLOAD CV</span>
+            </a>
+          </div>
+
+          <div class="hero-stats hero-enter hero-enter-5" id="heroStats" aria-label="Podsumowanie profilu">
+            <!-- Wypełniane z js/data.js -->
+          </div>
+        </div>
+
+        <div class="hero-visual hero-enter hero-enter-3">
+          <div class="hero-portrait-shell" data-spotlight>
+            <div class="hero-orbital-badge" aria-hidden="true">
+              <svg viewBox="0 0 120 120" width="112" height="112">
+                <defs>
+                  <path
+                    id="heroSealPath"
+                    d="M 60, 60 m -44, 0 a 44,44 0 1,1 88,0 a 44,44 0 1,1 -88,0"
+                  />
+                </defs>
+                <text>
+                  <textPath href="#heroSealPath" startOffset="0%">
+                    ANNA MIKULEWICZ · EDITORIAL PORTFOLIO ·
+                  </textPath>
+                </text>
+              </svg>
+              <span class="hero-orbital-center">AM</span>
+            </div>
+
+            <figure class="hero-photo-frame">
+              <img
+                src="assets/photos/hero-portrait.jpg"
+                alt="Anna Mikulewicz — portret na tle Bałtyku w ciepłym świetle"
+                width="818"
+                height="1028"
+                fetchpriority="high"
+                data-parallax="0.045"
+              />
+            </figure>
+
+            <div class="hero-card-caption">
+              <div>
+                <span class="caption-kicker">DIGITAL CARD · 2026</span>
+                <strong class="caption-title">Anna Mikulewicz</strong>
+              </div>
+              <a href="#contact" class="caption-action" aria-label="Przejdź do sekcji kontaktu">
+                <span>Let’s Talk</span>
+                <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 01 / ABOUT ME ==================== -->
+    <section class="section" id="about" aria-labelledby="aboutHeading">
+      <span class="section-watermark" data-parallax="0.06" aria-hidden="true">ABOUT</span>
+      <div class="container about-grid">
+        <div class="about-visuals reveal-up">
+          <figure class="about-main-portrait photo-reveal" data-photo-reveal>
+            <img
+              src="assets/photos/about-magnolia.jpg"
+              alt="Anna Mikulewicz — portret wśród kwitnących magnolii"
+              width="824"
+              height="1028"
+              loading="lazy"
+            />
+            <figcaption class="photo-tag">PORTRAIT · NATURAL LIGHT</figcaption>
+          </figure>
+
+          <figure class="about-secondary-card surface-card" data-parallax="-0.035">
+            <div class="about-secondary-img">
+              <img
+                src="assets/photos/about-mindfulness.jpg"
+                alt="Anna Mikulewicz podczas praktyki uważności i równowagi"
+                width="1025"
+                height="711"
+                loading="lazy"
+              />
+            </div>
+            <figcaption class="about-secondary-caption">
+              <span class="caption-kicker">BALANCE &amp; FOCUS</span>
+              <p>Harmonia, uważność i estetyczny porządek przekładające się na wysoką jakość pracy.</p>
+            </figcaption>
+          </figure>
+        </div>
+
+        <div class="about-content">
+          <div class="section-kicker-row reveal-up">
+            <span class="index-pill">01</span>
+            <span class="section-kicker" id="aboutKicker">ABOUT ME</span>
+          </div>
+
+          <h2 class="section-title split-heading" id="aboutHeading" data-split-reveal>
+            ESTETYKA, UWAŻNOŚĆ I <span class="text-accent">NOWOCZESNE PODEJŚCIE</span> DO PROJEKTÓW
+          </h2>
+
+          <p class="about-lead reveal-up" id="aboutLead"></p>
+          <div class="about-paragraphs reveal-up" id="aboutParagraphs"></div>
+
+          <div class="about-pillars stagger-group" id="aboutPillars" data-stagger>
+            <!-- Wypełniane z js/data.js -->
+          </div>
+
+          <div class="about-interests-wrap reveal-up">
+            <span class="small-label">ZAINTERESOWANIA I OBSZARY INSPIRACJI</span>
+            <div class="interest-chips" id="aboutInterests">
+              <!-- Wypełniane z js/data.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 02 / SKILLS ==================== -->
+    <section class="section section-alt" id="skills" aria-labelledby="skillsHeading">
+      <span class="section-watermark" data-parallax="0.06" aria-hidden="true">SKILLS</span>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker-row">
+            <span class="index-pill">02</span>
+            <span class="section-kicker">SKILLS &amp; COMPETENCIES</span>
+            <span class="demo-pill" title="Wartości poziomów są przykładowe i gotowe do edycji w js/data.js">DEMO DATA</span>
+          </div>
+          <h2 class="section-title split-heading" id="skillsHeading" data-split-reveal>
+            KOMPETENCJE, NARZĘDZIA I <span class="text-accent">KULTURA PRACY</span>
+          </h2>
+          <p class="section-desc">
+            Zestawienie umiejętności w sześciu kluczowych kategoriach. Wszystkie karty oraz wskaźniki zaawansowania
+            można dowolnie modyfikować w jednym pliku <code>js/data.js</code>.
+          </p>
+        </div>
+
+        <!-- Zakładki kategorii z płynną warstwą clip-path (Emil Kowalski pattern) -->
+        <div class="filter-tabs-shell reveal-up" id="skillsTabsShell">
+          <div class="filter-tabs" id="skillsFilterBar" role="tablist" aria-label="Kategorie umiejętności">
+            <!-- Wypełniane z js/data.js -->
+          </div>
+          <div class="filter-tabs filter-tabs-overlay" id="skillsFilterOverlay" aria-hidden="true">
+            <!-- Duplikat aktywnej warstwy z clip-path -->
+          </div>
+        </div>
+
+        <div class="skills-grid stagger-group" id="skillsGrid" data-stagger aria-live="polite">
+          <!-- Wypełniane z js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 03 / EXPERIENCE & EDUCATION ==================== -->
+    <section class="section" id="experience" aria-labelledby="experienceHeading">
+      <span class="section-watermark" data-parallax="0.06" aria-hidden="true">RESUME</span>
+      <div class="container">
+        <div class="section-header section-header-split">
+          <div>
+            <div class="section-kicker-row">
+              <span class="index-pill">03</span>
+              <span class="section-kicker">EXPERIENCE &amp; EDUCATION</span>
+              <span class="demo-pill">PRZYKŁADOWE CV · DEMO</span>
+            </div>
+            <h2 class="section-title split-heading" id="experienceHeading" data-split-reveal>
+              ŚCIEŻKA ZAWODOWA, EDUKACJA I <span class="text-accent">CERTYFIKATY</span>
+            </h2>
+          </div>
+
+          <div class="cv-banner-actions">
+            <a
+              href="assets/Anna-Mikulewicz-CV-DEMO.pdf"
+              download="Anna-Mikulewicz-CV-DEMO.pdf"
+              class="btn btn-primary"
+              data-magnetic
+            >
+              <i class="fa-solid fa-file-pdf" aria-hidden="true"></i>
+              <span>POBIERZ CV W PDF</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="demo-callout surface-card reveal-up">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <p id="demoNoticeText">
+            Poniższa oś czasu zawiera przykładowe wpisy oznaczone jako <strong>DEMO</strong> — zgodnie ze specyfikacją nie zmyślano prawdziwego życiorysu.
+            Swoje docelowe stanowiska, uczelnie i kursy uzupełnisz w minutę w pliku <code>js/data.js</code>.
+          </p>
+        </div>
+
+        <div class="resume-columns">
+          <!-- Kolumna lewa: Doświadczenie zawodowe -->
+          <div class="resume-col">
+            <h3 class="resume-col-title">
+              <i class="fa-solid fa-briefcase" aria-hidden="true"></i>
+              <span>DOŚWIADCZENIE ZAWODOWE</span>
+            </h3>
+            <div class="timeline" id="experienceTimeline">
+              <!-- Wypełniane z js/data.js -->
+            </div>
+          </div>
+
+          <!-- Kolumna prawa: Wykształcenie i certyfikaty -->
+          <div class="resume-col">
+            <h3 class="resume-col-title">
+              <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i>
+              <span>WYKSZTAŁCENIE I CERTYFIKATY</span>
+            </h3>
+            <div class="timeline timeline-compact" id="educationTimeline">
+              <!-- Wypełniane z js/data.js -->
+            </div>
+
+            <div class="cv-download-card surface-card reveal-up" data-spotlight>
+              <span class="caption-kicker">DOKUMENT PDF · GOTOWY DO POBRANIA</span>
+              <h4>Pełna wersja CV (Szablon DEMO)</h4>
+              <p>
+                Pobierz estetycznie sformatowany plik PDF z podsumowaniem profilu i sekcji CV — gotowy do podmiany docelowym dokumentem.
+              </p>
+              <a
+                href="assets/Anna-Mikulewicz-CV-DEMO.pdf"
+                download="Anna-Mikulewicz-CV-DEMO.pdf"
+                class="btn btn-outline btn-block"
+              >
+                <i class="fa-solid fa-download" aria-hidden="true"></i>
+                <span>DOWNLOAD CV (PDF)</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 04 / PORTFOLIO & EDITORIAL LOOKBOOK ==================== -->
+    <section class="section section-alt" id="portfolio" aria-labelledby="portfolioHeading">
+      <span class="section-watermark" data-parallax="0.06" aria-hidden="true">WORKS</span>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker-row">
+            <span class="index-pill">04</span>
+            <span class="section-kicker">SELECTED PORTFOLIO &amp; PROJECTS</span>
+            <span class="demo-pill">KONCEPCJE DEMO</span>
+          </div>
+          <h2 class="section-title split-heading" id="portfolioHeading" data-split-reveal>
+            WYBRANE PROJEKTY I <span class="text-accent">ESTETYKA WIZUALNA</span>
+          </h2>
+          <p class="section-desc">
+            Duże karty projektowe prezentujące kierunek wizualny, zakres prac oraz autentyczną fotografię.
+            Kliknij wybraną kartę, aby otworzyć szczegółowy podgląd realizacji.
+          </p>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid">
+          <!-- Wypełniane z js/data.js -->
+        </div>
+
+        <!-- Editorial Lookbook / Galeria fotografii z Lightboxem -->
+        <div class="lookbook-block">
+          <div class="lookbook-head reveal-up">
+            <div>
+              <span class="section-kicker">VISUAL JOURNAL · AUTENTYCZNE KADRY</span>
+              <h3 class="lookbook-title">EDITORIAL LOOKBOOK &amp; LIFESTYLE</h3>
+            </div>
+            <p class="lookbook-hint">
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+              <span>Kliknij dowolne zdjęcie, aby otworzyć pełny widok</span>
+            </p>
+          </div>
+
+          <div class="lookbook-bento" id="lookbookGrid">
+            <!-- Wypełniane z js/data.js (siatka 12-kolumnowa 5+7, 4+4+4, 6+6 bez pustych luk) -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 05 / SOCIAL LINKS ==================== -->
+    <section class="section" id="links" aria-labelledby="linksHeading">
+      <span class="section-watermark" data-parallax="0.06" aria-hidden="true">LINKS</span>
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker-row">
+            <span class="index-pill">05</span>
+            <span class="section-kicker">DIGITAL HUB · SOCIAL PROFILES</span>
+          </div>
+          <h2 class="section-title split-heading" id="linksHeading" data-split-reveal>
+            WSZYSTKIE PROFILE I <span class="text-accent">KANAŁY W JEDNYM MIEJSCU</span>
+          </h2>
+          <p class="section-desc">
+            Szybki dostęp do najważniejszych platform społecznościowych, repozytoriów, kanałów wideo oraz bezpośredniego kontaktu mailowego.
+          </p>
+        </div>
+
+        <div class="social-grid stagger-group" id="socialGrid" data-stagger>
+          <!-- Wypełniane z js/data.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== 06 / CONTACT ==================== -->
+    <section class="section section-alt" id="contact" aria-labelledby="contactHeading">
+      <span class="section-watermark" data-parallax="0.06" aria-hidden="true">CONTACT</span>
+      <div class="container">
+        <div class="contact-grid">
+          <!-- Kolumna lewa: Dane kontaktowe + karta portretowa -->
+          <div class="contact-info">
+            <div class="section-kicker-row reveal-up">
+              <span class="index-pill">06</span>
+              <span class="section-kicker">GET IN TOUCH</span>
+            </div>
+
+            <h2 class="section-title split-heading" id="contactHeading" data-split-reveal>
+              POROZMAWIAJMY O <span class="text-accent">WSPÓŁPRACY LUB PROJEKCIE</span>
+            </h2>
+
+            <p class="contact-lead reveal-up">
+              Szukasz osoby z wyczuciem estetyki, dobrą organizacją i lekką komunikacją?
+              Napisz bezpośrednio lub skorzystaj z formularza obok.
+            </p>
+
+            <div class="contact-details surface-card reveal-up">
+              <div class="contact-detail-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <i class="fa-regular fa-envelope"></i>
+                </span>
+                <div class="contact-detail-body">
+                  <span class="small-label">E-MAIL (DEMO)</span>
+                  <a href="mailto:kontakt@annamikulewicz.pl" class="contact-value" id="contactEmailLink">
+                    kontakt@annamikulewicz.pl
+                  </a>
+                </div>
+                <button
+                  type="button"
+                  class="copy-chip"
+                  id="copyEmailBtn"
+                  aria-label="Skopiuj adres e-mail do schowka"
+                >
+                  <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                  <span>Kopiuj</span>
+                </button>
+              </div>
+
+              <div class="contact-detail-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <i class="fa-solid fa-phone"></i>
+                </span>
+                <div class="contact-detail-body">
+                  <span class="small-label">TELEFON (DEMO)</span>
+                  <a href="tel:+48500000000" class="contact-value" id="contactPhoneLink">
+                    +48 500 000 000
+                  </a>
+                </div>
+              </div>
+
+              <div class="contact-detail-row">
+                <span class="contact-icon" aria-hidden="true">
+                  <i class="fa-solid fa-location-dot"></i>
+                </span>
+                <div class="contact-detail-body">
+                  <span class="small-label">LOKALIZACJA</span>
+                  <span class="contact-value" id="contactLocationText">
+                    Polska · Trójmiasto / Praca zdalna i hybrydowa
+                  </span>
+                </div>
+              </div>
+            </div>
+
+            <figure class="contact-portrait-card surface-card reveal-up">
+              <img
+                src="assets/photos/editorial-winter.jpg"
+                alt="Anna Mikulewicz — naturalny portret w słonecznym świetle"
+                width="849"
+                height="1030"
+                loading="lazy"
+              />
+              <figcaption>
+                <span class="status-inline">
+                  <span class="status-pulse" aria-hidden="true"></span>
+                  AVAILABLE FOR OPPORTUNITIES
+                </span>
+                <p id="contactResponseNote">Odpowiadam zazwyczaj w ciągu 24 godzin w dni robocze.</p>
+              </figcaption>
+            </figure>
+          </div>
+
+          <!-- Kolumna prawa: Formularz kontaktowy -->
+          <div class="contact-form-wrap surface-card reveal-up" data-spotlight>
+            <div class="form-head">
+              <span class="caption-kicker">DIRECT MESSAGE</span>
+              <h3>Napisz wiadomość</h3>
+              <p>
+                Pola oznaczone gwiazdką są wymagane. Bez skonfigurowanego serwera formularz nie udaje wysyłki —
+                po walidacji przygotowuje gotową wiadomość do Twojego programu pocztowego lub schowka.
+              </p>
+            </div>
+
+            <form class="contact-form" id="contactForm" novalidate>
+              <div class="form-field">
+                <label for="senderName">Imię i nazwisko <span aria-hidden="true">*</span></label>
+                <input
+                  type="text"
+                  id="senderName"
+                  name="name"
+                  autocomplete="name"
+                  placeholder="np. Jan Nowak"
+                  required
+                />
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="senderEmail">Adres e-mail <span aria-hidden="true">*</span></label>
+                <input
+                  type="email"
+                  id="senderEmail"
+                  name="email"
+                  autocomplete="email"
+                  inputmode="email"
+                  autocapitalize="none"
+                  placeholder="np. jan.nowak@firma.pl"
+                  required
+                />
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="senderSubject">Temat rozmowy <span class="optional-tag">(opcjonalnie)</span></label>
+                <input
+                  type="text"
+                  id="senderSubject"
+                  name="subject"
+                  placeholder="np. Propozycja współpracy projektowej"
+                />
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="senderMessage">Wiadomość <span aria-hidden="true">*</span></label>
+                <textarea
+                  id="senderMessage"
+                  name="message"
+                  rows="5"
+                  placeholder="Opisz krótko projekt, rolę lub temat rozmowy..."
+                  required
+                ></textarea>
+                <span class="field-error" aria-live="polite"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="contactSubmitBtn">
+                <span class="btn-content" id="contactSubmitContent">
+                  <span>LET’S TALK</span>
+                  <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+                </span>
+              </button>
+            </form>
+
+            <!-- Uczciwy panel po walidacji (gdy brak skonfigurowanego backendu lub po realnej wysyłce) -->
+            <div class="form-ready-panel" id="formReadyPanel" hidden aria-live="polite">
+              <div class="ready-badge">
+                <i class="fa-solid fa-check" aria-hidden="true"></i>
+                <span id="formReadyStatus">Wiadomość zweryfikowana poprawnie</span>
+              </div>
+              <h4 id="formReadyTitle">Gotowe do wysłania bezpośrednio</h4>
+              <p id="formReadyDesc">
+                Strona działa obecnie jako statyczne portfolio bez podłączonego backendu formularzy (tryb DEMO),
+                dlatego nie symulujemy fałszywej wysyłki. Wybierz poniżej wygodny sposób przekazania przygotowanej wiadomości:
+              </p>
+              <div class="ready-actions">
+                <a href="mailto:kontakt@annamikulewicz.pl" class="btn btn-primary" id="mailtoActionBtn">
+                  <i class="fa-regular fa-envelope" aria-hidden="true"></i>
+                  <span>Otwórz w programie pocztowym</span>
+                </a>
+                <button type="button" class="btn btn-outline" id="copyMessageActionBtn">
+                  <i class="fa-regular fa-copy" aria-hidden="true"></i>
+                  <span>Skopiuj treść wiadomości</span>
+                </button>
+              </div>
+              <button type="button" class="text-reset-btn" id="resetFormBtn">
+                Edytuj lub napisz nową wiadomość
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==================== STOPKA ==================== -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="brand-monogram" aria-hidden="true">AM</span>
+        <div>
+          <strong>ANNA MIKULEWICZ</strong>
+          <p>Personal Portfolio · Digital Business Card · Online CV</p>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Nawigacja w stopce">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#links">Links</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="footer-meta">
+        <p>© <span id="currentYear">2026</span> Anna Mikulewicz. Wszystkie prawa zastrzeżone.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAL SZCZEGÓŁÓW PROJEKTU ==================== -->
+  <div class="modal-overlay" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-backdrop" id="modalBackdrop"></div>
+    <article class="modal-card surface-card">
+      <button type="button" class="modal-close" id="modalClose" aria-label="Zamknij podgląd projektu">
+        <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+      </button>
+      <div class="modal-media">
+        <img id="modalImage" src="assets/photos/editorial-sunset.jpg" alt="" />
+      </div>
+      <div class="modal-body">
+        <div class="section-kicker-row">
+          <span class="index-pill" id="modalNumber">01</span>
+          <span class="section-kicker" id="modalCategory">PROJECT · DEMO</span>
+        </div>
+        <h3 class="modal-title" id="modalTitle">Tytuł projektu</h3>
+        <p class="modal-desc" id="modalDescription"></p>
+        <div class="modal-meta-box">
+          <span class="small-label">ZAKRES PRAC</span>
+          <div class="scope-tags" id="modalScope"></div>
+          <span class="small-label modal-deliverable-label">REZULTATY (DEMO)</span>
+          <p class="modal-deliverables" id="modalDeliverables"></p>
+        </div>
+        <div class="modal-actions">
+          <a href="#contact" class="btn btn-primary" id="modalContactCta">
+            <span>Zapytaj o podobny projekt</span>
+            <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+    </article>
+  </div>
+
+  <!-- ==================== LIGHTBOX FOTOGRAFII (0ms KLAWIATURA + DRAG) ==================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd fotografii" hidden>
+    <div class="lb-backdrop" id="lbBackdrop"></div>
+    <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Zamknij podgląd zdjęcia">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Poprzednie zdjęcie">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <figure class="lb-figure" id="lbFigure">
+      <img id="lbImage" src="assets/photos/hero-portrait.jpg" alt="" />
+      <figcaption class="lb-caption-bar">
+        <span id="lbCaption"></span>
+        <span class="lb-counter" id="lbCounter">1 / 7</span>
+      </figcaption>
+    </figure>
+    <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Następne zdjęcie">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- ==================== SONNER-STYLE TOAST VIEWPORT ==================== -->
+  <div class="toast-viewport" id="toastViewport" aria-live="polite" aria-atomic="true"></div>
+
+  <!-- Modularne skrypty JS (kolejność: dane -> motywy -> animacje -> główna logika) -->
+  <script src="js/data.js" defer></script>
+  <script src="js/theme-switcher.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

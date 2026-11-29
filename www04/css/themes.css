@@ -1,0 +1,240 @@
+/* ==========================================================================
+   ANNA MIKULEWICZ — PORTFOLIO THEME SYSTEM (css/themes.css)
+   5 interaktywnych wariantów kolorystycznych opartych na CSS Custom Properties:
+   1. dark     — Dark Editorial (domyślny: głęboka czerń, biel i szampańskie złoto)
+   2. light    — Light Studio (galeryjna biel, głęboki tusz i czyste krawędzie)
+   3. midnight — Midnight Blue (nocny granat i świetlisty szafir)
+   4. warm     — Warm Minimal (krem, len, beż i ciepła czerń z terakotą)
+   5. electric — Electric Graphite (antracytowy grafit i elektryczny akcent)
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  color-scheme: dark;
+  --theme-meta: #09090b;
+
+  --bg: #09090b;
+  --bg-elevated: #0f0f13;
+  --bg-card: #141419;
+  --bg-card-hover: #1a1a21;
+  --bg-input: #101015;
+  --bg-glass: rgba(12, 12, 16, 0.76);
+  --bg-popover: rgba(18, 18, 24, 0.94);
+  --bg-scrim: rgba(4, 4, 7, 0.72);
+
+  --text: #f5f5f7;
+  --text-secondary: #d4d4d8;
+  --text-muted: #9ca3af;
+  --text-subtle: #71717a;
+
+  --accent: #dfc08f;
+  --accent-strong: #cfa668;
+  --accent-soft: rgba(223, 192, 143, 0.13);
+  --accent-border: rgba(223, 192, 143, 0.34);
+  --accent-glow: rgba(223, 192, 143, 0.22);
+  --accent-contrast: #0b0b0e;
+
+  --status-ok: #34d399;
+  --status-ok-soft: rgba(52, 211, 153, 0.14);
+  --danger: #f87171;
+
+  --hairline: rgba(255, 255, 255, 0.085);
+  --hairline-strong: rgba(255, 255, 255, 0.17);
+  --inner-shine: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --shadow-card: 0 22px 50px -24px rgba(0, 0, 0, 0.75);
+  --shadow-float: 0 28px 70px -20px rgba(0, 0, 0, 0.85);
+
+  --orb-1: rgba(223, 192, 143, 0.16);
+  --orb-2: rgba(161, 161, 170, 0.11);
+  --grid-line: rgba(255, 255, 255, 0.025);
+  --watermark-stroke: rgba(255, 255, 255, 0.045);
+}
+
+[data-theme="light"] {
+  color-scheme: light;
+  --theme-meta: #fafafa;
+
+  --bg: #fafafa;
+  --bg-elevated: #f2f2f5;
+  --bg-card: #ffffff;
+  --bg-card-hover: #f7f7fa;
+  --bg-input: #ffffff;
+  --bg-glass: rgba(250, 250, 252, 0.82);
+  --bg-popover: rgba(255, 255, 255, 0.96);
+  --bg-scrim: rgba(15, 15, 20, 0.48);
+
+  --text: #111115;
+  --text-secondary: #27272a;
+  --text-muted: #52525b;
+  --text-subtle: #71717a;
+
+  --accent: #18181b;
+  --accent-strong: #2563eb;
+  --accent-soft: rgba(24, 24, 27, 0.075);
+  --accent-border: rgba(24, 24, 27, 0.24);
+  --accent-glow: rgba(37, 99, 235, 0.14);
+  --accent-contrast: #ffffff;
+
+  --status-ok: #059669;
+  --status-ok-soft: rgba(5, 150, 105, 0.12);
+  --danger: #dc2626;
+
+  --hairline: rgba(17, 17, 21, 0.09);
+  --hairline-strong: rgba(17, 17, 21, 0.18);
+  --inner-shine: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+  --shadow-card: 0 20px 44px -24px rgba(17, 17, 21, 0.12);
+  --shadow-float: 0 28px 64px -20px rgba(17, 17, 21, 0.18);
+
+  --orb-1: rgba(37, 99, 235, 0.08);
+  --orb-2: rgba(24, 24, 27, 0.05);
+  --grid-line: rgba(17, 17, 21, 0.032);
+  --watermark-stroke: rgba(17, 17, 21, 0.055);
+}
+
+[data-theme="midnight"] {
+  color-scheme: dark;
+  --theme-meta: #070e1c;
+
+  --bg: #070e1c;
+  --bg-elevated: #0b1528;
+  --bg-card: #101d36;
+  --bg-card-hover: #152544;
+  --bg-input: #0c172c;
+  --bg-glass: rgba(8, 16, 32, 0.78);
+  --bg-popover: rgba(13, 24, 46, 0.95);
+  --bg-scrim: rgba(3, 8, 18, 0.74);
+
+  --text: #eef4ff;
+  --text-secondary: #cbd9f2;
+  --text-muted: #93a8cc;
+  --text-subtle: #647ba3;
+
+  --accent: #60a5fa;
+  --accent-strong: #38bdf8;
+  --accent-soft: rgba(96, 165, 250, 0.14);
+  --accent-border: rgba(96, 165, 250, 0.36);
+  --accent-glow: rgba(56, 189, 248, 0.24);
+  --accent-contrast: #061020;
+
+  --status-ok: #34d399;
+  --status-ok-soft: rgba(52, 211, 153, 0.14);
+  --danger: #f87171;
+
+  --hairline: rgba(186, 214, 255, 0.1);
+  --hairline-strong: rgba(186, 214, 255, 0.22);
+  --inner-shine: inset 0 1px 0 rgba(210, 230, 255, 0.09);
+  --shadow-card: 0 24px 54px -24px rgba(2, 6, 16, 0.82);
+  --shadow-float: 0 30px 72px -20px rgba(2, 6, 16, 0.9);
+
+  --orb-1: rgba(56, 189, 248, 0.18);
+  --orb-2: rgba(99, 102, 241, 0.14);
+  --grid-line: rgba(186, 214, 255, 0.03);
+  --watermark-stroke: rgba(186, 214, 255, 0.055);
+}
+
+[data-theme="warm"] {
+  color-scheme: light;
+  --theme-meta: #f5efe6;
+
+  --bg: #f5efe6;
+  --bg-elevated: #ece3d6;
+  --bg-card: #fbf8f3;
+  --bg-card-hover: #f3ece1;
+  --bg-input: #fffdf9;
+  --bg-glass: rgba(245, 239, 230, 0.82);
+  --bg-popover: rgba(252, 249, 244, 0.96);
+  --bg-scrim: rgba(28, 22, 18, 0.48);
+
+  --text: #1f1915;
+  --text-secondary: #3b312a;
+  --text-muted: #695b50;
+  --text-subtle: #8b7b6e;
+
+  --accent: #9a5234;
+  --accent-strong: #7d3e24;
+  --accent-soft: rgba(154, 82, 52, 0.11);
+  --accent-border: rgba(154, 82, 52, 0.3);
+  --accent-glow: rgba(154, 82, 52, 0.18);
+  --accent-contrast: #fffaf5;
+
+  --status-ok: #15803d;
+  --status-ok-soft: rgba(21, 128, 61, 0.12);
+  --danger: #b91c1c;
+
+  --hairline: rgba(45, 34, 26, 0.1);
+  --hairline-strong: rgba(45, 34, 26, 0.2);
+  --inner-shine: inset 0 1px 0 rgba(255, 255, 255, 0.78);
+  --shadow-card: 0 22px 46px -24px rgba(45, 34, 26, 0.14);
+  --shadow-float: 0 28px 64px -20px rgba(45, 34, 26, 0.2);
+
+  --orb-1: rgba(180, 112, 72, 0.14);
+  --orb-2: rgba(140, 118, 92, 0.12);
+  --grid-line: rgba(45, 34, 26, 0.032);
+  --watermark-stroke: rgba(45, 34, 26, 0.055);
+}
+
+[data-theme="electric"] {
+  color-scheme: dark;
+  --theme-meta: #0d0f13;
+
+  --bg: #0d0f13;
+  --bg-elevated: #12161d;
+  --bg-card: #161b24;
+  --bg-card-hover: #1c222e;
+  --bg-input: #11151c;
+  --bg-glass: rgba(13, 15, 19, 0.8);
+  --bg-popover: rgba(20, 25, 34, 0.96);
+  --bg-scrim: rgba(4, 6, 9, 0.76);
+
+  --text: #f3f6fa;
+  --text-secondary: #d4dce7;
+  --text-muted: #94a0b2;
+  --text-subtle: #667387;
+
+  --accent: #c8ff2e;
+  --accent-strong: #a8eb12;
+  --accent-soft: rgba(200, 255, 46, 0.12);
+  --accent-border: rgba(200, 255, 46, 0.34);
+  --accent-glow: rgba(200, 255, 46, 0.24);
+  --accent-contrast: #0a0d08;
+
+  --status-ok: #4ade80;
+  --status-ok-soft: rgba(74, 222, 128, 0.14);
+  --danger: #fb7185;
+
+  --hairline: rgba(255, 255, 255, 0.09);
+  --hairline-strong: rgba(200, 255, 46, 0.3);
+  --inner-shine: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+  --shadow-card: 0 24px 54px -24px rgba(0, 0, 0, 0.8);
+  --shadow-float: 0 30px 72px -20px rgba(0, 0, 0, 0.9);
+
+  --orb-1: rgba(200, 255, 46, 0.14);
+  --orb-2: rgba(56, 189, 248, 0.11);
+  --grid-line: rgba(255, 255, 255, 0.025);
+  --watermark-stroke: rgba(255, 255, 255, 0.05);
+}
+
+/* Accessibility: wyższy kontrast i mniejsza przezroczystość na życzenie systemu */
+@media (prefers-reduced-transparency: reduce) {
+  :root,
+  [data-theme] {
+    --bg-glass: var(--bg-elevated);
+    --bg-popover: var(--bg-card);
+  }
+}
+
+/* Smooth, short color interpolation only during an intentional theme switch */
+html.theme-transitioning,
+html.theme-transitioning body,
+html.theme-transitioning .navbar,
+html.theme-transitioning .surface-card,
+html.theme-transitioning .skill-card,
+html.theme-transitioning .timeline-item,
+html.theme-transitioning .project-card,
+html.theme-transitioning .social-card,
+html.theme-transitioning .contact-card {
+  transition:
+    background-color 220ms ease,
+    border-color 220ms ease,
+    color 180ms ease;
+}

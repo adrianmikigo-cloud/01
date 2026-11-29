@@ -9,6 +9,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www01/              # Projekt 01 — Strona Reksio Team (wersja bazowa)
 ├── www02/              # Projekt 02 — Reksio Team (Emil Kowalski Design Engineering)
 ├── www03/              # Projekt 03 — REKSIO Fight Team Skarszewy (autentyczne zdjęcia i media FB/IG)
+├── www04/              # Projekt 04 — Anna Mikulewicz Personal Portfolio · Digital Business Card · CV
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -40,6 +41,15 @@ Wersja oparta na architekturze `www02`, zasilona oryginalnymi zdjęciami, rolkam
 - [`www03/script.js`](www03/script.js) — obsługa zakładek `clip-path`, Lightboxa (0 ms klawiatura, drag-to-dismiss), formularza zapisów, `#mobileDrawer`, animacji split-word i Sonner toast
 - [`www03/assets/`](www03/assets/) — 15 oryginalnych fotografii klubowych, ringowych i turniejowych REKSIO Fight Team (wyłącznie autentyczne zdjęcia, 0 grafik generowanych przez AI)
 
+### `www04/` — Anna Mikulewicz — Personal Portfolio · Digital Business Card · Online CV
+
+Strona osobista w estetyce **Dark Editorial + Minimal Premium**, zbudowana zgodnie z metodyką **`emilkowalski/skills`** (`emil-design-eng`, `animate`, `choreograph`, `animation-performance`, `mobile-native`, `apple-design`) oraz `web-quality`:
+
+- [`www04/index.html`](www04/index.html) — semantyczna struktura HTML5 (Hero `100svh`, About Me, Skills, Experience & Education, Portfolio & Editorial Lookbook, Social Links, Contact z walidacją)
+- [`www04/css/themes.css`](www04/css/themes.css) + [`www04/css/style.css`](www04/css/style.css) — 5 przełączanych motywów kolorystycznych (`Dark`, `Light`, `Midnight Blue`, `Warm Minimal`, `Electric`) opartych na CSS Variables i `localStorage`, typografia `Syne` + `Manrope`, pełny RWD (desktop `1320px` + mobile drawer)
+- [`www04/js/data.js`](www04/js/data.js), [`www04/js/theme-switcher.js`](www04/js/theme-switcher.js), [`www04/js/animations.js`](www04/js/animations.js), [`www04/js/main.js`](www04/js/main.js) — centralny plik danych (z wyraźnym oznaczeniem przykładowych wpisów `DEMO`), zakładki `clip-path`, podgląd projektów, Lightbox `0 ms` klawiatura + `drag-to-dismiss` oraz uczciwy formularz kontaktowy bez udawania backendu
+- [`www04/assets/`](www04/assets/) — 11 zoptymalizowanych fotografii portretowych i lifestyle Anny Mikulewicz, `favicon.svg` oraz szablon CV do pobrania [`Anna-Mikulewicz-CV-DEMO.pdf`](www04/assets/Anna-Mikulewicz-CV-DEMO.pdf)
+
 **Podgląd lokalny:**
 
 ```bash
@@ -47,9 +57,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www01/
 # http://localhost:8080/www02/
 # http://localhost:8080/www03/
+# http://localhost:8080/www04/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/` itd.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`, `/www02/`, `/www03/`, `/www04/` itd.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
