@@ -1,0 +1,968 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="description" content="REKSIO Fight Team — Stowarzyszenie i Klub Sportowy w Skarszewach i Starogardzie Gdańskim. Boks, Kickboxing (PZKb), Kettlebell & Fitness oraz sekcje dzieci i młodzieży pod okiem Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek." />
+  <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#09090b" />
+  <meta name="theme-color" media="(prefers-color-scheme: light)" content="#09090b" />
+  <meta name="color-scheme" content="dark" />
+
+  <meta property="og:title" content="REKSIO Fight Team — Boks · Kickboxing · Fitness | Skarszewy & Starogard Gdański" />
+  <meta property="og:description" content="Trenuj z 18-krotnym Mistrzem Polski i zwycięzcą GROMDA 9 Przemysławem „Reksiem” Rekowskim oraz Mariną Soczek. Pierwszy trening próbny bezpłatnie." />
+  <meta property="og:image" content="assets/hero-team.jpg" />
+
+  <title>REKSIO Fight Team — Przemysław Rekowski | Boks · Kickboxing · Fitness · Skarszewy</title>
+
+  <!-- Fonty: Space Grotesk (display) + Inter (UI & tekst) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Ikony Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- =========================================================
+       1. NAWIGACJA — półprzezroczysta warstwa + skróty social media
+  ========================================================== -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-inner">
+
+      <a href="#hero" class="logo" aria-label="REKSIO Fight Team – strona główna">
+        <span class="logo-mark" aria-hidden="true"><i class="fa-solid fa-hand-fist"></i></span>
+        <span class="logo-wordmark">REKSIO<span class="logo-accent"> FIGHT TEAM</span></span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Nawigacja główna">
+        <a href="#o-nas" class="nav-link">Trenerzy</a>
+        <a href="#treningi" class="nav-link">Sekcje</a>
+        <a href="#grafik" class="nav-link">Grafik</a>
+        <a href="#osiagniecia" class="nav-link">Osiągnięcia</a>
+        <a href="#media" class="nav-link">Media</a>
+        <a href="#kontakt" class="nav-link">Kontakt</a>
+
+        <div class="nav-socials" aria-label="Profile społecznościowe">
+          <a href="https://www.instagram.com/reksio_fight_team/" target="_blank" rel="noopener noreferrer"
+             class="nav-social-btn" aria-label="Instagram @reksio_fight_team">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=100095186708608" target="_blank" rel="noopener noreferrer"
+             class="nav-social-btn" aria-label="Facebook REKSIO Fight Team">
+            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+          </a>
+        </div>
+
+        <a href="#zapisy" class="btn btn-primary btn-sm nav-cta">
+          Trening próbny <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </nav>
+
+      <button class="hamburger" id="hamburger" type="button"
+              aria-label="Otwórz menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="nav-scrim" id="navScrim" hidden aria-hidden="true"></div>
+
+  <main>
+
+    <!-- =========================================================
+         2. HERO — autentyczne zdjęcia REKSIO Fight Team + choreografia
+    ========================================================== -->
+    <section class="hero" id="hero">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-slide slide-pos-team active" style="background-image:url('assets/hero-team.jpg')"></div>
+        <div class="hero-slide slide-pos-ring" style="background-image:url('assets/hero-ring.jpg')"></div>
+        <div class="hero-slide slide-pos-gala" style="background-image:url('assets/hero-gala.jpg')"></div>
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+
+      <div class="container hero-layout">
+        <div class="hero-content">
+          <div class="hero-eyebrow hero-enter-deco">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Licencjonowany klub PZKb · Skarszewy &amp; Starogard Gdański</span>
+          </div>
+
+          <h1 class="hero-title hero-enter-lead">
+            Czysty charakter,<br />
+            <span class="text-accent">twarda gra</span> —<br />
+            REKSIO Fight Team.
+          </h1>
+
+          <p class="hero-desc hero-enter-sub">
+            Boks, kickboxing, kettlebell i fitness pod okiem <strong>Przemysława „Reksia” Rekowskiego</strong>
+            (18× Mistrza Polski, zwycięzcy GROMDA 9 i Fight Mode 2) oraz <strong>Mariny Marzeny Soczek</strong>.
+            Jedno miasto, jedna drużyna — od pierwszych kroków na macie po kadrę narodową.
+          </p>
+
+          <div class="hero-actions hero-enter-cta">
+            <a href="#zapisy" class="btn btn-primary btn-lg">
+              Umów bezpłatny trening <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+            <a href="https://www.instagram.com/reksio_fight_team/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-lg">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i> @reksio_fight_team
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-bar hero-enter-deco">
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Sale treningowe</span>
+              <span class="hero-meta-val">Skarszewy · Starogard Gdański</span>
+            </div>
+            <span class="hero-meta-sep" aria-hidden="true"></span>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Główni trenerzy</span>
+              <span class="hero-meta-val">P. „Reksio” Rekowski &amp; M. Soczek</span>
+            </div>
+            <span class="hero-meta-sep" aria-hidden="true"></span>
+            <div class="hero-meta-item">
+              <span class="hero-meta-label">Kontakt bezpośredni</span>
+              <span class="hero-meta-val">+48 507 730 970</span>
+            </div>
+          </div>
+
+          <div class="hero-controls" aria-label="Wybór kadru tła">
+            <div class="hero-dots" id="heroDots" role="tablist" aria-label="Autentyczne kadry klubu"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. O KLUBIE I TRENERACH — prawdziwe zdjęcie i biogramy
+    ========================================================== -->
+    <section class="section" id="o-nas">
+      <div class="container about-grid">
+
+        <div class="about-media">
+          <div class="about-img-wrap clip-reveal" data-clip-reveal>
+            <img src="assets/trenerzy-reksio-marina.jpg"
+                 alt="Główni trenerzy REKSIO Fight Team: Przemysław Reksio Rekowski oraz Marina Marzena Soczek"
+                 width="1290" height="1636" loading="lazy" />
+          </div>
+          <div class="about-badge">
+            <span class="about-badge-num">18×</span>
+            <span class="about-badge-txt">Mistrz Polski<br />w Kickboxingu</span>
+          </div>
+        </div>
+
+        <div class="about-text reveal-group">
+          <p class="section-kicker">Stowarzyszenie REKSIO Fight Team</p>
+          <h2 class="section-title">Drużyna, która <span class="text-accent">wychowuje mistrzów</span></h2>
+
+          <p class="about-lead">
+            Nie jesteśmy zwykłą salą treningową — jesteśmy sportową rodziną zrzeszoną w
+            <strong>Polskim Związku Kickboxingu (PZKb)</strong>. Każdego dnia na macie w Skarszewach
+            i Starogardzie Gdańskim budujemy charakter, kondycję oraz pewność siebie u dzieci,
+            młodzieży i dorosłych.
+          </p>
+
+          <div class="coaches-stack">
+            <!-- Trener 1: Przemysław "Reksio" Rekowski -->
+            <div class="coach-card">
+              <div class="coach-card-head">
+                <span class="coach-avatar" aria-hidden="true">PR</span>
+                <div class="coach-title-wrap">
+                  <h3>Przemysław „REKSIO” Rekowski</h3>
+                  <p>Założyciel i główny trener · Boks &amp; Kickboxing</p>
+                </div>
+                <a href="https://www.instagram.com/przemyslawreksiorekowski/" target="_blank" rel="noopener noreferrer"
+                   class="coach-ig" aria-label="Instagram Przemysława Rekowskiego">
+                  <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div>
+              <p class="coach-bio">
+                <strong>18-krotny Mistrz Polski</strong>, brązowy medalista <strong>Mistrzostw Świata w Kickboxingu</strong>
+                i reprezentant Kadry Narodowej. Zwycięzca turnieju walk na gołe pięści <strong>GROMDA 9</strong>,
+                triumfator walk na <strong>GROMDA 12</strong> oraz <strong>Fight Mode 2</strong>. Wyróżniony w plebiscycie
+                <strong>Trener Roku 2025</strong>.
+              </p>
+              <div class="coach-tags">
+                <span>18× Mistrz Polski</span>
+                <span>Brąz MŚ Kickboxing</span>
+                <span>Zwycięzca GROMDA 9</span>
+                <span>Fight Mode 2 Winner</span>
+              </div>
+            </div>
+
+            <!-- Trener 2: Marina Marzena Soczek -->
+            <div class="coach-card">
+              <div class="coach-card-head">
+                <span class="coach-avatar coach-avatar-alt" aria-hidden="true">MS</span>
+                <div class="coach-title-wrap">
+                  <h3>Marina Marzena Soczek</h3>
+                  <p>Główna trenerka · Kettlebell, Fitness &amp; Przygotowanie motoryczne</p>
+                </div>
+                <a href="https://www.instagram.com/maariinaa.maryyy/" target="_blank" rel="noopener noreferrer"
+                   class="coach-ig" aria-label="Instagram Mariny Marzeny Soczek">
+                  <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+                </a>
+              </div>
+              <p class="coach-bio">
+                Licencjonowana instruktorka <strong>Kettlebell i Fitness</strong> oraz licencjonowany
+                <strong>Sędzia Giriewoj Sport</strong>. Prowadzi sekcje wzmacniające i sylwetkowe dla kobiet
+                oraz przygotowanie motoryczne dzieci i młodzieży startujących w turniejach ogólnopolskich.
+              </p>
+              <div class="coach-tags">
+                <span>Kettlebell &amp; Fitness</span>
+                <span>Sędzia Giriewoj Sport</span>
+                <span>Motoryka dzieci i młodzieży</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. OFERTA SEKCJI KLUBOWYCH
+    ========================================================== -->
+    <section class="section section-alt" id="treningi">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Sekcje treningowe</p>
+            <h2 class="section-title">Wybierz swoją <span class="text-accent">sekcję w klubie</span></h2>
+          </div>
+          <p class="section-sub">Od rekreacji i bezpiecznego startu po wyjazdy na Mistrzostwa Polski i Puchar DFN. Kliknij kartę, aby wyfiltrować grafik.</p>
+        </div>
+
+        <div class="cards-grid stagger-group" data-stagger>
+          <article class="card" data-select-filter="kickboxing" tabindex="0" role="button" aria-label="Pokaż w grafiku: Kickboxing PZKb">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-bolt"></i></div>
+              <span class="card-index">01</span>
+            </div>
+            <h3>Kickboxing (Light / Kick Light / Low Kick)</h3>
+            <p>
+              Technika kopnięć i kombinacji bokserskich, praca na tarczach oraz przygotowanie
+              pod starty w turniejach Polskiego Związku Kickboxingu i Pucharze DFN.
+            </p>
+            <span class="card-more">
+              <span>Zobacz terminy</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </article>
+
+          <article class="card" data-select-filter="boks" tabindex="0" role="button" aria-label="Pokaż w grafiku: Boks i sparingi">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-hand-fist"></i></div>
+              <span class="card-index">02</span>
+            </div>
+            <h3>Boks klasyczny i sparingi</h3>
+            <p>
+              Praca nóg, obrona, mocny cios i taktyka ringowa prowadzone bezpośrednio
+              przez Przemysława „Reksia” Rekowskiego. Grupy początkujące oraz zawodnicze.
+            </p>
+            <span class="card-more">
+              <span>Zobacz terminy</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </article>
+
+          <article class="card" data-select-filter="fitness" tabindex="0" role="button" aria-label="Pokaż w grafiku: Kettlebell i Fitness">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-dumbbell"></i></div>
+              <span class="card-index">03</span>
+            </div>
+            <h3>Kettlebell &amp; Fitness (Kobiety / Open)</h3>
+            <p>
+              Zajęcia prowadzone przez Marinę Soczek: <em>Zdrowy kręgosłup</em>,
+              <em>Brzuch, uda, pośladki</em> oraz wymagający <em>Full Body Workout</em> z odważnikami kettlebell.
+            </p>
+            <span class="card-more">
+              <span>Zobacz terminy</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </article>
+
+          <article class="card" data-select-filter="mlodziez" tabindex="0" role="button" aria-label="Pokaż w grafiku: Dzieci i młodzież">
+            <div class="card-top">
+              <div class="card-icon" aria-hidden="true"><i class="fa-solid fa-medal"></i></div>
+              <span class="card-index">04</span>
+            </div>
+            <h3>Boks &amp; Kickboxing Dzieci i Młodzieży</h3>
+            <p>
+              Koordynacja, dyscyplina, sprawność ogólna i pierwsze kroki na macie w bezpiecznej
+              atmosferze — od zabaw ruchowych po medale kadetów i juniorów.
+            </p>
+            <span class="card-more">
+              <span>Zobacz terminy</span>
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. INTERAKTYWNY GRAFIK — zakładki z clip-path (Emil Kowalski)
+    ========================================================== -->
+    <section class="section" id="grafik">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Grafik tygodniowy</p>
+            <h2 class="section-title">Zaplanuj swój <span class="text-accent">tydzień na macie</span></h2>
+          </div>
+          <p class="section-sub">Sale w Skarszewach (SCS) oraz Starogardzie Gdańskim. Kliknij wybrane zajęcia, aby od razu przypisać je do zgłoszenia.</p>
+        </div>
+
+        <div class="schedule-toolbar">
+          <div class="filter-tabs-wrap" id="filterTabsWrap">
+            <div class="filter-bar" id="filterBar" role="tablist" aria-label="Filtruj zajęcia po sekcji">
+              <button type="button" role="tab" aria-selected="true" class="filter-btn active" data-filter="all">Wszystkie</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="kickboxing">Kickboxing</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="boks">Boks</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="fitness">Kettlebell &amp; Fitness</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="mlodziez">Dzieci i młodzież</button>
+              <button type="button" role="tab" aria-selected="false" class="filter-btn" data-filter="personalne">Personalne 1:1</button>
+            </div>
+
+            <div class="filter-bar filter-bar-overlay" id="filterOverlay" aria-hidden="true">
+              <span class="filter-btn">Wszystkie</span>
+              <span class="filter-btn">Kickboxing</span>
+              <span class="filter-btn">Boks</span>
+              <span class="filter-btn">Kettlebell &amp; Fitness</span>
+              <span class="filter-btn">Dzieci i młodzież</span>
+              <span class="filter-btn">Personalne 1:1</span>
+            </div>
+          </div>
+
+          <p class="schedule-count" id="scheduleCount" aria-live="polite">17 treningów w tygodniu</p>
+        </div>
+
+        <div class="schedule-grid" id="scheduleGrid">
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Poniedziałek</span>
+              <span class="day-short">SKARSZEWY</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="mlodziez" data-day="Poniedziałek">
+                <div class="class-row">
+                  <span class="class-time">17:00 – 18:15</span>
+                  <span class="class-cat cat-mlodziez">Dzieci / Kadeci</span>
+                </div>
+                <span class="class-name">Kickboxing Kids &amp; Kadet</span>
+              </button>
+              <button type="button" class="class-item" data-category="kickboxing" data-day="Poniedziałek">
+                <div class="class-row">
+                  <span class="class-time">18:30 – 20:00</span>
+                  <span class="class-cat cat-kickboxing">Kickboxing</span>
+                </div>
+                <span class="class-name">Kickboxing — grupa open</span>
+              </button>
+              <button type="button" class="class-item" data-category="boks" data-day="Poniedziałek">
+                <div class="class-row">
+                  <span class="class-time">20:00 – 21:15</span>
+                  <span class="class-cat cat-boks">Boks</span>
+                </div>
+                <span class="class-name">Boks — technika i tarcze</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Wtorek</span>
+              <span class="day-short">STAROGARD / SKARSZEWY</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="personalne" data-day="Wtorek">
+                <div class="class-row">
+                  <span class="class-time">16:30 – 18:00</span>
+                  <span class="class-cat cat-personalne">Personalne</span>
+                </div>
+                <span class="class-name">Trening indywidualny 1:1</span>
+              </button>
+              <button type="button" class="class-item" data-category="mlodziez" data-day="Wtorek">
+                <div class="class-row">
+                  <span class="class-time">18:30 – 19:45</span>
+                  <span class="class-cat cat-mlodziez">Dzieci i młodzież</span>
+                </div>
+                <span class="class-name">Boks &amp; Kickboxing (ul. Wodna 4)</span>
+              </button>
+              <button type="button" class="class-item" data-category="fitness" data-day="Wtorek">
+                <div class="class-row">
+                  <span class="class-time">19:45 – 20:45</span>
+                  <span class="class-cat cat-fitness">Kettlebell</span>
+                </div>
+                <span class="class-name">Kettlebell &amp; Full Body Workout</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Środa</span>
+              <span class="day-short">SKARSZEWY</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="mlodziez" data-day="Środa">
+                <div class="class-row">
+                  <span class="class-time">17:00 – 18:15</span>
+                  <span class="class-cat cat-mlodziez">Dzieci / Junior</span>
+                </div>
+                <span class="class-name">Light Contact &amp; Kick Light</span>
+              </button>
+              <button type="button" class="class-item" data-category="boks" data-day="Środa">
+                <div class="class-row">
+                  <span class="class-time">18:30 – 20:00</span>
+                  <span class="class-cat cat-boks">Boks</span>
+                </div>
+                <span class="class-name">Boks — grupa open i zawodnicza</span>
+              </button>
+              <button type="button" class="class-item" data-category="fitness" data-day="Środa">
+                <div class="class-row">
+                  <span class="class-time">20:00 – 21:00</span>
+                  <span class="class-cat cat-fitness">Fitness</span>
+                </div>
+                <span class="class-name">Brzuch, uda, pośladki (Marina)</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Czwartek</span>
+              <span class="day-short">STAROGARD / SKARSZEWY</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="fitness" data-day="Czwartek">
+                <div class="class-row">
+                  <span class="class-time">17:15 – 18:15</span>
+                  <span class="class-cat cat-fitness">Fitness</span>
+                </div>
+                <span class="class-name">Zdrowy kręgosłup — grupa start</span>
+              </button>
+              <button type="button" class="class-item" data-category="mlodziez" data-day="Czwartek">
+                <div class="class-row">
+                  <span class="class-time">18:30 – 19:45</span>
+                  <span class="class-cat cat-mlodziez">Dzieci i młodzież</span>
+                </div>
+                <span class="class-name">Boks &amp; Kickboxing (ul. Wodna 4)</span>
+              </button>
+              <button type="button" class="class-item" data-category="kickboxing" data-day="Czwartek">
+                <div class="class-row">
+                  <span class="class-time">19:45 – 21:00</span>
+                  <span class="class-cat cat-kickboxing">Kickboxing</span>
+                </div>
+                <span class="class-name">Low Kick &amp; K-1 — technika</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Piątek</span>
+              <span class="day-short">SKARSZEWY</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="kickboxing" data-day="Piątek">
+                <div class="class-row">
+                  <span class="class-time">17:30 – 19:00</span>
+                  <span class="class-cat cat-kickboxing">Kickboxing</span>
+                </div>
+                <span class="class-name">Kadra turniejowa PZKb / DFN</span>
+              </button>
+              <button type="button" class="class-item" data-category="boks" data-day="Piątek">
+                <div class="class-row">
+                  <span class="class-time">19:00 – 20:30</span>
+                  <span class="class-cat cat-boks">Boks</span>
+                </div>
+                <span class="class-name">Piątkowe sparingi klubowe</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="day-col">
+            <div class="day-head">
+              <span>Sobota</span>
+              <span class="day-short">SKARSZEWY</span>
+            </div>
+            <div class="day-body">
+              <button type="button" class="class-item" data-category="fitness" data-day="Sobota">
+                <div class="class-row">
+                  <span class="class-time">09:30 – 10:45</span>
+                  <span class="class-cat cat-fitness">Kondycja</span>
+                </div>
+                <span class="class-name">Sobotni obwód Kettlebell &amp; Fight</span>
+              </button>
+              <button type="button" class="class-item" data-category="mlodziez" data-day="Sobota">
+                <div class="class-row">
+                  <span class="class-time">11:00 – 12:00</span>
+                  <span class="class-cat cat-mlodziez">Dzieci</span>
+                </div>
+                <span class="class-name">Sprawność i zabawy bokserskie</span>
+              </button>
+              <button type="button" class="class-item" data-category="personalne" data-day="Sobota">
+                <div class="class-row">
+                  <span class="class-time">12:15 – 14:30</span>
+                  <span class="class-cat cat-personalne">Personalne</span>
+                </div>
+                <span class="class-name">Konsultacje i tarcze 1:1</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <p class="filter-empty" id="filterEmpty" hidden>
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Brak zajęć w tej kategorii — wybierz inną lub zadzwoń do nas.
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. OSIĄGNIĘCIA + AUTENTYCZNA GALERIA KLUBOWA
+    ========================================================== -->
+    <section class="section section-alt" id="osiagniecia">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Sukcesy sportowe</p>
+            <h2 class="section-title">Medale, gale i <span class="text-accent">Kadra Narodowa</span></h2>
+          </div>
+          <p class="section-sub">Od turniejów rangi Mistrzostw Polski PZKb i Pucharu DFN po zawodowe ringi GROMDA oraz Fight Mode.</p>
+        </div>
+
+        <div class="stats-grid stagger-group" id="statsGrid" data-stagger>
+          <div class="stat">
+            <span class="stat-number" data-target="18" data-suffix="×">18×</span>
+            <span class="stat-label">Mistrz Polski w Kickboxingu (trener P. Rekowski)</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="284" data-suffix="">284</span>
+            <span class="stat-label">Zawodników na Pucharze DFN w Skarszewach</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="7" data-suffix="">7</span>
+            <span class="stat-label">Medali drużyny na jednym Pucharze DFN Susz</span>
+          </div>
+          <div class="stat">
+            <span class="stat-number" data-target="619" data-suffix="+">619+</span>
+            <span class="stat-label">Społeczność kibiców na @reksio_fight_team</span>
+          </div>
+        </div>
+
+        <!-- Pasek ostatnich wyników turniejowych z Instagrama klubu -->
+        <div class="results-banner">
+          <div class="results-banner-head">
+            <span class="results-tag"><i class="fa-solid fa-trophy" aria-hidden="true"></i> Ostatnie starty klubu</span>
+            <a href="https://www.instagram.com/reksio_fight_team/" target="_blank" rel="noopener noreferrer" class="results-link">
+              Pełne relacje na Instagramie <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+            </a>
+          </div>
+          <div class="results-items">
+            <div class="result-pill">
+              <strong>Fight Mode 2</strong>
+              <span>Przemysław „Reksio” Rekowski — zwycięstwo w heksagonie (gołe pięści)</span>
+            </div>
+            <div class="result-pill">
+              <strong>MP Kick Light Konin</strong>
+              <span>Piotr Zakrocki — 🥈 Wicemistrz Polski + powołanie do Kadry Narodowej</span>
+            </div>
+            <div class="result-pill">
+              <strong>Puchar DFN Susz</strong>
+              <span>3× złoto (M. Sirocki, K. Gładysz, O. Klaszewski), 3× srebro, 1× brąz</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="gallery-head">
+          <h3 class="gallery-title">Autentyczne kadry z sali i turniejów</h3>
+          <span class="gallery-hint">Kliknij zdjęcie, aby otworzyć pełny kadr · strzałki ←/→ przełączają natychmiast</span>
+        </div>
+
+        <div class="gallery-grid stagger-group" id="galleryGrid" data-stagger>
+          <figure class="gallery-item" data-index="0" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Drużyna REKSIO Fight Team na macie">
+            <img src="assets/hero-team.jpg" class="img-pos-team"
+                 alt="Drużyna REKSIO Fight Team z trenerami Przemysławem Rekowskim i Mariną Soczek na macie w Skarszewach"
+                 width="1500" height="840" loading="lazy" />
+            <figcaption>
+              <span>Pełny skład REKSIO Fight Team na sali</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-index="1" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Młodzieżowe Mistrzostwa Polski Low Kick">
+            <img src="assets/galeria-mistrzostwa.jpg" class="img-pos-top"
+                 alt="Medalista Młodzieżowych Mistrzostw Polski w Kickboxingu Low Kick z pucharem, dyplomem PZKb i trenerami REKSIO Fight Team"
+                 width="1290" height="1703" loading="lazy" />
+            <figcaption>
+              <span>Młodzieżowe Mistrzostwa Polski Low Kick (PZKb)</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-index="2" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Sekcja dziecięca na macie">
+            <img src="assets/galeria-dzieci.jpg"
+                 alt="Przemysław Rekowski i Marina Soczek prowadzący tarczowanie dla dzieci na macie"
+                 width="1290" height="943" loading="lazy" />
+            <figcaption>
+              <span>Sekcja dziecięca — pierwsze kroki i tarczowanie</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-index="3" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Zwycięstwo Przemysława Rekowskiego na GROMDA 9">
+            <img src="assets/galeria-gromda-win.jpg" class="img-pos-top"
+                 alt="Przemysław Reksio Rekowski z ręką w górze po zwycięstwie na gali GROMDA 9"
+                 width="1200" height="630" loading="lazy" />
+            <figcaption>
+              <span>Przemysław „Reksio” Rekowski — triumf GROMDA 9</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-index="4" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Wieczorna sekcja boksu i kickboxingu">
+            <img src="assets/galeria-druzyna.jpg"
+                 alt="Zawodnicy i trenerzy REKSIO Fight Team po wspólnym treningu i sparingach"
+                 width="1290" height="949" loading="lazy" />
+            <figcaption>
+              <span>Wieczorna grupa boksu i kickboxingu</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+
+          <figure class="gallery-item" data-index="5" tabindex="0" role="button" aria-label="Powiększ zdjęcie: Puchary i medale turnieju DFN w Skarszewach">
+            <img src="assets/galeria-puchary-dfn.jpg"
+                 alt="Stół pełen pucharów i medali podczas ogólnopolskiego Pucharu DFN w Skarszewach"
+                 width="2048" height="1536" loading="lazy" />
+            <figcaption>
+              <span>Puchar DFN w Skarszewach — puchary i medale</span>
+              <i class="fa-solid fa-expand" aria-hidden="true"></i>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. MEDIA SPOŁECZNOŚCIOWE — relacje z Instagrama i Facebooka
+    ========================================================== -->
+    <section class="section" id="media">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Prosto z maty i ringu</p>
+            <h2 class="section-title">Obserwuj nas w <span class="text-accent">social mediach</span></h2>
+          </div>
+          <p class="section-sub">Aktualne rolki ze sparingów, kulisy przygotowań do walk, wyjazdy turniejowe i komunikaty o naborach publikujemy na bieżąco na Facebooku i Instagramie.</p>
+        </div>
+
+        <!-- Dwie główne karty kanałów społecznościowych -->
+        <div class="social-channels-grid">
+          <a href="https://www.instagram.com/reksio_fight_team/" target="_blank" rel="noopener noreferrer" class="channel-card">
+            <div class="channel-icon channel-ig" aria-hidden="true">
+              <i class="fa-brands fa-instagram"></i>
+            </div>
+            <div class="channel-body">
+              <span class="channel-handle">@reksio_fight_team</span>
+              <h3>Oficjalny Instagram klubu</h3>
+              <p>Rolki z tarczowania i sparingów, wyniki z Mistrzostw Polski i Pucharu DFN oraz życie drużyny od kuchni.</p>
+            </div>
+            <span class="channel-cta">Otwórz profil <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+          </a>
+
+          <a href="https://www.facebook.com/profile.php?id=100095186708608" target="_blank" rel="noopener noreferrer" class="channel-card">
+            <div class="channel-icon channel-fb" aria-hidden="true">
+              <i class="fa-brands fa-facebook-f"></i>
+            </div>
+            <div class="channel-body">
+              <span class="channel-handle">facebook.com · REKSIO Fight Team</span>
+              <h3>Oficjalny profil na Facebooku</h3>
+              <p>Ogłoszenia o naborach w Skarszewach i Starogardzie Gdańskim, fotorelacje z zawodów oraz komunikaty dla rodziców.</p>
+            </div>
+            <span class="channel-cta">Przejdź na Facebooka <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i></span>
+          </a>
+        </div>
+
+        <!-- Wybrane prawdziwe posty / Reels z @reksio_fight_team i @przemyslawreksiorekowski -->
+        <div class="reels-grid stagger-group" data-stagger>
+          <a href="https://www.instagram.com/p/DfXuM3sthBq/" target="_blank" rel="noopener noreferrer" class="reel-card">
+            <div class="reel-thumb">
+              <img src="assets/hero-ring.jpg" alt="Kadr z walki na gołe pięści Przemysława Rekowskiego" loading="lazy" />
+              <span class="reel-badge"><i class="fa-solid fa-play" aria-hidden="true"></i> Reel · 17,7 tys. odtworzeń</span>
+            </div>
+            <div class="reel-info">
+              <p>„Walka na gołe pięści to nie tylko sport — to czysty charakter, setki godzin i serce zostawione w ringu.”</p>
+              <span class="reel-meta">@przemyslawreksiorekowski · Zobacz wideo</span>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/p/DYMHSChjTB0/" target="_blank" rel="noopener noreferrer" class="reel-card">
+            <div class="reel-thumb">
+              <img src="assets/galeria-puchary-dfn.jpg" alt="Puchary z zawodów Puchar DFN" loading="lazy" />
+              <span class="reel-badge"><i class="fa-solid fa-medal" aria-hidden="true"></i> Post · Puchar DFN</span>
+            </div>
+            <div class="reel-info">
+              <p>Puchar DFN Susz — 7 medali dla REKSIO Fight Team! 3 złote, 3 srebrne i brązowy krążek naszych zawodników.</p>
+              <span class="reel-meta">@reksio_fight_team · Zobacz relację</span>
+            </div>
+          </a>
+
+          <a href="https://www.instagram.com/p/DU_W1nlDYvs/" target="_blank" rel="noopener noreferrer" class="reel-card">
+            <div class="reel-thumb">
+              <img src="assets/trenerzy-reksio-marina.jpg" class="img-pos-top" alt="Trenerzy Przemysław Rekowski i Marina Soczek" loading="lazy" />
+              <span class="reel-badge"><i class="fa-solid fa-play" aria-hidden="true"></i> Reel · 7 tys. odtworzeń</span>
+            </div>
+            <div class="reel-info">
+              <p>Podziękowania za głosy w plebiscycie Trener Roku 2025 — obiecujemy walczyć o kolejne medale dla Skarszew!</p>
+              <span class="reel-meta">@maariinaa.maryyy · Zobacz rolkę</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         8. KONTAKT + FORMULARZ ZAPISÓW (prawdziwe dane PZKb)
+    ========================================================== -->
+    <section class="section section-alt" id="kontakt">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-kicker">Kontakt i zapisy</p>
+            <h2 class="section-title">Wejdź na matę — <span class="text-accent">pierwszy trening 0 zł</span></h2>
+          </div>
+          <p class="section-sub">Napisz na Facebooku/Instagramie, zadzwoń lub zostaw zgłoszenie w formularzu — pomożemy dobrać odpowiednią grupę wiekową i poziom.</p>
+        </div>
+
+        <div class="contact-grid">
+
+          <div class="contact-info">
+            <div class="info-grid">
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true"><i class="fa-solid fa-location-dot"></i></span>
+                <div>
+                  <h4>Sale treningowe</h4>
+                  <p>Skarszewskie Centrum Sportu (ul. Kościerska 11D, Skarszewy)<br />ul. Wodna 4, Starogard Gdański</p>
+                </div>
+              </div>
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true"><i class="fa-solid fa-phone"></i></span>
+                <div>
+                  <h4>Telefon do trenerów</h4>
+                  <p>
+                    <a href="tel:+48507730970">+48 507 730 970</a> (Klub / Boks &amp; KB)<br />
+                    <a href="tel:+48730133582">+48 730 133 582</a> (Fitness / Dzieci)
+                  </p>
+                </div>
+              </div>
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true"><i class="fa-solid fa-envelope"></i></span>
+                <div>
+                  <h4>E-mail stowarzyszenia</h4>
+                  <p><a href="mailto:reksiofight@icloud.com">reksiofight@icloud.com</a><br /> Kokoszkowy, ul. Druha Grzybka 2</p>
+                </div>
+              </div>
+              <div class="info-block">
+                <span class="info-icon" aria-hidden="true"><i class="fa-solid fa-share-nodes"></i></span>
+                <div>
+                  <h4>Szybka wiadomość (DM)</h4>
+                  <p>
+                    <a href="https://www.instagram.com/reksio_fight_team/" target="_blank" rel="noopener noreferrer">Instagram @reksio_fight_team</a><br />
+                    <a href="https://www.facebook.com/profile.php?id=100095186708608" target="_blank" rel="noopener noreferrer">Facebook REKSIO Fight Team</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <!-- Mapa Skarszewskiego Centrum Sportu (OpenStreetMap) -->
+            <div class="map-wrap" role="img" aria-label="Mapa dojazdu: Skarszewskie Centrum Sportu, Skarszewy">
+              <iframe
+                title="Mapa – REKSIO Fight Team, Skarszewy"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=18.425%2C54.058%2C18.468%2C54.079&amp;layer=mapnik&amp;marker=54.0686%2C18.4458"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+          </div>
+
+          <div class="form-card" id="zapisy">
+            <div class="form-card-head">
+              <h3>Zapisz się na trening próbny</h3>
+              <p class="form-sub">Oddzwonimy w ciągu 24 h i potwierdzimy termin w Skarszewach lub Starogardzie Gdańskim.</p>
+            </div>
+
+            <div class="selected-slot" id="selectedSlot" hidden>
+              <span class="selected-slot-text" id="selectedSlotText"></span>
+              <button type="button" class="selected-slot-clear" id="selectedSlotClear" aria-label="Usuń wybrany termin">
+                <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+              </button>
+            </div>
+
+            <form id="signupForm" novalidate>
+              <div class="form-group">
+                <label for="name">Imię i nazwisko (zawodnika lub rodzica) <span class="req">*</span></label>
+                <input type="text" id="name" name="name" placeholder="np. Jan Kowalski"
+                       autocomplete="name" enterkeyhint="next" />
+                <small class="field-error" data-for="name" aria-live="polite"></small>
+              </div>
+
+              <div class="form-row-two">
+                <div class="form-group">
+                  <label for="phone">Telefon kontaktowy <span class="req">*</span></label>
+                  <input type="tel" id="phone" name="phone" placeholder="507 730 970"
+                         autocomplete="tel" inputmode="tel" enterkeyhint="next" />
+                  <small class="field-error" data-for="phone" aria-live="polite"></small>
+                </div>
+
+                <div class="form-group">
+                  <label for="email">E-mail <span class="optional">(opcjonalnie)</span></label>
+                  <input type="email" id="email" name="email" placeholder="jan@przyklad.pl"
+                         autocomplete="email" autocapitalize="none" autocorrect="off" enterkeyhint="next" />
+                  <small class="field-error" data-for="email" aria-live="polite"></small>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="training">Wybierz sekcję <span class="req">*</span></label>
+                <div class="select-wrap">
+                  <select id="training" name="training">
+                    <option value="">— wybierz sekcję klubową —</option>
+                    <option value="kickboxing">Kickboxing (Light / Kick Light / Low Kick)</option>
+                    <option value="boks">Boks klasyczny i sparingi</option>
+                    <option value="fitness">Kettlebell &amp; Fitness (Marina Soczek)</option>
+                    <option value="mlodziez">Boks &amp; Kickboxing Dzieci i Młodzieży</option>
+                    <option value="personalne">Trening personalny 1:1</option>
+                    <option value="nie-wiem">Jeszcze nie wiem — pomóżcie dobrać grupę</option>
+                  </select>
+                  <i class="fa-solid fa-chevron-down select-chevron" aria-hidden="true"></i>
+                </div>
+                <small class="field-error" data-for="training" aria-live="polite"></small>
+              </div>
+
+              <div class="form-group checkbox-group">
+                <label class="checkbox-label">
+                  <input type="checkbox" id="consent" name="consent" />
+                  <span class="checkmark" aria-hidden="true">
+                    <i class="fa-solid fa-check"></i>
+                  </span>
+                  <span>Wyrażam zgodę na kontakt telefoniczny ze strony Stowarzyszenia REKSIO Fight Team w sprawie treningu próbnego *</span>
+                </label>
+                <small class="field-error" data-for="consent" aria-live="polite"></small>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitBtn">
+                <span class="btn-content" id="submitBtnContent">
+                  Wyślij zgłoszenie <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+                </span>
+              </button>
+            </form>
+
+            <div class="form-success" id="formSuccess" hidden role="status" aria-live="polite">
+              <span class="success-icon" aria-hidden="true"><i class="fa-solid fa-check"></i></span>
+              <h4>Zgłoszenie przyjęte!</h4>
+              <p>Trenerzy Przemysław Rekowski lub Marina Soczek odezwą się w ciągu 24 godzin, aby ustalić szczegóły pierwszego wejścia.</p>
+              <button type="button" class="btn btn-secondary" id="formReset">Wyślij kolejne zgłoszenie</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       9. STOPKA — prawdziwe linki Facebook & Instagram
+  ========================================================== -->
+  <footer class="footer">
+    <div class="container footer-grid">
+
+      <div class="footer-brand">
+        <a href="#hero" class="logo">
+          <span class="logo-mark" aria-hidden="true"><i class="fa-solid fa-hand-fist"></i></span>
+          <span class="logo-wordmark">REKSIO<span class="logo-accent"> FIGHT TEAM</span></span>
+        </a>
+        <p>Stowarzyszenie REKSIO Fight Team Skarszewy — licencjonowany klub Polskiego Związku Kickboxingu. Boks, Kickboxing, Kettlebell &amp; Fitness.</p>
+        <div class="socials">
+          <a href="https://www.facebook.com/profile.php?id=100095186708608" target="_blank" rel="noopener noreferrer" aria-label="Facebook REKSIO Fight Team">
+            <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.instagram.com/reksio_fight_team/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @reksio_fight_team">
+            <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+          </a>
+          <a href="https://www.instagram.com/przemyslawreksiorekowski/" target="_blank" rel="noopener noreferrer" aria-label="Instagram Przemysława Rekowskiego">
+            <i class="fa-solid fa-hand-fist" aria-hidden="true"></i>
+          </a>
+        </div>
+      </div>
+
+      <nav class="footer-nav" aria-label="Szybka nawigacja">
+        <h4>Nawigacja</h4>
+        <a href="#o-nas">Trenerzy</a>
+        <a href="#treningi">Sekcje</a>
+        <a href="#grafik">Grafik</a>
+        <a href="#osiagniecia">Osiągnięcia</a>
+        <a href="#media">Social media</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+
+      <div class="footer-nav">
+        <h4>Sekcje klubowe</h4>
+        <a href="#grafik" data-footer-filter="kickboxing">Kickboxing (PZKb)</a>
+        <a href="#grafik" data-footer-filter="boks">Boks i sparingi</a>
+        <a href="#grafik" data-footer-filter="fitness">Kettlebell &amp; Fitness</a>
+        <a href="#grafik" data-footer-filter="mlodziez">Dzieci i młodzież</a>
+      </div>
+
+      <div class="footer-contact">
+        <h4>Kontakt</h4>
+        <p><i class="fa-solid fa-location-dot" aria-hidden="true"></i> Skarszewy (ul. Kościerska 11D) · Starogard Gd.</p>
+        <p><i class="fa-solid fa-phone" aria-hidden="true"></i> <a href="tel:+48507730970">+48 507 730 970</a></p>
+        <p><i class="fa-solid fa-envelope" aria-hidden="true"></i> <a href="mailto:reksiofight@icloud.com">reksiofight@icloud.com</a></p>
+        <a href="#zapisy" class="btn btn-primary btn-sm footer-cta">
+          Zapisz się <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© <span id="currentYear">2026</span> <strong>Stowarzyszenie REKSIO Fight Team</strong> — wszystkie prawa zastrzeżone.</p>
+        <p class="footer-made">Design Engineering · <strong>Kowalski Edition (www03)</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =========================================================
+       LIGHTBOX — modal (scale 0.96 -> 1), gest drag-to-dismiss,
+       0ms przy przełączaniu klawiaturą ←/→
+  ========================================================== -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia" hidden>
+    <div class="lightbox-backdrop" id="lbBackdrop"></div>
+    <button class="lightbox-btn lightbox-close" id="lbClose" type="button" aria-label="Zamknij podgląd">
+      <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+    </button>
+    <button class="lightbox-btn lightbox-prev" id="lbPrev" type="button" aria-label="Poprzednie zdjęcie">
+      <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+    </button>
+    <figure class="lightbox-figure" id="lbFigure">
+      <img id="lbImage" src="" alt="" draggable="false" />
+      <figcaption class="lightbox-bar">
+        <span id="lbCaption"></span>
+        <span class="lightbox-counter" id="lbCounter">1 / 6</span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-btn lightbox-next" id="lbNext" type="button" aria-label="Następne zdjęcie">
+      <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+    </button>
+  </div>
+
+  <!-- SONNER-STYLE TOAST -->
+  <div class="toast-viewport" id="toastViewport" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
