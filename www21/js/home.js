@@ -33,10 +33,10 @@
       'k24-malo26-nocny-marsz-kociewie-2026',
       'k24-bielawki-bieg-mikolajkowy-2026',
       'k24-stara-kiszewa-mistrzostwa-tanca-2026',
-      'sck-jarmark-swiateczny-2026',
-      'sck-kacper-rucinski-2026',
-      'sck-lydka-grubasa-2027',
-      'owidz-jarmark-bozonarodzeniowy-2026',
+      'sck-swiateczny-jarmark-starogard-2026',
+      'k24-kacper-rucinski-stg-2026',
+      'k24-lydka-grubasa-tczew-2026',
+      'owidz-xv-jarmark-bozonarodzeniowy-2026',
       'osir-34-bieg-kociewski-2026',
       'owidz-light-festiwal-2026'
     ];
@@ -245,12 +245,12 @@
     if (featuredBentoEl) {
       const flagshipIds = [
         'diably-mecz-domowy-grudzien-2026',
-        'sck-jarmark-swiateczny-2026',
+        'sck-swiateczny-jarmark-starogard-2026',
         'k24-malo26-nocny-marsz-kociewie-2026',
         'k24-bielawki-bieg-mikolajkowy-2026',
-        'sck-bal-prezydencki-2027',
+        'sck-xi-bal-prezydencki-starogard-2027',
         'osir-34-bieg-kociewski-2026',
-        'sck-lydka-grubasa-2027'
+        'k24-lydka-grubasa-tczew-2026'
       ];
       const featuredList = flagshipIds
         .map((id) => events.find((e) => e.id === id))
