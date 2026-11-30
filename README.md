@@ -22,6 +22,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www16/              # Projekt 16 — AETHER / 16: Flagship Motion Design & Interactive Engineering Studio (GSAP 3.15 + Motion 14.14 + Lenis 1.3 + React Bits & Magic UI, 3 warianty: Dark Future / Creative Studio / Premium Editorial)
 ├── www17/              # Projekt 17 — PRICERADAR.PL: Polska porównywarka cen full-stack (Next.js 16 + TypeScript + PostgreSQL 17 + Recharts, 21 tabel SQL, silnik dopasowań EAN/MPN, XML/CSV/JSON importer, /go/{offerId}, Panel Admin)
 ├── www18/              # Projekt 18 — KOCIEWIETERAZ.PL: Regionalny portal wydarzeń wyłącznie dla Starogardu Gdańskiego, Powiatu i Kociewia (slider najbliższych wydarzeń, 43 realne wydarzenia, 41 pobranych plakatów i zdjęć, mapa 14 gmin, multimedia)
+├── www19/              # Projekt 19 — KOCIEWIE TERAZ · LIVE: Nowoczesna edycja 5 Styli × 5 Palet Kolorów (Emil Kowalski Design Engineering, Slider 3D z zegarem na żywo, wielka drukowana typografia, herby 11 instytucji, Trasa .ICS, Paleta Ctrl+K)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -162,6 +163,14 @@ Przebudowany od podstaw portal wydarzeń oparty na koncepcji `www14`, poświęco
 - [`www18/js/kociewie-data.js`](www18/js/kociewie-data.js) + [`www18/assets/scraped/`](www18/assets/scraped/) — **43 zweryfikowane wydarzenia regionalne** oraz **41 prawdziwych plakatów i fotografii obiektów** pobranych z oficjalnych portali (`sck.starogard.pl`, `kociewie24.eu`, `owidz.pl`, `starogard.pl`, `osir.com.pl`, `kociewskiediably.pl`, `kck-pelplin.pl`, `czarna-woda.pl`)
 - [`www18/css/style.css`](www18/css/style.css) + [`www18/css/fonts.css`](www18/css/fonts.css) — redakcyjny system wizualny *Warm Kociewie Editorial* (jasny i ciemny motyw, lokalne fonty `.woff2` `Fraunces` + `Plus Jakarta Sans` + `JetBrains Mono`, nieprzycięta ekspozycja plakatów z rozmytym tłem ambientowym oraz pełna zgodność z `emilkowalski/skills` i `prefers-reduced-motion`)
 
+### `www19/` — KOCIEWIE TERAZ · LIVE: Nowoczesny Portal Wydarzeń — 5 Styli × 5 Palet Kolorów (`www19/index.html`)
+
+Rozbudowana, dynamiczna edycja regionalnego portalu wydarzeń dla **Starogardu Gdańskiego, Powiatu Starogardzkiego i Kociewia**, zrealizowana w oparciu o pełny pakiet **`emilkowalski/skills`** (`emil-design-eng`, `animate`, `choreograph`, `gestures`, `prototype`):
+
+- [`www19/index.html`](www19/index.html) + [`www19/event.html`](www19/event.html) — **5 przełączanych styli strukturalnych** (`01. Spatial Glass`, `02. Swiss Grid 0px`, `03. Bento Pulse`, `04. Fever Stage`, `05. Kociewie Modern`) × **5 palet kolorów** (*Noc nad Wierzycią*, *Królewski Starogard*, *Światło Kociewia*, *O!WIDZ Light Fest*, *Chabry i Maki*), pływający pasek `.proto-picker`, wielka **DRUKOWANA** typografia dla daty, miejsca i nazwy wydarzenia oraz żywy pasek **Pulsu Kociewia**
+- [`www19/js/slider.js`](www19/js/slider.js) + [`www19/js/institutions.js`](www19/js/institutions.js) — **Slider 3D Najbliższych Wydarzeń** (talia 3D plakatów, zegar odliczania `DNI:GODZ:MIN:SEK` na żywo, przejścia WAAPI z maskowaniem `blur`, gesty `1:1` i `0ms` na klawiaturze), wektorowa panorama zabytków Starogardu i Kociewia oraz **11 lokalnych instytucji z własnymi wektorowymi herbami** (`SCK`, `Kino Sokół`, `Miasto Starogard`, `Grodzisko Owidz`, `OSiR`, `SKS Kociewskie Diabły`, `MBP/ODK`, `Pelplin`, `CKiS Tczew`, `Zamek Gniew`, `Gminy Kociewia`)
+- [`www19/js/app.js`](www19/js/app.js) — duplikowane zakładki kategorii `clip-path`, licznik społecznościowy **„🔥 Wybieram się!”**, losowanie wydarzeń **„🎲 Zaskocz mnie”**, błyskawiczna paleta poleceń **`Ctrl+K`** (`0ms`), szuflada **„Moja Trasa po Kociewiu”** (kalkulator budżetu, zbiorczy eksport `.ICS`, *drag-to-dismiss*) i powiadomienia *Sonner Toast*
+
 **Podgląd lokalny:**
 
 ```bash
@@ -182,9 +191,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www16/
 # http://localhost:8080/www17/  (lub pełny serwer Next.js + PostgreSQL 17: cd www17 && npm run start)
 # http://localhost:8080/www18/
+# http://localhost:8080/www19/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/` oraz `/www18/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/`, `/www18/` oraz `/www19/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
