@@ -25,6 +25,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www19/              # Projekt 19 — KOCIEWIE TERAZ · LIVE: Nowoczesna edycja 5 Styli × 5 Palet Kolorów (Emil Kowalski Design Engineering, Slider 3D z zegarem na żywo, wielka drukowana typografia, herby 11 instytucji, Trasa .ICS, Paleta Ctrl+K)
 ├── www20/              # Projekt 20 — KOCIEWIETERAZ.PL (Nowoczesna edycja www18): wysoka czytelność Plus Jakarta Sans + Geist, nowoczesny Slider 3D, wyeksponowany interaktywny Kalendarz z Agendą Dnia i przejścia Emil Kowalski Skills
 ├── www21/              # Projekt 21 — KOCIEWIE ARENA & EVENTS: Całkowity redesign w stylu Modern Sports Magazine & Visual-First Portal (Oswald + Montserrat + Manrope, duże plakaty AVIF/WebP, 43 strony wydarzeń z Open Graph, Social Share FB/WA/Messenger/Telegram/WebShare)
+├── www22/              # Projekt 22 — KOCIEWIE PULSE (Emil Kowalski Mobile-Native & Design Engineering Audit): magazyn sportowo-eventowy 100svh, Bebas Neue + Oswald + Montserrat + Inter + Manrope, szuflady Vaul z gestem 1:1, zakładki clip-path, 43 strony Open Graph, zero inline CSS
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -189,6 +190,14 @@ Całkowita metamorfoza wizualna i architektoniczna istniejącego portalu wydarze
 - [`www21/css/fonts.css`](www21/css/fonts.css) + [`www21/css/style.css`](www21/css/style.css) — wyrazista typografia **DRUKOWANYMI LITERAMI** (`Oswald` + `Montserrat`) dla nagłówków, tytułów wydarzeń i graficznych dat oraz czytelny `Manrope` w treściach opisowych; zero inline CSS (`style="..."`), zero `transition: all`, pełna obsługa `prefers-reduced-motion`
 - [`www21/js/share.js`](www21/js/share.js) + [`www21/assets/avif/`](www21/assets/avif/) + [`www21/assets/webp/`](www21/assets/webp/) — system udostępniania wydarzeń zastępujący pliki `.ICS` (**Facebook, WhatsApp, Messenger, Telegram, Skopiuj link, Web Share API**) oraz optymalizacja wszystkich 41 plakatów do formatów **AVIF** i **WebP**
 
+### `www22/` — KOCIEWIE PULSE · SPORT & EVENT MAGAZINE: Emil Kowalski Mobile-Native & Design Engineering Redesign (`www22/index.html`)
+
+Kompleksowy redesign portalu wydarzeń wykonany po pełnym audycie wg skilli **Emila Kowalskiego** (`emil-design-eng`, `mobile-native`, `apple-design`, `gestures`, `animate`, `choreograph`, `animation-performance`, `break-ui`, `web-quality`):
+
+- [`www22/index.html`](www22/index.html) + [`www22/wydarzenia/`](www22/wydarzenia/) (43 statyczne strony landing page z pełnym **Open Graph** i `JSON-LD Event`) — pełnoekranowa scena Hero `100svh` z karuzelą `scroll-snap` i gestem swipe, sekcje *NAJBLIŻSZE WYDARZENIA*, *NAJWAŻNIEJSZE WYDARZENIA* (asymetryczne Bento), interaktywny repertuar z paskiem 14 miejscowości i duplikowanymi zakładkami `clip-path`, strefa wideo YouTube HD oraz sekcja **SOCIAL MEDIA** (*Instagram, Facebook, YouTube, TikTok*)
+- [`www22/css/fonts.css`](www22/css/fonts.css) + [`www22/css/style.css`](www22/css/style.css) — 5 lokalnych krojów `.woff2` (`Bebas Neue`, `Oswald`, `Montserrat`, `Inter`, `Manrope`), rygorystyczne poprawki mobilne (`font-size: 16px` na polach formularzy przeciw auto-zoomowi w iOS Safari, `viewport-fit=cover` + `env(safe-area-inset-*)`, 100% reguł `:hover` wewnątrz `@media (hover: hover) and (pointer: fine)`, `overscroll-behavior: contain`, zero inline CSS i zero `transition: all`)
+- [`www22/js/utils.js`](www22/js/utils.js) + [`www22/js/share.js`](www22/js/share.js) + [`www22/js/home.js`](www22/js/home.js) + [`www22/js/event-page.js`](www22/js/event-page.js) — izolowane arkusze `adoptedStyleSheets` (brak przeliczania zmiennych `:root` podczas scrolla), mobilne szuflady **Vaul** z przeciąganiem `1:1` (*Pointer Capture*, tłumienie gumowe i próg prędkości `> 0.11`), dolny dok akcji w strefie kciuka na stronach wydarzeń oraz 6-kanałowe udostępnianie bez `.ICS` (**Facebook, WhatsApp, Messenger, Telegram, Skopiuj link z Sonner Toast, Web Share API**)
+
 **Podgląd lokalny:**
 
 ```bash
@@ -212,9 +221,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www19/
 # http://localhost:8080/www20/
 # http://localhost:8080/www21/
+# http://localhost:8080/www22/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/`, `/www18/`, `/www19/`, `/www20/` oraz `/www21/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/`, `/www18/`, `/www19/`, `/www20/`, `/www21/` oraz `/www22/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
