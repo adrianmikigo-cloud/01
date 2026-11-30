@@ -1,0 +1,430 @@
+/* ==========================================================================
+   KociewieTeraz.pl LIVE (www19) — System 5 Palet Kolorów × 5 Styli
+   Zbudowany zgodnie z metodyką Emil Kowalski Design Engineering
+   ========================================================================== */
+
+:root {
+  /* Emil Kowalski Canonical Motion Tokens */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+
+  /* Typography Defaults */
+  --font-display: 'Space Grotesk', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-editorial: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  /* Geometry Defaults (Spatial Style) */
+  --radius-xs: 10px;
+  --radius-sm: 14px;
+  --radius-md: 22px;
+  --radius-lg: 28px;
+  --radius-xl: 34px;
+  --radius-pill: 999px;
+
+  --card-border-width: 1px;
+  --container-max: 1380px;
+}
+
+/* ==========================================================================
+   5 PALET KOLORÓW (data-palette)
+   ========================================================================== */
+
+/* PALETA 1 (Domyślna): Noc nad Wierzycią — Obsydian + Szmaragd + Ognisty Koral */
+:root,
+[data-palette="wierzyca-night"] {
+  --bg-page: #070C0A;
+  --bg-subtle: #0D1612;
+  --bg-surface: #111C17;
+  --bg-surface-2: #16251E;
+  --bg-glass: rgba(11, 19, 16, 0.78);
+  --bg-hero: #0A1310;
+
+  --text-primary: #F4F8F6;
+  --text-secondary: #B4C6BD;
+  --text-muted: #788E84;
+  --text-on-accent: #041E14;
+
+  --accent-primary: #10B981;
+  --accent-primary-hover: #34D399;
+  --accent-primary-soft: rgba(16, 185, 129, 0.14);
+
+  --accent-hot: #FF5A36;
+  --accent-hot-hover: #FF7456;
+  --accent-hot-soft: rgba(255, 90, 54, 0.16);
+
+  --accent-gold: #FBBF24;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(52, 211, 153, 0.34);
+  --specular-edge: rgba(255, 255, 255, 0.13);
+
+  --shadow-card: 0 18px 42px -14px rgba(0, 0, 0, 0.58), 0 1px 0 0 rgba(255, 255, 255, 0.08) inset;
+  --shadow-elevated: 0 28px 68px -14px rgba(0, 0, 0, 0.75), 0 1px 0 0 rgba(255, 255, 255, 0.12) inset;
+  --spotlight-rgb: 16, 185, 129;
+}
+
+/* PALETA 2: Królewski Starogard — Granat Koronny + Herbowe Złoto + Szkarłat */
+[data-palette="krolewski-starogard"] {
+  --bg-page: #070D19;
+  --bg-subtle: #0D1628;
+  --bg-surface: #111C33;
+  --bg-surface-2: #172542;
+  --bg-glass: rgba(10, 17, 34, 0.8);
+  --bg-hero: #091224;
+
+  --text-primary: #F8FAFC;
+  --text-secondary: #BAC6DC;
+  --text-muted: #7E8FA9;
+  --text-on-accent: #1B1102;
+
+  --accent-primary: #F5B731;
+  --accent-primary-hover: #FACC15;
+  --accent-primary-soft: rgba(245, 183, 49, 0.15);
+
+  --accent-hot: #E13D4B;
+  --accent-hot-hover: #F43F5E;
+  --accent-hot-soft: rgba(225, 61, 75, 0.17);
+
+  --accent-gold: #FDE047;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(245, 183, 49, 0.38);
+  --specular-edge: rgba(255, 255, 255, 0.14);
+
+  --shadow-card: 0 18px 42px -14px rgba(2, 6, 18, 0.68), 0 1px 0 0 rgba(255, 255, 255, 0.09) inset;
+  --shadow-elevated: 0 28px 68px -14px rgba(2, 6, 18, 0.82), 0 1px 0 0 rgba(255, 255, 255, 0.13) inset;
+  --spotlight-rgb: 245, 183, 49;
+}
+
+/* PALETA 3: Światło Kociewia — Jasny Alabaster + Leśna Sosna + Cegła Gotycka */
+[data-palette="bory-jasny"] {
+  --bg-page: #F4F6F4;
+  --bg-subtle: #E7ECE8;
+  --bg-surface: #FFFFFF;
+  --bg-surface-2: #EDF2EE;
+  --bg-glass: rgba(246, 248, 246, 0.84);
+  --bg-hero: #0D231B;
+
+  --text-primary: #0F1A15;
+  --text-secondary: #3B4D44;
+  --text-muted: #64776D;
+  --text-on-accent: #FFFFFF;
+
+  --accent-primary: #0B6447;
+  --accent-primary-hover: #084C36;
+  --accent-primary-soft: rgba(11, 100, 71, 0.11);
+
+  --accent-hot: #D94625;
+  --accent-hot-hover: #B9381B;
+  --accent-hot-soft: rgba(217, 70, 37, 0.12);
+
+  --accent-gold: #B47814;
+  --border-subtle: rgba(15, 26, 21, 0.11);
+  --border-strong: rgba(11, 100, 71, 0.36);
+  --specular-edge: rgba(255, 255, 255, 0.9);
+
+  --shadow-card: 0 14px 32px -12px rgba(15, 26, 21, 0.1), 0 1px 3px rgba(15, 26, 21, 0.05);
+  --shadow-elevated: 0 26px 58px -14px rgba(15, 26, 21, 0.18);
+  --spotlight-rgb: 11, 100, 71;
+}
+
+/* PALETA 4: O!WIDZ Light Fest — Fiolet Północy + Świetlisty Cyjan + Bursztyn */
+[data-palette="owidz-aurora"] {
+  --bg-page: #0B0716;
+  --bg-subtle: #130D24;
+  --bg-surface: #191230;
+  --bg-surface-2: #221940;
+  --bg-glass: rgba(16, 11, 31, 0.8);
+  --bg-hero: #100A22;
+
+  --text-primary: #F6F4FF;
+  --text-secondary: #C4BBE0;
+  --text-muted: #8B7FB0;
+  --text-on-accent: #041E24;
+
+  --accent-primary: #22D3EE;
+  --accent-primary-hover: #67E8F9;
+  --accent-primary-soft: rgba(34, 211, 238, 0.15);
+
+  --accent-hot: #F59E0B;
+  --accent-hot-hover: #FBBF24;
+  --accent-hot-soft: rgba(245, 158, 11, 0.16);
+
+  --accent-gold: #E879F9;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(34, 211, 238, 0.38);
+  --specular-edge: rgba(255, 255, 255, 0.14);
+
+  --shadow-card: 0 18px 44px -12px rgba(4, 2, 12, 0.7), 0 1px 0 0 rgba(255, 255, 255, 0.09) inset;
+  --shadow-elevated: 0 28px 68px -14px rgba(4, 2, 12, 0.85), 0 1px 0 0 rgba(255, 255, 255, 0.14) inset;
+  --spotlight-rgb: 34, 211, 238;
+}
+
+/* PALETA 5: Chabry i Maki Kociewia — Ciepły Grafit + Chaber + Mak Polny */
+[data-palette="chabry-mak"] {
+  --bg-page: #0C111B;
+  --bg-subtle: #121927;
+  --bg-surface: #172032;
+  --bg-surface-2: #1E2A40;
+  --bg-glass: rgba(14, 20, 32, 0.82);
+  --bg-hero: #0E1524;
+
+  --text-primary: #F5F8FF;
+  --text-secondary: #BCC8DE;
+  --text-muted: #7F90AD;
+  --text-on-accent: #FFFFFF;
+
+  --accent-primary: #3B82F6;
+  --accent-primary-hover: #60A5FA;
+  --accent-primary-soft: rgba(59, 130, 246, 0.16);
+
+  --accent-hot: #F43F5E;
+  --accent-hot-hover: #FB7185;
+  --accent-hot-soft: rgba(244, 63, 94, 0.16);
+
+  --accent-gold: #FACC15;
+  --border-subtle: rgba(255, 255, 255, 0.1);
+  --border-strong: rgba(59, 130, 246, 0.4);
+  --specular-edge: rgba(255, 255, 255, 0.14);
+
+  --shadow-card: 0 18px 44px -12px rgba(4, 8, 18, 0.68), 0 1px 0 0 rgba(255, 255, 255, 0.09) inset;
+  --shadow-elevated: 0 28px 68px -14px rgba(4, 8, 18, 0.84), 0 1px 0 0 rgba(255, 255, 255, 0.13) inset;
+  --spotlight-rgb: 59, 130, 246;
+}
+
+/* ==========================================================================
+   5 STYLI STRUKTURALNYCH (data-style)
+   ========================================================================== */
+
+/* STYL 2: Swiss Grid 0px — Ostre krawędzie 0px, mocne linie konstrukcyjne */
+[data-style="swiss"] {
+  --radius-xs: 0px;
+  --radius-sm: 0px;
+  --radius-md: 0px;
+  --radius-lg: 0px;
+  --radius-xl: 0px;
+  --radius-pill: 0px;
+}
+
+[data-style="swiss"] .event-card,
+[data-style="swiss"] .slider-shell,
+[data-style="swiss"] .filter-panel,
+[data-style="swiss"] .inst-card {
+  box-shadow: none;
+  border-width: 1.5px;
+}
+
+[data-style="swiss"] .events-grid {
+  gap: 0;
+  border-top: 1.5px solid var(--border-subtle);
+  border-left: 1.5px solid var(--border-subtle);
+}
+
+[data-style="swiss"] .event-card {
+  border-top: 0;
+  border-left: 0;
+  border-right: 1.5px solid var(--border-subtle);
+  border-bottom: 1.5px solid var(--border-subtle);
+}
+
+/* STYL 3: Bento Pulse — Szerokie asymetryczne karty 2× i zaokrąglenia 28px */
+[data-style="bento"] {
+  --radius-xs: 14px;
+  --radius-sm: 18px;
+  --radius-md: 28px;
+  --radius-lg: 32px;
+  --radius-xl: 38px;
+}
+
+@media (min-width: 1081px) {
+  [data-style="bento"] .events-grid:not(.is-list) .event-card:nth-child(5n + 1) {
+    grid-column: span 2;
+    flex-direction: row;
+  }
+  [data-style="bento"] .events-grid:not(.is-list) .event-card:nth-child(5n + 1) .event-card__media {
+    width: 44%;
+    height: auto;
+    min-height: 310px;
+    flex-shrink: 0;
+  }
+  [data-style="bento"] .events-grid:not(.is-list) .event-card:nth-child(5n + 1) .event-card__title {
+    font-size: 1.62rem;
+    -webkit-line-clamp: 3;
+  }
+}
+
+/* STYL 4: Fever Stage — Perforacje biletowe i neonowa łuna plakatów */
+[data-style="stage"] .event-card {
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+[data-style="stage"] .event-card__date-banner {
+  position: relative;
+  border-top: 2px dashed var(--border-strong);
+}
+
+[data-style="stage"] .event-card__date-banner::before,
+[data-style="stage"] .event-card__date-banner::after {
+  content: '';
+  position: absolute;
+  top: -10px;
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: var(--bg-page);
+  border: 1px solid var(--border-subtle);
+}
+
+[data-style="stage"] .event-card__date-banner::before {
+  left: -10px;
+}
+
+[data-style="stage"] .event-card__date-banner::after {
+  right: -10px;
+}
+
+/* STYL 5: Kociewie Modern — Typografia Fraunces + passe-partout plakatów */
+[data-style="folklor"] {
+  --font-display: 'Fraunces', Georgia, serif;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+}
+
+[data-style="folklor"] .event-card__media {
+  margin: 0.7rem 0.7rem 0;
+  border-radius: 12px;
+  border: 1px solid var(--border-subtle);
+}
+
+[data-style="folklor"] .slider-shell {
+  border: 2px solid var(--border-strong);
+}
+
+/* ==========================================================================
+   EMIL KOWALSKI PROTOTYPE PICKER (Verbatim Spec from PICKER.md)
+   ========================================================================== */
+.proto-picker {
+  position: fixed;
+  bottom: 20px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 90;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: 4px;
+  border-radius: 999px;
+  background: rgba(10, 10, 10, 0.86);
+  -webkit-backdrop-filter: blur(12px) saturate(1.4);
+  backdrop-filter: blur(12px) saturate(1.4);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.1) inset,
+    0 8px 24px rgba(0, 0, 0, 0.34),
+    0 2px 6px rgba(0, 0, 0, 0.18);
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  font-size: 13px;
+  line-height: 1;
+  -webkit-font-smoothing: antialiased;
+  user-select: none;
+  -webkit-user-select: none;
+  max-width: calc(100vw - 16px);
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.proto-picker::-webkit-scrollbar {
+  display: none;
+}
+
+.proto-picker-highlight {
+  position: absolute;
+  top: 4px;
+  left: 0;
+  height: 28px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.15);
+  pointer-events: none;
+}
+
+.proto-picker[data-ready] .proto-picker-highlight {
+  transition:
+    transform 250ms cubic-bezier(0.23, 1, 0.32, 1),
+    width 250ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .proto-picker[data-ready] .proto-picker-highlight {
+    transition: none;
+  }
+}
+
+.proto-picker-item {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  height: 28px;
+  padding: 0 11px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.58);
+  font: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+  transition:
+    color 150ms ease-out,
+    transform 160ms cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .proto-picker-item:hover {
+    color: rgba(255, 255, 255, 0.9);
+  }
+}
+
+.proto-picker-item:active {
+  transform: scale(0.97);
+}
+
+.proto-picker-item:focus-visible {
+  outline: 2px solid rgba(255, 255, 255, 0.45);
+  outline-offset: 2px;
+}
+
+.proto-picker-item[data-active] {
+  color: #fff;
+  font-weight: 600;
+}
+
+.proto-picker-divider {
+  width: 1px;
+  height: 16px;
+  margin: 0 4px;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.14);
+}
+
+.proto-picker-swatch {
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.32);
+  padding: 0;
+  margin-inline: 2px;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: transform 150ms cubic-bezier(0.23, 1, 0.32, 1), border-color 150ms ease-out;
+}
+
+.proto-picker-swatch[data-active] {
+  transform: scale(1.22);
+  border-color: #ffffff;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.25);
+}
+
+.proto-picker-replay {
+  padding: 0 10px;
+  font-size: 14px;
+}
