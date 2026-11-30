@@ -21,6 +21,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www15/              # Projekt 15 — OKAZJA LOKALNIE: Portal lokalnych promocji i okazji (3 warianty: Modern Market / Local Deals / Premium Local, 18 sklepów, 48 promocji DEMO, panel sprzedawcy)
 ├── www16/              # Projekt 16 — AETHER / 16: Flagship Motion Design & Interactive Engineering Studio (GSAP 3.15 + Motion 14.14 + Lenis 1.3 + React Bits & Magic UI, 3 warianty: Dark Future / Creative Studio / Premium Editorial)
 ├── www17/              # Projekt 17 — PRICERADAR.PL: Polska porównywarka cen full-stack (Next.js 16 + TypeScript + PostgreSQL 17 + Recharts, 21 tabel SQL, silnik dopasowań EAN/MPN, XML/CSV/JSON importer, /go/{offerId}, Panel Admin)
+├── www18/              # Projekt 18 — KOCIEWIETERAZ.PL: Regionalny portal wydarzeń wyłącznie dla Starogardu Gdańskiego, Powiatu i Kociewia (slider najbliższych wydarzeń, 43 realne wydarzenia, 41 pobranych plakatów i zdjęć, mapa 14 gmin, multimedia)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -153,6 +154,14 @@ Kompletna aplikacja full-stack e-commerce / price-intelligence zbudowana w oparc
 - [`www17/src/`](www17/src/) — strony SSR (`/`, `/szukaj`, `/produkt/[slug]`, `/kategoria/[slug]`, `/marka/[slug]`, `/porownaj`, `/ulubione`, `/logowanie`, `/admin`, `/info/[slug]`, `sitemap.xml`, `robots.txt`), wykres historii cen **Recharts** (`7d`–`12m`) oraz zabezpieczony rolą RBAC `ADMIN` 9-zakładkowy Panel Administratora
 - [`www17/tests/`](www17/tests/) — zestaw testów jednostkowych, integracyjnych PostgreSQL 17 oraz HTTP E2E (`vitest`)
 
+### `www18/` — KOCIEWIETERAZ.PL: Regionalny Portal Wydarzeń — Starogard Gdański, Okolice i Kociewie (`www18/index.html`)
+
+Przebudowany od podstaw portal wydarzeń oparty na koncepcji `www14`, poświęcony **wyłącznie wydarzeniom ze Starogardu Gdańskiego, Powiatu Starogardzkiego i Kociewia**:
+
+- [`www18/index.html`](www18/index.html) + [`www18/event.html`](www18/event.html) — interaktywny **Slider Najbliższych Wydarzeń** na stronie głównej (chronologicznie od bieżącej daty, z odliczaniem dni, taśmą filmstrip, gestami dotykowymi i klawiaturą), szybki pasek 14 gmin Kociewia, widok kafelków / listy / kalendarza miesięcznego, interaktywna mapa wektorowa Kociewia (Wierzyca, Wda, Wisła), centrum wideo i plakatów, eksport `.ics` / Google Calendar oraz podstrona szczegółów wydarzenia
+- [`www18/js/kociewie-data.js`](www18/js/kociewie-data.js) + [`www18/assets/scraped/`](www18/assets/scraped/) — **43 zweryfikowane wydarzenia regionalne** oraz **41 prawdziwych plakatów i fotografii obiektów** pobranych z oficjalnych portali (`sck.starogard.pl`, `kociewie24.eu`, `owidz.pl`, `starogard.pl`, `osir.com.pl`, `kociewskiediably.pl`, `kck-pelplin.pl`, `czarna-woda.pl`)
+- [`www18/css/style.css`](www18/css/style.css) + [`www18/css/fonts.css`](www18/css/fonts.css) — redakcyjny system wizualny *Warm Kociewie Editorial* (jasny i ciemny motyw, lokalne fonty `.woff2` `Fraunces` + `Plus Jakarta Sans` + `JetBrains Mono`, nieprzycięta ekspozycja plakatów z rozmytym tłem ambientowym oraz pełna zgodność z `emilkowalski/skills` i `prefers-reduced-motion`)
+
 **Podgląd lokalny:**
 
 ```bash
@@ -172,9 +181,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www15/
 # http://localhost:8080/www16/
 # http://localhost:8080/www17/  (lub pełny serwer Next.js + PostgreSQL 17: cd www17 && npm run start)
+# http://localhost:8080/www18/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/` oraz `/www17/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/` oraz `/www18/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 

@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KociewieTeraz.pl — Wydarzenia: Starogard Gdański, Okolice i Kociewie</title>
+  <meta
+    name="description"
+    content="Regionalny kalendarz wydarzeń wyłącznie dla Starogardu Gdańskiego, Powiatu Starogardzkiego i Kociewia. Prawdziwe plakaty, zdjęcia, multimedia i opisy z lokalnych portali (SCK, Owidz, OSiR, Kociewie24)."
+  />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%2313503B'/%3E%3Cpath d='M24 9l4 9 9-4-4 9 9 4-9 4 4 9-9-4-4 9-4-9-9 4 4-9-9-4 9-4-4-9 9 4z' fill='%23F59E0B'/%3E%3Ccircle cx='24' cy='24' r='5' fill='%23FFFDF8'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- 1. Top Regional Verification Bar -->
+  <div class="regional-topbar">
+    <div class="container regional-topbar__inner">
+      <div class="regional-topbar__live">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span><strong>100% Region:</strong> Wyłącznie Starogard Gdański, Powiat Starogardzki i Kociewie · 43 zweryfikowane wydarzenia</span>
+      </div>
+      <div class="regional-topbar__sources" aria-label="Pobrane źródła lokalne">
+        <span>Źródła:</span>
+        <a href="https://sck.starogard.pl/wydarzenia/" target="_blank" rel="noopener noreferrer">sck.starogard.pl</a>
+        <a href="https://kociewie24.eu/kalendarz-wydarzen/" target="_blank" rel="noopener noreferrer">kociewie24.eu</a>
+        <a href="https://owidz.pl/" target="_blank" rel="noopener noreferrer">owidz.pl</a>
+        <a href="https://starogard.pl/" target="_blank" rel="noopener noreferrer">starogard.pl</a>
+        <a href="https://osir.com.pl/" target="_blank" rel="noopener noreferrer">osir.com.pl</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Sticky Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="KociewieTeraz.pl — Strona główna">
+        <div class="brand__crest" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+            <path d="M16 3L18.8 10.2L25.5 6.5L21.8 13.2L29 16L21.8 18.8L25.5 25.5L18.8 21.8L16 29L13.2 21.8L6.5 25.5L10.2 18.8L3 16L10.2 13.2L6.5 6.5L13.2 10.2L16 3Z" fill="#FDE68A"/>
+            <circle cx="16" cy="16" r="4.2" fill="#13503B"/>
+          </svg>
+        </div>
+        <div class="brand__text">
+          <span class="brand__title">Kociewie<span>Teraz</span>.pl</span>
+          <span class="brand__subtitle">Starogard Gdański · Okolice · Kociewie</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Nawigacja główna">
+        <a class="site-nav__link is-active" href="#najblizsze">Najbliższe</a>
+        <a class="site-nav__link" href="#wydarzenia">Kalendarz wydarzeń</a>
+        <a class="site-nav__link" href="#mapa-kociewia">Mapa gmin Kociewia</a>
+        <a class="site-nav__link" href="#multimedia">Wideo i Plakaty</a>
+        <a class="site-nav__link" href="#zrodla">Źródła</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" data-open-fav-drawer aria-label="Otwórz zapisane wydarzenia">
+          <span aria-hidden="true">♥</span>
+          <span>Zapisane</span>
+          <span class="fav-counter" data-fav-count>0</span>
+        </button>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Przełącz motyw kolorystyczny">
+          🌙 <span>Nocny</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- 3. HERO SLIDER — NAJBLIŻSZE WYDARZENIA -->
+    <section class="hero-slider-section" id="najblizsze" aria-label="Slider najbliższych wydarzeń w Starogardzie Gdańskim i na Kociewiu">
+      <div class="container">
+        <div class="slider-shell" id="upcomingSlider">
+          <div class="slider-ambient" id="sliderAmbient"></div>
+
+          <div class="slider-topbar">
+            <div class="slider-eyebrow">
+              <span class="slider-eyebrow__pill">NAJBLIŻSZE WYDARZENIA</span>
+              <span>Chronologicznie od dziś · Starogard Gd. i Kociewie</span>
+            </div>
+
+            <div class="slider-controls">
+              <span class="slider-counter" id="sliderCounter">01 / 16</span>
+              <button type="button" class="slider-nav-btn" id="sliderPauseBtn" aria-label="Wstrzymaj przewijanie">❚❚</button>
+              <button type="button" class="slider-nav-btn" id="sliderPrevBtn" aria-label="Poprzednie wydarzenie">←</button>
+              <button type="button" class="slider-nav-btn" id="sliderNextBtn" aria-label="Następne wydarzenie">→</button>
+            </div>
+          </div>
+
+          <div class="slider-stage" id="sliderStage" aria-live="polite">
+            <!-- Wypełniane dynamicznie przez js/slider.js -->
+          </div>
+
+          <div class="slider-progress" aria-hidden="true">
+            <div class="slider-progress__bar" id="sliderProgressBar"></div>
+          </div>
+
+          <div class="slider-filmstrip" id="sliderFilmstrip" aria-label="Oś czasu najbliższych wydarzeń">
+            <!-- Miniatury 12 najbliższych wydarzeń -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Szybki wybór gminy Kociewia -->
+    <section class="gminy-strip-section" aria-label="Szybki filtr miejscowości i gmin">
+      <div class="container">
+        <div class="gminy-strip" id="gminyQuickStrip">
+          <!-- Pigułki 14 gmin Kociewia z licznikami -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Główny Eksplorator i Kalendarz Wydarzeń -->
+    <section class="events-section" id="wydarzenia">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Pełny repertuar regionalny · 2026 / 2027</div>
+            <h2 class="section-title">Wydarzenia: Starogard Gdański, Powiat i Kociewie</h2>
+            <p class="section-subtitle">
+              Autentyczne opisy, godziny, ceny biletów i oryginalne plakaty pobrane bezpośrednio ze Starogardzkiego Centrum Kultury, Grodziska Owidz, OSiR, KCK Pelplin i Kociewie24.eu.
+            </p>
+          </div>
+        </div>
+
+        <!-- Panel filtrów -->
+        <div class="filter-panel">
+          <div class="filter-panel__top">
+            <div class="search-field">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="20" y1="20" x2="16.35" y2="16.35"></line>
+              </svg>
+              <input
+                type="search"
+                id="searchInput"
+                placeholder="Szukaj wydarzenia, miejsca (np. Kino Sokół, Rynek, Owidz, Pelplin, Zblewo)..."
+                aria-label="Szukaj wydarzeń"
+              />
+              <span class="search-kbd" aria-hidden="true">/</span>
+            </div>
+
+            <select id="townFilterSelect" class="select-control" aria-label="Wybierz miejscowość lub gminę Kociewia">
+              <option value="all">Wszystkie gminy Kociewia</option>
+            </select>
+
+            <select id="sortSelect" class="select-control" aria-label="Sortowanie wydarzeń">
+              <option value="nearest">Sortuj: Najbliższe chronologicznie</option>
+              <option value="starogard-first">Sortuj: Starogard Gdański i Owidz najpierw</option>
+              <option value="title">Sortuj: Alfabetycznie A–Z</option>
+            </select>
+
+            <div class="view-switcher" role="group" aria-label="Tryb widoku">
+              <button type="button" class="view-btn is-active" data-view-mode="grid">⊞ Kafelki</button>
+              <button type="button" class="view-btn" data-view-mode="list">☰ Lista</button>
+              <button type="button" class="view-btn" data-view-mode="calendar">📅 Kalendarz</button>
+            </div>
+          </div>
+
+          <div class="filter-panel__bottom">
+            <div class="category-chips" id="categoryChips" role="group" aria-label="Kategorie wydarzeń"></div>
+            <div class="timeframe-chips" id="timeframeChips" role="group" aria-label="Zakres czasu"></div>
+          </div>
+        </div>
+
+        <div class="results-bar">
+          <div id="resultsSummary">Ładowanie wydarzeń z regionu...</div>
+          <button type="button" class="results-bar__reset" id="resetFiltersBtn" hidden>Wyczyść wszystkie filtry</button>
+        </div>
+
+        <!-- Kafelki / Lista -->
+        <div class="events-grid" id="eventsGridContainer"></div>
+
+        <!-- Widok Miesięcznego Kalendarza -->
+        <div id="calendarViewContainer" hidden></div>
+      </div>
+    </section>
+
+    <!-- 6. Interaktywna Mapa Gmin Kociewia -->
+    <section class="map-section" id="mapa-kociewia">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Geografia wydarzeń regionu</div>
+            <h2 class="section-title">Mapa Kociewia: Starogard Gdański i sąsiednie gminy</h2>
+            <p class="section-subtitle">
+              Kliknij znacznik wybranego miasta lub gminy nad Wierzycią, Wdą i Wisłą, aby podejrzeć lokalne obiekty kultury i przefiltrować wydarzenia.
+            </p>
+          </div>
+        </div>
+
+        <div class="map-layout">
+          <div class="kociewie-map-card">
+            <div style="display:flex;justify-content:space-between;align-items:center;gap:0.75rem;margin-bottom:0.85rem;flex-wrap:wrap;">
+              <span style="font-family:var(--font-mono);font-size:0.75rem;color:#A7F3D0;">★ STOLICA KOCIEWIA: STAROGARD GDAŃSKI · 14 AKTYWNYCH LOKALIZACJI</span>
+              <span style="font-size:0.76rem;color:rgba(244,239,230,0.7);">Dorzecze Wierzycy, Wdy i Dolnej Wisły</span>
+            </div>
+
+            <div class="kociewie-map-stage">
+              <!-- Stylizowana mapa wektorowa Kociewia (rzeki Wierzyca, Wda, Wisła oraz Bory Tucholskie) -->
+              <svg class="kociewie-map-svg" viewBox="0 0 800 520" preserveAspectRatio="none" aria-hidden="true">
+                <defs>
+                  <radialGradient id="stgGlow" cx="52%" cy="38%" r="42%">
+                    <stop offset="0%" stop-color="#34D399" stop-opacity="0.22" />
+                    <stop offset="100%" stop-color="#10241C" stop-opacity="0" />
+                  </radialGradient>
+                </defs>
+                <rect width="800" height="520" fill="url(#stgGlow)" />
+                <!-- Kontur regionu Kociewia -->
+                <path
+                  d="M110,120 Q230,45 430,55 L650,70 Q715,150 690,260 L635,435 Q530,490 380,475 L200,430 Q95,350 85,230 Z"
+                  fill="rgba(52, 211, 153, 0.06)"
+                  stroke="rgba(167, 243, 208, 0.22)"
+                  stroke-width="2"
+                  stroke-dasharray="6 6"
+                />
+                <!-- Rzeka Wisła (wschodnia granica Kociewia: Świecie -> Gniew -> Tczew) -->
+                <path
+                  d="M545,505 Q610,390 635,295 T620,75"
+                  fill="none"
+                  stroke="rgba(96, 165, 250, 0.42)"
+                  stroke-width="7"
+                  stroke-linecap="round"
+                />
+                <!-- Rzeka Wierzyca (Stara Kiszewa -> Zblewo -> Owidz / Starogard -> Pelplin -> Gniew) -->
+                <path
+                  d="M155,155 Q265,195 360,205 T465,205 T565,245 L630,285"
+                  fill="none"
+                  stroke="rgba(56, 189, 248, 0.36)"
+                  stroke-width="3.5"
+                  stroke-linecap="round"
+                />
+                <!-- Rzeka Wda / Czarna Woda (Czarna Woda -> Kaliska -> Osiek -> Świecie) -->
+                <path
+                  d="M140,320 Q255,345 385,390 T545,485"
+                  fill="none"
+                  stroke="rgba(56, 189, 248, 0.28)"
+                  stroke-width="3"
+                  stroke-linecap="round"
+                />
+                <!-- Podpisy geograficzne -->
+                <text x="645" y="185" fill="rgba(147,197,253,0.45)" font-family="JetBrains Mono, monospace" font-size="11" transform="rotate(82 645 185)">WISŁA</text>
+                <text x="355" y="188" fill="rgba(147,197,253,0.42)" font-family="JetBrains Mono, monospace" font-size="10">rz. Wierzyca</text>
+                <text x="165" y="375" fill="rgba(167,243,208,0.34)" font-family="JetBrains Mono, monospace" font-size="11">BORY TUCHOLSKIE</text>
+              </svg>
+
+              <div id="kociewieMapPins">
+                <!-- Dynamiczne znaczniki 14 gmin Kociewia -->
+              </div>
+            </div>
+          </div>
+
+          <!-- Podgląd wybranej gminy -->
+          <div class="town-inspector" id="townInspectorCard" aria-live="polite"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Centrum Multimediów, Plakatów i Lokalnych Źródeł -->
+    <section class="multimedia-section" id="multimedia">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <div class="section-eyebrow">Wideo, YouTube, Fotorelacje i Afisze</div>
+            <h2 class="section-title">Multimedia i oryginalne plakaty ze Starogardu i Kociewia</h2>
+            <p class="section-subtitle">
+              Oficjalne materiały wideo i reportaże ze Starogardzkiego Centrum Kultury, Grodziska Owidz oraz hali SKS Kociewskie Diabły, a także ściana pobranych plakatów wydarzeń.
+            </p>
+          </div>
+        </div>
+
+        <div class="video-grid" id="multimediaVideoGrid"></div>
+
+        <div class="section-header" style="margin-top:1rem;">
+          <div>
+            <div class="section-eyebrow">Galeria afiszy regionalnych</div>
+            <h3 class="section-title" style="font-size:1.55rem;">Ściana pobranych plakatów — kliknij, aby powiększyć</h3>
+          </div>
+        </div>
+        <div class="poster-wall" id="scrapedPosterWall"></div>
+
+        <div id="zrodla" style="padding-top:1rem;">
+          <div class="section-header">
+            <div>
+              <div class="section-eyebrow">Transparentność i autentyczność danych</div>
+              <h3 class="section-title" style="font-size:1.55rem;">Lokalne portale źródłowe Kociewia</h3>
+              <p class="section-subtitle">
+                Wszystkie opisy, terminy, ceny biletów i materiały graficzne w serwisie pochodzą bezpośrednio z oficjalnych instytucji kultury i samorządów regionu.
+              </p>
+            </div>
+          </div>
+          <div class="sources-grid" id="scrapedSourcesGrid"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Stopka -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <div class="brand" style="margin-bottom:0.75rem;">
+            <div class="brand__crest" aria-hidden="true">★</div>
+            <div class="brand__text">
+              <span class="brand__title" style="color:#FFFFFF;">Kociewie<span>Teraz</span>.pl</span>
+              <span class="brand__subtitle" style="color:#9FB2A8;">Regionalny Przewodnik Wydarzeń</span>
+            </div>
+          </div>
+          <p style="margin:0;font-size:0.86rem;color:#9FB2A8;max-width:42ch;">
+            Kompletny serwis wydarzeń kulturalnych, sportowych, jarmarków i koncertów poświęcony wyłącznie Starogardowi Gdańskiemu, Powiatowi Starogardzkiemu i całemu Kociewiu.
+          </p>
+        </div>
+
+        <div>
+          <strong style="color:#FFFFFF;font-size:0.9rem;">Starogard i Powiat</strong>
+          <ul class="footer-links">
+            <li><a href="index.html?town=starogard-gdanski#wydarzenia">Starogard Gdański</a></li>
+            <li><a href="index.html?town=owidz#wydarzenia">Grodzisko Owidz</a></li>
+            <li><a href="index.html?town=skarszewy#wydarzenia">Skarszewy</a></li>
+            <li><a href="index.html?town=zblewo#wydarzenia">Zblewo i Wirty</a></li>
+            <li><a href="index.html?town=czarna-woda#wydarzenia">Czarna Woda i Kaliska</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <strong style="color:#FFFFFF;font-size:0.9rem;">Sąsiednie Kociewie</strong>
+          <ul class="footer-links">
+            <li><a href="index.html?town=pelplin#wydarzenia">Pelplin (Opactwo Cysterskie)</a></li>
+            <li><a href="index.html?town=tczew#wydarzenia">Tczew (CKiS)</a></li>
+            <li><a href="index.html?town=gniew#wydarzenia">Zamek Gniew</a></li>
+            <li><a href="index.html?town=lubichowo#wydarzenia">Lubichowo i Bobowo</a></li>
+            <li><a href="index.html?town=swiecie#wydarzenia">Świecie i Osiek</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <strong style="color:#FFFFFF;font-size:0.9rem;">Oficjalne instytucje</strong>
+          <ul class="footer-links">
+            <li><a href="https://sck.starogard.pl/wydarzenia/" target="_blank" rel="noopener noreferrer">Starogardzkie Centrum Kultury ↗</a></li>
+            <li><a href="https://kociewie24.eu/kalendarz-wydarzen/" target="_blank" rel="noopener noreferrer">Kalendarz Kociewie24.eu ↗</a></li>
+            <li><a href="https://owidz.pl/" target="_blank" rel="noopener noreferrer">Grodzisko Owidz ↗</a></li>
+            <li><a href="https://osir.com.pl/" target="_blank" rel="noopener noreferrer">OSiR Starogard Gdański ↗</a></li>
+            <li><a href="https://kociewskiediably.pl/" target="_blank" rel="noopener noreferrer">SKS Kociewskie Diabły ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div style="padding-top:1.35rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:0.78rem;color:#7F958A;">
+        <span>© 2026–2027 KociewieTeraz.pl (www18) · Wyłącznie wydarzenia ze Starogardu Gdańskiego i Kociewia.</span>
+        <span>Skrót klawiszowy wyszukiwarki: <kbd>/</kbd> · Nawigacja slidera: <kbd>←</kbd> <kbd>→</kbd></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal szczegółów wydarzenia -->
+  <div class="modal-backdrop" id="eventModalBackdrop" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Szczegóły wydarzenia">
+    <div class="event-modal" id="eventModalContent"></div>
+  </div>
+
+  <!-- Szuflada zapisanych wydarzeń -->
+  <div class="drawer-backdrop" id="favDrawerBackdrop" aria-hidden="true" role="dialog" aria-label="Zapisane wydarzenia">
+    <aside class="fav-drawer">
+      <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:0.75rem;border-bottom:1px solid var(--border-subtle);">
+        <div>
+          <span class="section-eyebrow">Twoja lista</span>
+          <h3 style="margin:0;font-family:var(--font-display);font-size:1.35rem;">Zapisane wydarzenia</h3>
+        </div>
+        <button type="button" class="icon-btn icon-btn--square" data-close-fav-drawer aria-label="Zamknij szufladę">✕</button>
+      </div>
+      <div class="fav-list" id="favDrawerList"></div>
+    </aside>
+  </div>
+
+  <!-- Pełnoekranowy Lightbox Plakatów i Zdjęć -->
+  <div class="lightbox-backdrop" id="posterLightbox" aria-hidden="true" role="dialog" aria-label="Podgląd plakatu w pełnym rozmiarze">
+    <button type="button" class="modal-close-btn" data-close-lightbox aria-label="Zamknij podgląd">✕</button>
+    <img class="lightbox-img" id="lightboxImage" src="" alt="" />
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <script src="js/kociewie-data.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
