@@ -1,0 +1,382 @@
+/* ==========================================================================
+   WYDARZENIA KOCIEWIE – Responsywność Mobile-First & @media (hover: hover)
+   Testowane na: 360, 375, 390, 430, 480, 768, 1024, 1280, 1440, 1920 px
+   ========================================================================== */
+
+/* Wszystkie efekty :hover odizolowane wyłącznie dla urządzeń ze wskaźnikiem myszy */
+@media (hover: hover) and (pointer: fine) {
+  .main-nav__link:hover {
+    background: var(--bg-surface-2);
+    color: var(--text-primary);
+  }
+  .header-btn:hover,
+  .section-head__action:hover,
+  .btn-secondary:hover,
+  .share-btn:hover,
+  .calendar-nav__btn:hover {
+    border-color: var(--accent);
+    color: var(--accent);
+  }
+  .header-btn--accent:hover,
+  .btn-primary:hover,
+  .hero-search__submit:hover {
+    background: var(--accent-hover);
+    border-color: var(--accent-hover);
+    color: var(--text-on-accent);
+  }
+  .event-card:hover {
+    transform: translate3d(0, -4px, 0);
+    border-color: var(--accent-border);
+    box-shadow: var(--shadow-md);
+  }
+  .event-card:hover .event-card__media img,
+  .location-card:hover img,
+  .gallery-item:hover img {
+    transform: scale(1.04);
+  }
+  .category-tile:hover {
+    border-color: var(--cat-color, var(--accent));
+    transform: translate3d(0, -2px, 0);
+  }
+  .filter-chip:hover:not(.is-active) {
+    border-color: var(--accent);
+    color: var(--text-primary);
+  }
+  .cal-day:hover {
+    background: var(--bg-surface-2);
+  }
+  .calendar-row-item:hover {
+    border-color: var(--accent-border);
+  }
+  .variant-card:hover {
+    transform: translate3d(0, -3px, 0);
+    border-color: var(--accent-border);
+  }
+}
+
+/* Mobilny dolny pasek szybkiego dostępu (widoczny na smartfonach) */
+.mobile-bottom-bar {
+  display: none;
+}
+
+/* ==========================================================================
+   SZEROKIE EKRANY DESKTOP (>= 1440px)
+   ========================================================================== */
+@media (min-width: 1440px) {
+  :root {
+    --container-max: 1420px;
+  }
+}
+
+/* ==========================================================================
+   LAPTOPY I TABLETY POZIOME (<= 1199px)
+   ========================================================================== */
+@media (max-width: 1199px) {
+  .main-nav__link {
+    padding: 0.5rem 0.65rem;
+    font-size: 0.82rem;
+  }
+  [data-variant="v3-discovery"] .events-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .categories-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .locations-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+  .catalog-toolbar__row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ==========================================================================
+   TABLETY (<= 1023px)
+   ========================================================================== */
+@media (max-width: 1023px) {
+  .main-nav {
+    display: none;
+  }
+  .mobile-menu-trigger {
+    display: inline-flex;
+  }
+  .hero__grid,
+  [data-variant="v2-magazine"] .hero__grid,
+  [data-variant="v4-visual"] .hero__grid,
+  .discovery-split,
+  .event-detail__layout {
+    grid-template-columns: 1fr;
+  }
+  .events-grid,
+  [data-variant="v3-discovery"] .events-grid,
+  [data-variant="v4-visual"] .events-grid,
+  [data-variant="v5-clean"] .events-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  [data-variant="v1-portal"] .events-grid--featured > .event-card:first-child {
+    grid-column: span 2;
+    grid-template-columns: 1fr;
+  }
+  .palette-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .site-footer__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .calendar-week-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .cal-week-col {
+    min-height: auto;
+    border-bottom: 1px solid var(--border-subtle);
+  }
+}
+
+/* ==========================================================================
+   SMARTFONY – DEDYKOWANY UKŁAD MOBILNY (<= 767px)
+   ========================================================================== */
+@media (max-width: 767px) {
+  :root {
+    --header-h: 64px;
+    --section-gap: 2.35rem;
+  }
+
+  body {
+    padding-bottom: calc(var(--mobile-bar-h) + env(safe-area-inset-bottom, 0px) + 0.75rem);
+  }
+
+  .brand__subtitle {
+    display: none;
+  }
+
+  .header-btn__label-desktop {
+    display: none;
+  }
+
+  .header-btn {
+    padding: 0.5rem 0.7rem;
+  }
+
+  .hero {
+    padding-block: 1.5rem 2rem;
+  }
+
+  [data-variant="v4-visual"] .hero {
+    min-height: auto;
+    padding-block: 2.25rem 2rem;
+  }
+
+  .hero__title,
+  [data-variant="v2-magazine"] .hero__title,
+  [data-variant="v4-visual"] .hero__title {
+    font-size: clamp(1.85rem, 8.2vw, 2.55rem);
+    line-height: 1.03;
+  }
+
+  .hero-search {
+    grid-template-columns: 1fr;
+    padding: 0.65rem;
+  }
+
+  .hero-search__submit {
+    width: 100%;
+  }
+
+  /* Przewijalny pasek szybkich filtrów bez zawijania rozpychającego ekran */
+  .quick-filters {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    padding-bottom: 0.25rem;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .quick-filters::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hero__stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 0.45rem;
+  }
+
+  .hero-stat {
+    padding: 0.65rem 0.55rem;
+  }
+
+  .hero-stat__num {
+    font-size: 1.2rem;
+  }
+
+  .hero-stat__label {
+    font-size: 0.68rem;
+  }
+
+  /* Pionowe karty wydarzeń 1 kolumna dla pełnej czytelności na smartfonie */
+  .events-grid,
+  [data-variant="v2-magazine"] .events-grid,
+  [data-variant="v3-discovery"] .events-grid,
+  [data-variant="v4-visual"] .events-grid,
+  [data-variant="v5-clean"] .events-grid {
+    grid-template-columns: 1fr;
+  }
+
+  [data-variant="v1-portal"] .events-grid--featured > .event-card:first-child {
+    grid-column: span 1;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.55rem;
+  }
+
+  .category-tile {
+    padding: 0.7rem 0.75rem;
+    gap: 0.6rem;
+  }
+
+  .category-tile__icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .category-tile__name {
+    font-size: 0.76rem;
+  }
+
+  /* Kalendarz mobilny: kompaktowe komórki dnia z kolorowymi kropkami kategorii */
+  .calendar-toolbar {
+    padding: 0.85rem;
+  }
+
+  .calendar-views {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .calendar-view-btn {
+    flex: 1;
+    padding: 0.42rem 0.35rem;
+    font-size: 0.66rem;
+    text-align: center;
+  }
+
+  .cal-day {
+    min-height: 56px;
+    padding: 0.32rem;
+  }
+
+  .cal-day__pills,
+  .cal-day__count {
+    display: none;
+  }
+
+  .cal-day__dots {
+    display: flex;
+  }
+
+  .calendar-week-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .calendar-row-item {
+    grid-template-columns: 1fr;
+    gap: 0.5rem;
+  }
+
+  .calendar-row-item__date {
+    justify-self: start;
+  }
+
+  .regional-map-canvas {
+    height: 320px;
+  }
+
+  .locations-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.75rem;
+  }
+
+  .location-card {
+    min-height: 185px;
+  }
+
+  .gallery-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .gallery-item--wide {
+    grid-column: span 2;
+  }
+
+  .catalog-toolbar__row,
+  .event-detail__meta-grid,
+  .palette-grid,
+  .site-footer__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .studio-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* Dolna nawigacja mobilna dla kciuka (Szukaj / Wydarzenia / Kalendarz / Wygląd / Menu) */
+  .mobile-bottom-bar {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 200;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    background: var(--bg-header);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border-top: 1px solid var(--border-strong);
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+    min-height: var(--mobile-bar-h);
+  }
+
+  .mobile-bottom-bar__btn {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.2rem;
+    padding: 0.45rem 0.2rem;
+    color: var(--text-secondary);
+    font-size: 0.65rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.02em;
+  }
+
+  .mobile-bottom-bar__btn svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .mobile-bottom-bar__btn.is-active {
+    color: var(--accent);
+  }
+
+  .toast-stack {
+    left: 0.75rem;
+    right: 0.75rem;
+    bottom: calc(var(--mobile-bar-h) + env(safe-area-inset-bottom, 0px) + 0.75rem);
+  }
+}
+
+/* Najwęższe smartfony (360px – 389px) */
+@media (max-width: 389px) {
+  .categories-grid,
+  .locations-grid {
+    grid-template-columns: 1fr;
+  }
+  .brand__title {
+    font-size: 0.92rem;
+  }
+  .calendar-nav__title {
+    min-width: 135px;
+    font-size: 0.95rem;
+  }
+}

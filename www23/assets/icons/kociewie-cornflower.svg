@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" fill="none">
+  <g transform="translate(60 60)" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M0 -46 L11 -16 L0 -7 L-11 -16 Z" fill="currentColor" fill-opacity="0.18"/>
+    <path d="M40 -23 L19 1 L6 -3 L14 -21 Z" fill="currentColor" fill-opacity="0.1"/>
+    <path d="M40 23 L14 21 L6 3 L19 -1 Z" fill="currentColor" fill-opacity="0.18"/>
+    <path d="M0 46 L-11 16 L0 7 L11 16 Z" fill="currentColor" fill-opacity="0.1"/>
+    <path d="M-40 23 L-19 -1 L-6 3 L-14 21 Z" fill="currentColor" fill-opacity="0.18"/>
+    <path d="M-40 -23 L-14 -21 L-6 -3 L-19 1 Z" fill="currentColor" fill-opacity="0.1"/>
+    <circle r="9" fill="currentColor"/>
+  </g>
+</svg>

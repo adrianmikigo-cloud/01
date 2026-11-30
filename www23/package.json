@@ -1,0 +1,14 @@
+{
+  "name": "wydarzenia-kociewie-www23",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Portal regionalny i interaktywny kalendarz wydarzeń WYDARZENIA KOCIEWIE (Starogard Gdański i Kociewie)",
+  "scripts": {
+    "scrape": "node scraper/scraper.js",
+    "validate": "node scraper/scraper.js --validate"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
