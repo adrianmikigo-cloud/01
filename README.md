@@ -24,6 +24,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www18/              # Projekt 18 — KOCIEWIETERAZ.PL: Regionalny portal wydarzeń wyłącznie dla Starogardu Gdańskiego, Powiatu i Kociewia (slider najbliższych wydarzeń, 43 realne wydarzenia, 41 pobranych plakatów i zdjęć, mapa 14 gmin, multimedia)
 ├── www19/              # Projekt 19 — KOCIEWIE TERAZ · LIVE: Nowoczesna edycja 5 Styli × 5 Palet Kolorów (Emil Kowalski Design Engineering, Slider 3D z zegarem na żywo, wielka drukowana typografia, herby 11 instytucji, Trasa .ICS, Paleta Ctrl+K)
 ├── www20/              # Projekt 20 — KOCIEWIETERAZ.PL (Nowoczesna edycja www18): wysoka czytelność Plus Jakarta Sans + Geist, nowoczesny Slider 3D, wyeksponowany interaktywny Kalendarz z Agendą Dnia i przejścia Emil Kowalski Skills
+├── www21/              # Projekt 21 — KOCIEWIE ARENA & EVENTS: Całkowity redesign w stylu Modern Sports Magazine & Visual-First Portal (Oswald + Montserrat + Manrope, duże plakaty AVIF/WebP, 43 strony wydarzeń z Open Graph, Social Share FB/WA/Messenger/Telegram/WebShare)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -180,6 +181,14 @@ Nowoczesna przebudowa wizualna powstała bezpośrednio na bazie **`www18`** (100
 - [`www20/css/fonts.css`](www20/css/fonts.css) + [`www20/css/style.css`](www20/css/style.css) — krystalicznie czytelna typografia bezszeryfowa (`Plus Jakarta Sans` + `Geist` + `Geist Mono` `tabular-nums`), wysokokontrastowe motywy *Light* i *Dark* (WCAG AAA/AA), wyraźne boksy daty i miejsca na kartach wydarzeń oraz zero `transition: all`
 - [`www20/js/slider.js`](www20/js/slider.js) + [`www20/js/app.js`](www20/js/app.js) — kierunkowe przejścia WAAPI z maskowaniem `blur`, duplikowane zakładki kategorii `clip-path`, płynne animacje filtrowania i zmiany dnia w kalendarzu, szuflada *Vaul* z gestem *drag-to-dismiss* oraz powiadomienia *Sonner Toast*
 
+### `www21/` — KOCIEWIE ARENA & EVENTS: Całkowity Redesign — Modern Sports Magazine & Visual-First Event Portal (`www21/index.html`)
+
+Całkowita metamorfoza wizualna i architektoniczna istniejącego portalu wydarzeń w estetyce **Modern Sports Magazine / Premium Event Portal / Visual-First Design** (*Mobile-First*, `360px`–`1440px+`):
+
+- [`www21/index.html`](www21/index.html) + [`www21/wydarzenia/`](www21/wydarzenia/) (43 dedykowane podstrony landing page z pełnym **Open Graph** i JSON-LD `Event`) — wielkoformatowa sekcja Hero z paralaksą, sekcje *NAJBLIŻSZE WYDARZENIA*, *NAJWAŻNIEJSZE WYDARZENIA* (asymetryczne Bento), pełny kalendarz z paskiem graficznych dat, osadzony odtwarzacz wideo YouTube, ściana plakatów oraz sekcja promocyjna **SOCIAL MEDIA** (*Instagram, Facebook, YouTube, TikTok*)
+- [`www21/css/fonts.css`](www21/css/fonts.css) + [`www21/css/style.css`](www21/css/style.css) — wyrazista typografia **DRUKOWANYMI LITERAMI** (`Oswald` + `Montserrat`) dla nagłówków, tytułów wydarzeń i graficznych dat oraz czytelny `Manrope` w treściach opisowych; zero inline CSS (`style="..."`), zero `transition: all`, pełna obsługa `prefers-reduced-motion`
+- [`www21/js/share.js`](www21/js/share.js) + [`www21/assets/avif/`](www21/assets/avif/) + [`www21/assets/webp/`](www21/assets/webp/) — system udostępniania wydarzeń zastępujący pliki `.ICS` (**Facebook, WhatsApp, Messenger, Telegram, Skopiuj link, Web Share API**) oraz optymalizacja wszystkich 41 plakatów do formatów **AVIF** i **WebP**
+
 **Podgląd lokalny:**
 
 ```bash
@@ -202,9 +211,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www18/
 # http://localhost:8080/www19/
 # http://localhost:8080/www20/
+# http://localhost:8080/www21/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/`, `/www18/`, `/www19/` oraz `/www20/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/`, `/www18/`, `/www19/`, `/www20/` oraz `/www21/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
