@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Szczegóły wydarzenia — KociewieTeraz.pl (Starogard Gdański i Kociewie)</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect width='48' height='48' rx='12' fill='%230B5D42'/%3E%3Cpath d='M24 9l4 9 9-4-4 9 9 4-9 4 4 9-9-4-4 9-4-9-9 4 4-9-9-4 9-4-4-9 9 4z' fill='%23F59E0B'/%3E%3Ccircle cx='24' cy='24' r='5' fill='%23FFFFFF'/%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="css/fonts.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="regional-topbar">
+    <div class="container regional-topbar__inner">
+      <div class="regional-topbar__live">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span><strong>KociewieTeraz.pl:</strong> Regionalny kalendarz wydarzeń — Starogard Gdański, Powiat Starogardzki i Kociewie</span>
+      </div>
+      <div class="regional-topbar__sources">
+        <a href="index.html">← Powrót do slidera i kalendarza</a>
+      </div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand" aria-label="KociewieTeraz.pl — Strona główna">
+        <div class="brand__crest" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 32 32" fill="none">
+            <path d="M16 3L18.8 10.2L25.5 6.5L21.8 13.2L29 16L21.8 18.8L25.5 25.5L18.8 21.8L16 29L13.2 21.8L6.5 25.5L10.2 18.8L3 16L10.2 13.2L6.5 6.5L13.2 10.2L16 3Z" fill="#FDE68A"/>
+            <circle cx="16" cy="16" r="4.2" fill="#0B5D42"/>
+          </svg>
+        </div>
+        <div class="brand__text">
+          <span class="brand__title">Kociewie<span>Teraz</span>.pl</span>
+          <span class="brand__subtitle">Starogard Gdański · Okolice · Kociewie</span>
+        </div>
+      </a>
+
+      <nav class="site-nav" aria-label="Nawigacja główna">
+        <a class="site-nav__link" href="index.html#najblizsze">Slider najbliższych</a>
+        <a class="site-nav__link" href="index.html#kalendarz">Kalendarz</a>
+        <a class="site-nav__link" href="index.html#wydarzenia">Wszystkie wydarzenia</a>
+        <a class="site-nav__link" href="index.html#mapa-kociewia">Mapa Kociewia</a>
+        <a class="site-nav__link" href="index.html#multimedia">Wideo i Plakaty</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="index.html#kalendarz" class="icon-btn">
+          <span>← Kalendarz</span>
+          <span class="fav-counter tabular-nums" data-fav-count>0</span>
+        </a>
+        <button type="button" class="icon-btn" data-theme-toggle aria-label="Przełącz motyw kolorystyczny">
+          🌙 <span>Nocny</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="event-detail-page">
+    <div class="container" id="standaloneEventRoot">
+      <!-- Wypełniane dynamicznie przez js/event-page.js -->
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container" style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;font-size:0.86rem;">
+      <span>© 2026–2027 <strong>KociewieTeraz.pl</strong> (www20) — Wyłącznie wydarzenia ze Starogardu Gdańskiego i Kociewia.</span>
+      <a href="index.html" style="color:#6EE7B7;font-weight:700;">← Wróć na stronę główną</a>
+    </div>
+  </footer>
+
+  <!-- Pełnoekranowy Lightbox Plakatów -->
+  <div class="lightbox-backdrop" id="posterLightbox" aria-hidden="true" role="dialog" aria-label="Podgląd plakatu w pełnym rozmiarze">
+    <button type="button" class="modal-close-btn" data-close-lightbox aria-label="Zamknij podgląd">✕</button>
+    <img class="lightbox-img" id="lightboxImage" src="" alt="" />
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- Powiadomienia Toast -->
+  <div class="sonner-toaster" id="sonnerToaster" aria-live="polite"></div>
+
+  <script src="js/kociewie-data.js"></script>
+  <script src="js/slider.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/event-page.js"></script>
+</body>
+</html>

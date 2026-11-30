@@ -23,6 +23,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www17/              # Projekt 17 — PRICERADAR.PL: Polska porównywarka cen full-stack (Next.js 16 + TypeScript + PostgreSQL 17 + Recharts, 21 tabel SQL, silnik dopasowań EAN/MPN, XML/CSV/JSON importer, /go/{offerId}, Panel Admin)
 ├── www18/              # Projekt 18 — KOCIEWIETERAZ.PL: Regionalny portal wydarzeń wyłącznie dla Starogardu Gdańskiego, Powiatu i Kociewia (slider najbliższych wydarzeń, 43 realne wydarzenia, 41 pobranych plakatów i zdjęć, mapa 14 gmin, multimedia)
 ├── www19/              # Projekt 19 — KOCIEWIE TERAZ · LIVE: Nowoczesna edycja 5 Styli × 5 Palet Kolorów (Emil Kowalski Design Engineering, Slider 3D z zegarem na żywo, wielka drukowana typografia, herby 11 instytucji, Trasa .ICS, Paleta Ctrl+K)
+├── www20/              # Projekt 20 — KOCIEWIETERAZ.PL (Nowoczesna edycja www18): wysoka czytelność Plus Jakarta Sans + Geist, nowoczesny Slider 3D, wyeksponowany interaktywny Kalendarz z Agendą Dnia i przejścia Emil Kowalski Skills
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -171,6 +172,14 @@ Rozbudowana, dynamiczna edycja regionalnego portalu wydarzeń dla **Starogardu G
 - [`www19/js/slider.js`](www19/js/slider.js) + [`www19/js/institutions.js`](www19/js/institutions.js) — **Slider 3D Najbliższych Wydarzeń** (talia 3D plakatów, zegar odliczania `DNI:GODZ:MIN:SEK` na żywo, przejścia WAAPI z maskowaniem `blur`, gesty `1:1` i `0ms` na klawiaturze), wektorowa panorama zabytków Starogardu i Kociewia oraz **11 lokalnych instytucji z własnymi wektorowymi herbami** (`SCK`, `Kino Sokół`, `Miasto Starogard`, `Grodzisko Owidz`, `OSiR`, `SKS Kociewskie Diabły`, `MBP/ODK`, `Pelplin`, `CKiS Tczew`, `Zamek Gniew`, `Gminy Kociewia`)
 - [`www19/js/app.js`](www19/js/app.js) — duplikowane zakładki kategorii `clip-path`, licznik społecznościowy **„🔥 Wybieram się!”**, losowanie wydarzeń **„🎲 Zaskocz mnie”**, błyskawiczna paleta poleceń **`Ctrl+K`** (`0ms`), szuflada **„Moja Trasa po Kociewiu”** (kalkulator budżetu, zbiorczy eksport `.ICS`, *drag-to-dismiss*) i powiadomienia *Sonner Toast*
 
+### `www20/` — KOCIEWIETERAZ.PL: Nowoczesny Wygląd, Maksymalna Czytelność i Wyeksponowany Kalendarz (`www20/index.html`)
+
+Nowoczesna przebudowa wizualna powstała bezpośrednio na bazie **`www18`** (100% zachowanych funkcjonalności i prawdziwych zescrapowanych danych, plakatów oraz treści z regionu), wykonana zgodnie z zasadami **`emilkowalski/skills`**:
+
+- [`www20/index.html`](www20/index.html) + [`www20/event.html`](www20/event.html) — **wyeksponowany interaktywny Kalendarz Miesięczny z Agendą Wybranego Dnia** bezpośrednio na stronie głównej (`#kalendarz`), nowoczesny **Slider 3D Najbliższych Wydarzeń** (talia plakatów z podglądem kolejnego w głębi, połyskiem kursora i gestami `1:1`), pełny eksplorator 43 wydarzeń, mapa 14 gmin Kociewia oraz centrum wideo i plakatów
+- [`www20/css/fonts.css`](www20/css/fonts.css) + [`www20/css/style.css`](www20/css/style.css) — krystalicznie czytelna typografia bezszeryfowa (`Plus Jakarta Sans` + `Geist` + `Geist Mono` `tabular-nums`), wysokokontrastowe motywy *Light* i *Dark* (WCAG AAA/AA), wyraźne boksy daty i miejsca na kartach wydarzeń oraz zero `transition: all`
+- [`www20/js/slider.js`](www20/js/slider.js) + [`www20/js/app.js`](www20/js/app.js) — kierunkowe przejścia WAAPI z maskowaniem `blur`, duplikowane zakładki kategorii `clip-path`, płynne animacje filtrowania i zmiany dnia w kalendarzu, szuflada *Vaul* z gestem *drag-to-dismiss* oraz powiadomienia *Sonner Toast*
+
 **Podgląd lokalny:**
 
 ```bash
@@ -192,9 +201,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www17/  (lub pełny serwer Next.js + PostgreSQL 17: cd www17 && npm run start)
 # http://localhost:8080/www18/
 # http://localhost:8080/www19/
+# http://localhost:8080/www20/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/`, `/www18/` oraz `/www19/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/`, `/www18/`, `/www19/` oraz `/www20/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
