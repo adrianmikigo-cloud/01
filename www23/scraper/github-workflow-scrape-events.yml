@@ -1,0 +1,39 @@
+# Przykładowy workflow GitHub Actions dla cyklicznego scrapowania wydarzeń z Kociewia
+# Aby aktywować w docelowym repozytorium wdrożeniowym, skopiuj plik do .github/workflows/www23-scrape-events.yml
+
+name: WYDARZENIA KOCIEWIE – Aktualizacja kalendarza (www23)
+
+on:
+  schedule:
+    # Codziennie o 05:15 UTC (oszczędne, jednorazowe pobranie z cache i rate-limitingiem)
+    - cron: '15 5 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  scrape-and-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Pobierz repozytorium
+        uses: actions/checkout@v4
+
+      - name: Skonfiguruj Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Uruchom scraper regionalny i aktualizację stron SEO
+        working-directory: www23
+        run: node scraper/scraper.js
+
+      - name: Zatwierdź zmienione dane JSON i artefakty SEO (jeśli wystąpiły nowości)
+        run: |
+          git config user.name "wydarzenia-kociewie-bot"
+          git config user.email "actions@github.com"
+          git add www23/data/events.json www23/wydarzenia/ www23/sitemap.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(www23): aktualizacja bazy wydarzeń Kociewia"
+            git push
+          fi

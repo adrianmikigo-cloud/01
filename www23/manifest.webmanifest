@@ -1,0 +1,18 @@
+{
+  "name": "WYDARZENIA KOCIEWIE – Regionalny Kalendarz Wydarzeń",
+  "short_name": "Wydarzenia Kociewie",
+  "description": "Aktualny portal i interaktywny kalendarz wydarzeń kulturalnych, sportowych i rodzinnych ze Starogardu Gdańskiego, Tczewa, Pelplina, Gniewu, Owidza, Skarszew i całego Kociewia.",
+  "lang": "pl",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0d0f14",
+  "theme_color": "#0d0f14",
+  "icons": [
+    {
+      "src": "./assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

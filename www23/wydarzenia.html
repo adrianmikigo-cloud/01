@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pl" data-variant="v1-portal" data-palette="dark-premium">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>KALENDARZ I KATALOG WYDARZEŃ – Szukaj i Filtruj | WYDARZENIA KOCIEWIE</title>
+  <meta name="description" content="Pełny katalog i interaktywny kalendarz wydarzeń na Kociewiu. Filtruj koncerty, jarmarki, spektakle, sport i warsztaty według 16 kategorii i 15 miejscowości regionu.">
+  <meta name="theme-color" content="#0d0f14">
+  <link rel="canonical" href="https://adrianmikigo-cloud.github.io/01/www23/wydarzenia.html">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="WYDARZENIA KOCIEWIE">
+  <meta property="og:title" content="KALENDARZ I KATALOG WYDARZEŃ KOCIEWIA">
+  <meta property="og:description" content="Wyszukuj wydarzenia na dziś, jutro, ten weekend i cały miesiąc w Starogardzie Gdańskim, Tczewie, Pelplinie, Gniewie, Owidzu i całym Kociewiu.">
+  <meta property="og:url" content="https://adrianmikigo-cloud.github.io/01/www23/wydarzenia.html">
+  <meta property="og:image" content="https://adrianmikigo-cloud.github.io/01/www23/assets/images/jpg/pelplin-jarmark-cysterski.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <script>
+    (function(){
+      try {
+        var v = localStorage.getItem('wk_portal_variant_v1');
+        var p = localStorage.getItem('wk_portal_palette_v1');
+        if (v) document.documentElement.setAttribute('data-variant', v);
+        if (p) document.documentElement.setAttribute('data-palette', p);
+      } catch (e) {}
+    })();
+  </script>
+
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/calendar.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "name": "Kalendarz i katalog wydarzeń – WYDARZENIA KOCIEWIE",
+    "url": "https://adrianmikigo-cloud.github.io/01/www23/wydarzenia.html",
+    "inLanguage": "pl-PL"
+  }
+  </script>
+</head>
+<body data-page="catalog" data-root-prefix="">
+  <a href="#page-main" class="skip-link">Przejdź do głównej treści</a>
+
+  <div id="site-header-mount"></div>
+
+  <main id="page-main" tabindex="-1">
+    <div class="container section">
+      <div style="height:300px;border-radius:var(--radius-xl);background:var(--bg-elevated);border:1px solid var(--border-subtle);display:flex;align-items:center;justify-content:center;color:var(--text-muted);font-weight:700;">
+        Wczytywanie katalogu i filtrów wydarzeń…
+      </div>
+    </div>
+  </main>
+
+  <div id="site-footer-mount"></div>
+
+  <script src="assets/vendor/leaflet/leaflet.js"></script>
+  <script src="js/device.js"></script>
+  <script src="js/theme.js"></script>
+  <script src="js/events.js"></script>
+  <script src="js/filters.js"></script>
+  <script src="js/search.js"></script>
+  <script src="js/calendar.js"></script>
+  <script src="js/social.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
