@@ -171,9 +171,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www14/
 # http://localhost:8080/www15/
 # http://localhost:8080/www16/
+# http://localhost:8080/www17/  (lub pełny serwer Next.js + PostgreSQL 17: cd www17 && npm run start)
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/` oraz `/www16/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/` oraz `/www17/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
