@@ -1,0 +1,475 @@
+<!DOCTYPE html>
+<html lang="pl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#06080d" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#f4f6f9" media="(prefers-color-scheme: light)">
+  <title>KOCIEWIE PULSE · NOWOCZESNY PORTAL WYDARZEŃ, SPORTU I KULTURY 2026</title>
+  <meta name="description" content="Wizualny portal sportowo-eventowy regionu Kociewie: wielkie plakaty wydarzeń, biegi, gale, koncerty, festiwale plenerowe, wideo i kalendarz 2026 dla Starogardu Gdańskiego, Tczewa, Świecia, Gniewu i Pelplina.">
+
+  <!-- Open Graph & Social Sharing -->
+  <meta property="og:title" content="KOCIEWIE PULSE — PORTAL WYDARZEŃ SPORTOWYCH I KULTURALNYCH 2026">
+  <meta property="og:description" content="43 zweryfikowane wydarzenia Kociewia w nowoczesnej oprawie magazynu sportowo-eventowego: wielkie plakaty, terminy i szybkie udostępnianie w social media.">
+  <meta property="og:image" content="https://kociewieteraz.pl/assets/scraped/bieg-kociewski-start.jpg">
+  <meta property="og:url" content="https://kociewieteraz.pl/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/montserrat-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "KOCIEWIE PULSE — Portal Wydarzeń",
+    "url": "https://kociewieteraz.pl/",
+    "inLanguage": "pl-PL",
+    "description": "Nowoczesny magazyn i portal wydarzeń sportowych, koncertowych i plenerowych regionu Kociewie."
+  }
+  </script>
+</head>
+<body>
+  <a href="#mainContent" class="skip-link">PRZEJDŹ DO GŁÓWNEJ TREŚCI</a>
+
+  <!-- Top Broadcast Ticker -->
+  <div class="arena-ticker">
+    <div class="container arena-ticker__inner">
+      <div class="arena-ticker__pulse">
+        <span class="arena-ticker__dot" aria-hidden="true"></span>
+        <span>SEZON 2026 NA ŻYWO · 43 WYDARZENIA · 14 GMIN I MIAST KOCIEWIA</span>
+      </div>
+      <div class="arena-ticker__links">
+        <a href="https://www.facebook.com/sck.stg" target="_blank" rel="noopener noreferrer">FACEBOOK</a>
+        <a href="https://www.instagram.com/sck.stg/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a>
+        <a href="https://www.youtube.com/channel/UCFKiSJaH0Sd7xZZyWRq_4dw" target="_blank" rel="noopener noreferrer">YOUTUBE</a>
+        <a href="https://www.tiktok.com/tag/kociewie" target="_blank" rel="noopener noreferrer">TIKTOK</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Sticky Safe-Area Navigation Header -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="index.html" class="brand-mark" aria-label="KOCIEWIE PULSE — Strona główna">
+        <span class="brand-mark__emblem" aria-hidden="true">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+        </span>
+        <span class="brand-mark__text">
+          <span class="brand-mark__name">KOCIEWIE <span>PULSE</span></span>
+          <span class="brand-mark__tag">SPORT &amp; EVENT MAGAZINE</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Nawigacja główna">
+        <a href="#najblizsze" class="desktop-nav__link">NAJBLIŻSZE</a>
+        <a href="#najwazniejsze" class="desktop-nav__link">HITY SEZONU</a>
+        <a href="#repertuar" class="desktop-nav__link">KALENDARZ (43)</a>
+        <a href="#multimedia" class="desktop-nav__link">GALERIA &amp; WIDEO</a>
+        <a href="#social-media" class="desktop-nav__link">SOCIAL MEDIA</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="header-icon-btn js-open-saved" aria-label="Otwórz zapisane wydarzenia">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>
+          <span class="header-icon-btn__label">ZAPISANE</span>
+          <span class="saved-count-pill js-saved-count">0</span>
+        </button>
+
+        <button type="button" class="header-icon-btn js-theme-toggle" aria-label="Przełącz motyw jasny lub ciemny" title="Zmień motyw">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
+        </button>
+
+        <button type="button" class="hamburger-btn" id="openMobileMenuBtn" aria-label="Otwórz menu mobilne" aria-expanded="false" aria-controls="mobileDrawerBackdrop">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Vaul-Inspired Mobile Navigation Sheet -->
+  <div class="sheet-backdrop" id="mobileDrawerBackdrop" aria-hidden="true">
+    <aside id="mobileDrawerPanel" class="vaul-sheet vaul-sheet--side" aria-label="Menu mobilne">
+      <div class="vaul-grabber" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <span class="brand-mark__name">KOCIEWIE <span>PULSE</span></span>
+        <button type="button" class="header-icon-btn" id="closeMobileMenuBtn" aria-label="Zamknij menu">✕</button>
+      </div>
+      <nav class="mobile-drawer__links" aria-label="Nawigacja mobilna">
+        <a href="#najblizsze" class="mobile-drawer__link"><span>NAJBLIŻSZE WYDARZENIA</span><span>→</span></a>
+        <a href="#najwazniejsze" class="mobile-drawer__link"><span>NAJWAŻNIEJSZE HITY</span><span>→</span></a>
+        <a href="#repertuar" class="mobile-drawer__link"><span>PEŁNY REPERTUAR (43)</span><span>→</span></a>
+        <a href="#multimedia" class="mobile-drawer__link"><span>GALERIA I WIDEO</span><span>→</span></a>
+        <a href="#social-media" class="mobile-drawer__link"><span>KANAŁY SOCIAL MEDIA</span><span>→</span></a>
+      </nav>
+      <div>
+        <span class="eyebrow-tag">OBSERWUJ REGION</span>
+        <div class="mobile-drawer__socials">
+          <a href="https://www.instagram.com/sck.stg/" target="_blank" rel="noopener noreferrer" class="share-btn share-btn--native">INSTAGRAM</a>
+          <a href="https://www.facebook.com/sck.stg" target="_blank" rel="noopener noreferrer" class="share-btn share-btn--fb">FACEBOOK</a>
+          <a href="https://www.youtube.com/channel/UCFKiSJaH0Sd7xZZyWRq_4dw" target="_blank" rel="noopener noreferrer" class="share-btn share-btn--copy">YOUTUBE</a>
+          <a href="https://www.tiktok.com/tag/kociewie" target="_blank" rel="noopener noreferrer" class="share-btn share-btn--tg">TIKTOK</a>
+        </div>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Vaul-Inspired Saved Events Sheet -->
+  <div class="sheet-backdrop" id="savedDrawerBackdrop" aria-hidden="true">
+    <aside id="savedSheetPanel" class="vaul-sheet vaul-sheet--side" aria-label="Zapisane wydarzenia">
+      <div class="vaul-grabber" aria-hidden="true"></div>
+      <div class="sheet-head">
+        <span class="eyebrow-tag">TWÓJ SCHOWEK WYDARZEŃ</span>
+        <button type="button" class="header-icon-btn" id="closeSavedDrawerBtn" aria-label="Zamknij schowek">✕</button>
+      </div>
+      <div id="savedEventsList" class="video-playlist"></div>
+    </aside>
+  </div>
+
+  <main id="mainContent">
+    <!-- 1. FULL-BLEED 100svh HERO POSTER STAGE -->
+    <section class="hero-stage" aria-label="Wyróżnione wydarzenia sezonu">
+      <div class="hero-stage__bg" id="heroParallaxBg">
+        <picture>
+          <source srcset="assets/avif/bieg-kociewski-start.avif" type="image/avif">
+          <source srcset="assets/webp/bieg-kociewski-start.webp" type="image/webp">
+          <img src="assets/scraped/bieg-kociewski-start.jpg" alt="" fetchpriority="high">
+        </picture>
+      </div>
+      <div class="hero-stage__vignette"></div>
+
+      <div class="container hero-stage__inner">
+        <div class="hero-spotlight" id="heroSpotlight">
+          <noscript>
+            <div class="hero-copy">
+              <span class="eyebrow-tag">PORTAL SPORTOWO-EVENTOWY REGIONU</span>
+              <h1 class="hero-title">WYDARZENIA KOCIEWIA 2026 — PLAKATY, SPORT, KONCERTY I FESTIWALE</h1>
+              <a href="#repertuar" class="btn btn--primary">PRZEJDŹ DO KALENDARZA</a>
+            </div>
+          </noscript>
+        </div>
+
+        <div class="hero-strip-bar">
+          <div class="hero-strip-head">
+            <span class="hero-strip-label">PRZESUŃ LUB KLIKNIJ PLAKAT · SZYBKI PODGLĄD SCENY</span>
+            <div class="hero-strip-nav">
+              <button type="button" class="hero-nav-btn" id="heroPrevBtn" aria-label="Poprzedni plakat">←</button>
+              <button type="button" class="hero-nav-btn" id="heroNextBtn" aria-label="Następny plakat">→</button>
+            </div>
+          </div>
+          <div class="hero-poster-rail" id="heroPosterRail" role="tablist" aria-label="Karuzela plakatów głównych"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. NAJBLIŻSZE WYDARZENIA -->
+    <section class="portal-section reveal-block" id="najblizsze">
+      <div class="container">
+        <div class="section-heading-wrap">
+          <div class="section-heading-group">
+            <span class="eyebrow-tag">STARTUJĄ WKRÓTCE</span>
+            <h2 class="section-title">NAJBLIŻSZE WYDARZENIA</h2>
+            <p class="section-lead">Duże plakaty nadchodzących imprez w regionie — kliknij dowolną kartę, aby otworzyć pełną stronę promocyjną wydarzenia.</p>
+          </div>
+          <a href="#repertuar" class="btn btn--outline">ZOBACZ WSZYSTKIE 43 WYDARZENIA →</a>
+        </div>
+
+        <div class="upcoming-poster-grid" id="upcomingPostersGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3. NAJWAŻNIEJSZE WYDARZENIA — ASYMMETRIC MAGAZINE BENTO -->
+    <section class="portal-section portal-section--alt reveal-block" id="najwazniejsze">
+      <div class="container">
+        <div class="section-heading-wrap">
+          <div class="section-heading-group">
+            <span class="eyebrow-tag">SELEKCJA REDAKCJI</span>
+            <h2 class="section-title">NAJWAŻNIEJSZE WYDARZENIA</h2>
+            <p class="section-lead">Flagowe biegi uliczne, widowiska historyczne, jarmarki i plenerowe festiwale muzyczne przyciągające tysiące uczestników.</p>
+          </div>
+        </div>
+
+        <div class="featured-bento-grid" id="featuredBentoGrid"></div>
+      </div>
+    </section>
+
+    <!-- 4. DYNAMICZNY REPERTUAR / KALENDARZ Z CLIP-PATH TABS -->
+    <section class="portal-section reveal-block" id="repertuar">
+      <div class="container">
+        <div class="section-heading-wrap">
+          <div class="section-heading-group">
+            <span class="eyebrow-tag">INTERAKTYWNY REPERTUAR 2026</span>
+            <h2 class="section-title">KALENDARZ I KATALOG WYDARZEŃ</h2>
+            <p class="section-lead">Wybierz dyscyplinę, miejscowość lub dzień z paska kalendarza. Każde wydarzenie posiada własny adres URL z podglądem Open Graph.</p>
+          </div>
+        </div>
+
+        <div class="filter-console" role="region" aria-label="Filtry wydarzeń">
+          <div class="filter-console__top">
+            <label class="search-box" for="searchInput">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+              <input type="search" id="searchInput" class="search-box__input" placeholder="Szukaj biegu, koncertu, hali, miasta...">
+            </label>
+
+            <div>
+              <label for="cityFilterSelect" class="sr-only">Wybierz miejscowość</label>
+              <select id="cityFilterSelect" class="select-box"></select>
+            </div>
+
+            <div>
+              <label for="timeframeSelect" class="sr-only">Zakres terminów</label>
+              <select id="timeframeSelect" class="select-box">
+                <option value="upcoming">NADCHODZĄCE I TRWAJĄCE</option>
+                <option value="all">PEŁNY SEZON 2026 (WSZYSTKIE 43)</option>
+                <option value="past">ARCHIWUM ZAKOŃCZONYCH</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="clip-tabs-scroller" aria-label="Kategorie wydarzeń">
+            <div class="clip-tabs-track" id="categoryTabsTrack"></div>
+          </div>
+
+          <div class="town-pill-rail" id="townPillRail" aria-label="Szybki wybór miejscowości"></div>
+
+          <div class="date-strip" id="dateCalendarStrip" aria-label="Szybki wybór daty"></div>
+        </div>
+
+        <div class="results-toolbar">
+          <span id="catalogCountLabel">ŁADOWANIE WYDARZEŃ...</span>
+          <button type="button" class="btn btn--outline" id="resetFiltersBtn">POKAŻ WSZYSTKIE 43 WYDARZENIA</button>
+        </div>
+
+        <div class="catalog-asymmetric-grid" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- 5. GALERIA / MEDIA — YOUTUBE STAGE & MASONRY PHOTO WALL -->
+    <section class="portal-section portal-section--alt reveal-block" id="multimedia">
+      <div class="container">
+        <div class="section-heading-wrap">
+          <div class="section-heading-group">
+            <span class="eyebrow-tag">STREFA FOTO I WIDEO</span>
+            <h2 class="section-title">GALERIA I MULTIMEDIA</h2>
+            <p class="section-lead">Oficjalne relacje wideo HD z aren i plenerów Kociewia oraz wielkoformatowa galeria plakatów i kadrów z regionu.</p>
+          </div>
+        </div>
+
+        <div class="media-arena-layout">
+          <div class="video-stage-card">
+            <div class="video-stage-player" id="videoStagePlayer"></div>
+            <div class="video-stage-meta" id="videoStageMeta"></div>
+          </div>
+          <div class="video-playlist" id="videoPlaylist" aria-label="Lista materiałów wideo"></div>
+        </div>
+
+        <div class="gallery-masonry" id="galleryMasonry"></div>
+      </div>
+    </section>
+
+    <!-- 6. SOCIAL MEDIA HUB — INSTAGRAM · FACEBOOK · YOUTUBE · TIKTOK -->
+    <section class="portal-section reveal-block" id="social-media">
+      <div class="container">
+        <div class="section-heading-wrap">
+          <div class="section-heading-group">
+            <span class="eyebrow-tag"> SPOŁECZNOŚĆ I RELACJE LIVE</span>
+            <h2 class="section-title">SOCIAL MEDIA KOCIEWIA</h2>
+            <p class="section-lead">Śledź oficjalne profile ośrodków sportu, centrów kultury, klubów i redakcji regionalnych na Instagramie, Facebooku, YouTube oraz TikToku.</p>
+          </div>
+        </div>
+
+        <div class="social-hub-grid">
+          <!-- INSTAGRAM -->
+          <article class="social-channel-card">
+            <div class="social-channel-card__head">
+              <span class="social-platform-badge social-platform-badge--ig">INSTAGRAM</span>
+              <span class="eyebrow-tag">REELS &amp; STORIES</span>
+            </div>
+            <div class="social-channel-card__preview">
+              <picture>
+                <source srcset="assets/avif/owidz-light-festiwal-plakat.avif" type="image/avif">
+                <source srcset="assets/webp/owidz-light-festiwal-plakat.webp" type="image/webp">
+                <img src="assets/scraped/owidz-light-festiwal-plakat.jpg" alt="Instagram — Plenery i festiwale Kociewia" loading="lazy">
+              </picture>
+            </div>
+            <h3 class="social-channel-card__title">KADRY Z KONCERTÓW, GALI I BIEGÓW</h3>
+            <div class="social-profile-links">
+              <a href="https://www.instagram.com/sck.stg/" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>@SCK.STG · STAROGARDZKIE CENTRUM KULTURY</span><span>↗</span>
+              </a>
+              <a href="https://www.instagram.com/grodziskoowidz/" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>@GRODZISKOOWIDZ · FESTIWALE I PLENER</span><span>↗</span>
+              </a>
+              <a href="https://www.instagram.com/reksio_fight_team/" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>@REKSIO_FIGHT_TEAM · SPORTY WALKI</span><span>↗</span>
+              </a>
+            </div>
+            <a href="https://www.instagram.com/sck.stg/" target="_blank" rel="noopener noreferrer" class="btn btn--primary">OBSERWUJ NA INSTAGRAMIE</a>
+          </article>
+
+          <!-- FACEBOOK -->
+          <article class="social-channel-card">
+            <div class="social-channel-card__head">
+              <span class="social-platform-badge social-platform-badge--fb">FACEBOOK</span>
+              <span class="eyebrow-tag">WYDARZENIA FB</span>
+            </div>
+            <div class="social-channel-card__preview">
+              <picture>
+                <source srcset="assets/avif/dni-starogardu-koncert-1.avif" type="image/avif">
+                <source srcset="assets/webp/dni-starogardu-koncert-1.webp" type="image/webp">
+                <img src="assets/scraped/dni-starogardu-koncert-1.jpg" alt="Facebook — Wydarzenia i komunikaty organizatorów" loading="lazy">
+              </picture>
+            </div>
+            <h3 class="social-channel-card__title">ZAPOWIEDZI, ZAPISY I FOTORELACJE</h3>
+            <div class="social-profile-links">
+              <a href="https://www.facebook.com/sck.stg" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>SCK STAROGARD GDAŃSKI</span><span>↗</span>
+              </a>
+              <a href="https://www.facebook.com/GrodziskoOwidz" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>GRODZISKO OWIDZ · OFICJALNY PROFIL</span><span>↗</span>
+              </a>
+              <a href="https://www.facebook.com/kociewie24" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>PORTAL REGIONALNY KOCIEWIE24.EU</span><span>↗</span>
+              </a>
+            </div>
+            <a href="https://www.facebook.com/sck.stg" target="_blank" rel="noopener noreferrer" class="btn btn--primary">DOŁĄCZ NA FACEBOOKU</a>
+          </article>
+
+          <!-- YOUTUBE -->
+          <article class="social-channel-card">
+            <div class="social-channel-card__head">
+              <span class="social-platform-badge social-platform-badge--yt">YOUTUBE</span>
+              <span class="eyebrow-tag">WIDEO 4K / HD</span>
+            </div>
+            <div class="social-channel-card__preview">
+              <picture>
+                <source srcset="assets/avif/kociewskie-diably-mecz-1.avif" type="image/avif">
+                <source srcset="assets/webp/kociewskie-diably-mecz-1.webp" type="image/webp">
+                <img src="assets/scraped/kociewskie-diably-mecz-1.jpg" alt="YouTube — Filmy i transmisje z Kociewia" loading="lazy">
+              </picture>
+            </div>
+            <h3 class="social-channel-card__title">AFTERMOVIE, TRANSMISJE I PANORAMY</h3>
+            <div class="social-profile-links">
+              <a href="https://www.youtube.com/channel/UCFKiSJaH0Sd7xZZyWRq_4dw" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>LOT KOCIEWIE · KANAŁ REGIONALNY</span><span>↗</span>
+              </a>
+              <a href="https://www.youtube.com/channel/UCtOiJHzAJ8NVYkEUZ86k63Q" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span> MIASTO STAROGARD GDAŃSKI TV</span><span>↗</span>
+              </a>
+              <a href="https://www.youtube.com/watch?v=SY6LpEV0upk" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>FILM PROMOCYJNY KOCIEWIA HD</span><span>↗</span>
+              </a>
+            </div>
+            <a href="https://www.youtube.com/channel/UCFKiSJaH0Sd7xZZyWRq_4dw" target="_blank" rel="noopener noreferrer" class="btn btn--primary">SUBSKRYBUJ YOUTUBE</a>
+          </article>
+
+          <!-- TIKTOK -->
+          <article class="social-channel-card">
+            <div class="social-channel-card__head">
+              <span class="social-platform-badge social-platform-badge--tt">TIKTOK</span>
+              <span class="eyebrow-tag">KRÓTKIE FORMY</span>
+            </div>
+            <div class="social-channel-card__preview">
+              <picture>
+                <source srcset="assets/avif/kociewskie-diably-hala-grubby.avif" type="image/avif">
+                <source srcset="assets/webp/kociewskie-diably-hala-grubby.webp" type="image/webp">
+                <img src="assets/scraped/kociewskie-diably-hala-grubby.jpg" alt="TikTok — Kulisy wydarzeń sportowych i koncertów" loading="lazy">
+              </picture>
+            </div>
+            <h3 class="social-channel-card__title">KULISY AREN, DOPING I TRENDY</h3>
+            <div class="social-profile-links">
+              <a href="https://www.tiktok.com/tag/kociewie" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>#KOCIEWIE · TRENDY REGIONALNE</span><span>↗</span>
+              </a>
+              <a href="https://www.tiktok.com/tag/starogardgdanski" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>#STAROGARDGDANSKI · WYDARZENIA</span><span>↗</span>
+              </a>
+              <a href="https://www.tiktok.com/tag/kociewskiediably" target="_blank" rel="noopener noreferrer" class="social-profile-row">
+                <span>#KOCIEWSKIEDIABLY · KOSZYKÓWKA</span><span>↗</span>
+              </a>
+            </div>
+            <a href="https://www.tiktok.com/tag/kociewie" target="_blank" rel="noopener noreferrer" class="btn btn--primary">ZOBACZ NA TIKTOKU</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <a href="index.html" class="brand-mark">
+            <span class="brand-mark__emblem" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+            </span>
+            <span class="brand-mark__text">
+              <span class="brand-mark__name">KOCIEWIE <span>PULSE</span></span>
+              <span class="brand-mark__tag">PORTAL SPORTOWO-EVENTOWY</span>
+            </span>
+          </a>
+          <p class="section-lead">Wizualny przewodnik po najważniejszych wydarzeniach sportowych, koncertowych i plenerowych w Starogardzie Gdańskim, Tczewie, Świeciu, Gniewie, Pelplinie i całym Kociewiu.</p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">SEKCJE PORTALU</h3>
+          <ul class="footer-list">
+            <li><a href="#najblizsze">NAJBLIŻSZE WYDARZENIA</a></li>
+            <li><a href="#najwazniejsze">NAJWAŻNIEJSZE HITY</a></li>
+            <li><a href="#repertuar">PEŁNY REPERTUAR (43)</a></li>
+            <li><a href="#multimedia">GALERIA I WIDEO</a></li>
+            <li><a href="#social-media">SOCIAL MEDIA</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">OFICJALNE ŹRÓDŁA</h3>
+          <ul class="footer-list">
+            <li><a href="https://osir.com.pl/" target="_blank" rel="noopener noreferrer">OSIR STAROGARD GDAŃSKI</a></li>
+            <li><a href="https://sck.art.pl/" target="_blank" rel="noopener noreferrer">STAROGARDZKIE CENTRUM KULTURY</a></li>
+            <li><a href="https://ckis.tczew.pl/" target="_blank" rel="noopener noreferrer">CKIS TCZEW</a></li>
+            <li><a href="https://cksit-swiecie.pl/" target="_blank" rel="noopener noreferrer">CKSIT ŚWIECIE</a></li>
+            <li><a href="https://kociewie.eu/" target="_blank" rel="noopener noreferrer">LOT KOCIEWIE</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">SOCIAL MEDIA</h3>
+          <ul class="footer-list">
+            <li><a href="https://www.instagram.com/sck.stg/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a></li>
+            <li><a href="https://www.facebook.com/sck.stg" target="_blank" rel="noopener noreferrer">FACEBOOK</a></li>
+            <li><a href="https://www.youtube.com/channel/UCFKiSJaH0Sd7xZZyWRq_4dw" target="_blank" rel="noopener noreferrer">YOUTUBE</a></li>
+            <li><a href="https://www.tiktok.com/tag/kociewie" target="_blank" rel="noopener noreferrer">TIKTOK</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <span>© 2026 KOCIEWIE PULSE · WSZYSTKIE 43 WYDARZENIA ZWERYFIKOWANE Z OFICJALNYMI ORGANIZATORAMI</span>
+        <span>OPEN GRAPH · AVIF &amp; WEBP · MOBILE-FIRST DESIGN</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox-modal" id="lightboxModal" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Podgląd plakatu w pełnym rozmiarze">
+    <button type="button" class="lightbox-modal__close" id="lightboxCloseBtn" aria-label="Zamknij podgląd">✕</button>
+    <img src="assets/scraped/bieg-kociewski-start.jpg" alt="" class="lightbox-modal__img" id="lightboxImg">
+    <p class="lightbox-modal__caption" id="lightboxCaption"></p>
+  </div>
+
+  <!-- Sonner-Style Toast Stack -->
+  <div id="toastStack" class="toast-stack" aria-live="polite"></div>
+
+  <script src="js/kociewie-data.js"></script>
+  <script src="js/utils.js"></script>
+  <script src="js/share.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
