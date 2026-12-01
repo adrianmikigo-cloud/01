@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T23:20:20.750Z",
+  "generatedAt": "2026-12-01T23:23:43.358Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 25,
-    "publishedCount": 23,
-    "unpublishedCount": 2,
+    "publishedCount": 24,
+    "unpublishedCount": 1,
     "thumbnailsCount": 25,
     "skippedDirectories": [
       {
@@ -3628,7 +3628,7 @@
       "title": "REKSIO FIGHT TEAM — Boks · Kickboxing PZKb · Kettlebell | Skarszewy & Starogard Gdański",
       "description": "Stowarzyszenie REKSIO Fight Team Skarszewy — licencjonowany klub Polskiego Związku Kickboxingu. Boks, Kickboxing, Kettlebell, Fitness i sekcje dziecięce pod okiem Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek.",
       "url": "https://adrianmikigo-cloud.github.io/01/www31/",
-      "repoUrl": null,
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www31",
       "thumbnail": "portfolio/thumbnails/www31.webp",
       "thumbnailFallback": "portfolio/thumbnails/www31.jpg",
       "hasThumbnail": true,
@@ -3754,11 +3754,11 @@
         "totalSizeKB": 5115,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
       "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T23:15:39.582Z"
+      "lastUpdated": "2026-12-01T23:21:10+00:00"
     }
   ]
 }

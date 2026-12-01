@@ -35,6 +35,7 @@ jobs:
       - name: Scan all projects and capture fresh 16:9 thumbnails
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          AWS_EXECUTION_ENV: AWS_Lambda_nodejs20.x
         run: |
           node portfolio/scripts/scan-projects.js
           node portfolio/scripts/capture-thumbnails.js --missing-only
