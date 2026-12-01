@@ -161,6 +161,48 @@
       "sourceType": "github",
       "skillPath": "skills/write-swift/SKILL.md",
       "computedHash": "8e4baab8638930f60e44545f9cc2ec61b0ee18b1b9b18aafe29ebc0bdd6972b8"
+    },
+    "varg-music-video": {
+      "source": "vargHQ/skills",
+      "commit": "55ac28d4b4f336f9235df38d1d7aa639e4bec942",
+      "sourceType": "github",
+      "skillPath": "varg-music-video/SKILL.md",
+      "computedHash": "ce8eff3618f2e056262fdea20adcb03d96eccc001cd60d248e8811669f388693"
+    },
+    "transition-craft": {
+      "source": "vargHQ/skills",
+      "commit": "55ac28d4b4f336f9235df38d1d7aa639e4bec942",
+      "sourceType": "github",
+      "skillPath": "transition-craft/SKILL.md",
+      "computedHash": "2e7484af02bd58f6025c60bd5c2acdb2952b72ff1f7d46c2a2de3031b24115d3"
+    },
+    "short-form-ffmpeg-cookbook": {
+      "source": "vargHQ/skills",
+      "commit": "55ac28d4b4f336f9235df38d1d7aa639e4bec942",
+      "sourceType": "github",
+      "skillPath": "short-form-ffmpeg-cookbook/SKILL.md",
+      "computedHash": "9fdf11c7e0b002634f4400172550c321a454eca7f56546e2348c0b34b5164a5e"
+    },
+    "motion-formats": {
+      "source": "vargHQ/skills",
+      "commit": "55ac28d4b4f336f9235df38d1d7aa639e4bec942",
+      "sourceType": "github",
+      "skillPath": "motion-formats/SKILL.md",
+      "computedHash": "99a561e71568ec8ec84706302aea36754a09524da7886150520a6e4e0acf1e84"
+    },
+    "video-sound": {
+      "source": "vargHQ/skills",
+      "commit": "55ac28d4b4f336f9235df38d1d7aa639e4bec942",
+      "sourceType": "github",
+      "skillPath": "video-sound/SKILL.md",
+      "computedHash": "b9846d69e66bb41c713b96c7693979d482a836c815ce19843ea468b6986bfb35"
+    },
+    "motion-design": {
+      "source": "howseen-ai/claude-motion-design",
+      "commit": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+      "sourceType": "github",
+      "skillPath": "skill/motion-design/SKILL.md",
+      "computedHash": "f53208a8fc2bd72bb4d2f90dbf5811b2246e641e0f81800bf058c801c9534c94"
     }
   }
 }

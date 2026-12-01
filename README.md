@@ -33,6 +33,17 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 └── skills-lock.json    # Lockfile zainstalowanych skilli
 ```
 
+### `s003/` — PRECIZION · „W otchłani pustki" — animowany teledysk 1080p
+
+Pełna produkcja teledysku z pliku MP3, wykonana deterministycznie z kodu (bez GPU, bez płatnych API):
+
+- [`s003/PRECIZION - W otchłani pustki (teledysk 1080p).mp4`](s003/PRECIZION%20-%20W%20otchłani%20pustki%20(teledysk%201080p).mp4) — gotowy film: 1920×1080, 30 fps, 4:07,83 (dokładnie długość utworu), H.264 + oryginalne audio
+- [`s003/src/`](s003/src/) — autorski silnik obrazu: kamera 3D→2D, światło wolumetryczne, ryg postaci, 15 sekwencji i montaż na takt
+- [`s003/tools/analyze.py`](s003/tools/analyze.py) — analiza muzyki (89,64 BPM, 227 stóp, 15 sekcji → `build/analysis.json` w 30 fps)
+- [`s003/tools/render.sh`](s003/tools/render.sh) — render równoległy → segmenty → FFmpeg (x264 + mux audio)
+- [`s003/README.md`](s003/README.md) — koncepcja, storyboard, architektura i powtórzenie produkcji
+- Skille użyte w produkcji: `varg-music-video`, `transition-craft`, `motion-formats`, `video-sound`, `short-form-ffmpeg-cookbook`, `motion-design` + autorski `teledysk-music-video`
+
 ## 1. Projekty stron WWW
 
 ### `www01/` — Strona Reksio Team (wersja bazowa)

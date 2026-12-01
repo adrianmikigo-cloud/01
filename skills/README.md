@@ -9,6 +9,7 @@ Otwarty pakiet skilli (Agent Skills / `SKILL.md`) do budowy, wdrażania i audytu
 | [`strony-www`](strony-www/SKILL.md) | Budowa stron www od zera: stack, sekcje one-page, design system, animacje (Intersection Observer), RWD, walidacja formularzy |
 | [`web-deploy`](web-deploy/SKILL.md) | Wdrażanie na GitHub Pages i Vercel: krok po kroku, diagnoza 404/403, domeny, weryfikacja po publikacji |
 | [`web-quality`](web-quality/SKILL.md) | Audyt przed publikacją: HTML/CSS/JS, dostępność, wydajność, SEO, RWD — gotowe skrypty testowe |
+| [`teledysk-music-video`](teledysk-music-video/SKILL.md) | Produkcja animowanego teledysku z MP3 bez GPU i płatnych API: analiza muzyki, scenariusz, proceduralny silnik Canvas2D, render równoległy i montaż w FFmpeg |
 
 ## Instalacja
 
@@ -35,6 +36,8 @@ npx skills update
 skills/
 ├── strony-www/
 │   └── SKILL.md      # wymagane: frontmatter (name, description) + instrukcje
+├── teledysk-music-video/
+│   └── SKILL.md
 ├── web-deploy/
 │   └── SKILL.md
 └── web-quality/
