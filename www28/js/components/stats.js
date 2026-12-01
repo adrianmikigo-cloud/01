@@ -88,13 +88,17 @@ export function initStats(config, data) {
 }
 
 function animateCount(node) {
-  const target = Number(node.dataset.count);
+  const target = Number(node.dataset.count) || 0;
   const duration = 1400;
-  const start = performance.now();
+  // Punkt startu = znacznik pierwszej klatki (ta sama baza czasu co `now` w rAF),
+  // a `t` jest ograniczone do [0, 1] — licznik nigdy nie przekracza wartości docelowej,
+  // niezależnie od różnic między performance.now() a znacznikami rAF.
+  let start = null;
   const tick = (now) => {
-    const t = Math.min(1, (now - start) / duration);
+    if (start === null) start = now;
+    const t = Math.max(0, Math.min(1, (now - start) / duration));
     const eased = 1 - Math.pow(1 - t, 3); // ease-out cubic
-    node.textContent = formatNumber(Math.round(target * eased));
+    node.textContent = formatNumber(Math.min(target, Math.round(target * eased)));
     if (t < 1) requestAnimationFrame(tick);
     else node.textContent = formatNumber(target);
   };
