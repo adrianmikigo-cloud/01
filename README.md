@@ -26,6 +26,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www20/              # Projekt 20 — KOCIEWIETERAZ.PL (Nowoczesna edycja www18): wysoka czytelność Plus Jakarta Sans + Geist, nowoczesny Slider 3D, wyeksponowany interaktywny Kalendarz z Agendą Dnia i przejścia Emil Kowalski Skills
 ├── www21/              # Projekt 21 — KOCIEWIE ARENA & EVENTS: Całkowity redesign w stylu Modern Sports Magazine & Visual-First Portal (Oswald + Montserrat + Manrope, duże plakaty AVIF/WebP, 43 strony wydarzeń z Open Graph, Social Share FB/WA/Messenger/Telegram/WebShare)
 ├── www22/              # Projekt 22 — KOCIEWIE PULSE (Emil Kowalski Mobile-Native & Design Engineering Audit): magazyn sportowo-eventowy 100svh, Bebas Neue + Oswald + Montserrat + Inter + Manrope, szuflady Vaul z gestem 1:1, zakładki clip-path, 43 strony Open Graph, zero inline CSS
+├── www28/              # Projekt 28 — PRECIZION2026: strona twórcy YouTube (@PRECIZION2026) — HTML5 + CSS3 + Vanilla JS ES modules, dane z YouTube Data API v3 lub migawki RSS, odtwarzanie na stronie, Shorts, galeria, projekty, kontakt, 404, polityka prywatności
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -198,6 +199,15 @@ Kompleksowy redesign portalu wydarzeń wykonany po pełnym audycie wg skilli **E
 - [`www22/css/fonts.css`](www22/css/fonts.css) + [`www22/css/style.css`](www22/css/style.css) — 5 lokalnych krojów `.woff2` (`Bebas Neue`, `Oswald`, `Montserrat`, `Inter`, `Manrope`), rygorystyczne poprawki mobilne (`font-size: 16px` na polach formularzy przeciw auto-zoomowi w iOS Safari, `viewport-fit=cover` + `env(safe-area-inset-*)`, 100% reguł `:hover` wewnątrz `@media (hover: hover) and (pointer: fine)`, `overscroll-behavior: contain`, zero inline CSS i zero `transition: all`)
 - [`www22/js/utils.js`](www22/js/utils.js) + [`www22/js/share.js`](www22/js/share.js) + [`www22/js/home.js`](www22/js/home.js) + [`www22/js/event-page.js`](www22/js/event-page.js) — izolowane arkusze `adoptedStyleSheets` (brak przeliczania zmiennych `:root` podczas scrolla), mobilne szuflady **Vaul** z przeciąganiem `1:1` (*Pointer Capture*, tłumienie gumowe i próg prędkości `> 0.11`), dolny dok akcji w strefie kciuka na stronach wydarzeń oraz 6-kanałowe udostępnianie bez `.ICS` (**Facebook, WhatsApp, Messenger, Telegram, Skopiuj link z Sonner Toast, Web Share API**)
 
+### `www28/` — PRECIZION2026: strona twórcy YouTube (@PRECIZION2026) (`www28/index.html`)
+
+Statyczna strona polskiego projektu muzycznego **PRECIZION music** (@PRECIZION2026) przygotowana po analizie kanału (30 publikacji: 29 utworów + 1 Short, playlista „Te Pierwsze”, start 31.05.2026) i 10+ serwisów twórców (mkbhd.com, aliabdaal.com, petermckinnon.com, loop.fans i in. — bez kopiowania). Zero frameworka, zero build-stepu, jedyna zależność dev to `jsdom`:
+
+- [`www28/index.html`](www28/index.html) + [`www28/404.html`](www28/404.html) + [`www28/polityka-prywatnosci.html`](www28/polityka-prywatnosci.html) — Hero 100svh z kartą „Najnowsza premiera”, pasek tytułów, statystyki (liczniki tylko z realnych danych), *O twórcy*, *Najnowsze utwory* (sortowanie, „Załaduj więcej”, modal `youtube-nocookie.com` z iframe dopiero po kliknięciu), *Shorts* (karty 9:16, `scroll-snap`), *Galeria* (mozaika okładek + lightbox), *Projekty i współpraca*, *Social media* (tylko zweryfikowane profile), *Kontakt* (walidacja, tryb demo bez endpointu), stopka; SEO: canonical, Open Graph, Twitter Card, `sitemap.xml`, `robots.txt`, `manifest.webmanifest`, Schema.org `MusicGroup`/`WebSite`/`WebPage`/`ItemList`
+- [`www28/css/`](www28/css/) — 6 arkuszy (`variables`, `fonts`, `base`, `components`, `sections`, `responsive`), lokalne WOFF2 Oswald + Inter, breakpointy 380/520/768/1024/1280/1800, animacje tylko `transform`/`opacity`, zero inline CSS, zero `transition: all`, pełne `prefers-reduced-motion`
+- [`www28/js/`](www28/js/) — moduły ES: `data/siteConfig.js` (jedyny plik konfiguracji treści), `services/youtube.js` (Data API v3 z kluczem albo migawka `videosSnapshot.js` — nigdy nie rzuca), 13 komponentów, narzędzia; `scripts/sync-youtube.mjs` odświeża dane z RSS (bez klucza) lub API, `scripts/check.mjs` + `scripts/smoke.test.mjs` to audyt i 51 testów dymnych (`npm run check`, `npm test`)
+- Dane kanału pochodzą wyłącznie z publicznych stron YouTube (lista filmów, Shorts, playlisty, RSS); niepotwierdzone pozycje (e-mail, Instagram/TikTok/Facebook) są ukryte (`verified: false`) i czekają w konfiguracji — bez fikcyjnych materiałów
+
 **Podgląd lokalny:**
 
 ```bash
@@ -222,9 +232,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www20/
 # http://localhost:8080/www21/
 # http://localhost:8080/www22/
+# http://localhost:8080/www28/   (audyt: cd www28 && npm run check && npm test)
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/`, `/www18/`, `/www19/`, `/www20/`, `/www21/` oraz `/www22/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/`, `/www18/`, `/www19/`, `/www20/`, `/www21/`, `/www22/` oraz `/www28/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
