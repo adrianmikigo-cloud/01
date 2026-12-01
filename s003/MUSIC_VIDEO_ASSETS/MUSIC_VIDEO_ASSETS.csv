@@ -1,0 +1,33 @@
+scene_number,start_time,end_time,duration,character_ids,location_id,video_filename,reference_image,description,music_section
+SCENE_001,0:00.0,0:05.0,5.0,-,LOC_004,SCENE_001/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_001/reference.png,"Puste ciemne mieszkanie, deszcz na szybie",Intro
+SCENE_002,0:05.0,0:10.0,5.0,CHAR_001,LOC_002,SCENE_002/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_002/reference.png,"CHAR_001 stoi w deszczu pod latarnia",Intro
+SCENE_003,0:10.0,0:17.0,7.0,CHAR_001,LOC_002,SCENE_003/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_003/reference.png,"CHAR_001 idzie pusta ulica noca, spiewa",Zwrotka 1
+SCENE_004,0:17.0,0:24.0,7.0,CHAR_002,LOC_004,SCENE_004/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_004/reference.png,"CHAR_002 patrzy przez mokre okno",Zwrotka 1
+SCENE_005,0:24.0,0:31.0,7.0,CHAR_001,LOC_001,SCENE_005/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_005/reference.png,"CHAR_001 wchodzi do opuszczonej hali",Zwrotka 1
+SCENE_006,0:31.0,0:38.0,7.0,"CHAR_003,CHAR_004",LOC_001,SCENE_006/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_006/reference.png,"Zespol przygotowuje instrumenty",Zwrotka 1
+SCENE_007,0:38.0,0:45.0,7.0,CHAR_001,LOC_001,SCENE_007/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_007/reference.png,"Narastajace napiecie, CHAR_001 patrzy w kamere",Pre-Chorus
+SCENE_008,0:45.0,0:52.0,7.0,"CHAR_001,CHAR_003,CHAR_004",LOC_003,SCENE_008/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_008/reference.png,"Wybuch swiatel, zespol gra z energia",Refren 1
+SCENE_009,0:52.0,0:59.0,7.0,CHAR_001,LOC_003,SCENE_009/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_009/reference.png,"Ekspresyjny spiew CHAR_001",Refren 1
+SCENE_010,0:59.0,1:06.0,7.0,CHAR_003,LOC_003,SCENE_010/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_010/reference.png,"Dynamiczne akordy gitarowe",Refren 1
+SCENE_011,1:06.0,1:13.0,7.0,CHAR_004,LOC_003,SCENE_011/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_011/reference.png,"Uderzenia w talerze perkusyjne slow motion",Refren 1
+SCENE_012,1:13.0,1:20.0,7.0,CHAR_002,LOC_002,SCENE_012/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_012/reference.png,"CHAR_002 idzie mokra ulica noca",Zwrotka 2
+SCENE_013,1:20.0,1:27.0,7.0,CHAR_001,LOC_004,SCENE_013/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_013/reference.png,"CHAR_001 siedzi w pustym pokoju",Zwrotka 2
+SCENE_014,1:27.0,1:34.0,7.0,CHAR_002,LOC_004,SCENE_014/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_014/reference.png,"CHAR_002 spiewa w polmroku",Zwrotka 2
+SCENE_015,1:34.0,1:41.0,7.0,"CHAR_001,CHAR_002",LOC_001,SCENE_015/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_015/reference.png,"Oboje zmierzaja w strone swiatla",Pre-Chorus
+SCENE_016,1:41.0,1:48.0,7.0,"CHAR_001,CHAR_002,CHAR_003,CHAR_004",LOC_003,SCENE_016/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_016/reference.png,"Wspolny wystep zespolu, bursztynowe reflektory",Refren 2
+SCENE_017,1:48.0,1:55.0,7.0,"CHAR_001,CHAR_002",LOC_003,SCENE_017/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_017/reference.png,"Duet wokalny, silne emocje",Refren 2
+SCENE_018,1:55.0,2:02.0,7.0,CHAR_003,LOC_001,SCENE_018/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_018/reference.png,"Gitarzysta w snopie swiatla",Refren 2
+SCENE_019,2:02.0,2:10.0,8.0,CHAR_004,LOC_001,SCENE_019/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_019/reference.png,"Intensywna gra na perkusji",Refren 2
+SCENE_020,2:10.0,2:18.0,8.0,CHAR_003,LOC_003,SCENE_020/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_020/reference.png,"Solowka gitarowa w gestym dymie",Solo
+SCENE_021,2:18.0,2:26.0,8.0,CHAR_001,LOC_002,SCENE_021/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_021/reference.png,"CHAR_001 biegnie przez deszczowe miasto",Solo
+SCENE_022,2:26.0,2:34.0,8.0,CHAR_002,LOC_005,SCENE_022/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_022/reference.png,"CHAR_002 stoi na pustej drodze we mgle",Bridge
+SCENE_023,2:34.0,2:42.0,8.0,CHAR_001,LOC_005,SCENE_023/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_023/reference.png,"CHAR_001 pojawia sie na drodze",Bridge
+SCENE_024,2:42.0,2:50.0,8.0,"CHAR_001,CHAR_002",LOC_005,SCENE_024/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_024/reference.png,"Zblizaja sie do siebie na drodze",Bridge
+SCENE_025,2:50.0,3:00.0,10.0,"CHAR_001,CHAR_003,CHAR_004",LOC_003,SCENE_025/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_025/reference.png,"Finalowy wybuch energii na scenie",Kulminacja
+SCENE_026,3:00.0,3:10.0,10.0,CHAR_001,LOC_003,SCENE_026/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_026/reference.png,"Najbardziej emocjonalny moment wokalu",Kulminacja
+SCENE_027,3:10.0,3:20.0,10.0,CHAR_002,LOC_003,SCENE_027/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_027/reference.png,"Wokalistka w zlotym swietle kontrowym",Kulminacja
+SCENE_028,3:20.0,3:30.0,10.0,"CHAR_003,CHAR_004",LOC_001,SCENE_028/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_028/reference.png,"Zespol gra w pelnej synchronizacji",Kulminacja
+SCENE_029,3:30.0,3:40.0,10.0,"CHAR_001,CHAR_002,CHAR_003,CHAR_004",LOC_003,SCENE_029/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_029/reference.png,"Caly zespol na tle sciany swiatla",Final
+SCENE_030,3:40.0,3:50.0,10.0,"CHAR_001,CHAR_002",LOC_005,SCENE_030/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_030/reference.png,"Pierwsze promienie slonca przebijaja mgle",Final
+SCENE_031,3:50.0,4:00.0,10.0,"CHAR_001,CHAR_002",LOC_005,SCENE_031/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_031/reference.png,"Bohaterowie ida razem w strone horyzontu",Outro
+SCENE_032,4:00.0,4:07.8,7.8,-,LOC_005,SCENE_032/video_take_01.mp4,08_SCENE_REFERENCE_IMAGES/SCENE_032/reference.png,"Pusta droga o swicie, wyciszenie",Outro
