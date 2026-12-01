@@ -1,0 +1,11 @@
+{
+  "name": "betboard",
+  "version": "1.0.0",
+  "description": "BETBOARD — Bukmacherka, Analiza Sportowa i Zarządzanie Kapitałem",
+  "author": "BETBOARD",
+  "private": true,
+  "scripts": {
+    "test": "echo \"Dalej tworzymy i testujemy\"",
+    "lint": "echo \"Brak konfiguracji lint\""
+  }
+}

@@ -1,0 +1,1126 @@
+<!DOCTYPE html>
+<html lang="pl" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>BETBOARD — Bukmacherka, Analiza Sportowa i Zarządzanie Kapitałem</title>
+  <meta name="description" content="Platforma analityczna dla świadomych bettorów. Statystyki, tipsterzy, bankroll management i kalkulatory — wszystko w jednym miejscu.">
+  <meta name="keywords" content="betboard, bukmacherka, analiza sportowa, tipsterzy, bankroll, zakłady sportowe, statystyki, kalkulatory">
+  <meta name="author" content="BETBOARD">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#0a0a0f">
+  <meta name="color-scheme" content="dark">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:site_name" content="BETBOARD">
+  <meta property="og:title" content="BETBOARD — Bukmacherka, Analiza Sportowa i Zarządzanie Kapitałem">
+  <meta property="og:description" content="Platforma analityczna dla świadomych bettorów. Statystyki, tipsterzy, bankroll management i kalkulatory.">
+  <meta property="og:url" content="https://adrianmikigo-cloud.github.io/01/www30/">
+  <meta property="og:image" content="https://adrianmikigo-cloud.github.io/01/www30/assets/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="BETBOARD — Platforma analityczna dla bukmacherów">
+
+  <!-- Twitter -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="BETBOARD — Bukmacherka, Analiza Sportowa">
+  <meta name="twitter:description" content="Platforma analityczna dla świadomych bettorów.">
+  <meta name="twitter:image" content="https://adrianmikigo-cloud.github.io/01/www30/assets/images/og-image.jpg">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/apple-touch-icon.png">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Preload -->
+  <link rel="preload" href="assets/fonts/oswald-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Style -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Early JS -->
+  <script src="js/early.js"></script>
+
+  <!-- Schema.org -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://adrianmikigo-cloud.github.io/01/www30/#website",
+        "url": "https://adrianmikigo-cloud.github.io/01/www30/",
+        "name": "BETBOARD",
+        "description": "Platforma analityczna dla świadomych bettorów. Statystyki, tipsterzy, bankroll management i kalkulatory.",
+        "inLanguage": "pl-PL",
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://adrianmikigo-cloud.github.io/01/www30/#organization",
+          "name": "BETBOARD",
+          "description": "Platforma analityczna dla świadomych bettorów"
+        }
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://adrianmikigo-cloud.github.io/01/www30/#organization",
+        "name": "BETBOARD",
+        "url": "https://adrianmikigo-cloud.github.io/01/www30/",
+        "logo": "https://adrianmikigo-cloud.github.io/01/www30/favicon.svg",
+        "sameAs": [
+          "https://github.com/adrianmikigo-cloud/01"
+        ]
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://adrianmikigo-cloud.github.io/01/www30/#webpage",
+        "url": "https://adrianmikigo-cloud.github.io/01/www30/",
+        "name": "BETBOARD — Bukmacherka, Analiza Sportowa i Zarządzanie Kapitałem",
+        "description": "Platforma analityczna dla świadomych bettorów. Statystyki, tipsterzy, bankroll management i kalkulatory.",
+        "isPartOf": { "@id": "https://adrianmikigo-cloud.github.io/01/www30/#website" },
+        "about": { "@id": "https://adrianmikigo-cloud.github.io/01/www30/#organization" },
+        "inLanguage": "pl-PL"
+      }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+
+  <!-- ============================================================ NAGŁÓWEK -->
+  <header class="site-header" id="siteHeader" data-state="top">
+    <div class="container site-header__inner">
+      <a class="brand" href="#dashboard" aria-label="BETBOARD — przewiń na górę strony">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="3" y="3" width="18" height="18" rx="2"/>
+            <line x1="3" y1="9" x2="21" y2="9"/>
+            <line x1="9" y1="21" x2="9" y2="9"/>
+            <line x1="15" y1="21" x2="15" y2="9"/>
+          </svg>
+        </span>
+        <span class="brand__text">BET<em>BOARD</em></span>
+      </a>
+
+      <nav class="site-nav" id="primaryNav" aria-label="Nawigacja główna">
+        <ul class="site-nav__list" id="navList">
+          <li><a class="site-nav__link is-active" href="#dashboard" aria-current="true">Dashboard</a></li>
+          <li><a class="site-nav__link" href="#live">Live</a></li>
+          <li><a class="site-nav__link" href="#tips">Typy</a></li>
+          <li><a class="site-nav__link" href="#tipsters">Tipsterzy</a></li>
+          <li><a class="site-nav__link" href="#statistics">Statystyki</a></li>
+          <li><a class="site-nav__link" href="#bankroll">Bankroll</a></li>
+          <li><a class="site-nav__link" href="#odds">Kursy</a></li>
+          <li><a class="site-nav__link" href="#calculators">Kalkulatory</a></li>
+          <li><a class="site-nav__link" href="#reports">Raporty</a></li>
+          <li><a class="site-nav__link" href="#shop">LSRM Shop</a></li>
+        </ul>
+      </nav>
+
+      <div class="site-header__actions">
+        <div class="demo-badge">
+          <span class="demo-badge__text">DEMO</span>
+          <span class="demo-badge__dot"></span>
+        </div>
+      </div>
+
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Otwórz menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Menu mobilne -->
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav aria-label="Nawigacja mobilna">
+      <ul class="mobile-menu__list" id="mobileNavList">
+        <li><a class="mobile-menu__link is-active" href="#dashboard">Dashboard <small>01</small></a></li>
+        <li><a class="mobile-menu__link" href="#live">Live <small>02</small></a></li>
+        <li><a class="mobile-menu__link" href="#tips">Typy <small>03</small></a></li>
+        <li><a class="mobile-menu__link" href="#tipsters">Tipsterzy <small>04</small></a></li>
+        <li><a class="mobile-menu__link" href="#statistics">Statystyki <small>05</small></a></li>
+        <li><a class="mobile-menu__link" href="#bankroll">Bankroll <small>06</small></a></li>
+        <li><a class="mobile-menu__link" href="#odds">Kursy <small>07</small></a></li>
+        <li><a class="mobile-menu__link" href="#calculators">Kalkulatory <small>08</small></a></li>
+        <li><a class="mobile-menu__link" href="#reports">Raporty <small>09</small></a></li>
+        <li><a class="mobile-menu__link" href="#shop">LSRM Shop <small>10</small></a></li>
+      </ul>
+    </nav>
+    <div class="mobile-menu__footer">
+      <div class="demo-notice">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+          <path d="M2 17l10 5 10-5"/>
+          <path d="M2 12l10 5 10-5"/>
+        </svg>
+        <p><strong>Dane demonstracyjne (DEMO)</strong></p>
+        <p class="demo-notice__text">Wszystkie dane na tej stronie mają charakter przykładowy i nie stanowią rzeczywistych wyników ani rekomendacji zakładów.</p>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============================================================ DASHBOARD -->
+    <section class="section" id="dashboard" aria-labelledby="dashboardTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker">01 — Przegląd</div>
+          <h1 class="section-title" id="dashboardTitle">Dashboard</h1>
+          <p class="section-subtitle">Przejrzyj najważniejsze wskaźniki platformy. Wszystkie dane mają charakter demonstracyjny.</p>
+        </header>
+
+        <!-- Demo notice -->
+        <div class="disclaimer reveal" role="note">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+            <path d="M2 17l10 5 10-5"/>
+            <path d="M2 12l10 5 10-5"/>
+          </svg>
+          <div class="disclaimer__content">
+            <div class="disclaimer__title">Dane demonstracyjne (DEMO)</div>
+            <p class="disclaimer__text">Wszystkie statystyki, typy, kursy i wyniki widoczne na tej stronie są przykładowe i wyłącznie celów ilustracyjnych. Nie stanowią rekomendacji ani prawdziwych wyników zakładów bukmacherskich. Hazard wiąże się z ryzykiem utraty kapitału.</p>
+          </div>
+        </div>
+
+        <!-- Statystyki główne -->
+        <div class="grid-stats reveal" data-grid="4" style="margin-top: 32px;">
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M12 6v6l4 2"/>
+                </svg>
+              </div>
+              <span class="stat-card__trend up">+24.5%</span>
+            </div>
+            <div class="stat-card__value good">
+              <span class="counter counter-1" data-target="2450" data-prefix="" data-suffix=" PLN">0</span>
+            </div>
+            <div class="stat-card__label">Całkowity Zysk</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+              <span class="stat-card__trend up">ROI ↑</span>
+            </div>
+            <div class="stat-card__value good">
+              <span class="counter counter-2" data-target="24.5" data-prefix="" data-suffix="%" data-decimals="1">0</span>
+            </div>
+            <div class="stat-card__label">ROI (Return on Investment)</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="2" x2="12" y2="22"/>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+              <span class="stat-card__trend up">Yield</span>
+            </div>
+            <div class="stat-card__value good">
+              <span class="counter counter-3" data-target="5.02" data-prefix="" data-suffix="%" data-decimals="2">0</span>
+            </div>
+            <div class="stat-card__label">Yield (Wydajność)</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+              </div>
+              <span class="stat-card__trend up">Win Rate</span>
+            </div>
+            <div class="stat-card__value good">
+              <span class="counter counter-4" data-target="59.3" data-prefix="" data-suffix="%" data-decimals="1">0</span>
+            </div>
+            <div class="stat-card__label">Skuteczność (Win Rate)</div>
+          </div>
+        </div>
+
+        <!-- Druga linia statystyk -->
+        <div class="grid-stats reveal" data-grid="4" style="margin-top: 16px;">
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-card__value neutral">
+              <span class="counter counter-5" data-target="312" data-prefix="" data-suffix="">0</span>
+            </div>
+            <div class="stat-card__label">Łączna liczba typów</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-card__value neutral">
+              <span class="counter counter-6" data-target="1.92" data-prefix="" data-suffix="" data-decimals="2">0</span>
+            </div>
+            <div class="stat-card__label">Średni kurs</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="1" x2="12" y2="23"/>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-card__value neutral">
+              <span class="counter counter-7" data-target="156.25" data-prefix="" data-suffix=" PLN" data-decimals="2">0</span>
+            </div>
+            <div class="stat-card__label">Średnia stawka</div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <polyline points="12 6 12 12 16 14"/>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-card__value neutral">
+              <span class="counter counter-8" data-target="12450" data-prefix="" data-suffix=" PLN">0</span>
+            </div>
+            <div class="stat-card__label">Aktualny bankroll</div>
+          </div>
+        </div>
+
+        <!-- Wykres kapitału -->
+        <div class="chart-card reveal" style="margin-top: 32px;">
+          <div class="chart-card__header">
+            <h3 class="chart-card__title">Historia bankrolla</h3>
+            <span class="chart-card__demo">DEMO</span>
+          </div>
+          <div class="chart-card__body">
+            <div class="chart-container">
+              <canvas id="bankrollChart" height="300"></canvas>
+            </div>
+          </div>
+        </div>
+
+        <!-- Ostatnie typy -->
+        <div class="reveal" style="margin-top: 48px;">
+          <div class="section-header" style="margin-bottom: 24px;">
+            <h3 class="section-title">Ostatnie typy</h3>
+            <a href="#tips" class="link-arrow">Zobacz wszystkie →</a>
+          </div>
+          <div class="tips-list-grid" id="recentTipsGrid">
+            <!-- Tips rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Tipsterzy -->
+        <div class="reveal" style="margin-top: 48px;">
+          <div class="section-header" style="margin-bottom: 24px;">
+            <h3 class="section-title">Najlepsi tipsterzy</h3>
+            <a href="#tipsters" class="link-arrow">Zobacz ranking →</a>
+          </div>
+          <div class="tipster-mini-grid" id="tipsterMiniGrid">
+            <!-- Tipsterzy rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ LIVE -->
+    <section class="section bg-elevated" id="live" aria-labelledby="liveTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker">02 — Wyniki na żywo</div>
+          <h1 class="section-title" id="liveTitle">Live Events</h1>
+          <p class="section-subtitle">Najbliższe i trwające wydarzenia sportowe. Wszystkie dane mają charakter demonstracyjny.</p>
+        </header>
+
+        <!-- Filtry sportów -->
+        <div class="filter-bar reveal" id="sportFilters">
+          <button class="filter-pill active" data-sport="all">Wszystkie</button>
+          <button class="filter-pill" data-sport="football">⚽ Piłka nożna</button>
+          <button class="filter-pill" data-sport="basketball">🏀 Koszykówka</button>
+          <button class="filter-pill" data-sport="tennis">🎾 Tenis</button>
+          <button class="filter-pill" data-sport="hockey">🏒 Hokej</button>
+          <button class="filter-pill" data-sport="handball">🏐 Siatkówka</button>
+          <button class="filter-pill" data-sport="formula1">🏎️ F1</button>
+        </div>
+
+        <!-- Lista wydarzeń -->
+        <div class="events-grid" id="eventsGrid">
+          <!-- Events rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ TYPY -->
+    <section class="section" id="tips" aria-labelledby="tipsTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker">03 — Typy bukmacherskie</div>
+          <h1 class="section-title" id="tipsTitle">Historia Typów</h1>
+          <p class="section-subtitle">Pełna historia typów z komentarzami, wynikami i statystykami. Dane demonstracyjne.</p>
+        </header>
+
+        <!-- Filtry -->
+        <div class="toolbar reveal">
+          <div class="toolbar-left">
+            <div class="filter-pills" id="sportFilterPills">
+              <button class="filter-pill active" data-filter="all">Wszystkie sporty</button>
+              <button class="filter-pill" data-filter="football">Piłka nożna</button>
+              <button class="filter-pill" data-filter="basketball">Koszykówka</button>
+              <button class="filter-pill" data-filter="tennis">Tenis</button>
+              <button class="filter-pill" data-filter="hockey">Hokej</button>
+            </div>
+          </div>
+          <div class="toolbar-right">
+            <div class="view-toggle">
+              <button class="view-btn active" data-view="grid" aria-label="Widok kafelkowy">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="7" height="7"/>
+                  <rect x="14" y="3" width="7" height="7"/>
+                  <rect x="3" y="14" width="7" height="7"/>
+                  <rect x="14" y="14" width="7" height="7"/>
+                </svg>
+              </button>
+              <button class="view-btn" data-view="table" aria-label="Widok tabelaryczny">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="3" y1="6" x2="21" y2="6"/>
+                  <line x1="3" y1="12" x2="21" y2="12"/>
+                  <line x1="3" y1="18" x2="21" y2="18"/>
+                  <line x1="3" y1="6" x2="3" y2="18"/>
+                  <line x1="21" y1="6" x2="21" y2="18"/>
+                </svg>
+              </button>
+            </div>
+            <div class="search-box">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="11" cy="11" r="8"/>
+                <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+              </svg>
+              <input type="text" id="tipsSearch" placeholder="Szukaj wydarzenia..." aria-label="Szukaj wydarzenia">
+            </div>
+          </div>
+        </div>
+
+        <!-- Widok kafelkowy -->
+        <div class="tips-grid" id="tipsGrid">
+          <!-- Tips rendered by JS -->
+        </div>
+
+        <!-- Widok tabelaryczny (ukryty domyślnie) -->
+        <div class="tips-table-wrapper hidden" id="tipsTableWrapper">
+          <div class="table-wrapper">
+            <table class="table tips-table" id="tipsTable">
+              <thead>
+                <tr>
+                  <th>Sport</th>
+                  <th>Wydarzenie</th>
+                  <th>Typ</th>
+                  <th>Kurs</th>
+                  <th>Stawka</th>
+                  <th>Status</th>
+                  <th>Wynik</th>
+                  <th>Data</th>
+                  <th>Tipster</th>
+                </tr>
+              </thead>
+              <tbody id="tipsTableBody">
+                <!-- Rows rendered by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ TIPSTERZY -->
+    <section class="section bg-elevated" id="tipsters" aria-labelledby="tipstersTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker">04 — Tipsterzy</div>
+          <h1 class="section-title" id="tipstersTitle">Profily i Rankingi</h1>
+          <p class="section-subtitle">Portfele tipsterów z pełną statystyką. Dane demonstracyjne.</p>
+        </header>
+
+        <!-- Ranking -->
+        <div class="reveal">
+          <div class="section-header" style="margin-bottom: 20px;">
+            <h3 class="section-title">Ranking tipsterów</h3>
+            <div class="tabs" id="rankingTabs">
+              <button class="tab active" data-sort="roi">ROI</button>
+              <button class="tab" data-sort="yield">Yield</button>
+              <button class="tab" data-sort="profit">Zysk</button>
+              <button class="tab" data-sort="winrate">Skuteczność</button>
+              <button class="tab" data-sort="volume">Liczba typów</button>
+            </div>
+          </div>
+          <div class="ranking-list" id="rankingList">
+            <!-- Ranking rendered by JS -->
+          </div>
+        </div>
+
+        <!-- Profile tipsterów -->
+        <div class="reveal" style="margin-top: 48px;">
+          <div class="section-header" style="margin-bottom: 24px;">
+            <h3 class="section-title">Profile tipsterów</h3>
+          </div>
+          <div class="tipsters-grid" id="tipstersGrid">
+            <!-- Tipsters rendered by JS -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ STATYSTYKI -->
+    <section class="section" id="statistics" aria-labelledby="statisticsTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker">05 — Analiza</div>
+          <h1 class="section-title" id="statisticsTitle">Statystyki i Ałityka</h1>
+          <p class="section-subtitle">Profesjonalne wykresy i wskaźniki. Wszystkie dane mają charakter demonstracyjny.</p>
+        </header>
+
+        <!-- KPI karty -->
+        <div class="grid-stats reveal" data-grid="4">
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="12" y1="1" x2="12" y2="23"/>
+                  <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-card__value good">24.5%</div>
+            <div class="stat-card__label">ROI całkowity</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-card__value good">5.02%</div>
+            <div class="stat-card__label">Yield</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
+                  <polyline points="22 4 12 14.01 9 11.01"/>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-card__value good">59.3%</div>
+            <div class="stat-card__label">Win Rate</div>
+          </div>
+          <div class="stat-card">
+            <div class="stat-card__header">
+              <div class="stat-card__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"/>
+                  <path d="M16 8h-6a2 2 0 0 0 0 4h4a2 2 0 0 1 0 4h-4"/>
+                  <line x1="12" y1="18" x2="12" y2="18"/>
+                </svg>
+              </div>
+            </div>
+            <div class="stat-card__value neutral">1.92</div>
+            <div class="stat-card__label">Średni kurs</div>
+          </div>
+        </div>
+
+        <!-- Wykresy -->
+        <div class="charts-grid" style="margin-top: 48px;">
+          <div class="chart-card reveal">
+            <div class="chart-card__header">
+              <h3 class="chart-card__title">Wzrost kapitału</h3>
+              <span class="chart-card__demo">DEMO</span>
+            </div>
+            <div class="chart-card__body">
+              <div class="chart-container">
+                <canvas id="capitalChart" height="250"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-card reveal">
+            <div class="chart-card__header">
+              <h3 class="chart-card__title">Wydajność według sportów</h3>
+              <span class="chart-card__demo">DEMO</span>
+            </div>
+            <div class="chart-card__body">
+              <div class="chart-container">
+                <canvas id="sportChart" height="250"></canvas>
+              </div>
+            </div>
+          </div>
+
+          <div class="chart-card reveal">
+            <div class="chart-card__header">
+              <h3 class="chart-card__title">Skuteczność tipsterów</h3>
+              <span class="chart-card__demo">DEMO</span>
+            </div>
+            <div class="chart-card__body">
+              <div class="chart-container">
+                <canvas id="tipsterChart" height="250"></canvas>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ BANKROLL -->
+    <section class="section bg-elevated" id="bankroll" aria-labelledby="bankrollTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker">06 — Zarządzanie kapitałem</div>
+          <h1 class="section-title" id="bankrollTitle">Bankroll</h1>
+          <p class="section-subtitle">Zarządzanie budżetem, jednostkami stawek i limity ryzyka. Dane demonstracyjne.</p>
+        </header>
+
+        <!-- Karta podsumowania -->
+        <div class="bankroll-card reveal">
+          <div class="bankroll-card__header">
+            <h3 class="bankroll-card__title">Podsumowanie bankrolla</h3>
+            <span class="bankroll-card__demo">DEMO</span>
+          </div>
+          <div class="bankroll-summary">
+            <div class="bankroll-stat">
+              <div class="bankroll-stat__value good">
+                <span>12 450</span>
+                <span class="currency-label">PLN</span>
+              </div>
+              <div class="bankroll-stat__label">Aktualny bankroll</div>
+            </div>
+            <div class="bankroll-stat">
+              <div class="bankroll-stat__value good">
+                <span>+2 450</span>
+                <span class="currency-label">PLN</span>
+              </div>
+              <div class="bankroll-stat__label">Całkowity zysk</div>
+            </div>
+            <div class="bankroll-stat">
+              <div class="bankroll-stat__value neutral">72</div>
+              <div class="bankroll-stat__label">Wygrane / 120 przegranych</div>
+            </div>
+            <div class="bankroll-stat">
+              <div class="bankroll-stat__value neutral">59.3%</div>
+              <div class="bankroll-stat__label">Win Rate</div>
+            </div>
+          </div>
+          <div class="bankroll-body">
+            <div class="bankroll-row">
+              <span class="bankroll-row__label">Początkowy bankroll</span>
+              <span class="bankroll-row__value">10 000 PLN</span>
+            </div>
+            <div class="bankroll-row">
+              <span class="bankroll-row__label">Łączna stawka (all-in)</span>
+              <span class="bankroll-row__value">48 750 PLN</span>
+            </div>
+            <div class="bankroll-row">
+              <span class="bankroll-row__label">Średnia stawka</span>
+              <span class="bankroll-row__value">156.25 PLN</span>
+            </div>
+            <div class="bankroll-row">
+              <span class="bankroll-row__label">Maksymalny bankroll</span>
+              <span class="bankroll-row__value good">12 450 PLN</span>
+            </div>
+            <div class="bankroll-row">
+              <span class="bankroll-row__label">Maksymalny drawdown</span>
+              <span class="bankroll-row__value bad">-1 850 PLN (-15.2%)</span>
+            </div>
+            <div class="bankroll-row">
+              <span class="bankroll-row__label">Liczba jednostek (1u = 1%)</span>
+              <span class="bankroll-row__value">124.50 jednostek</span>
+            </div>
+            <div class="bankroll-row">
+              <span class="bankroll-row__label">Rekomendowana stawka (1%)</span>
+              <span class="bankroll-row__value">124.50 PLN / 1u</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Kalkulator stawek -->
+        <div class="reveal" style="margin-top: 32px;">
+          <div class="section-header" style="margin-bottom: 20px;">
+            <h4 class="section-title">Kalkulator stawek</h4>
+            <p class="section-subtitle">Oblicz optymalną stawkę na podstawie bankrollu i poziomu ryzyka.</p>
+          </div>
+          <div class="calculator-card">
+            <div class="calculator-card__header">
+              <h4 class="calculator-card__title">Kalkulator jednostek</h4>
+              <span class="calculator-card__demo">DEMO</span>
+            </div>
+            <div class="calculator-card__body">
+              <div class="calculator-row">
+                <label class="calculator-label" for="calculatorBankroll">Aktualny bankroll (PLN)</label>
+                <div class="calculator-input">
+                  <input type="number" id="calculatorBankroll" value="12450" min="100" step="10" aria-label="Aktualny bankroll">
+                </div>
+              </div>
+              <div class="calculator-row">
+                <label class="calculator-label" for="calculatorRisk">Poziom ryzyka</label>
+                <div class="calculator-input">
+                  <select id="calculatorRisk" aria-label="Poziom ryzyka">
+                    <option value="0.5">Konserwatywny (0.5%)</option>
+                    <option value="1" selected>Umierny (1%)</option>
+                    <option value="2">Zrównoważony (2%)</option>
+                    <option value="3">Agresywny (3%)</option>
+                    <option value="5">Ekstremalny (5%) — wysokie ryzyko</option>
+                  </select>
+                </div>
+              </div>
+              <div class="calculator-row">
+                <label class="calculator-label" for="calculatorOdds">Kurs</label>
+                <div class="calculator-input">
+                  <input type="number" id="calculatorOdds" value="1.92" min="1.01" step="0.01" aria-label="Kurs">
+                </div>
+              </div>
+              <div class="calculator-results" id="calculatorResults">
+                <div class="calc-result">
+                  <div class="calc-result__row">
+                    <span class="calc-result__label">Wielkość 1 jednostki (1%)</span>
+                    <span class="calc-result__value data mono" id="calcUnitValue">124.50 PLN</span>
+                  </div>
+                  <div class="calc-result__row">
+                    <span class="calc-result__label">Stawka przy wybranym ryzyku</span>
+                    <span class="calc-result__value data mono" id="calcStakeValue">124.50 PLN (1u)</span>
+                  </div>
+                  <div class="calc-result__row">
+                    <span class="calc-result__label">Potencjalny zysk</span>
+                    <span class="calc-result__value good mono" id="calcWinValue">114.54 PLN</span>
+                  </div>
+                  <div class="calc-result__row">
+                    <span class="calc-result__label">Potencjalna strata</span>
+                    <span class="calc-result__value bad mono" id="calcLossValue">124.50 PLN</span>
+                  </div>
+                  <div class="calc-result__row">
+                    <span class="calc-result__label">Implied Probability</span>
+                    <span class="calc-result__value info mono" id="calcImpliedValue">52.08%</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Historia bankrolla -->
+        <div class="reveal" style="margin-top: 48px;">
+          <div class="section-header" style="margin-bottom: 20px;">
+            <h4 class="section-title">Historia zmian bankrolla</h4>
+          </div>
+          <div class="table-wrapper">
+            <table class="table" id="bankrollHistoryTable">
+              <thead>
+                <tr>
+                  <th>Data</th>
+                  <th>Bankroll</th>
+                  <th>Zmiana</th>
+                  <th>Uwagi</th>
+                </tr>
+              </thead>
+              <tbody id="bankrollHistoryBody">
+                <!-- Rows rendered by JS -->
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ ODDDS -->
+    <section class="section" id="odds" aria-labelledby="oddsTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker">07 — Porównywarka kursów</div>
+          <h1 class="section-title" id="oddsTitle">Porównanie Kursów</h1>
+          <p class="section-subtitle">Porównaj kursy z różnych bukmacherów. Dane demonstracyjne — możliwość późniejszego podłączenia prawdziwych API.</p>
+        </header>
+
+        <div class="odds-grid" id="oddsGrid">
+          <!-- Odds cards rendered by JS -->
+        </div>
+
+        <div class="disclaimer reveal" style="margin-top: 24px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="12"/>
+            <line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+          <div class="disclaimer__content">
+            <div class="disclaimer__title">Dane demonstracyjne</div>
+            <p class="disclaimer__text">Kursy widoczne powyżej są danymi przykładowymi. W przyszłości możliwe jest podłączenie prawdziwych API dostawców kursów. Nie stosuj tych danych do realnych zakładów.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ KALKULATORY -->
+    <section class="section bg-elevated" id="calculators" aria-labelledby="calculatorsTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker">08 — Narzędzia analityczne</div>
+          <h1 class="section-title" id="calculatorsTitle">Kalkulatory</h1>
+          <p class="section-subtitle">Zestaw praktycznych kalkulatorów dla świadomych bettorów. Wszystkie kalkulatory działają w czasie rzeczywistym.</p>
+        </header>
+
+        <div class="calculators-grid" id="calculatorsGrid">
+          <!-- Kalkulatory rendered by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ RAPORTY -->
+    <section class="section" id="reports" aria-labelledby="reportsTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker">09 — Historia i raporty</div>
+          <h1 class="section-title" id="reportsTitle">Raporty</h1>
+          <p class="section-subtitle">Historia typów, raporty miesięczne, eksport danych. Dane demonstracyjne.</p>
+        </header>
+
+        <div class="reveal">
+          <div class="section-header" style="margin-bottom: 24px;">
+            <h3 class="section-title">Historia typów — ostatnie 5</h3>
+            <a href="#tips" class="link-arrow">Wróć do historii typów →</a>
+          </div>
+
+          <div class="report-cards">
+            <div class="report-card card-elevated">
+              <div class="report-card__header">
+                <h4 class="report-card__title">Miesiąc — Listopad 2026</h4>
+                <span class="report-card__demo">DEMO</span>
+              </div>
+              <div class="report-card__stats">
+                <div class="report-stat">
+                  <div class="report-stat__value good">+310 PLN</div>
+                  <div class="report-stat__label">Zysk miesięczny</div>
+                </div>
+                <div class="report-stat">
+                  <div class="report-stat__value neutral">87</div>
+                  <div class="report-stat__label">Łączna liczba typów</div>
+                </div>
+                <div class="report-stat">
+                  <div class="report-stat__value good">62.1%</div>
+                  <div class="report-stat__label">Skuteczność</div>
+                </div>
+                <div class="report-stat">
+                  <div class="report-stat__value neutral">1.94</div>
+                  <div class="report-stat__label">Średni kurs</div>
+                </div>
+              </div>
+              <div class="report-card__footer">
+                <div class="report-card__breakdown">
+                  <div class="breakdown-item">
+                    <span class="breakdown-label">Piłka nożna</span>
+                    <span class="breakdown-value good">+210 PLN (52 typów)</span>
+                  </div>
+                  <div class="breakdown-item">
+                    <span class="breakdown-label">Basketball</span>
+                    <span class="breakdown-value bad">-25 PLN (15 typów)</span>
+                  </div>
+                  <div class="breakdown-item">
+                    <span class="breakdown-label">Tenis</span>
+                    <span class="breakdown-value good">+125 PLN (18 typów)</span>
+                  </div>
+                  <div class="breakdown-item">
+                    <span class="breakdown-label">Hokej</span>
+                    <span class="breakdown-value neutral">0 PLN (2 typy)</span>
+                  </div>
+                </div>
+                <button class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                  </svg>
+                  Eksport CSV
+                </button>
+              </div>
+            </div>
+
+            <div class="report-card card-elevated">
+              <div class="report-card__header">
+                <h4 class="report-card__title">Rok — 2026 (YTD)</h4>
+                <span class="report-card__demo">DEMO</span>
+              </div>
+              <div class="report-card__stats">
+                <div class="report-stat">
+                  <div class="report-stat__value good">+2 450 PLN</div>
+                  <div class="report-stat__label">Zysk roczny</div>
+                </div>
+                <div class="report-stat">
+                  <div class="report-stat__value neutral">312</div>
+                  <div class="report-stat__label">Łączna liczba typów</div>
+                </div>
+                <div class="report-stat">
+                  <div class="report-stat__value good">24.5%</div>
+                  <div class="report-stat__label">ROI roczny</div>
+                </div>
+                <div class="report-stat">
+                  <div class="report-stat__value good">5.02%</div>
+                  <div class="report-stat__label">Yield roczny</div>
+                </div>
+              </div>
+              <div class="report-card__footer">
+                <div class="report-card__breakdown">
+                  <div class="breakdown-item">
+                    <span class="breakdown-label">Piłka nożna</span>
+                    <span class="breakdown-value good">+1 450 PLN (195 typów)</span>
+                  </div>
+                  <div class="breakdown-item">
+                    <span class="breakdown-label">Basketball</span>
+                    <span class="breakdown-value bad">-180 PLN (48 typów)</span>
+                  </div>
+                  <div class="breakdown-item">
+                    <span class="breakdown-label">Tenis</span>
+                    <span class="breakdown-value good">+820 PLN (38 typów)</span>
+                  </div>
+                  <div class="breakdown-item">
+                    <span class="breakdown-label">Hokej</span>
+                    <span class="breakdown-value bad">-220 PLN (18 typów)</span>
+                  </div>
+                  <div class="breakdown-item">
+                    <span class="breakdown-label">Inne</span>
+                    <span class="breakdown-value good">+580 PLN (13 typów)</span>
+                  </div>
+                </div>
+                <button class="btn btn-primary btn-sm">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                    <polyline points="7 10 12 15 17 10"/>
+                    <line x1="12" y1="15" x2="12" y2="3"/>
+                  </svg>
+                  Eksport CSV
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================ LSRM SHOP -->
+    <section class="section bg-elevated" id="shop" aria-labelledby="shopTitle">
+      <div class="container">
+        <header class="section-header reveal">
+          <div class="section-kicker" style="color: var(--lsrm-accent);">10 — LSRM Shop</div>
+          <div class="lsrm-header">
+            <div class="lsrm-logo">
+              <span class="lsrm-logo__text glitch" data-text="LSRM">LSRM</span>
+            </div>
+            <h3 class="lsrm-slogan">Love Sport, Respect Money</h3>
+            <h2 class="lsrm-title">LSRM Shop</h2>
+            <p class="lsrm-description">Mały, nowoczesny sklep z odzieżą sportową i streetwearową marki LSRM. Kolekcja demonstracyjna — produkty i ceny przykładowe. Zaprojektowane z pasją do sportu i szacunku dla sukcesu.</p>
+          </div>
+        </header>
+
+        <div class="lsrm-products reveal" id="lsrmProductsGrid">
+          <!-- Products rendered by JS -->
+        </div>
+
+        <div class="disclaimer reveal" style="margin-top: 32px;">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="8" x2="12" y2="12"/>
+            <line x1="12" y1="16" x2="12.01" y2="16"/>
+          </svg>
+          <div class="disclaimer__content">
+            <div class="disclaimer__title">Dane demonstracyjne (DEMO)</div>
+            <p class="disclaimer__text">Produkty, ceny, zdjęcia i dostępność widoczne w sklepie LSRM mają charakter przykładowy. Nie przetwarzamy płatności ani nie zbieramy danych kart płatniczych. Sklep jest demonstracją koncepcji.</p>
+          </div>
+        </div>
+
+        <!-- Koszyk mobily -->
+        <div class="lsrm-cart" id="lsrmCart">
+          <div class="lsrm-cart__header">
+            <h4 class="lsrm-cart__title">Koszyk LSRM</h4>
+            <button class="btn-icon" id="closeCart" aria-label="Zamknij koszyk">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="18" y1="6" x2="6" y2="18"/>
+                <line x1="6" y1="6" x2="18" y2="18"/>
+              </svg>
+            </button>
+          </div>
+          <div class="lsrm-cart__items" id="lsrmCartItems">
+            <div class="lsrm-cart__empty" id="lsrmCartEmpty">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="9" cy="21" r="1"/>
+                <circle cx="20" cy="21" r="1"/>
+                <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 1H6"/>
+              </svg>
+              <span class="lsrm-cart__emptyText">Twój koszyk jest pusty</span>
+            </div>
+          </div>
+          <div class="lsrm-cart__footer" id="lsrmCartFooter" style="display: none;">
+            <div class="lsrm-cart__total">
+              <span class="lsrm-cart__totalLabel">Suma</span>
+              <span class="lsrm-cart__totalValue" id="lsrmCartTotal">0.00 PLN</span>
+            </div>
+            <p class="lsrm-cart__demo">Produkty i ceny demonstracyjne (DEMO) — brak realnej płatności</p>
+            <button class="btn btn-primary btn-lg btn--block" disabled>
+              Przejdź do płatności (DEMO)
+            </button>
+          </div>
+        </div>
+
+        <!-- Trigger koszyk -->
+        <div class="cart-trigger reveal" style="margin-top: 24px; text-align: center;">
+          <button class="btn btn-secondary btn-lg" id="openCart">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="9" cy="21" r="1"/>
+              <circle cx="20" cy="21" r="1"/>
+              <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 1H6"/>
+            </svg>
+            Zobacz koszyk (<span id="cartCount">0</span>)
+          </button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================ STOPKA -->
+  <footer class="site-footer" id="footer">
+    <div class="container">
+      <div class="site-footer__inner">
+        <div class="site-footer__brand">
+          <div class="site-footer__logo">
+            <span class="mark">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                <line x1="3" y1="9" x2="21" y2="9"/>
+                <line x1="9" y1="21" x2="9" y2="9"/>
+                <line x1="15" y1="21" x2="15" y2="9"/>
+              </svg>
+            </span>
+            <span>BET<em>BOARD</em></span>
+          </div>
+          <p class="site-footer__brand-desc">Platforma analityczna dla świadomych bettorów. Statystyki, tipsterzy, bankroll management i kalkulatory — wszystko w jednym miejscu.</p>
+        </div>
+
+        <nav class="site-footer__links" aria-label="Nawigacja stopki">
+          <div class="site-footer__col">
+            <h4 class="site-footer__col-title">Platforma</h4>
+            <ul class="site-footer__col-links">
+              <li><a href="#dashboard">Dashboard</a></li>
+              <li><a href="#live">Live Events</a></li>
+              <li><a href="#tips">Typy</a></li>
+              <li><a href="#tipsters">Tipsterzy</a></li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h4 class="site-footer__col-title">Analiza</h4>
+            <ul class="site-footer__col-links">
+              <li><a href="#statistics">Statystyki</a></li>
+              <li><a href="#bankroll">Bankroll</a></li>
+              <li><a href="#odds">Porównywarka kursów</a></li>
+              <li><a href="#calculators">Kalkulatory</a></li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h4 class="site-footer__col-title">LSRM</h4>
+            <ul class="site-footer__col-links">
+              <li><a href="#shop">LSRM Shop</a></li>
+              <li><a href="#shop">Love Sport, Respect Money</a></li>
+              <li><a href="#shop">Kolekcja</a></li>
+            </ul>
+          </div>
+          <div class="site-footer__col">
+            <h4 class="site-footer__col-title">Inne</h4>
+            <ul class="site-footer__col-links">
+              <li><a href="#reports">Raporty</a></li>
+              <li><a href="polityka-prywatnosci.html">Polityka prywatności</a></li>
+              <li><a href="regulamin.html">Regulamin</a></li>
+              <li><a href="kontakt.html">Kontakt</a></li>
+            </ul>
+          </div>
+        </nav>
+
+        <div class="site-footer__social">
+          <a href="https://github.com/adrianmikigo-cloud/01" target="_blank" rel="noopener" aria-label="GitHub BETBOARD">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.44 9.81 8.2 11.39.6.11.82-.26.82-.58v-2.01c-3.34.73-4.04-1.61-4.04-1.61-.54-1.38-1.34-1.75-1.34-1.75-1.08-.74.08-.73.08-.73 1.2.08 1.84 1.24 1.84 1.24 1.07 1.84 2.81 1.31 3.5 1 .1-.78.42-1.31.8-1.61-2.56-.3-5.19-1.29-5.19-5.32 0-1.27.47-2.34 1.24-3.17-.1-.31-.53-.93.12-1.93 0 0 .95-.32 3.12 1.21.9-.27 1.86-.4 2.79-.42 1.07-.02 2.08.24 2.79.42 2.19-1.53 3.12-1.21 3.12-1.21.65 1 .18 1.63.12 1.93.77.83 1.24 1.9 1.24 3.17 0 4.03-2.66 4.98-5.18 5.31.43.37 1.03.97 1.03 2.08v3.21c0 .32.22.7.82.58C20.57 21.81 24 17.31 24 12 24 5.37 18.63 0 12 0z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="Twitter BETBOARD">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
+            </svg>
+          </a>
+          <a href="#" aria-label="LinkedIn BETBOARD">
+            <svg viewBox="0 0 24 24" fill="currentColor">
+              <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.138 1.445-2.138 2.939v5.667H9.351V9h3.412v1.561h3.554c1.328 0 2.137-.816 2.137-2.068 0-1.328-.816-2.114-2.137-2.114H9.351v-1.649h10.864v1.649h-3.412v5.569c0 1.328.816 2.068 2.137 2.068 1.328 0 2.138-.784 2.138-2.068v-5.667h3.554v5.569c0 1.328-.027 3.037-1.852 3.037-1.853 0-2.138-1.445-2.138-2.939v-5.667H20.32c.144.002.288.004.432.004zM5.315 7.249c0-.776 1.055-1.315 2.293-1.315h2.069V5.782h-2.069c-1.238 0-1.954.552-1.954 1.315v1.467c0 .763.716 1.315 1.954 1.315h2.069c.387 0 .716-.058 1.005-.174l1.256.98c.196.15.322.347.322.594v1.442H5.315V7.249z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="site-footer__bottom">
+        <p class="site-footer__copyright">© 2026 BETBOARD. Wszelkie prawa zastrzeżone. Wszystkie dane na tej stronie mają charakter demonstracyjny (DEMO).</p>
+        <nav class="site-footer__legal" aria-label="Linki prawne">
+          <a href="polityka-prywatnosci.html">Polityka prywatności</a>
+          <a href="regulamin.html">Regulamin</a>
+          <a href="ryzyk.html">Ryzyko hazardu</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================================ SKRYPTY -->
+  <script src="js/data/demoData.js"></script>
+  <script src="js/data/siteConfig.js"></script>
+  <script src="js/components/header.js"></script>
+  <script src="js/components/animations.js"></script>
+  <script src="js/components/tips.js"></script>
+  <script src="js/components/tipsters.js"></script>
+  <script src="js/components/events.js"></script>
+  <script src="js/components/charts.js"></script>
+  <script src="js/components/bankroll.js"></script>
+  <script src="js/components/odds.js"></script>
+  <script src="js/components/calculators.js"></script>
+  <script src="js/components/lsrm.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,794 @@
+/* ============================================================================
+   BETBOARD — RESPONSIVE
+   Mobile First od razu: telefon 320-430px, tablet, laptop, desktop
+   ============================================================================ */
+
+/* ============================================================================
+   TELEFON — PODSTAWOWE (320-430px)
+   ============================================================================ */
+
+.site-header__inner {
+  gap: 16px;
+}
+
+.brand {
+  font-size: 1.25rem;
+}
+
+.brand__mark {
+  width: 30px;
+  height: 30px;
+}
+
+.brand__mark svg {
+  width: 16px;
+  height: 16px;
+}
+
+.site-nav {
+  display: none;
+}
+
+.menu-toggle {
+  display: flex;
+}
+
+.site-header__actions {
+  display: none;
+}
+
+.btn--sm {
+  padding: 6px 12px;
+  font-size: var(--text-xs);
+}
+
+.btn--lg {
+  padding: 12px 24px;
+  font-size: var(--text-base);
+}
+
+.btn--block {
+  width: 100%;
+}
+
+/* --- STATYSTYKI KARTY ---
+
+.stat-card {
+  padding: 16px;
+}
+
+.stat-card__value {
+  font-size: var(--text-xl);
+}
+
+/* --- TABELA ---
+
+.table-wrapper {
+  border-radius: var(--radius-md);
+}
+
+.table th,
+.table td {
+  padding: 10px 12px;
+  font-size: var(--text-xs);
+}
+
+.tips-table .event-cell .event {
+  font-size: var(--text-base);
+}
+
+.tips-table .odds-cell {
+  font-size: var(--text-lg);
+}
+
+/* --- TIPSTER KARTY ---
+
+.tipster-card__stats {
+  grid-template-columns: repeat(2, 1fr);
+}
+
+.tipster-card__stat {
+  padding: 10px;
+}
+
+.tipster-card__statValue {
+  font-size: var(--text-lg);
+}
+
+/* --- KALKULATOR ---
+
+.calculator-card__body {
+  padding: 16px;
+}
+
+.calc-result__row {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+  padding: 12px 0;
+}
+
+.calc-result__value {
+  font-size: var(--text-lg);
+}
+
+/* --- KARTY LS RM ---
+
+.lsrm-products {
+  grid-template-columns: 1fr;
+}
+
+.lsrm-product__image {
+  aspect-ratio: 1/1;
+}
+
+.lsrm-product__footer {
+  flex-direction: column;
+  gap: 12px;
+  align-items: stretch;
+}
+
+.lsrm-product__demo {
+  align-self: flex-start;
+}
+
+/* --- CART ---
+
+.lsrm-cart {
+  width: 100vw;
+  right: -100vw;
+}
+
+/* --- SECTION ---
+
+.section {
+  padding: clamp(48px, 8vh, 80px) var(--gutter);
+}
+
+.section-header {
+  margin-bottom: 24px;
+}
+
+.section-title {
+  font-size: var(--text-xl);
+}
+
+/* --- KARTY LIVE EVENTS ---
+
+.event-card__body {
+  padding: 16px;
+}
+
+.event-card__oddsGroup {
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+}
+
+/* --- MOBILE MENU ---
+
+.mobile-menu {
+  padding: var(--gutter);
+}
+
+.mobile-menu__link {
+  padding: 14px 16px;
+  font-size: var(--text-lg);
+}
+
+.mobile-menu__social .icon-btn {
+  width: 44px;
+  height: 44px;
+}
+
+/* --- DRAPER KARTY ---
+
+.tip-card {
+  margin-bottom: 12px;
+}
+
+.tip-card__header {
+  padding: 12px 16px;
+}
+
+.tip-card__event {
+  font-size: var(--text-base);
+}
+
+.tip-card__body {
+  padding: 16px;
+}
+
+.tip-card__market {
+  padding: 10px 12px;
+}
+
+.tip-card__odds {
+  font-size: var(--text-xl);
+}
+
+.tip-card__footer {
+  padding: 12px 16px;
+  flex-wrap: wrap;
+}
+
+.tip-card__status {
+  font-size: var(--text-xs);
+}
+
+/* --- RANKING ---
+
+.ranking-item {
+  padding: 16px 0;
+}
+
+.ranking-item__rank {
+  width: 36px;
+  height: 36px;
+  font-size: var(--text-base);
+}
+
+.ranking-item__stats {
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.ranking-item__statValue {
+  font-size: var(--text-lg);
+}
+
+.ranking-item__statLabel {
+  font-size: var(--text-xs);
+}
+
+/* --- FOOTER ---
+
+.site-footer {
+  padding: 48px var(--gutter) 24px;
+}
+
+.site-footer__inner {
+  gap: 32px;
+}
+
+.site-footer__brand-desc {
+  max-width: none;
+}
+
+.site-footer__links {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px 24px;
+}
+
+.site-footer__bottom {
+  flex-direction: column;
+  gap: 12px;
+  text-align: center;
+}
+
+/* --- TOOLBAR ---
+
+.toolbar {
+  gap: 8px;
+}
+
+.filter-pills {
+  flex-wrap: wrap;
+}
+
+.filter-pill {
+  padding: 6px 12px;
+  font-size: var(--text-xs);
+}
+
+/* --- BROWSE KARTY ---
+
+.bankroll-summary {
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.bankroll-card__header,
+.bankroll-body {
+  padding: 16px;
+}
+
+.bankroll-stat__value {
+  font-size: var(--text-xl);
+}
+
+/* --- ODDDS COMPARISON ---
+
+.odds-comparison {
+  flex-direction: row;
+}
+
+.odds-item {
+  padding: 8px 12px;
+  min-width: 56px;
+}
+
+.odds-item__odds {
+  font-size: var(--text-lg);
+}
+
+.odds-item__bookmaker {
+  font-size: 8px;
+}
+
+/* --- DIVIDER ---
+
+.divider {
+  margin: 16px 0;
+}
+
+/* ============================================================================
+   TELEFONY 320-375px — SPECJALNE
+   ============================================================================ */
+
+@media (max-width: 375px) {
+  .container {
+    padding: 0 12px;
+  }
+
+  .brand {
+    font-size: 1.1rem;
+  }
+
+  .brand__mark {
+    width: 28px;
+    height: 28px;
+  }
+
+  .brand__mark svg {
+    width: 14px;
+    height: 14px;
+  }
+
+  .stat-value {
+    font-size: 1.5rem;
+  }
+
+  .text-display {
+    font-size: clamp(2rem, 1.5rem + 3vw, 3rem);
+  }
+
+  .text-hero {
+    font-size: clamp(2rem, 1.2rem + 5vw, 3.5rem);
+  }
+
+  .text-heading-1 {
+    font-size: var(--text-xl);
+  }
+
+  .text-heading-2 {
+    font-size: var(--text-lg);
+  }
+
+  .section {
+    padding: 32px 12px;
+  }
+
+  .site-footer__links {
+    grid-template-columns: 1fr;
+  }
+
+  .site-footer__bottom {
+    flex-direction: column;
+    gap: 8px;
+  }
+}
+
+/* ============================================================================
+   TELEFONY 390-430px
+   ============================================================================ */
+
+@media (min-width: 390px) and (max-width: 430px) {
+  /* Polskie ustawienia dla popularnych telefonów */
+  .container {
+    padding: 0 14px;
+  }
+
+  .brand {
+    font-size: 1.15rem;
+  }
+
+  .stat-value {
+    font-size: 1.75rem;
+  }
+}
+
+/* ============================================================================
+   TABLET — 640-900px
+   ============================================================================ */
+
+@media (min-width: 640px) {
+  .site-header__inner {
+    gap: 24px;
+  }
+
+  .brand {
+    font-size: 1.35rem;
+  }
+
+  .brand__mark {
+    width: 34px;
+    height: 34px;
+  }
+
+  .brand__mark svg {
+    width: 18px;
+    height: 18px;
+  }
+
+  .site-nav {
+    display: flex;
+  }
+
+  .site-nav__list {
+    gap: 2px;
+  }
+
+  .site-nav__link {
+    padding: 10px 12px;
+    font-size: var(--text-xs);
+  }
+
+  .site-header__actions {
+    display: flex;
+  }
+
+  .btn--sm {
+    padding: 10px 18px;
+    font-size: var(--text-sm);
+  }
+
+  .mobile-menu {
+    display: none;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .container {
+    padding: 0 var(--gutter);
+  }
+
+  .stat-card {
+    padding: 20px;
+  }
+
+  .stat-card__value {
+    font-size: var(--text-xl);
+  }
+
+  .table th,
+  .table td {
+    padding: 12px 16px;
+    font-size: var(--text-base);
+  }
+
+  .tips-table .event-cell .event {
+    font-size: var(--text-lg);
+  }
+
+  .tips-table .odds-cell {
+    font-size: var(--text-2xl);
+  }
+
+  .tipster-card__stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .tipster-card__statValue {
+    font-size: var(--text-xl);
+  }
+
+  .calculator-card__body {
+    padding: 20px;
+  }
+
+  .calc-result__value {
+    font-size: var(--text-xl);
+  }
+
+  .lsrm-products {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .lsrm-product__image {
+    aspect-ratio: 4/5;
+  }
+
+  .lsrm-product__footer {
+    flex-direction: row;
+  }
+
+  .lsrm-product__demo {
+    align-self: center;
+  }
+
+  .lsrm-cart {
+    right: -400px;
+    width: 400px;
+  }
+
+  .event-card__body {
+    padding: 20px;
+  }
+
+  .event-card__oddsGroup {
+    flex-direction: row;
+    align-items: center;
+  }
+
+  .section {
+    padding: 56px var(--gutter);
+  }
+
+  .bankroll-summary {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .odds-comparison {
+    flex-wrap: wrap;
+  }
+
+  .odds-item {
+    padding: 10px 14px;
+    min-width: 64px;
+  }
+
+  .odds-item__odds {
+    font-size: var(--text-xl);
+  }
+
+  .odds-item__bookmaker {
+    font-size: 9px;
+  }
+
+  .site-footer__links {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ============================================================================
+   LAPTOP — 900-1200px
+   ============================================================================ */
+
+@media (min-width: 900px) {
+  .site-header__inner {
+    gap: 32px;
+  }
+
+  .brand {
+    font-size: 1.5rem;
+  }
+
+  .brand__mark {
+    width: 38px;
+    height: 38px;
+  }
+
+  .brand__mark svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .site-nav__link {
+    padding: 10px 16px;
+    font-size: var(--text-sm);
+  }
+
+  .btn--sm {
+    padding: 12px 20px;
+    font-size: var(--text-base);
+  }
+
+  .stat-card__value {
+    font-size: var(--text-2xl);
+  }
+
+  .table th,
+  .table td {
+    padding: 16px;
+  }
+
+  .tips-table .event-cell .event {
+    font-size: var(--text-2xl);
+  }
+
+  .tips-table .odds-cell {
+    font-size: var(--text-3xl);
+  }
+
+  .tipster-card__stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .lsrm-products {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+  }
+
+  .calc-result__value {
+    font-size: var(--text-2xl);
+  }
+
+  .lsrm-cart {
+    right: -420px;
+    width: 420px;
+  }
+
+  .section {
+    padding: 72px var(--gutter);
+  }
+
+  .ranking-item {
+    padding: 20px 0;
+  }
+
+  .ranking-item__statValue {
+    font-size: var(--text-2xl);
+  }
+
+  .bankroll-summary {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+  }
+
+  .site-footer__links {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 28px;
+  }
+}
+
+/* ============================================================================
+   DESKTOP — 1200-1500px
+   ============================================================================ */
+
+@media (min-width: 1200px) {
+  :root {
+    --container: 1400px;
+    --gutter: clamp(24px, 4vw, 48px);
+  }
+
+  .site-header__inner {
+    gap: 40px;
+  }
+
+  .stat-card {
+    padding: 24px 28px;
+  }
+
+  .stat-card__value {
+    font-size: clamp(1.75rem, 1.2rem + 2vw, 2.75rem);
+  }
+
+  .tips-table .event-cell {
+    max-width: 300px;
+  }
+
+  .lsrm-products {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 28px;
+  }
+
+  .lsrm-cart {
+    right: -440px;
+    width: 440px;
+  }
+
+  .section {
+    padding: 80px var(--gutter);
+  }
+
+  .site-footer__links {
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+  }
+}
+
+/* ============================================================================
+   LARGE DESKTOP — 1500+px
+   ============================================================================ */
+
+@media (min-width: 1500px) {
+  :root {
+    --container: 1600px;
+    --gutter: clamp(32px, 4vw, 64px);
+  }
+
+  .lsrm-products {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (min-width: 1700px) {
+  :root {
+    --container: 1800px;
+  }
+}
+
+/* ============================================================================
+   PREFERS REDUCED MOTION
+   ============================================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+
+  .event-card__status[data-status="live"] {
+    animation: none;
+  }
+
+  .number-trend-up::after,
+  .number-trend-down::after {
+    animation: none;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* ============================================================================
+   DARK MODE — zawsze aktywny (kompatybilność)
+   ============================================================================ */
+
+@media (prefers-color-scheme: light) {
+  /* Nasze strony są zawsze w trybie ciemnym — niech preferowany system wygląda dowolnie */
+  :root {
+    --bg: #0a0a0f;
+    --bg-elevated: #0e0e14;
+    --bg-soft: #12121a;
+    --surface: #16161f;
+    --surface-2: #1a1a24;
+    --surface-3: #20202c;
+    --text: #f0f0f2;
+    --text-muted: #90909c;
+    --text-faint: #606070;
+  }
+}
+
+/* ============================================================================
+   OVERLAY MOBILE MENU — ZABEZPIECZENIE FOKUS
+   ============================================================================ */
+
+body.menu-open {
+  overflow: hidden;
+}
+
+/* ============================================================================
+   NO-JS STAN
+   ============================================================================ */
+
+html.no-js .reveal {
+  opacity: 1;
+  transform: none;
+}
+
+html.no-js .mobile-menu,
+html.no-js .menu-toggle {
+  display: none;
+}
+
+html.no-js .site-nav {
+  display: flex;
+}
+
+@media (max-width: 900px) {
+  html.no-js .site-nav {
+    display: none;
+  }
+}
