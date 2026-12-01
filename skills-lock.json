@@ -92,6 +92,34 @@
       "skillPath": "skills/improve-animations/SKILL.md",
       "computedHash": "5c33add82a79754bec0d7ee3376525e24e77b34575d5ae29d0c204f730356eab"
     },
+    "invideo": {
+      "source": "invideoio/skills",
+      "commit": "7d0e9c1f335e02e98b8a5528570a8b552454b72a",
+      "sourceType": "github",
+      "skillPath": "skills/invideo/SKILL.md",
+      "computedHash": "1bb7813ebd00f37585ae4d80df8a60eaea959bfa2f3a2b316f555179176fdaac"
+    },
+    "invideo-generate": {
+      "source": "invideoio/skills",
+      "commit": "7d0e9c1f335e02e98b8a5528570a8b552454b72a",
+      "sourceType": "github",
+      "skillPath": "skills/invideo-generate/SKILL.md",
+      "computedHash": "422b83456e191de686ff233f9aeb446f50a44f88cf2556e805d230f144917406"
+    },
+    "invideo-media": {
+      "source": "invideoio/skills",
+      "commit": "7d0e9c1f335e02e98b8a5528570a8b552454b72a",
+      "sourceType": "github",
+      "skillPath": "skills/invideo-media/SKILL.md",
+      "computedHash": "3733e442f8712b9e8cad4555ce465baa1294fc8198aec9c655920b7f97919ed9"
+    },
+    "invideo-timeline": {
+      "source": "invideoio/skills",
+      "commit": "7d0e9c1f335e02e98b8a5528570a8b552454b72a",
+      "sourceType": "github",
+      "skillPath": "skills/invideo-timeline/SKILL.md",
+      "computedHash": "725eaa7e8351e41a28b107363b0f3ac8f7382bfad19c434c9895fd50cbfd14f1"
+    },
     "learn-taste": {
       "source": "emilkowalski/skills",
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
