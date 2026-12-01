@@ -127,9 +127,8 @@
     applyAnimationDelays();
   });
 
-  // Also init on load for any dynamically added elements
+  // Init on load for any dynamically added elements
   window.addEventListener('load', function() {
     initScrollReveal();
-    initCounters();
   });
 })();
