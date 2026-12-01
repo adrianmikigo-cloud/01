@@ -1,0 +1,50 @@
+name: Update Web Design Portfolio
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'index.html'
+      - 'portfolio/**'
+      - '.github/**'
+      - 'README.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sync-portfolio:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install portfolio scanner dependencies
+        working-directory: portfolio
+        run: npm install --no-audit --no-fund
+
+      - name: Scan all projects and capture fresh 16:9 thumbnails
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          node portfolio/scripts/scan-projects.js
+          node portfolio/scripts/capture-thumbnails.js --missing-only
+
+      - name: Commit updated projects.json and thumbnails if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add portfolio/data/projects.json portfolio/thumbnails/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(portfolio): automatyczna aktualizacja katalogu projektów i miniaturek"
+            git push origin HEAD:main
+          fi

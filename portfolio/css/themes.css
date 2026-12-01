@@ -1,0 +1,189 @@
+/* ==========================================================================
+   4 SCHEMATY KOLORYSTYCZNE PORTFOLIO — CSS VARIABLES
+   1. DARK (domyślny)  2. LIGHT  3. MIDNIGHT  4. CREATIVE
+   ========================================================================== */
+
+:root,
+[data-theme="dark"] {
+  --bg: #0e1015;
+  --bg-subtle: #13161d;
+  --surface: #171a22;
+  --surface-2: #1e222d;
+  --surface-hover: #242937;
+  --nav-bg: rgba(14, 16, 21, 0.84);
+  --modal-backdrop: rgba(5, 6, 9, 0.82);
+
+  --text: #f3f5f8;
+  --text-secondary: #c5cad6;
+  --text-muted: #8b93a6;
+
+  --border: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.18);
+
+  --accent: #f3f5f8;
+  --accent-strong: #ffffff;
+  --accent-contrast: #0e1015;
+  --accent-soft: rgba(243, 245, 248, 0.1);
+  --accent-badge: #e2e8f0;
+  --accent-gradient: linear-gradient(135deg, #f8fafc 0%, #cbd5e1 100%);
+
+  --hero-glow: radial-gradient(circle at 78% 12%, rgba(255, 255, 255, 0.07), transparent 48%),
+               radial-gradient(circle at 14% 25%, rgba(148, 163, 184, 0.06), transparent 44%);
+
+  --status-pub-bg: rgba(16, 185, 129, 0.14);
+  --status-pub-text: #34d399;
+  --status-pub-border: rgba(52, 211, 153, 0.32);
+
+  --status-unpub-bg: rgba(245, 158, 11, 0.14);
+  --status-unpub-text: #fbbf24;
+  --status-unpub-border: rgba(251, 191, 36, 0.32);
+
+  --status-warn-bg: rgba(244, 63, 94, 0.14);
+  --status-warn-text: #fb7185;
+  --status-warn-border: rgba(251, 113, 133, 0.32);
+
+  --shadow-sm: 0 4px 16px rgba(0, 0, 0, 0.28);
+  --shadow-card: 0 14px 36px rgba(0, 0, 0, 0.38);
+  --shadow-hover: 0 24px 54px rgba(0, 0, 0, 0.55);
+  --focus-ring: #94a3b8;
+  color-scheme: dark;
+}
+
+/* KOLOR 2 — LIGHT */
+[data-theme="light"] {
+  --bg: #f6f7f9;
+  --bg-subtle: #eef0f4;
+  --surface: #ffffff;
+  --surface-2: #f1f3f7;
+  --surface-hover: #e9ecf2;
+  --nav-bg: rgba(246, 247, 249, 0.88);
+  --modal-backdrop: rgba(15, 23, 42, 0.58);
+
+  --text: #11141c;
+  --text-secondary: #333a49;
+  --text-muted: #5e677a;
+
+  --border: rgba(17, 20, 28, 0.1);
+  --border-strong: rgba(17, 20, 28, 0.22);
+
+  --accent: #11141c;
+  --accent-strong: #000000;
+  --accent-contrast: #ffffff;
+  --accent-soft: rgba(17, 20, 28, 0.07);
+  --accent-badge: #1e293b;
+  --accent-gradient: linear-gradient(135deg, #11141c 0%, #334155 100%);
+
+  --hero-glow: radial-gradient(circle at 80% 10%, rgba(15, 23, 42, 0.05), transparent 46%),
+               radial-gradient(circle at 12% 20%, rgba(71, 85, 105, 0.05), transparent 42%);
+
+  --status-pub-bg: rgba(5, 150, 105, 0.11);
+  --status-pub-text: #047857;
+  --status-pub-border: rgba(5, 150, 105, 0.28);
+
+  --status-unpub-bg: rgba(217, 119, 6, 0.12);
+  --status-unpub-text: #b45309;
+  --status-unpub-border: rgba(217, 119, 6, 0.3);
+
+  --status-warn-bg: rgba(225, 29, 72, 0.1);
+  --status-warn-text: #be123c;
+  --status-warn-border: rgba(225, 29, 72, 0.28);
+
+  --shadow-sm: 0 4px 14px rgba(15, 23, 42, 0.06);
+  --shadow-card: 0 12px 32px rgba(15, 23, 42, 0.08);
+  --shadow-hover: 0 22px 48px rgba(15, 23, 42, 0.15);
+  --focus-ring: #2563eb;
+  color-scheme: light;
+}
+
+/* KOLOR 3 — MIDNIGHT */
+[data-theme="midnight"] {
+  --bg: #040814;
+  --bg-subtle: #071024;
+  --surface: #0b162c;
+  --surface-2: #10203f;
+  --surface-hover: #152a52;
+  --nav-bg: rgba(4, 8, 20, 0.86);
+  --modal-backdrop: rgba(2, 5, 14, 0.86);
+
+  --text: #eef6ff;
+  --text-secondary: #bdd3f2;
+  --text-muted: #7c97bf;
+
+  --border: rgba(56, 189, 248, 0.16);
+  --border-strong: rgba(56, 189, 248, 0.38);
+
+  --accent: #38bdf8;
+  --accent-strong: #7dd3fc;
+  --accent-contrast: #031124;
+  --accent-soft: rgba(56, 189, 248, 0.14);
+  --accent-badge: #38bdf8;
+  --accent-gradient: linear-gradient(135deg, #38bdf8 0%, #2563eb 100%);
+
+  --hero-glow: radial-gradient(circle at 80% 12%, rgba(56, 189, 248, 0.18), transparent 48%),
+               radial-gradient(circle at 16% 24%, rgba(37, 99, 235, 0.16), transparent 45%);
+
+  --status-pub-bg: rgba(16, 185, 129, 0.15);
+  --status-pub-text: #34d399;
+  --status-pub-border: rgba(52, 211, 153, 0.34);
+
+  --status-unpub-bg: rgba(245, 158, 11, 0.16);
+  --status-unpub-text: #fbbf24;
+  --status-unpub-border: rgba(251, 191, 36, 0.35);
+
+  --status-warn-bg: rgba(244, 63, 94, 0.16);
+  --status-warn-text: #fb7185;
+  --status-warn-border: rgba(251, 113, 133, 0.35);
+
+  --shadow-sm: 0 6px 18px rgba(2, 6, 23, 0.45);
+  --shadow-card: 0 16px 40px rgba(2, 6, 23, 0.6);
+  --shadow-hover: 0 24px 58px rgba(14, 165, 233, 0.22);
+  --focus-ring: #38bdf8;
+  color-scheme: dark;
+}
+
+/* KOLOR 4 — CREATIVE */
+[data-theme="creative"] {
+  --bg: #110c1b;
+  --bg-subtle: #181127;
+  --surface: #1e1530;
+  --surface-2: #281d40;
+  --surface-hover: #332452;
+  --nav-bg: rgba(17, 12, 27, 0.86);
+  --modal-backdrop: rgba(9, 5, 16, 0.86);
+
+  --text: #faf5ff;
+  --text-secondary: #e2d4f4;
+  --text-muted: #aa96c7;
+
+  --border: rgba(217, 70, 239, 0.18);
+  --border-strong: rgba(249, 115, 22, 0.44);
+
+  --accent: #f472b6;
+  --accent-strong: #fb923c;
+  --accent-contrast: #140a1f;
+  --accent-soft: rgba(236, 72, 153, 0.16);
+  --accent-badge: #f9a8d4;
+  --accent-gradient: linear-gradient(135deg, #a855f7 0%, #ec4899 52%, #f97316 100%);
+
+  --hero-glow: radial-gradient(circle at 82% 10%, rgba(249, 115, 22, 0.2), transparent 46%),
+               radial-gradient(circle at 16% 18%, rgba(168, 85, 247, 0.22), transparent 48%),
+               radial-gradient(circle at 50% 0%, rgba(236, 72, 153, 0.14), transparent 40%);
+
+  --status-pub-bg: rgba(16, 185, 129, 0.16);
+  --status-pub-text: #34d399;
+  --status-pub-border: rgba(52, 211, 153, 0.36);
+
+  --status-unpub-bg: rgba(251, 146, 60, 0.18);
+  --status-unpub-text: #fdba74;
+  --status-unpub-border: rgba(251, 146, 60, 0.38);
+
+  --status-warn-bg: rgba(244, 63, 94, 0.18);
+  --status-warn-text: #fda4af;
+  --status-warn-border: rgba(251, 113, 133, 0.38);
+
+  --shadow-sm: 0 6px 18px rgba(10, 4, 20, 0.45);
+  --shadow-card: 0 16px 40px rgba(10, 4, 20, 0.58);
+  --shadow-hover: 0 26px 60px rgba(236, 72, 153, 0.24);
+  --focus-ring: #f472b6;
+  color-scheme: dark;
+}
