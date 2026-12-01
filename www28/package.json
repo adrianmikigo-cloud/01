@@ -1,0 +1,19 @@
+{
+  "name": "precizion2026-www28",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "PRECIZION2026 — nowoczesna strona twórcy (@PRECIZION2026): HTML5 + CSS3 + Vanilla JS (ES modules), dane z YouTube Data API v3 lub migawki RSS.",
+  "scripts": {
+    "serve": "python3 -m http.server 8080 --bind 0.0.0.0",
+    "sync": "node scripts/sync-youtube.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node scripts/smoke.test.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "jsdom": "^24.1.3"
+  }
+}
