@@ -1,0 +1,146 @@
+[
+  {
+    "id": "koncerty",
+    "name": "KONCERTY",
+    "icon": "mic-vocal",
+    "color": "#f97316",
+    "description": "Koncerty gwiazd, recitale autorskie, filharmonia i widowiska wokalno-instrumentalne na scenach Kociewia.",
+    "group": "Muzyka i scena",
+    "label": "Koncerty"
+  },
+  {
+    "id": "muzyka",
+    "name": "MUZYKA",
+    "icon": "music",
+    "color": "#ec4899",
+    "description": "Orkiestry dęte, wieczory poezji śpiewanej, jam sessions, chóry i spotkania muzyczne.",
+    "group": "Muzyka i scena",
+    "label": "Muzyka"
+  },
+  {
+    "id": "festyny",
+    "name": "FESTYNY",
+    "icon": "party-popper",
+    "color": "#eab308",
+    "description": "Święta miast, dożynki gminne, plenerowe biesiady, rozświetlenia choinek i festyny sołeckie.",
+    "group": "Miasto i świętowanie",
+    "label": "Festyny"
+  },
+  {
+    "id": "kultura",
+    "name": "KULTURA",
+    "icon": "landmark",
+    "color": "#8b5cf6",
+    "description": "Wieczory autorskie, stand-up, przeglądy twórczości, bale charytatywne i seanse biblioteczne.",
+    "group": "Kultura i sztuka",
+    "label": "Kultura"
+  },
+  {
+    "id": "sport",
+    "name": "SPORT",
+    "icon": "medal",
+    "color": "#10b981",
+    "description": "Biegi uliczne i przełajowe, mecze ligowe SKS Kociewskie Diabły, rajdy MTB i marsze Nordic Walking.",
+    "group": "Sport i rekreacja",
+    "label": "Sport"
+  },
+  {
+    "id": "turnieje",
+    "name": "TURNIEJE",
+    "icon": "trophy",
+    "color": "#06b6d4",
+    "description": "Turnieje tenisa stołowego, szachowe mistrzostwa, zawody karate, tańca i memoriały sportowe.",
+    "group": "Sport i rekreacja",
+    "label": "Turnieje"
+  },
+  {
+    "id": "wystawy",
+    "name": "WYSTAWY",
+    "icon": "frame",
+    "color": "#a855f7",
+    "description": "Wernisaże malarstwa, fotografii i ekspozycje regionalne w galeriach oraz muzeach Kociewia.",
+    "group": "Kultura i sztuka",
+    "label": "Wystawy"
+  },
+  {
+    "id": "teatr",
+    "name": "TEATR",
+    "icon": "drama",
+    "color": "#ef4444",
+    "description": "Spektakle dramatyczne i komediowe w Sali „Sokół” SCK, CKiS w Tczewie oraz na scenach ODK.",
+    "group": "Kultura i sztuka",
+    "label": "Teatr"
+  },
+  {
+    "id": "dla-dzieci",
+    "name": "DLA DZIECI",
+    "icon": "baby",
+    "color": "#38bdf8",
+    "description": "Mikołajki, poranki filmowe przyjazne sensorycznie, teatr młodego widza i koncerty familijne.",
+    "group": "Rodzina",
+    "label": "Dla dzieci"
+  },
+  {
+    "id": "warsztaty",
+    "name": "WARSZTATY",
+    "icon": "palette",
+    "color": "#f59e0b",
+    "description": "Kreatywne pracownie rękodzieła, malowania, ceramiki, haftu kociewskiego i rzemiosła.",
+    "group": "Rodzina",
+    "label": "Warsztaty"
+  },
+  {
+    "id": "edukacja",
+    "name": "EDUKACJA",
+    "icon": "graduation-cap",
+    "color": "#3b82f6",
+    "description": "Wykłady popularnonaukowe, prelekcje w bibliotekach, konkursy szkolne i quizy wiedzy.",
+    "group": "Wiedza i społeczność",
+    "label": "Edukacja"
+  },
+  {
+    "id": "turystyka",
+    "name": "TURYSTYKA",
+    "icon": "compass",
+    "color": "#14b8a6",
+    "description": "Spływy kajakowe Wdą i Wierzycą, nocne marsze na orientację i wyprawy po Borach Tucholskich.",
+    "group": "Sport i rekreacja",
+    "label": "Turystyka"
+  },
+  {
+    "id": "historia",
+    "name": "HISTORIA",
+    "icon": "shield",
+    "color": "#b45309",
+    "description": "Inscenizacje rycerskie na Zamku w Gniewie, rekonstrukcje słowiańskie w Owidzu i obchody rocznicowe.",
+    "group": "Kultura i sztuka",
+    "label": "Historia"
+  },
+  {
+    "id": "jarmarki",
+    "name": "JARMARKI",
+    "icon": "store",
+    "color": "#e11d48",
+    "description": "Jarmarki bożonarodzeniowe, cysterskie i mikołajkowe z regionalnym rękodziełem oraz kuchnią Kociewia.",
+    "group": "Miasto i świętowanie",
+    "label": "Jarmarki"
+  },
+  {
+    "id": "imprezy-rodzinne",
+    "name": "IMPREZY RODZINNE",
+    "icon": "users",
+    "color": "#22c55e",
+    "description": "Pikniki wielopokoleniowe, spotkania z alpakami, zloty charytatywne i rodzinne świętowanie.",
+    "group": "Rodzina",
+    "label": "Imprezy rodzinne"
+  },
+  {
+    "id": "inne",
+    "name": "INNE",
+    "icon": "sparkles",
+    "color": "#64748b",
+    "description": "Akcje charytatywne, zbiórki krwi, finały WOŚP i inicjatywy społeczne mieszkańców regionu.",
+    "group": "Wiedza i społeczność",
+    "label": "Inne"
+  }
+]

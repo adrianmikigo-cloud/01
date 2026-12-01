@@ -1,0 +1,399 @@
+/**
+ * KOCIEWIE LIVE — lista wydarzeń z filtrami, sortowaniem i widokiem siatki/listy.
+ * Filtry są zapisane w adresie (hash), więc wynik można udostępnić lub dodać do zakładek.
+ */
+
+import { icon } from '../core/icons.js';
+import { esc } from '../core/dom.js';
+import { link, setDocumentMeta, updateParams, navigate, buildHash } from '../core/router.js';
+import {
+  queryEvents,
+  locations,
+  categoryById,
+  getStats,
+  getSiteUrl,
+  hasActiveFilters,
+  isDateRangeValid,
+} from '../core/data.js';
+import { formatDate, countEvents } from '../core/format.js';
+import { eventCard, eventRow } from '../components/cards.js';
+import { filtersPanel, activeFiltersBar, summaryText, DATE_PRESETS } from '../components/filters.js';
+import { searchBar } from '../components/searchbar.js';
+import { pageHead } from '../components/pagehead.js';
+import { refreshReveals } from '../core/motion.js';
+
+const PAGE_SIZE = 18;
+const SORTS = [
+  { id: 'najblizsze', label: 'Najbliższe' },
+  { id: 'dodane', label: 'Najnowsze' },
+  { id: 'polecane', label: 'Polecane' },
+  { id: 'alfabetycznie', label: 'A–Z' },
+];
+
+const VALID_KEYS = ['q', 'kategoria', 'miejscowosc', 'data', 'od', 'do', 'cena', 'rodzinne', 'ulubione', 'sort', 'widok'];
+
+function sanitize(params) {
+  const clean = {};
+  VALID_KEYS.forEach((key) => {
+    const value = params[key];
+    if (value !== undefined && value !== null && `${value}`.trim() !== '') clean[key] = `${value}`.trim();
+  });
+  if (clean.kategoria && !categoryById(clean.kategoria)) delete clean.kategoria;
+  if (clean.miejscowosc && !locations().some((location) => location.id === clean.miejscowosc)) delete clean.miejscowosc;
+  if (clean.sort && !SORTS.some((sort) => sort.id === clean.sort)) delete clean.sort;
+  if (clean.cena && !['free', 'paid'].includes(clean.cena)) delete clean.cena;
+  if (clean.rodzinne && clean.rodzinne !== '1') delete clean.rodzinne;
+  if (clean.ulubione && clean.ulubione !== '1') delete clean.ulubione;
+  if (clean.widok && !['siatka', 'lista'].includes(clean.widok)) delete clean.widok;
+  if (clean.data && !DATE_PRESETS.some((preset) => preset.id === clean.data)) delete clean.data;
+  if (clean.data !== 'custom') {
+    delete clean.od;
+    delete clean.do;
+  }
+  if (clean.data === 'custom' && !isDateRangeValid(clean.od, clean.do)) {
+    delete clean.od;
+    delete clean.do;
+  }
+  return clean;
+}
+
+function resultsMarkup(items, params, shown) {
+  if (!items.length) {
+    return `<div class="empty-state">
+      <span class="empty-state__icon">${icon('search')}</span>
+      <h3>Brak wydarzeń dla tych filtrów</h3>
+      <p>Spróbuj usunąć jeden z warunków lub poszerzyć zakres dat. Baza zawiera tylko wydarzenia potwierdzone w źródłach — nie dopełniamy kalendarza fikcyjnymi wpisami.</p>
+      <div class="empty-state__actions">
+        <a class="btn btn--primary" href="${link('/wydarzenia')}">Wyczyść filtry</a>
+        <a class="btn btn--outline" href="${link('/kalendarz')}">Przeglądaj kalendarz</a>
+        ${params.kategoria ? `<a class="btn btn--ghost" href="${link('/wydarzenia')}">Wszystkie kategorie</a>` : ''}
+      </div>
+    </div>`;
+  }
+
+  const visible = items.slice(0, shown);
+  const isList = params.widok === 'lista';
+  const cards = isList
+    ? `<div class="card-list card-list--results">${visible.map((event) => eventRow(event)).join('')}</div>`
+    : `<div class="card-grid card-grid--3 results-grid">${visible.map((event, index) => eventCard(event, { eager: index < 3 })).join('')}</div>`;
+
+  const more = items.length > visible.length
+    ? `<div class="results-more"><button class="btn btn--outline" type="button" data-load-more>Pokaż więcej (${items.length - visible.length}) ${icon('chevron-down')}</button></div>`
+    : '';
+
+  return `${cards}${more}`;
+}
+
+function heading(params, total) {
+  return pageHead({
+    eyebrow: 'Kalendarz Kociewia',
+    title: 'Wydarzenia w Kociewiu',
+    lead: hasActiveFilters(params) ? summaryText(params) : `Przeglądaj ${countEvents(total)} z oficjalnych kalendarzy. Filtruj po dacie, kategorii, miejscowości i cenie — bez przeładowania strony.`,
+    count: { value: total, label: total === 1 ? 'wydarzenie' : 'wydarzeń' },
+  });
+}
+
+function toolbar(params, total) {
+  return `<div class="results-bar" data-results-bar>
+    <p class="results-bar__count"><strong>${total}</strong> ${total === 1 ? 'wynik' : 'wyników'} ${params.data === 'archiwum' ? 'w archiwum' : ''}</p>
+    <div class="results-bar__actions">
+      <button class="btn btn--outline btn--sm filters-open" type="button" data-open-filters>${icon('filter')} Filtry</button>
+      <div class="segmented" role="group" aria-label="Widok wyników">
+        <button type="button" class="segmented__btn ${params.widok !== 'lista' ? 'is-active' : ''}" data-view-toggle="siatka" aria-pressed="${params.widok !== 'lista'}">${icon('grid')}<span class="sr-only">Siatka</span></button>
+        <button type="button" class="segmented__btn ${params.widok === 'lista' ? 'is-active' : ''}" data-view-toggle="lista" aria-pressed="${params.widok === 'lista'}">${icon('list')}<span class="sr-only">Lista</span></button>
+      </div>
+      <label class="sort-control">
+        <span class="sr-only">Sortowanie</span>
+        ${icon('sort')}
+        <select class="select select--sm" data-sort aria-label="Sortowanie">
+          ${SORTS.map(
+            (sort) => `<option value="${sort.id}" ${(params.sort || 'najblizsze') === sort.id ? 'selected' : ''}>${sort.label}</option>`,
+          ).join('')}
+        </select>
+      </label>
+    </div>
+  </div>`;
+}
+
+function resultsArea(params, shown) {
+  const result = queryEvents(params);
+  return `<div class="results" data-results>
+    ${toolbar(params, result.total)}
+    ${activeFiltersBar(params)}
+    <div data-results-content>${resultsMarkup(result.items, params, shown)}</div>
+  </div>`;
+}
+
+export function render(root, ctx) {
+  const params = sanitize({ sort: 'najblizsze', ...ctx.params });
+  let shown = PAGE_SIZE;
+  const result = queryEvents(params);
+
+  root.innerHTML = `<div class="view view--events">
+    ${heading(params, result.total)}
+    <div class="container listing-wrap">
+      <div class="events-search">${searchBar({ value: params.q || '', category: params.kategoria || '', location: params.miejscowosc || '', variant: 'panel', id: 'eventsSearch', label: 'Szukaj w wydarzeniach' })}</div>
+      <div class="listing">
+        <aside class="listing__aside" id="filtersPanel" aria-label="Filtry wydarzeń">
+          ${filtersPanel(params, { mobile: false })}
+        </aside>
+        <div class="listing__main">
+          ${resultsArea(params, shown)}
+        </div>
+      </div>
+    </div>
+    <div class="filters-drawer" id="filtersDrawer" aria-hidden="true">
+      <div class="filters-drawer__panel" role="dialog" aria-modal="true" aria-label="Filtry wydarzeń">
+        <div class="filters-drawer__head">
+          <h2>Filtry</h2>
+          <button class="icon-btn" type="button" data-close-filters aria-label="Zamknij filtry">${icon('x')}</button>
+        </div>
+        <div class="filters-drawer__body">${filtersPanel(params, { mobile: true })}</div>
+      </div>
+    </div>
+    <div class="drawer-scrim" data-filters-scrim hidden></div>
+  </div>`;
+
+  const page = root.querySelector('.view--events');
+  let state = { params, shown };
+
+  const refreshURL = (next) => {
+    const patch = Object.fromEntries(VALID_KEYS.map((key) => [key, next[key] ?? '']));
+    updateParams(patch);
+  };
+
+  const renderResults = ({ keepFocus = false } = {}) => {
+    const area = page.querySelector('[data-results]');
+    const scrollY = window.scrollY;
+    const active = document.activeElement;
+    const focusKey = keepFocus && active?.dataset?.filter ? active.dataset.filter : null;
+    const target = queryEvents(state.params);
+    area.outerHTML = resultsArea(state.params, state.shown);
+    if (focusKey) {
+      const field = page.querySelector(`[data-results] [data-filter="${focusKey}"]`);
+      field?.focus();
+      field?.setSelectionRange?.(field.value.length, field.value.length);
+    }
+    const deskPanel = page.querySelector('.listing__aside .filters');
+    const mobilePanel = page.querySelector('.filters-drawer .filters');
+    syncPanels([deskPanel, mobilePanel].filter(Boolean), state.params);
+    refreshReveals(page);
+    if (target.total && shown === PAGE_SIZE) window.scrollTo({ top: scrollY });
+  };
+
+  const apply = (patch, options = {}) => {
+    const next = sanitize({ ...state.params, ...patch });
+    state.params = next;
+    state.shown = options.reset === false ? state.shown : PAGE_SIZE;
+    refreshURL(next);
+    renderResults({ keepFocus: options.keepFocus });
+    updateHead(next);
+  };
+
+  const updateHead = (next) => {
+    const nextResult = queryEvents(next);
+    const headCount = document.querySelector('.page-head__count b');
+    if (headCount) headCount.textContent = nextResult.total;
+    const headWord = document.querySelector('.page-head__count span');
+    if (headWord) headWord.textContent = nextResult.total === 1 ? 'wydarzenie' : 'wydarzeń';
+    setDocumentMeta({
+      title: `${hasActiveFilters(next) ? `${summaryText(next)} — ` : ''}Wydarzenia w Kociewiu | ${getStats().upcoming} nadchodzących`,
+      description: `${nextResult.total} wydarzeń w Kociewiu według wybranych filtrów. Kalendarz, mapa i linki do oficjalnych źródeł.`,
+      canonical: `${getSiteUrl()}index.html${buildHash('/wydarzenia', next)}`,
+    });
+  };
+
+  const syncPanels = (panels, next) => {
+    panels.forEach((panel) => {
+      panel.querySelectorAll('[data-filter]').forEach((field) => {
+        const key = field.dataset.filter;
+        const value = next[key] || '';
+        if (field.type === 'checkbox') field.checked = value === '1';
+        else if (field.type === 'date') field.value = value;
+        else if (field.tagName === 'SELECT') field.value = value || '';
+        else if (document.activeElement !== field) field.value = value;
+      });
+      panel.querySelectorAll('[data-date-preset]').forEach((button) => {
+        const id = button.dataset.datePreset;
+        const active = (id === '' && !next.data) || (id !== '' && next.data === id);
+        button.classList.toggle('is-active', active);
+        button.setAttribute('aria-pressed', String(active));
+      });
+      panel.querySelectorAll('[data-custom-range]').forEach((range) => {
+        range.hidden = next.data !== 'custom';
+      });
+      panel.querySelectorAll('[data-price]').forEach((button) => {
+        button.classList.toggle('is-active', next.cena === button.dataset.price);
+        button.setAttribute('aria-pressed', String(next.cena === button.dataset.price));
+      });
+      panel.querySelectorAll('[data-fav-filter]').forEach((button) => {
+        button.classList.toggle('is-active', next.ulubione === '1');
+      });
+    });
+  };
+
+  const readPanel = (panel) => {
+    const data = { ...state.params };
+    panel.querySelectorAll('[data-filter]').forEach((field) => {
+      const key = field.dataset.filter;
+      if (field.type === 'checkbox') {
+        if (field.checked) data[key] = '1';
+        else delete data[key];
+      } else {
+        const value = field.value.trim();
+        if (value) data[key] = value;
+        else delete data[key];
+      }
+    });
+    return data;
+  };
+
+  page.addEventListener('click', (event) => {
+    const target = event.target.closest('button, a');
+    if (!target || !page.contains(target)) return;
+
+    if (target.matches('[data-date-preset]')) {
+      const preset = target.dataset.datePreset;
+      apply({ data: preset === 'dowolna' ? '' : preset, od: '', do: '' });
+      return;
+    }
+
+    if (target.matches('[data-price]')) {
+      const value = target.dataset.price;
+      apply({ cena: state.params.cena === value ? '' : value });
+      return;
+    }
+
+    if (target.matches('[data-fav-filter]')) {
+      apply({ ulubione: state.params.ulubione === '1' ? '' : '1' });
+      return;
+    }
+
+    if (target.matches('[data-view-toggle]')) {
+      apply({ widok: target.dataset.viewToggle === 'lista' ? 'lista' : '' }, { reset: false });
+      return;
+    }
+
+    if (target.matches('[data-load-more]')) {
+      state.shown += PAGE_SIZE;
+      const button = page.querySelector('[data-load-more]');
+      const content = page.querySelector('[data-results-content]');
+      if (content) {
+        const res = queryEvents(state.params);
+        content.innerHTML = resultsMarkup(res.items, state.params, state.shown);
+        refreshReveals(content);
+      }
+      return;
+    }
+
+    if (target.matches('[data-reset-filters]')) {
+      navigate('/wydarzenia');
+      return;
+    }
+
+    if (target.matches('[data-open-filters]')) {
+      openFilters();
+      return;
+    }
+
+    if (target.matches('[data-close-filters]') || target.closest('[data-filters-scrim]')) {
+      closeFilters();
+      return;
+    }
+
+    if (target.matches('[data-remove-filter]')) {
+      const key = target.dataset.removeFilter;
+      apply({ [key]: '', ...(key === 'data' ? { od: '', do: '' } : {}) });
+      return;
+    }
+
+  });
+
+  let debounce = null;
+  const onSearchInput = (event) => {
+    const field = event.target.closest('[data-filter="q"]');
+    if (!field || !page.contains(field)) return;
+    clearTimeout(debounce);
+    debounce = setTimeout(() => {
+      const next = { ...state.params, q: field.value.trim() || undefined };
+      apply({ q: next.q || '' }, { keepFocus: true });
+    }, 280);
+  };
+
+  page.addEventListener('input', onSearchInput);
+
+  page.addEventListener('change', (event) => {
+    const field = event.target.closest('[data-filter], [data-sort]');
+    if (!field || !page.contains(field)) return;
+
+    if (field.matches('[data-sort]')) {
+      apply({ sort: field.value });
+      return;
+    }
+
+    const panel = field.closest('.filters, .filters-drawer');
+    if (!panel) return;
+    const next = readPanel(panel);
+    const range = panel.querySelector('[data-custom-range]');
+    if (field.type === 'date' && range) {
+      // Ręczna zmiana daty włącza zakres własny.
+      next.data = 'custom';
+      if (next.od && next.do) state.shown = PAGE_SIZE;
+    }
+    apply(next);
+  });
+
+  const scrim = page.querySelector('[data-filters-scrim]');
+  const openFilters = () => {
+    const drawer = page.querySelector('#filtersDrawer');
+    drawer?.classList.add('is-open');
+    drawer?.setAttribute('aria-hidden', 'false');
+    const scrimEl = page.querySelector('[data-filters-scrim]');
+    scrimEl?.removeAttribute('hidden');
+    scrimEl?.classList.add('is-visible');
+    document.body.classList.add('no-scroll');
+    page.querySelector('[data-close-filters]')?.focus();
+  };
+  const closeFilters = () => {
+    const drawer = page.querySelector('#filtersDrawer');
+    drawer?.classList.remove('is-open');
+    drawer?.setAttribute('aria-hidden', 'true');
+    const scrimEl = page.querySelector('[data-filters-scrim]');
+    scrimEl?.setAttribute('hidden', '');
+    scrimEl?.classList.remove('is-visible');
+    document.body.classList.remove('no-scroll');
+  };
+  scrim?.addEventListener('click', closeFilters);
+
+  const onKey = (event) => {
+    if (event.key === 'Escape') closeFilters();
+  };
+  document.addEventListener('keydown', onKey);
+
+  const onFavoritesChange = () => {
+    if (state.params.ulubione === '1') renderResults();
+  };
+  document.addEventListener('kl:favorites', onFavoritesChange);
+
+  setDocumentMeta({
+    title: `Wydarzenia w Kociewiu${hasActiveFilters(params) ? ` — ${summaryText(params)}` : ''}`,
+    description: `${result.total} wydarzeń w Kociewiu: koncerty, jarmarki, teatr, sport i wydarzenia rodzinne. Filtry daty, kategorii i miejscowości.`,
+    canonical: `${getSiteUrl()}index.html#/wydarzenia`,
+  });
+
+  syncPanels([page.querySelector('.listing__aside .filters'), page.querySelector('.filters-drawer .filters')].filter(Boolean), params);
+  refreshReveals(page);
+
+  if (params.fokus === '1') {
+    const searchField = page.querySelector('.events-search input[type="search"]');
+    searchField?.focus({ preventScroll: false });
+    searchField?.select?.();
+  }
+
+  return () => {
+    document.removeEventListener('keydown', onKey);
+    document.removeEventListener('kl:favorites', onFavoritesChange);
+    document.body.classList.remove('no-scroll');
+    clearTimeout(debounce);
+  };
+}

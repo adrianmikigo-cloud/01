@@ -1,0 +1,25 @@
+{
+  "name": "KOCIEWIE LIVE",
+  "short_name": "Kociewie Live",
+  "description": "Regionalny portal wydarzeń Kociewia: koncerty, festiwale, teatr, sport, warsztaty, jarmarki i inicjatywy lokalne. Sprawdzony kalendarz, mapa i wyszukiwarka wydarzeń.",
+  "lang": "pl",
+  "dir": "ltr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0b0e16",
+  "theme_color": "#0b0e16",
+  "categories": [
+    "events",
+    "travel",
+    "lifestyle"
+  ],
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

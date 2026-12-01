@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>404 — nie znaleziono strony | adrianmikigo-cloud/01</title>
+  <meta name="robots" content="noindex">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      background: #06070b;
+      color: #f4f7ff;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    main { max-width: 38rem; display: grid; gap: .75rem; }
+    .code { font-size: clamp(3.5rem, 12vw, 7rem); line-height: .9; font-weight: 700; color: #3d7bff; letter-spacing: -.04em; }
+    h1 { font-size: clamp(1.4rem, 4vw, 2rem); margin: 0; }
+    p { color: #c8d0e2; line-height: 1.65; margin: 0; }
+    .actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: .5rem; }
+    a { display: inline-flex; padding: .7rem 1rem; border-radius: 8px; text-decoration: none; font-weight: 700; font-size: .9rem; }
+    .primary { background: #3d7bff; color: #fff; }
+    .outline { border: 1px solid rgba(255,255,255,.2); color: #f4f7ff; }
+    small { color: #919cb3; line-height: 1.5; }
+  </style>
+</head>
+<body>
+  <main>
+    <span class="code">404</span>
+    <h1>Nie znaleziono strony</h1>
+    <p>Ten adres nie istnieje w repozytorium projektów. Jeśli szukasz wydarzeń w Kociewiu, przejdź do portalu KOCIEWIE LIVE. Jeśli szukasz katalogu realizacji — wróć do strony głównej repozytorium.</p>
+    <div class="actions">
+      <a class="primary" href="/01/www32/">Portal KOCIEWIE LIVE</a>
+      <a class="outline" href="/01/">Katalog projektów</a>
+      <a class="outline" href="/01/www32/index.html#/wydarzenia">Wydarzenia</a>
+    </div>
+    <small>Strona 404 dla GitHub Pages projektu <code>/01/</code>. Portal obsługuje własny widok 404 pod adresem <code>/01/www32/index.html#/404</code>.</small>
+  </main>
+</body>
+</html>
