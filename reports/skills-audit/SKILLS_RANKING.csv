@@ -1,0 +1,24 @@
+pozycja;skill;kategoria;ocena_przydatnosc;ocena_mozliwosci;ocena_dokumentacja;ocena_wszechstronnosc;ocena_latwosc;ocena_automatyzacja;ocena_codzienna;ocena_ogolna;status
+1;animate;Frontend;10;9;9;8;9;8;10;9.20;aktywny
+2;strony-www;Web Development;10;8;7;7;9;8;10;8.50;aktywny
+3;emil-design-eng;UI/UX Design;9;8;8;8;7;7;9;8.20;aktywny
+4;web-quality;Web Development;9;7;8;7;9;8;9;8.10;aktywny
+5;apple-design;UI/UX Design;8;9;9;7;7;6;7;7.90;aktywny
+6;web-deploy;Web Development;9;7;7;6;9;9;9;7.90;aktywny
+7;choreograph;Frontend;8;8;9;6;8;7;8;7.80;aktywny
+8;improve-animations;AI Agents;8;8;9;6;7;9;7;7.80;aktywny
+9;review-animations;UI/UX Design;8;7;9;6;8;7;8;7.60;aktywny
+10;gestures;Frontend;8;8;8;6;7;7;7;7.50;aktywny
+11;mobile-native;Frontend;8;7;9;5;9;6;8;7.50;aktywny
+12;break-ui;UI/UX Design;7;7;9;6;8;7;7;7.30;aktywny
+13;animation-performance;Frontend;7;7;9;6;7;6;7;7.10;aktywny
+14;remove-animations;UI/UX Design;7;7;8;5;8;6;6;6.80;aktywny
+15;find-animation-opportunities;UI/UX Design;7;6;8;5;8;5;6;6.60;aktywny
+16;prototype;UI/UX Design;6;7;8;5;7;6;6;6.50;aktywny
+17;learn-taste;AI Agents;6;7;8;6;6;6;6;6.50;aktywny
+18;ask-sonner;Frontend;6;6;8;4;9;5;6;6.30;aktywny
+19;pick-ui-library;Frontend;6;5;7;5;9;5;7;6.20;aktywny
+20;animation-vocabulary;UI/UX Design;5;4;8;4;9;3;6;5.50;aktywny
+21;ask-emil;AI Agents;5;5;7;4;8;4;6;5.50;aktywny
+22;animate-expo;Frontend;3;8;9;3;6;5;3;5.40;aktywny
+23;write-swift;Other;2;8;9;2;6;4;2;4.80;aktywny
