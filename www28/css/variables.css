@@ -1,0 +1,68 @@
+/* ==========================================================================
+   PRECIZION2026 — DESIGN TOKENY
+   Kolory marki są nadpisywane przy starcie z js/data/siteConfig.js (brand.colors).
+   ========================================================================== */
+
+:root {
+  /* Kolory — domyślne (identyczne z siteConfig.brand.colors) */
+  --bg: #070608;
+  --bg-soft: #0d0c10;
+  --surface: #121116;
+  --surface-2: #1a181e;
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.14);
+  --text: #f4f1ec;
+  --text-muted: #a39d96;
+  --text-faint: #6f6a65;
+  --accent: #ff5a1f;
+  --accent-soft: #ffb15c;
+  --accent-glow: rgba(255, 90, 31, 0.35);
+  --accent-ink: #0a0705;
+  --success: #4ade80;
+  --warning: #fbbf24;
+  --danger: #ff5c5c;
+
+  /* Typografia */
+  --font-display: "Oswald", "Arial Narrow", Impact, "Helvetica Neue", sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-md: 1.125rem;
+  --text-lg: 1.25rem;
+  --text-xl: clamp(1.5rem, 1.2rem + 1.2vw, 2rem);
+  --text-2xl: clamp(2rem, 1.4rem + 2.4vw, 3.25rem);
+  --text-3xl: clamp(2.4rem, 1.2rem + 4.6vw, 5rem);
+  --text-hero: clamp(3.1rem, 1.6rem + 10.5vw, 10rem);
+
+  /* Ruch */
+  --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
+  --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
+  --ease-drawer: cubic-bezier(0.32, 0.72, 0, 1);
+  --dur-fast: 150ms;
+  --dur-base: 220ms;
+  --dur-slow: 420ms;
+  --dur-reveal: 640ms;
+
+  /* Kształty i layout */
+  --radius: 16px;
+  --radius-sm: 10px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+  --container: 1320px;
+  --container-narrow: 920px;
+  --gutter: clamp(16px, 4vw, 40px);
+  --header-h: 72px;
+  --section-y: clamp(72px, 10vw, 140px);
+
+  /* Cień i poświata */
+  --shadow-card: 0 1px 0 rgba(255, 255, 255, 0.04) inset, 0 18px 40px -22px rgba(0, 0, 0, 0.8);
+  --shadow-float: 0 24px 60px -20px rgba(0, 0, 0, 0.85);
+  --glow-accent: 0 0 0 1px rgba(255, 90, 31, 0.4), 0 18px 50px -16px rgba(255, 90, 31, 0.55);
+  --noise: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 .5 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+
+  /* Dostępność — fokus */
+  --focus-ring: 0 0 0 2px var(--bg), 0 0 0 4px var(--accent);
+}
