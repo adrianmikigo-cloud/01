@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="pl" data-layout="grid" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WEB DESIGN PORTFOLIO — Automatyczny Katalog Projektów WWW | GitHub Pages</title>
+  <meta
+    name="description"
+    content="Automatyczne portfolio projektów stron internetowych z repozytorium GitHub (adrianmikigo-cloud/01) z prawdziwymi miniaturkami 16:9, analizą kodu i personalizacją widoku."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:title" content="WEB DESIGN PORTFOLIO — Automatyczny Katalog Projektów WWW" />
+  <meta
+    property="og:description"
+    content="Katalog wszystkich zrealizowanych stron WWW z prawdziwymi zrzutami ekranu 16:9, szybkim podglądem funkcji z kodu, 3 układami i 4 schematami kolorystycznymi."
+  />
+  <meta property="og:url" content="https://adrianmikigo-cloud.github.io/01/" />
+  <meta property="og:image" content="https://adrianmikigo-cloud.github.io/01/portfolio/thumbnails/www16.jpg" />
+
+  <link rel="icon" type="image/svg+xml" href="./portfolio/assets/favicon.svg" />
+  <script src="./portfolio/js/theme-init.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./portfolio/css/themes.css" />
+  <link rel="stylesheet" href="./portfolio/css/base.css" />
+  <link rel="stylesheet" href="./portfolio/css/layouts.css" />
+  <link rel="stylesheet" href="./portfolio/css/components.css" />
+</head>
+<body>
+  <a class="skip-link" href="#katalog">Przejdź bezpośrednio do katalogu projektów</a>
+
+  <!-- GÓRNA NAWIGACJA (bez przełączników wyglądu — zgodnie ze specyfikacją panel personalizacji jest na samym dole) -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand-mark" aria-label="Strona główna Web Design Portfolio">
+        <span class="brand-mark__dot" aria-hidden="true"></span>
+        <span>WEB DESIGN PORTFOLIO</span>
+        <span class="brand-mark__sub">/ adrianmikigo-cloud/01</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Otwórz menu nawigacji"
+        aria-expanded="false"
+        aria-controls="siteNav"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="siteNav" aria-label="Nawigacja główna">
+        <a class="site-nav__link" href="#katalog">Katalog projektów</a>
+        <a class="site-nav__link" href="#filtry">Wyszukiwarka i filtry</a>
+        <a class="site-nav__link" href="#personalizacja">Personalizacja widoku</a>
+        <a
+          class="btn btn--secondary"
+          href="https://github.com/adrianmikigo-cloud/01"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Repozytorium GitHub
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M7 17L17 7M9 7h8v8"></path>
+          </svg>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- NAGŁÓWEK PORTFOLIO + 3 AUTOMATYCZNE LICZNIKI -->
+    <section class="hero" aria-labelledby="heroHeading">
+      <div class="container hero__grid">
+        <div>
+          <p class="hero__eyebrow">CREATIVE DEVELOPER STUDIO · AUTOMATED GITHUB INDEX</p>
+          <h1 id="heroHeading" class="hero__title">
+            WEB DESIGN <span class="hero__title-accent">PORTFOLIO</span>
+          </h1>
+          <p class="hero__desc">
+            Automatycznie skanowany katalog wszystkich projektów stron internetowych z repozytorium
+            <strong>adrianmikigo-cloud/01</strong>. Każda pozycja posiada zweryfikowany adres GitHub Pages,
+            prawdziwy zrzut ekranu 16:9 oraz automatyczną analizę zaimplementowanych funkcji i struktury kodu.
+          </p>
+        </div>
+
+        <div class="hero__stats" aria-label="Statystyki wykrytych projektów">
+          <div class="stat-card">
+            <span class="stat-card__value" id="statTotalCount">0</span>
+            <span class="stat-card__label">Wykrytych projektów</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__value" id="statPublishedCount">0</span>
+            <span class="stat-card__label">Opublikowanych stron</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-card__value" id="statThumbnailsCount">0</span>
+            <span class="stat-card__label">Wygenerowanych miniaturek</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WYSZUKIWARKA, FILTRY I GALERIA PROJEKTÓW -->
+    <section class="catalog-section" id="katalog" aria-labelledby="catalogHeading">
+      <div class="container">
+        <h2 id="catalogHeading" class="sr-only">Katalog wykrytych projektów stron internetowych</h2>
+
+        <div class="filter-panel" id="filtry" role="region" aria-label="Wyszukiwanie, filtrowanie i sortowanie projektów">
+          <div class="filter-panel__top">
+            <div class="field-group field-group--search">
+              <label class="field-group__label" for="searchInput">Szukaj projektu, funkcji lub technologii</label>
+              <div class="search-box">
+                <svg class="search-box__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="11" cy="11" r="8"></circle>
+                  <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                </svg>
+                <input
+                  type="search"
+                  id="searchInput"
+                  class="input-control"
+                  placeholder="np. www28, kalendarz, GSAP, React, formularz, Kociewie…"
+                  autocomplete="off"
+                />
+              </div>
+            </div>
+
+            <div class="field-group">
+              <label class="field-group__label" for="folderFilter">Nazwa katalogu</label>
+              <select id="folderFilter" class="select-control">
+                <option value="all">Wszystkie katalogi</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-group__label" for="techFilter">Technologia</label>
+              <select id="techFilter" class="select-control">
+                <option value="all">Wszystkie technologie</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-group__label" for="featureFilter">Wykryta funkcjonalność</label>
+              <select id="featureFilter" class="select-control">
+                <option value="all">Wszystkie funkcjonalności</option>
+              </select>
+            </div>
+
+            <div class="field-group">
+              <label class="field-group__label" for="sortSelect">Sortowanie</label>
+              <select id="sortSelect" class="select-control">
+                <option value="folder-asc">Katalog rosnąco (WWW01 → WWW30)</option>
+                <option value="folder-desc">Katalog malejąco (Z → A)</option>
+                <option value="title-asc">Alfabetycznie tytuł (A → Z)</option>
+                <option value="title-desc">Alfabetycznie tytuł (Z → A)</option>
+                <option value="updated-desc">Data modyfikacji (najnowsze)</option>
+                <option value="updated-asc">Data modyfikacji (najstarsze)</option>
+                <option value="features-desc">Liczba funkcji (najwięcej)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="filter-panel__bottom">
+            <div class="filter-chips" role="group" aria-label="Filtrowanie według statusu publikacji">
+              <button type="button" class="chip is-active" data-status-chip="all" aria-pressed="true">Wszystkie projekty</button>
+              <button type="button" class="chip" data-status-chip="published" aria-pressed="false">Opublikowany</button>
+              <button type="button" class="chip" data-status-chip="unpublished" aria-pressed="false">Niedostępny online</button>
+              <button type="button" class="chip" data-status-chip="incomplete" aria-pressed="false">Niekompletny</button>
+              <button type="button" class="chip" data-status-chip="needs-check" aria-pressed="false">Wymaga sprawdzenia</button>
+            </div>
+
+            <div class="filter-meta">
+              <span>Wyświetlono <strong id="visibleProjectsCount">0</strong> z <strong id="totalProjectsInline">0</strong> projektów</span>
+              <button type="button" class="btn btn--ghost" data-reset-filters>Pokaż wszystkie</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- GALERIA KART PROJEKTÓW -->
+        <div class="projects-gallery" id="projectsGallery" aria-live="polite"></div>
+
+        <!-- STAN BRAKU WYNIKÓW -->
+        <div class="empty-state hidden" id="emptyState">
+          <h3 class="empty-state__title">Brak projektów spełniających wybrane kryteria</h3>
+          <p class="empty-state__desc">Zmień frazę wyszukiwania lub wyczyść aktywne filtry, aby wyświetlić pełny katalog stron WWW.</p>
+          <button type="button" class="btn btn--primary" data-reset-filters>Wyświetl wszystkie projekty</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PANEL PERSONALIZACJI PORTFOLIO NA SAMYM DOLE STRONY (3 UKŁADY × 4 SCHEMATY KOLORÓW) -->
+    <section class="personalizer-section" id="personalizacja" aria-labelledby="personalizerHeading">
+      <div class="container">
+        <div class="personalizer-head">
+          <p class="personalizer-head__eyebrow">PERSONALIZACJA INTERFEJSU · ZAPIS W LOCALSTORAGE</p>
+          <h2 id="personalizerHeading" class="personalizer-head__title">Dostosuj układ i kolorystykę portfolio</h2>
+          <p class="personalizer-head__desc">
+            Zmieniaj sposób prezentacji kart oraz schemat kolorystyczny całej strony w czasie rzeczywistym bez przeładowania.
+            Wybrane ustawienia są automatycznie zapamiętywane w przeglądarce (domyślnie: <strong>GRID + DARK</strong>).
+          </p>
+        </div>
+
+        <div class="personalizer-grid">
+          <!-- SEKCJA 1: WYBIERZ UKŁAD -->
+          <div class="personalizer-group" role="group" aria-labelledby="chooseLayoutTitle">
+            <h3 id="chooseLayoutTitle" class="personalizer-group__title">WYBIERZ UKŁAD</h3>
+            <div class="option-cards">
+              <button type="button" class="option-card is-selected" data-set-layout="grid" aria-pressed="true">
+                <div class="mini-layout mini-layout--grid" aria-hidden="true">
+                  <span class="mini-block"></span>
+                  <span class="mini-block"></span>
+                  <span class="mini-block"></span>
+                  <span class="mini-block"></span>
+                  <span class="mini-block"></span>
+                  <span class="mini-block"></span>
+                </div>
+                <div class="option-card__label-row">
+                  <span class="option-card__name">GRID</span>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                </div>
+                <span class="option-card__caption">Klasyczna, równomierna siatka 3–4 kart w rzędzie.</span>
+              </button>
+
+              <button type="button" class="option-card" data-set-layout="masonry" aria-pressed="false">
+                <div class="mini-layout mini-layout--masonry" aria-hidden="true">
+                  <span class="mini-block mini-block--tall"></span>
+                  <span class="mini-block"></span>
+                  <span class="mini-block mini-block--tall"></span>
+                  <span class="mini-block"></span>
+                </div>
+                <div class="option-card__label-row">
+                  <span class="option-card__name">MASONRY</span>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                </div>
+                <span class="option-card__caption">Dynamiczna mozaika o zróżnicowanej wysokości kart.</span>
+              </button>
+
+              <button type="button" class="option-card" data-set-layout="showcase" aria-pressed="false">
+                <div class="mini-layout mini-layout--showcase" aria-hidden="true">
+                  <span class="mini-block mini-block--span2"></span>
+                  <span class="mini-block"></span>
+                  <span class="mini-block"></span>
+                </div>
+                <div class="option-card__label-row">
+                  <span class="option-card__name">LARGE SHOWCASE</span>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                </div>
+                <span class="option-card__caption">Szerokie karty ekspozycyjne z dużymi miniaturkami.</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- SEKCJA 2: WYBIERZ KOLORY -->
+          <div class="personalizer-group" role="group" aria-labelledby="chooseColorTitle">
+            <h3 id="chooseColorTitle" class="personalizer-group__title">WYBIERZ KOLORY</h3>
+            <div class="option-cards">
+              <button type="button" class="option-card is-selected" data-set-theme="dark" aria-pressed="true">
+                <div class="mini-palette mini-palette--dark" aria-hidden="true">
+                  <div class="mini-palette__swatches">
+                    <span class="mini-swatch mini-swatch--1"></span>
+                    <span class="mini-swatch mini-swatch--2"></span>
+                    <span class="mini-swatch mini-swatch--3"></span>
+                  </div>
+                  <span class="mini-palette__bar"></span>
+                </div>
+                <div class="option-card__label-row">
+                  <span class="option-card__name">DARK</span>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                </div>
+                <span class="option-card__caption">Ciemne grafitowe tło, jasna typografia, subtelne ramki.</span>
+              </button>
+
+              <button type="button" class="option-card" data-set-theme="light" aria-pressed="false">
+                <div class="mini-palette mini-palette--light" aria-hidden="true">
+                  <div class="mini-palette__swatches">
+                    <span class="mini-swatch mini-swatch--1"></span>
+                    <span class="mini-swatch mini-swatch--2"></span>
+                    <span class="mini-swatch mini-swatch--3"></span>
+                  </div>
+                  <span class="mini-palette__bar"></span>
+                </div>
+                <div class="option-card__label-row">
+                  <span class="option-card__name">LIGHT</span>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                </div>
+                <span class="option-card__caption">Jasne studyjne tło, ciemny druk i czyste podziały.</span>
+              </button>
+
+              <button type="button" class="option-card" data-set-theme="midnight" aria-pressed="false">
+                <div class="mini-palette mini-palette--midnight" aria-hidden="true">
+                  <div class="mini-palette__swatches">
+                    <span class="mini-swatch mini-swatch--1"></span>
+                    <span class="mini-swatch mini-swatch--2"></span>
+                    <span class="mini-swatch mini-swatch--3"></span>
+                  </div>
+                  <span class="mini-palette__bar"></span>
+                </div>
+                <div class="option-card__label-row">
+                  <span class="option-card__name">MIDNIGHT</span>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                </div>
+                <span class="option-card__caption">Głęboki granat nocy i akcenty elektrycznego błękitu.</span>
+              </button>
+
+              <button type="button" class="option-card" data-set-theme="creative" aria-pressed="false">
+                <div class="mini-palette mini-palette--creative" aria-hidden="true">
+                  <div class="mini-palette__swatches">
+                    <span class="mini-swatch mini-swatch--1"></span>
+                    <span class="mini-swatch mini-swatch--2"></span>
+                    <span class="mini-swatch mini-swatch--3"></span>
+                  </div>
+                  <span class="mini-palette__bar"></span>
+                </div>
+                <div class="option-card__label-row">
+                  <span class="option-card__name">CREATIVE</span>
+                  <span class="option-card__dot" aria-hidden="true"></span>
+                </div>
+                <span class="option-card__caption">Ciemny obsydian z gradientami fioletu, różu i pomarańczu.</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container site-footer__inner">
+      <p>© <span id="footerYear">2026</span> WEB DESIGN PORTFOLIO · Repozytorium <strong>adrianmikigo-cloud/01</strong></p>
+      <p>Ostatnie automatyczne skanowanie repozytorium: <strong id="lastScanTimestamp">—</strong></p>
+    </div>
+  </footer>
+
+  <!-- MODAL 1: SZYBKI PODGLĄD WYKONANYCH FUNKCJI I STRUKTURY PROJEKTU -->
+  <div
+    class="modal-backdrop"
+    id="quickPreviewModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="quickPreviewTitle"
+  >
+    <div class="modal-dialog">
+      <header class="modal-header">
+        <div>
+          <div class="modal-header__meta" id="quickPreviewMeta"></div>
+          <h3 class="modal-header__title" id="quickPreviewTitle">Szybki podgląd projektu</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Zamknij okno szybkiego podglądu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+      <div class="modal-body" id="quickPreviewBody"></div>
+      <footer class="modal-footer" id="quickPreviewFooter"></footer>
+    </div>
+  </div>
+
+  <!-- MODAL 2: DUŻY PODGLĄD STRONY (MINIATURKA 16:9 + INTERAKTYWNY IFRAME) -->
+  <div
+    class="modal-backdrop"
+    id="sitePreviewModal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="sitePreviewTitle"
+  >
+    <div class="modal-dialog modal-dialog--wide">
+      <header class="modal-header">
+        <div>
+          <div class="modal-header__meta" id="sitePreviewMeta"></div>
+          <h3 class="modal-header__title" id="sitePreviewTitle">Podgląd projektu</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal aria-label="Zamknij podgląd strony">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </header>
+      <div class="modal-body" id="sitePreviewBody"></div>
+      <footer class="modal-footer" id="sitePreviewFooter"></footer>
+    </div>
+  </div>
+
+  <script type="module" src="./portfolio/js/app.js"></script>
+</body>
+</html>

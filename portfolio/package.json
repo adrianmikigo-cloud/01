@@ -1,0 +1,17 @@
+{
+  "name": "web-design-portfolio-01",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Automatyczny skaner projektów WWW i generator miniaturek 16:9 dla adrianmikigo-cloud/01",
+  "scripts": {
+    "scan": "node ./scripts/scan-projects.js",
+    "thumbnails": "node ./scripts/capture-thumbnails.js",
+    "update": "node ./scripts/capture-thumbnails.js"
+  },
+  "devDependencies": {
+    "@sparticuz/chromium": "^133.0.0",
+    "puppeteer-core": "^24.0.0",
+    "sharp": "^0.33.5"
+  }
+}

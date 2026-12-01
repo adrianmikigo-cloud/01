@@ -1,0 +1,3626 @@
+{
+  "generatedAt": "2026-12-01T22:42:01.063Z",
+  "repository": "adrianmikigo-cloud/01",
+  "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
+  "summary": {
+    "totalDetected": 24,
+    "publishedCount": 23,
+    "unpublishedCount": 1,
+    "thumbnailsCount": 24,
+    "skippedDirectories": [
+      {
+        "folder": "s001",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "s003",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "s010",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "folder": "g001",
+      "displayCode": "G001",
+      "title": "PRECIZION music — Kompletny System Identyfikacji, Kolekcja & Kampania 360° (g001)",
+      "description": "Kompletny system identyfikacji wizualnej, projekt 3 kolekcji odzieży i akcesoriów, sesja realistycznych mockupów, pełna biblioteka grafik reklamowych i social media, 20-stronicowy Brand Book PDF oraz dokumentacja strategiczna…",
+      "url": "https://adrianmikigo-cloud.github.io/01/g001/",
+      "repoUrl": null,
+      "thumbnail": "portfolio/thumbnails/g001.webp",
+      "thumbnailFallback": "portfolio/thumbnails/g001.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Kalendarz"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        }
+      ],
+      "structure": [
+        {
+          "name": "APPAREL/",
+          "type": "dir",
+          "fileCount": 40,
+          "sizeKB": 2342,
+          "children": [
+            "ACCESSORIES",
+            "CAPS",
+            "HOODIES",
+            "MOCKUPS",
+            "TSHIRTS"
+          ]
+        },
+        {
+          "name": "BRAND_BOOK/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 5119,
+          "children": [
+            "Brand_Book_Kompletna_Specyfikacja_PL.md",
+            "PRECIZION_Music_Brand_Book_2026.pdf"
+          ]
+        },
+        {
+          "name": "BRAND_IDENTITY/",
+          "type": "dir",
+          "fileCount": 101,
+          "sizeKB": 2674,
+          "children": [
+            "COLORS",
+            "ICONS",
+            "LOGO",
+            "LOGO_VARIANTS",
+            "PATTERNS",
+            "TYPOGRAPHY"
+          ]
+        },
+        {
+          "name": "CAMPAIGN_STRATEGY/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 64,
+          "children": [
+            "01_Strategia_Marketingowa_PRECIZION.md",
+            "02_Trzy_Koncepcje_Kampanii_Reklamowych.md",
+            "03_Kalendarz_Social_Media_90_Dni.md",
+            "04_Kampanie_Reklam_Platnych_Ads.md",
+            "05_Gotowe_Teksty_Reklamowe_Copywriting.md"
+          ]
+        },
+        {
+          "name": "CAREER_PATH/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 9,
+          "children": [
+            "Sciezka_Rozwoju_Marki_i_Kariery_PRECIZION.md"
+          ]
+        },
+        {
+          "name": "EXPORTS/",
+          "type": "dir",
+          "fileCount": 19,
+          "sizeKB": 13705,
+          "children": [
+            "PRINT_PDF",
+            "PSD",
+            "WEB_WEBP"
+          ]
+        },
+        {
+          "name": "MARKETING/",
+          "type": "dir",
+          "fileCount": 28,
+          "sizeKB": 4118,
+          "children": [
+            "ADVERTISEMENTS",
+            "BANNERS",
+            "CAMPAIGNS",
+            "POSTERS"
+          ]
+        },
+        {
+          "name": "SOCIAL_MEDIA/",
+          "type": "dir",
+          "fileCount": 35,
+          "sizeKB": 3459,
+          "children": [
+            "FACEBOOK",
+            "INSTAGRAM",
+            "LINKEDIN",
+            "TIKTOK",
+            "YOUTUBE"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 26
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 6
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 0,
+        "jsonFiles": 1,
+        "totalFiles": 233,
+        "totalSizeKB": 31522,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:29:48.610Z"
+    },
+    {
+      "folder": "www01",
+      "displayCode": "WWW01",
+      "title": "Reksio Team – Siła, charakter, determinacja | Klub sportowy trenera Rekowskiego",
+      "description": "Reksio Team – klub sportowy trenera Rekowskiego. Treningi siłowe, kondycyjne, sztuki walki, treningi personalne i zajęcia dla młodzieży. Zapisz się na pierwszy trening próbny!",
+      "url": "https://adrianmikigo-cloud.github.io/01/www01/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www01",
+      "thumbnail": "portfolio/thumbnails/www01.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www01.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 4 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        }
+      ],
+      "structure": [
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 30
+        },
+        {
+          "name": "script.js",
+          "type": "file",
+          "sizeKB": 13
+        },
+        {
+          "name": "style.css",
+          "type": "file",
+          "sizeKB": 31
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 1,
+        "jsonFiles": 0,
+        "totalFiles": 3,
+        "totalSizeKB": 74,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www02",
+      "displayCode": "WWW02",
+      "title": "Reksio Team — Siła, charakter, determinacja | Klub sportowy Warszawa",
+      "description": "Reksio Team – klub sportowy trenera Marka Rekowskiego w Warszawie. Treningi siłowe, kondycyjne, sztuki walki, treningi personalne i zajęcia dla młodzieży. Bezpłatny trening próbny.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www02/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www02",
+      "thumbnail": "portfolio/thumbnails/www02.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www02.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 7 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        }
+      ],
+      "structure": [
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 40
+        },
+        {
+          "name": "script.js",
+          "type": "file",
+          "sizeKB": 28
+        },
+        {
+          "name": "style.css",
+          "type": "file",
+          "sizeKB": 45
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 1,
+        "jsonFiles": 0,
+        "totalFiles": 3,
+        "totalSizeKB": 113,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www03",
+      "displayCode": "WWW03",
+      "title": "REKSIO FIGHT TEAM — Boks · Kickboxing · Kettlebell | Skarszewy & Starogard Gdański",
+      "description": "REKSIO Fight Team — licencjonowany klub PZKb w Skarszewach i Starogardzie Gdańskim. Boks, Kickboxing, Kettlebell i Fitness pod okiem Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www03/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www03",
+      "thumbnail": "portfolio/thumbnails/www03.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www03.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 15,
+          "sizeKB": 2947,
+          "children": [
+            "druzyna-worki.jpg",
+            "galeria-druzyna.jpg",
+            "galeria-dzieci.jpg",
+            "galeria-gromda-win.jpg",
+            "galeria-mistrzostwa.jpg",
+            "galeria-puchary-dfn.jpg",
+            "hero-gala.jpg",
+            "hero-ring.jpg"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 74
+        },
+        {
+          "name": "script.js",
+          "type": "file",
+          "sizeKB": 33
+        },
+        {
+          "name": "style.css",
+          "type": "file",
+          "sizeKB": 76
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 1,
+        "jsonFiles": 0,
+        "totalFiles": 18,
+        "totalSizeKB": 3130,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www04",
+      "displayCode": "WWW04",
+      "title": "Anna Mikulewicz — Personal Portfolio · Digital Business Card · CV",
+      "description": "Anna Mikulewicz — nowoczesna wizytówka cyfrowa, portfolio osobiste, interaktywne CV oraz centrum profili społecznościowych w stylistyce Dark Editorial & Minimal Premium.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www04/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www04",
+      "thumbnail": "portfolio/thumbnails/www04.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www04.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 7 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 13,
+          "sizeKB": 1721,
+          "children": [
+            "Anna-Mikulewicz-CV-DEMO.pdf",
+            "favicon.svg",
+            "photos"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 63,
+          "children": [
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 72,
+          "children": [
+            "animations.js",
+            "data.js",
+            "main.js",
+            "theme-switcher.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 34
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 2,
+        "jsFiles": 4,
+        "jsonFiles": 0,
+        "totalFiles": 20,
+        "totalSizeKB": 1890,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www05",
+      "displayCode": "WWW05",
+      "title": "Anna Mikulewicz — Psychologia · Spotkania · Natura · Joga i Uważność",
+      "description": "Anna Mikulewicz — holistyczna przestrzeń psychologii uważności, spotkań indywidualnych, kręgów, spacerów w naturze, łagodnej jogi i ćwiczeń oddechowych.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www05/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www05",
+      "thumbnail": "portfolio/thumbnails/www05.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www05.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "Motion & Lenis"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 7 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 22,
+          "sizeKB": 2387,
+          "children": [
+            "Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf",
+            "favicon.svg",
+            "photos"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 63,
+          "children": [
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 118,
+          "children": [
+            "animations.js",
+            "data.js",
+            "main.js",
+            "studio-switcher.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 38
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 2,
+        "jsFiles": 4,
+        "jsonFiles": 0,
+        "totalFiles": 29,
+        "totalSizeKB": 2606,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www06",
+      "displayCode": "WWW06",
+      "title": "Anna Mikulewicz — Psychologia · Spotkania · Natura · Joga (Architektura 0px)",
+      "description": "Anna Mikulewicz — nowoczesna przestrzeń psychologii, uważnej rozmowy, spotkań w naturze, łagodnej jogi i pracy z oddechem.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www06/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www06",
+      "thumbnail": "portfolio/thumbnails/www06.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www06.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "Motion & Lenis"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 11 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 22,
+          "sizeKB": 2387,
+          "children": [
+            "Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf",
+            "favicon.svg",
+            "photos"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 61,
+          "children": [
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 120,
+          "children": [
+            "animations.js",
+            "data.js",
+            "main.js",
+            "studio-switcher.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 38
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 2,
+        "jsFiles": 4,
+        "jsonFiles": 0,
+        "totalFiles": 29,
+        "totalSizeKB": 2607,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www07",
+      "displayCode": "WWW07",
+      "title": "Anna Mikulewicz — Ekspozycja Fotograficzna · Psychologia · Natura · Joga",
+      "description": "Anna Mikulewicz — przestrzeń psychologii, uważnych spotkań, kąpieli leśnych, oddechu i łagodnej jogi w oprawie autentycznej fotografii.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www07/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www07",
+      "thumbnail": "portfolio/thumbnails/www07.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www07.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "Motion & Lenis"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 10 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 24,
+          "sizeKB": 2748,
+          "children": [
+            "Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf",
+            "favicon.svg",
+            "photos"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 60,
+          "children": [
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 132,
+          "children": [
+            "animations.js",
+            "data.js",
+            "main.js",
+            "studio-switcher.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 37
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 2,
+        "jsFiles": 4,
+        "jsonFiles": 0,
+        "totalFiles": 31,
+        "totalSizeKB": 2977,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www08",
+      "displayCode": "WWW08",
+      "title": "Biblioteka Łagodnej Jogi i Ćwiczeń Regulacji — Anna Mikulewicz",
+      "description": "Interaktywny system 24 pozycji łagodnej jogi powięziowej, oddechu i ćwiczeń regulacji układu nerwowego z ilustracjami w jednym spójnym tonie, kreatorem sekwencji i zegarem praktyki.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www08/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www08",
+      "thumbnail": "portfolio/thumbnails/www08.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www08.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": "joga.html",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 7 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 10,
+          "sizeKB": 1001,
+          "children": [
+            "Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf",
+            "favicon.svg",
+            "photos"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 36,
+          "children": [
+            "joga.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 105,
+          "children": [
+            "joga-app.js",
+            "joga-data.js",
+            "pose-illustrations.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "joga.html",
+          "type": "file",
+          "sizeKB": 20
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 2,
+        "jsFiles": 3,
+        "jsonFiles": 0,
+        "totalFiles": 17,
+        "totalSizeKB": 1164,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www09",
+      "displayCode": "WWW09",
+      "title": "Atlas & Kompendium Jogi — 30 Pozycji, Miniatury i Encyklopedia A–Ż (www09)",
+      "description": "Rozbudowany Atlas 30 pozycji jogi (balanse na rękach, inwersje, wygięcia, klasyczna Hatha i Vinyasa) z wyborem grafik AI oraz fotografii w jednym tonie, ścianą 30 miniatur, Kompendium Wiedzy o Jodze i Encyklopedią Pojęć A–Ż z wyszukiwarką.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www09/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www09",
+      "thumbnail": "portfolio/thumbnails/www09.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www09.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": "joga.html",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 8 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 94,
+          "sizeKB": 4441,
+          "children": [
+            "Anna-Mikulewicz-Przewodnik-Uwaznosci-DEMO.pdf",
+            "ai-poses",
+            "favicon.svg",
+            "photos",
+            "thumbs",
+            "web-poses"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 45,
+          "children": [
+            "joga.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 154,
+          "children": [
+            "compendium-data.js",
+            "joga-app.js",
+            "poses-data.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "joga.html",
+          "type": "file",
+          "sizeKB": 28
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 2,
+        "jsFiles": 3,
+        "jsonFiles": 0,
+        "totalFiles": 101,
+        "totalSizeKB": 4670,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www11",
+      "displayCode": "WWW11",
+      "title": "EVENTO — Kalendarz Wydarzeń w Polsce | Koncerty, Teatr, Festiwale, Sport",
+      "description": "EVENTO to nowoczesny portal i interaktywny kalendarz wydarzeń w Polsce. Odkrywaj koncerty, spektakle teatralne, premiery kinowe, mecze, festiwale, stand-up i atrakcje rodzinne we wszystkich 16 województwach.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www11/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www11",
+      "thumbnail": "portfolio/thumbnails/www11.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www11.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 12 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 33,
+          "sizeKB": 4147,
+          "children": [
+            "favicon.svg",
+            "images"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 53,
+          "children": [
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 9,
+          "sizeKB": 153,
+          "children": [
+            "app.js",
+            "calendar.js",
+            "event-page.js",
+            "events-data.js",
+            "favorites.js",
+            "filters.js",
+            "locations-data.js",
+            "navigation.js"
+          ]
+        },
+        {
+          "name": "event.html",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 30
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 2,
+        "jsFiles": 9,
+        "jsonFiles": 0,
+        "totalFiles": 46,
+        "totalSizeKB": 4388,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www13",
+      "displayCode": "WWW13",
+      "title": "KINETIC / 13 — Atelier Motion Design, Światła i Interakcji",
+      "description": "KINETIC / 13 — interaktywna ekspozycja Motion Design oparta na fizyce sprężyn, maskach clip-path, sticky scroll storytellingu i 3 wariantach stylistycznych (Dark Future, Creative Studio, Premium Motion).",
+      "url": "https://adrianmikigo-cloud.github.io/01/www13/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www13",
+      "thumbnail": "portfolio/thumbnails/www13.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www13.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "Leaflet Maps"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 13 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 18,
+          "sizeKB": 4464,
+          "children": [
+            "favicon.svg",
+            "images"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 42,
+          "children": [
+            "picker.css",
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 8,
+          "sizeKB": 62,
+          "children": [
+            "app.js",
+            "cursor-magnetic.js",
+            "interactions.js",
+            "scroll-choreography.js",
+            "spring-engine.js",
+            "studio-data.js",
+            "variant-picker.js",
+            "work-page.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 20
+        },
+        {
+          "name": "work.html",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 3,
+        "jsFiles": 8,
+        "jsonFiles": 0,
+        "totalFiles": 31,
+        "totalSizeKB": 4592,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www14",
+      "displayCode": "WWW14",
+      "title": "EVENTO — Kalendarz Wydarzeń w Polsce | Koncerty, Teatr, Festiwale, Sport",
+      "description": "EVENTO to nowoczesny portal i interaktywny kalendarz wydarzeń w Polsce. Odkrywaj koncerty, spektakle teatralne, premiery kinowe, mecze, festiwale, stand-up i atrakcje rodzinne we wszystkich 16 województwach.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www14/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www14",
+      "thumbnail": "portfolio/thumbnails/www14.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www14.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 12 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 40,
+          "sizeKB": 4530,
+          "children": [
+            "favicon.svg",
+            "images"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 58,
+          "children": [
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 10,
+          "sizeKB": 210,
+          "children": [
+            "app.js",
+            "calendar.js",
+            "event-page.js",
+            "events-data.js",
+            "favorites.js",
+            "filters.js",
+            "locations-data.js",
+            "navigation.js"
+          ]
+        },
+        {
+          "name": "event.html",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 34
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 2,
+        "jsFiles": 10,
+        "jsonFiles": 0,
+        "totalFiles": 54,
+        "totalSizeKB": 4839,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www15",
+      "displayCode": "WWW15",
+      "title": "OKAZJA LOKALNIE — Portal lokalnych promocji, wyprzedaży i okazji w Twojej okolicy",
+      "description": "OKAZJA LOKALNIE łączy małe lokalne sklepy z klientami szukającymi aktualnych promocji, krótkich terminów, ofert dnia i przecen w Twojej okolicy.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www15/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www15",
+      "thumbnail": "portfolio/thumbnails/www15.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www15.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Moduły administracyjne",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 19 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Moduły administracyjne",
+          "evidence": "Panel administracyjny, panel sprzedawcy lub moduł importu feedów"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "3 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 41,
+          "sizeKB": 3562,
+          "children": [
+            "favicon.svg",
+            "images"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 55,
+          "children": [
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 14,
+          "sizeKB": 219,
+          "children": [
+            "app.js",
+            "calendar-module.js",
+            "deal-card.js",
+            "deal-page.js",
+            "demo-deals.js",
+            "demo-shops.js",
+            "favorites.js",
+            "locations-data.js"
+          ]
+        },
+        {
+          "name": "deal.html",
+          "type": "file",
+          "sizeKB": 3
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 28
+        },
+        {
+          "name": "shop.html",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 3,
+        "cssFiles": 2,
+        "jsFiles": 14,
+        "jsonFiles": 0,
+        "totalFiles": 60,
+        "totalSizeKB": 3870,
+        "subpages": 3
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www16",
+      "displayCode": "WWW16",
+      "title": "AETHER / 16 — Spatial Motion Design & Interactive Engineering Studio",
+      "description": "AETHER / 16 — flagowa ekspozycja Motion Design, interakcji fizycznych, GSAP (ScrollTrigger, SplitText, MorphSVG, Flip, MotionPath), Motion, Lenis, React Bits i Magic UI w trzech wariantach: Dark Future, Creative Studio i Premium Editorial.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www16/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www16",
+      "thumbnail": "portfolio/thumbnails/www16.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www16.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "React",
+        "Vite",
+        "GSAP",
+        "Motion & Lenis"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Animacje",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 50 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "media/",
+          "type": "dir",
+          "fileCount": 12,
+          "sizeKB": 2653,
+          "children": [
+            "hero-aether-prism.jpg",
+            "pixel-rendered.jpg",
+            "pixel-wireframe.jpg",
+            "story-colonnade.jpg",
+            "story-corridor.jpg",
+            "story-glass-canopy.jpg",
+            "story-monolith.jpg",
+            "work-editorial-atelier.jpg"
+          ]
+        },
+        {
+          "name": "scripts/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "postbuild.mjs"
+          ]
+        },
+        {
+          "name": "src/",
+          "type": "dir",
+          "fileCount": 34,
+          "sizeKB": 146,
+          "children": [
+            "App.jsx",
+            "animations",
+            "components",
+            "hooks",
+            "main.jsx",
+            "sections",
+            "styles",
+            "utilities"
+          ]
+        },
+        {
+          "name": "static/",
+          "type": "dir",
+          "fileCount": 6,
+          "sizeKB": 684,
+          "children": [
+            "app-CgUpsxDD.js",
+            "app-DkB_4w9b.css",
+            "favicon-DDOVGWpO.svg",
+            "gsap-engine-K1lLr1mj.js",
+            "motion-lenis-C_Rwpplg.js",
+            "react-vendor-DFDpDaqI.js"
+          ]
+        },
+        {
+          "name": "app.html",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "favicon.svg",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
+          "name": "package-lock.json",
+          "type": "file",
+          "sizeKB": 62
+        },
+        {
+          "name": "package.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "vite.config.js",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 4,
+        "jsFiles": 37,
+        "jsonFiles": 1,
+        "totalFiles": 59,
+        "totalSizeKB": 3551,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www17",
+      "displayCode": "WWW17",
+      "title": "PriceRadar.pl — Polska porównywarka cen, historii i świeżości ofert",
+      "description": "Porównuj zweryfikowane ceny w sklepach internetowych, sprawdzaj całkowity koszt z dostawą, analizuj 12-miesięczną historię cen i ustawiaj alerty cenowe.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www17/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www17",
+      "thumbnail": "portfolio/thumbnails/www17.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www17.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Next.js",
+        "Tailwind CSS",
+        "GSAP",
+        "Motion & Lenis",
+        "PostgreSQL & Prisma",
+        "Chart.js / Recharts",
+        "Leaflet Maps",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Wyszukiwarka",
+        "Animacje",
+        "Interaktywne elementy",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Wykresy i kalkulatory",
+        "Moduły administracyjne",
+        "System użytkowników",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 12 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Wykresy i kalkulatory",
+          "evidence": "Wizualizacja statystyk, wykresy danych lub interaktywne kalkulatory"
+        },
+        {
+          "name": "Moduły administracyjne",
+          "evidence": "Panel administracyjny, panel sprzedawcy lub moduł importu feedów"
+        },
+        {
+          "name": "System użytkowników",
+          "evidence": "Obsługa ról użytkowników, sesji lub autoryzacji"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "backend/",
+          "type": "dir",
+          "fileCount": 22,
+          "sizeKB": 142,
+          "children": [
+            "common",
+            "config",
+            "integrations",
+            "modules",
+            "queues",
+            "workers"
+          ]
+        },
+        {
+          "name": "prisma/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 22,
+          "children": [
+            "migrations",
+            "schema.prisma"
+          ]
+        },
+        {
+          "name": "public/",
+          "type": "dir",
+          "fileCount": 15,
+          "sizeKB": 819,
+          "children": [
+            "favicon.svg",
+            "images"
+          ]
+        },
+        {
+          "name": "scripts/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "exportSpaSnapshot.ts"
+          ]
+        },
+        {
+          "name": "spa/",
+          "type": "dir",
+          "fileCount": 7,
+          "sizeKB": 399,
+          "children": [
+            "SpaApp.tsx",
+            "browserApiEngine.ts",
+            "main.tsx",
+            "routerState.ts",
+            "seedSnapshot.json",
+            "shims"
+          ]
+        },
+        {
+          "name": "spa-assets/",
+          "type": "dir",
+          "fileCount": 11,
+          "sizeKB": 1245,
+          "children": [
+            "app-spa-CY5bVYgK.css",
+            "app-spa-lw2DaMLZ.js",
+            "favicon-Cjizv316.svg",
+            "jetbrains-mono-cyrillic-wght-normal-D73BlboJ.woff2",
+            "jetbrains-mono-greek-wght-normal-Bw9x6K1M.woff2",
+            "jetbrains-mono-latin-ext-wght-normal-DBQx-q_a.woff2",
+            "jetbrains-mono-latin-wght-normal-B9CIFXIH.woff2",
+            "jetbrains-mono-vietnamese-wght-normal-Bt-aOZkq.woff2"
+          ]
+        },
+        {
+          "name": "src/",
+          "type": "dir",
+          "fileCount": 33,
+          "sizeKB": 187,
+          "children": [
+            "app",
+            "components",
+            "hooks",
+            "lib",
+            "styles",
+            "types"
+          ]
+        },
+        {
+          "name": "tests/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 14,
+          "children": [
+            "e2e",
+            "integration",
+            "unit"
+          ]
+        },
+        {
+          "name": "app-spa.html",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "next-env.d.ts",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "next.config.ts",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "package-lock.json",
+          "type": "file",
+          "sizeKB": 135
+        },
+        {
+          "name": "package.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "postcss.config.mjs",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "tsconfig.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "vite.spa.config.ts",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "vitest.config.ts",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 2,
+        "jsFiles": 71,
+        "jsonFiles": 3,
+        "totalFiles": 106,
+        "totalSizeKB": 2973,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www18",
+      "displayCode": "WWW18",
+      "title": "KociewieTeraz.pl — Wydarzenia: Starogard Gdański, Okolice i Kociewie",
+      "description": "Regionalny kalendarz wydarzeń wyłącznie dla Starogardu Gdańskiego, Powiatu Starogardzkiego i Kociewia. Prawdziwe plakaty, zdjęcia, multimedia i opisy z lokalnych portali (SCK, Owidz, OSiR, Kociewie24).",
+      "url": "https://adrianmikigo-cloud.github.io/01/www18/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www18",
+      "thumbnail": "portfolio/thumbnails/www18.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www18.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 22 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 47,
+          "sizeKB": 7412,
+          "children": [
+            "fonts",
+            "scraped"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 45,
+          "children": [
+            "fonts.css",
+            "style.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 216,
+          "children": [
+            "app.js",
+            "event-page.js",
+            "kociewie-data.js",
+            "slider.js"
+          ]
+        },
+        {
+          "name": "event.html",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 19
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 2
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 2,
+        "jsFiles": 4,
+        "jsonFiles": 0,
+        "totalFiles": 56,
+        "totalSizeKB": 7699,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www19",
+      "displayCode": "WWW19",
+      "title": "KOCIEWIE TERAZ · LIVE (www19) — Starogard Gdański, Okolice i Kociewie",
+      "description": "Nowoczesny portal wydarzeń wyłącznie dla Starogardu Gdańskiego, Powiatu Starogardzkiego i Kociewia. 5 styli, 5 palet kolorów, slider 3D najbliższych wydarzeń, herby instytucji i prawdziwe plakaty.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www19/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www19",
+      "thumbnail": "portfolio/thumbnails/www19.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www19.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 33 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 49,
+          "sizeKB": 7453,
+          "children": [
+            "fonts",
+            "scraped"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 63,
+          "children": [
+            "fonts.css",
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 257,
+          "children": [
+            "app.js",
+            "event-page.js",
+            "institutions.js",
+            "kociewie-data.js",
+            "slider.js"
+          ]
+        },
+        {
+          "name": "event.html",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 20
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 3,
+        "jsFiles": 5,
+        "jsonFiles": 0,
+        "totalFiles": 60,
+        "totalSizeKB": 7799,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www20",
+      "displayCode": "WWW20",
+      "title": "KociewieTeraz.pl — Kalendarz i Wydarzenia: Starogard Gdański, Okolice i Kociewie",
+      "description": "Nowoczesny regionalny kalendarz wydarzeń wyłącznie dla Starogardu Gdańskiego, Powiatu Starogardzkiego i Kociewia. Prawdziwe plakaty, zdjęcia, multimedia i opisy z lokalnych portali (SCK, Owidz, OSiR, Kociewie24).",
+      "url": "https://adrianmikigo-cloud.github.io/01/www20/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www20",
+      "thumbnail": "portfolio/thumbnails/www20.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www20.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 42 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 51,
+          "sizeKB": 7498,
+          "children": [
+            "fonts",
+            "scraped"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 56,
+          "children": [
+            "fonts.css",
+            "style.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 236,
+          "children": [
+            "app.js",
+            "event-page.js",
+            "kociewie-data.js",
+            "slider.js"
+          ]
+        },
+        {
+          "name": "event.html",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 20
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 2
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 2,
+        "jsFiles": 4,
+        "jsonFiles": 0,
+        "totalFiles": 60,
+        "totalSizeKB": 7817,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www21",
+      "displayCode": "WWW21",
+      "title": "KOCIEWIE ARENA & EVENTS — NOWOCZESNY PORTAL WYDARZEŃ SPORTOWYCH I KULTURALNYCH",
+      "description": "Nowoczesny portal wydarzeń sportowych, turniejów, biegów, koncertów i imprez plenerowych w Starogardzie Gdańskim i na Kociewiu. Duże plakaty, kalendarz i szybkie udostępnianie.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www21/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www21",
+      "thumbnail": "portfolio/thumbnails/www21.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www21.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "Leaflet Maps"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Odtwarzacz multimediów i sesji",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 54 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "45 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 129,
+          "sizeKB": 17192,
+          "children": [
+            "avif",
+            "fonts",
+            "scraped",
+            "webp"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 57,
+          "children": [
+            "fonts.css",
+            "style.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 202,
+          "children": [
+            "event-page.js",
+            "home.js",
+            "kociewie-data.js",
+            "share.js",
+            "utils.js"
+          ]
+        },
+        {
+          "name": "wydarzenia/",
+          "type": "dir",
+          "fileCount": 43,
+          "sizeKB": 402,
+          "children": [
+            "cw-koncert-swiateczny-czarna-woda-2026.html",
+            "diably-mecz-domowy-grudzien-2026.html",
+            "k24-bielawki-bieg-mikolajkowy-2026.html",
+            "k24-borzechowo-mikolajki-2026.html",
+            "k24-cztery-pory-milowania-stg-2026.html",
+            "k24-element-spektakl-tczew-2026.html",
+            "k24-filmowe-soboty-biblioteka-stg-2026.html",
+            "k24-gniew-jarmark-mikolajkowy-2026.html"
+          ]
+        },
+        {
+          "name": "event.html",
+          "type": "file",
+          "sizeKB": 9
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 24
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 45,
+        "cssFiles": 2,
+        "jsFiles": 5,
+        "jsonFiles": 0,
+        "totalFiles": 182,
+        "totalSizeKB": 17889,
+        "subpages": 45
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www22",
+      "displayCode": "WWW22",
+      "title": "KOCIEWIE PULSE · NOWOCZESNY PORTAL WYDARZEŃ, SPORTU I KULTURY 2026",
+      "description": "Wizualny portal sportowo-eventowy regionu Kociewie: wielkie plakaty wydarzeń, biegi, gale, koncerty, festiwale plenerowe, wideo i kalendarz 2026 dla Starogardu Gdańskiego, Tczewa, Świecia, Gniewu i Pelplina.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www22/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www22",
+      "thumbnail": "portfolio/thumbnails/www22.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www22.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Odtwarzacz multimediów i sesji",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 46 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "45 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 133,
+          "sizeKB": 17344,
+          "children": [
+            "avif",
+            "fonts",
+            "scraped",
+            "webp"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 66,
+          "children": [
+            "fonts.css",
+            "style.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 216,
+          "children": [
+            "event-page.js",
+            "home.js",
+            "kociewie-data.js",
+            "share.js",
+            "utils.js"
+          ]
+        },
+        {
+          "name": "wydarzenia/",
+          "type": "dir",
+          "fileCount": 43,
+          "sizeKB": 1507,
+          "children": [
+            "cw-koncert-swiateczny-czarna-woda-2026.html",
+            "diably-mecz-domowy-grudzien-2026.html",
+            "k24-bielawki-bieg-mikolajkowy-2026.html",
+            "k24-borzechowo-mikolajki-2026.html",
+            "k24-cztery-pory-milowania-stg-2026.html",
+            "k24-element-spektakl-tczew-2026.html",
+            "k24-filmowe-soboty-biblioteka-stg-2026.html",
+            "k24-gniew-jarmark-mikolajkowy-2026.html"
+          ]
+        },
+        {
+          "name": "event.html",
+          "type": "file",
+          "sizeKB": 7
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 26
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 45,
+        "cssFiles": 2,
+        "jsFiles": 5,
+        "jsonFiles": 0,
+        "totalFiles": 186,
+        "totalSizeKB": 19169,
+        "subpages": 45
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www23",
+      "displayCode": "WWW23",
+      "title": "WYDARZENIA KOCIEWIE – Kalendarz wydarzeń: Starogard Gdański, Tczew, Pelplin, Gniew, Owidz",
+      "description": "Regionalny portal i interaktywny kalendarz wydarzeń na Kociewiu. Koncerty, jarmarki, kultura, sport, teatr i imprezy rodzinne: Starogard Gdański, Tczew, Skarszewy, Pelplin, Gniew, Skórcz, Czarna Woda, Świecie i Owidz.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www23/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www23",
+      "thumbnail": "portfolio/thumbnails/www23.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www23.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "Leaflet Maps",
+        "PWA",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 9 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "80 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 144,
+          "sizeKB": 17559,
+          "children": [
+            "fonts",
+            "icons",
+            "images",
+            "posters",
+            "vendor"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 7,
+          "sizeKB": 69,
+          "children": [
+            "calendar.css",
+            "components.css",
+            "fonts.css",
+            "global.css",
+            "layout.css",
+            "responsive.css",
+            "variables.css"
+          ]
+        },
+        {
+          "name": "data/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 135,
+          "children": [
+            "categories.json",
+            "events.json",
+            "locations.json",
+            "sources.json"
+          ]
+        },
+        {
+          "name": "docs/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 16,
+          "children": [
+            "DATA_SOURCES.md",
+            "PROJECT_MAP.md"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 8,
+          "sizeKB": 147,
+          "children": [
+            "app.js",
+            "calendar.js",
+            "device.js",
+            "events.js",
+            "filters.js",
+            "search.js",
+            "social.js",
+            "theme.js"
+          ]
+        },
+        {
+          "name": "scraper/",
+          "type": "dir",
+          "fileCount": 6,
+          "sizeKB": 38,
+          "children": [
+            "deduplicate.js",
+            "github-workflow-scrape-events.yml",
+            "normalize.js",
+            "parser.js",
+            "scraper.js",
+            "sources.js"
+          ]
+        },
+        {
+          "name": "wydarzenia/",
+          "type": "dir",
+          "fileCount": 76,
+          "sizeKB": 447,
+          "children": [
+            "20-urodziny-kulturalni-czarna-woda-2026.html",
+            "34-bieg-kociewski-z-polpharma-starogard-2026.html",
+            "35-final-wosp-w-pelplinie-2027.html",
+            "aktywni-dla-stasia-kleszczewo-koscierskie-2026.html",
+            "byc-kobieta-spektakl-sck-starogard-2027.html",
+            "charytatywne-motomikolajki-starogard-2026.html",
+            "cysterski-jarmark-bozonarodzeniowy-pelplin-2026.html",
+            "cztery-pory-milowania-koncert-starogard-2026.html"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "manifest.webmanifest",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "package.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "robots.txt",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "sitemap.xml",
+          "type": "file",
+          "sizeKB": 18
+        },
+        {
+          "name": "sw.js",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
+          "name": "wybor-wygladu.html",
+          "type": "file",
+          "sizeKB": 3
+        },
+        {
+          "name": "wydarzenia.html",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "wydarzenie.html",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 80,
+        "cssFiles": 8,
+        "jsFiles": 15,
+        "jsonFiles": 5,
+        "totalFiles": 257,
+        "totalSizeKB": 18451,
+        "subpages": 80
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www28",
+      "displayCode": "WWW28",
+      "title": "PRECIZION2026 — oficjalna strona twórcy · utwory, Shorts i projekty",
+      "description": "PRECIZION2026 — niezależny polski projekt muzyczny na YouTube. Najnowsze utwory, Shorts, galeria okładek, projekty i współprace oraz kontakt biznesowy.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www28/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www28",
+      "thumbnail": "portfolio/thumbnails/www28.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www28.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "Leaflet Maps",
+        "PWA",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Integracje z API i danymi",
+        "Odtwarzacz multimediów i sesji",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 16 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "3 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 12,
+          "sizeKB": 553,
+          "children": [
+            "fonts",
+            "images"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 6,
+          "sizeKB": 63,
+          "children": [
+            "base.css",
+            "components.css",
+            "fonts.css",
+            "responsive.css",
+            "sections.css",
+            "variables.css"
+          ]
+        },
+        {
+          "name": "data/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 12,
+          "children": [
+            "videos.json"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 23,
+          "sizeKB": 103,
+          "children": [
+            "app.js",
+            "components",
+            "data",
+            "early.js",
+            "services",
+            "utils"
+          ]
+        },
+        {
+          "name": "scripts/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 33,
+          "children": [
+            "check.mjs",
+            "smoke.test.mjs",
+            "sync-youtube.mjs"
+          ]
+        },
+        {
+          "name": ".nojekyll",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "404.html",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "favicon.svg",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 32
+        },
+        {
+          "name": "manifest.webmanifest",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "package-lock.json",
+          "type": "file",
+          "sizeKB": 29
+        },
+        {
+          "name": "package.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "polityka-prywatnosci.html",
+          "type": "file",
+          "sizeKB": 6
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 9
+        },
+        {
+          "name": "robots.txt",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "sitemap.xml",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 3,
+        "cssFiles": 6,
+        "jsFiles": 26,
+        "jsonFiles": 2,
+        "totalFiles": 56,
+        "totalSizeKB": 847,
+        "subpages": 3
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www30",
+      "displayCode": "WWW30",
+      "title": "BETBOARD — Bukmacherka, Analiza Sportowa i Zarządzanie Kapitałem",
+      "description": "Platforma analityczna dla świadomych bettorów. Statystyki, tipsterzy, bankroll management i kalkulatory — wszystko w jednym miejscu.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www30/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www30",
+      "thumbnail": "portfolio/thumbnails/www30.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www30.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "Chart.js / Recharts",
+        "PWA"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Interaktywne elementy",
+        "Wykresy i kalkulatory",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 14 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Wykresy i kalkulatory",
+          "evidence": "Wizualizacja statystyk, wykresy danych lub interaktywne kalkulatory"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 102,
+          "children": [
+            "base.css",
+            "components.css",
+            "responsive.css",
+            "variables.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 14,
+          "sizeKB": 126,
+          "children": [
+            "app.js",
+            "components",
+            "data",
+            "early.js"
+          ]
+        },
+        {
+          "name": "404.html",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
+          "name": "favicon.svg",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 54
+        },
+        {
+          "name": "manifest.webmanifest",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "package.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "robots.txt",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "sitemap.xml",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 4,
+        "jsFiles": 14,
+        "jsonFiles": 1,
+        "totalFiles": 26,
+        "totalSizeKB": 291,
+        "subpages": 2
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T21:07:29+01:00"
+    }
+  ]
+}
