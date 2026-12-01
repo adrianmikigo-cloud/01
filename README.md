@@ -208,6 +208,14 @@ Statyczna strona polskiego projektu muzycznego **PRECIZION music** (@PRECIZION20
 - [`www28/js/`](www28/js/) — moduły ES: `data/siteConfig.js` (jedyny plik konfiguracji treści), `services/youtube.js` (Data API v3 z kluczem albo migawka `videosSnapshot.js` — nigdy nie rzuca), 13 komponentów, narzędzia; `scripts/sync-youtube.mjs` odświeża dane z RSS (bez klucza) lub API, `scripts/check.mjs` + `scripts/smoke.test.mjs` to audyt i 51 testów dymnych (`npm run check`, `npm test`)
 - Dane kanału pochodzą wyłącznie z publicznych stron YouTube (lista filmów, Shorts, playlisty, RSS); niepotwierdzone pozycje (e-mail, Instagram/TikTok/Facebook) są ukryte (`verified: false`) i czekają w konfiguracji — bez fikcyjnych materiałów
 
+### `www31/` — REKSIO FIGHT TEAM: Kompleksowy Redesign — 8 Układów × 7 Motywów Kolorystycznych (`www31/index.html`)
+
+Kompleksowa przebudowa oficjalnej strony **Stowarzyszenia REKSIO Fight Team Skarszewy** (licencjonowany klub PZKb, oddziały w Skarszewach i Starogardzie Gdańskim), oparta na zweryfikowanych danych klubowych, sylwetkach trenerów i 15 oryginalnych fotografiach z `www03/`:
+
+- [`www31/index.html`](www31/index.html) + [`www31/js/data/club-data.js`](www31/js/data/club-data.js) — wspólna architektura treści (zero duplikacji danych i brak inline CSS) obsługująca **8 kompletnych układów funkcjonalnych** przełączanych bez przeładowania strony: `FIGHTER PREMIUM` (domyślny), `DARK COMBAT`, `MODERN SPORT`, `EDITORIAL MAGAZINE`, `IMMERSIVE CINEMATIC`, `URBAN STREET FIGHT`, `MINIMAL PRO` oraz `DYNAMIC ARENA`
+- [`www31/css/themes.css`](www31/css/themes.css) + [`www31/css/layouts.css`](www31/css/layouts.css) — **7 kompletnych motywów kolorystycznych** (`BLACK & RED` domyślny, `BLACK & GOLD`, `DARK BLUE`, `GRAPHITE`, `WHITE & RED`, `MILITARY`, `PURPLE NEON` — łącznie **56 kombinacji układ × motyw**), dyskretny panel *Studio Wyglądu (8×7)* z miniaturami układów, próbkami barw, przyciskiem *Domyślny wygląd* oraz automatycznym zapisem w `localStorage`
+- [`www31/js/modules/`](www31/js/modules/) + [`www31/assets/`](www31/assets/) — 10 sekcji (Hero, O klubie, Dyscypliny, Dlaczego my, Trenerzy Przemysław „Reksio” Rekowski i Marina Marzena Soczek, interaktywny Grafik Skarszewy + Starogard Gdański, Galeria z Lightboxem, Turnieje i Media, Kontakt z przełączalną mapą obu sal i formularzem zapisów, Stopka), płynne animacje GSAP + ScrollTrigger + Lenis z pełnym wsparciem `prefers-reduced-motion` oraz zoptymalizowane zasoby `.webp` + `.jpg/.png`
+
 **Podgląd lokalny:**
 
 ```bash
@@ -233,9 +241,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www21/
 # http://localhost:8080/www22/
 # http://localhost:8080/www28/   (audyt: cd www28 && npm run check && npm test)
+# http://localhost:8080/www31/
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`, `/www14/`, `/www15/`, `/www16/`, `/www17/`, `/www18/`, `/www19/`, `/www20/`, `/www21/`, `/www22/` oraz `/www28/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — portfolio zbiorcze pod `/` oraz projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`–`/www22/`, `/www28/`–`/www31/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 

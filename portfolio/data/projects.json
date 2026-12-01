@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-01T22:42:01.063Z",
+  "generatedAt": "2026-12-01T23:20:20.750Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 24,
+    "totalDetected": 25,
     "publishedCount": 23,
-    "unpublishedCount": 1,
-    "thumbnailsCount": 24,
+    "unpublishedCount": 2,
+    "thumbnailsCount": 25,
     "skippedDirectories": [
       {
         "folder": "s001",
@@ -3621,6 +3621,144 @@
       "verifiedOnline": true,
       "verificationMethod": "github-pages-api",
       "lastUpdated": "2026-12-01T21:07:29+01:00"
+    },
+    {
+      "folder": "www31",
+      "displayCode": "WWW31",
+      "title": "REKSIO FIGHT TEAM — Boks · Kickboxing PZKb · Kettlebell | Skarszewy & Starogard Gdański",
+      "description": "Stowarzyszenie REKSIO Fight Team Skarszewy — licencjonowany klub Polskiego Związku Kickboxingu. Boks, Kickboxing, Kettlebell, Fitness i sekcje dziecięce pod okiem Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www31/",
+      "repoUrl": null,
+      "thumbnail": "portfolio/thumbnails/www31.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www31.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "GSAP",
+        "Motion & Lenis"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 52 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 31,
+          "sizeKB": 4789,
+          "children": [
+            "druzyna-worki.jpg",
+            "druzyna-worki.webp",
+            "favicon.svg",
+            "galeria-druzyna.jpg",
+            "galeria-druzyna.webp",
+            "galeria-dzieci.jpg",
+            "galeria-dzieci.webp",
+            "galeria-gromda-win.jpg"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 69,
+          "children": [
+            "base.css",
+            "components.css",
+            "layouts.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 12,
+          "sizeKB": 242,
+          "children": [
+            "app.js",
+            "config",
+            "data",
+            "modules",
+            "theme-init.js",
+            "vendor"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 14
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 2
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 4,
+        "jsFiles": 12,
+        "jsonFiles": 0,
+        "totalFiles": 49,
+        "totalSizeKB": 5115,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-01T23:15:39.582Z"
     }
   ]
 }
