@@ -1,0 +1,365 @@
+/* ==========================================================================
+   PRECIZION2026 — RESPONSYWNOŚĆ (mobile-first → 2K/4K)
+   Breakpointy: 520 · 768 · 1024 · 1280 · 1800
+   ========================================================================== */
+
+/* --------------------------------------------- ≤ 380 px (małe telefony: iPhone SE, 320 px) */
+
+@media (max-width: 380px) {
+  /* Długie etykiety przycisków mogą się zawijać — żaden przycisk nie rozszerza strony */
+  .btn {
+    white-space: normal;
+    text-align: center;
+    line-height: 1.25;
+  }
+
+  .brand {
+    gap: 10px;
+    font-size: 1.1rem;
+  }
+
+  .hero__actions .btn {
+    width: 100%;
+    padding-inline: 16px;
+  }
+
+  .btn--lg {
+    min-height: 52px;
+  }
+}
+
+/* ------------------------------------------------------ ≥ 520 px (duże telefony, małe tablety) */
+
+@media (min-width: 520px) {
+  .stats__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .about__highlights {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .video-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .collab__options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .social__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form__row {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .hero__actions .btn {
+    flex: 0 0 auto;
+  }
+
+  .shorts-scroller {
+    --gap: 16px;
+  }
+
+  .short-card {
+    width: min(44vw, 230px);
+  }
+
+  .short-card__media {
+    max-height: none;
+  }
+}
+
+/* ------------------------------------------------------ ≥ 768 px (tablety) */
+
+@media (min-width: 768px) {
+  .section__head--row {
+    grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+    align-items: end;
+  }
+
+  .section__head--row .section__lead {
+    justify-self: end;
+  }
+
+  .gallery {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    grid-auto-rows: 160px;
+  }
+
+  .tile--large {
+    grid-column: span 2;
+    grid-row: span 2;
+  }
+
+  .tile--wide,
+  .tile--banner {
+    grid-column: span 2;
+  }
+
+  .projects__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .contact__grid {
+    grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  }
+
+  .footer__grid {
+    grid-template-columns: 1.4fr 1fr 1fr;
+  }
+
+  .about__facts {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .shorts-hint,
+  .shorts__hint {
+    display: block;
+  }
+}
+
+/* ------------------------------------------------------ ≥ 1024 px (laptopy) */
+
+@media (min-width: 1024px) {
+  :root {
+    --header-h: 80px;
+  }
+
+  .site-nav {
+    display: block;
+  }
+
+  .site-header__cta {
+    display: inline-flex;
+  }
+
+  .menu-toggle {
+    display: none;
+  }
+
+  .mobile-menu {
+    display: none;
+  }
+
+  /* Hero: dwie kolumny — treść po lewej, najnowsza premiera po prawej */
+  .hero {
+    padding-bottom: 48px;
+  }
+
+  .hero__inner {
+    grid-template-columns: minmax(0, 1.25fr) minmax(320px, 0.75fr);
+    align-items: end;
+    gap: 40px;
+    padding-bottom: 24px;
+  }
+
+  .hero__content {
+    gap: 22px;
+  }
+
+  .hero__latest {
+    align-self: end;
+  }
+
+  .hero__scroll {
+    position: absolute;
+    left: var(--gutter);
+    bottom: 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-size: var(--text-xs);
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    color: var(--text-faint);
+  }
+
+  .hero__scroll::before {
+    content: "";
+    width: 44px;
+    height: 1px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+  }
+
+  .stats__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .about__grid {
+    grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+    gap: 56px;
+  }
+
+  .video-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+  }
+
+  .featured__scroller > * {
+    flex-basis: 400px;
+  }
+
+  .collab__inner {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    align-items: start;
+  }
+
+  .collab__cta {
+    grid-column: 1 / -1;
+  }
+
+  .collab__options {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .social__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .gallery {
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    grid-auto-rows: 170px;
+    gap: 12px;
+  }
+
+  .tile--large {
+    grid-column: span 6;
+    grid-row: span 2;
+  }
+
+  .tile--tall {
+    grid-column: span 3;
+    grid-row: span 2;
+  }
+
+  .tile--wide {
+    grid-column: span 6;
+    grid-row: span 1;
+  }
+
+  .tile--normal {
+    grid-column: span 3;
+    grid-row: span 1;
+  }
+
+  .tile--banner {
+    grid-column: span 12;
+    grid-row: span 1;
+  }
+
+  .short-card {
+    width: 220px;
+  }
+
+  .short-card--cta {
+    width: 220px;
+  }
+}
+
+/* ------------------------------------------------------ ≥ 1280 px (desktop Full HD) */
+
+@media (min-width: 1280px) {
+  .hero__inner {
+    gap: 64px;
+  }
+
+  .video-grid {
+    gap: 24px;
+  }
+
+  .featured__scroller > * {
+    flex-basis: 440px;
+  }
+}
+
+/* ------------------------------------------------------ ≥ 1800 px (2K / 4K) */
+
+@media (min-width: 1800px) {
+  :root {
+    --container: 1600px;
+    --container-narrow: 1100px;
+    --gutter: 56px;
+    --text-base: 1.0625rem;
+    --text-md: 1.1875rem;
+    --section-y: clamp(120px, 9vw, 200px);
+  }
+
+  .video-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .gallery {
+    grid-auto-rows: 210px;
+  }
+
+  .social__grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .projects__grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .short-card,
+  .short-card--cta {
+    width: 260px;
+  }
+
+  .hero__bg picture,
+  .hero__bg img {
+    object-position: 70% 50%;
+  }
+}
+
+/* ------------------------------------------------------ Wysokie telefony w pionie */
+
+@media (max-width: 1023px) and (orientation: portrait) and (min-height: 760px) {
+  .hero {
+    padding-top: calc(var(--header-h) + 40px);
+  }
+
+  .hero__inner {
+    gap: 28px;
+  }
+}
+
+/* ------------------------------------------------------ Krótkie ekrany (landscape na telefonie) */
+
+@media (max-width: 1023px) and (orientation: landscape) and (max-height: 520px) {
+  .hero {
+    min-height: auto;
+    padding-top: calc(var(--header-h) + 16px);
+    padding-bottom: 24px;
+  }
+
+  .hero__title {
+    font-size: clamp(2.6rem, 10vw, 5rem);
+  }
+
+  .mobile-menu__link {
+    min-height: 48px;
+    font-size: 1.5rem;
+  }
+}
+
+/* ------------------------------------------------------ Tryb druku */
+
+@media print {
+  .site-header,
+  .mobile-menu,
+  .hero__bg,
+  .to-top,
+  .player,
+  .ticker,
+  .contact__form {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+}
