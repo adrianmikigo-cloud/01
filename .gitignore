@@ -3,5 +3,6 @@ node_modules/
 s003/node_modules
 s003/build/
 
-# duże pliki wideo (produkowane przez s003/tools/render.sh, ~15 min renderu)
-s003/*.mp4
+# artefakty renderu (segmenty, master) — odtwarzalne przez s003/tools/render.sh
+s003/build/seg/
+s003/build/*.mp4
