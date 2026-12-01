@@ -36,10 +36,11 @@ export function initAnimations() {
             statEls.forEach((el) => {
               const target = Number(el.dataset.statTarget || 0);
               const suffix = el.dataset.statSuffix || '';
-              const start = performance.now();
+              let start = null;
               const dur = 1100;
               const step = (now) => {
-                const p = Math.min(1, (now - start) / dur);
+                if (start === null) start = now;
+                const p = Math.min(1, Math.max(0, (now - start) / dur));
                 const eased = 1 - Math.pow(1 - p, 3);
                 el.textContent = `${Math.round(target * eased)}${suffix}`;
                 if (p < 1) requestAnimationFrame(step);
