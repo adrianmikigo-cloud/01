@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>W OTCHŁANI PUSTKI — 30 ujęć | Portfolio wideo</title>
+  <meta name="description" content="Portfolio 30 filmowych ujęć stworzonych wyłącznie z materiału W01: zbliżenia, akcja, ujęcia filmowe, efekty i przejścia. Oglądaj i pobieraj pliki MP4.">
+  <meta name="theme-color" content="#0b0b0d">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="W OTCHŁANI PUSTKI — 30 ujęć">
+  <meta property="og:description" content="30 filmowych ujęć z materiału W01. Podgląd online i pobieranie MP4, planszy kontaktowej oraz dokumentacji.">
+  <meta property="og:image" content="assets/hero.jpg">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230b0b0d'/%3E%3Cpath d='M24 18l22 14-22 14z' fill='%23e8b86d'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="assets/data.js" defer></script>
+  <script src="assets/sources.js" defer></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#ujecia">Przejdź do galerii ujęć</a>
+
+  <header class="topbar" id="top">
+    <a class="brand" href="#top" aria-label="W Otchłani Pustki — strona główna">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span>W OTCHŁANI PUSTKI</span>
+      <span class="brand__sub">/ 30 UJĘĆ</span>
+    </a>
+    <nav class="nav" aria-label="Główna nawigacja">
+      <a href="#zrodla">Oryginały W01</a>
+      <a href="#ujecia">Ujęcia</a>
+      <a href="#materialy">Materiały</a>
+      <a class="nav__cta" href="downloads/WYNIKI_30_UJEC.zip" download>Pobierz wszystko</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__media" aria-hidden="true">
+        <img src="assets/hero.jpg" alt="" fetchpriority="high">
+      </div>
+      <div class="hero__content">
+        <p class="eyebrow">Portfolio wideo · materiał źródłowy W01</p>
+        <h1 id="hero-title">30 ujęć.<br><span>Jedna opowieść.</span></h1>
+        <p class="hero__lead">Filmowe portfolio stworzone wyłącznie z istniejących nagrań: zbliżenia, emocje, ruch, światło i rytm. Bez generowanych scen i bez zmian tożsamości bohaterów.</p>
+        <div class="hero__actions">
+          <a class="button button--primary" href="#zrodla">Obejrzyj oryginalne W01</a>
+          <a class="button button--ghost" href="downloads/WYNIKI_30_UJEC.zip" download>Pobierz pakiet <span data-zip-size></span></a>
+        </div>
+        <dl class="stats">
+          <div><dt>30</dt><dd>odrębnych ujęć</dd></div>
+          <div><dt data-total-duration>—</dt><dd>łączny czas ujęć</dd></div>
+          <div><dt>8 + MP3</dt><dd>oryginały W01</dd></div>
+          <div><dt>24 fps</dt><dd>H.264 · Full HD</dd></div>
+        </dl>
+      </div>
+    </section>
+
+
+    <section class="section gallery-section" id="ujecia" aria-labelledby="ujecia-title">
+      <div class="section__head section__head--row">
+        <div>
+          <p class="eyebrow">Galeria · 01—30</p>
+          <h2 id="ujecia-title">Wszystkie ujęcia</h2>
+        </div>
+        <p class="gallery-count" id="gallery-count" aria-live="polite"></p>
+      </div>
+
+      <div class="toolbar" role="region" aria-label="Filtrowanie ujęć">
+        <div class="filters" role="group" aria-label="Kategoria">
+          <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">Wszystkie <span>30</span></button>
+          <button class="chip" type="button" data-filter="close" aria-pressed="false">Zbliżenia i emocje <span>8</span></button>
+          <button class="chip" type="button" data-filter="action" aria-pressed="false">Akcja i ruch <span>8</span></button>
+          <button class="chip" type="button" data-filter="cinema" aria-pressed="false">Ujęcia filmowe <span>7</span></button>
+          <button class="chip" type="button" data-filter="fx" aria-pressed="false">Efekty i przejścia <span>7</span></button>
+        </div>
+        <div class="toolbar__row">
+          <label class="search">
+            <span class="visually-hidden">Szukaj ujęcia</span>
+            <input id="search" type="search" placeholder="Szukaj: oczy, uśmiech, slow motion…" autocomplete="off">
+          </label>
+          <div class="filters filters--small" role="group" aria-label="Format kadru">
+            <button class="chip is-active" type="button" data-orientation="all" aria-pressed="true">Każdy kadr</button>
+            <button class="chip" type="button" data-orientation="landscape" aria-pressed="false">Poziomy 16:9</button>
+            <button class="chip" type="button" data-orientation="portrait" aria-pressed="false">Pionowy 9:16</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="grid" id="shots-grid"></div>
+      <p class="empty" id="empty-state" hidden>Brak ujęć pasujących do wybranych filtrów.</p>
+    </section>
+
+
+    <section class="section sources" id="zrodla" aria-labelledby="zrodla-title">
+      <div class="section__head section__head--row">
+        <div>
+          <p class="eyebrow">Materiał źródłowy · 8 plików</p>
+          <h2 id="zrodla-title">Oryginalne wideo W01</h2>
+          <p>Niezmienione nagrania, z których powstały wszystkie ujęcia. Bez montażu, bez zmian i bez dodanej muzyki.</p>
+        </div>
+        <a class="button button--ghost" href="downloads/W01_ORIGINALY.zip" download>Pobierz oryginały W01 · <span data-source-zip-size></span></a>
+      </div>
+      <div class="grid sources-grid" id="sources-grid"></div>
+      <p class="empty" id="sources-empty" hidden>Nie udało się wczytać listy materiałów źródłowych.</p>
+    </section>
+
+    <section class="section materials" id="materialy" aria-labelledby="materialy-title">
+      <div class="section__head">
+        <p class="eyebrow">Do pobrania</p>
+        <h2 id="materialy-title">Materiały i dokumentacja</h2>
+        <p>Oryginalne pliki W01 są udostępnione bez zmian. Wszystkie ujęcia wynikowe są w formacie H.264 / yuv420p, 24 fps.</p>
+      </div>
+      <div class="downloads">
+        <a class="download-card" href="downloads/WYNIKI_30_UJEC.zip" download>
+          <span class="download-card__icon" aria-hidden="true">↓</span>
+          <span class="download-card__body"><strong>Cały pakiet ZIP</strong><small>30 ujęć + CONTACT_SHEET + dokumentacja · <span data-zip-size></span></small></span>
+        </a>
+        <a class="download-card" href="assets/contact-sheet.jpg" download="CONTACT_SHEET.jpg">
+          <span class="download-card__icon" aria-hidden="true">▦</span>
+          <span class="download-card__body"><strong>Plansza kontaktowa</strong><small>CONTACT_SHEET.jpg · wszystkie 30 kadrów · 2436×1662</small></span>
+        </a>
+        <a class="download-card" href="../WYNIKI_30_UJEC/SHOT_LIST.txt" download>
+          <span class="download-card__icon" aria-hidden="true">≡</span>
+          <span class="download-card__body"><strong>Lista ujęć</strong><small>SHOT_LIST.txt · opisy, techniki, źródła i czasy</small></span>
+        </a>
+        <a class="download-card" href="../WYNIKI_30_UJEC/SOURCE_TIMECODES.txt" download>
+          <span class="download-card__icon" aria-hidden="true">⌗</span>
+          <span class="download-card__body"><strong>Timecody źródłowe</strong><small>SOURCE_TIMECODES.txt · dokładne znaczniki W01</small></span>
+        </a>
+        <a class="download-card" href="downloads/WYNIKI_30_UJEC_dokumenty.zip" download>
+          <span class="download-card__icon" aria-hidden="true">⇩</span>
+          <span class="download-card__body"><strong>Dokumenty ZIP</strong><small>Plansza + SHOT_LIST + SOURCE_TIMECODES · 640 KB</small></span>
+        </a>
+        <a class="download-card" href="downloads/W01_ORIGINALY.zip" download>
+          <span class="download-card__icon" aria-hidden="true">⧉</span>
+          <span class="download-card__body"><strong>Oryginalne materiały W01</strong><small>8 plików MP4 z katalogu w01 · <span data-source-zip-size></span></small></span>
+        </a>      </div>
+      <figure class="contact-sheet">
+        <a href="assets/contact-sheet.jpg" target="_blank" rel="noopener">
+          <img src="assets/contact-sheet.jpg" alt="Plansza kontaktowa wszystkich 30 ujęć" loading="lazy">
+        </a>
+        <figcaption>Plansza kontaktowa — kliknij, aby otworzyć w pełnym rozmiarze.</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p><strong>W OTCHŁANI PUSTKI</strong> · 30 ujęć z materiału W01</p>
+    <p>Wyłącznie istniejące nagrania · 24 fps · H.264 / AAC · <a href="#top">Do góry ↑</a></p>
+  </footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox__backdrop" data-close></div>
+    <div class="lightbox__panel">
+      <button class="lightbox__close" id="lightbox-close" type="button" data-close aria-label="Zamknij podgląd">×</button>
+      <div class="lightbox__stage" id="lightbox-stage"></div>
+      <div class="lightbox__info">
+        <div class="lightbox__meta">
+          <p class="eyebrow" id="lightbox-category"></p>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-desc"></p>
+          <p class="lightbox__tech" id="lightbox-tech"></p>
+        </div>
+        <div class="lightbox__actions">
+          <button class="icon-button" id="prev-shot" type="button" aria-label="Poprzednie ujęcie">←</button>
+          <button class="icon-button" id="next-shot" type="button" aria-label="Następne ujęcie">→</button>
+          <a class="button button--primary" id="lightbox-download" href="#" download>Pobierz MP4</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

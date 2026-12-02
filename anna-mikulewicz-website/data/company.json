@@ -1,0 +1,103 @@
+{
+  "brand": {
+    "name": "LAZZA",
+    "tagline": "Irakijski Street Food · Hamburg Heimfeld",
+    "shortDescription": "Familiengeführter irakischer Grill-Imbiss in Hamburg-Heimfeld: Kebab, Falafel, Tashreeb und Smash Burger – halal, frisch zubereitet, zum Mitnehmen und zur Lieferung.",
+    "since": null,
+    "category": "Döner-/Kebab-Restaurant · Irakische Küche · Halal",
+    "priceLevel": "€ (ca. 6 € pro Person)"
+  },
+  "contact": {
+    "phone": "+49 177 4443587",
+    "phoneHref": "tel:+491774443587",
+    "street": "Haakestraße 3A",
+    "postalCode": "21075",
+    "city": "Hamburg",
+    "district": "Heimfeld (Harburg)",
+    "country": "Deutschland",
+    "email": null,
+    "emailNote": "Keine öffentlich bestätigte E-Mail-Adresse derzeit – Kontaktaufnahme über Telefon.",
+    "mapsUrl": "https://maps.app.goo.gl/k9zoQzENhgUc4GtVA",
+    "mapsEmbed": "https://maps.google.com/maps?q=Haakestra%C3%9Fe%203A%2C%2021075%20Hamburg&z=17&output=embed",
+    "geo": { "lat": 53.4636056, "lng": 9.9675216 }
+  },
+  "hours": {
+    "note": "Öffnungszeiten laut Google-Maps-Eintrag (Stand: 01.12.2026). Der TikTok-Kanal nennt abweichend 14–21 Uhr – bei wichtigen Besuchen bitte kurz anrufen.",
+    "verifiedSource": "google-maps",
+    "days": [
+      { "day": "Montag", "value": "geschlossen", "closed": true },
+      { "day": "Dienstag", "value": "12:00 – 21:00", "closed": false },
+      { "day": "Mittwoch", "value": "12:00 – 21:00", "closed": false },
+      { "day": "Donnerstag", "value": "12:00 – 21:00", "closed": false },
+      { "day": "Freitag", "value": "12:00 – 21:00", "closed": false },
+      { "day": "Samstag", "value": "12:00 – 21:00", "closed": false },
+      { "day": "Sonntag", "value": "12:00 – 21:00", "closed": false }
+    ]
+  },
+  "links": {
+    "google": "https://maps.app.goo.gl/k9zoQzENhgUc4GtVA",
+    "tiktok": "https://www.tiktok.com/@lazze.food",
+    "ubereats": "https://www.ubereats.com/de/neighborhood/heimfeld-hamburg-hh",
+    "lieferando": "https://www.lieferando.de/lieferservice/doener/hamburg-21075",
+    "facebook": null,
+    "instagram": null
+  },
+  "ratings": {
+    "google": { "value": 4.8, "count": 131, "source": "Google Maps" },
+    "coolibri": { "value": 8.8, "count": 101, "source": "coolibri.de", "positiveShare": "90 %" },
+    "lieferando": { "value": 3.3, "count": 9, "source": "Lieferando.de" }
+  },
+  "features": [
+    { "icon": "halal", "title": "Halal", "text": "Halal zertifiziertes Fleisch, ohne Kompromisse." },
+    { "icon": "flame", "title": "Frisch vom Grill", "text": "Kebab und Falafel werden auf Bestellung zubereitet." },
+    { "icon": "leaf", "title": "Vegetarisch & vegan", "text": "Falafel, Tashreeb und Salate auch ohne Fleisch." },
+    { "icon": "bag", "title": "Mitnehmen & Lieferung", "text": "Abholung im Laden oder Bestellung über die Lieferdienste." }
+  ],
+  "story": [
+    {
+      "title": "Irakische Küche im Herzen Heimfelds",
+      "text": "LAZZA steht für die Alltagsküche aus Bagdad und Mossul: Kebab vom Grill, Falafel aus frischer Kichererbse, Tashreeb mit Fladenbrot und Brühe. Zubereitet im kleinen Laden an der Haakestraße 3A – wenige Minuten von der TU Hamburg entfernt."
+    },
+    {
+      "title": "Ein Familienbetrieb",
+      "text": "In den Google-Rezensionen taucht auffällig oft dieselbe Formulierung auf: ‚family business‘, ‚nice owner‘, ‚freundlicher Chef‘. Wer hier isst, wird vom Inhaber persönlich bedient – viele Gäste kommen darum regelmäßig wieder."
+    },
+    {
+      "title": "Qualität, die Bewertungen bestätigen",
+      "text": "4,8 von 5 Sternen bei 131 Google-Bewertungen und 8,8 von 10 Punkten bei coolibri ist für einen kleinen Imbiss außergewöhnlich. Häufig gelobt: Geschmack, Sauberkeit, Preis-Leistung und Freundlichkeit."
+    }
+  ],
+  "usps": [
+    "4,8 von 5 Sternen bei 131 Google-Bewertungen",
+    "Halal – Fleisch und Saucen ohne Zusätze",
+    "Frisch zubereitet, nicht aufgewärmt",
+    "Vegetarische und vegane Gerichte",
+    "Lieferung über Lieferando & Uber Eats",
+    "Fairer Preis: im Schnitt ca. 6 € pro Person"
+  ],
+  "areas": [
+    "Hamburg-Heimfeld",
+    "Harburg",
+    "Wilstorf",
+    "Sinstorf",
+    "Neugraben-Fischbek",
+    "Hausbruch"
+  ],
+  "meta": {
+    "language": "de",
+    "lastResearchUpdate": "2026-12-02",
+    "verifiedFacts": [
+      "Name, Kategorie, Adresse, Telefonnummer und Öffnungszeiten: Google-Maps-Eintrag (abgerufen am 02.12.2026)",
+      "Bewertung 4,8/5 bei 131 Rezensionen: Google Maps",
+      "Speisen (Kass, Tashreeb, Falafel, Omba, Timman wa Fasolia, Smash Burger): TikTok-Kanal @lazze.food",
+      "Halal, Lieferung über Lieferando & Uber Eats: Lieferando.de / Uber Eats Einträge"
+    ],
+    "unverifiedFacts": [
+      "E-Mail-Adresse: keine öffentlich auffindbare Adresse – Kontakt daher nur telefonisch",
+      "Inhabername 'Anna Mikulewicz': konnte nicht mit LAZZA in Verbindung gebracht werden (Arbeitsname aus dem Auftrag)",
+      "Einzelne Preise (4,99 € Kass / 3,50 € Falafel-Teller): nur über TikTok-Beschreibungen auffindbar, nicht offiziell bestätigt",
+      "Website: im Google-Eintrag nicht hinterlegt – diese Seite ist der erste offizielle Webauftritt",
+      "Instagram/Facebook: keine verifizierbaren offiziellen Profile gefunden"
+    ]
+  }
+}

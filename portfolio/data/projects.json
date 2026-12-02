@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T18:47:46.757Z",
+  "generatedAt": "2026-12-02T18:36:59.777Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 28,
-    "publishedCount": 28,
+    "totalDetected": 30,
+    "publishedCount": 30,
     "unpublishedCount": 0,
-    "thumbnailsCount": 28,
+    "thumbnailsCount": 30,
     "skippedDirectories": [
       {
         "folder": "BielonS001",
@@ -29,12 +29,172 @@
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       },
       {
-        "folder": "w10",
+        "folder": "WYNIKI_30_UJEC",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       }
     ]
   },
   "projects": [
+    {
+      "folder": "anna-mikulewicz-website",
+      "displayCode": "ANNA-MIKULEWICZ-WEBSITE",
+      "title": "LAZZA · Irakischer Kebab & Falafel in Hamburg-Heimfeld",
+      "description": "LAZZA in Hamburg-Heimfeld: irakischer Kebab, Falafel, Tashreeb und Smash Burger – halal, frisch zubereitet. Haakestraße 3A, Di–So 12–21 Uhr, Lieferung über Lieferando & Uber Eats.",
+      "url": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/anna-mikulewicz-website",
+      "thumbnail": "portfolio/thumbnails/anna-mikulewicz-website.webp",
+      "thumbnailFallback": "portfolio/thumbnails/anna-mikulewicz-website.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 8,
+          "sizeKB": 1355,
+          "children": [
+            "img"
+          ]
+        },
+        {
+          "name": "config/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 5,
+          "children": [
+            "layouts.js",
+            "themes.js"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 52,
+          "children": [
+            "base.css",
+            "components.css",
+            "layouts.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "data/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 14,
+          "children": [
+            "company.json",
+            "faq.json",
+            "gallery.json",
+            "menu.json",
+            "reviews.json"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 9,
+          "sizeKB": 55,
+          "children": [
+            "animations.js",
+            "data.js",
+            "form.js",
+            "gallery.js",
+            "icons.js",
+            "main.js",
+            "sections.js",
+            "store.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 7
+        },
+        {
+          "name": "RESEARCH.md",
+          "type": "file",
+          "sizeKB": 7
+        },
+        {
+          "name": "SOURCES.md",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 4,
+        "jsFiles": 11,
+        "jsonFiles": 5,
+        "totalFiles": 32,
+        "totalSizeKB": 1501,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-02T17:57:50Z"
+    },
     {
       "folder": "g001",
       "displayCode": "G001",
@@ -191,8 +351,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-02T00:14:53Z"
     },
     {
       "folder": "m001",
@@ -274,8 +434,115 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-02T00:56:51Z"
+    },
+    {
+      "folder": "ujecia",
+      "displayCode": "UJECIA",
+      "title": "W OTCHŁANI PUSTKI — 30 ujęć | Portfolio wideo",
+      "description": "Portfolio 30 filmowych ujęć stworzonych wyłącznie z materiału W01: zbliżenia, akcja, ujęcia filmowe, efekty i przejścia. Oglądaj i pobieraj pliki MP4.",
+      "url": "https://adrianmikigo-cloud.github.io/01/ujecia/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/ujecia",
+      "thumbnail": "portfolio/thumbnails/ujecia.webp",
+      "thumbnailFallback": "portfolio/thumbnails/ujecia.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 3 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 46,
+          "sizeKB": 1487,
+          "children": [
+            "app.js",
+            "contact-sheet.jpg",
+            "data.js",
+            "data.json",
+            "hero.jpg",
+            "source-thumbs",
+            "sources.js",
+            "sources.json"
+          ]
+        },
+        {
+          "name": "downloads/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 104785,
+          "children": [
+            "W01_ORIGINALY.zip",
+            "WYNIKI_30_UJEC.zip",
+            "WYNIKI_30_UJEC_dokumenty.zip"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 10
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 3,
+        "jsonFiles": 2,
+        "totalFiles": 47,
+        "totalSizeKB": 1497,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-02T18:19:48Z"
     },
     {
       "folder": "www01",
@@ -368,8 +635,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T12:25:53Z"
     },
     {
       "folder": "www02",
@@ -462,8 +729,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T13:16:31Z"
     },
     {
       "folder": "www03",
@@ -572,8 +839,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T14:35:42Z"
     },
     {
       "folder": "www04",
@@ -699,8 +966,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T15:34:56Z"
     },
     {
       "folder": "www05",
@@ -832,8 +1099,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T16:17:04Z"
     },
     {
       "folder": "www06",
@@ -965,8 +1232,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T16:42:25Z"
     },
     {
       "folder": "www07",
@@ -1098,8 +1365,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T17:08:48Z"
     },
     {
       "folder": "www08",
@@ -1224,8 +1491,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T17:37:09Z"
     },
     {
       "folder": "www09",
@@ -1353,8 +1620,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T18:13:56Z"
     },
     {
       "folder": "www11",
@@ -1503,8 +1770,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T18:55:36Z"
     },
     {
       "folder": "www13",
@@ -1635,8 +1902,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T19:17:10Z"
     },
     {
       "folder": "www14",
@@ -1785,8 +2052,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T19:50:29Z"
     },
     {
       "folder": "www15",
@@ -1940,8 +2207,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T20:29:42Z"
     },
     {
       "folder": "www16",
@@ -2108,8 +2375,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T20:53:16Z"
     },
     {
       "folder": "www17",
@@ -2360,8 +2627,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T11:59:21Z"
     },
     {
       "folder": "www18",
@@ -2501,8 +2768,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T13:43:42Z"
     },
     {
       "folder": "www19",
@@ -2644,8 +2911,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T15:30:09Z"
     },
     {
       "folder": "www20",
@@ -2785,8 +3052,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T15:58:55Z"
     },
     {
       "folder": "www21",
@@ -2951,8 +3218,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T16:38:26Z"
     },
     {
       "folder": "www22",
@@ -3121,8 +3388,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T17:20:07Z"
     },
     {
       "folder": "www23",
@@ -3369,8 +3636,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T18:44:50Z"
     },
     {
       "folder": "www28",
@@ -3569,8 +3836,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T16:00:15Z"
     },
     {
       "folder": "www30",
@@ -3714,8 +3981,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T17:42:02Z"
     },
     {
       "folder": "www31",
@@ -3852,8 +4119,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T23:23:43Z"
     },
     {
       "folder": "www32",
@@ -4081,8 +4348,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T00:57:41+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T23:58:20Z"
     },
     {
       "folder": "www33",
@@ -4224,8 +4491,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T17:11:44+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-02T17:11:44Z"
     }
   ]
 }
