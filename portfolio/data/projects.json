@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T00:06:31.900Z",
+  "generatedAt": "2026-12-02T00:10:13.498Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 26,
+    "totalDetected": 25,
     "publishedCount": 25,
-    "unpublishedCount": 1,
+    "unpublishedCount": 0,
     "thumbnailsCount": 25,
     "skippedDirectories": [
       {
@@ -19,169 +19,14 @@
       {
         "folder": "s010",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "w01",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       }
     ]
   },
   "projects": [
-    {
-      "folder": "g001",
-      "displayCode": "G001",
-      "title": "PRECIZION music — Kompletny System Identyfikacji, Kolekcja & Kampania 360° (g001)",
-      "description": "Kompletny system identyfikacji wizualnej, projekt 3 kolekcji odzieży i akcesoriów, sesja realistycznych mockupów, pełna biblioteka grafik reklamowych i social media, 20-stronicowy Brand Book PDF oraz dokumentacja strategiczna…",
-      "url": "https://adrianmikigo-cloud.github.io/01/g001/",
-      "repoUrl": null,
-      "thumbnail": "portfolio/thumbnails/g001.webp",
-      "thumbnailFallback": "portfolio/thumbnails/g001.jpg",
-      "hasThumbnail": true,
-      "entryFile": "index.html",
-      "redirectTarget": null,
-      "technologies": [
-        "HTML5",
-        "CSS3",
-        "CSS Variables",
-        "JSON Data"
-      ],
-      "features": [
-        "Responsywny design",
-        "Nawigacja",
-        "Kalendarz"
-      ],
-      "featureDetails": [
-        {
-          "name": "Responsywny design",
-          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
-        },
-        {
-          "name": "Nawigacja",
-          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
-        },
-        {
-          "name": "Kalendarz",
-          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
-        }
-      ],
-      "structure": [
-        {
-          "name": "APPAREL/",
-          "type": "dir",
-          "fileCount": 40,
-          "sizeKB": 2342,
-          "children": [
-            "ACCESSORIES",
-            "CAPS",
-            "HOODIES",
-            "MOCKUPS",
-            "TSHIRTS"
-          ]
-        },
-        {
-          "name": "BRAND_BOOK/",
-          "type": "dir",
-          "fileCount": 2,
-          "sizeKB": 5119,
-          "children": [
-            "Brand_Book_Kompletna_Specyfikacja_PL.md",
-            "PRECIZION_Music_Brand_Book_2026.pdf"
-          ]
-        },
-        {
-          "name": "BRAND_IDENTITY/",
-          "type": "dir",
-          "fileCount": 101,
-          "sizeKB": 2674,
-          "children": [
-            "COLORS",
-            "ICONS",
-            "LOGO",
-            "LOGO_VARIANTS",
-            "PATTERNS",
-            "TYPOGRAPHY"
-          ]
-        },
-        {
-          "name": "CAMPAIGN_STRATEGY/",
-          "type": "dir",
-          "fileCount": 5,
-          "sizeKB": 64,
-          "children": [
-            "01_Strategia_Marketingowa_PRECIZION.md",
-            "02_Trzy_Koncepcje_Kampanii_Reklamowych.md",
-            "03_Kalendarz_Social_Media_90_Dni.md",
-            "04_Kampanie_Reklam_Platnych_Ads.md",
-            "05_Gotowe_Teksty_Reklamowe_Copywriting.md"
-          ]
-        },
-        {
-          "name": "CAREER_PATH/",
-          "type": "dir",
-          "fileCount": 1,
-          "sizeKB": 9,
-          "children": [
-            "Sciezka_Rozwoju_Marki_i_Kariery_PRECIZION.md"
-          ]
-        },
-        {
-          "name": "EXPORTS/",
-          "type": "dir",
-          "fileCount": 19,
-          "sizeKB": 13705,
-          "children": [
-            "PRINT_PDF",
-            "PSD",
-            "WEB_WEBP"
-          ]
-        },
-        {
-          "name": "MARKETING/",
-          "type": "dir",
-          "fileCount": 28,
-          "sizeKB": 4118,
-          "children": [
-            "ADVERTISEMENTS",
-            "BANNERS",
-            "CAMPAIGNS",
-            "POSTERS"
-          ]
-        },
-        {
-          "name": "SOCIAL_MEDIA/",
-          "type": "dir",
-          "fileCount": 35,
-          "sizeKB": 3459,
-          "children": [
-            "FACEBOOK",
-            "INSTAGRAM",
-            "LINKEDIN",
-            "TIKTOK",
-            "YOUTUBE"
-          ]
-        },
-        {
-          "name": "index.html",
-          "type": "file",
-          "sizeKB": 26
-        },
-        {
-          "name": "README.md",
-          "type": "file",
-          "sizeKB": 6
-        }
-      ],
-      "stats": {
-        "htmlFiles": 1,
-        "cssFiles": 1,
-        "jsFiles": 0,
-        "jsonFiles": 1,
-        "totalFiles": 233,
-        "totalSizeKB": 31522,
-        "subpages": 1
-      },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:29:48.610Z"
-    },
     {
       "folder": "www01",
       "displayCode": "WWW01",
@@ -273,8 +118,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T12:25:53Z"
     },
     {
       "folder": "www02",
@@ -367,8 +212,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T13:16:31Z"
     },
     {
       "folder": "www03",
@@ -477,8 +322,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T14:35:42Z"
     },
     {
       "folder": "www04",
@@ -604,8 +449,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T15:34:56Z"
     },
     {
       "folder": "www05",
@@ -737,8 +582,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T16:17:04Z"
     },
     {
       "folder": "www06",
@@ -870,8 +715,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T16:42:25Z"
     },
     {
       "folder": "www07",
@@ -1003,8 +848,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T17:08:48Z"
     },
     {
       "folder": "www08",
@@ -1129,8 +974,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T17:37:09Z"
     },
     {
       "folder": "www09",
@@ -1258,8 +1103,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T18:13:56Z"
     },
     {
       "folder": "www11",
@@ -1408,8 +1253,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T18:55:36Z"
     },
     {
       "folder": "www13",
@@ -1540,8 +1385,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T19:17:10Z"
     },
     {
       "folder": "www14",
@@ -1690,8 +1535,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T19:50:29Z"
     },
     {
       "folder": "www15",
@@ -1845,8 +1690,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T20:29:42Z"
     },
     {
       "folder": "www16",
@@ -2013,8 +1858,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T20:53:16Z"
     },
     {
       "folder": "www17",
@@ -2265,8 +2110,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T11:59:21Z"
     },
     {
       "folder": "www18",
@@ -2406,8 +2251,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T13:43:42Z"
     },
     {
       "folder": "www19",
@@ -2549,8 +2394,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T15:30:09Z"
     },
     {
       "folder": "www20",
@@ -2690,8 +2535,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T15:58:55Z"
     },
     {
       "folder": "www21",
@@ -2856,8 +2701,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T16:38:26Z"
     },
     {
       "folder": "www22",
@@ -3026,8 +2871,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T17:20:07Z"
     },
     {
       "folder": "www23",
@@ -3274,8 +3119,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T18:44:50Z"
     },
     {
       "folder": "www28",
@@ -3474,8 +3319,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T16:00:15Z"
     },
     {
       "folder": "www30",
@@ -3619,8 +3464,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T17:42:02Z"
     },
     {
       "folder": "www31",
@@ -3757,19 +3602,19 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T23:21:10+00:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T23:23:43Z"
     },
     {
       "folder": "www32",
       "displayCode": "WWW32",
-      "title": "KOCIEWIE LIVE — portal wydarzeń Kociewia: koncerty, festiwale, teatr, sport",
+      "title": "KOCIEWIE LIVE — wydarzenia w Kociewiu: koncerty, festiwale, teatr, sport",
       "description": "Regionalny portal wydarzeń Kociewia: Starogard Gdański, Tczew, Pelplin, Gniew, Skarszewy i cały region. Sprawdzony kalendarz, mapa, filtry i linki do oficjalnych źródeł.",
       "url": "https://adrianmikigo-cloud.github.io/01/www32/",
       "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www32",
-      "thumbnail": null,
-      "thumbnailFallback": null,
-      "hasThumbnail": false,
+      "thumbnail": "portfolio/thumbnails/www32.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www32.jpg",
+      "hasThumbnail": true,
       "entryFile": "index.html",
       "redirectTarget": null,
       "technologies": [
@@ -3785,7 +3630,6 @@
       "features": [
         "Responsywny design",
         "Nawigacja",
-        "Formularze kontaktowe",
         "Wyszukiwarka",
         "Filtrowanie",
         "Animacje",
@@ -3805,55 +3649,51 @@
         },
         {
           "name": "Nawigacja",
-          "evidence": "Semantyczna nawigacja z obsługą widoków mobilnych i szuflady filtrów"
-        },
-        {
-          "name": "Formularze kontaktowe",
-          "evidence": "Formularz kontaktowy z walidacją pól i uczciwą obsługą braku backendu"
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
         },
         {
           "name": "Wyszukiwarka",
-          "evidence": "Wyszukiwanie wydarzeń po tytule, opisie i miejscu w czasie rzeczywistym"
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
         },
         {
           "name": "Filtrowanie",
-          "evidence": "Filtry kategorii, miasta, daty, odbiorcy, ceny i wydarzeń bezpłatnych"
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
         },
         {
           "name": "Animacje",
-          "evidence": "Animacje CSS, IntersectionObserver i opcjonalny Lenis z prefers-reduced-motion"
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
         },
         {
           "name": "Galerie zdjęć",
-          "evidence": "Galeria wydarzenia z Lightboxem i optymalizacją AVIF/WebP"
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
         },
         {
           "name": "Interaktywne elementy",
-          "evidence": "Modale, panel wyglądu, lightbox, ulubione i skróty klawiaturowe"
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
         },
         {
           "name": "Kalendarz",
-          "evidence": "Interaktywny kalendarz miesięczny z listą wydarzeń wybranego dnia"
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
         },
         {
           "name": "Przełącznik motywów i układów",
-          "evidence": "8 układów × 7 motywów z podglądem i zapisem wyboru"
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
         },
         {
           "name": "Zapisywanie danych",
-          "evidence": "Preferencje wyglądu, ulubione i szkice redakcyjne w localStorage"
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
         },
         {
           "name": "Integracje z API i danymi",
-          "evidence": "Dane JSON przez fetch, mapy Leaflet/OpenStreetMap i linki do źródeł"
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
         },
         {
           "name": "Moduły administracyjne",
-          "evidence": "Panel redakcyjny z walidacją danych, szkicami i eksportem JSON"
+          "evidence": "Panel administracyjny, panel sprzedawcy lub moduł importu feedów"
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "78 plików HTML, canonical, Open Graph, JSON-LD Event i sitemap"
+          "evidence": "78 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -3982,7 +3822,7 @@
       "stats": {
         "htmlFiles": 78,
         "cssFiles": 11,
-        "jsFiles": 36,
+        "jsFiles": 39,
         "jsonFiles": 6,
         "totalFiles": 280,
         "totalSizeKB": 18906,
@@ -3991,8 +3831,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "manual-http-200",
-      "lastUpdated": "2026-12-02T00:06:31.900Z"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T23:58:20Z"
     }
   ]
 }
