@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T00:57:38.239Z",
+  "generatedAt": "2026-12-02T17:59:15.108Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 227,
-    "totalProjects": 31,
-    "totalBytes": 231434950,
-    "totalSizeFormatted": "221 MB",
-    "excludedWwwCount": 25,
+    "totalFiles": 237,
+    "totalProjects": 33,
+    "totalBytes": 232832397,
+    "totalSizeFormatted": "222 MB",
+    "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
       "www02",
@@ -33,7 +33,8 @@
       "www28",
       "www30",
       "www31",
-      "www32"
+      "www32",
+      "www33"
     ],
     "duplicatesSkippedCount": 11,
     "duplicatesSkipped": [
@@ -116,7 +117,7 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 12,
+      "PHOTOGRAPHY": 20,
       "GRAPHIC DESIGN": 98,
       "DIGITAL ART": 18,
       "VIDEO": 12,
@@ -124,15 +125,15 @@
       "ANIMATION": 0,
       "LOGOS & BRANDING": 77,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 7,
+      "DOCUMENTS": 9,
       "PRESENTATIONS": 1,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
+      "JPG": 72,
+      "MD": 9,
       "PNG": 64,
       "SVG": 58,
-      "JPG": 64,
-      "MD": 7,
       "PDF": 7,
       "PSD": 4,
       "WEBP": 9,
@@ -140,8 +141,8 @@
       "MP3": 2
     },
     "mediaTypeCounts": {
-      "image": 195,
-      "document": 14,
+      "image": 203,
+      "document": 16,
       "design": 4,
       "video": 12,
       "audio": 2
@@ -161,6 +162,78 @@
     "OTHER CREATIVE WORK"
   ],
   "projects": [
+    {
+      "id": "proj_494094247e",
+      "title": "LAZZA — Website (8 Designs × 7 Farbwelten)",
+      "sourceDir": "anna-mikulewicz-website",
+      "rootFolder": "anna-mikulewicz-website",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/anna-mikulewicz-website",
+      "description": "Komplette, responsive Website für LAZZA, das irakische Grill-/Kebab-Restaurant in",
+      "fileCount": 2,
+      "totalBytes": 9722,
+      "totalSizeFormatted": "9.5 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-02T17:57:50Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_035e17889ac0",
+      "assetIds": [
+        "m_035e17889ac0",
+        "m_8bbcfd63a29b"
+      ]
+    },
+    {
+      "id": "proj_b5c5e77518",
+      "title": "ANNA-MIKULEWICZ-WEBSITE — assets · img",
+      "sourceDir": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/anna-mikulewicz-website/assets/img",
+      "description": "Katalog źródłowy anna-mikulewicz-website/assets/img — 8 plików (JPG) o łącznym rozmiarze 1.3 MB.",
+      "fileCount": 8,
+      "totalBytes": 1387725,
+      "totalSizeFormatted": "1.3 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-02T17:57:50Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_33a6ff0e4127.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_33a6ff0e4127",
+      "assetIds": [
+        "m_33a6ff0e4127",
+        "m_c0c0207db0c7",
+        "m_b440f42a25a1",
+        "m_d1ef81e9a60a",
+        "m_3aeaca25e01c",
+        "m_b98838a89f7c",
+        "m_d5da0593a5fd",
+        "m_bbb378388768"
+      ]
+    },
     {
       "id": "proj_e7f5e691d7",
       "title": "G001 — APPAREL · ACCESSORIES",
@@ -1092,7 +1165,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-02T00:57:14.172Z",
+      "lastModified": "2026-12-02T17:58:52.185Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1322,7 +1395,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-02T00:57:14.595Z",
+      "lastModified": "2026-12-02T17:58:52.564Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -1404,6 +1477,318 @@
     }
   ],
   "items": [
+    {
+      "id": "m_33a6ff0e4127",
+      "title": "baklava",
+      "fileName": "baklava.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/baklava.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/baklava.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/baklava.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/baklava.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 128941,
+      "sizeFormatted": "126 KB",
+      "sha1": "b5dfbe3ea869",
+      "lastModified": "2026-12-02T17:57:50Z",
+      "thumbnail": "../multimedia/thumbnails/m_33a6ff0e4127.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_33a6ff0e4127.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_c0c0207db0c7",
+      "title": "cook firespit",
+      "fileName": "cook-firespit.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/cook-firespit.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/cook-firespit.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/cook-firespit.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/cook-firespit.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 195514,
+      "sizeFormatted": "191 KB",
+      "sha1": "c3d5d4729cd6",
+      "lastModified": "2026-12-02T17:57:50Z",
+      "thumbnail": "../multimedia/thumbnails/m_c0c0207db0c7.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c0c0207db0c7.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_b440f42a25a1",
+      "title": "falafel plate",
+      "fileName": "falafel-plate.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/falafel-plate.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/falafel-plate.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/falafel-plate.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/falafel-plate.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 238551,
+      "sizeFormatted": "233 KB",
+      "sha1": "5bea8210883e",
+      "lastModified": "2026-12-02T17:57:50Z",
+      "thumbnail": "../multimedia/thumbnails/m_b440f42a25a1.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b440f42a25a1.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_d1ef81e9a60a",
+      "title": "hero kebab",
+      "fileName": "hero-kebab.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/hero-kebab.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/hero-kebab.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/hero-kebab.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/hero-kebab.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 132784,
+      "sizeFormatted": "130 KB",
+      "sha1": "cd10adc74b16",
+      "lastModified": "2026-12-02T17:57:50Z",
+      "thumbnail": "../multimedia/thumbnails/m_d1ef81e9a60a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d1ef81e9a60a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_3aeaca25e01c",
+      "title": "interior",
+      "fileName": "interior.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/interior.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/interior.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/interior.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/interior.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 194524,
+      "sizeFormatted": "190 KB",
+      "sha1": "e2c783e3c275",
+      "lastModified": "2026-12-02T17:57:50Z",
+      "thumbnail": "../multimedia/thumbnails/m_3aeaca25e01c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3aeaca25e01c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_b98838a89f7c",
+      "title": "sandwich hands",
+      "fileName": "sandwich-hands.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/sandwich-hands.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/sandwich-hands.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/sandwich-hands.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/sandwich-hands.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 136472,
+      "sizeFormatted": "133 KB",
+      "sha1": "84658ed3e495",
+      "lastModified": "2026-12-02T17:57:50Z",
+      "thumbnail": "../multimedia/thumbnails/m_b98838a89f7c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b98838a89f7c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_d5da0593a5fd",
+      "title": "smash burger",
+      "fileName": "smash-burger.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/smash-burger.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/smash-burger.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/smash-burger.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/smash-burger.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 119918,
+      "sizeFormatted": "117 KB",
+      "sha1": "ff2506a4d93d",
+      "lastModified": "2026-12-02T17:57:50Z",
+      "thumbnail": "../multimedia/thumbnails/m_d5da0593a5fd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d5da0593a5fd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_bbb378388768",
+      "title": "tashreeb",
+      "fileName": "tashreeb.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/tashreeb.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/tashreeb.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/tashreeb.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/tashreeb.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 241021,
+      "sizeFormatted": "235 KB",
+      "sha1": "379229506d98",
+      "lastModified": "2026-12-02T17:57:50Z",
+      "thumbnail": "../multimedia/thumbnails/m_bbb378388768.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_bbb378388768.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_035e17889ac0",
+      "title": "RESEARCH",
+      "fileName": "RESEARCH.md",
+      "relPath": "anna-mikulewicz-website/RESEARCH.md",
+      "url": "../anna-mikulewicz-website/RESEARCH.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/RESEARCH.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/RESEARCH.md",
+      "dirPath": "anna-mikulewicz-website",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 7096,
+      "sizeFormatted": "6.9 KB",
+      "sha1": "5867792cb6db",
+      "lastModified": "2026-12-02T17:57:50Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 125,
+        "wordCount": 957,
+        "documentHeading": "RESEARCH-BERICHT · LAZZA (Hamburg-Heimfeld)",
+        "excerpt": "Auftrag: Website für die Firma hinter dem Google-Maps-Link https://maps.app.goo.gl/k9zoQzENhgUc4GtVA"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_494094247e",
+      "projectTitle": "LAZZA — Website (8 Designs × 7 Farbwelten)"
+    },
+    {
+      "id": "m_8bbcfd63a29b",
+      "title": "SOURCES",
+      "fileName": "SOURCES.md",
+      "relPath": "anna-mikulewicz-website/SOURCES.md",
+      "url": "../anna-mikulewicz-website/SOURCES.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/SOURCES.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/SOURCES.md",
+      "dirPath": "anna-mikulewicz-website",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 2626,
+      "sizeFormatted": "2.6 KB",
+      "sha1": "99c3b1d93be1",
+      "lastModified": "2026-12-02T17:57:50Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 39,
+        "wordCount": 325,
+        "documentHeading": "QUELLenLISTE / LISTA ŹRDEŁ",
+        "excerpt": "Alle Angaben der Website stammen aus öffentlich zugänglichen Quellen. Keine Quelle wurde hinter einer"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_494094247e",
+      "projectTitle": "LAZZA — Website (8 Designs × 7 Farbwelten)"
+    },
     {
       "id": "m_dc6e910433d1",
       "title": "torba tote techpack",
@@ -7608,7 +7993,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-02T00:57:14.172Z",
+      "lastModified": "2026-12-02T17:58:52.184Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -7768,7 +8153,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-02T00:57:14.172Z",
+      "lastModified": "2026-12-02T17:58:52.185Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -8416,7 +8801,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-02T00:57:14.595Z",
+      "lastModified": "2026-12-02T17:58:52.564Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
