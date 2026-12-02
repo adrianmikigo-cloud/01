@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" width="2400" height="1350">
+  <rect width="2400" height="1350" fill="#070608"/>
+  <!-- Outer Precision Frame -->
+  <rect x="70" y="70" width="2260" height="1210" fill="none" stroke="#F4F1EC" stroke-opacity="0.16" stroke-width="2"/>
+  <!-- Heavy Orange Corner Brackets -->
+  <path d="M 70 190 L 70 70 L 190 70" fill="none" stroke="#FF5A1F" stroke-width="8"/>
+  <path d="M 2210 70 L 2330 70 L 2330 190" fill="none" stroke="#FF5A1F" stroke-width="8"/>
+  <path d="M 70 1160 L 70 1280 L 190 1280" fill="none" stroke="#FF5A1F" stroke-width="8"/>
+  <path d="M 2210 1280 L 2330 1280 L 2330 1160" fill="none" stroke="#FF5A1F" stroke-width="8"/>
+  <text x="115" y="125" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FFB15C" letter-spacing="4px">REC // @PRECIZION2026 · FRAME SYSTEM</text>
+  <text x="2285" y="125" text-anchor="end" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#A39D96">-18.0° ACCRETION AXIS</text>
+  <text x="115" y="1240" font-family="JetBrains Mono" font-size="20" fill="#A39D96">GRAWITACJA SŁÓW. PRECYZJA EMOCJI.</text>
+  <text x="2285" y="1240" text-anchor="end" font-family="Oswald" font-size="28" font-weight="700" fill="#F4F1EC">PRECI<tspan fill="#FF5A1F">Z</tspan>ION MUSIC</text>
+</svg>

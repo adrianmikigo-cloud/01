@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1400" width="2400" height="1400">
+  <rect width="2400" height="1400" fill="#070608"/>
+  <text x="100" y="90" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FF5A1F" letter-spacing="4px">PRECIZION APPAREL SYSTEM // METKI · NASZYWKI · HAFT 3D · SMYCZ · PIN · WINYL</text>
+  <text x="100" y="158" font-family="Oswald" font-size="60" font-weight="700" fill="#F4F1EC">SYSTEM DETALI ODZIEŻOWYCH I AKCESORIÓW KOLEKCJONERSKICH</text>
+
+  <!-- 1. Woven Neck Label -->
+  <rect x="100" y="220" width="690" height="520" rx="22" fill="#100F15" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+  <text x="140" y="275" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#FFB15C">01 // METKA KARKOWA ŻAKARDOWA (65 × 40 MM)</text>
+  <rect x="215" y="340" width="460" height="290" rx="8" fill="#070608" stroke="#FF5A1F" stroke-width="3"/>
+  <line x1="215" y1="365" x2="675" y2="365" stroke="#FF5A1F" stroke-width="2" stroke-dasharray="6 4"/>
+  <g transform="translate(445,445) scale(0.9)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FF5A1F" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#0A090E" stroke="#FF5A1F" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FF5A1F" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FFB15C"/>
+    </g>
+  <text x="445" y="545" text-anchor="middle" font-family="Oswald" font-size="44" font-weight="700" fill="#F4F1EC" letter-spacing="6px">PRECI<tspan fill="#FF5A1F">Z</tspan>ION</text>
+  <text x="445" y="585" text-anchor="middle" font-family="JetBrains Mono" font-size="18" fill="#A39D96">ROZMIAR: L // HEAVYWEIGHT · DESIGNED IN PL</text>
+
+  <!-- 2. Heavy Paper Hangtag -->
+  <rect x="855" y="220" width="690" height="520" rx="22" fill="#100F15" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+  <text x="895" y="275" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#FFB15C">02 // PRZYWIESZKA KARTONOWA 700 GSM + NIT</text>
+  <rect x="1065" y="305" width="270" height="400" rx="16" fill="#070608" stroke="#F4F1EC" stroke-opacity="0.3" stroke-width="2"/>
+  <circle cx="1200" cy="342" r="12" fill="#100F15" stroke="#FF5A1F" stroke-width="4"/>
+  <g transform="translate(1200,445) scale(0.95)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FF5A1F" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#0A090E" stroke="#FF5A1F" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FF5A1F" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FFB15C"/>
+    </g>
+  <text x="1200" y="555" text-anchor="middle" font-family="Oswald" font-size="42" font-weight="700" fill="#F4F1EC">PRECIZION</text>
+  <rect x="1095" y="585" width="210" height="40" fill="#FF5A1F"/>
+  <text x="1200" y="612" text-anchor="middle" font-family="JetBrains Mono" font-size="15" font-weight="700" fill="#070608">GRAWITACJA SŁÓW</text>
+  <text x="1200" y="665" text-anchor="middle" font-family="JetBrains Mono" font-size="14" fill="#A39D96">@PRECIZION2026</text>
+
+  <!-- 3. Embroidered & PVC Patches -->
+  <rect x="1610" y="220" width="690" height="520" rx="22" fill="#100F15" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+  <text x="1650" y="275" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#FFB15C">03 // NASZYWKI HAFT MERROW &amp; SILIKON 3D</text>
+  <circle cx="1820" cy="500" r="135" fill="#070608" stroke="#FF5A1F" stroke-width="10" stroke-dasharray="8 4"/>
+  <g transform="translate(1820,485) scale(1.15)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FF5A1F" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#0A090E" stroke="#FF5A1F" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FF5A1F" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FFB15C"/>
+    </g>
+  <text x="1820" y="585" text-anchor="middle" font-family="Oswald" font-size="28" font-weight="700" fill="#F4F1EC">PRECIZION</text>
+  <rect x="2005" y="405" width="245" height="190" rx="22" fill="#FF5A1F"/>
+  <text x="2127" y="518" text-anchor="middle" font-family="Oswald" font-size="88" font-weight="700" fill="#070608">PZ</text>
+  <text x="2127" y="568" text-anchor="middle" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#070608">PVC PATCH</text>
+
+  <!-- 4. Lanyard, Enamel Pin & Backstage Pass / Accessories -->
+  <rect x="100" y="785" width="2200" height="525" rx="22" fill="#100F15" stroke="#FF5A1F" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="140" y="845" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#FF5A1F">04 // AKCESORIA KOLEKCJONERSKIE: SMYCZ KONCERTOWA · METALOWY PIN · SKARPETY HEAVY RIB · BRELOK</text>
+  <!-- Lanyard strap -->
+  <rect x="140" y="905" width="980" height="84" rx="12" fill="#FF5A1F"/>
+  <text x="630" y="960" text-anchor="middle" font-family="Oswald" font-size="40" font-weight="700" fill="#070608" letter-spacing="6px">PRECIZION MUSIC  //  @PRECIZION2026  //  ALL ACCESS</text>
+  <rect x="140" y="1030" width="980" height="84" rx="12" fill="#070608" stroke="#F4F1EC" stroke-opacity="0.3" stroke-width="2"/>
+  <text x="630" y="1085" text-anchor="middle" font-family="Oswald" font-size="40" font-weight="700" fill="#F4F1EC" letter-spacing="6px">GRAWITACJA SŁÓW  •  PRECYZJA EMOCJI  •  EST. 2026</text>
+  <!-- Enamel Pin -->
+  <circle cx="1360" cy="1035" r="120" fill="#070608" stroke="#FFB15C" stroke-width="5"/>
+  <g transform="translate(1360,1035) scale(1.35)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FF5A1F" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#0A090E" stroke="#FF5A1F" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FF5A1F" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FFB15C"/>
+    </g>
+  <text x="1360" y="1205" text-anchor="middle" font-family="JetBrains Mono" font-size="18" fill="#FFB15C">PIN EMALIOWANY CZARNY NIKIEL 35 MM</text>
+  <!-- Socks + Keychain Spec -->
+  <rect x="1580" y="895" width="660" height="340" rx="18" fill="#16141D"/>
+  <text x="1625" y="955" font-family="Oswald" font-size="38" font-weight="700" fill="#F4F1EC">PAKIET KOLEKCJONERSKI „TE PIERWSZE”</text>
+  <text x="1625" y="1005" font-family="Inter" font-size="21" fill="#A39D96">• Winyl 12” Translucent Accretion Orange (180g)</text>
+  <text x="1625" y="1045" font-family="Inter" font-size="21" fill="#A39D96">• Skarpety frotte z żakardowym pierścieniem (-18°)</text>
+  <text x="1625" y="1085" font-family="Inter" font-size="21" fill="#A39D96">• Metalowy brelok i numerowany certyfikat autentyczności</text>
+  <text x="1625" y="1125" font-family="Inter" font-size="21" fill="#A39D96">• Zestaw 6 wlep die-cut na folii matowej odpornej na UV</text>
+  <text x="1625" y="1185" font-family="JetBrains Mono" font-size="19" font-weight="700" fill="#FF5A1F">DROP LIMITOWANY: 250 SZTUK NUMEROWANYCH</text>
+</svg>

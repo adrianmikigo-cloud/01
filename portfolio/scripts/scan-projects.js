@@ -34,6 +34,7 @@ const IGNORED_ROOT_DIRS = new Set([
   'node_modules',
   'skills',
   'portfolio',
+  'multimedia',
   'Unselected files',
 ]);
 

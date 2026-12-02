@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2000" width="1600" height="2000">
+  <rect width="1600" height="2000" fill="none"/>
+  <rect x="120" y="100" width="1360" height="1800" fill="none" stroke="#F4F1EC" stroke-opacity="0.28" stroke-width="4"/>
+  <text x="180" y="175" font-family="JetBrains Mono" font-size="28" font-weight="700" fill="#FFB15C" letter-spacing="6px">PRECIZION MUSIC // ARCHIVE 01</text>
+  <text x="1420" y="175" text-anchor="end" font-family="JetBrains Mono" font-size="28" font-weight="700" fill="#FF5A1F">-18.0° AXIS</text>
+  <g transform="translate(800,680) scale(6.2)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FF5A1F" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#09080C" stroke="#FF5A1F" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FF5A1F" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FFB15C"/>
+    </g>
+  <text x="800" y="1245" text-anchor="middle" font-family="Oswald" font-size="168" font-weight="700" fill="#F4F1EC" letter-spacing="8px">GRAWITACJA SŁÓW</text>
+  <rect x="180" y="1310" width="1240" height="86" fill="#FF5A1F"/>
+  <text x="800" y="1368" text-anchor="middle" font-family="Oswald" font-size="52" font-weight="700" fill="#070608" letter-spacing="14px">PRECYZJA EMOCJI · @PRECIZION2026</text>
+  <text x="800" y="1490" text-anchor="middle" font-family="Inter" font-size="34" font-weight="600" fill="#F4F1EC">„Jesteś czarną dziurą, która może wszystko.”</text>
+  <text x="800" y="1575" text-anchor="middle" font-family="JetBrains Mono" font-size="26" fill="#A39D96">01 GRAWITACJA · 02 ADIEU! · 03 CZARNA DZIURA · 04 W OTCHŁANI PUSTKI · 05 CHAOS!</text>
+  <text x="800" y="1625" text-anchor="middle" font-family="JetBrains Mono" font-size="26" fill="#A39D96">06 TRZY SŁOWA · 07 RADOSNY SMUTEK · 08 POETA BEZ SŁÓW · 09 WSZYSTKO · 10 OUTRO</text>
+  <text x="800" y="1820" text-anchor="middle" font-family="Oswald" font-size="96" font-weight="700" fill="#F4F1EC" letter-spacing="12px">PRECI<tspan fill="#FF5A1F">Z</tspan>ION</text>
+</svg>

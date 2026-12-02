@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PRECIZION music — Kompletny System Identyfikacji, Kolekcja & Kampania 360° (g001)</title>
+  <style>
+    :root {
+      --bg: #070608;
+      --surface: #121116;
+      --surface-2: #1a181e;
+      --line: rgba(255, 255, 255, 0.09);
+      --text: #f4f1ec;
+      --muted: #a39d96;
+      --accent: #ff5a1f;
+      --amber: #ffb15c;
+      --radius: 18px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; background: var(--bg); color: var(--text); font-family: "Inter", system-ui, -apple-system, sans-serif; line-height: 1.55; }
+    body { background: radial-gradient(circle at 80% 0%, rgba(255,90,31,0.12), transparent 42%), var(--bg); }
+    a { color: inherit; text-decoration: none; }
+    img { max-width: 100%; display: block; border-radius: 12px; }
+    .container { max-width: 1360px; margin: 0 auto; padding: 0 24px; }
+
+    /* Sticky Agency Topbar */
+    .topbar { position: sticky; top: 0; z-index: 50; background: rgba(7,6,8,0.88); backdrop-filter: blur(16px); border-bottom: 1px solid var(--line); }
+    .topbar__inner { display: flex; align-items: center; justify-content: space-between; min-height: 70px; gap: 16px; flex-wrap: wrap; padding: 10px 0; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; letter-spacing: 0.08em; font-size: 1.15rem; }
+    .brand span em { color: var(--accent); font-style: normal; }
+    .nav { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.84rem; text-transform: uppercase; letter-spacing: 0.07em; color: var(--muted); }
+    .nav a:hover { color: var(--accent); }
+    .btn { display: inline-flex; align-items: center; gap: 8px; padding: 11px 22px; border-radius: 999px; font-weight: 700; font-size: 0.82rem; letter-spacing: 0.08em; text-transform: uppercase; border: 1px solid var(--accent); background: var(--accent); color: #070608; transition: transform 160ms cubic-bezier(0.23,1,0.32,1), opacity 160ms ease; }
+    .btn--ghost { background: rgba(255,255,255,0.04); border-color: var(--line); color: var(--text); }
+    .btn:active { transform: scale(0.97); }
+
+    /* Hero */
+    .hero { padding: 72px 0 56px; border-bottom: 1px solid var(--line); }
+    .kicker { font-family: ui-monospace, monospace; font-size: 0.78rem; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent); margin-bottom: 14px; font-weight: 700; }
+    .hero h1 { font-size: clamp(2.4rem, 5vw, 4.4rem); line-height: 1.04; letter-spacing: -0.02em; text-transform: uppercase; margin-bottom: 18px; }
+    .hero h1 span { color: var(--accent); }
+    .hero p.lead { max-width: 780px; color: var(--muted); font-size: 1.12rem; margin-bottom: 28px; }
+    .hero__actions { display: flex; gap: 14px; flex-wrap: wrap; margin-bottom: 40px; }
+    .kpi-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 14px; }
+    .kpi { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 18px 20px; }
+    .kpi strong { display: block; font-size: 1.85rem; color: var(--amber); line-height: 1.1; }
+    .kpi small { color: var(--muted); font-size: 0.8rem; text-transform: uppercase; letter-spacing: 0.06em; }
+
+    /* Sections */
+    section { padding: 72px 0; border-bottom: 1px solid var(--line); }
+    .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 20px; flex-wrap: wrap; margin-bottom: 32px; }
+    .sec-head h2 { font-size: clamp(1.75rem, 3vw, 2.6rem); text-transform: uppercase; letter-spacing: -0.01em; }
+    .sec-head p { color: var(--muted); max-width: 620px; }
+
+    .grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(420px, 1fr)); gap: 22px; }
+    .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 20px; }
+    .grid-4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 18px; }
+
+    .card { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; display: flex; flex-direction: column; gap: 12px; }
+    .card__meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-family: ui-monospace, monospace; font-size: 0.74rem; color: var(--amber); }
+    .card h3 { font-size: 1.05rem; letter-spacing: 0.01em; }
+    .card p { font-size: 0.88rem; color: var(--muted); }
+
+    /* Swatches */
+    .swatches { display: grid; grid-template-columns: repeat(auto-fit, minmax(165px, 1fr)); gap: 14px; margin-bottom: 24px; }
+    .swatch { background: var(--surface); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; cursor: pointer; }
+    .swatch__color { height: 96px; border-bottom: 1px solid var(--line); }
+    .swatch__body { padding: 12px 14px; font-size: 0.8rem; }
+    .swatch__body strong { display: block; font-size: 0.9rem; margin-bottom: 4px; }
+    .swatch__body code { color: var(--amber); font-size: 0.78rem; }
+
+    /* Doc links */
+    .doc-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px; }
+    .doc-item { background: var(--surface-2); border: 1px solid var(--line); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 8px; transition: border-color 160ms ease; }
+    .doc-item:hover { border-color: var(--accent); }
+    .doc-item span { font-family: ui-monospace, monospace; font-size: 0.75rem; color: var(--accent); }
+    .doc-item strong { font-size: 1.08rem; }
+    .doc-item p { font-size: 0.88rem; color: var(--muted); }
+
+    footer { padding: 48px 0 64px; color: var(--muted); font-size: 0.88rem; text-align: center; }
+    @media (max-width: 560px) { .grid-2 { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar__inner">
+      <a href="#top" class="brand">
+        <img src="BRAND_IDENTITY/LOGO/02_precizion_symbol_mark_transparent.png" alt="PRECIZION" width="38" height="38">
+        <span>PRECI<em>Z</em>ION MUSIC · PORTAL MARKI (g001)</span>
+      </a>
+      <nav class="nav">
+        <a href="#logo">Logo (10)</a>
+        <a href="#kolory">Kolory & Typo</a>
+        <a href="#patterny">Patterny (9)</a>
+        <a href="#odziez">Kolekcja & Mockupy</a>
+        <a href="#banery">Banery & Druk</a>
+        <a href="#social">Social Media (29)</a>
+        <a href="#strategia">Brand Book & Strategia</a>
+      </nav>
+      <a class="btn" href="00_POBIERZ_CALY_PAKIET_PRECIZION_g001.zip" download="00_POBIERZ_CALY_PAKIET_PRECIZION_g001.zip">⬇ Pobierz Cały Pakiet (.ZIP)</a>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <div style="margin-top:28px; padding:24px 28px; border-radius:18px; background:linear-gradient(135deg, rgba(255,90,31,0.22), rgba(18,17,22,0.96)); border:2px solid #ff5a1f; display:flex; align-items:center; justify-content:space-between; gap:20px; flex-wrap:wrap;">
+      <div>
+        <div style="font-family:ui-monospace,monospace; font-size:0.78rem; color:#ffb15c; letter-spacing:0.14em; text-transform:uppercase; font-weight:700;">GOTOWE ARCHIWUM DO POBRANIA // KATALOG G001</div>
+        <div style="font-size:1.35rem; font-weight:800; margin-top:4px;">00_POBIERZ_CALY_PAKIET_PRECIZION_g001.zip</div>
+        <div style="font-size:0.9rem; color:#a39d96; margin-top:4px;">Zawiera wszystkie foldery: Logo (SVG/PNG), Patterny, Kolekcję Odzieży &amp; Mockupy, Banery, 29 Grafik Social Media, Brand Book PDF, PSD i Strategię 90 Dni.</div>
+      </div>
+      <a class="btn" style="font-size:0.95rem; padding:15px 28px;" href="00_POBIERZ_CALY_PAKIET_PRECIZION_g001.zip" download="00_POBIERZ_CALY_PAKIET_PRECIZION_g001.zip">⬇ POBIERZ PLIK .ZIP TERAZ</a>
+    </div>
+
+    <section class="hero">
+      <p class="kicker">MASTER BRANDING & KAMPANIA 360° // @PRECIZION2026 · KATALOG G001</p>
+      <h1>PRECIZION MUSIC — <span>GRAWITACJA SŁÓW.</span> PRECYZJA EMOCJI.</h1>
+      <p class="lead">Kompletny pakiet identyfikacji wizualnej, projektów 3 kolekcji odzieży, realistycznych mockupów studyjnych, banerów, 29 kreacji social media, materiałów drukowanych, 20-stronicowego Brand Booka PDF oraz strategii marketingowej na 90 dni.</p>
+      <div class="hero__actions">
+        <a class="btn" href="00_POBIERZ_CALY_PAKIET_PRECIZION_g001.zip" download="00_POBIERZ_CALY_PAKIET_PRECIZION_g001.zip">⬇ Pobierz Kompletny Pakiet (.ZIP)</a>
+        <a class="btn btn--ghost" href="BRAND_BOOK/PRECIZION_Music_Brand_Book_2026.pdf" target="_blank">Otwórz Brand Book PDF (20 str.)</a>
+        <a class="btn btn--ghost" href="EXPORTS/PRINT_PDF/06_Katalog_Techniczny_Kolekcji_Odziezy_Techpacks.pdf" target="_blank">Katalog Techpacków PDF</a>
+        <a class="btn btn--ghost" href="https://www.youtube.com/@PRECIZION2026" target="_blank" rel="noopener">Kanał YouTube @PRECIZION2026</a>
+      </div>
+      <div class="kpi-strip">
+        <div class="kpi"><strong>12+</strong><small>Wariantów i plansz Logo (SVG/PNG)</small></div>
+        <div class="kpi"><strong>9 + 16</strong><small>Patternów marki & Ikon wektorowych</small></div>
+        <div class="kpi"><strong>11 + 8</strong><small>Techpacków odzieży & Mockupów</small></div>
+        <div class="kpi"><strong>29</strong><small>Grafik Social Media (8 platform)</small></div>
+        <div class="kpi"><strong>21</strong><small>Banerów, Plakatów & Reklam Ads</small></div>
+        <div class="kpi"><strong>20 str.</strong><small>Brand Book PDF + 6 dokumentów strategii</small></div>
+      </div>
+    </section>
+
+    <!-- 1. LOGO SYSTEM -->
+    <section id="logo">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">01 // BRAND_IDENTITY / LOGO & LOGO_VARIANTS</p>
+          <h2>System Logo — Eksploracja 3 Koncepcji i 10 Wariantów</h2>
+        </div>
+        <p>Ewolucja oryginalnego znaku horyzontu zdarzeń @PRECIZION2026 (-18.0°) w kompletny system wektorowy SVG + PNG + PSD.</p>
+      </div>
+      <div class="card" style="margin-bottom: 22px;">
+        <div class="card__meta"><span>EKSPLORACJA KONCEPCJI</span><span>WYBÓR KONCEPTU #01: SINGULARITY RETICLE</span></div>
+        <img src="BRAND_IDENTITY/LOGO/00_logo_concepts_comparison.png" alt="Porównanie 3 koncepcji logo PRECIZION">
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="card__meta"><span>01 // PRIMARY</span><span>SVG · PNG · WEBP</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/01_logo_glowne_primary.png" alt="Logo główne"><h3>Logo główne marki</h3></div>
+        <div class="card"><div class="card__meta"><span>02 // ALTERNATIVE</span><span>ORBITAL SEAL</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/02_logo_alternatywne_orbital_seal.png" alt="Logo alternatywne"><h3>Pieczęć orbitalna / Label LP</h3></div>
+        <div class="card"><div class="card__meta"><span>03 // HORIZONTAL</span><span>HEADER LOCKUP</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/03_logo_poziome_horizontal.png" alt="Logo poziome"><h3>Logo poziome</h3></div>
+        <div class="card"><div class="card__meta"><span>04 // VERTICAL</span><span>STACKED CREST</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/04_logo_pionowe_vertical.png" alt="Logo pionowe"><h3>Logo pionowe</h3></div>
+        <div class="card"><div class="card__meta"><span>05 // SYMBOL</span><span>STANDALONE MARK</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/05_symbol_znak_graficzny_transparent.png" alt="Sygnet"><h3>Sam symbol Singularity</h3></div>
+        <div class="card"><div class="card__meta"><span>06 // MONOGRAM</span><span>ARCHITECTURAL PZ</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/06_monogram_PZ.png" alt="Monogram PZ"><h3>Monogram PZ</h3></div>
+        <div class="card"><div class="card__meta"><span>07 // APPAREL</span><span>HAFT & SITODRUK</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/07_logo_odziezowe_apparel_patch.png" alt="Logo odzieżowe"><h3>Logo odzieżowe bez gradientów</h3></div>
+        <div class="card"><div class="card__meta"><span>08 // SOCIAL</span><span>AVATAR 1080×1080</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/08_logo_social_media_avatar.png" alt="Avatar"><h3>Logo do Social Media</h3></div>
+        <div class="card"><div class="card__meta"><span>09 // MONOCHROME</span><span>WHITE & K:100</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/09_logo_monochromatyczne.png" alt="Logo monochromatyczne"><h3>Wersje monochromatyczne</h3></div>
+      </div>
+      <div class="grid-2" style="margin-top: 20px;">
+        <div class="card"><div class="card__meta"><span>10 // LIGHT & DARK</span><span>#070608 VS #F4F1EC</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/10_logo_wersja_ciemna_i_jasna.png" alt="Jasna i ciemna"></div>
+        <div class="card"><div class="card__meta"><span>11 // CLEARSPACE & MIN SIZE</span><span>POLE OCHRONNE 1X</span></div><img src="BRAND_IDENTITY/LOGO_VARIANTS/11_pole_ochronne_i_rozmiary_minimalne.png" alt="Pole ochronne"></div>
+      </div>
+    </section>
+
+    <!-- 2. COLORS, TYPOGRAPHY & ICONS -->
+    <section id="kolory">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">02 // COLORS · TYPOGRAPHY · ICONS</p>
+          <h2>Paleta Barw, Typografia Polska i 16 Ikon Wektorowych</h2>
+        </div>
+        <p>Kliknij dowolną próbkę koloru, aby skopiować kod HEX do schowka.</p>
+      </div>
+      <div class="swatches">
+        <div class="swatch" onclick="navigator.clipboard.writeText('#070608')"><div class="swatch__color" style="background:#070608"></div><div class="swatch__body"><strong>Singularity Void</strong><code>#070608 · PMS Black 6C</code></div></div>
+        <div class="swatch" onclick="navigator.clipboard.writeText('#121116')"><div class="swatch__color" style="background:#121116"></div><div class="swatch__body"><strong>Obsidian Surface</strong><code>#121116 · PMS 419C</code></div></div>
+        <div class="swatch" onclick="navigator.clipboard.writeText('#1A181E')"><div class="swatch__color" style="background:#1A181E"></div><div class="swatch__body"><strong>Basalt Arch</strong><code>#1A181E · PMS 426C</code></div></div>
+        <div class="swatch" onclick="navigator.clipboard.writeText('#FF5A1F')"><div class="swatch__color" style="background:#FF5A1F"></div><div class="swatch__body"><strong>Accretion Orange</strong><code>#FF5A1F · PMS 1655C</code></div></div>
+        <div class="swatch" onclick="navigator.clipboard.writeText('#FFB15C')"><div class="swatch__color" style="background:#FFB15C"></div><div class="swatch__body"><strong>Solar Core Amber</strong><code>#FFB15C · PMS 1365C</code></div></div>
+        <div class="swatch" onclick="navigator.clipboard.writeText('#F4F1EC')"><div class="swatch__color" style="background:#F4F1EC"></div><div class="swatch__body"><strong>Stardust Bone</strong><code>#F4F1EC · Warm Gray 1C</code></div></div>
+        <div class="swatch" onclick="navigator.clipboard.writeText('#A39D96')"><div class="swatch__color" style="background:#A39D96"></div><div class="swatch__body"><strong>Lunar Ash</strong><code>#A39D96 · Warm Gray 6C</code></div></div>
+      </div>
+      <div class="grid-2">
+        <div class="card"><div class="card__meta"><span>PALETA BARW</span><span>HEX / RGB / CMYK / PANTONE</span></div><img src="BRAND_IDENTITY/COLORS/01_paleta_kolorow_HEX_RGB_CMYK.png" alt="Paleta barw"></div>
+        <div class="card"><div class="card__meta"><span>SYSTEM TYPOGRAFICZNY</span><span>OSWALD + INTER + JETBRAINS MONO</span></div><img src="BRAND_IDENTITY/TYPOGRAPHY/01_typografia_system_i_hierarchia.png" alt="Typografia"></div>
+      </div>
+      <div class="card" style="margin-top:20px;"><div class="card__meta"><span>IKONOGRAFIA</span><span>16 AUTORSKICH IKON WEKTOROWYCH SVG</span></div><img src="BRAND_IDENTITY/ICONS/00_ikony_zestaw_zbiorczy_16.png" alt="Ikony marki"></div>
+    </section>
+
+    <!-- 3. PATTERNS -->
+    <section id="patterny">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">03 // BRAND_IDENTITY / PATTERNS</p>
+          <h2>9 Autorskich Patternów i Motywów Graficznych</h2>
+        </div>
+        <p>System wzorów działający samodzielnie na opakowaniach, podszewkach, tłach wideo i materiałach drukowanych.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><img src="BRAND_IDENTITY/PATTERNS/01_pattern_powtarzalny_singularity.png" alt="Pattern 1"><h3>01. Seamless Pattern Singularity</h3></div>
+        <div class="card"><img src="BRAND_IDENTITY/PATTERNS/02_wzor_geometryczny_orbital_grid.png" alt="Pattern 2"><h3>02. Siatka Orbitalna -18.0°</h3></div>
+        <div class="card"><img src="BRAND_IDENTITY/PATTERNS/03_tekstura_topografia_grawitacji.png" alt="Pattern 3"><h3>03. Tekstura Topografii Grawitacji</h3></div>
+        <div class="card"><img src="BRAND_IDENTITY/PATTERNS/04_linie_fali_dzwiekowej_waveform.png" alt="Pattern 4"><h3>04. Widmo Fali Dźwiękowej</h3></div>
+        <div class="card"><img src="BRAND_IDENTITY/PATTERNS/06_motywy_dekoracyjne_astrolabium.png" alt="Pattern 6"><h3>06. Astrolabium Osobliwości</h3></div>
+        <div class="card"><img src="BRAND_IDENTITY/PATTERNS/09_paski_identyfikacyjne_ticker.png" alt="Pattern 9"><h3>09. Paski Identyfikacyjne Ticker</h3></div>
+      </div>
+    </section>
+
+    <!-- 4. APPAREL & MOCKUPS -->
+    <section id="odziez">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">04 // APPAREL — KOLEKCJE, TECHPACKI & REALISTYCZNE WIZUALIZACJE</p>
+          <h2>Projekt 3 Kolekcji Odzieżowych, 11 Produktów i Sesja Mockupów</h2>
+        </div>
+        <p>Od T-shirtu 280 GSM i Hoodie 480 GSM po kurtkę Bomber, spodnie Cargo, czapki, metki żakardowe i winyl 12” „Te Pierwsze”.</p>
+      </div>
+      <div class="card" style="margin-bottom:22px;"><div class="card__meta"><span>ARCHITEKTURA KOLEKCJI</span><span>3 AUTORSKIE KONCEPCJE DROPÓW</span></div><img src="APPAREL/MOCKUPS/00_trzy_koncepcje_kolekcji_master.png" alt="3 kolekcje"></div>
+      <div class="grid-2">
+        <div class="card"><div class="card__meta"><span>STUDIO PRODUCT</span><span>OVERSIZE TEE 280 GSM</span></div><img src="APPAREL/MOCKUPS/01_mockup_tshirt_oversize_studio_front.jpg" alt="Mockup T-shirt"></div>
+        <div class="card"><div class="card__meta"><span>STUDIO PRODUCT</span><span>SINGULARITY HOODIE 480 GSM</span></div><img src="APPAREL/MOCKUPS/03_mockup_hoodie_studio_front.jpg" alt="Mockup Hoodie"></div>
+        <div class="card"><div class="card__meta"><span>HEADWEAR STUDIO</span><span>6-PANEL CAP & BEANIE</span></div><img src="APPAREL/MOCKUPS/05_mockup_czapka_i_beanie_studio.jpg" alt="Mockup Cap Beanie"></div>
+        <div class="card"><div class="card__meta"><span>COLLECTOR EDITION</span><span>TOTE 420G + WINYL 12” LP</span></div><img src="APPAREL/MOCKUPS/06_mockup_torba_tote_i_winyl_kolekcjonerski.jpg" alt="Mockup Tote Winyl"></div>
+        <div class="card"><div class="card__meta"><span>MODEL LOOKBOOK</span><span>NADURK PLECÓW „GRAWITACJA SŁÓW”</span></div><img src="APPAREL/MOCKUPS/02_mockup_model_tshirt_plecy_nadruk.jpg" alt="Modelka plecy"></div>
+        <div class="card"><div class="card__meta"><span>STREETWEAR NIGHT</span><span>HOODIE + CARGO + BOMBER</span></div><img src="APPAREL/MOCKUPS/04_mockup_model_hoodie_streetwear.jpg" alt="Model ulica"></div>
+      </div>
+      <div class="grid-2" style="margin-top:20px;">
+        <div class="card"><div class="card__meta"><span>KARTY SKLEPU E-COMMERCE</span><span>4 PRODUKTY HERO</span></div><img src="APPAREL/MOCKUPS/08_karty_produktowe_sklepu_ecommerce.jpg" alt="Karty sklepowe"></div>
+        <div class="card"><div class="card__meta"><span>DETALE ODZIEŻOWE</span><span>METKI · NASZYWKI · HAFT · PIN</span></div><img src="APPAREL/ACCESSORIES/02_metki_naszywki_haft_i_akcesoria.png" alt="Metki i naszywki"></div>
+      </div>
+    </section>
+
+    <!-- 5. BANNERS, PRINT & ADS -->
+    <section id="banery">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">05 // MARKETING — BANERY, DRUK WIELKOFORMATOWY & REKLAMY PŁATNE</p>
+          <h2>Biblioteka Banerów, Plakatów, Opakowań i Kreacji Ads</h2>
+        </div>
+        <p>Różne proporcje ekranowe oraz materiały przygotowane do druku (A2, A5, Roll-up, Billboard 18m², Wizytówki 600g).</p>
+      </div>
+      <div class="grid-2">
+        <div class="card"><div class="card__meta"><span>BANER GŁÓWNY 2400×1000</span><span>HERO BRAND</span></div><img src="MARKETING/BANNERS/01_baner_glowny_marki_2400x1000.jpg" alt="Baner główny"></div>
+        <div class="card"><div class="card__meta"><span>BILLBOARD 18 M²</span><span>OUTDOOR OOH 504×238</span></div><img src="MARKETING/POSTERS/05_billboard_outdoor_18m2_504x238.jpg" alt="Billboard"></div>
+        <div class="card"><div class="card__meta"><span>GOOGLE DISPLAY ADS</span><span>ZESTAW IAB</span></div><img src="MARKETING/ADVERTISEMENTS/05_google_display_ads_zestaw_zbiorczy.jpg" alt="Google Display"></div>
+        <div class="card"><div class="card__meta"><span>OPAKOWANIA & WLEPKI</span><span>UNBOXING SYSTEM</span></div><img src="MARKETING/CAMPAIGNS/03_opakowania_etykiety_i_naklejki.jpg" alt="Opakowania"></div>
+        <div class="card"><div class="card__meta"><span>WIZYTÓWKI 90×50 MM</span><span>AWERS + REWERS</span></div><img src="MARKETING/CAMPAIGNS/01_wizytowki_firmowe_90x50mm.jpg" alt="Wizytówki"></div>
+        <div class="card"><div class="card__meta"><span>KARTY PODARUNKOWE</span><span>250 PLN & 500 PLN</span></div><img src="MARKETING/CAMPAIGNS/02_karty_podarunkowe_250_500_PLN.jpg" alt="Karty podarunkowe"></div>
+      </div>
+    </section>
+
+    <!-- 6. SOCIAL MEDIA -->
+    <section id="social">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">06 // SOCIAL_MEDIA — 29 GRAFIK DLA 8 PLATFORM</p>
+          <h2>Ekosystem Social Media: YouTube, IG, Reels, TikTok, FB, LinkedIn</h2>
+        </div>
+        <p>Spójne awatary, banery kanałów ze strefami bezpieczeństwa, miniatury wideo, karty cytatów, szablony i okładki Highlights.</p>
+      </div>
+      <div class="grid-2" style="margin-bottom:20px;">
+        <div class="card"><div class="card__meta"><span>YOUTUBE BANNER 2560×1440</span><span>SAFE ZONE 1546×423</span></div><img src="SOCIAL_MEDIA/YOUTUBE/02_yt_channel_banner_2560x1440.jpg" alt="YT Banner"></div>
+        <div class="card"><div class="card__meta"><span>YOUTUBE THUMBNAIL 1280×720</span><span>PRECIZION — GRAWITACJA</span></div><img src="SOCIAL_MEDIA/YOUTUBE/03_yt_miniatura_grawitacja_1280x720.jpg" alt="YT Miniatura"></div>
+      </div>
+      <div class="grid-4">
+        <div class="card"><img src="SOCIAL_MEDIA/INSTAGRAM/02_ig_post_wizerunkowy_manifest_1080x1350.jpg" alt="IG Manifest"><h3>IG Post Wizerunkowy</h3></div>
+        <div class="card"><img src="SOCIAL_MEDIA/INSTAGRAM/04_ig_post_produktowy_hoodie_1080x1350.jpg" alt="IG Hoodie"><h3>IG Post Produktowy</h3></div>
+        <div class="card"><img src="SOCIAL_MEDIA/INSTAGRAM/06_ig_post_cytat_czarna_dziura_1080x1080.jpg" alt="IG Cytat"><h3>IG Karta Cytatu 1:1</h3></div>
+        <div class="card"><img src="SOCIAL_MEDIA/INSTAGRAM/09_ig_szablon_regularnych_publikacji_1080x1350.jpg" alt="IG Szablon"><h3>Szablon Piątkowej Premiery</h3></div>
+      </div>
+    </section>
+
+    <!-- 7. STRATEGY & DOCUMENTS -->
+    <section id="strategia">
+      <div class="sec-head">
+        <div>
+          <p class="kicker">07 // DOKUMENTACJA STRATEGICZNA, BRAND BOOK & ŚCIEŻKA ROZWOJU</p>
+          <h2>Kompletny Pakiet Dokumentów Strategicznych i Eksportów</h2>
+        </div>
+        <p>Wszystkie opracowania strategiczne, copywriting, kalendarz 90 dni oraz pliki źródłowe w katalogu <code>g001/</code>.</p>
+      </div>
+      <div class="doc-list">
+        <a class="doc-item" href="BRAND_BOOK/PRECIZION_Music_Brand_Book_2026.pdf" target="_blank">
+          <span>PDF · 20 STRON PANORAMICZNYCH</span>
+          <strong>Księga Identyfikacji Wizualnej (Brand Book)</strong>
+          <p>Wszystkie 18 rozdziałów: od historii i konstrukcji logo po paletę CMYK/Pantone, patterny, odzież i zakazy.</p>
+        </a>
+        <a class="doc-item" href="CAMPAIGN_STRATEGY/01_Strategia_Marketingowa_PRECIZION.md" target="_blank">
+          <span>STRATEGIA 360°</span>
+          <strong>01. Strategia Marketingowa Marki</strong>
+          <p>Analiza rynku PL/UE, konkurencji, 4 persony, pozycjonowanie, model dropów e-commerce i kolaboracji.</p>
+        </a>
+        <a class="doc-item" href="CAMPAIGN_STRATEGY/02_Trzy_Koncepcje_Kampanii_Reklamowych.md" target="_blank">
+          <span>KAMPANIE KREATYWNE</span>
+          <strong>02. Trzy Koncepcje Kampanii Reklamowych</strong>
+          <p>„Grawitacja Słów” (ToFu), „Te Pierwsze” (MoFu) oraz „Noś Swoją Osobliwość” (BoFu Merch & Winyl).</p>
+        </a>
+        <a class="doc-item" href="CAMPAIGN_STRATEGY/03_Kalendarz_Social_Media_90_Dni.md" target="_blank">
+          <span>PLAN 90 DNI · 32 POSTY + 16 WIDEO</span>
+          <strong>03. Kalendarz Social Media na 90 Dni</strong>
+          <p>13 tygodni rozpisanych co do formatu, 32 gotowe posty i 16 scenariuszy Reels / Shorts / TikTok.</p>
+        </a>
+        <a class="doc-item" href="CAMPAIGN_STRATEGY/04_Kampanie_Reklam_Platnych_Ads.md" target="_blank">
+          <span>PERFORMANCE MARKETING</span>
+          <strong>04. Kampanie Reklam Płatnych (Ads Playbook)</strong>
+          <p>Meta Ads, Instagram Ads, TikTok Spark Ads, Google Search/GDN oraz YouTube Ads z realistycznymi KPI.</p>
+        </a>
+        <a class="doc-item" href="CAREER_PATH/Sciezka_Rozwoju_Marki_i_Kariery_PRECIZION.md" target="_blank">
+          <span>ROADMAP 36 MIESIĘCY</span>
+          <strong>05. Ścieżka Rozwoju Marki i Kariery (Etapy 1–4)</strong>
+          <p>Od solowego projektu YouTube do europejskiego niezależnego domu muzyczno-streetwearowego.</p>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>PRECIZION music (@PRECIZION2026) — Kompletny Pakiet Brandingowy i Marketingowy w katalogu <code>g001/</code> · Grudzień 2026</p>
+    </div>
+  </footer>
+</body>
+</html>

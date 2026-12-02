@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1400" width="2400" height="1400">
+  <rect width="2400" height="1400" fill="#070608"/>
+  <text x="100" y="95" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FF5A1F" letter-spacing="5px">PRECIZION MUSIC // SYSTEM TYPOGRAFICZNY (LATIN + PEŁNE POLSKIE ZNAKI DIAKRYTYCZNE)</text>
+  <text x="100" y="165" font-family="Oswald" font-size="64" font-weight="700" fill="#F4F1EC">ARCHITEKTURA SŁOWA: OSWALD · INTER · JETBRAINS MONO</text>
+
+  <!-- Font 1: Oswald -->
+  <rect x="100" y="220" width="2200" height="360" rx="22" fill="#111016" stroke="#FF5A1F" stroke-opacity="0.5" stroke-width="2"/>
+  <text x="150" y="285" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FF5A1F" letter-spacing="4px">01 // DISPLAY &amp; NAGŁÓWKI · OSWALD (MEDIUM 500 / SEMIBOLD 600 / BOLD 700)</text>
+  <text x="150" y="420" font-family="Oswald" font-size="118" font-weight="700" fill="#F4F1EC" letter-spacing="4px">GRAWITACJA SŁÓW. PRECYZJA EMOCJI.</text>
+  <text x="150" y="495" font-family="Oswald" font-size="42" font-weight="500" fill="#A39D96" letter-spacing="3px">AĄBCĆDEĘFGHIJKLŁMNŃOÓPQRSŚTUVWXYZŹŻ · 0123456789 · W OTCHŁANI PUSTKI</text>
+  <text x="150" y="545" font-family="Inter" font-size="20" fill="#FFB15C">Zastosowanie: Logotyp, tytuły singli, nadruki na plecach odzieży, billboardy, nagłówki H1–H2 (tracking +0.04em do +0.08em, wersaliki).</text>
+
+  <!-- Font 2: Inter -->
+  <rect x="100" y="615" width="2200" height="360" rx="22" fill="#111016" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <text x="150" y="680" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FFB15C" letter-spacing="4px">02 // BODY COPY &amp; EDITORIAL · INTER (REGULAR 400 / MEDIUM 500 / BOLD 700)</text>
+  <text x="150" y="768" font-family="Inter" font-size="44" font-weight="700" fill="#F4F1EC">Każdy wers ma swój ciężar. Od debiutanckiej „Grawitacji” po „Czarną dziurę”.</text>
+  <text x="150" y="832" font-family="Inter" font-size="28" font-weight="400" fill="#A39D96">aąbcćdeęfghijklłmnńoópqrsśtuvwxyzźż · Polskie teksty o wewnętrznych stanach, chaosie, tęsknocie i sile decyzji.</text>
+  <text x="150" y="892" font-family="Inter" font-size="22" font-weight="500" fill="#F4F1EC">Inter zapewnia krystaliczną czytelność w social media, opisach kart produktów e-commerce, artykułach PR oraz na urządzeniach mobilnych.</text>
+
+  <!-- Font 3: JetBrains Mono -->
+  <rect x="100" y="1010" width="2200" height="300" rx="22" fill="#111016" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <text x="150" y="1075" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FF5A1F" letter-spacing="4px">03 // TELEMETRIA &amp; METADANE · JETBRAINS MONO (REGULAR 400 / BOLD 700)</text>
+  <text x="150" y="1160" font-family="JetBrains Mono" font-size="42" font-weight="700" fill="#F4F1EC">TRK_01 // GRAWITACJA [03:10] · @PRECIZION2026 · DROP_01 // 480GSM</text>
+  <text x="150" y="1225" font-family="JetBrains Mono" font-size="24" font-weight="400" fill="#A39D96">Zastosowanie: Kody utworów, czasy trwania, numeracja kolekcji limitowanych, metki odzieżowe, tagi techniczne AI-disclosed.</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1000" width="2400" height="1000">
+  <rect width="2400" height="1000" fill="#070608"/>
+  <g transform="rotate(-6 1200 500)">
+    <rect x="-200" y="140" width="2800" height="110" fill="#FF5A1F"/>
+    <text x="1200" y="214" text-anchor="middle" font-family="Oswald" font-size="56" font-weight="700" fill="#070608" letter-spacing="8px">PRECIZION MUSIC  •  GRAWITACJA SŁÓW  •  CZARNA DZIURA  •  TE PIERWSZE  •  PRECIZION MUSIC</text>
+    <rect x="-200" y="340" width="2800" height="110" fill="#14131A" stroke="#FF5A1F" stroke-width="3"/>
+    <text x="1200" y="414" text-anchor="middle" font-family="Oswald" font-size="56" font-weight="700" fill="#F4F1EC" letter-spacing="8px">@PRECIZION2026  •  W OTCHŁANI PUSTKI  •  PRECYZJA EMOCJI  •  CHAOS!  •  @PRECIZION2026</text>
+    <rect x="-200" y="540" width="2800" height="110" fill="#FFB15C"/>
+    <text x="1200" y="614" text-anchor="middle" font-family="Oswald" font-size="56" font-weight="700" fill="#070608" letter-spacing="8px">TRZY SŁOWA  •  KATE × PRECIZION ADIEU!  •  POETA BEZ SŁÓW  •  RADOSNY SMUTEK</text>
+    <rect x="-200" y="740" width="2800" height="110" fill="#F4F1EC"/>
+    <text x="1200" y="814" text-anchor="middle" font-family="Oswald" font-size="56" font-weight="700" fill="#070608" letter-spacing="8px">PRECIZION APPAREL  •  HORYZONT ZDARZEŃ  •  DROP 2026  •  PRECIZION APPAREL</text>
+  </g>
+</svg>
