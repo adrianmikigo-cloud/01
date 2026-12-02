@@ -1,39 +1,38 @@
-# bielon-fighter — postać MMA do Google Flow
+# bielon-fighter — animowany zawodnik MMA do Google Flow
 
-Pakiet postaci na bazie katalogu `BielonIMG/` (9 materiałów: plakaty PRIME, stream, zdjęcia z gali).
+Postać oparta na katalogu `BielonIMG/` (9 materiałów: plakaty PRIME, zdjęcia z gali, stream).
+
+**Aktualna wersja: kreskówkowa (The Simpsons × Futurama × PRIME MMA)** — katalog `toon/`.
+Katalog `refs/` to starsza, fotorealistyczna próba — zostawiona jako archiwum (odrzucona przez użytkownika).
 
 ```
 bielon-fighter/
-├── docs/
-│   ├── CHARACTER_BIBLE.md     analiza materiałów, decyzje projektowe, kanon postaci, zasady spójności
-│   ├── FLOW_PROMPTS.md        blok IDENTITY + NEGATIVE + 10 promptów scen + ustawienia produkcyjne
-│   └── 1-9.jpg                źródłowe materiały z BielonIMG (kopia do wglądu)
-├── refs/                      Character Reference Sheet
-│   ├── 01_master_full_body_front.png   pełna sylwetka, przód (master)
-│   ├── 02_face_front.png               twarz, przód
-│   ├── 03_face_profile.png             twarz, profil
-│   ├── 04_full_body_back.png           sylwetka, tył
-│   ├── 05_full_body_side.png           sylwetka, bok
-│   ├── 07_gear_gloves_shorts.png       rękawice + spodenki (detale)
-│   ├── 10_fighting_stance.png          pozycja bojowa (wersja do powtórki)
-│   └── 00_SHEET_CONTACT.jpg            przegląd arkusza
-└── scenes/                    (puste — sceny dopiero po zatwierdzeniu postaci)
+├── toon/
+│   ├── CHARACTER_BIBLE.md            kanon podobieństwa (z analizy zdjęć), styl, checklista zgodności
+│   ├── FLOW_PROMPTS_TOON.md          blok IDENTITY + NEGATIVE + 12 promptów scen
+│   ├── 00_SHEET_CONTACT.jpg          przegląd arkusza
+│   └── refs/                         Character Reference Sheet (w budowie)
+├── docs/                             kopie BielonIMG/1–9.jpg + stare dokumenty (fotoreal)
+├── refs/                             archiwum: fotorealistyczna wersja postaci
+└── scenes/                           puste — sceny dopiero po zatwierdzeniu postaci
 ```
 
 ## Postać w jednym zdaniu
 
-Ciężki, opanowany zawodnik z ogoloną głową, gęstą brodą i wielkim ornamentem na szyi i klatce —
-czarny strój z żółtymi panelami, białym „BIELON”, czarne rękawice, bose stopy, światło gali:
-chłodny błękit z lewej, bursztyn z prawej.
+Kreskówkowy ciężki zawodnik: wydłużona czaszka z zakolami i wdowim szpicem, krótki gęsty zarost,
+grube brwi i głęboko osadzone oczy, **gęsty czarno-szary tatuaż-kołnierz na szyi i pełne rękawy na obu rękach**,
+czarne spodenki z żółtymi panelami i białym „BIELON”, czarne rękawice, bose stopy — wszystko w stylu
+amerykańskiej animacji prime-time: gruby kontur, płaska plama, nasycone kolory.
 
 ## Jak używać
 
-1. `docs/CHARACTER_BIBLE.md` — kanon (twarz, ciało, tatuaże, strój, paleta).
-2. `docs/FLOW_PROMPTS.md` — wklej blok `IDENTITY` + prompt sceny do Google Flow, dołącz `refs/01` i `refs/02`.
-3. Sceny renderuj dopiero po zatwierdzeniu arkusza — inaczej trzeba by robić je dwa razy.
+1. `toon/CHARACTER_BIBLE.md` — co jest wierne zdjęciom, a czego nie wolno dopisywać.
+2. `toon/FLOW_PROMPTS_TOON.md` — wklej `IDENTITY` + prompt sceny, dołącz `refs/01` i `refs/02`.
+3. Sceny renderuj **po** zatwierdzeniu arkusza.
 
 ## Status
 
-- Arkusz: 7 z 10 pozycji (patrz `refs/`), reszta w kolejnej turze (limit 10 obrazów na turę):
-  `06` zbliżenie detali, `08` plansza symboli, `09a/b/c` miny, `10` pozycja bojowa do powtórki.
-- Sceny: **nie rozpoczęte** — zgodnie z poleceniem, czekają na akceptację projektu postaci.
+- Arkusz: 8 z 13 pozycji (patrz `toon/CHARACTER_BIBLE.md` §4), reszta w kolejnych turach
+  (limit 10 obrazów na turę): sylwetka bok, powtórka zbliżenia rękawic, zbliżenie tatuaży,
+  zbliżenie twarzy/znaków szczególnych, dodatki, 7 min.
+- Sceny: **nie rozpoczęte** — zgodnie z poleceniem.
