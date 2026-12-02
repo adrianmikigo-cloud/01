@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 16: sylwetka w dymie i mocnym świetle
+================================================================================
+Kategoria: C — CINEMATIC
+Czas: 7s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+sylwetka w dymie i mocnym świetle. stands in light beam, arms relaxed, slow turn of head toward camera.
+
+ENVIRONMENT:
+E05 arena entrance with haze, generic unbranded
+
+KAMERA / OBIEKTYW:
+CM12 static wide + CM03 slow pull-back; 35mm; full body | 35mm
+
+ŚWIATŁO:
+SMOKE/HERO: hard backlight through haze, low frontal fill
+
+EKSPRESJA:
+stoic, commanding
+
+RUCH:
+stands in light beam, arms relaxed, slow turn of head toward camera
+
+STRÓJ:
+plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text
+
+STYL:
+hero image, no text, no logo
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

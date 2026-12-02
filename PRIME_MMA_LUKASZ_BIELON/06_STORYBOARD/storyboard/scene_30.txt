@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 30: końcowe spojrzenie w kamerę + miejsce na napis
+================================================================================
+Kategoria: E — FIGHT PROMO
+Czas: 8s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+końcowe spojrzenie w kamerę + miejsce na napis. looks into lens, holds, minimal nod; leave right third empty for post title.
+
+ENVIRONMENT:
+E06 unbranded octagon or E01 dark room, clean negative space on right
+
+KAMERA / OBIEKTYW:
+CM02 slow push-in or CM03 slow pull-back; 85mm; chest-up portrait | 85mm
+
+ŚWIATŁO:
+DARK ROOM/HERO: soft key, amber rim, clean background
+
+EKSPRESJA:
+calm confidence, finality, direct gaze
+
+RUCH:
+looks into lens, holds, minimal nod; leave right third empty for post title
+
+STRÓJ:
+plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text
+
+STYL:
+no generated text; add PRIME MMA title only with rights in post
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

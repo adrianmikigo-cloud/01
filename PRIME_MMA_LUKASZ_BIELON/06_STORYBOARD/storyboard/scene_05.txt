@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 05: bandażowanie dłoni
+================================================================================
+Kategoria: A — CHARACTER INTRO
+Czas: 7s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+bandażowanie dłoni. wraps hand slowly and precisely, smooth practiced motion, no extra fingers.
+
+ENVIRONMENT:
+E02 MMA gym: bench, roll of black hand wrap, no other people
+
+KAMERA / OBIEKTYW:
+CM10 macro; 100mm; close-up on hands with face softly visible behind | 100mm macro
+
+ŚWIATŁO:
+TRAINING GYM: soft side key, warm rim, detailed shadows
+
+EKSPRESJA:
+calm, methodical focus
+
+RUCH:
+wraps hand slowly and precisely, smooth practiced motion, no extra fingers
+
+STRÓJ:
+plain black rash guard, plain dark training shorts, black hand wraps, no logos, no text
+
+STYL:
+hand anatomy critical, no glove morphing
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

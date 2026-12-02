@@ -1,0 +1,45 @@
+STYLE GUIDE — ENVIRONMENTS / SCENOGRAPHY
+Wszystkie środowiska są GENERIC i UNBRANDED. Nie kopiować realnej scenografii PRIME bez praw.
+
+E01. DARK PREP ROOM
+- Beton/ciemnawa ściana, ławka, worek treningowy w tle, jedno praktyczne światło.
+- Brak okien lub bardzo słabe światło z boku.
+- Rekwizyty: rękawice, bandaże, ręcznik; bez marek.
+
+E02. MMA GYM
+- Mata, worek, ring/cage generic, hantle, ławka, stelaż.
+- Cegła lub ciemny tynk, wentylacja, kilka praktycznych lamp.
+- Bez plakatów zawodników, bez logo klubów i federacji.
+
+E03. BACKSTAGE CORRIDOR
+- Długi korytarz, ciemne ściany, drzwi na końcu, smuga światła.
+- Lekka mgła, metalowe elementy, Никаких znaków i napisów.
+
+E04. NIGHT CITY STREET
+- Pusta boczna ulica, mokry asfalt, zamknięte witryny, latarnie.
+- Bez czytelnych marek, billboardów i tablic rejestracyjnych.
+- Samotny spacer; nie sugerować konkretnego miasta.
+
+E05. ARENA ENTRANCE / WALKOUT
+- Generic arena, ciemny tunel, światło z hali, publiczność jako nieostre sylwetki.
+- Bez rozpoznawalnych twarzy publiczności i bez logo.
+
+E06. UNBRANDED OCTAGON
+- Czarny/generic canvas, ciemna siatka, neutralne bandy bez napisów.
+- Oświetlenie telewizyjne, ale bez znaków federacji.
+- Nie odwzorowywać 1:1 realnej klatki PRIME.
+
+E07. INTERVIEW / CONVERSATION AREA
+- Ciemne tło studyjne, dwa krzesła lub stół, miękkie światło.
+- Druga osoba może być widoczna tylko z tyłu/bokiem, bez rozpoznawalnej twarzy.
+
+E08. VICTORY / AFTERMATH
+- Generic cage lub backstage, ręcznik, woda, spokojniejsze światło.
+- Bez pasa mistrzowskiego i bez sugerowania realnej wygranej.
+
+ZASADY CIĄGŁOŚCI
+- Ten sam prep room i gym w scenach 1–12.
+- Ten sam korytarz w scenach 13, 17, 18, 25.
+- Ten sam generic octagon w scenach 18, 25–30.
+- Nie zmieniać pory dnia w obrębie sekwencji.
+- Nie dodawać tekstu w generacji; napisy w postprodukcji.

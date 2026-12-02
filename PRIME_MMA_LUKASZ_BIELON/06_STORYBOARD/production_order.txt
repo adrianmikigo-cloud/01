@@ -1,0 +1,16 @@
+PRODUCTION ORDER — 30 SCEN
+================================================================================
+ETAP 0: prawa, zgody, legalne referencje, uzupełnienie UNKNOWN w character_identity.txt.
+ETAP 1 (identity lock): 01, 02, 03, 06, 19, 27, 30.
+ETAP 2 (body/wardrobe): 04, 05, 07, 08, 09, 10, 11, 12.
+ETAP 3 (cinematic): 13, 14, 15, 16, 17, 18.
+ETAP 4 (emocje): 20, 21, 22, 23, 24.
+ETAP 5 (fight promo): 25, 26, 28, 29.
+ETAP 6: QC wszystkich 30 scen, odrzucenie identity drift, montaż, dźwięk, napisy w postprodukcji.
+
+ZASADY:
+- Nie generować scen walki przed zatwierdzeniem identity.
+- Każda scena: 2–4 warianty, jeden approved take.
+- Nie używać prawdziwych przeciwników.
+- Nie dodawać napisów w generacji.
+- Log każdej sesji w 05_GOOGLE_FLOW/scene_consistency_guide.txt (sekcja 7).

@@ -1,0 +1,935 @@
+30 SCENE PROMPTS — GOOGLE FLOW / ŁUKASZ "LUKAS" BIELON
+Każdy prompt zawiera identity consistency, character description, face/body preservation, wardrobe, environment, camera, lens, lighting, expression, movement, cinematic style, duration i aspect ratio.
+Używać wyłącznie z legalnymi referencjami i zgodą na wizerunek.
+==========================================================================================
+
+SCENE 01 — SAMOTNY ZAWODNIK W CIEMNYM POMIESZCZENIU
+CATEGORY: A — CHARACTER INTRO
+DURATION: 6s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark training shorts, black hand wraps, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E01 dark prep room: dark concrete wall, bench, heavy bag softly out of focus, one practical lamp. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM12 static wide + subject movement; 35mm; full-body composition, feet visible. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: DARK ROOM PORTRAIT: soft key 45° left, narrow neutral rim, deep detailed shadows. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: neutral, focused, unreadable emotion.
+
+BODY MOVEMENT: stands almost motionless, slow breathing, weight settled on both feet.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. slow cinematic reveal, negative space, no text.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 02 — POWOLNE ZBLIŻENIE NA OCZY
+CATEGORY: A — CHARACTER INTRO
+DURATION: 6s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark training shorts, black hand wraps, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E01 dark prep room, background falls into soft darkness. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM02 slow push-in ending on eyes; 100mm macro; tight eye-level close-up. Lens: 100mm macro. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: DARK ROOM PORTRAIT: soft key at 45°, subtle amber rim, catchlight in eyes, no under-lighting. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: intense concentration, eyelids relaxed, gaze fixed.
+
+BODY MOVEMENT: minimal movement, one slow blink, eyes shift slightly toward lens.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. identity-critical macro, natural skin texture.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 03 — ZBLIŻENIE NA TWARZ I MIMIKĘ
+CATEGORY: A — CHARACTER INTRO
+DURATION: 6s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark training shorts, black hand wraps, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E01 dark prep room, neutral dark background. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM02 slow push-in; 85mm; close-up from upper chest. Lens: 85mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: DARK ROOM PORTRAIT: soft key, negative fill, gentle rim. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: controlled micro-expression from neutral to faint tension in jaw.
+
+BODY MOVEMENT: small jaw clench, subtle brow movement, no exaggerated grimace.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. identity-critical portrait, no beauty retouch.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 04 — ZAKŁADANIE RĘKAWIC
+CATEGORY: A — CHARACTER INTRO
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E02 MMA gym: bench and heavy bag in background, no people. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM10 macro rack focus from glove to eyes; 50mm/100mm detail. Lens: 50mm + 100mm macro. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: TRAINING GYM: soft side key, warm practical bokeh. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: focused, ritual-like concentration.
+
+BODY MOVEMENT: sits on bench, pulls on one glove, tightens wrist strap with teeth and other hand.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. tactile leather detail, realistic fingers.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 05 — BANDAŻOWANIE DŁONI
+CATEGORY: A — CHARACTER INTRO
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark training shorts, black hand wraps, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E02 MMA gym: bench, roll of black hand wrap, no other people. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM10 macro; 100mm; close-up on hands with face softly visible behind. Lens: 100mm macro. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: TRAINING GYM: soft side key, warm rim, detailed shadows. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: calm, methodical focus.
+
+BODY MOVEMENT: wraps hand slowly and precisely, smooth practiced motion, no extra fingers.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. hand anatomy critical, no glove morphing.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 06 — SPOJRZENIE PROSTO W KAMERĘ
+CATEGORY: A — CHARACTER INTRO
+DURATION: 5s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark training shorts, black hand wraps, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E01 dark prep room, symmetrical background. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM01 static lock-off; 85mm; chest-up portrait, direct eye contact. Lens: 85mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: DARK ROOM PORTRAIT: soft key 45°, subtle amber rim. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: calm confidence, direct gaze, no smile.
+
+BODY MOVEMENT: holds still, chin slightly lowered, then minimal nod.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. hero identity shot, no text.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 07 — TRENING NA WORKU BOKSERSKIM
+CATEGORY: B — TRAINING
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E02 MMA gym: heavy bag, mat, dim background. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM07 controlled handheld + CM04 short lateral dolly; 35mm; full-body three-quarter. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: TRAINING GYM: soft overhead key, warm practicals, light haze. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: focused aggression, controlled breathing.
+
+BODY MOVEMENT: three-punch combination into heavy bag, hip rotation, guard returns high.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. impact realism, no gore, no logo.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 08 — DYNAMICZNA PRACA NÓG
+CATEGORY: B — TRAINING
+DURATION: 6s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E02 MMA gym: open mat, training cones, no people. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM04 lateral dolly at floor level; 35mm; full body and feet visible. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: TRAINING GYM: side key, rim on calves, warm background. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: sharp concentration.
+
+BODY MOVEMENT: lateral steps, pivot, level change, quick but heavy footwork, no acrobatics.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. clear foot contact, natural motion blur.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 09 — TRENING SIŁOWY
+CATEGORY: B — TRAINING
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E02 MMA gym: squat rack and barbell, no other athletes. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM08 low angle rise; 35mm; full-body side three-quarter. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: TRAINING GYM: hard side practical + soft fill. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: effort and strain, no screaming.
+
+BODY MOVEMENT: controlled deadlift or squat with heavy barbell, one clean repetition, neutral spine.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. realistic weight plates, no deformed bar.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 10 — ĆWICZENIA NA MACIE
+CATEGORY: B — TRAINING
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E02 MMA gym: grappling mat, no partner. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM08 low angle; 50mm; full-body side view. Lens: 50mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: TRAINING GYM: soft overhead, warm rim. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: focused, disciplined.
+
+BODY MOVEMENT: solo grappling drills: hip escape, technical stand-up, slow controlled transitions.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. believable body mechanics, no extra limbs.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 11 — INTENSYWNY TRENING W SALI MMA
+CATEGORY: B — TRAINING
+DURATION: 6s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E02 MMA gym: bags and mat area, training equipment. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM07 controlled handheld; 35mm; medium-wide. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: TRAINING GYM: mixed practicals, light haze, warm/cool contrast. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: intensity, controlled fatigue.
+
+BODY MOVEMENT: pad-work-inspired solo combination, short burst, then reset stance.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. sweat and fabric texture, no readable brands.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 12 — ODPOCZYNEK PO CIĘŻKIM TRENINGU
+CATEGORY: B — TRAINING
+DURATION: 8s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E02 MMA gym: bench at edge of mat, towel and water bottle. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM03 slow pull-back + CM09 slight high angle drift; 50mm. Lens: 50mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: TRAINING GYM: soft low-key, warm practical. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: exhaustion, quiet satisfaction, heavy breathing.
+
+BODY MOVEMENT: sits, forearms on knees, towel around neck, looks down then toward camera.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. understated emotion, no collapse.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 13 — KORYTARZ W STRONĘ ŚWIATŁA
+CATEGORY: C — CINEMATIC
+DURATION: 8s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E03 backstage corridor, door of light at far end. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM05 tracking follow from behind, then slight side angle; 35mm; full body. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: CORRIDOR: strong backlight, soft frontal fill gradually revealing face. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: determination, calm forward focus.
+
+BODY MOVEMENT: walks steadily toward light, heavy controlled steps, no pose.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. volumetric light, identity preserved as face emerges.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 14 — SAMOTNY SPACER NOCĄ PO MIEŚCIE
+CATEGORY: C — CINEMATIC
+DURATION: 8s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E04 night city side street, wet asphalt, closed shops, no readable signs. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM05 tracking follow and CM04 lateral dolly; 35mm; full-body. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: NIGHT CITY: amber practicals, cool storefront fill, natural reflections. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: introspective, guarded.
+
+BODY MOVEMENT: walks alone, hands in jacket pockets, pauses under a lamp, looks aside.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. no identifiable people, no license plates.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 15 — SIEDZI I MYŚLI — CLOSE-UP
+CATEGORY: C — CINEMATIC
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E01 dark prep room, chair near wall. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM02 slow push-in; 85mm; close-up. Lens: 85mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: DARK ROOM PORTRAIT: soft key, deep shadow on one side. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: reflective, tired, thoughtful.
+
+BODY MOVEMENT: sits still, eyes lowered, then lifts gaze to lens.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. subtle emotion, no dialogue.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 16 — SYLWETKA W DYMIE I MOCNYM ŚWIETLE
+CATEGORY: C — CINEMATIC
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E05 arena entrance with haze, generic unbranded. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM12 static wide + CM03 slow pull-back; 35mm; full body. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: SMOKE/HERO: hard backlight through haze, low frontal fill. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: stoic, commanding.
+
+BODY MOVEMENT: stands in light beam, arms relaxed, slow turn of head toward camera.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. hero image, no text, no logo.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 17 — WCHODZI DO HALI SPORTOWEJ
+CATEGORY: C — CINEMATIC
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E05 generic arena entrance, crowd as abstract bokeh only. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM05 tracking follow from front; 35mm; full-body. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: ARENA ENTRANCE: bright arena backlight, soft face fill. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: focused, energized but controlled.
+
+BODY MOVEMENT: walks through entrance, adjusts jacket cuff, keeps guard-like posture.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. no recognizable crowd faces.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 18 — WCHODZI DO OKTAGONU
+CATEGORY: C — CINEMATIC
+DURATION: 8s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E06 unbranded octagon, dark arena. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM06 limited arc 20° + CM08 low angle; 35mm; full-body. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: ARENA ENTRANCE: overhead arena key, amber rim, light haze. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: fight focus, controlled intensity.
+
+BODY MOVEMENT: steps through cage door, walks to center, stops in neutral stance.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. no real federation marks, no opponent.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 19 — SPOKOJNE PEWNE SIEBIE SPOJRZENIE
+CATEGORY: D — EMOCJE
+DURATION: 6s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain black rash guard, plain dark training shorts, black hand wraps, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E01 dark prep room, clean background. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM02 very slow push-in; 85mm; tight portrait. Lens: 85mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: DARK ROOM PORTRAIT: soft key 45°, subtle rim. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: calm confidence, self-belief, no aggression.
+
+BODY MOVEMENT: holds gaze, tiny exhale, almost imperceptible smile.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. identity-critical expression reference.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 20 — UŚMIECH PODCZAS ROZMOWY
+CATEGORY: D — EMOCJE
+DURATION: 6s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E07 interview/conversation area, second person only as shoulder blur. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM01 static; 50mm; medium close-up. Lens: 50mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: INTERVIEW: soft key, warm practical background. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: genuine restrained smile, engaged.
+
+BODY MOVEMENT: listens, smiles, nods once, natural eye movement off-camera.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. natural teeth, no exaggerated laugh.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 21 — INTENSYWNA KONCENTRACJA PRZED WALKĄ
+CATEGORY: D — EMOCJE
+DURATION: 6s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E03 backstage corridor near cage entrance. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM02 slow push-in; 85mm; close-up. Lens: 85mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: CORRIDOR: soft key with warm rim, background falls dark. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: locked-in concentration, controlled breathing.
+
+BODY MOVEMENT: eyes narrow slightly, jaw sets, one slow breath out.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. identity-critical pre-fight emotion.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 22 — ROZMOWA Z INNYM ZAWODNIKIEM
+CATEGORY: D — EMOCJE
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E07 conversation area, second athlete seen only from behind, no identifiable face. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM04 small lateral dolly; 50mm; over-the-shoulder medium two-shot. Lens: 50mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: INTERVIEW: two soft three-quarter keys, neutral-cool. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: respectful, attentive, serious.
+
+BODY MOVEMENT: listens, responds with small hand gesture, no argument.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. second person generic, no real likeness.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 23 — DYNAMICZNA REAKCJA NA PROWOKACJĘ
+CATEGORY: D — EMOCJE
+DURATION: 6s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E07 face-off area, second person as blurred shoulder only. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM07 controlled handheld; 50mm; medium close-up. Lens: 50mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: FACE-OFF: opposing three-quarter keys, amber rim. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: anger rising, confrontational but controlled.
+
+BODY MOVEMENT: turns sharply toward off-screen voice, steps half-step forward, stops, stares.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. no physical contact, no real person likeness.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 24 — RADOŚĆ PO ZWYCIĘSTWIE
+CATEGORY: D — EMOCJE
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E06 generic unbranded octagon after a staged contest, no opponent visible. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM09 high angle drift to CM04 lateral; 35mm; medium-full. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: ARENA: warm overhead key, soft crowd bokeh, no logos. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: joy, relief, triumphant but not arrogant.
+
+BODY MOVEMENT: raises one fist, exhales, smiles, looks to corner then camera.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. no belt, no real event implication.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 25 — WEJŚCIE DO OKTAGONU
+CATEGORY: E — FIGHT PROMO
+DURATION: 8s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E06 unbranded octagon, entrance tunnel. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM04 lateral dolly + CM08 low angle; 35mm; full-body. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: ARENA ENTRANCE: backlight, haze, warm rim. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: focused, predatory calm.
+
+BODY MOVEMENT: walks from tunnel to cage, climbs steps, enters through door.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. no opponent, no branding, no text.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 26 — STANIĘCIE NAPRZECIW PRZECIWNIKA
+CATEGORY: E — FIGHT PROMO
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E06 unbranded octagon, opponent as generic silhouette without identifiable face. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM06 limited arc 25°; 50mm; medium two-shot, Bielon sharp. Lens: 50mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: FACE-OFF: two opposing keys, amber rim, crowd bokeh. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: intense stare, controlled hostility.
+
+BODY MOVEMENT: stands toe-to-toe at distance, raises gloves slightly, holds stare.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. opponent fictional/generic, no real likeness.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 27 — ZBLIŻENIE NA OCZY PRZED WALKĄ
+CATEGORY: E — FIGHT PROMO
+DURATION: 5s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E06 unbranded octagon, dark blurred background. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM02 slow push-in; 100mm macro; extreme close-up eyes. Lens: 100mm macro. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: DARK ROOM/ARENA: soft key, narrow rim, catchlight. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: absolute focus, controlled adrenaline.
+
+BODY MOVEMENT: eyes fixed, one slow blink, no head movement.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. identity-critical macro, no text.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 28 — DYNAMICZNA SCENA SPORTOWEJ AKCJI
+CATEGORY: E — FIGHT PROMO
+DURATION: 6s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E06 unbranded octagon, fictional opponent without identifiable face. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM07 controlled handheld + CM11 slow-motion pass; 35mm; full-body. Lens: 35mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: ARENA: overhead key, rim, light haze. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: competitive focus.
+
+BODY MOVEMENT: staged cinematic exchange: slip, counter punch, pivot out; no injury, no blood.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. choreographed staged action, clear limbs.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 29 — FILMOWY SLOW MOTION
+CATEGORY: E — FIGHT PROMO
+DURATION: 7s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E06 unbranded octagon, dark background. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM11 slow-motion pass + CM06 limited arc; 85mm; medium close-up. Lens: 85mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: ARENA: strong rim, soft key, subtle haze. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: exhaustion and determination.
+
+BODY MOVEMENT: turns through a punch in slow motion, sweat and fabric move naturally, guard returns.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. 48–60fps look, no face distortion.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+
+SCENE 30 — KOŃCOWE SPOJRZENIE W KAMERĘ + MIEJSCE NA NAPIS
+CATEGORY: E — FIGHT PROMO
+DURATION: 8s | ASPECT RATIO: 16:9 | 24 fps cinematic look
+
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+WARDROBE: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text. Keep the wardrobe identical across the whole sequence.
+
+ENVIRONMENT: E06 unbranded octagon or E01 dark room, clean negative space on right. No brand logos, no readable text, no identifiable real people.
+
+CAMERA: CM02 slow push-in or CM03 slow pull-back; 85mm; chest-up portrait. Lens: 85mm. Framing and composition must preserve natural anatomy; no cropped joints; eyes sharp in portraits.
+
+LIGHTING: DARK ROOM/HERO: soft key, amber rim, clean background. Keep lighting direction consistent within the shot and with adjacent shots of the same scene.
+
+FACIAL EXPRESSION: calm confidence, finality, direct gaze.
+
+BODY MOVEMENT: looks into lens, holds, minimal nod; leave right third empty for post title.
+
+CINEMATIC STYLE: Photorealistic premium sports film, cinematic realism, natural skin texture, subtle film grain, natural motion blur, controlled contrast, no beauty retouching, no stylization. no generated text; add PRIME MMA title only with rights in post.
+This is a staged cinematic scene, not documentary footage of a real event. Do not recreate a real fight or imply a real result.
+
+NEGATIVE PROMPT: different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person.
+
+CONSISTENCY CHECK: Same face, same hair, same facial hair, same skin, same body proportions, same wardrobe as the reference images. Do not change identity. Do not add tattoos, scars, jewelry or logos.
+
+==========================================================================================
+

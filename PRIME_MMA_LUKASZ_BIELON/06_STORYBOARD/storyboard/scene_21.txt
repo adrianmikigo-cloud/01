@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 21: intensywna koncentracja przed walką
+================================================================================
+Kategoria: D — EMOCJE
+Czas: 6s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+intensywna koncentracja przed walką. eyes narrow slightly, jaw sets, one slow breath out.
+
+ENVIRONMENT:
+E03 backstage corridor near cage entrance
+
+KAMERA / OBIEKTYW:
+CM02 slow push-in; 85mm; close-up | 85mm
+
+ŚWIATŁO:
+CORRIDOR: soft key with warm rim, background falls dark
+
+EKSPRESJA:
+locked-in concentration, controlled breathing
+
+RUCH:
+eyes narrow slightly, jaw sets, one slow breath out
+
+STRÓJ:
+plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text
+
+STYL:
+identity-critical pre-fight emotion
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

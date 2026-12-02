@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 10: ćwiczenia na macie
+================================================================================
+Kategoria: B — TRAINING
+Czas: 7s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+ćwiczenia na macie. solo grappling drills: hip escape, technical stand-up, slow controlled transitions.
+
+ENVIRONMENT:
+E02 MMA gym: grappling mat, no partner
+
+KAMERA / OBIEKTYW:
+CM08 low angle; 50mm; full-body side view | 50mm
+
+ŚWIATŁO:
+TRAINING GYM: soft overhead, warm rim
+
+EKSPRESJA:
+focused, disciplined
+
+RUCH:
+solo grappling drills: hip escape, technical stand-up, slow controlled transitions
+
+STRÓJ:
+plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text
+
+STYL:
+believable body mechanics, no extra limbs
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

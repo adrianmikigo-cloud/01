@@ -1,0 +1,38 @@
+STYLE GUIDE — VISUAL LANGUAGE / CAMERA
+Format: cinematic realism, premium sports film, not a TV broadcast, not a video game.
+
+KAMERA I OBIEKTYWY
+- 35 mm: environment, full-body movement, walkouts, octagon wide.
+- 50 mm: medium shots, conversations, training context.
+- 85 mm: portraits, emotion, identity-critical shots.
+- 100 mm macro: eyes, hands, wrapping, glove details.
+- Anamorphic only as subtle lens character; no excessive flares.
+
+RUCH KAMERY
+- Slow push-in for concentration and identity.
+- Slow pull-back for isolation/ending.
+- Lateral dolly for walkouts and training.
+- Handheld only in action scenes, controlled and brief.
+- No random orbit, no fast zoom, no drone indoors, no camera through walls.
+
+KOMPOZYCJA
+- Eyes in upper third for portraits.
+- Space in front of gaze/movement.
+- Full body: feet visible, no cropped joints.
+- Fight action: clear silhouette, readable limbs, no tangle of bodies.
+
+EFEKTY
+- Subtelne ziarno, naturalny motion blur, lekka winieta.
+- Haze only in selected hero shots.
+- No beauty retouching, no skin smoothing, no face morphing.
+
+DURATION / ASPECT
+- Default: 5–8 seconds per generated shot.
+- Master: 16:9, 4K where available.
+- Alternative: 9:16 only for social cutdowns; reframe, do not stretch.
+- 24 fps cinematic look.
+
+CIEN / POST
+- Keep generated plates clean; titles, PRIME placeholder and logos added in post only with rights.
+- Scene 30: leave negative space for title; do not generate text.
+- Do not upscale with face-changing AI; preserve identity.

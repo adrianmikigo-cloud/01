@@ -1,0 +1,77 @@
+RAPORT RESEARCHU — PRIME MMA / ŁUKASZ "LUKAS" BIELON
+Data: 2026-12-02 | Zakres: publiczny internet, bez logowania do zamkniętych serwisów
+
+================================================================================
+1. METODOLOGIA
+================================================================================
+- Wyszukiwanie fraz: Łukasz Bielon PRIME MMA, zawodnik, walki, konferencja, wywiad, trening, zdjęcia, sylwetka, Instagram.
+- Wyszukiwanie w języku polskim i angielskim oraz wariantów "Lukas/Lucas Bielon".
+- Wyszukiwanie obrazów z zachowaniem URL źródła.
+- Weryfikacja krzyżowa danych osobowych i wyników w co najmniej dwóch źródłach.
+- Brak scrapingu omijającego blokady, logowanie, CAPTCHA lub regulaminy serwisów.
+- Nie pobrano pełnych galerii z Instagrama/TikToka/Facebooka.
+- Nie analizowano pikseli zdjęć automatycznie; pliki graficzne wymagają ręcznej weryfikacji identity.
+
+================================================================================
+2. WYNIKI RESEARCHU OSOBOWEGO
+================================================================================
+Najbardziej użyteczne źródła:
+1. Tapology — statystyki, waga z ważenia, formuły, daty, miejsca, zdjęcia headshot.
+2. MMA.pl — sylwetka, tło social-medialne, Zabrze/Katowice, wiek/wzrost/waga deklarowane.
+3. FameLive — rekord 3-1 i tabela walk.
+4. SportoweFakty / Meczyki — relacje z Prime 17 i Prime 19.
+5. ETOTO / ZawodTyper — profile i kontekst medialny, ale z błędami i powtórzeniami.
+6. Wikipedia — pomocnicza lista gal; wymaga weryfikacji.
+
+Niespójności:
+- Waga: 100.3 kg (Tapology, Prime 14) vs ok. 110 kg (ZawodTyper/ETOTO).
+- Wiek: 35 (MMA.pl, deklaracja) vs 36 (ZawodTyper/ETOTO).
+- Debiut: runda/czas bywają różnie podawane; nie używać do promptów.
+- Tapology oznacza część walk jako exhibition; FameLive traktuje je jako rekord zawodowy.
+- Część artykułów miesza dane Bielona z danymi rywali (np. Jóźwiaka) — odrzucono takie fragmenty.
+
+================================================================================
+3. RESEARCH WIZUALNY
+================================================================================
+Pobrano 4 miniatury z wyników wyszukiwania obrazów:
+- Tapology headshot 447x400 (face).
+- Tapology headshot 261x261 (body; w praktyce mały portret).
+- Fansportu 1920x1080, Prime 17 (action).
+- SportoweFakty 1200x675, Prime 17, z opisem uderzenia Jóźwiaka (action).
+
+Nie pobrano:
+- Wysokiej rozdzielczości zdjęć z oficjalnych kanałów PRIME.
+- Zdjęć z Instagrama/TikToka zawodnika.
+- Zdjęć z konferencji z czytelnym tłem.
+- Zdjęć treningowych, full body front/side/back, profili twarzy, 45°, sześciu emocji.
+
+Powód: ograniczenia dostępu, prawa autorskie, brak vision do ręcznej weryfikacji. Zamiast zgadywać, oznaczono braki.
+
+================================================================================
+4. IDENTYFIKACJA WIZUALNA PRIME MMA
+================================================================================
+Potwierdzone:
+- Oficjalne nazwy PRIME / PRIME SHOW MMA i kanały.
+- Gale w halach, studiu i amfiteatrze, z oktagonem/ringiem, publicznością i mocną oprawą medialną.
+- Ciemna, sportowo-rozrywkowa estetyka miniaturek i promocji (obserwacja jakościowa).
+
+Niepotwierdzone:
+- Dokładne kolory HEX/RGB, logo, typografia, bandy, mata, scenografia, oświetlenie studyjne.
+- Z tego powodu style guide jest autorski i nie kopiuje identyfikacji.
+
+================================================================================
+5. REKOMENDACJE PRZED PRODUKCJĄ
+================================================================================
+1. Uzyskać zgodę Łukasza Bielona na AI/wizerunek i ustalić wersję wyglądu (fryzura/zarost/waga).
+2. Pozyskać od zawodnika lub fotografa 15–25 zdjęć referencyjnych na licencji.
+3. Uzupełnić character_identity.txt (wszystkie UNKNOWN).
+4. Zbudować CHARACTER_MASTER i reference sheet A–G.
+5. Wygenerować sceny identity 1, 2, 3, 6, 19, 27, 30 i zatwierdzić twarz.
+6. Dopiero potem generować pozostałe sceny zgodnie z production_order.
+7. Nie używać prawdziwych przeciwników ani logo PRIME bez zgody.
+8. Oznaczyć filmy jako inscenizację, nie dokument.
+
+================================================================================
+6. WNIOSK
+================================================================================
+Materiał informacyjny jest wystarczający do napisania wiarygodnych promptów sylwetkowych i scenicznych. Nie jest wystarczający do wiernego odtworzenia twarzy i detali identity. Pakiet produkcyjny jest gotowy, ale jego użycie wymaga uzupełnienia legalnych referencji wizualnych.

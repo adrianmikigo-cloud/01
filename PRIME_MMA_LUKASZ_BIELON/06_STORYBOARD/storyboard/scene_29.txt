@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 29: filmowy slow motion
+================================================================================
+Kategoria: E — FIGHT PROMO
+Czas: 7s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+filmowy slow motion. turns through a punch in slow motion, sweat and fabric move naturally, guard returns.
+
+ENVIRONMENT:
+E06 unbranded octagon, dark background
+
+KAMERA / OBIEKTYW:
+CM11 slow-motion pass + CM06 limited arc; 85mm; medium close-up | 85mm
+
+ŚWIATŁO:
+ARENA: strong rim, soft key, subtle haze
+
+EKSPRESJA:
+exhaustion and determination
+
+RUCH:
+turns through a punch in slow motion, sweat and fabric move naturally, guard returns
+
+STRÓJ:
+plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text
+
+STYL:
+48–60fps look, no face distortion
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 24: radość po zwycięstwie
+================================================================================
+Kategoria: D — EMOCJE
+Czas: 7s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+radość po zwycięstwie. raises one fist, exhales, smiles, looks to corner then camera.
+
+ENVIRONMENT:
+E06 generic unbranded octagon after a staged contest, no opponent visible
+
+KAMERA / OBIEKTYW:
+CM09 high angle drift to CM04 lateral; 35mm; medium-full | 35mm
+
+ŚWIATŁO:
+ARENA: warm overhead key, soft crowd bokeh, no logos
+
+EKSPRESJA:
+joy, relief, triumphant but not arrogant
+
+RUCH:
+raises one fist, exhales, smiles, looks to corner then camera
+
+STRÓJ:
+plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text
+
+STYL:
+no belt, no real event implication
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.
