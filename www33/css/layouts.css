@@ -1,0 +1,885 @@
+/* =========================================================================
+   8 DISTINCT ARCHITECTURAL LAYOUTS — REKSIO FIGHT TEAM (www31)
+   Controlled via html[data-layout="..."] without page reload.
+========================================================================= */
+
+/* Shared Hero Stage Base */
+.hero-stage {
+  position: relative;
+  border-bottom: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.hero-eyebrow-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.35rem 0.85rem;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  color: var(--hero-text);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+}
+
+.hero-eyebrow-pill--surface {
+  background: var(--accent-soft);
+  border-color: var(--border-strong);
+  color: var(--accent);
+}
+
+.live-pulse-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 10px var(--accent);
+  flex-shrink: 0;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.85rem;
+  margin-top: 1.65rem;
+}
+
+/* =========================================================================
+   LAYOUT 1 — FIGHTER PREMIUM (Default)
+   Full-bleed 100svh cinematic slider + PZKb license showcase card
+========================================================================= */
+html[data-layout="fighter-premium"] {
+  --radius-card: 20px;
+  --radius-btn: 12px;
+}
+
+.hero-fp {
+  position: relative;
+  min-height: calc(100svh - 72px);
+  display: flex;
+  align-items: center;
+  padding-block: clamp(2.8rem, 5vw, 4.5rem);
+  color: var(--hero-text);
+}
+
+.hero-fp__slides {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  background: #07080b;
+}
+
+.hero-fp__slide {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  transition: opacity 700ms ease, transform 5s ease-out;
+  transform: scale(1.04);
+}
+
+.hero-fp__slide.is-active {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.hero-fp__slide picture,
+.hero-fp__showcase-img picture,
+.hero-thumb-btn picture,
+.hero-dc__frame > picture,
+.hero-ms__photo-card > picture,
+.hero-em__lead-photo > picture,
+.hero-ic__bg > picture,
+.hero-usf__shot > picture,
+.hero-mp__frame > picture,
+.hero-da__arena-bg > picture {
+  width: 100%;
+  height: 100%;
+}
+
+.hero-fp__slide > picture > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-fp__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: var(--hero-scrim);
+}
+
+.hero-fp__inner {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 2.2rem;
+}
+
+.hero-fp__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.85fr);
+  gap: clamp(2rem, 4vw, 3.6rem);
+  align-items: center;
+}
+
+@media (max-width: 980px) {
+  .hero-fp__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero-fp__headline {
+  margin-top: 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.8rem);
+  font-weight: 700;
+  line-height: 0.98;
+  text-transform: uppercase;
+  color: var(--hero-text);
+}
+
+.hero-fp__headline-accent {
+  color: var(--accent);
+  display: block;
+}
+
+.hero-fp__desc {
+  margin-top: 1.15rem;
+  font-size: clamp(0.98rem, 1.35vw, 1.12rem);
+  color: var(--hero-muted);
+  max-width: 58ch;
+}
+
+.hero-fp__showcase {
+  position: relative;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(10, 11, 16, 0.82);
+  box-shadow: 0 28px 60px rgba(0, 0, 0, 0.6);
+}
+
+.hero-fp__showcase-img {
+  aspect-ratio: 16 / 10.5;
+  overflow: hidden;
+}
+
+.hero-fp__showcase-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-fp__showcase-meta {
+  padding: 1.05rem 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  color: #f8f9fb;
+}
+
+.hero-fp__pzkb-seal {
+  width: 48px;
+  height: 48px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.hero-fp__thumbs {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (max-width: 720px) {
+  .hero-fp__thumbs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.hero-thumb-btn {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  height: 62px;
+  border: 1.5px solid rgba(255, 255, 255, 0.22);
+  text-align: left;
+}
+
+.hero-thumb-btn.is-active {
+  border-color: var(--accent);
+}
+
+.hero-thumb-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-thumb-btn__label {
+  position: absolute;
+  inset: 0;
+  background: rgba(8, 9, 13, 0.62);
+  padding: 0.45rem 0.65rem;
+  display: flex;
+  align-items: flex-end;
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-weight: 700;
+}
+
+/* =========================================================================
+   LAYOUT 2 — DARK COMBAT
+   Chamfered octagon angles, aggressive condensed scale, tactical HUD
+========================================================================= */
+html[data-layout="dark-combat"] {
+  --radius-card: 4px;
+  --radius-btn: 4px;
+  --radius-pill: 4px;
+  --card-clip: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 18px 100%, 0 calc(100% - 18px));
+}
+
+html[data-layout="dark-combat"] .header-topbar {
+  display: block;
+}
+
+html[data-layout="dark-combat"] .site-header {
+  border-bottom: 2px solid var(--accent);
+}
+
+.hero-dc {
+  padding-block: clamp(2.6rem, 5vw, 4.4rem);
+  background:
+    radial-gradient(circle at 82% 22%, var(--accent-soft), transparent 46%),
+    var(--bg-base);
+}
+
+.hero-dc__grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: 2rem;
+  align-items: stretch;
+}
+
+@media (max-width: 960px) {
+  .hero-dc__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero-dc__panel {
+  padding: clamp(1.6rem, 3.5vw, 2.8rem);
+  background: var(--bg-surface);
+  border-left: 4px solid var(--accent);
+  border-top: 1px solid var(--border-strong);
+  border-right: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+  clip-path: var(--card-clip);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.hero-dc__title {
+  margin-top: 0.9rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.6rem, 6.2vw, 5.1rem);
+  font-weight: 700;
+  line-height: 0.94;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.hero-dc__slash {
+  color: var(--accent);
+}
+
+.hero-dc__desc {
+  margin-top: 1rem;
+  color: var(--text-secondary);
+  font-size: 1rem;
+}
+
+.hero-dc__telemetry {
+  margin-top: 1.6rem;
+  padding-top: 1.2rem;
+  border-top: 1px dashed var(--border-strong);
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+}
+
+@media (max-width: 520px) {
+  .hero-dc__telemetry {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero-dc__visual-stack {
+  display: grid;
+  grid-template-rows: 1.35fr 0.85fr;
+  gap: 0.9rem;
+}
+
+.hero-dc__frame {
+  position: relative;
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  clip-path: var(--card-clip);
+  min-height: 210px;
+}
+
+.hero-dc__frame > picture > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+html[data-layout="dark-combat"] .disciplines-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+html[data-layout="dark-combat"] .discipline-card--span-full {
+  grid-column: span 2;
+}
+
+@media (max-width: 980px) {
+  html[data-layout="dark-combat"] .disciplines-grid {
+    grid-template-columns: 1fr;
+  }
+  html[data-layout="dark-combat"] .discipline-card--span-full {
+    grid-column: span 1;
+  }
+}
+
+/* =========================================================================
+   LAYOUT 3 — MODERN SPORT
+   Structured 12-col athletic Bento portal, clean cards, crisp hierarchy
+========================================================================= */
+html[data-layout="modern-sport"] {
+  --radius-card: 22px;
+  --radius-btn: 999px;
+}
+
+.hero-ms {
+  padding-block: clamp(2rem, 4vw, 3.2rem);
+  background: var(--bg-alt);
+}
+
+.hero-ms__bento {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 1.15rem;
+}
+
+.hero-ms__main {
+  grid-column: span 7;
+  padding: clamp(1.6rem, 3.4vw, 2.8rem);
+  border-radius: var(--radius-card);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-card);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.hero-ms__title {
+  margin-top: 0.85rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.2rem, 4.8vw, 3.9rem);
+  line-height: 1.02;
+  text-transform: uppercase;
+}
+
+.hero-ms__photo-card {
+  grid-column: span 5;
+  position: relative;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  min-height: 340px;
+  border: 1px solid var(--border-subtle);
+}
+
+.hero-ms__photo-card > picture > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-ms__kpi {
+  grid-column: span 3;
+  padding: 1.25rem;
+  border-radius: var(--radius-card);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+}
+
+.hero-ms__kpi-val {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+@media (max-width: 980px) {
+  .hero-ms__main,
+  .hero-ms__photo-card {
+    grid-column: span 12;
+  }
+  .hero-ms__kpi {
+    grid-column: span 6;
+  }
+}
+
+@media (max-width: 520px) {
+  .hero-ms__kpi {
+    grid-column: span 12;
+  }
+}
+
+/* =========================================================================
+   LAYOUT 4 — EDITORIAL MAGAZINE
+   Sports magazine masthead, serif display headlines, asymmetric spread
+========================================================================= */
+html[data-layout="editorial-magazine"] {
+  --font-display: 'Playfair Display', Georgia, serif;
+  --radius-card: 6px;
+  --radius-btn: 4px;
+}
+
+html[data-layout="editorial-magazine"] .header-topbar {
+  display: block;
+}
+
+html[data-layout="editorial-magazine"] .section-title {
+  text-transform: none;
+  letter-spacing: -0.015em;
+}
+
+.hero-em {
+  padding-block: clamp(2.2rem, 4.5vw, 3.8rem);
+}
+
+.hero-em__masthead {
+  padding-bottom: 1.2rem;
+  margin-bottom: 1.8rem;
+  border-bottom: 3px double var(--border-strong);
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.hero-em__issue {
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent);
+}
+
+.hero-em__spread {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 2.2rem;
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .hero-em__spread {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero-em__headline {
+  font-family: var(--font-display);
+  font-size: clamp(2.4rem, 5.4vw, 4.5rem);
+  line-height: 1.04;
+  margin-bottom: 1.1rem;
+}
+
+.hero-em__quote {
+  margin-block: 1.3rem;
+  padding-left: 1.15rem;
+  border-left: 3px solid var(--accent);
+  font-style: italic;
+  color: var(--text-secondary);
+}
+
+.hero-em__lead-photo {
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+}
+
+.hero-em__lead-photo img {
+  width: 100%;
+  aspect-ratio: 4 / 3.4;
+  object-fit: cover;
+}
+
+.hero-em__caption {
+  padding: 0.85rem 1rem;
+  background: var(--bg-surface);
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border-subtle);
+}
+
+/* =========================================================================
+   LAYOUT 5 — IMMERSIVE CINEMATIC
+   Full-screen centered widescreen cinema stage, atmospheric depth
+========================================================================= */
+html[data-layout="immersive-cinematic"] {
+  --radius-card: 24px;
+  --radius-btn: 999px;
+}
+
+.hero-ic {
+  position: relative;
+  min-height: calc(100svh - 72px);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding-block: 4rem;
+  color: var(--hero-text);
+}
+
+.hero-ic__bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-ic__bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-ic__veil {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: radial-gradient(circle at center, rgba(6, 7, 11, 0.58) 0%, rgba(6, 7, 11, 0.92) 100%);
+}
+
+.hero-ic__content {
+  position: relative;
+  z-index: 2;
+  max-width: 880px;
+  margin-inline: auto;
+}
+
+.hero-ic__title {
+  margin-top: 1.1rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.7rem, 6.8vw, 5.6rem);
+  line-height: 0.96;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #ffffff;
+}
+
+.hero-ic__desc {
+  margin-top: 1.2rem;
+  margin-inline: auto;
+  max-width: 62ch;
+  color: #e2e8f0;
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+}
+
+.hero-ic .hero-cta-row {
+  justify-content: center;
+}
+
+.hero-ic__chapters {
+  margin-top: 2.4rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.6rem;
+}
+
+.hero-ic__chapter {
+  padding: 0.42rem 0.9rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+}
+
+/* =========================================================================
+   LAYOUT 6 — URBAN STREET FIGHT
+   Raw underground fight-poster aesthetic, bold borders, diagonal tape
+========================================================================= */
+html[data-layout="urban-street-fight"] {
+  --radius-card: 2px;
+  --radius-btn: 2px;
+  --radius-pill: 2px;
+}
+
+html[data-layout="urban-street-fight"] .pillar-card,
+html[data-layout="urban-street-fight"] .discipline-card,
+html[data-layout="urban-street-fight"] .trainer-card,
+html[data-layout="urban-street-fight"] .event-article,
+html[data-layout="urban-street-fight"] .signup-panel {
+  border-width: 2px;
+  border-color: var(--border-strong);
+  box-shadow: 6px 6px 0 var(--accent);
+}
+
+.hero-usf {
+  padding-block: clamp(2.4rem, 5vw, 4.2rem);
+  background:
+    repeating-linear-gradient(-45deg, transparent, transparent 18px, var(--accent-soft) 18px, var(--accent-soft) 20px),
+    var(--bg-base);
+}
+
+.hero-usf__poster {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 1.8rem;
+  padding: clamp(1.4rem, 3.2vw, 2.5rem);
+  background: var(--bg-surface);
+  border: 3px solid var(--text-primary);
+  box-shadow: 10px 10px 0 var(--accent);
+}
+
+@media (max-width: 920px) {
+  .hero-usf__poster {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero-usf__stamp {
+  display: inline-block;
+  padding: 0.3rem 0.75rem;
+  background: var(--accent);
+  color: var(--text-on-accent);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  font-weight: 700;
+  transform: rotate(-1.5deg);
+}
+
+.hero-usf__title {
+  margin-top: 0.9rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 6vw, 4.9rem);
+  line-height: 0.95;
+  text-transform: uppercase;
+}
+
+.hero-usf__photo-wall {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+.hero-usf__shot {
+  border: 2px solid var(--text-primary);
+  overflow: hidden;
+  aspect-ratio: 4 / 3.4;
+}
+
+.hero-usf__shot--wide {
+  grid-column: span 2;
+  aspect-ratio: 16 / 8.5;
+}
+
+.hero-usf__shot img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: contrast(1.08);
+}
+
+/* =========================================================================
+   LAYOUT 7 — MINIMAL PRO
+   Architectural Swiss minimalism, generous whitespace, 1px hairline grids
+========================================================================= */
+html[data-layout="minimal-pro"] {
+  --radius-card: 0px;
+  --radius-btn: 4px;
+  --section-pad: clamp(4.2rem, 7.5vw, 7rem);
+}
+
+html[data-layout="minimal-pro"] .combat-marquee {
+  display: none;
+}
+
+html[data-layout="minimal-pro"] .pillar-card,
+html[data-layout="minimal-pro"] .discipline-card,
+html[data-layout="minimal-pro"] .trainer-card,
+html[data-layout="minimal-pro"] .event-article {
+  box-shadow: none;
+}
+
+.hero-mp {
+  padding-block: clamp(3rem, 6vw, 5.4rem);
+}
+
+.hero-mp__top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 0.7fr);
+  gap: 2.5rem;
+  align-items: end;
+  padding-bottom: 2.2rem;
+  border-bottom: 1px solid var(--border-strong);
+}
+
+@media (max-width: 900px) {
+  .hero-mp__top {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero-mp__title {
+  margin-top: 0.8rem;
+  font-family: var(--font-body);
+  font-size: clamp(2.2rem, 4.8vw, 4.1rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.05;
+}
+
+.hero-mp__frame {
+  margin-top: 2rem;
+  aspect-ratio: 21 / 9;
+  overflow: hidden;
+  border: 1px solid var(--border-subtle);
+}
+
+@media (max-width: 680px) {
+  .hero-mp__frame {
+    aspect-ratio: 16 / 10;
+  }
+}
+
+.hero-mp__frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* =========================================================================
+   LAYOUT 8 — DYNAMIC ARENA
+   Fight-Night Championship Broadcast, live medal scoreboard, versus cards
+========================================================================= */
+html[data-layout="dynamic-arena"] {
+  --radius-card: 14px;
+  --radius-btn: 8px;
+}
+
+html[data-layout="dynamic-arena"] .header-topbar {
+  display: block;
+  background: var(--accent);
+  color: var(--text-on-accent);
+}
+
+html[data-layout="dynamic-arena"] .header-topbar * {
+  color: var(--text-on-accent);
+}
+
+.hero-da {
+  padding-block: clamp(2.2rem, 4.5vw, 3.8rem);
+  background:
+    radial-gradient(ellipse at top, var(--accent-soft), transparent 58%),
+    var(--bg-base);
+}
+
+.hero-da__scoreboard {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+  margin-bottom: 1.6rem;
+}
+
+@media (max-width: 860px) {
+  .hero-da__scoreboard {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 460px) {
+  .hero-da__scoreboard {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero-da__score-pill {
+  padding: 0.75rem 1rem;
+  border-radius: var(--radius-card);
+  background: var(--bg-surface);
+  border: 1px solid var(--border-strong);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+}
+
+.hero-da__arena-card {
+  position: relative;
+  border-radius: var(--radius-card);
+  overflow: hidden;
+  border: 2px solid var(--accent);
+  min-height: 440px;
+  display: flex;
+  align-items: flex-end;
+  color: #ffffff;
+}
+
+.hero-da__arena-bg {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero-da__arena-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-da__arena-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(0deg, rgba(6, 7, 12, 0.95) 0%, rgba(6, 7, 12, 0.62) 58%, rgba(6, 7, 12, 0.25) 100%);
+}
+
+.hero-da__arena-body {
+  position: relative;
+  z-index: 2;
+  padding: clamp(1.5rem, 3.8vw, 3rem);
+  width: 100%;
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(0, 0.75fr);
+  gap: 1.8rem;
+  align-items: end;
+}
+
+@media (max-width: 900px) {
+  .hero-da__arena-body {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero-da__title {
+  margin-top: 0.75rem;
+  font-family: var(--font-display);
+  font-size: clamp(2.3rem, 5.4vw, 4.4rem);
+  line-height: 0.98;
+  text-transform: uppercase;
+}
