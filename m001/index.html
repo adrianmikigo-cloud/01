@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>PRECIZION — W otchłani pustki | Oficjalny teledysk (Full HD)</title>
+<meta name="description" content="Oficjalny teledysk PRECIZION do utworu „W otchłani pustki” — montaż z autorskich materiałów filmowych, cięcia zsynchronizowane z beatem, kinowy grading. Full HD 1920×1080, 25 fps, 4:07." />
+<meta property="og:type" content="video.other" />
+<meta property="og:locale" content="pl_PL" />
+<meta property="og:title" content="PRECIZION — W otchłani pustki | Oficjalny teledysk" />
+<meta property="og:description" content="Oficjalny teledysk PRECIZION. Full HD 1920×1080, 25 fps, 4:07. Montaż z materiałów własnych, cięcia zsynchronizowane z muzyką." />
+<meta property="og:image" content="poster.jpg" />
+<link rel="preload" as="image" href="poster.jpg" />
+<style>
+  :root {
+    color-scheme: dark;
+    --bg: #07080a;
+    --panel: #101216;
+    --line: rgba(255, 255, 255, 0.09);
+    --text: #ececf0;
+    --muted: #8d8f99;
+    --accent: #f0b06a;
+    --accent-2: #d98840;
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background:
+      radial-gradient(1100px 620px at 50% -12%, rgba(240, 176, 106, 0.10), transparent 62%),
+      var(--bg);
+    color: var(--text);
+    font-family: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: var(--accent); }
+  .wrap { width: min(1180px, 100% - 40px); margin-inline: auto; }
+
+  /* ---------- header ---------- */
+  .top {
+    position: sticky; top: 0; z-index: 20;
+    backdrop-filter: blur(14px);
+    background: rgba(7, 8, 10, 0.72);
+    border-bottom: 1px solid var(--line);
+  }
+  .top__inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 62px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--text); }
+  .brand__dot { width: 9px; height: 9px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 16px var(--accent); }
+  .brand__name { font-size: 13.5px; font-weight: 700; letter-spacing: 0.22em; text-transform: uppercase; }
+  .brand__sub { font-size: 11.5px; color: var(--muted); letter-spacing: 0.1em; }
+  .top__links { display: flex; align-items: center; gap: 18px; font-size: 13px; }
+  .top__links a { color: var(--muted); text-decoration: none; letter-spacing: 0.04em; transition: color 0.15s; }
+  .top__links a:hover { color: var(--text); }
+
+  /* ---------- hero ---------- */
+  .hero { padding: 40px 0 8px; }
+  .eyebrow { font-size: 11.5px; letter-spacing: 0.32em; text-transform: uppercase; color: var(--accent); margin: 0 0 14px; }
+  h1 {
+    margin: 0 0 10px; font-size: clamp(28px, 5.2vw, 54px); line-height: 1.03; letter-spacing: -0.02em;
+    font-weight: 700;
+  }
+  h1 span { color: var(--accent); }
+  .lead { margin: 0 0 26px; color: var(--muted); font-size: 15px; line-height: 1.7; max-width: 60ch; }
+
+  .stage { position: relative; border-radius: 16px; overflow: hidden; background: #000;
+           box-shadow: 0 30px 80px rgba(0, 0, 0, 0.7), 0 0 0 1px var(--line); }
+  .stage video { display: block; width: 100%; height: auto; background: #000; aspect-ratio: 16 / 9; }
+  .stage__badge {
+    position: absolute; top: 14px; left: 14px; z-index: 2;
+    font-size: 11px; letter-spacing: 0.18em; text-transform: uppercase;
+    background: rgba(7, 8, 10, 0.66); border: 1px solid var(--line);
+    padding: 6px 11px; border-radius: 999px; color: var(--accent); pointer-events: none;
+  }
+
+  /* ---------- download ---------- */
+  .dl { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); margin-top: 20px; }
+  .dl a {
+    display: flex; flex-direction: column; gap: 4px; text-decoration: none;
+    padding: 15px 18px; border-radius: 12px;
+    background: linear-gradient(180deg, rgba(240, 176, 106, 0.20), rgba(217, 136, 64, 0.09));
+    border: 1px solid rgba(240, 176, 106, 0.36);
+    color: #f6e8d6;
+    transition: transform 0.14s ease, filter 0.14s ease;
+  }
+  .dl a:hover { transform: translateY(-2px); filter: brightness(1.1); }
+  .dl a.is-quiet { background: rgba(255, 255, 255, 0.045); border-color: var(--line); color: var(--text); }
+  .dl b { font-size: 14.5px; }
+  .dl span { font-size: 12.5px; color: var(--muted); }
+
+  /* ---------- meta strip ---------- */
+  .facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 1px;
+           margin: 34px 0 0; background: var(--line); border: 1px solid var(--line); border-radius: 14px; overflow: hidden; }
+  .fact { background: var(--panel); padding: 16px 18px; }
+  .fact dt { font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--muted); margin: 0 0 6px; }
+  .fact dd { margin: 0; font-size: 15px; font-weight: 600; letter-spacing: 0.01em; }
+
+  /* ---------- sections ---------- */
+  section { padding: 46px 0; border-bottom: 1px solid var(--line); }
+  section:last-of-type { border-bottom: 0; }
+  h2 { font-size: clamp(20px, 2.6vw, 27px); letter-spacing: -0.01em; margin: 0 0 18px; }
+  h2 small { display: block; font-size: 11.5px; letter-spacing: 0.24em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; font-weight: 600; }
+  p { line-height: 1.78; color: #c3c4cc; font-size: 14.5px; }
+  .cols { display: grid; gap: 26px; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); }
+  ul.clean { margin: 0; padding: 0; list-style: none; display: grid; gap: 10px; }
+  ul.clean li { position: relative; padding-left: 22px; color: #c3c4cc; font-size: 14px; line-height: 1.6; }
+  ul.clean li::before { content: ""; position: absolute; left: 4px; top: 9px; width: 6px; height: 6px; border-radius: 50%; background: var(--accent); opacity: 0.85; }
+
+  table.spec { width: 100%; border-collapse: collapse; font-size: 14px; }
+  table.spec th, table.spec td { text-align: left; padding: 11px 4px; border-bottom: 1px solid var(--line); }
+  table.spec th { color: var(--muted); font-weight: 500; width: 46%; }
+  table.spec td { color: #dcdde3; }
+
+  footer { padding: 34px 0 60px; color: var(--muted); font-size: 12.5px; line-height: 1.9; }
+  footer a { color: var(--muted); }
+  footer a:hover { color: var(--text); }
+
+  @media (max-width: 640px) {
+    .top__links { display: none; }
+    .hero { padding-top: 26px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap top__inner">
+    <a class="brand" href="../index.html">
+      <span class="brand__dot" aria-hidden="true"></span>
+      <span>
+        <span class="brand__name">PRECIZION</span>
+        <span class="brand__sub"> / multimedia</span>
+      </span>
+    </a>
+    <nav class="top__links" aria-label="Nawigacja">
+      <a href="#o-teledysku">O teledysku</a>
+      <a href="#specyfikacja">Specyfikacja</a>
+      <a href="../index.html">← Katalog projektów</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <div class="hero">
+    <p class="eyebrow">Official Video · Multimedia</p>
+    <h1>PRECIZION<br /><span>W otchłani pustki</span></h1>
+    <p class="lead">
+      Oficjalny teledysk zmontowany w całości z autorskich materiałów filmowych — bez generowanych
+      scen i postaci. Cięcia zsynchronizowane z beatem, kinowy grading i płynne przejścia
+      prowadzą utwór od ciszy wstępu po finałowe wybrzmienie.
+    </p>
+
+    <div class="stage">
+      <span class="stage__badge">Full HD · 1920 × 1080 · 25 fps</span>
+      <video
+        id="player"
+        controls
+        playsinline
+        preload="metadata"
+        poster="poster.jpg"
+        aria-label="Teledysk PRECIZION — W otchłani pustki"
+      >
+        <source src="PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4" type="video/mp4" />
+        <source src="PRECIZION_MUSIC_OFFICIAL_VIDEO_720p.mp4" type="video/mp4" />
+        Twoja przeglądarka nie obsługuje odtwarzania wideo HTML5 —
+        <a href="PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4">pobierz plik MP4</a>.
+      </video>
+    </div>
+
+    <div class="dl">
+      <a href="PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4" download>
+        <b>⬇ Pobierz Full HD — 1920×1080</b>
+        <span>MP4 · H.264 · 85 MB</span>
+      </a>
+      <a class="is-quiet" href="PRECIZION_MUSIC_OFFICIAL_VIDEO_720p.mp4" download>
+        <b>⬇ Pobierz 720p</b>
+        <span>MP4 · 1280×720 · 42 MB</span>
+      </a>
+      <a class="is-quiet" href="PRECIZION_PREVIEW_360p.mp4" download>
+        <b>⬇ Pobierz 360p</b>
+        <span>MP4 · 640×360 · 13 MB — wersja mobilna</span>
+      </a>
+    </div>
+
+    <dl class="facts">
+      <div class="fact"><dt>Czas trwania</dt><dd>4:07,84</dd></div>
+      <div class="fact"><dt>Rozdzielczość</dt><dd>1920 × 1080</dd></div>
+      <div class="fact"><dt>Klatkaż</dt><dd>25 fps</dd></div>
+      <div class="fact"><dt>Dźwięk</dt><dd>AAC 48 kHz</dd></div>
+      <div class="fact"><dt>Format</dt><dd>MP4 · 16:9</dd></div>
+    </dl>
+  </div>
+
+  <section id="o-teledysku">
+    <h2><small>O teledysku</small>Obraz zbudowany na rytmie</h2>
+    <div class="cols">
+      <div>
+        <p>
+          Podstawą montażu jest cała ścieżka utworu — bez skrótów i bez zmiany tempa.
+          Każde cięcie zostało dopasowane do siatki uderzeń (81,6 BPM) i wykrytych ataków
+          dźwięku, dlatego obraz oddycha razem z muzyką: spokojne, długie ujęcia w zwrotkach
+          przechodzą w szybkie, gęste cięcia w refrenach.
+        </p>
+        <p>
+          W kadrach pojawia się wyłącznie materiał z sesji zdjęciowej: górskie drogi, industrialne
+          wnętrza i zbliżenia. Efekty — grading, slow motion, speed rampy, dynamiczny zoom,
+          light leaks, poświata i ziarno — są stosowane oszczędnie, żeby podkreślać nastrój,
+          a nie przykrywać obraz.
+        </p>
+      </div>
+      <div>
+        <ul class="clean">
+          <li>165 ujęć w 13 sekcjach, średnia długość cięcia od 4,2 s (wstęp) do 0,7 s (finał).</li>
+          <li>Część ujęć w zwolnieniu i przyspieszeniu w kluczowych momentach utworu.</li>
+          <li>Kinowy grading, delikatne ziarno i winieta na całej długości.</li>
+          <li>Pulsujące światło zsynchronizowane z beatem — subtelnie, bez stroboskopu.</li>
+          <li>Płynne przenikanie i wyciemnienia na przejściach sekcji; brak czarnych dziur w kadrze.</li>
+          <li>Dźwięk: oryginalna ścieżka studyjna, bez kompresji brzmienia.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="specyfikacja">
+    <h2><small>Specyfikacja techniczna</small>Parametry plików</h2>
+    <table class="spec">
+      <tbody>
+        <tr><th>Plik główny</th><td>PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4</td></tr>
+        <tr><th>Rozdzielczość / proporcje</th><td>1920 × 1080 · 16:9</td></tr>
+        <tr><th>Kodek wideo</th><td>H.264 High, yuv420p, ~2,7 Mb/s</td></tr>
+        <tr><th>Klatkaż</th><td>25 fps (progresywny)</td></tr>
+        <tr><th>Kodek audio</th><td>AAC-LC, 48 kHz, stereo</td></tr>
+        <tr><th>Czas trwania</th><td>4:07,84 (247,84 s) — dokładnie długość utworu</td></tr>
+        <tr><th>Wersje dodatkowe</th><td>720p (~42 MB) i 360p (~13 MB)</td></tr>
+        <tr><th>Materiał źródłowy</th><td>8 klipów z sesji + ścieżka studyjna utworu</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  <section>
+    <h2><small>Odtwarzanie</small>Skróty klawiszowe</h2>
+    <div class="cols">
+      <ul class="clean">
+        <li><strong>Spacja</strong> — play / pauza</li>
+        <li><strong>F</strong> — pełny ekran</li>
+        <li><strong>←</strong> / <strong>→</strong> — przewijanie o 5 s</li>
+        <li><strong>M</strong> — wyciszenie</li>
+      </ul>
+      <div>
+        <p>
+          Do pobrania wybierz wersję 1080p (najlepsza jakość) lub 720p/360p, jeśli łączko
+          jest ograniczone. Plik 1080p jest zoptymalizowany pod odtwarzanie w przeglądarce
+          (faststart), więc zaczyna grać natychmiast, bez pobierania całości.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>
+      <strong>PRECIZION — W otchłani pustki</strong> · Oficjalny teledysk · Full HD 1920×1080 · 25 fps · 4:07<br />
+      Projekt multimedialny w repozytorium <a href="https://github.com/adrianmikigo-cloud/01" target="_blank" rel="noopener">adrianmikigo-cloud/01</a>
+      — <a href="../index.html">wróć do katalogu projektów</a>.
+    </p>
+  </footer>
+
+</main>
+
+<script>
+  const player = document.getElementById('player');
+
+  // F — pełny ekran, M — wyciszenie (skróty przeglądarki zostają nietknięte)
+  document.addEventListener('keydown', (event) => {
+    const tag = (event.target.tagName || '').toLowerCase();
+    if (tag === 'input' || tag === 'textarea') return;
+    if (event.key === 'f' || event.key === 'F') {
+      event.preventDefault();
+      if (document.fullscreenElement) document.exitFullscreen();
+      else if (player.requestFullscreen) player.requestFullscreen();
+      else if (player.webkitEnterFullscreen) player.webkitEnterFullscreen();
+    }
+    if (event.key === 'm' || event.key === 'M') {
+      event.preventDefault();
+      player.muted = !player.muted;
+    }
+  });
+
+  // Jeśli 1080p nie może zostać odtworzone (np. słabe łącze), po błędzie przełącz na 720p
+  let fellBack = false;
+  player.addEventListener('error', () => {
+    if (fellBack) return;
+    fellBack = true;
+    player.src = 'PRECIZION_MUSIC_OFFICIAL_VIDEO_720p.mp4';
+    player.load();
+  });
+</script>
+
+</body>
+</html>
