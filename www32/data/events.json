@@ -1,0 +1,3903 @@
+[
+  {
+    "id": "vi-maraton-mtb-lisim-tropem-w-skorczu-2026",
+    "slug": "vi-maraton-mtb-lisim-tropem-w-skorczu-2026",
+    "title": "VI Maraton MTB „Lisim Tropem” w Skórczu 2026",
+    "shortDescription": "Rowerowe serce południowego Kociewia — wyścig kolarstwa górskiego MTB dla zawodników i amatorów leśnych szlaków wokół Skórcza.",
+    "description": "Szósta edycja cenionego Maratonu MTB „Lisim Tropem” w Skórczu na trasach prowadzących przez malownicze dukty Borów Tucholskich.",
+    "startDate": "2026-06-14",
+    "endDate": "2026-06-14",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "sport",
+    "categories": [
+      "sport",
+      "turystyka"
+    ],
+    "city": "Skórcz",
+    "locationId": "skorcz",
+    "venue": "Skórcz i leśne trasy Borów Tucholskich",
+    "address": "Skórcz, powiat starogardzki",
+    "lat": 53.7966,
+    "lng": 18.5261,
+    "coordinatePrecision": "venue",
+    "organizer": "MX Skórcz / Miasto Skórcz",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": "https://mxskorcz.pl/",
+    "image": {
+      "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+      "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+      "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+        "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+        "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/vi-maraton-mtb-lisim-tropem-w-skorczu-2026/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "dni-starogardu-gdanskiego-2026",
+    "slug": "dni-starogardu-gdanskiego-2026",
+    "title": "Dni Starogardu Gdańskiego 2026",
+    "shortDescription": "Największe doroczne święto mieszkańców stolicy Kociewia z plenerowymi koncertami gwiazd, korowodem i strefami rodzinnymi.",
+    "description": "Dwudniowe święto miasta ujęte w kalendarzu miejskim i harmonogramie OSiR Starogard Gdański na Stadionie im. Kazimierza Deyny.",
+    "startDate": "2026-06-19",
+    "endDate": "2026-06-20",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "festyny",
+    "categories": [
+      "festyny",
+      "koncerty",
+      "imprezy-rodzinne"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Stadion Miejski im. Kazimierza Deyny i Park Miejski",
+    "address": "ul. Olimpijczyków Starogardzkich 1, 83-200 Starogard Gdański",
+    "lat": 53.9726,
+    "lng": 18.5364,
+    "coordinatePrecision": "venue",
+    "organizer": "Starogardzkie Centrum Kultury / OSiR / Gmina Miejska Starogard Gdański",
+    "price": "Wstęp wolny",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/dni-starogardu-koncert-1.jpg",
+      "webp": "assets/images/webp/dni-starogardu-koncert-1.webp",
+      "avif": "assets/images/avif/dni-starogardu-koncert-1.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/dni-starogardu-koncert-1.jpg",
+        "webp": "assets/images/webp/dni-starogardu-koncert-1.webp",
+        "avif": "assets/images/avif/dni-starogardu-koncert-1.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/dni-starogardu-koncert-2.jpg",
+        "webp": "assets/images/webp/dni-starogardu-koncert-2.webp",
+        "avif": "assets/images/avif/dni-starogardu-koncert-2.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/dni-starogardu-publicznosc.jpg",
+        "webp": "assets/images/webp/dni-starogardu-publicznosc.webp",
+        "avif": "assets/images/avif/dni-starogardu-publicznosc.avif"
+      }
+    ],
+    "sourceName": "OSiR Starogard Gdański",
+    "sourceUrl": "https://osir.com.pl/wp-content/uploads/2026/02/kalendarz-OSIR-2026-1.pdf",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "festiwal-swiatla-grodzisko-owidz-2026",
+    "slug": "festiwal-swiatla-grodzisko-owidz-2026",
+    "title": "Festiwal Światła w Grodzisku Owidz",
+    "shortDescription": "Nocne iluminacje świetlne, mapping, pokazy ognia i instalacje artystyczne na wałach słowiańskiego grodu w Owidzu.",
+    "description": "Widowiskowy wieczór instalacji świetlnych i muzyki elektroniczno-etnicznej wpisany do oficjalnego harmonogramu wydarzeń Grodziska Owidz 2026.",
+    "startDate": "2026-10-03",
+    "endDate": "2026-10-03",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "festyny",
+    "categories": [
+      "festyny",
+      "kultura",
+      "wystawy"
+    ],
+    "city": "Owidz",
+    "locationId": "owidz",
+    "venue": "GOKiS Grodzisko Owidz",
+    "address": "ul. Rycerska 1, 83-211 Owidz",
+    "lat": 53.9417,
+    "lng": 18.5753,
+    "coordinatePrecision": "venue",
+    "organizer": "Gminny Ośrodek Kultury i Sportu Grodzisko Owidz",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/owidz-light-festiwal-plakat.jpg",
+      "webp": "assets/posters/webp/owidz-light-festiwal-plakat.webp",
+      "avif": "assets/posters/avif/owidz-light-festiwal-plakat.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/owidz-light-festiwal-plakat.jpg",
+        "webp": "assets/posters/webp/owidz-light-festiwal-plakat.webp",
+        "avif": "assets/posters/avif/owidz-light-festiwal-plakat.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/grodzisko-owidz-panorama.jpg",
+        "webp": "assets/images/webp/grodzisko-owidz-panorama.webp",
+        "avif": "assets/images/avif/grodzisko-owidz-panorama.avif"
+      }
+    ],
+    "sourceName": "GOKiS Grodzisko Owidz",
+    "sourceUrl": "https://owidz.pl/wydarzenia/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "34-bieg-kociewski-z-polpharma-starogard-2026",
+    "slug": "34-bieg-kociewski-z-polpharma-starogard-2026",
+    "title": "34. Bieg Kociewski z Polpharmą",
+    "shortDescription": "Najstarszy i najbardziej prestiżowy bieg uliczny na 10 km w stolicy Kociewia wraz z biegami młodzieżowymi na Stadionie im. K. Deyny.",
+    "description": "34. edycja flagowej imprezy biegowej OSiR Starogard Gdański przyciągająca setki zawodników z całego Pomorza na atestowaną trasę ulicami miasta.",
+    "startDate": "2026-10-04",
+    "endDate": "2026-10-04",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "sport",
+    "categories": [
+      "sport",
+      "imprezy-rodzinne"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Stadion Miejski im. Kazimierza Deyny i ulice Starogardu Gdańskiego",
+    "address": "ul. Olimpijczyków Starogardzkich 1, 83-200 Starogard Gdański",
+    "lat": 53.9726,
+    "lng": 18.5364,
+    "coordinatePrecision": "venue",
+    "organizer": "OSiR Starogard Gdański",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/bieg-kociewski-start.jpg",
+      "webp": "assets/images/webp/bieg-kociewski-start.webp",
+      "avif": "assets/images/avif/bieg-kociewski-start.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/bieg-kociewski-start.jpg",
+        "webp": "assets/images/webp/bieg-kociewski-start.webp",
+        "avif": "assets/images/avif/bieg-kociewski-start.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/bieg-kociewski-biegacze.jpg",
+        "webp": "assets/images/webp/bieg-kociewski-biegacze.webp",
+        "avif": "assets/images/avif/bieg-kociewski-biegacze.avif"
+      }
+    ],
+    "sourceName": "OSiR Starogard Gdański",
+    "sourceUrl": "https://osir.com.pl/wp-content/uploads/2026/02/kalendarz-OSIR-2026-1.pdf",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "sztuka-polska-prof-jan-stanislawski-galeria-a-sck-2026",
+    "slug": "sztuka-polska-prof-jan-stanislawski-galeria-a-sck-2026",
+    "title": "„SZTUKA POLSKA / Prof. Jan Stanisławski i jego uczniowie” – Wystawa w Galerii A",
+    "shortDescription": "Prestiżowa wystawa malarstwa polskiego prezentująca dorobek prof. Jana Stanisławskiego oraz grona jego wybitnych uczniów w Galerii A SCK.",
+    "description": "Wyjątkowa ekspozycja malarstwa pejzażowego z nurtu Młodej Polski w Galerii A Starogardzkiego Centrum Kultury. Wystawa ukazuje dzieła prof. Jana Stanisławskiego i artystów ukształtowanych w jego krakowskiej szkole pejzażu.",
+    "startDate": "2026-10-18",
+    "endDate": "2026-11-30",
+    "startTime": "14:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "wystawy",
+    "categories": [
+      "wystawy",
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Galeria A Starogardzkiego Centrum Kultury",
+    "address": "al. Jana Pawła II 3, 83-200 Starogard Gdański",
+    "lat": 53.9659,
+    "lng": 18.5295,
+    "coordinatePrecision": "venue",
+    "organizer": "Starogardzkie Centrum Kultury",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/stanislawski-sztuka-polska.jpg",
+      "webp": "assets/posters/webp/stanislawski-sztuka-polska.webp",
+      "avif": "assets/posters/avif/stanislawski-sztuka-polska.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/stanislawski-sztuka-polska.jpg",
+        "webp": "assets/posters/webp/stanislawski-sztuka-polska.webp",
+        "avif": "assets/posters/avif/stanislawski-sztuka-polska.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/sck-kino-sokol-budynek.jpg",
+        "webp": "assets/images/webp/sck-kino-sokol-budynek.webp",
+        "avif": "assets/images/avif/sck-kino-sokol-budynek.avif"
+      }
+    ],
+    "sourceName": "Starogardzkie Centrum Kultury",
+    "sourceUrl": "https://sck.starogard.pl/wydarzenia/sztuka-polska-prof-jan-stanislawski-i-jego-uczniowie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "dziady-slowianskie-misterium-grodzisko-owidz-2026",
+    "slug": "dziady-slowianskie-misterium-grodzisko-owidz-2026",
+    "title": "Dziady – Jesienne Misterium Słowiańskie w Grodzisku Owidz",
+    "shortDescription": "Rekonstrukcja obrzędów przodków, opowieści mitologiczne i wieczorne pochodnie w drewnianym grodzie nad Wierzycą.",
+    "description": "Coroczne wydarzenie z oficjalnego kalendarza Grodziska Owidz poświęcone słowiańskim tradycjom zadusznym i dziedzictwu kulturowemu Pomorza.",
+    "startDate": "2026-10-24",
+    "endDate": "2026-10-24",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "historia",
+    "categories": [
+      "historia",
+      "kultura"
+    ],
+    "city": "Owidz",
+    "locationId": "owidz",
+    "venue": "GOKiS Grodzisko Owidz i Muzeum Mitologii Słowiańskiej",
+    "address": "ul. Rycerska 1, 83-211 Owidz",
+    "lat": 53.9417,
+    "lng": 18.5753,
+    "coordinatePrecision": "venue",
+    "organizer": "Gminny Ośrodek Kultury i Sportu Grodzisko Owidz",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/grodzisko-owidz-osada.jpg",
+      "webp": "assets/images/webp/grodzisko-owidz-osada.webp",
+      "avif": "assets/images/avif/grodzisko-owidz-osada.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/grodzisko-owidz-osada.jpg",
+        "webp": "assets/images/webp/grodzisko-owidz-osada.webp",
+        "avif": "assets/images/avif/grodzisko-owidz-osada.avif"
+      }
+    ],
+    "sourceName": "GOKiS Grodzisko Owidz",
+    "sourceUrl": "https://owidz.pl/wydarzenia/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "shuto-cup-turniej-karate-osir-starogard-2026",
+    "slug": "shuto-cup-turniej-karate-osir-starogard-2026",
+    "title": "Shuto Cup – Ogólnopolski Turniej Karate w Starogardzie Gdańskim",
+    "shortDescription": "Trzydniowe ogólnopolskie zawody karate WKF z oficjalnego kalendarza Ośrodka Sportu i Rekreacji w Starogardzie Gdańskim.",
+    "description": "Turniej Shuto Cup rozgrywany na matach Miejskiej Hali Sportowej im. A. Grubby z udziałem klubów karate z całej Polski.",
+    "startDate": "2026-10-24",
+    "endDate": "2026-10-26",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "turnieje",
+    "categories": [
+      "turnieje",
+      "sport"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Miejska Hala Sportowa im. Andrzeja Grubby",
+    "address": "ul. Olimpijczyków Starogardzkich 1, 83-200 Starogard Gdański",
+    "lat": 53.9721,
+    "lng": 18.5382,
+    "coordinatePrecision": "venue",
+    "organizer": "Klub Karate Shuto / OSiR Starogard Gdański",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/kociewskie-diably-hala-grubby.jpg",
+      "webp": "assets/images/webp/kociewskie-diably-hala-grubby.webp",
+      "avif": "assets/images/avif/kociewskie-diably-hala-grubby.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/kociewskie-diably-hala-grubby.jpg",
+        "webp": "assets/images/webp/kociewskie-diably-hala-grubby.webp",
+        "avif": "assets/images/avif/kociewskie-diably-hala-grubby.avif"
+      }
+    ],
+    "sourceName": "OSiR Starogard Gdański",
+    "sourceUrl": "https://osir.com.pl/wp-content/uploads/2026/02/kalendarz-OSIR-2026-1.pdf",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "tak-powstawala-niepodlegla-wystawa-swiecie-2026",
+    "slug": "tak-powstawala-niepodlegla-wystawa-swiecie-2026",
+    "title": "„TAK POWSTAWAŁA NIEPODLEGŁA” – Wystawa w Izbie Regionalnej Ziemi Świeckiej",
+    "shortDescription": "Ekspozycja historyczna poświęcona drogom do odzyskania niepodległości i pamięci regionalnej na południowym Kociewiu.",
+    "description": "Czasowa wystawa historyczna prezentowana przez cały listopad 2026 r. w Izbie Regionalnej Ziemi Świeckiej. Ekspozycja przybliża proces odradzania się polskiej państwowości oraz wątki lokalnej historii mieszkańców Ziemi Świeckiej i Kociewia.",
+    "startDate": "2026-11-02",
+    "endDate": "2026-11-30",
+    "startTime": "10:00",
+    "endTime": "17:00",
+    "timezone": "Europe/Warsaw",
+    "category": "wystawy",
+    "categories": [
+      "wystawy",
+      "historia",
+      "edukacja"
+    ],
+    "city": "Świecie",
+    "locationId": "swiecie",
+    "venue": "Izba Regionalna Ziemi Świeckiej",
+    "address": "ul. Kopernika 2, 86-100 Świecie",
+    "lat": 53.4095,
+    "lng": 18.4474,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury w Świeciu – Izba Regionalna Ziemi Świeckiej",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/zamek-swiecie-kociewie.jpg",
+      "webp": "assets/images/webp/zamek-swiecie-kociewie.webp",
+      "avif": "assets/images/avif/zamek-swiecie-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/zamek-swiecie-kociewie.jpg",
+        "webp": "assets/images/webp/zamek-swiecie-kociewie.webp",
+        "avif": "assets/images/avif/zamek-swiecie-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/kalendarz-wydarzen/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "obchody-dnia-niepodleglosci-marsz-ku-wolnosci-starogard-2026",
+    "slug": "obchody-dnia-niepodleglosci-marsz-ku-wolnosci-starogard-2026",
+    "title": "Obchody Narodowego Święta Niepodległości – Marsz ku Wolności w Starogardzie Gdańskim",
+    "shortDescription": "Miejskie obchody 108. rocznicy odzyskania niepodległości z przemarszem Orkiestry Dętej SCK przez Rynek do Parku Miejskiego.",
+    "description": "Uroczysta msza św. w kościele pw. św. Mateusza (13:30), Marsz ku Wolności ulicami miasta z Orkiestrą Dętą SCK (15:00) oraz spotkanie patriotyczne z żołnierską grochówką w Parku Miejskim.",
+    "startDate": "2026-11-11",
+    "endDate": "2026-11-11",
+    "startTime": "13:30",
+    "endTime": "17:00",
+    "timezone": "Europe/Warsaw",
+    "category": "historia",
+    "categories": [
+      "historia",
+      "festyny"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Rynek i Park Miejski przy Pomniku Wierzyczanki",
+    "address": "Park Miejski, 83-200 Starogard Gdański",
+    "lat": 53.9684,
+    "lng": 18.5298,
+    "coordinatePrecision": "venue",
+    "organizer": "Prezydent Miasta Starogard Gdański i Rada Miasta",
+    "price": "Udział bezpłatny",
+    "isFree": true,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/baszta-gdanska-muzeum-starogard.jpg",
+      "webp": "assets/images/webp/baszta-gdanska-muzeum-starogard.webp",
+      "avif": "assets/images/avif/baszta-gdanska-muzeum-starogard.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/baszta-gdanska-muzeum-starogard.jpg",
+        "webp": "assets/images/webp/baszta-gdanska-muzeum-starogard.webp",
+        "avif": "assets/images/avif/baszta-gdanska-muzeum-starogard.avif"
+      }
+    ],
+    "sourceName": "Urząd Miasta Starogard Gdański",
+    "sourceUrl": "https://starogard.pl/kalendarz-wydarzen/?view=list",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "warsztaty-malowania-kurtek-jeansowych-sck-2026",
+    "slug": "warsztaty-malowania-kurtek-jeansowych-sck-2026",
+    "title": "Warsztaty malowania kurtek jeansowych w Starogardzkim Centrum Kultury",
+    "shortDescription": "Pięciogodzinne warsztaty artystycznego personalizowania odzieży dla młodzieży 16+ i dorosłych w pracowni SCK.",
+    "description": "Kreatywne warsztaty prowadzone przez Atelier by Elisabetta w Starogardzkim Centrum Kultury (godz. 10:00–15:00), podczas których uczestnicy tworzą autorskie malarskie wzory na kurtkach.",
+    "startDate": "2026-11-14",
+    "endDate": "2026-11-14",
+    "startTime": "10:00",
+    "endTime": "15:00",
+    "timezone": "Europe/Warsaw",
+    "category": "warsztaty",
+    "categories": [
+      "warsztaty",
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Starogardzkie Centrum Kultury",
+    "address": "al. Jana Pawła II 3, 83-200 Starogard Gdański",
+    "lat": 53.9659,
+    "lng": 18.5295,
+    "coordinatePrecision": "venue",
+    "organizer": "Starogardzkie Centrum Kultury / Atelier by Elisabetta",
+    "price": "200 zł + własna kurtka jeansowa",
+    "isFree": false,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/sck-kino-sokol-budynek.jpg",
+      "webp": "assets/images/webp/sck-kino-sokol-budynek.webp",
+      "avif": "assets/images/avif/sck-kino-sokol-budynek.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/sck-kino-sokol-budynek.jpg",
+        "webp": "assets/images/webp/sck-kino-sokol-budynek.webp",
+        "avif": "assets/images/avif/sck-kino-sokol-budynek.avif"
+      }
+    ],
+    "sourceName": "Urząd Miasta Starogard Gdański",
+    "sourceUrl": "https://starogard.pl/kalendarz-wydarzen/?view=list",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "xxxiii-noc-bardow-im-ryszarda-rebelki-starogard-2026",
+    "slug": "xxxiii-noc-bardow-im-ryszarda-rebelki-starogard-2026",
+    "title": "XXXIII Noc Bardów im. Ryszarda Rebelki – Koncert Finałowy z Arturem Andrusem",
+    "shortDescription": "Trzydziesta trzecia edycja ogólnopolskiego festiwalu poezji śpiewanej, poetyckie jam session „Śpiewogranie” oraz recital Artura Andrusa.",
+    "description": "Dwudniowe święto piosenki literackiej i poetyckiej w Starogardzie Gdańskim upamiętniające Ryszarda Rebelkę, zakończone koncertem laureatów oraz występem Artura Andrusa.",
+    "startDate": "2026-11-20",
+    "endDate": "2026-11-21",
+    "startTime": "18:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "muzyka",
+    "categories": [
+      "muzyka",
+      "koncerty",
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Sala „Sokół” w Starogardzie Gdańskim",
+    "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "coordinatePrecision": "venue",
+    "organizer": "Starogardzkie Centrum Kultury",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+      "webp": "assets/images/webp/kino-sokol-starogard.webp",
+      "avif": "assets/images/avif/kino-sokol-starogard.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+        "webp": "assets/images/webp/kino-sokol-starogard.webp",
+        "avif": "assets/images/avif/kino-sokol-starogard.avif"
+      }
+    ],
+    "sourceName": "Urząd Miasta Starogard Gdański",
+    "sourceUrl": "https://starogard.pl/kalendarz-wydarzen/?view=list",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "sks-kociewskie-diably-gks-tychy-mecz-starogard-2026",
+    "slug": "sks-kociewskie-diably-gks-tychy-mecz-starogard-2026",
+    "title": "Mecz Pekao S.A. 1 Ligi: SKS Kociewskie Diabły – GKS Tychy",
+    "shortDescription": "Ligowe emocje koszykarskie w „Diabelskim Kotle” — starcie SKS Starogard Gdański z GKS Tychy zakończone zwycięstwem gospodarzy 80:60.",
+    "description": "Spotkanie Pekao S.A. 1 Ligi Mężczyzn w Miejskiej Hali Sportowej im. Andrzeja Grubby w Starogardzie Gdańskim z udziałem Kociewskich Diabłów.",
+    "startDate": "2026-11-21",
+    "endDate": "2026-11-21",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "sport",
+    "categories": [
+      "sport"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Miejska Hala Sportowa im. Andrzeja Grubby",
+    "address": "ul. Olimpijczyków Starogardzkich 1, 83-200 Starogard Gdański",
+    "lat": 53.9721,
+    "lng": 18.5382,
+    "coordinatePrecision": "venue",
+    "organizer": "SKS Starogard Gdański „Kociewskie Diabły”",
+    "price": null,
+    "isFree": false,
+    "familyFriendly": false,
+    "ticketUrl": "https://empikbilety.pl/wydarzenie/kociewskie-diably-sezon-2026-27",
+    "image": {
+      "jpg": "assets/images/jpg/kociewskie-diably-mecz-1.jpg",
+      "webp": "assets/images/webp/kociewskie-diably-mecz-1.webp",
+      "avif": "assets/images/avif/kociewskie-diably-mecz-1.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/kociewskie-diably-mecz-1.jpg",
+        "webp": "assets/images/webp/kociewskie-diably-mecz-1.webp",
+        "avif": "assets/images/avif/kociewskie-diably-mecz-1.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/kociewskie-diably-hala-grubby.jpg",
+        "webp": "assets/images/webp/kociewskie-diably-hala-grubby.webp",
+        "avif": "assets/images/avif/kociewskie-diably-hala-grubby.avif"
+      }
+    ],
+    "sourceName": "SKS Kociewskie Diabły",
+    "sourceUrl": "https://kociewskiediably.pl/posts/pewna-wygrana-sks-u-gks-tychy-odprawione-z-kwitkiem/791",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "i-otwarte-mistrzostwa-odk-w-szachach-starogard-2026",
+    "slug": "i-otwarte-mistrzostwa-odk-w-szachach-starogard-2026",
+    "title": "I Otwarte Mistrzostwa ODK w Szachach",
+    "shortDescription": "Otwarty turniej szachowy bez ograniczeń wiekowych pod okiem sędziego Jacka Górskiego na Scenie ODK.",
+    "description": "Pierwsze Otwarte Mistrzostwa Osiedlowego Domu Kultury w Szachach przy ul. Reymonta 1 w Starogardzie Gdańskim.",
+    "startDate": "2026-11-25",
+    "endDate": "2026-11-25",
+    "startTime": "16:30",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "turnieje",
+    "categories": [
+      "turnieje",
+      "edukacja"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Scena ODK – Osiedlowy Dom Kultury SM „Kociewie”",
+    "address": "ul. Reymonta 1, 83-200 Starogard Gdański",
+    "lat": 53.9614,
+    "lng": 18.5198,
+    "coordinatePrecision": "venue",
+    "organizer": "Osiedlowy Dom Kultury Spółdzielni Mieszkaniowej „Kociewie”",
+    "price": "Udział bezpłatny",
+    "isFree": true,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/starogard-ratusz-panorama.jpg",
+      "webp": "assets/images/webp/starogard-ratusz-panorama.webp",
+      "avif": "assets/images/avif/starogard-ratusz-panorama.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/starogard-ratusz-panorama.jpg",
+        "webp": "assets/images/webp/starogard-ratusz-panorama.webp",
+        "avif": "assets/images/avif/starogard-ratusz-panorama.avif"
+      }
+    ],
+    "sourceName": "Urząd Miasta Starogard Gdański",
+    "sourceUrl": "https://starogard.pl/kalendarz-wydarzen/?view=list",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "kawiarenka-pod-gwiazdami-sck-starogard-2026",
+    "slug": "kawiarenka-pod-gwiazdami-sck-starogard-2026",
+    "title": "Kawiarenka pod gwiazdami – Wieczór Twórczych Pasji w SCK",
+    "shortDescription": "Kameralne spotkanie starogardzkich twórców literatury, muzyki, fotografii i rękodzieła w Starogardzkim Centrum Kultury.",
+    "description": "Otwarta scena bez rywalizacji dla pasjonatów poezji, śpiewu, malarstwa i fotografii z Kociewia w kameralnej oprawie SCK.",
+    "startDate": "2026-11-26",
+    "endDate": "2026-11-26",
+    "startTime": "18:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "kultura",
+    "categories": [
+      "kultura",
+      "muzyka",
+      "wystawy"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Starogardzkie Centrum Kultury",
+    "address": "al. Jana Pawła II 3, 83-200 Starogard Gdański",
+    "lat": 53.9659,
+    "lng": 18.5295,
+    "coordinatePrecision": "venue",
+    "organizer": "Starogardzkie Centrum Kultury",
+    "price": "Wstęp wolny",
+    "isFree": true,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/sck-kino-sokol-budynek.jpg",
+      "webp": "assets/images/webp/sck-kino-sokol-budynek.webp",
+      "avif": "assets/images/avif/sck-kino-sokol-budynek.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/sck-kino-sokol-budynek.jpg",
+        "webp": "assets/images/webp/sck-kino-sokol-budynek.webp",
+        "avif": "assets/images/avif/sck-kino-sokol-budynek.avif"
+      }
+    ],
+    "sourceName": "Starogardzkie Centrum Kultury",
+    "sourceUrl": "https://sck.starogard.pl/wydarzenia/kawiarenka-pod-gwiazdami/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "ksiezniczka-na-opak-wywrocona-teatr-medium-starogard-2026",
+    "slug": "ksiezniczka-na-opak-wywrocona-teatr-medium-starogard-2026",
+    "title": "Spektakl „Księżniczka na opak wywrócona” – Teatr MEDIUM",
+    "shortDescription": "Spektakl dla dorosłych na podstawie sztuki Pedro Calderóna de la Barca w imitacji Jarosława Marka Rymkiewicza i reżyserii Marzeny Nieczuji Urbańskiej.",
+    "description": "Starogardzkie Centrum Kultury zaprasza na spektakl przygotowany przez Teatr MEDIUM działający przy SCK. „Księżniczka na opak wywrócona” autorstwa Pedro Calderóna de la Barca (imitacja: Jarosław Marek Rymkiewicz, reżyseria: Marzena Nieczuja Urbańska) to barokowa komedia pomyłek i przewrotnego humoru w wykonaniu starogardzkiego zespołu teatralnego.",
+    "startDate": "2026-11-29",
+    "endDate": "2026-11-29",
+    "startTime": "18:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "teatr",
+    "categories": [
+      "teatr",
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Sala widowiskowa Starogardzkiego Centrum Kultury",
+    "address": "al. Jana Pawła II 3, 83-200 Starogard Gdański",
+    "lat": 53.9659,
+    "lng": 18.5295,
+    "coordinatePrecision": "venue",
+    "organizer": "Starogardzkie Centrum Kultury / Teatr MEDIUM",
+    "price": "25 zł + opłata serwisowa",
+    "isFree": false,
+    "familyFriendly": false,
+    "ticketUrl": "https://sck.starogard.pl/kup-bilet/",
+    "image": {
+      "jpg": "assets/images/jpg/sck-kino-sokol-budynek.jpg",
+      "webp": "assets/images/webp/sck-kino-sokol-budynek.webp",
+      "avif": "assets/images/avif/sck-kino-sokol-budynek.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/sck-kino-sokol-budynek.jpg",
+        "webp": "assets/images/webp/sck-kino-sokol-budynek.webp",
+        "avif": "assets/images/avif/sck-kino-sokol-budynek.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+        "webp": "assets/images/webp/kino-sokol-starogard.webp",
+        "avif": "assets/images/avif/kino-sokol-starogard.avif"
+      }
+    ],
+    "sourceName": "Urząd Miasta Starogard Gdański",
+    "sourceUrl": "https://starogard.pl/kalendarz-wydarzen/?view=list",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "element-poruszajacy-spektakl-w-tczewie-2026",
+    "slug": "element-poruszajacy-spektakl-w-tczewie-2026",
+    "title": "„ELEMENT” – Poruszający spektakl w Tczewie",
+    "shortDescription": "Gorzko-czuła opowieść teatralna inspirowana postaciami Jana Himilsbacha i Zdzisława Maklakiewicza o pamięci, przyjaźni i przebaczeniu.",
+    "description": "Co zostaje z człowieka, gdy kończy się jego ziemska historia? „Element” w reżyserii Adama Kupaja (w obsadzie Adam Kupaj, Maciej Kobiela oraz Sławomir Sulej) to spektakl o dwóch mężczyznach spotykających się w czyśćcu, łączący refleksję z charakterystycznym humorem.",
+    "startDate": "2026-11-30",
+    "endDate": "2026-11-30",
+    "startTime": "19:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "teatr",
+    "categories": [
+      "teatr",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Sala widowiskowa Centrum Kultury i Sztuki (CKiS) w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie / Fundacja Inspiri",
+    "price": "50 zł (40 zł z Kartą Mieszkańca Tczewa)",
+    "isFree": false,
+    "familyFriendly": false,
+    "ticketUrl": "https://www.bilety24.pl/teatr/1573-element-spektakl-167985?id=1007775",
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/element-poruszajacy-spektakl-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "spotkanie-autorskie-daria-kaszubowska-osiek-2026",
+    "slug": "spotkanie-autorskie-daria-kaszubowska-osiek-2026",
+    "title": "Spotkanie autorskie z Darią Kaszubowską w Osieku",
+    "shortDescription": "Wieczór literacki z pisarką Darią Kaszubowską poświęcony pomorskim i kociewskim sagom rodzinnym oraz warsztatowi pisarskiemu.",
+    "description": "Spotkanie autorskie z Darią Kaszubowską w Osieku nad Jeziorem Kałębie. Rozmowa o literaturze inspirowanej dziejami Pomorza, możliwość zdobycia autografu i dyskusja z czytelnikami.",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-02",
+    "startTime": "16:00",
+    "endTime": "21:00",
+    "timezone": "Europe/Warsaw",
+    "category": "kultura",
+    "categories": [
+      "kultura",
+      "edukacja"
+    ],
+    "city": "Osiek",
+    "locationId": "osiek",
+    "venue": "Gminna Biblioteka Publiczna w Osieku",
+    "address": "Osiek, powiat starogardzki",
+    "lat": 53.7097,
+    "lng": 18.4878,
+    "coordinatePrecision": "venue",
+    "organizer": "Gminna Biblioteka Publiczna w Osieku",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/czarna-woda-splyw-wda.jpg",
+      "webp": "assets/images/webp/czarna-woda-splyw-wda.webp",
+      "avif": "assets/images/avif/czarna-woda-splyw-wda.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/czarna-woda-splyw-wda.jpg",
+        "webp": "assets/images/webp/czarna-woda-splyw-wda.webp",
+        "avif": "assets/images/avif/czarna-woda-splyw-wda.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/kalendarz-wydarzen/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "miedzynarodowy-dzien-osob-z-niepelnosprawnosciami-starogard-2026",
+    "slug": "miedzynarodowy-dzien-osob-z-niepelnosprawnosciami-starogard-2026",
+    "title": "Koncert z okazji Międzynarodowego Dnia Osób z Niepełnosprawnościami",
+    "shortDescription": "Koncert Starogardzkiej Orkiestry Dętej z Mażoretkami oraz wokalistami Adrianną Zakrzewską i Konradem Jastrzemskim w Sali „Sokół”.",
+    "description": "Pełne emocji i muzyki spotkanie integracyjno-edukacyjne w Sali „Sokół” SCK. Na scenie wystąpią Starogardzka Orkiestra Dęta z udziałem Mażoretek oraz soliści Adrianna Zakrzewska i Konrad Jastrzemski.",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-02",
+    "startTime": "18:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "muzyka",
+    "categories": [
+      "muzyka",
+      "koncerty",
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Sala „Sokół” Starogardzkiego Centrum Kultury",
+    "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "coordinatePrecision": "venue",
+    "organizer": "Prezydent Miasta Starogard Gdański i Starogardzkie Centrum Kultury",
+    "price": "10 zł",
+    "isFree": false,
+    "familyFriendly": false,
+    "ticketUrl": "https://sck.starogard.pl/kup-bilet/",
+    "image": {
+      "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+      "webp": "assets/images/webp/kino-sokol-starogard.webp",
+      "avif": "assets/images/avif/kino-sokol-starogard.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+        "webp": "assets/images/webp/kino-sokol-starogard.webp",
+        "avif": "assets/images/avif/kino-sokol-starogard.avif"
+      }
+    ],
+    "sourceName": "Starogardzkie Centrum Kultury",
+    "sourceUrl": "https://sck.starogard.pl/wydarzenia/miedzynarodowy-dzien-osob-z-niepelnosprawnosciami/",
+    "additionalSources": [
+      {
+        "name": "Kociewie24.eu",
+        "url": "https://kociewie24.eu/kalendarz-wydarzen/"
+      }
+    ],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "wyklad-odbior-rewolucji-kopernikanskiej-tczew-2026",
+    "slug": "wyklad-odbior-rewolucji-kopernikanskiej-tczew-2026",
+    "title": "Wykład „Odbiór rewolucji kopernikańskiej przez ówczesny świat religii” w Tczewie",
+    "shortDescription": "Otwarta prelekcja popularnonaukowa poświęcona recepcji dzieła Mikołaja Kopernika w epoce nowożytnej.",
+    "description": "Wieczorne spotkanie popularnonaukowe i historyczne w Tczewie analizujące reakcje szesnastowiecznych środowisk naukowych oraz religijnych na heliocentryczną teorię Mikołaja Kopernika.",
+    "startDate": "2026-12-02",
+    "endDate": "2026-12-02",
+    "startTime": "18:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "edukacja",
+    "categories": [
+      "edukacja",
+      "historia",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Fabryka Sztuk w Tczewie",
+    "address": "ul. 30 Stycznia 4, 83-110 Tczew",
+    "lat": 54.0879,
+    "lng": 18.7972,
+    "coordinatePrecision": "venue",
+    "organizer": "Fabryka Sztuk w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+      "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+      "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+        "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+        "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/kalendarz-wydarzen/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "cztery-pory-milowania-koncert-starogard-2026",
+    "slug": "cztery-pory-milowania-koncert-starogard-2026",
+    "title": "Cztery Pory Miłowania – Koncert w Starogardzie Gdańskim",
+    "shortDescription": "Nastrojowy koncert jednego z najpopularniejszych polskich zespołów z kręgu poezji śpiewanej i akustycznego folku na scenie Sali „Sokół”.",
+    "description": "Zespół Cztery Pory Miłowania wystąpi w Starogardzie Gdańskim z autorskim programem pełnym akustycznych brzmień, wielogłosowych harmonii i poruszających tekstów poetyckich.",
+    "startDate": "2026-12-03",
+    "endDate": "2026-12-03",
+    "startTime": "19:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Kino / Sala „Sokół” w Starogardzie Gdańskim",
+    "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "coordinatePrecision": "venue",
+    "organizer": "Kino „Sokół” / Organizator trasy Cztery Pory Miłowania",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/cztery-pory-milowania-plakat.jpg",
+      "webp": "assets/posters/webp/cztery-pory-milowania-plakat.webp",
+      "avif": "assets/posters/avif/cztery-pory-milowania-plakat.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/cztery-pory-milowania-plakat.jpg",
+        "webp": "assets/posters/webp/cztery-pory-milowania-plakat.webp",
+        "avif": "assets/posters/avif/cztery-pory-milowania-plakat.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+        "webp": "assets/images/webp/kino-sokol-starogard.webp",
+        "avif": "assets/images/avif/kino-sokol-starogard.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/kalendarz-wydarzen/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "mikolajki-z-kiermaszem-swiatecznym-w-zblewie-2026",
+    "slug": "mikolajki-z-kiermaszem-swiatecznym-w-zblewie-2026",
+    "title": "Mikołajki z Kiermaszem Świątecznym w Zblewie 2026",
+    "shortDescription": "Świąteczny kiermasz rękodzieła, ozdób i wypieków Kół Gospodyń Wiejskich połączony ze spotkaniem mikołajkowym w Zblewie.",
+    "description": "Gminny kiermasz przedświąteczny w Zblewie gromadzący lokalnych rękodzielników, Koła Gospodyń Wiejskich oraz najmłodszych mieszkańców gminy podczas animacji mikołajkowych.",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-04",
+    "startTime": "10:00",
+    "endTime": "17:00",
+    "timezone": "Europe/Warsaw",
+    "category": "jarmarki",
+    "categories": [
+      "jarmarki",
+      "dla-dzieci",
+      "imprezy-rodzinne"
+    ],
+    "city": "Zblewo",
+    "locationId": "zblewo",
+    "venue": "Centrum Zblewa / Gminny Ośrodek Kultury im. Małgorzaty Hillar",
+    "address": "ul. Główna 40, 83-210 Zblewo",
+    "lat": 53.9333,
+    "lng": 18.3211,
+    "coordinatePrecision": "venue",
+    "organizer": "Gminny Ośrodek Kultury w Zblewie / Urząd Gminy Zblewo",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/arboretum-wirty-zblewo.jpg",
+      "webp": "assets/images/webp/arboretum-wirty-zblewo.webp",
+      "avif": "assets/images/avif/arboretum-wirty-zblewo.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/arboretum-wirty-zblewo.jpg",
+        "webp": "assets/images/webp/arboretum-wirty-zblewo.webp",
+        "avif": "assets/images/avif/arboretum-wirty-zblewo.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/kalendarz-wydarzen/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "swiateczny-jarmark-w-starogardzie-gdanskim-2026",
+    "slug": "swiateczny-jarmark-w-starogardzie-gdanskim-2026",
+    "title": "Świąteczny Jarmark w Starogardzie Gdańskim",
+    "shortDescription": "Trzydniowe miasteczko świąteczne na starogardzkim Rynku: korowód i rozświetlenie choinki, koncert Orkiestry Dętej, stoiska rękodzieła i darmowa kolejka.",
+    "description": "W dniach 4–6 grudnia 2026 r. Rynek w Starogardzie Gdańskim zamieni się w świąteczną krainę (piątek 16:00–20:00, sobota 10:00–20:00, niedziela 10:00–17:00). W piątek o 17:00 odbędzie się Świąteczny Korowód i rozświetlenie choinki, a o 17:30 koncert Starogardzkiej Orkiestry Dętej. Na odwiedzających czekają wystawcy rękodzieła i regionalnych przysmaków, spotkanie ze Świętym Mikołajem, bezpłatna kolejka, fotobudka i konkursy z choinkami od Nadleśnictwa.",
+    "startDate": "2026-12-04",
+    "endDate": "2026-12-06",
+    "startTime": "16:00",
+    "endTime": "20:00",
+    "timezone": "Europe/Warsaw",
+    "category": "jarmarki",
+    "categories": [
+      "jarmarki",
+      "imprezy-rodzinne",
+      "festyny",
+      "dla-dzieci"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Rynek w Starogardzie Gdańskim",
+    "address": "Rynek, 83-200 Starogard Gdański",
+    "lat": 53.9672,
+    "lng": 18.5258,
+    "coordinatePrecision": "venue",
+    "organizer": "Starogardzkie Centrum Kultury / Gmina Miejska Starogard Gdański",
+    "price": "Wstęp wolny (darmowa kolejka dla dzieci)",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/starogard-jarmark-rynek.jpg",
+      "webp": "assets/images/webp/starogard-jarmark-rynek.webp",
+      "avif": "assets/images/avif/starogard-jarmark-rynek.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/starogard-jarmark-rynek.jpg",
+        "webp": "assets/images/webp/starogard-jarmark-rynek.webp",
+        "avif": "assets/images/avif/starogard-jarmark-rynek.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/jarmark-swiateczny-kramy.jpg",
+        "webp": "assets/images/webp/jarmark-swiateczny-kramy.webp",
+        "avif": "assets/images/avif/jarmark-swiateczny-kramy.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/starogard-rynek-ratusz.jpg",
+        "webp": "assets/images/webp/starogard-rynek-ratusz.webp",
+        "avif": "assets/images/avif/starogard-rynek-ratusz.avif"
+      }
+    ],
+    "sourceName": "Starogardzkie Centrum Kultury",
+    "sourceUrl": "https://sck.starogard.pl/wydarzenia/swiateczny-jarmark-w-starogardzie-gdanskim/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": true,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "roztanczone-pomorze-mistrzostwa-tanca-stara-kiszewa-2026",
+    "slug": "roztanczone-pomorze-mistrzostwa-tanca-stara-kiszewa-2026",
+    "title": "VIII Mikołajkowe Ogólnopolskie Mistrzostwa w Tańcu Nowoczesnym „Roztańczone Pomorze”",
+    "shortDescription": "Ósma edycja ogólnopolskiego mikołajkowego turnieju formacji, duetów i solistów tańca nowoczesnego w Starej Kiszewie.",
+    "description": "Ogólnopolskie Mistrzostwa w Tańcu Nowoczesnym „Roztańczone Pomorze” gromadzące setki tancerzy z całego kraju na parkiecie hali sportowej w Starej Kiszewie.",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "turnieje",
+    "categories": [
+      "turnieje",
+      "sport",
+      "dla-dzieci"
+    ],
+    "city": "Stara Kiszewa",
+    "locationId": "stara-kiszewa",
+    "venue": "Gminna Hala Sportowa w Starej Kiszewie",
+    "address": "ul. Tysiąclecia, 83-430 Stara Kiszewa",
+    "lat": 53.9869,
+    "lng": 18.1656,
+    "coordinatePrecision": "venue",
+    "organizer": "Gmina Stara Kiszewa / Organizatorzy turnieju Roztańczone Pomorze",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/skarszewy-panorama.jpg",
+      "webp": "assets/images/webp/skarszewy-panorama.webp",
+      "avif": "assets/images/avif/skarszewy-panorama.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/skarszewy-panorama.jpg",
+        "webp": "assets/images/webp/skarszewy-panorama.webp",
+        "avif": "assets/images/avif/skarszewy-panorama.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/kalendarz-wydarzen/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "mikolajki-z-alpakami-ranczo-zbyroza-osowo-lesne-2026",
+    "slug": "mikolajki-z-alpakami-ranczo-zbyroza-osowo-lesne-2026",
+    "title": "Mikołajki z Alpakami na Ranczu Zbyroza",
+    "shortDescription": "Rodzinny mikołajkowy weekend w otoczeniu lasów gminy Lubichowo: spotkania i karmienie alpak, ognisko i świąteczna zagroda.",
+    "description": "Dwudniowe rodzinne wydarzenie mikołajkowe na Ranczu Zbyroza w Osowie Leśnym (gmina Lubichowo). Bliski kontakt ze zwierzętami, świąteczna sceneria i plenerowa rekreacja dla dzieci i rodziców.",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-06",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "imprezy-rodzinne",
+    "categories": [
+      "imprezy-rodzinne",
+      "dla-dzieci",
+      "turystyka"
+    ],
+    "city": "Osowo Leśne",
+    "locationId": "osowo-lesne",
+    "venue": "Ranczo Zbyroza w Osowie Leśnym",
+    "address": "Osowo Leśne, gm. Lubichowo",
+    "lat": 53.8511,
+    "lng": 18.3964,
+    "coordinatePrecision": "venue",
+    "organizer": "Ranczo Zbyroza",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+      "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+      "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+        "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+        "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/kalendarz-wydarzen/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "kiermasz-swiateczny-w-kaliskach-2026",
+    "slug": "kiermasz-swiateczny-w-kaliskach-2026",
+    "title": "Kiermasz Świąteczny w Kaliskach 2026",
+    "shortDescription": "Przedświąteczny kiermasz rękodzieła, stroików i specjałów z Borów Tucholskich w Kaliskach.",
+    "description": "Sobotni Kiermasz Świąteczny w Kaliskach (godz. 9:00–15:00) z udziałem wystawców rękodzieła artystycznego, lokalnych pasiek, Kół Gospodyń Wiejskich i twórców ludowych z leśnej części Kociewia.",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "timezone": "Europe/Warsaw",
+    "category": "jarmarki",
+    "categories": [
+      "jarmarki",
+      "imprezy-rodzinne"
+    ],
+    "city": "Kaliska",
+    "locationId": "kaliska",
+    "venue": "Gminny Ośrodek Kultury w Kaliskach",
+    "address": "ul. Długa, 83-260 Kaliska",
+    "lat": 53.9022,
+    "lng": 18.2105,
+    "coordinatePrecision": "venue",
+    "organizer": "Gminny Ośrodek Kultury w Kaliskach",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+      "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+      "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+        "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+        "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/kalendarz-wydarzen/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "filmowe-soboty-w-bibliotece-grudzien-2026",
+    "slug": "filmowe-soboty-w-bibliotece-grudzien-2026",
+    "title": "Filmowe soboty w bibliotece – edycja grudniowa",
+    "shortDescription": "Bezpłatne sobotnie poranki filmowe dla dzieci i młodzieży w bibliotece miejskiej przy starogardzkim Rynku.",
+    "description": "W grudniowe soboty w godzinach 10:00–11:30 Miejska Biblioteka Publiczna zaprasza dzieci i młodzież na seanse filmowe do gmachu biblioteki przy Rynku (II piętro). Wstęp jest całkowicie bezpłatny i nie wymaga wcześniejszych zapisów.",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-19",
+    "startTime": "10:00",
+    "endTime": "11:30",
+    "timezone": "Europe/Warsaw",
+    "category": "dla-dzieci",
+    "categories": [
+      "dla-dzieci",
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Miejska Biblioteka Publiczna im. ks. Bernarda Sychty (II piętro)",
+    "address": "ul. Paderewskiego 1 (przy Rynku), 83-200 Starogard Gdański",
+    "lat": 53.9675,
+    "lng": 18.5249,
+    "coordinatePrecision": "venue",
+    "organizer": "Miejska Biblioteka Publiczna im. ks. Bernarda Sychty w Starogardzie Gdańskim",
+    "price": "Wstęp bezpłatny (bez zapisów)",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/starogard-rynek-2.jpg",
+      "webp": "assets/images/webp/starogard-rynek-2.webp",
+      "avif": "assets/images/avif/starogard-rynek-2.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/starogard-rynek-2.jpg",
+        "webp": "assets/images/webp/starogard-rynek-2.webp",
+        "avif": "assets/images/avif/starogard-rynek-2.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/filmowe-soboty-w-bibliotece-12/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "jarmark-bozonarodzeniowy-w-tczewie-2026",
+    "slug": "jarmark-bozonarodzeniowy-w-tczewie-2026",
+    "title": "Jarmark Bożonarodzeniowy w Tczewie 2026",
+    "shortDescription": "Dwudniowy jarmark na tczewskiej starówce: stoiska z rękodziełem i żywnością, bezpłatna karuzela, Domek św. Mikołaja, parada i muzyka na żywo.",
+    "description": "Fabryka Sztuk w Tczewie zaprasza na Jarmark Bożonarodzeniowy na Placu Hallera (sobota 11:00–20:00, niedziela 11:00–18:00). W programie handel rękodziełem i żywnością, bezpłatna karuzela dla dzieci, Domek Świętego Mikołaja z warsztatami zdobienia pierników (12:00–17:00), koncerty na żywo (od 13:00) oraz niedzielna parada mikołajkowa (12:00).",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-06",
+    "startTime": "11:00",
+    "endTime": "20:00",
+    "timezone": "Europe/Warsaw",
+    "category": "jarmarki",
+    "categories": [
+      "jarmarki",
+      "imprezy-rodzinne",
+      "dla-dzieci",
+      "warsztaty"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Stare Miasto – Plac Hallera i ulice przyległe",
+    "address": "Plac Hallera, ul. Mickiewicza, ul. Krótka, 83-110 Tczew",
+    "lat": 54.0888,
+    "lng": 18.7985,
+    "coordinatePrecision": "venue",
+    "organizer": "Fabryka Sztuk w Tczewie / Urząd Miejski w Tczewie",
+    "price": "Wybrane atrakcje i karuzela bezpłatne",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+        "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+        "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/jarmark-bozonarodzeniowy-w-tczewie-2026/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "charytatywne-motomikolajki-starogard-2026",
+    "slug": "charytatywne-motomikolajki-starogard-2026",
+    "title": "Charytatywne Motomikołajki 2026 w Starogardzie Gdańskim",
+    "shortDescription": "Świąteczny charytatywny zlot samochodowy i motocyklowy w mikołajkowej oprawie w sercu Starogardu Gdańskiego.",
+    "description": "Charytatywne Motomikołajki 2026 łączące pasjonatów motoryzacji z pomocą potrzebującym mieszkańcom regionu. Udekorowane świątecznie pojazdy, zbiórka charytatywna i rodzinne atrakcje w Starogardzie Gdańskim.",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "startTime": "13:00",
+    "endTime": "16:00",
+    "timezone": "Europe/Warsaw",
+    "category": "imprezy-rodzinne",
+    "categories": [
+      "imprezy-rodzinne",
+      "inne",
+      "festyny"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Starogard Gdański – zlot motoryzacyjny",
+    "address": "Starogard Gdański",
+    "lat": 53.9672,
+    "lng": 18.5258,
+    "coordinatePrecision": "venue",
+    "organizer": "Organizatorzy MotoMikołajek Starogard Gdański / partner OSiR",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/starogard-ratusz-panorama.jpg",
+      "webp": "assets/images/webp/starogard-ratusz-panorama.webp",
+      "avif": "assets/images/avif/starogard-ratusz-panorama.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/starogard-ratusz-panorama.jpg",
+        "webp": "assets/images/webp/starogard-ratusz-panorama.webp",
+        "avif": "assets/images/avif/starogard-ratusz-panorama.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/charytatywne-motomikolajki-2026-w-starogardzie-gdanskim/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": true,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "kiermasz-bozonarodzeniowy-i-mikolajki-czarna-woda-2026",
+    "slug": "kiermasz-bozonarodzeniowy-i-mikolajki-czarna-woda-2026",
+    "title": "Kiermasz Bożonarodzeniowy i Mikołajki dla dzieci w Czarnej Wodzie",
+    "shortDescription": "Świąteczny kiermasz rękodzieła i potraw połączony z mikołajkowymi animacjami dla najmłodszych mieszkańców Czarnej Wody.",
+    "description": "Popołudniowe spotkanie mikołajkowe i Kiermasz Bożonarodzeniowy w gminie Czarna Woda w godzinach 16:00–18:00 ze stoiskami lokalnych twórców, słodkim poczęstunkiem i wizytą Świętego Mikołaja.",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "startTime": "16:00",
+    "endTime": "18:00",
+    "timezone": "Europe/Warsaw",
+    "category": "jarmarki",
+    "categories": [
+      "jarmarki",
+      "dla-dzieci",
+      "imprezy-rodzinne"
+    ],
+    "city": "Czarna Woda",
+    "locationId": "czarna-woda",
+    "venue": "Czarna Woda – plac miejski / Świetlica „Kulturalni”",
+    "address": "Czarna Woda",
+    "lat": 53.8447,
+    "lng": 18.1006,
+    "coordinatePrecision": "venue",
+    "organizer": "Urząd Miejski w Czarnej Wodzie / Świetlica Miejska „Kulturalni”",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/czarna-woda-splyw-wda.jpg",
+      "webp": "assets/images/webp/czarna-woda-splyw-wda.webp",
+      "avif": "assets/images/avif/czarna-woda-splyw-wda.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/czarna-woda-splyw-wda.jpg",
+        "webp": "assets/images/webp/czarna-woda-splyw-wda.webp",
+        "avif": "assets/images/avif/czarna-woda-splyw-wda.avif"
+      }
+    ],
+    "sourceName": "Gmina Czarna Woda",
+    "sourceUrl": "https://czarna-woda.pl/wydarzenia/9848/kiermasz-bozonarodzeniowy-i-mikolajki-dla-dzieci-05-grudnia-2026od-1600-do-1800",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "spotkanie-wigilijne-w-smolagu-2026",
+    "slug": "spotkanie-wigilijne-w-smolagu-2026",
+    "title": "Spotkanie Wigilijne w Smolągu",
+    "shortDescription": "Tradycyjne kociewskie spotkanie przedświąteczne ze wspólnym kolędowaniem i wigilijnym poczęstunkiem w gminie Bobowo.",
+    "description": "Integracyjne Spotkanie Wigilijne mieszkańców Smoląga i gminy Bobowo pielęgnujące kociewskie zwyczaje bożonarodzeniowe oraz wspólne śpiewanie kolęd.",
+    "startDate": "2026-12-05",
+    "endDate": "2026-12-05",
+    "startTime": "16:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "festyny",
+    "categories": [
+      "festyny",
+      "imprezy-rodzinne",
+      "kultura"
+    ],
+    "city": "Smoląg",
+    "locationId": "smolag",
+    "venue": "Świetlica Wiejska w Smolągu",
+    "address": "Smoląg, gm. Bobowo",
+    "lat": 53.8842,
+    "lng": 18.5547,
+    "coordinatePrecision": "venue",
+    "organizer": "Sołectwo Smoląg / Gmina Bobowo",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/starogard-rynek-2.jpg",
+      "webp": "assets/images/webp/starogard-rynek-2.webp",
+      "avif": "assets/images/avif/starogard-rynek-2.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/starogard-rynek-2.jpg",
+        "webp": "assets/images/webp/starogard-rynek-2.webp",
+        "avif": "assets/images/avif/starogard-rynek-2.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/kalendarz-wydarzen/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "aktywni-dla-stasia-kleszczewo-koscierskie-2026",
+    "slug": "aktywni-dla-stasia-kleszczewo-koscierskie-2026",
+    "title": "Aktywni dla Stasia – Bieg i Marsz Mikołajkowy w Kleszczewie Kościerskim",
+    "shortDescription": "Charytatywne wydarzenie biegowe i marszowe integrujące mieszkańców pogranicza gmin Zblewo i Stara Kiszewa.",
+    "description": "Poranny start o godz. 8:45 w Mikołajki 6 grudnia w Kleszczewie Kościerskim — wspólna aktywność fizyczna na rzecz małego Stasia.",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "startTime": "08:45",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "sport",
+    "categories": [
+      "sport",
+      "inne",
+      "imprezy-rodzinne"
+    ],
+    "city": "Kleszczewo Kościerskie (gm. Zblewo)",
+    "locationId": "zblewo",
+    "venue": "Kleszczewo Kościerskie",
+    "address": "Kleszczewo Kościerskie, gm. Zblewo",
+    "lat": 53.9688,
+    "lng": 18.2582,
+    "coordinatePrecision": "venue",
+    "organizer": "Lokalny Komitet Charytatywny Aktywni dla Stasia",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/arboretum-wirty-zblewo.jpg",
+      "webp": "assets/images/webp/arboretum-wirty-zblewo.webp",
+      "avif": "assets/images/avif/arboretum-wirty-zblewo.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/arboretum-wirty-zblewo.jpg",
+        "webp": "assets/images/webp/arboretum-wirty-zblewo.webp",
+        "avif": "assets/images/avif/arboretum-wirty-zblewo.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/aktywni-dla-stasia-w-mikolajki-ruszamy-razem-w-kleszczewie-koscierskim/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "xv-owidzki-jarmark-bozonarodzeniowy-2026",
+    "slug": "xv-owidzki-jarmark-bozonarodzeniowy-2026",
+    "title": "XV Owidzki Jarmark Bożonarodzeniowy",
+    "shortDescription": "Piętnasta edycja słynnego jarmarku w drewnianym grodzie słowiańskim: Wioska Świętego Mikołaja, warsztaty rodzinne, scena muzyczna i rękodzieło.",
+    "description": "XV Owidzki Jarmark Bożonarodzeniowy zamienia wczesnośredniowieczną osadę Grodziska Owidz w tętniącą życiem Wioskę Świętego Mikołaja. Od godz. 11:00 do 17:00 na odwiedzających czekają kramy rękodzielników i producentów żywności regionalnej, warsztaty, gry i zabawy rodzinne oraz świąteczna scena muzyczna.",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "startTime": "11:00",
+    "endTime": "17:00",
+    "timezone": "Europe/Warsaw",
+    "category": "jarmarki",
+    "categories": [
+      "jarmarki",
+      "imprezy-rodzinne",
+      "warsztaty",
+      "dla-dzieci"
+    ],
+    "city": "Owidz",
+    "locationId": "owidz",
+    "venue": "GOKiS Grodzisko Owidz",
+    "address": "ul. Rycerska 1, 83-211 Owidz",
+    "lat": 53.9417,
+    "lng": 18.5753,
+    "coordinatePrecision": "venue",
+    "organizer": "Gminny Ośrodek Kultury i Sportu Grodzisko Owidz",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/owidz-jarmark-bozonarodzeniowy.jpg",
+      "webp": "assets/posters/webp/owidz-jarmark-bozonarodzeniowy.webp",
+      "avif": "assets/posters/avif/owidz-jarmark-bozonarodzeniowy.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/owidz-jarmark-bozonarodzeniowy.jpg",
+        "webp": "assets/posters/webp/owidz-jarmark-bozonarodzeniowy.webp",
+        "avif": "assets/posters/avif/owidz-jarmark-bozonarodzeniowy.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/grodzisko-owidz-panorama.jpg",
+        "webp": "assets/images/webp/grodzisko-owidz-panorama.webp",
+        "avif": "assets/images/avif/grodzisko-owidz-panorama.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/grodzisko-owidz-osada.jpg",
+        "webp": "assets/images/webp/grodzisko-owidz-osada.webp",
+        "avif": "assets/images/avif/grodzisko-owidz-osada.avif"
+      }
+    ],
+    "sourceName": "GOKiS Grodzisko Owidz",
+    "sourceUrl": "https://owidz.pl/wydarzenie/xv-owidzki-jarmark-bozonarodzeniowy/",
+    "additionalSources": [
+      {
+        "name": "Kociewie24.eu",
+        "url": "https://kociewie24.eu/wydarzenie/xv-owidzki-jarmark-bozonarodzeniowy-2026/"
+      }
+    ],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": true,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "gniewski-jarmark-mikolajkowy-2026",
+    "slug": "gniewski-jarmark-mikolajkowy-2026",
+    "title": "Gniewski Jarmark Mikołajkowy – Świąteczna atmosfera w Gniewie",
+    "shortDescription": "Mikołajkowy jarmark w cieniu zamku krzyżackiego i gotyckich podcieni na zabytkowym rynku w Gniewie.",
+    "description": "Świąteczne stoiska z rękodziełem, lokalnymi wypiekami i upominkami, występy artystyczne oraz spotkanie ze Świętym Mikołajem w historycznym sercu Gniewu.",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "startTime": "11:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "jarmarki",
+    "categories": [
+      "jarmarki",
+      "imprezy-rodzinne",
+      "festyny"
+    ],
+    "city": "Gniew",
+    "locationId": "gniew",
+    "venue": "Rynek w Gniewie",
+    "address": "Plac Grunwaldzki (Rynek), 83-140 Gniew",
+    "lat": 53.8354,
+    "lng": 18.8235,
+    "coordinatePrecision": "venue",
+    "organizer": "Miasto i Gmina Gniew / Centrum Kultury i Biblioteka Publiczna w Gniewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/zamek-gniew-widok.jpg",
+      "webp": "assets/images/webp/zamek-gniew-widok.webp",
+      "avif": "assets/images/avif/zamek-gniew-widok.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/zamek-gniew-widok.jpg",
+        "webp": "assets/images/webp/zamek-gniew-widok.webp",
+        "avif": "assets/images/avif/zamek-gniew-widok.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/zamek-gniew-dziedziniec.jpg",
+        "webp": "assets/images/webp/zamek-gniew-dziedziniec.webp",
+        "avif": "assets/images/avif/zamek-gniew-dziedziniec.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/gnewski-jarmark-mikolajkowy-swiateczna-atmosfera-w-gniewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": true,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "zaczarowane-guziki-muzyczne-niedziele-malucha-tczew-2026",
+    "slug": "zaczarowane-guziki-muzyczne-niedziele-malucha-tczew-2026",
+    "title": "„Zaczarowane guziki” – Muzyczne Niedziele Malucha w Tczewie",
+    "shortDescription": "Interaktywna podróż muzyczna z akordeonami dla najmłodszych dzieci i rodziców z cyklu Muzyczne Niedziele Malucha.",
+    "description": "Grudniowa odsłona cyklu edukacyjno-muzycznego w Klubie Muzycznym CKiS w Tczewie przybliżająca najmłodszym brzmienie akordeonu poprzez zabawę i rytm.",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "startTime": "11:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "dla-dzieci",
+    "categories": [
+      "dla-dzieci",
+      "muzyka",
+      "edukacja"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Klub Muzyczny CKiS w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/zaczarowane-guziki-muzyczne-niedziele-malucha-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "mikolajkowy-charytatywny-bieg-bielawki-pelplin-2026",
+    "slug": "mikolajkowy-charytatywny-bieg-bielawki-pelplin-2026",
+    "title": "Mikołajkowy Charytatywny Bieg i Marsz Nordic Walking w Bielawkach 2026",
+    "shortDescription": "Sportowe Mikołajki w gminie Pelplin — bieg przełajowy oraz marsz Nordic Walking ze szczytnym celem charytatywnym.",
+    "description": "Biegacze i miłośnicy Nordic Walking z całego Kociewia pobiegną i pomaszerują w mikołajkowych czapkach w Bielawkach koło Pelplina.",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "startTime": "12:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "sport",
+    "categories": [
+      "sport",
+      "inne"
+    ],
+    "city": "Bielawki (gm. Pelplin)",
+    "locationId": "pelplin",
+    "venue": "Bielawki, gmina Pelplin",
+    "address": "Bielawki, 83-130 Pelplin",
+    "lat": 53.9478,
+    "lng": 18.6741,
+    "coordinatePrecision": "venue",
+    "organizer": "Sołectwo Bielawki / Pelplińskie Centrum Sportu",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/bieg-kociewski-biegacze.jpg",
+      "webp": "assets/images/webp/bieg-kociewski-biegacze.webp",
+      "avif": "assets/images/avif/bieg-kociewski-biegacze.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/bieg-kociewski-biegacze.jpg",
+        "webp": "assets/images/webp/bieg-kociewski-biegacze.webp",
+        "avif": "assets/images/avif/bieg-kociewski-biegacze.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/mikolajkowy-charytatywny-bieg-i-marsz-nordic-walking-w-bielawkach-2026/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "rozswietlenie-skarszewskiej-choinki-2026",
+    "slug": "rozswietlenie-skarszewskiej-choinki-2026",
+    "title": "Rozświetlenie Skarszewskiej Choinki 2026",
+    "shortDescription": "Mikołajkowe popołudnie na skarszewskim Rynku ze wspólnym rozświetleniem choinki, kolędami i atrakcjami dla najmłodszych.",
+    "description": "W niedzielę 6 grudnia o godz. 15:30 mieszkańcy gminy Skarszewy spotkają się na Rynku, aby wspólnie zainaugurować okres przedświąteczny i rozświetlić miejską choinkę.",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "startTime": "15:30",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "festyny",
+    "categories": [
+      "festyny",
+      "imprezy-rodzinne",
+      "dla-dzieci"
+    ],
+    "city": "Skarszewy",
+    "locationId": "skarszewy",
+    "venue": "Rynek w Skarszewach",
+    "address": "Plac Gen. Józefa Hallera (Rynek), 83-250 Skarszewy",
+    "lat": 54.0695,
+    "lng": 18.4457,
+    "coordinatePrecision": "venue",
+    "organizer": "Gmina Skarszewy / Gminny Ośrodek Kultury i Biblioteka Publiczna w Skarszewach",
+    "price": "Wstęp wolny",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/skarszewy-mury-obronne.jpg",
+      "webp": "assets/images/webp/skarszewy-mury-obronne.webp",
+      "avif": "assets/images/avif/skarszewy-mury-obronne.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/skarszewy-mury-obronne.jpg",
+        "webp": "assets/images/webp/skarszewy-mury-obronne.webp",
+        "avif": "assets/images/avif/skarszewy-mury-obronne.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/skarszewy-panorama.jpg",
+        "webp": "assets/images/webp/skarszewy-panorama.webp",
+        "avif": "assets/images/avif/skarszewy-panorama.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/rozswietlenie-skarszewskiej-choinki-2026/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "mikolajki-w-borzechowie-2026",
+    "slug": "mikolajki-w-borzechowie-2026",
+    "title": "Mikołajki w Borzechowie 2026",
+    "shortDescription": "Rodzinne spotkanie ze Świętym Mikołajem dla najmłodszych i mieszkańców malowniczego Borzechowa nad jeziorem.",
+    "description": "Popołudniowe świętowanie Mikołajek w Borzechowie (start godz. 16:30) ze świątecznymi zabawami i paczkami dla dzieci.",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "startTime": "16:30",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "dla-dzieci",
+    "categories": [
+      "dla-dzieci",
+      "imprezy-rodzinne"
+    ],
+    "city": "Borzechowo (gm. Zblewo)",
+    "locationId": "zblewo",
+    "venue": "Centrum Borzechowa",
+    "address": "Borzechowo, gm. Zblewo",
+    "lat": 53.8895,
+    "lng": 18.3564,
+    "coordinatePrecision": "venue",
+    "organizer": "Sołectwo Borzechowo / Gmina Zblewo",
+    "price": "Wstęp wolny",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/arboretum-wirty-zblewo.jpg",
+      "webp": "assets/images/webp/arboretum-wirty-zblewo.webp",
+      "avif": "assets/images/avif/arboretum-wirty-zblewo.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/arboretum-wirty-zblewo.jpg",
+        "webp": "assets/images/webp/arboretum-wirty-zblewo.webp",
+        "avif": "assets/images/avif/arboretum-wirty-zblewo.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/mikolajki-w-borzechowie-2026/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "mikolajki-w-pelplinie-2026",
+    "slug": "mikolajki-w-pelplinie-2026",
+    "title": "Mikołajki w Pelplinie 2026 – Rozświetlenie Choinki",
+    "shortDescription": "Uroczyste rozświetlenie miejskiej choinki w Pelplinie, spotkanie ze Świętym Mikołajem oraz świąteczne animacje dla całych rodzin.",
+    "description": "Miejski Ośrodek Kultury w Pelplinie zaprasza na plenerowe Mikołajki 6 grudnia o godz. 17:00. Wspólne odliczanie do rozświetlenia iluminacji świątecznych, upominki i występy lokalnych grup artystycznych.",
+    "startDate": "2026-12-06",
+    "endDate": "2026-12-06",
+    "startTime": "17:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "festyny",
+    "categories": [
+      "festyny",
+      "dla-dzieci",
+      "imprezy-rodzinne"
+    ],
+    "city": "Pelplin",
+    "locationId": "pelplin",
+    "venue": "Targowisko Miejskie / Centrum Pelplina",
+    "address": "Pelplin",
+    "lat": 53.9261,
+    "lng": 18.7012,
+    "coordinatePrecision": "venue",
+    "organizer": "Miejski Ośrodek Kultury w Pelplinie / Miasto i Gmina Pelplin",
+    "price": "Wstęp wolny",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/pelplin-jarmark-cysterski.jpg",
+      "webp": "assets/images/webp/pelplin-jarmark-cysterski.webp",
+      "avif": "assets/images/avif/pelplin-jarmark-cysterski.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/pelplin-jarmark-cysterski.jpg",
+        "webp": "assets/images/webp/pelplin-jarmark-cysterski.webp",
+        "avif": "assets/images/avif/pelplin-jarmark-cysterski.avif"
+      }
+    ],
+    "sourceName": "Miejski Ośrodek Kultury w Pelplinie",
+    "sourceUrl": "https://mok.pelplin.pl/",
+    "additionalSources": [
+      {
+        "name": "Kociewie24.eu",
+        "url": "https://kociewie24.eu/wydarzenie/mikolajki-w-pelplinie-2026/"
+      }
+    ],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "20-urodziny-kulturalni-czarna-woda-2026",
+    "slug": "20-urodziny-kulturalni-czarna-woda-2026",
+    "title": "Jubileusz „20 urodziny Kulturalni” w Czarnej Wodzie",
+    "shortDescription": "Jubileuszowe spotkanie kulturalne podsumowujące 20 lat działalności animacyjnej w Czarnej Wodzie.",
+    "description": "Uroczysty wieczór wspomnień, prezentacji artystycznych i występów lokalnych twórców z okazji dwudziestolecia działalności kulturalnej w Czarnej Wodzie.",
+    "startDate": "2026-12-07",
+    "endDate": "2026-12-07",
+    "startTime": "17:00",
+    "endTime": "19:00",
+    "timezone": "Europe/Warsaw",
+    "category": "kultura",
+    "categories": [
+      "kultura",
+      "muzyka"
+    ],
+    "city": "Czarna Woda",
+    "locationId": "czarna-woda",
+    "venue": "Świetlica Miejska „Kulturalni” w Czarnej Wodzie",
+    "address": "Czarna Woda",
+    "lat": 53.8447,
+    "lng": 18.1006,
+    "coordinatePrecision": "venue",
+    "organizer": "Świetlica Miejska „Kulturalni” / Gmina Czarna Woda",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/czarna-woda-splyw-wda.jpg",
+      "webp": "assets/images/webp/czarna-woda-splyw-wda.webp",
+      "avif": "assets/images/avif/czarna-woda-splyw-wda.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/czarna-woda-splyw-wda.jpg",
+        "webp": "assets/images/webp/czarna-woda-splyw-wda.webp",
+        "avif": "assets/images/avif/czarna-woda-splyw-wda.avif"
+      }
+    ],
+    "sourceName": "Gmina Czarna Woda",
+    "sourceUrl": "https://czarna-woda.pl/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "kuba-rafalski-stand-up-w-tczewie-2026",
+    "slug": "kuba-rafalski-stand-up-w-tczewie-2026",
+    "title": "Kuba Rafalski – „Bohater na miarę czasów” | Stand-up w Tczewie",
+    "shortDescription": "Autorski program komediowy Kuby Rafalskiego „Bohater na miarę czasów” pełen obserwacji codziennych absurdów.",
+    "description": "Wieczór stand-upu w Tczewie — Kuba Rafalski prezentuje swój najnowszy program komediowy „Bohater na miarę czasów”.",
+    "startDate": "2026-12-08",
+    "endDate": "2026-12-08",
+    "startTime": "19:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "kultura",
+    "categories": [
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Tczew – scena klubowa",
+    "address": "Tczew",
+    "lat": 54.0924,
+    "lng": 18.7779,
+    "coordinatePrecision": "venue",
+    "organizer": "Organizator trasy Stand-up Kuba Rafalski",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+      "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+      "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+        "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+        "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/kuba-rafalski-bohater-na-miare-czasow-stand-up-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "xii-akcja-poboru-krwi-w-zblewie-2026",
+    "slug": "xii-akcja-poboru-krwi-w-zblewie-2026",
+    "title": "XII Akcja Poboru Krwi w Zblewie",
+    "shortDescription": "Dwunasta edycja gminnej akcji honorowego krwiodawstwa w Zblewie – „Oddaj krew, podaruj życie!”.",
+    "description": "Społeczna akcja honorowego oddawania krwi w Zblewie rozpoczynająca się o godz. 9:00 dla pełnoletnich mieszkańców powiatu starogardzkiego.",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-10",
+    "startTime": "09:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "inne",
+    "categories": [
+      "inne"
+    ],
+    "city": "Zblewo",
+    "locationId": "zblewo",
+    "venue": "Centrum Zblewa – mobilny punkt RCKiK",
+    "address": "Zblewo",
+    "lat": 53.9333,
+    "lng": 18.3211,
+    "coordinatePrecision": "venue",
+    "organizer": "Klub Honorowych Dawców Krwi / Gmina Zblewo",
+    "price": "Udział bezpłatny",
+    "isFree": true,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/arboretum-wirty-zblewo.jpg",
+      "webp": "assets/images/webp/arboretum-wirty-zblewo.webp",
+      "avif": "assets/images/avif/arboretum-wirty-zblewo.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/arboretum-wirty-zblewo.jpg",
+        "webp": "assets/images/webp/arboretum-wirty-zblewo.webp",
+        "avif": "assets/images/avif/arboretum-wirty-zblewo.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/xii-akcja-poboru-krwi-w-zblewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "mansound-magic-christmas-starogard-2026",
+    "slug": "mansound-magic-christmas-starogard-2026",
+    "title": "ManSound Magic Christmas – Świąteczne Widowisko Muzyczne w Starogardzie Gdańskim",
+    "shortDescription": "Światowej klasy sekstet wokalny a cappella wykonuje najpiękniejsze kolędy i jazzowe standardy bożonarodzeniowe w Sali „Sokół”.",
+    "description": "ManSound Magic Christmas to widowisko wokalne cenionego zespołu a cappella, łączące tradycyjne pastorałki ze światowymi standardami świątecznymi w bogatych jazzowo-symfonicznych aranżacjach głosowych.",
+    "startDate": "2026-12-10",
+    "endDate": "2026-12-10",
+    "startTime": "19:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Kino / Sala „Sokół” w Starogardzie Gdańskim",
+    "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "coordinatePrecision": "venue",
+    "organizer": "Kino „Sokół” / Agencja Koncertowa",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/mansound-magic-christmas.jpg",
+      "webp": "assets/posters/webp/mansound-magic-christmas.webp",
+      "avif": "assets/posters/avif/mansound-magic-christmas.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/mansound-magic-christmas.jpg",
+        "webp": "assets/posters/webp/mansound-magic-christmas.webp",
+        "avif": "assets/posters/avif/mansound-magic-christmas.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+        "webp": "assets/images/webp/kino-sokol-starogard.webp",
+        "avif": "assets/images/avif/kino-sokol-starogard.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/mansound-magic-christmas-najpiekniejsze-swiateczne-widowisko-muzyczne-w-starogardzie-gdanskim/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": true,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "dzien-seniora-spotkanie-wigilijne-w-swarozynie-2026",
+    "slug": "dzien-seniora-spotkanie-wigilijne-w-swarozynie-2026",
+    "title": "Dzień Seniora – Spotkanie wigilijne w Swarożynie",
+    "shortDescription": "Uroczyste spotkanie opłatkowe i artystyczne z okazji Dnia Seniora w gminie Tczew.",
+    "description": "Przedświąteczne spotkanie pokoleniowe dla seniorów ze Swarożyna i okolic rozpoczynające się w piątek 11 grudnia o godz. 15:00.",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
+    "startTime": "15:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "festyny",
+    "categories": [
+      "festyny",
+      "kultura"
+    ],
+    "city": "Swarożyn (gm. Tczew)",
+    "locationId": "tczew",
+    "venue": "Swarożyn, gmina Tczew",
+    "address": "Swarożyn, 83-115 Swarożyn",
+    "lat": 54.0272,
+    "lng": 18.6594,
+    "coordinatePrecision": "venue",
+    "organizer": "Gmina Wiejska Tczew / Sołectwo Swarożyn",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+      "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+      "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+        "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+        "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/dzien-seniora-spotkanie-wigilijne-w-swarozynie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "nocny-marsz-na-orientacje-malo26-kociewie",
+    "slug": "nocny-marsz-na-orientacje-malo26-kociewie",
+    "title": "Nocny Marsz na Orientację – MALO’26",
+    "shortDescription": "Kultowa nocna impreza na orientację z mapą i kompasem przez zimowe lasy Kociewia od piątkowego wieczoru do sobotniego poranka.",
+    "description": "Kociewski Klub Turystyczny zaprasza w noc z 11 na 12 grudnia 2026 r. (od 20:00 do 08:00) na tradycyjny Nocny Marsz na Orientację MALO’26 dla piechurów, nawigatorów i miłośników nocnej przygody w terenie.",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-12",
+    "startTime": "20:00",
+    "endTime": "08:00",
+    "timezone": "Europe/Warsaw",
+    "category": "turystyka",
+    "categories": [
+      "turystyka",
+      "sport"
+    ],
+    "city": "Starogard Gdański / Lasy Kociewia",
+    "locationId": "starogard-gdanski",
+    "venue": "Leśne trasy Kociewia (baza rajdu podawana uczestnikom)",
+    "address": "Powiat Starogardzki, Kociewie",
+    "lat": 53.952,
+    "lng": 18.504,
+    "coordinatePrecision": "venue",
+    "organizer": "Kociewski Klub Turystyczny",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+      "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+      "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+        "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+        "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/nocny-marsz-na-orientacje-malo26/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "lydka-grubasa-koncert-w-tczewie-2026",
+    "slug": "lydka-grubasa-koncert-w-tczewie-2026",
+    "title": "Łydka Grubasa – Koncert w Tczewie",
+    "shortDescription": "Energetyczny koncert rockowy zespołu Łydka Grubasa w ramach jesienno-zimowej trasy koncertowej w Tczewie.",
+    "description": "Fani mocnego gitarowego brzmienia i satyrycznych tekstów spotkają się 11 grudnia o godz. 20:00 na koncercie formacji Łydka Grubasa w Tczewie.",
+    "startDate": "2026-12-11",
+    "endDate": "2026-12-11",
+    "startTime": "20:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Centrum Kultury i Sztuki / Klub Muzyczny w Tczewie",
+    "address": "Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "CKiS Tczew / Zespół Łydka Grubasa",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/lydka-grubasa-plakat.jpg",
+      "webp": "assets/posters/webp/lydka-grubasa-plakat.webp",
+      "avif": "assets/posters/avif/lydka-grubasa-plakat.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/lydka-grubasa-plakat.jpg",
+        "webp": "assets/posters/webp/lydka-grubasa-plakat.webp",
+        "avif": "assets/posters/avif/lydka-grubasa-plakat.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/lydka-grubasa-koncert-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "mikolajki-akademii-deyny-hala-grubby-starogard-2026",
+    "slug": "mikolajki-akademii-deyny-hala-grubby-starogard-2026",
+    "title": "Mikołajki Akademii Piłkarskiej Deyny – OSiR Starogard Gdański",
+    "shortDescription": "Świąteczny turniej i festiwal piłkarski najmłodszych zawodników Akademii Deyny w Miejskiej Hali Sportowej im. A. Grubby.",
+    "description": "Oficjalne wydarzenie z Kalendarza Imprez OSiR Starogard Gdański 2026 rozgrywane na parkiecie Miejskiej Hali Sportowej im. Andrzeja Grubby z udziałem dziecięcych drużyn piłkarskich.",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "sport",
+    "categories": [
+      "sport",
+      "dla-dzieci",
+      "turnieje"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Miejska Hala Sportowa im. Andrzeja Grubby",
+    "address": "ul. Olimpijczyków Starogardzkich 1, 83-200 Starogard Gdański",
+    "lat": 53.9721,
+    "lng": 18.5382,
+    "coordinatePrecision": "venue",
+    "organizer": "KS Beniaminek 03 / Akademia Deyny / OSiR Starogard Gdański",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/kociewskie-diably-hala-grubby.jpg",
+      "webp": "assets/images/webp/kociewskie-diably-hala-grubby.webp",
+      "avif": "assets/images/avif/kociewskie-diably-hala-grubby.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/kociewskie-diably-hala-grubby.jpg",
+        "webp": "assets/images/webp/kociewskie-diably-hala-grubby.webp",
+        "avif": "assets/images/avif/kociewskie-diably-hala-grubby.avif"
+      }
+    ],
+    "sourceName": "OSiR Starogard Gdański",
+    "sourceUrl": "https://osir.com.pl/wp-content/uploads/2026/02/kalendarz-OSIR-2026-1.pdf",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "drogi-do-wolnosci-przeglad-piosenki-tczew-2026",
+    "slug": "drogi-do-wolnosci-przeglad-piosenki-tczew-2026",
+    "title": "„Drogi do Wolności” – Przegląd Piosenki Patriotycznej i Niepodległościowej w Tczewie",
+    "shortDescription": "Dwudniowy przegląd wokalny solistów i zespołów wykonujących polską pieśń historyczną i wolnościową.",
+    "description": "Przesłuchania konkursowe oraz koncert laureatów Przeglądu Piosenki Patriotycznej i Niepodległościowej „Drogi do Wolności” w Tczewie w dniach 12–13 grudnia 2026 r.",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-13",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "muzyka",
+    "categories": [
+      "muzyka",
+      "historia",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/drogi-do-wolnosci-przeglad-piosenki-patriotycznej-i-niepodleglosciowej-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "otwarty-turniej-tenisa-stolowego-gmina-tczew-2026",
+    "slug": "otwarty-turniej-tenisa-stolowego-gmina-tczew-2026",
+    "title": "Otwarty Turniej Tenisa Stołowego o Puchar Wójta Gminy Tczew",
+    "shortDescription": "Otwarte zawody tenisa stołowego w kategoriach młodzieżowych i seniorskich o Puchar Wójta Gminy Tczew.",
+    "description": "Rywalizacja przy stołach pingpongowych od godz. 9:00 dla amatorów oraz zawodników klubowych z powiatu tczewskiego i całego Kociewia.",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "startTime": "09:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "turnieje",
+    "categories": [
+      "turnieje",
+      "sport"
+    ],
+    "city": "Tczew (Gmina Tczew)",
+    "locationId": "tczew",
+    "venue": "Hala sportowa w Gminie Tczew",
+    "address": "Gmina Tczew",
+    "lat": 54.0924,
+    "lng": 18.7779,
+    "coordinatePrecision": "venue",
+    "organizer": "Wójt Gminy Tczew",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+      "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+      "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+        "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+        "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/otwarty-turniej-tenisa-stolowego-o-puchar-wojta-gminy-tczew/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "mikolajki-dla-dzieci-zabagno-i-swarozyn-2026",
+    "slug": "mikolajki-dla-dzieci-zabagno-i-swarozyn-2026",
+    "title": "Mikołajki dla dzieci z sołectw Zabagno i Swarożyn",
+    "shortDescription": "Świąteczna zabawa mikołajkowa dla najmłodszych mieszkańców sołectw Zabagno i Swarożyn.",
+    "description": "Spotkanie z Mikołajem, gry i animacje świąteczne przygotowane przez sołectwa Zabagno i Swarożyn w sobotę 12 grudnia od godz. 15:00.",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "startTime": "15:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "dla-dzieci",
+    "categories": [
+      "dla-dzieci",
+      "imprezy-rodzinne"
+    ],
+    "city": "Swarożyn (gm. Tczew)",
+    "locationId": "tczew",
+    "venue": "Świetlica w Swarożynie",
+    "address": "Swarożyn, gm. Tczew",
+    "lat": 54.0272,
+    "lng": 18.6594,
+    "coordinatePrecision": "venue",
+    "organizer": "Sołectwa Zabagno i Swarożyn",
+    "price": "Wstęp wolny",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+      "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+      "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-wisla-panorama.jpg",
+        "webp": "assets/images/webp/tczew-wisla-panorama.webp",
+        "avif": "assets/images/avif/tczew-wisla-panorama.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/mikolajki-dla-dzieci-z-solectw-zabagno-i-swarozyn/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "nie-tylko-przemyk-spektakl-w-tczewie-2026",
+    "slug": "nie-tylko-przemyk-spektakl-w-tczewie-2026",
+    "title": "„Nie tylko Przemyk. Historie (nie)opowiedziane” – Spektakl w Tczewie",
+    "shortDescription": "Poruszający spektakl dokumentalno-dramatyczny przywołujący losy bohaterów najnowszej historii Polski na deskach CKiS.",
+    "description": "Sobotni wieczór teatralny w Tczewie (12 grudnia, godz. 19:00) poświęcony pamięci historycznej i jednostkowym ludzkim historiom.",
+    "startDate": "2026-12-12",
+    "endDate": "2026-12-12",
+    "startTime": "19:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "teatr",
+    "categories": [
+      "teatr",
+      "historia",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/nie-tylko-przemyk-historie-nieopowiedziane-spektakl-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "cysterski-jarmark-bozonarodzeniowy-pelplin-2026",
+    "slug": "cysterski-jarmark-bozonarodzeniowy-pelplin-2026",
+    "title": "Cysterski Jarmark Bożonarodzeniowy w Pelplinie 2026",
+    "shortDescription": "Bożonarodzeniowy jarmark w duchowej stolicy Kociewia ze stoiskami rękodzielników, wypiekami i świątecznymi dekoracjami.",
+    "description": "Niedzielny Cysterski Jarmark Bożonarodzeniowy w Pelplinie (13 grudnia, godz. 9:00–15:00) nawiązujący do tradycji jarmarcznych opactwa pelplińskiego.",
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-13",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "timezone": "Europe/Warsaw",
+    "category": "jarmarki",
+    "categories": [
+      "jarmarki",
+      "historia",
+      "imprezy-rodzinne"
+    ],
+    "city": "Pelplin",
+    "locationId": "pelplin",
+    "venue": "Pelplin – zespół pocysterski / centrum miasta",
+    "address": "Pelplin",
+    "lat": 53.9261,
+    "lng": 18.7012,
+    "coordinatePrecision": "venue",
+    "organizer": "Miejski Ośrodek Kultury w Pelplinie / Gmina Pelplin",
+    "price": "Wstęp wolny",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/pelplin-jarmark-bozonarodzeniowy-plakat.jpg",
+      "webp": "assets/posters/webp/pelplin-jarmark-bozonarodzeniowy-plakat.webp",
+      "avif": "assets/posters/avif/pelplin-jarmark-bozonarodzeniowy-plakat.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/pelplin-jarmark-bozonarodzeniowy-plakat.jpg",
+        "webp": "assets/posters/webp/pelplin-jarmark-bozonarodzeniowy-plakat.webp",
+        "avif": "assets/posters/avif/pelplin-jarmark-bozonarodzeniowy-plakat.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/pelplin-jarmark-cysterski.jpg",
+        "webp": "assets/images/webp/pelplin-jarmark-cysterski.webp",
+        "avif": "assets/images/avif/pelplin-jarmark-cysterski.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/cysterski-jarmark-bozonarodzeniowy-2026/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": true,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "kiszewski-jarmark-bozonarodzeniowy-2026",
+    "slug": "kiszewski-jarmark-bozonarodzeniowy-2026",
+    "title": "Kiszewski Jarmark Bożonarodzeniowy 2026",
+    "shortDescription": "Regionalny jarmark świąteczny w Gminnej Hali Sportowej w Starej Kiszewie z kuchnią kociewsko-kaszubską i rękodziełem.",
+    "description": "W niedzielę 13 grudnia w godzinach 9:00–15:00 Gminna Hala Sportowa w Starej Kiszewie wypełni się stoiskami lokalnych wystawców, ozdobami choinkowymi i tradycyjnymi przysmakami na wigilijny stół.",
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-13",
+    "startTime": "09:00",
+    "endTime": "15:00",
+    "timezone": "Europe/Warsaw",
+    "category": "jarmarki",
+    "categories": [
+      "jarmarki",
+      "imprezy-rodzinne"
+    ],
+    "city": "Stara Kiszewa",
+    "locationId": "stara-kiszewa",
+    "venue": "Gminna Hala Sportowa w Starej Kiszewie",
+    "address": "ul. Tysiąclecia, 83-430 Stara Kiszewa",
+    "lat": 53.9869,
+    "lng": 18.1656,
+    "coordinatePrecision": "venue",
+    "organizer": "Gmina Stara Kiszewa / GOKSiR Stara Kiszewa",
+    "price": "Wstęp wolny",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/skarszewy-panorama.jpg",
+      "webp": "assets/images/webp/skarszewy-panorama.webp",
+      "avif": "assets/images/avif/skarszewy-panorama.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/skarszewy-panorama.jpg",
+        "webp": "assets/images/webp/skarszewy-panorama.webp",
+        "avif": "assets/images/avif/skarszewy-panorama.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/kiszewski-jarmark-bozonarodzeniowy-2026/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "poranek-filmowy-pikkuli-i-swiateczny-renifer-tczew-2026",
+    "slug": "poranek-filmowy-pikkuli-i-swiateczny-renifer-tczew-2026",
+    "title": "Poranek Filmowy Przyjazny Sensorycznie „Pikkuli i świąteczny renifer” w Tczewie",
+    "shortDescription": "Premierowy seans familijny dostosowany sensorycznie (łagodne światło, przyciszony dźwięk) dla najmłodszych widzów.",
+    "description": "Niedzielny poranek filmowy przyjazny sensorycznie w CKiS w Tczewie — ciepła, świąteczna animacja „Pikkuli i świąteczny renifer” w komfortowych warunkach dla dzieci wrażliwych na bodźce.",
+    "startDate": "2026-12-13",
+    "endDate": "2026-12-13",
+    "startTime": "11:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "dla-dzieci",
+    "categories": [
+      "dla-dzieci",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/poranek-filmowy-przyjazny-sensorycznie-pikkuli-i-swiateczny-renifer-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "pubquiz-w-swieciu-grudzien-2026",
+    "slug": "pubquiz-w-swieciu-grudzien-2026",
+    "title": "PubQuiz w Świeciu – Edycja Grudniowa 2026",
+    "shortDescription": "Drużynowy turniej wiedzy ogólnej, muzycznej i filmowej o nagrody dla mieszkańców Świecia i okolic.",
+    "description": "Grudniowe spotkanie miłośników quizów wiedzy w Świeciu (wtorek 15 grudnia, godz. 19:00) z rundami tematycznymi, multimedialnymi i nagrodami dla najlepszych zespołów.",
+    "startDate": "2026-12-15",
+    "endDate": "2026-12-15",
+    "startTime": "19:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "edukacja",
+    "categories": [
+      "edukacja",
+      "kultura"
+    ],
+    "city": "Świecie",
+    "locationId": "swiecie",
+    "venue": "Świecie – rozgrywka drużynowa",
+    "address": "Świecie",
+    "lat": 53.4095,
+    "lng": 18.4474,
+    "coordinatePrecision": "venue",
+    "organizer": "PubQuiz Polska – oddział Świecie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/zamek-swiecie-kociewie.jpg",
+      "webp": "assets/images/webp/zamek-swiecie-kociewie.webp",
+      "avif": "assets/images/avif/zamek-swiecie-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/zamek-swiecie-kociewie.jpg",
+        "webp": "assets/images/webp/zamek-swiecie-kociewie.webp",
+        "avif": "assets/images/avif/zamek-swiecie-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/pubquiz-w-swieciu-grudzien-2026/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "kacper-rucinski-szosty-raz-ci-mowie-starogard-2026",
+    "slug": "kacper-rucinski-szosty-raz-ci-mowie-starogard-2026",
+    "title": "Kacper Ruciński – „Szósty raz ci mówię” | Stand-up w Starogardzie Gdańskim",
+    "shortDescription": "Jeden z pionierów polskiego stand-upu powraca na Pomorze z premierowym programem „Szósty raz ci mówię”.",
+    "description": "Środowy wieczór komediowy w Starogardzie Gdańskim (16 grudnia, godz. 19:00) — Kacper Ruciński zaprezentuje swój najnowszy autorski materiał stand-upowy.",
+    "startDate": "2026-12-16",
+    "endDate": "2026-12-16",
+    "startTime": "19:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "kultura",
+    "categories": [
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Sala „Sokół” w Starogardzie Gdańskim",
+    "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "coordinatePrecision": "venue",
+    "organizer": "Agencja Stand-up / Sala „Sokół”",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/kacper-rucinski-plakat.jpg",
+      "webp": "assets/posters/webp/kacper-rucinski-plakat.webp",
+      "avif": "assets/posters/avif/kacper-rucinski-plakat.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/kacper-rucinski-plakat.jpg",
+        "webp": "assets/posters/webp/kacper-rucinski-plakat.webp",
+        "avif": "assets/posters/avif/kacper-rucinski-plakat.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+        "webp": "assets/images/webp/kino-sokol-starogard.webp",
+        "avif": "assets/images/avif/kino-sokol-starogard.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/kacper-rucinski-szosty-raz-ci-mowie-nowy-program-stand-up-w-starogardzie-gdanskim/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "delulu-spektakl-teatru-naturalnie-w-tczewie-2026",
+    "slug": "delulu-spektakl-teatru-naturalnie-w-tczewie-2026",
+    "title": "„Delulu” – Spektakl Teatru Naturalnie w Tczewie",
+    "shortDescription": "Współczesny spektakl Teatru Naturalnie o iluzjach, relacjach i świecie cyfrowych wyobrażeń na scenie w Tczewie.",
+    "description": "Czwartkowy pokaz spektaklu „Delulu” przygotowanego przez zespół Teatru Naturalnie w Tczewie (17 grudnia 2026 r., godz. 19:00).",
+    "startDate": "2026-12-17",
+    "endDate": "2026-12-17",
+    "startTime": "19:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "teatr",
+    "categories": [
+      "teatr",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Teatr Naturalnie / CKiS w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/delulu-spektakl-teatru-naturalnie-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "staszek-z-gor-goralski-wieczor-koled-w-tczewie-2026",
+    "slug": "staszek-z-gor-goralski-wieczor-koled-w-tczewie-2026",
+    "title": "Staszek z Gór – „Góralski Wieczór Kolęd” w Tczewie",
+    "shortDescription": "Żywiołowy koncert kolęd i pastorałek w góralskiej oprawie z udziałem Staszka Karpiela-Bułecki (Staszka z Gór).",
+    "description": "Przedświąteczny koncert „Góralski Wieczór Kolęd” w Tczewie (sobota 19 grudnia, godz. 18:00) pełen tradycyjnego instrumentarium i wspólnego kolędowania.",
+    "startDate": "2026-12-19",
+    "endDate": "2026-12-19",
+    "startTime": "18:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Sala widowiskowa CKiS w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/staszek-z-gor-goralski-wieczor-koled-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "opowiesc-wigilijna-koncert-polskiej-filharmonii-ckis-tczew-2026",
+    "slug": "opowiesc-wigilijna-koncert-polskiej-filharmonii-ckis-tczew-2026",
+    "title": "„Opowieść Wigilijna” – Koncert Polskiej Filharmonii Kameralnej Sopot w CKiS Tczew",
+    "shortDescription": "Świąteczny koncert symfoniczno-kameralny w wykonaniu muzyków Polskiej Filharmonii Kameralnej Sopot w Tczewie.",
+    "description": "W niedzielę przed Wigilią (20 grudnia 2026 r., godz. 17:00) na scenie CKiS w Tczewie zabrzmi program „Opowieść Wigilijna” przygotowany przez Polską Filharmonię Kameralną Sopot.",
+    "startDate": "2026-12-20",
+    "endDate": "2026-12-20",
+    "startTime": "17:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Sala widowiskowa Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie / Polska Filharmonia Kameralna Sopot",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/opowiesc-wigilijna-koncert-polskiej-filharmonii-w-ckis-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "koncert-swiateczny-w-czarnej-wodzie-2026",
+    "slug": "koncert-swiateczny-w-czarnej-wodzie-2026",
+    "title": "Koncert Świąteczny w Czarnej Wodzie",
+    "shortDescription": "Poświąteczny wieczór kolęd, pastorałek i muzyki bożonarodzeniowej dla mieszkańców gminy Czarna Woda.",
+    "description": "Niedzielny Koncert Świąteczny w Czarnej Wodzie zaplanowany na 27 grudnia 2026 r. w godzinach 17:00–19:00.",
+    "startDate": "2026-12-27",
+    "endDate": "2026-12-27",
+    "startTime": "17:00",
+    "endTime": "19:00",
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka"
+    ],
+    "city": "Czarna Woda",
+    "locationId": "czarna-woda",
+    "venue": "Czarna Woda",
+    "address": "Czarna Woda",
+    "lat": 53.8447,
+    "lng": 18.1006,
+    "coordinatePrecision": "venue",
+    "organizer": "Gmina Czarna Woda / Świetlica Miejska „Kulturalni”",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/czarna-woda-splyw-wda.jpg",
+      "webp": "assets/images/webp/czarna-woda-splyw-wda.webp",
+      "avif": "assets/images/avif/czarna-woda-splyw-wda.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/czarna-woda-splyw-wda.jpg",
+        "webp": "assets/images/webp/czarna-woda-splyw-wda.webp",
+        "avif": "assets/images/avif/czarna-woda-splyw-wda.avif"
+      }
+    ],
+    "sourceName": "Gmina Czarna Woda",
+    "sourceUrl": "https://czarna-woda.pl/wydarzenia/9850/koncert-swiateczny-27-grudnia-2026od-1700-do-1900",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "koncert-sylwestrowy-san-remo-na-bis-tczew-2026",
+    "slug": "koncert-sylwestrowy-san-remo-na-bis-tczew-2026",
+    "title": "Koncert Sylwestrowy „Wszystkie drogi prowadzą do Rzymu – San Remo na bis” w Tczewie",
+    "shortDescription": "Sylwestrowa gala największych włoskich przebojów festiwalu w San Remo na scenie CKiS w Tczewie.",
+    "description": "Pożegnanie starego roku w rytmie włoskich szlagierów rozrywkowych i operetkowych podczas Koncertu Sylwestrowego w Tczewie (31 grudnia 2026 r., godz. 18:00).",
+    "startDate": "2026-12-31",
+    "endDate": "2026-12-31",
+    "startTime": "18:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Sala widowiskowa Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-sylwestrowy-wszystkie-drogi-prowadza-do-rzymu-san-remo-na-bis-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": true,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "orszak-trzech-kroli-2027-pelplin",
+    "slug": "orszak-trzech-kroli-2027-pelplin",
+    "title": "Orszak Trzech Króli 2027 w Pelplinie",
+    "shortDescription": "Barwny uliczny korowód jasełkowy przechodzący historycznym centrum Pelplina do Bazyliki Katedralnej.",
+    "description": "Tradycyjny Orszak Trzech Króli w Pelplinie organizowany 6 stycznia 2027 r. ze wspólnym kolędowaniem i inscenizacjami ulicznymi.",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-06",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "historia",
+    "categories": [
+      "historia",
+      "festyny",
+      "imprezy-rodzinne"
+    ],
+    "city": "Pelplin",
+    "locationId": "pelplin",
+    "venue": "Ulice Pelplina i Bazylika Katedralna",
+    "address": "Plac Mariacki, 83-130 Pelplin",
+    "lat": 53.9268,
+    "lng": 18.6974,
+    "coordinatePrecision": "venue",
+    "organizer": "Miejski Ośrodek Kultury w Pelplinie / Parafia Katedralna w Pelplinie",
+    "price": "Udział bezpłatny",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/pelplin-jarmark-cysterski.jpg",
+      "webp": "assets/images/webp/pelplin-jarmark-cysterski.webp",
+      "avif": "assets/images/avif/pelplin-jarmark-cysterski.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/pelplin-jarmark-cysterski.jpg",
+        "webp": "assets/images/webp/pelplin-jarmark-cysterski.webp",
+        "avif": "assets/images/avif/pelplin-jarmark-cysterski.avif"
+      }
+    ],
+    "sourceName": "Miejski Ośrodek Kultury w Pelplinie",
+    "sourceUrl": "https://mok.pelplin.pl/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "koncert-noworoczny-2027-sala-sokol-starogard",
+    "slug": "koncert-noworoczny-2027-sala-sokol-starogard",
+    "title": "Koncert Noworoczny 2027 – Koncert Wiedeński z Gwiazdami w Sali „Sokół”",
+    "shortDescription": "Gala walców i polek Straussa, arii operetkowych oraz przebojów musicalowych połączona z wręczeniem tytułów Mecenasów Kultury.",
+    "description": "6 stycznia 2027 r. o godz. 17:00 w Sali „Sokół” wystąpi ośmioosobowy zespół instrumentalny oraz troje solistów programu „Koncert Wiedeński z Gwiazdami”. W repertuarze m.in. „Nad pięknym modrym Dunajem”, „Marsz Radeckiego” i arie z operetek Straussa, Lehára oraz Kálmána. Bilety w cenie 90 zł w Recepcji SCK i online.",
+    "startDate": "2027-01-06",
+    "endDate": "2027-01-06",
+    "startTime": "17:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka",
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Sala „Sokół” Starogardzkiego Centrum Kultury",
+    "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "coordinatePrecision": "venue",
+    "organizer": "Starogardzkie Centrum Kultury",
+    "price": "90 zł",
+    "isFree": false,
+    "familyFriendly": false,
+    "ticketUrl": "https://sck.starogard.pl/kup-bilet/",
+    "image": {
+      "jpg": "assets/posters/jpg/sck-koncert-noworoczny.jpg",
+      "webp": "assets/posters/webp/sck-koncert-noworoczny.webp",
+      "avif": "assets/posters/avif/sck-koncert-noworoczny.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/sck-koncert-noworoczny.jpg",
+        "webp": "assets/posters/webp/sck-koncert-noworoczny.webp",
+        "avif": "assets/posters/avif/sck-koncert-noworoczny.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+        "webp": "assets/images/webp/kino-sokol-starogard.webp",
+        "avif": "assets/images/avif/kino-sokol-starogard.avif"
+      }
+    ],
+    "sourceName": "Starogardzkie Centrum Kultury",
+    "sourceUrl": "https://sck.starogard.pl/wydarzenia/koncert-noworoczny/",
+    "additionalSources": [
+      {
+        "name": "Kociewie24.eu",
+        "url": "https://kociewie24.eu/wydarzenie/koncert-noworoczny-2027-koncert-wiedenski-z-gwiazdami-w-starogardzie-gdanskim/"
+      }
+    ],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": true,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027",
+    "slug": "kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027",
+    "title": "Kayah i Harcerska Orkiestra Dęta na scenie CKiS w Tczewie",
+    "shortDescription": "Wyjątkowy noworoczny projekt muzyczny łączący charyzmatyczną wokalistkę Kayah z tczewską Harcerską Orkiestrą Dętą.",
+    "description": "8 stycznia 2027 r. o godz. 17:00 w Centrum Kultury i Sztuki w Tczewie odbędzie się koncert specjalny Kayah z towarzyszeniem Harcerskiej Orkiestry Dętej im. Stanisława Moniuszki.",
+    "startDate": "2027-01-08",
+    "endDate": "2027-01-08",
+    "startTime": "17:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Sala widowiskowa Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/kayah-i-harcerska-orkiestra-deta-na-scenie-ckis-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": true,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "grupa-mocarta-wsrod-gwiazd-tczew-2027",
+    "slug": "grupa-mocarta-wsrod-gwiazd-tczew-2027",
+    "title": "Koncert Grupy Mocarta – „Grupa Mocarta Wśród Gwiazd” w Tczewie",
+    "shortDescription": "Kwartet smyczkowy Grupa Mocarta w błyskotliwym widowisku muzyczno-kabaretowym z cyklu „Rewelacja Miesiąca”.",
+    "description": "Wirtuozeria smyczkowa i inteligentny humor muzyczny podczas koncertu „Grupa Mocarta Wśród Gwiazd” w CKiS Tczew (9 stycznia 2027 r., godz. 18:00).",
+    "startDate": "2027-01-09",
+    "endDate": "2027-01-09",
+    "startTime": "18:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Sala widowiskowa Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-grupy-mocarta-grupa-mocarta-wsrod-gwiazd-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "koncert-dla-dzieci-spoko-loko-kino-sokol-starogard-2027",
+    "slug": "koncert-dla-dzieci-spoko-loko-kino-sokol-starogard-2027",
+    "title": "Koncert dla dzieci Spoko Loko – Kino Sokół w Starogardzie Gdańskim",
+    "shortDescription": "Roztańczone muzyczne widowisko familijne popularnego dziecięcego trio Spoko Loko w starogardzkim Kinie „Sokół”.",
+    "description": "W sobotę 16 stycznia 2027 r. o godz. 16:00 zespół Spoko Loko zaprasza najmłodszych na pełen wspólnych tańców, zagadek i przebojów koncert familijny.",
+    "startDate": "2027-01-16",
+    "endDate": "2027-01-16",
+    "startTime": "16:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "dla-dzieci",
+    "categories": [
+      "dla-dzieci",
+      "koncerty",
+      "imprezy-rodzinne"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Kino „Sokół” w Starogardzie Gdańskim",
+    "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "coordinatePrecision": "venue",
+    "organizer": "Kino „Sokół” / Zespół Spoko Loko",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/spoko-loko-plakat.jpg",
+      "webp": "assets/posters/webp/spoko-loko-plakat.webp",
+      "avif": "assets/posters/avif/spoko-loko-plakat.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/spoko-loko-plakat.jpg",
+        "webp": "assets/posters/webp/spoko-loko-plakat.webp",
+        "avif": "assets/posters/avif/spoko-loko-plakat.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+        "webp": "assets/images/webp/kino-sokol-starogard.webp",
+        "avif": "assets/images/avif/kino-sokol-starogard.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-dla-dzieci-spoko-loko-kino-sokol-w-starogardzie-gdanskim/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "xi-dobroczynny-bal-prezydencki-starogard-2027",
+    "slug": "xi-dobroczynny-bal-prezydencki-starogard-2027",
+    "title": "XI Dobroczynny Bal Prezydencki w Starogardzie Gdańskim",
+    "shortDescription": "Jedenasta edycja karnawałowego balu charytatywnego pod patronatem Prezydenta Miasta Starogard Gdański.",
+    "description": "Uroczysty XI Dobroczynny Bal Prezydencki z aukcjami na cel społeczny i oprawą muzyczną na żywo zaplanowany na 23 stycznia 2027 r. o godz. 18:00.",
+    "startDate": "2027-01-23",
+    "endDate": "2027-01-23",
+    "startTime": "18:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "kultura",
+    "categories": [
+      "kultura",
+      "inne"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Sala „Sokół” / Starogardzkie Centrum Kultury",
+    "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "coordinatePrecision": "venue",
+    "organizer": "Prezydent Miasta Starogard Gdański / Starogardzkie Centrum Kultury",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/bal-prezydencki-starogard.jpg",
+      "webp": "assets/posters/webp/bal-prezydencki-starogard.webp",
+      "avif": "assets/posters/avif/bal-prezydencki-starogard.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/bal-prezydencki-starogard.jpg",
+        "webp": "assets/posters/webp/bal-prezydencki-starogard.webp",
+        "avif": "assets/posters/avif/bal-prezydencki-starogard.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/sck-kino-sokol-budynek.jpg",
+        "webp": "assets/images/webp/sck-kino-sokol-budynek.webp",
+        "avif": "assets/images/avif/sck-kino-sokol-budynek.avif"
+      }
+    ],
+    "sourceName": "Starogardzkie Centrum Kultury",
+    "sourceUrl": "https://sck.starogard.pl/wydarzenia/x-dobroczynny-bal-prezydencki/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "fleak-futrzak-i-ja-poranek-filmowy-tczew-2027",
+    "slug": "fleak-futrzak-i-ja-poranek-filmowy-tczew-2027",
+    "title": "„Fleak. Futrzak i ja” – Poranek Filmowy Przyjazny Sensorycznie w Tczewie",
+    "shortDescription": "Styczniowy familijny pokaz animacji przyjazny sensorycznie w Centrum Kultury i Sztuki w Tczewie.",
+    "description": "Pokaz animacji familijnej „Fleak. Futrzak i ja” dostosowany do potrzeb małych widzów w niedzielę 24 stycznia 2027 r. o godz. 11:00.",
+    "startDate": "2027-01-24",
+    "endDate": "2027-01-24",
+    "startTime": "11:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "dla-dzieci",
+    "categories": [
+      "dla-dzieci",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/fleak-futrzak-i-ja-poranek-filmowy-przyjazny-sensorycznie-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "michal-wisniewski-akustycznie-2-tczew-2027",
+    "slug": "michal-wisniewski-akustycznie-2-tczew-2027",
+    "title": "Koncert Michał Wiśniewski Akustycznie 2 – Tczew",
+    "shortDescription": "Druga odsłona kameralnej, akustycznej trasy koncertowej Michała Wiśniewskiego na scenie w Tczewie.",
+    "description": "Największe przeboje i mniej znane utwory w nowych akustycznych aranżacjach podczas koncertu w czwartek 28 stycznia 2027 r. o godz. 19:00.",
+    "startDate": "2027-01-28",
+    "endDate": "2027-01-28",
+    "startTime": "19:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Sala widowiskowa CKiS w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Agencja Koncertowa / CKiS w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-michal-wisniewski-akustycznie-2-tczew/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "35-final-wosp-w-pelplinie-2027",
+    "slug": "35-final-wosp-w-pelplinie-2027",
+    "title": "35. Finał WOŚP – Gramy razem w Pelplinie!",
+    "shortDescription": "Koncerty, licytacje, występy artystyczne i „Światełko do Nieba” podczas 35. Finału Wielkiej Orkiestry Świątecznej Pomocy w Pelplinie.",
+    "description": "Pelpliński Sztab WOŚP przy Miejskim Ośrodku Kultury zaprasza 31 stycznia 2027 r. na całodzienny finał pełen występów, kawiarenek i licytacji.",
+    "startDate": "2027-01-31",
+    "endDate": "2027-01-31",
+    "startTime": null,
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "inne",
+    "categories": [
+      "inne",
+      "koncerty",
+      "imprezy-rodzinne"
+    ],
+    "city": "Pelplin",
+    "locationId": "pelplin",
+    "venue": "Miejski Ośrodek Kultury w Pelplinie",
+    "address": "ul. Kościuszki 2A, 83-130 Pelplin",
+    "lat": 53.9255,
+    "lng": 18.7021,
+    "coordinatePrecision": "venue",
+    "organizer": "Sztab WOŚP przy Miejskim Ośrodku Kultury w Pelplinie",
+    "price": "Wstęp wolny – zbiórka charytatywna",
+    "isFree": true,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/pelplin-jarmark-cysterski.jpg",
+      "webp": "assets/images/webp/pelplin-jarmark-cysterski.webp",
+      "avif": "assets/images/avif/pelplin-jarmark-cysterski.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/pelplin-jarmark-cysterski.jpg",
+        "webp": "assets/images/webp/pelplin-jarmark-cysterski.webp",
+        "avif": "assets/images/avif/pelplin-jarmark-cysterski.avif"
+      }
+    ],
+    "sourceName": "Miejski Ośrodek Kultury w Pelplinie",
+    "sourceUrl": "https://mok.pelplin.pl/aktualnosci.xml",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "klimakterium-i-juz-spektakl-starogard-2027",
+    "slug": "klimakterium-i-juz-spektakl-starogard-2027",
+    "title": "„Klimakterium… i już” – Komediowy spektakl w Starogardzie Gdańskim",
+    "shortDescription": "Walentynkowy pokaz kultowego polskiego hitu musicalowo-komediowego Elżbiety Jodłowskiej w Starogardzie Gdańskim.",
+    "description": "Pełen piosenek, dystansu i humoru spektakl teatralny „Klimakterium… i już” z gwiazdorską obsadą w niedzielę 14 lutego 2027 r. o godz. 15:30.",
+    "startDate": "2027-02-14",
+    "endDate": "2027-02-14",
+    "startTime": "15:30",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "teatr",
+    "categories": [
+      "teatr",
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Sala „Sokół” w Starogardzie Gdańskim",
+    "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "coordinatePrecision": "venue",
+    "organizer": "Impresariat Teatralny M-Bart Gdańsk",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/klimakterium-plakat.jpg",
+      "webp": "assets/posters/webp/klimakterium-plakat.webp",
+      "avif": "assets/posters/avif/klimakterium-plakat.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/klimakterium-plakat.jpg",
+        "webp": "assets/posters/webp/klimakterium-plakat.webp",
+        "avif": "assets/posters/avif/klimakterium-plakat.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+        "webp": "assets/images/webp/kino-sokol-starogard.webp",
+        "avif": "assets/images/avif/kino-sokol-starogard.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/klimakterium-i-juz-komediowy-spektakl-w-starogardzie-gdanskim/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "tajemnica-16-pietra-komedia-starogard-2027",
+    "slug": "tajemnica-16-pietra-komedia-starogard-2027",
+    "title": "„Tajemnica 16. piętra” – Komedia na najwyższym poziomie w Starogardzie Gdańskim",
+    "shortDescription": "Błyskotliwa komedia teatralna pełna zwrotów akcji w gwiazdorskiej obsadzie na scenie w Starogardzie Gdańskim.",
+    "description": "Sobotni wieczór teatralny 20 lutego 2027 r. o godz. 18:00 z komedią „Tajemnica 16. piętra” w Starogardzie Gdańskim.",
+    "startDate": "2027-02-20",
+    "endDate": "2027-02-20",
+    "startTime": "18:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "teatr",
+    "categories": [
+      "teatr",
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Sala „Sokół” w Starogardzie Gdańskim",
+    "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "coordinatePrecision": "venue",
+    "organizer": "Agencja Teatralna / Sala „Sokół”",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/posters/jpg/tajemnica-16-pietra-plakat.jpg",
+      "webp": "assets/posters/webp/tajemnica-16-pietra-plakat.webp",
+      "avif": "assets/posters/avif/tajemnica-16-pietra-plakat.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/posters/jpg/tajemnica-16-pietra-plakat.jpg",
+        "webp": "assets/posters/webp/tajemnica-16-pietra-plakat.webp",
+        "avif": "assets/posters/avif/tajemnica-16-pietra-plakat.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/kino-sokol-starogard.jpg",
+        "webp": "assets/images/webp/kino-sokol-starogard.webp",
+        "avif": "assets/images/avif/kino-sokol-starogard.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/tajemnica-16-pietra-komedia-na-najwyzszym-poziomie-w-starogardzie-gdanskim/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "koncert-the-postman-the-beatles-zamek-gniew-2027",
+    "slug": "koncert-the-postman-the-beatles-zamek-gniew-2027",
+    "title": "Koncert The Postman – Autentyczny Koncert The Beatles na Zamku w Gniewie",
+    "shortDescription": "Nieśmiertelne przeboje czwórki z Liverpoolu zagrane na oryginalnych instrumentach z lat 60. w gotyckich murach Zamku w Gniewie.",
+    "description": "7 marca 2027 r. o godz. 17:00 na Zamku w Gniewie zespół The Postman przeniesie publiczność w lata 60., wykonując największe hity The Beatles w stylowych kostiumach i brzmieniu epoki.",
+    "startDate": "2027-03-07",
+    "endDate": "2027-03-07",
+    "startTime": "17:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka",
+      "historia"
+    ],
+    "city": "Gniew",
+    "locationId": "gniew",
+    "venue": "Zamek Gniew",
+    "address": "ul. Zamkowa 3, 83-140 Gniew",
+    "lat": 53.8342,
+    "lng": 18.8266,
+    "coordinatePrecision": "venue",
+    "organizer": "Zamek Gniew Hotel",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/zamek-gniew-dziedziniec.jpg",
+      "webp": "assets/images/webp/zamek-gniew-dziedziniec.webp",
+      "avif": "assets/images/avif/zamek-gniew-dziedziniec.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/zamek-gniew-dziedziniec.jpg",
+        "webp": "assets/images/webp/zamek-gniew-dziedziniec.webp",
+        "avif": "assets/images/avif/zamek-gniew-dziedziniec.avif"
+      },
+      {
+        "jpg": "assets/images/jpg/zamek-gniew-widok.jpg",
+        "webp": "assets/images/webp/zamek-gniew-widok.webp",
+        "avif": "assets/images/avif/zamek-gniew-widok.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-the-postman-autentyczny-koncert-the-beatles-w-gniewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": true,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "izabela-trojanowska-it-duo-tczew-2027",
+    "slug": "izabela-trojanowska-it-duo-tczew-2027",
+    "title": "Izabela Trojanowska z zespołem IT Duo – Rewelacja Miesiąca w Tczewie",
+    "shortDescription": "Ikona polskiej sceny pop-rockowej w kameralnym koncercie z cyklu „Rewelacja Miesiąca” w CKiS Tczew.",
+    "description": "Koncert Izabeli Trojanowskiej z zespołem IT Duo w sobotę 3 kwietnia 2027 r. o godz. 19:00 w Tczewie.",
+    "startDate": "2027-04-03",
+    "endDate": "2027-04-03",
+    "startTime": "19:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "koncerty",
+    "categories": [
+      "koncerty",
+      "muzyka"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Sala widowiskowa Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/izabela-trojanowska-z-zespolem-it-duo-rewelacja-miesiaca-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "niesamowite-przygody-skarpetek-3-tczew-2027",
+    "slug": "niesamowite-przygody-skarpetek-3-tczew-2027",
+    "title": "„Niesamowite przygody skarpetek 3” – Poranek Filmowy Przyjazny Sensorycznie w Tczewie",
+    "shortDescription": "Trzecia część uwielbianych animowanych przygód na podstawie książek Justyny Bednarek w seansie przyjaznym sensorycznie.",
+    "description": "Rodzinny poranek filmowy w niedzielę 18 kwietnia 2027 r. o godz. 11:00 w Centrum Kultury i Sztuki w Tczewie.",
+    "startDate": "2027-04-18",
+    "endDate": "2027-04-18",
+    "startTime": "11:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "dla-dzieci",
+    "categories": [
+      "dla-dzieci",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/niesamowite-przygody-skarpetek-3-poranek-filmowy-przyjazny-sensorycznie-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "byc-kobieta-spektakl-sck-starogard-2027",
+    "slug": "byc-kobieta-spektakl-sck-starogard-2027",
+    "title": "„Być Kobietą” – Spektakl SCK w Starogardzie Gdańskim",
+    "shortDescription": "„Być Kobietą – czyli szaleństwa dojrzałej młodości” – pełen ciepła i humoru spektakl na scenie Starogardzkiego Centrum Kultury.",
+    "description": "Piątkowy wieczór teatralny w Starogardzkim Centrum Kultury (23 kwietnia 2027 r., godz. 18:00–19:30).",
+    "startDate": "2027-04-23",
+    "endDate": "2027-04-23",
+    "startTime": "18:00",
+    "endTime": "19:30",
+    "timezone": "Europe/Warsaw",
+    "category": "teatr",
+    "categories": [
+      "teatr",
+      "kultura"
+    ],
+    "city": "Starogard Gdański",
+    "locationId": "starogard-gdanski",
+    "venue": "Starogardzkie Centrum Kultury",
+    "address": "al. Jana Pawła II 3, 83-200 Starogard Gdański",
+    "lat": 53.9659,
+    "lng": 18.5295,
+    "coordinatePrecision": "venue",
+    "organizer": "Starogardzkie Centrum Kultury",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": false,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/sck-kino-sokol-budynek.jpg",
+      "webp": "assets/images/webp/sck-kino-sokol-budynek.webp",
+      "avif": "assets/images/avif/sck-kino-sokol-budynek.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/sck-kino-sokol-budynek.jpg",
+        "webp": "assets/images/webp/sck-kino-sokol-budynek.webp",
+        "avif": "assets/images/avif/sck-kino-sokol-budynek.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/byc-kobieta-spektakl-sck-w-starogardzie-gdanskim/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  },
+  {
+    "id": "kicia-kocia-w-podrozy-poranek-filmowy-tczew-2027",
+    "slug": "kicia-kocia-w-podrozy-poranek-filmowy-tczew-2027",
+    "title": "„Kicia Kocia w podróży” – Poranek Filmowy Przyjazny Sensorycznie w Tczewie",
+    "shortDescription": "Majowe spotkanie z bohaterką książek Anity Głowińskiej na ekranie CKiS w formule przyjaznej sensorycznie.",
+    "description": "Seans familijny „Kicia Kocia w podróży” dla najmłodszych dzieci w niedzielę 9 maja 2027 r. o godz. 11:00 w Tczewie.",
+    "startDate": "2027-05-09",
+    "endDate": "2027-05-09",
+    "startTime": "11:00",
+    "endTime": null,
+    "timezone": "Europe/Warsaw",
+    "category": "dla-dzieci",
+    "categories": [
+      "dla-dzieci",
+      "kultura"
+    ],
+    "city": "Tczew",
+    "locationId": "tczew",
+    "venue": "Centrum Kultury i Sztuki w Tczewie",
+    "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+    "lat": 54.0886,
+    "lng": 18.7963,
+    "coordinatePrecision": "venue",
+    "organizer": "Centrum Kultury i Sztuki w Tczewie",
+    "price": null,
+    "isFree": null,
+    "familyFriendly": true,
+    "ticketUrl": null,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "gallery": [
+      {
+        "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+        "webp": "assets/images/webp/tczew-most-kociewie.webp",
+        "avif": "assets/images/avif/tczew-most-kociewie.avif"
+      }
+    ],
+    "sourceName": "Kociewie24.eu",
+    "sourceUrl": "https://kociewie24.eu/wydarzenie/kicia-kocia-w-podrozy-poranek-filmowy-przyjazny-sensorycznie-w-tczewie/",
+    "additionalSources": [],
+    "publishedAt": "2026-11-30T12:00:00+01:00",
+    "verifiedAt": "2026-11-30",
+    "status": "scheduled",
+    "featured": false,
+    "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+  }
+]

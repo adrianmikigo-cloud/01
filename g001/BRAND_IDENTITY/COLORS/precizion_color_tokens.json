@@ -1,0 +1,69 @@
+{
+  "brand": "PRECIZION music",
+  "handle": "@PRECIZION2026",
+  "palette": [
+    {
+      "name": "SINGULARITY VOID",
+      "role": "Tło główne (60%)",
+      "hex": "#070608",
+      "rgb": "7, 6, 8",
+      "cmyk": "75, 68, 65, 90",
+      "pantone": "Black 6 C",
+      "text": "#F4F1EC"
+    },
+    {
+      "name": "OBSIDIAN SURFACE",
+      "role": "Karty i moduły UI (15%)",
+      "hex": "#121116",
+      "rgb": "18, 17, 22",
+      "cmyk": "73, 67, 58, 82",
+      "pantone": "419 C",
+      "text": "#F4F1EC"
+    },
+    {
+      "name": "BASALT ARCHITECTURE",
+      "role": "Kontenery / odzież grafit (5%)",
+      "hex": "#1A181E",
+      "rgb": "26, 24, 30",
+      "cmyk": "70, 64, 54, 74",
+      "pantone": "426 C",
+      "text": "#F4F1EC"
+    },
+    {
+      "name": "ACCRETION ORANGE",
+      "role": "Akcent główny / energia (10%)",
+      "hex": "#FF5A1F",
+      "rgb": "255, 90, 31",
+      "cmyk": "0, 76, 92, 0",
+      "pantone": "1655 C",
+      "text": "#070608"
+    },
+    {
+      "name": "SOLAR CORE AMBER",
+      "role": "Światło osobliwości (4%)",
+      "hex": "#FFB15C",
+      "rgb": "255, 177, 92",
+      "cmyk": "0, 35, 68, 0",
+      "pantone": "1365 C",
+      "text": "#070608"
+    },
+    {
+      "name": "STARDUST BONE",
+      "role": "Typografia główna / jasne tło (4%)",
+      "hex": "#F4F1EC",
+      "rgb": "244, 241, 236",
+      "cmyk": "3, 3, 6, 0",
+      "pantone": "Warm Gray 1 C",
+      "text": "#070608"
+    },
+    {
+      "name": "LUNAR ASH",
+      "role": "Metadane i opisy techniczne (2%)",
+      "hex": "#A39D96",
+      "rgb": "163, 157, 150",
+      "cmyk": "36, 31, 34, 6",
+      "pantone": "Warm Gray 6 C",
+      "text": "#070608"
+    }
+  ]
+}

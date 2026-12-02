@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1450" width="2400" height="1450">
+  <rect width="2400" height="1450" fill="#070608"/>
+  <text x="90" y="90" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FF5A1F" letter-spacing="4px">PRECIZION APPAREL DIVISION // ARCHITEKTURA 3 AUTORSKICH KOLEKCJI ODZIEŻOWYCH</text>
+  <text x="90" y="158" font-family="Oswald" font-size="62" font-weight="700" fill="#F4F1EC">TRZY KONCEPCJE KOLEKCJI — JEDEN SPÓJNY KOD MARKI</text>
+
+  <!-- Collection 1: HORYZONT ZDARZEŃ -->
+  <rect x="90" y="220" width="710" height="1140" rx="24" fill="#100F15" stroke="#FF5A1F" stroke-width="3"/>
+  <rect x="130" y="260" width="250" height="40" rx="20" fill="#FF5A1F"/>
+  <text x="255" y="287" text-anchor="middle" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#070608">KOLEKCJA 01 // CORE</text>
+  <text x="130" y="355" font-family="Oswald" font-size="48" font-weight="700" fill="#F4F1EC">HORYZONT ZDARZEŃ</text>
+  <text x="130" y="395" font-family="Inter" font-size="20" fill="#FFB15C">Architektoniczny minimalistyczny streetwear bazowy</text>
+  <g transform="translate(310,660)">
+      <path d="M -82 -225 C -95 -315 95 -315 82 -225" fill="True" stroke="False" stroke-width="3.5"/>
+      <path d="M -68 -225 Q 0 -205 68 -225 L 175 -185 L 245 210 L 192 225 L 155 -65 L 155 275 L -155 275 L -155 -65 L -192 225 L -245 210 L -175 -185 Z"
+            fill="True" stroke="False" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="-155" y="250" width="310" height="28" fill="True" stroke="False" stroke-width="2.5"/>
+      <path d="M -105 120 L -82 225 L 82 225 L 105 120 Z" fill="none" stroke="False" stroke-width="2.5"/>
+      
+    </g><g transform="translate(355,575) scale(0.32)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FF5A1F" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#0A090E" stroke="#FF5A1F" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FF5A1F" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FFB15C"/>
+    </g>
+  <g transform="translate(610,675)">
+      <rect x="-135" y="-260" width="270" height="36" rx="6" fill="#111015" stroke="#383542" stroke-width="3"/>
+      <path d="M -135 -224 L 135 -224 L 155 275 L 48 275 L 12 -45 L -12 -45 L -48 275 L -155 275 Z"
+            fill="#111015" stroke="#383542" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="-152" y="-30" width="46" height="105" rx="6" fill="#111015" stroke="#383542" stroke-width="2.5"/>
+      <rect x="106" y="-30" width="46" height="105" rx="6" fill="#111015" stroke="#383542" stroke-width="2.5"/>
+    </g><g transform="translate(515,680) scale(0.22)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FF5A1F" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#0A090E" stroke="#FF5A1F" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FF5A1F" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FFB15C"/>
+    </g>
+  <line x1="130" y1="985" x2="760" y2="985" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="130" y="1035" font-family="Inter" font-size="20" fill="#F4F1EC">• Charakter: Surowa czerń Singularity Void + mikro-detale</text>
+  <text x="130" y="1072" font-family="Inter" font-size="20" fill="#F4F1EC">• Techniki: Haft 3D Puff, naszywki PVC, zamki YKK Gunmetal</text>
+  <text x="130" y="1109" font-family="Inter" font-size="20" fill="#F4F1EC">• Kluczowe modele: Hoodie 480g, Kurtka Bomber, Spodnie Cargo</text>
+  <text x="130" y="1146" font-family="Inter" font-size="20" fill="#F4F1EC">• Odbiorca: Codzienny uniform premium słuchaczy i twórców</text>
+  <rect x="130" y="1195" width="120" height="60" rx="8" fill="#070608" stroke="#FFFFFF" stroke-opacity="0.3"/>
+  <rect x="265" y="1195" width="120" height="60" rx="8" fill="#1A181E"/>
+  <rect x="400" y="1195" width="120" height="60" rx="8" fill="#FF5A1F"/>
+  <text x="130" y="1300" font-family="JetBrains Mono" font-size="17" fill="#A39D96">DOSTĘPNOŚĆ: STAŁA OFERTA EVERGREEN</text>
+
+  <!-- Collection 2: GRAWITACJA SŁÓW -->
+  <rect x="845" y="220" width="710" height="1140" rx="24" fill="#100F15" stroke="#FFB15C" stroke-width="2.5"/>
+  <rect x="885" y="260" width="280" height="40" rx="20" fill="#FFB15C"/>
+  <text x="1025" y="287" text-anchor="middle" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#070608">KOLEKCJA 02 // EDITORIAL</text>
+  <text x="885" y="355" font-family="Oswald" font-size="48" font-weight="700" fill="#F4F1EC">GRAWITACJA SŁÓW</text>
+  <text x="885" y="395" font-family="Inter" font-size="20" fill="#FFB15C">Kapsuła typograficzna z wersami utworów PRECIZION</text>
+  <g transform="translate(1065,665)">
+      <path d="M -58 -230 Q 0 -205 58 -230 L 165 -195 L 250 -75 L 202 -20 L 165 -115 L 165 290 L -165 290 L -165 -115 L -202 -20 L -250 -75 L -165 -195 Z"
+            fill="#F4F1EC" stroke="#C5BFB6" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M -58 -230 Q 0 -192 58 -230" fill="none" stroke="#C5BFB6" stroke-width="5"/>
+    </g><text x="1065" y="615" text-anchor="middle" font-family="Oswald" font-size="30" font-weight="700" fill="#070608">GRAWITACJA</text><text x="1065" y="650" text-anchor="middle" font-family="Oswald" font-size="30" font-weight="700" fill="#FF5A1F">SŁÓW</text>
+  <g transform="translate(1375,680)">
+      <path d="M -78 -115 C -78 -265 78 -265 78 -115" fill="none" stroke="#383542" stroke-width="22"/>
+      <rect x="-165" y="-115" width="330" height="385" rx="10" fill="#111015" stroke="#383542" stroke-width="3.5"/>
+    </g><g transform="translate(1375,695) scale(0.72)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FF5A1F" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#0A090E" stroke="#FF5A1F" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FF5A1F" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FFB15C"/>
+    </g>
+  <line x1="885" y1="985" x2="1515" y2="985" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="885" y="1035" font-family="Inter" font-size="20" fill="#F4F1EC">• Charakter: Kontrast Stardust Bone (#F4F1EC) i głębokiej czerni</text>
+  <text x="885" y="1072" font-family="Inter" font-size="20" fill="#F4F1EC">• Techniki: Duży sitodruk typograficzny + puchnąca farba Puff</text>
+  <text x="885" y="1109" font-family="Inter" font-size="20" fill="#F4F1EC">• Kluczowe modele: Oversize T-shirt 280g, Crewneck, Tote Bag</text>
+  <text x="885" y="1146" font-family="Inter" font-size="20" fill="#F4F1EC">• Cytaty: „Grawitacja”, „Czarna dziura”, „Trzy słowa”</text>
+  <rect x="885" y="1195" width="120" height="60" rx="8" fill="#F4F1EC"/>
+  <rect x="1020" y="1195" width="120" height="60" rx="8" fill="#070608" stroke="#FFFFFF" stroke-opacity="0.3"/>
+  <rect x="1155" y="1195" width="120" height="60" rx="8" fill="#FF5A1F"/>
+  <text x="885" y="1300" font-family="JetBrains Mono" font-size="17" fill="#A39D96">DOSTĘPNOŚĆ: SEZONOWE DROPY SINGLOWE</text>
+
+  <!-- Collection 3: W OTCHŁANI PUSTKI -->
+  <rect x="1600" y="220" width="710" height="1140" rx="24" fill="#100F15" stroke="#F4F1EC" stroke-opacity="0.35" stroke-width="2.5"/>
+  <rect x="1640" y="260" width="290" height="40" rx="20" fill="#F4F1EC"/>
+  <text x="1785" y="287" text-anchor="middle" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#070608">KOLEKCJA 03 // COLLECTOR</text>
+  <text x="1640" y="355" font-family="Oswald" font-size="48" font-weight="700" fill="#F4F1EC">W OTCHŁANI PUSTKI</text>
+  <text x="1640" y="395" font-family="Inter" font-size="20" fill="#FFB15C">Limitowany drop nocny &amp; edycja kolekcjonerska „Te Pierwsze”</text>
+  <g transform="translate(1820,660)">
+      <path d="M -82 -225 C -95 -315 95 -315 82 -225" fill="True" stroke="True" stroke-width="3.5"/>
+      <path d="M -68 -225 Q 0 -205 68 -225 L 175 -185 L 245 210 L 192 225 L 155 -65 L 155 275 L -155 275 L -155 -65 L -192 225 L -245 210 L -175 -185 Z"
+            fill="True" stroke="True" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="-155" y="250" width="310" height="28" fill="True" stroke="True" stroke-width="2.5"/>
+      <path d="M -105 120 L -82 225 L 82 225 L 105 120 Z" fill="none" stroke="True" stroke-width="2.5"/>
+      
+    </g><g transform="translate(1870,575) scale(0.3)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FFB15C" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#0A090E" stroke="#FFB15C" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FFB15C" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FF5A1F"/>
+    </g>
+  <g transform="translate(2135,650)">
+      <path d="M -150 55 C -155 -155 155 -155 150 55 Z" fill="#111015" stroke="#383542" stroke-width="3.5"/>
+      <rect x="-162" y="35" width="324" height="95" rx="18" fill="#17151F" stroke="#383542" stroke-width="3.5"/>
+    </g><rect x="2065" y="692" width="140" height="44" rx="5" fill="#070608" stroke="#FFB15C" stroke-width="2.5"/><text x="2135" y="721" text-anchor="middle" font-family="Oswald" font-size="22" font-weight="700" fill="#FFB15C">PRECIZION</text>
+  <line x1="1640" y1="985" x2="2270" y2="985" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="1640" y="1035" font-family="Inter" font-size="20" fill="#F4F1EC">• Charakter: Monolityczny nokturn + złoto-bursztynowa folia</text>
+  <text x="1640" y="1072" font-family="Inter" font-size="20" fill="#F4F1EC">• Techniki: Efekt sprania Acid Wash, silikon HD, numeracja 1–250</text>
+  <text x="1640" y="1109" font-family="Inter" font-size="20" fill="#F4F1EC">• Kluczowe modele: Heavy Zip Hoodie, Beanie, Cap, Winyl 12”</text>
+  <text x="1640" y="1146" font-family="Inter" font-size="20" fill="#F4F1EC">• Premiera: Związana z cyklem „Te Pierwsze” i kolaboracjami</text>
+  <rect x="1640" y="1195" width="120" height="60" rx="8" fill="#070608" stroke="#FFFFFF" stroke-opacity="0.3"/>
+  <rect x="1775" y="1195" width="120" height="60" rx="8" fill="#232028"/>
+  <rect x="1910" y="1195" width="120" height="60" rx="8" fill="#FFB15C"/>
+  <text x="1640" y="1300" font-family="JetBrains Mono" font-size="17" fill="#FFB15C">DOSTĘPNOŚĆ: STRICTLY LIMITED (250 SZT.)</text>
+</svg>

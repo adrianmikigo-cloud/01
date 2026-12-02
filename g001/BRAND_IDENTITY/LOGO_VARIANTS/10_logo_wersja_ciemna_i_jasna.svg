@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1000" width="2400" height="1000">
+  
+  <defs>
+    <linearGradient id="ld_acc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5A1F"/>
+      <stop offset="55%" stop-color="#FF7838"/>
+      <stop offset="100%" stop-color="#FFB15C"/>
+    </linearGradient>
+    <radialGradient id="ld_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#FF5A1F" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070608" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="ld_bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#15131B"/>
+      <stop offset="100%" stop-color="#070608"/>
+    </radialGradient>
+    <linearGradient id="ld_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16141C"/>
+      <stop offset="100%" stop-color="#0C0B10"/>
+    </linearGradient>
+  </defs>
+  <!-- Dark Version (Primary Default) -->
+  <rect x="0" y="0" width="1200" height="1000" fill="#070608"/>
+  <text x="80" y="90" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FF5A1F" letter-spacing="4px">10A // WERSJA CIEMNA (SINGULARITY VOID #070608)</text>
+  
+  <g transform="translate(600,420) scale(2.1)">
+    <circle cx="0" cy="0" r="108" fill="url(#ld_glow)"/>
+    <!-- Outer faint telemetry orbit -->
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#F4F1EC" stroke-opacity="0.22" stroke-width="1.6" stroke-dasharray="4 6"/>
+    <!-- Precision reticle ticks -->
+    <line x1="0" y1="-88" x2="0" y2="-72" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="0" y1="72" x2="0" y2="88" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="-88" y1="0" x2="-72" y2="0" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="72" y1="0" x2="88" y2="0" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Back half of tilted accretion disk (-18 deg) -->
+    <g transform="rotate(-18)">
+      <path d="M -96 0 A 96 28 0 0 1 96 0" fill="none" stroke="url(#ld_acc)" stroke-width="7.5" stroke-linecap="round" opacity="0.88"/>
+    </g>
+    <!-- Event Horizon Central Sphere -->
+    <circle cx="0" cy="0" r="46" fill="#070608" stroke="url(#ld_acc)" stroke-width="8"/>
+    <!-- Front half of tilted accretion disk slicing across front of black hole -->
+    <g transform="rotate(-18)">
+      <path d="M -96 0 A 96 28 0 0 0 96 0" fill="none" stroke="url(#ld_acc)" stroke-width="10.5" stroke-linecap="round"/>
+      <circle cx="-96" cy="0" r="4.5" fill="#FFB15C"/>
+      <circle cx="96" cy="0" r="4.5" fill="#FFB15C"/>
+    </g>
+    <!-- Singularity Core -->
+    <circle cx="0" cy="0" r="12" fill="#FFB15C"/>
+  </g>
+  
+  <g>
+    <text x="600" y="735" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="128" letter-spacing="8px" fill="#F4F1EC">PRECI<tspan fill="#FF5A1F">Z</tspan>ION</text>
+    <text x="600" y="779" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="29" letter-spacing="9px" fill="#FFB15C">MUSIC</text>
+  </g>
+
+  <!-- Light Version (Editorial Bone) -->
+  <rect x="1200" y="0" width="1200" height="1000" fill="#F4F1EC"/>
+  <text x="1280" y="90" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#070608" letter-spacing="4px">10B // WERSJA JASNA (STARDUST BONE #F4F1EC)</text>
+  
+  <g transform="translate(1800,420) scale(2.1)">
+    
+    <!-- Outer faint telemetry orbit -->
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#070608" stroke-opacity="0.22" stroke-width="1.6" stroke-dasharray="4 6"/>
+    <!-- Precision reticle ticks -->
+    <line x1="0" y1="-88" x2="0" y2="-72" stroke="#070608" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="0" y1="72" x2="0" y2="88" stroke="#070608" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="-88" y1="0" x2="-72" y2="0" stroke="#070608" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="72" y1="0" x2="88" y2="0" stroke="#070608" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Back half of tilted accretion disk (-18 deg) -->
+    <g transform="rotate(-18)">
+      <path d="M -96 0 A 96 28 0 0 1 96 0" fill="none" stroke="#FF5A1F" stroke-width="7.5" stroke-linecap="round" opacity="0.88"/>
+    </g>
+    <!-- Event Horizon Central Sphere -->
+    <circle cx="0" cy="0" r="46" fill="#F4F1EC" stroke="#FF5A1F" stroke-width="8"/>
+    <!-- Front half of tilted accretion disk slicing across front of black hole -->
+    <g transform="rotate(-18)">
+      <path d="M -96 0 A 96 28 0 0 0 96 0" fill="none" stroke="#FF5A1F" stroke-width="10.5" stroke-linecap="round"/>
+      <circle cx="-96" cy="0" r="4.5" fill="#070608"/>
+      <circle cx="96" cy="0" r="4.5" fill="#070608"/>
+    </g>
+    <!-- Singularity Core -->
+    <circle cx="0" cy="0" r="12" fill="#070608"/>
+  </g>
+  
+  <g>
+    <text x="1800" y="735" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="128" letter-spacing="8px" fill="#070608">PRECI<tspan fill="#FF5A1F">Z</tspan>ION</text>
+    <text x="1800" y="779" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="29" letter-spacing="9px" fill="#FF5A1F">MUSIC</text>
+  </g>
+</svg>

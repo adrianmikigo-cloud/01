@@ -1,0 +1,17 @@
+{
+  "_comment": "Manualne nadpisania kategorii i tytułów projektów (bez wymyślania opisów). Klucze mogą wskazywać ścieżkę katalogu, ścieżkę pliku lub wzorzec nazwy.",
+  "directoryCategories": {
+    "g001/BRAND_IDENTITY/LOGO": "LOGOS & BRANDING",
+    "g001/BRAND_IDENTITY/LOGO_VARIANTS": "LOGOS & BRANDING",
+    "g001/BRAND_IDENTITY/ICONS": "LOGOS & BRANDING",
+    "g001/BRAND_IDENTITY/COLORS": "LOGOS & BRANDING",
+    "g001/BRAND_IDENTITY/TYPOGRAPHY": "LOGOS & BRANDING",
+    "g001/BRAND_IDENTITY/PATTERNS": "DIGITAL ART",
+    "g001/APPAREL/MOCKUPS": "PHOTOGRAPHY",
+    "g001/BRAND_BOOK": "PRESENTATIONS"
+  },
+  "fileCategories": {
+    "g001/BRAND_BOOK/Brand_Book_Kompletna_Specyfikacja_PL.md": "DOCUMENTS"
+  },
+  "projectTitles": {}
+}

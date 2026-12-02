@@ -1,0 +1,272 @@
+[
+  {
+    "id": "starogard-gdanski",
+    "name": "Starogard Gdański",
+    "municipality": "Miasto Starogard Gdański",
+    "county": "Powiat Starogardzki",
+    "subregion": "Stolica Kociewia · Pojezierze Starogardzkie",
+    "lat": 53.9672,
+    "lng": 18.5258,
+    "distanceKmFromStarogard": 0,
+    "isCapital": true,
+    "image": {
+      "jpg": "assets/images/jpg/starogard-rynek-ratusz.jpg",
+      "webp": "assets/images/webp/starogard-rynek-ratusz.webp",
+      "avif": "assets/images/avif/starogard-rynek-ratusz.avif"
+    },
+    "landmarks": "Rynek i Ratusz, Starogardzkie Centrum Kultury (Sala „Sokół”), Miejska Hala Sportowa im. A. Grubby, Stadion im. K. Deyny, Baszta Gdańska",
+    "description": "Historyczna i kulturalna stolica Kociewia nad Wierzycą — główne centrum koncertów, teatru, jarmarków i ligowego sportu w regionie."
+  },
+  {
+    "id": "tczew",
+    "name": "Tczew",
+    "municipality": "Miasto i Gmina Tczew",
+    "county": "Powiat Tczewski",
+    "subregion": "Kociewie Nadwiślańskie",
+    "lat": 54.0924,
+    "lng": 18.7779,
+    "distanceKmFromStarogard": 24,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+      "webp": "assets/images/webp/tczew-most-kociewie.webp",
+      "avif": "assets/images/avif/tczew-most-kociewie.avif"
+    },
+    "landmarks": "Centrum Kultury i Sztuki (CKiS), Fabryka Sztuk, Plac Hallera, Zabytkowe Mosty Tczewskie i Bulwar Nadwiślański",
+    "description": "Nadwiślańska metropolia Kociewia ze sceną widowiskową CKiS, Fabryką Sztuk i klimatyczną starówką wokół Placu Hallera."
+  },
+  {
+    "id": "skarszewy",
+    "name": "Skarszewy",
+    "municipality": "Gmina Skarszewy",
+    "county": "Powiat Starogardzki",
+    "subregion": "Dolina Wierzycy",
+    "lat": 54.0695,
+    "lng": 18.4457,
+    "distanceKmFromStarogard": 14,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/skarszewy-mury-obronne.jpg",
+      "webp": "assets/images/webp/skarszewy-mury-obronne.webp",
+      "avif": "assets/images/avif/skarszewy-mury-obronne.avif"
+    },
+    "landmarks": "Średniowieczne mury obronne z XIV w., Zamek Joannitów, Rynek w Skarszewach, GOKiBP Skarszewy",
+    "description": "Dawna stolica województwa pomorskiego otoczona kamienno-ceglanymi murami obronnymi w malowniczym zakolu Wierzycy."
+  },
+  {
+    "id": "pelplin",
+    "name": "Pelplin",
+    "municipality": "Miasto i Gmina Pelplin",
+    "county": "Powiat Tczewski",
+    "subregion": "Duchowa Stolica Kociewia",
+    "lat": 53.9261,
+    "lng": 18.7012,
+    "distanceKmFromStarogard": 13,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/pelplin-jarmark-cysterski.jpg",
+      "webp": "assets/images/webp/pelplin-jarmark-cysterski.webp",
+      "avif": "assets/images/avif/pelplin-jarmark-cysterski.avif"
+    },
+    "landmarks": "Bazylika Katedralna Wniebowzięcia NMP, Muzeum Diecezjalne (Biblia Gutenberga), Miejski Ośrodek Kultury, Przystań Jana III Sobieskiego",
+    "description": "Perła gotyku pocysterskiego na Kociewiu, gospodarz słynnego Jarmarku Cysterskiego, koncertów organowych i wydarzeń MOK Pelplin."
+  },
+  {
+    "id": "gniew",
+    "name": "Gniew",
+    "municipality": "Miasto i Gmina Gniew",
+    "county": "Powiat Tczewski",
+    "subregion": "Dolina Dolnej Wisły",
+    "lat": 53.8354,
+    "lng": 18.8235,
+    "distanceKmFromStarogard": 29,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/zamek-gniew-widok.jpg",
+      "webp": "assets/images/webp/zamek-gniew-widok.webp",
+      "avif": "assets/images/avif/zamek-gniew-widok.avif"
+    },
+    "landmarks": "Zamek Krzyżacki w Gniewie, Średniowieczny Rynek z podcieniami, Punkt widokowy na ujście Wierzycy do Wisły",
+    "description": "Królewskie miasto z potężną warownią krzyżacką nad Wisłą — arena turniejów rycerskich, festiwali historycznych i koncertów zamkowych."
+  },
+  {
+    "id": "skorcz",
+    "name": "Skórcz",
+    "municipality": "Miasto i Gmina Skórcz",
+    "county": "Powiat Starogardzki",
+    "subregion": "Południowe Kociewie",
+    "lat": 53.7966,
+    "lng": 18.5261,
+    "distanceKmFromStarogard": 19,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+      "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+      "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+    },
+    "landmarks": "Miejski Ośrodek Kultury w Skórczu, Park Miejski, Leśne trasy rowerowe Borów Tucholskich",
+    "description": "Aktywny ośrodek południowego powiatu starogardzkiego na skraju Borów Tucholskich, znany z Maratonu MTB „Lisim Tropem” i biegów ulicznych."
+  },
+  {
+    "id": "czarna-woda",
+    "name": "Czarna Woda",
+    "municipality": "Gmina Czarna Woda",
+    "county": "Powiat Starogardzki",
+    "subregion": "Kociewie Leśne · Szlak Wdy",
+    "lat": 53.8447,
+    "lng": 18.1006,
+    "distanceKmFromStarogard": 34,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/czarna-woda-splyw-wda.jpg",
+      "webp": "assets/images/webp/czarna-woda-splyw-wda.webp",
+      "avif": "assets/images/avif/czarna-woda-splyw-wda.avif"
+    },
+    "landmarks": "Świetlica Miejska „Kulturalni”, Przystań kajakowa nad Wdą, Szlaki Borów Tucholskich",
+    "description": "Kajakowa brama Borów Tucholskich nad rzeką Wdą, słynąca z Kociewskiego Festiwalu Zupy, spływów i kameralnych koncertów."
+  },
+  {
+    "id": "swiecie",
+    "name": "Świecie",
+    "municipality": "Miasto i Gmina Świecie",
+    "county": "Powiat Świecki",
+    "subregion": "Wysoczyzna Świecka · Południowe Kociewie",
+    "lat": 53.4095,
+    "lng": 18.4474,
+    "distanceKmFromStarogard": 62,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/zamek-swiecie-kociewie.jpg",
+      "webp": "assets/images/webp/zamek-swiecie-kociewie.webp",
+      "avif": "assets/images/avif/zamek-swiecie-kociewie.avif"
+    },
+    "landmarks": "Zamek Krzyżacki nad Wdą i Wisłą, Izba Regionalna Ziemi Świeckiej, Centrum Kultury w Świeciu, Amfiteatr",
+    "description": "Południowa stolica Kociewia u ujścia Wdy do Wisły z malowniczym zamkiem wodnym, wystawami historycznymi i festiwalami."
+  },
+  {
+    "id": "owidz",
+    "name": "Owidz",
+    "municipality": "Gmina Wiejska Starogard Gdański",
+    "county": "Powiat Starogardzki",
+    "subregion": "Dolina Wierzycy",
+    "lat": 53.9417,
+    "lng": 18.5753,
+    "distanceKmFromStarogard": 5,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/grodzisko-owidz-panorama.jpg",
+      "webp": "assets/images/webp/grodzisko-owidz-panorama.webp",
+      "avif": "assets/images/avif/grodzisko-owidz-panorama.avif"
+    },
+    "landmarks": "GOKiS Grodzisko Owidz (ul. Rycerska 1), Muzeum Mitologii Słowiańskiej, Amfiteatr nad Wierzycą",
+    "description": "Zrekonstruowany wczesnośredniowieczny gród słowiański — jedno z najżywszych centrów festiwali, jarmarków i rekonstrukcji na Pomorzu."
+  },
+  {
+    "id": "zblewo",
+    "name": "Zblewo",
+    "municipality": "Gmina Zblewo (Wirty, Borzechowo)",
+    "county": "Powiat Starogardzki",
+    "subregion": "Jeziora Borzechowskie i Arboretum Wirty",
+    "lat": 53.9333,
+    "lng": 18.3211,
+    "distanceKmFromStarogard": 15,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/arboretum-wirty-zblewo.jpg",
+      "webp": "assets/images/webp/arboretum-wirty-zblewo.webp",
+      "avif": "assets/images/avif/arboretum-wirty-zblewo.avif"
+    },
+    "landmarks": "Plac 700-lecia w Zblewie, GOK im. Małgorzaty Hillar, Arboretum i Ogród Dendrologiczny Wirty, Jezioro Borzechowskie",
+    "description": "Zielone serce powiatu starogardzkiego wokół Jeziora Borzechowskiego i najstarszego w Polsce leśnego Arboretum w Wirtach."
+  },
+  {
+    "id": "kaliska",
+    "name": "Kaliska",
+    "municipality": "Gmina Kaliska",
+    "county": "Powiat Starogardzki",
+    "subregion": "Bory Tucholskie",
+    "lat": 53.9022,
+    "lng": 18.2105,
+    "distanceKmFromStarogard": 24,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+      "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+      "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+    },
+    "landmarks": "Gminny Ośrodek Kultury w Kaliskach, Ogrody Johanesa Muhlradta w Płocicznie, Jezioro Trzechowskie",
+    "description": "Leśna gmina Kociewia z żywymi tradycjami kiermaszów rękodzieła, imprez plenerowych i rekreacji nad jeziorami."
+  },
+  {
+    "id": "osowo-lesne",
+    "name": "Osowo Leśne / Lubichowo",
+    "municipality": "Gmina Lubichowo",
+    "county": "Powiat Starogardzki",
+    "subregion": "Kociewie Leśne",
+    "lat": 53.8511,
+    "lng": 18.3964,
+    "distanceKmFromStarogard": 16,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/bory-tucholskie-kociewie-las.jpg",
+      "webp": "assets/images/webp/bory-tucholskie-kociewie-las.webp",
+      "avif": "assets/images/avif/bory-tucholskie-kociewie-las.avif"
+    },
+    "landmarks": "Ranczo Zbyroza w Osowie Leśnym, Jezioro Lubichowskie, Szlaki piesze i konne",
+    "description": "Wypoczynkowa kraina jezior i lasów w gminie Lubichowo z rodzinnymi zagrodami edukacyjnymi i wydarzeniami plenerowymi."
+  },
+  {
+    "id": "osiek",
+    "name": "Osiek",
+    "municipality": "Gmina Osiek",
+    "county": "Powiat Starogardzki",
+    "subregion": "Jezioro Kałębie („Morze Kociewskie”)",
+    "lat": 53.7097,
+    "lng": 18.4878,
+    "distanceKmFromStarogard": 31,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/czarna-woda-splyw-wda.jpg",
+      "webp": "assets/images/webp/czarna-woda-splyw-wda.webp",
+      "avif": "assets/images/avif/czarna-woda-splyw-wda.avif"
+    },
+    "landmarks": "Gminna Biblioteka Publiczna w Osieku, Jezioro Kałębie, Szlaki Borów Tucholskich",
+    "description": "Miejscowość letniskowa nad największym jeziorem Kociewia — Jeziorem Kałębie — z aktywnym życiem bibliotecznym i kulturalnym."
+  },
+  {
+    "id": "stara-kiszewa",
+    "name": "Stara Kiszewa",
+    "municipality": "Gmina Stara Kiszewa",
+    "county": "Pogranicze Kociewsko-Kaszubskie",
+    "subregion": "Górna Wierzyca",
+    "lat": 53.9869,
+    "lng": 18.1656,
+    "distanceKmFromStarogard": 25,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/skarszewy-panorama.jpg",
+      "webp": "assets/images/webp/skarszewy-panorama.webp",
+      "avif": "assets/images/avif/skarszewy-panorama.avif"
+    },
+    "landmarks": "Gminna Hala Sportowa w Starej Kiszewie, Zamek Kiszewski nad Wierzycą",
+    "description": "Miejsce spotkań tradycji kociewskich i kaszubskich, gospodarz ogólnopolskich turniejów tanecznych oraz jarmarków świątecznych."
+  },
+  {
+    "id": "smolag",
+    "name": "Smoląg / Bobowo",
+    "municipality": "Gmina Bobowo",
+    "county": "Powiat Starogardzki",
+    "subregion": "Pojezierze Starogardzkie",
+    "lat": 53.8842,
+    "lng": 18.5547,
+    "distanceKmFromStarogard": 11,
+    "isCapital": false,
+    "image": {
+      "jpg": "assets/images/jpg/starogard-rynek-2.jpg",
+      "webp": "assets/images/webp/starogard-rynek-2.webp",
+      "avif": "assets/images/avif/starogard-rynek-2.avif"
+    },
+    "landmarks": "Świetlica Wiejska w Smolągu, GOKSiR Bobowo, Dworek w Mysinku",
+    "description": "Kameralna gmina na południe od Starogardu Gdańskiego kultywująca tradycyjne spotkania wigilijne, festyny i obrzędy kociewskie."
+  }
+]

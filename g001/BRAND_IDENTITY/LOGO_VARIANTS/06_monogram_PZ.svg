@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1000" width="1000" height="1000">
+  
+  <defs>
+    <linearGradient id="mono_acc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5A1F"/>
+      <stop offset="55%" stop-color="#FF7838"/>
+      <stop offset="100%" stop-color="#FFB15C"/>
+    </linearGradient>
+    <radialGradient id="mono_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#FF5A1F" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070608" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mono_bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#15131B"/>
+      <stop offset="100%" stop-color="#070608"/>
+    </radialGradient>
+    <linearGradient id="mono_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16141C"/>
+      <stop offset="100%" stop-color="#0C0B10"/>
+    </linearGradient>
+  </defs>
+  <rect x="80" y="80" width="840" height="840" rx="140" fill="#070608" stroke="url(#mono_acc)" stroke-width="12"/>
+  <!-- Geometric P + Z interlocked with -18 deg accretion slash -->
+  <g transform="translate(500,500)">
+    <ellipse cx="0" cy="0" rx="330" ry="92" fill="none" stroke="url(#mono_acc)" stroke-width="14" transform="rotate(-18)" opacity="0.45"/>
+    <!-- Letter P stem & bowl -->
+    <path d="M -215 210 L -215 -210 L -35 -210 C 48 -210 95 -162 95 -90 C 95 -18 48 30 -35 30 L -145 30" fill="none" stroke="#F4F1EC" stroke-width="54" stroke-linecap="square" stroke-linejoin="miter"/>
+    <!-- Interlocking Z in Accretion Orange -->
+    <path d="M -25 -30 L 215 -30 L -15 210 L 225 210" fill="none" stroke="#FF5A1F" stroke-width="54" stroke-linecap="square" stroke-linejoin="miter"/>
+    <circle cx="-215" cy="-210" r="14" fill="#FFB15C"/>
+    <circle cx="225" cy="210" r="14" fill="#FFB15C"/>
+  </g>
+</svg>

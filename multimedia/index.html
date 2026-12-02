@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pl" data-layout="creative-premium" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MULTIMEDIA PORTFOLIO — Automatic Repository Media Discovery | adrianmikigo-cloud/01</title>
+  <meta
+    name="description"
+    content="Automatycznie aktualizowane portfolio multimedialne z repozytorium GitHub (adrianmikigo-cloud/01) — fotografia, projektowanie graficzne, wideo, audio, identyfikacja wizualna i dokumenty w 8 układach i 7 motywach kolorystycznych."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:title" content="MULTIMEDIA PORTFOLIO — Automatic Repository Media Discovery" />
+  <meta
+    property="og:description"
+    content="Automatyczne odkrywanie i kategoryzacja projektów multimedialnych z repozytorium (z wykluczeniem katalogów www*) — 8 układów, 7 motywów, odtwarzacz wideo, audio z waveformem i podgląd PDF."
+  />
+  <meta property="og:url" content="https://adrianmikigo-cloud.github.io/01/multimedia/" />
+  <meta property="og:image" content="https://adrianmikigo-cloud.github.io/01/multimedia/thumbnails/m_75680f5282bf.webp" />
+
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <script src="./js/theme-init.js"></script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/themes.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/layouts.css" />
+</head>
+<body>
+  <a class="skip-link" href="#explorer">Przejdź bezpośrednio do przeglądarki multimediów</a>
+  <div class="scroll-progress" id="scrollProgressBar" aria-hidden="true"></div>
+
+  <!-- GÓRNA NAWIGACJA -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+      <a href="#top" class="brand" aria-label="Strona główna Multimedia Portfolio">
+        <span class="brand__aperture" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="12" cy="12" r="9"></circle>
+            <polygon points="10,8 16,12 10,16" fill="currentColor" stroke="none"></polygon>
+          </svg>
+        </span>
+        <span class="brand__text">
+          <span class="brand__title">MULTIMEDIA PORTFOLIO</span>
+          <span class="brand__sub">adrianmikigo-cloud/01 · auto-discovery (bez www*)</span>
+        </span>
+      </a>
+
+      <nav class="site-nav" aria-label="Nawigacja główna">
+        <a class="site-nav__link" href="#top">Przegląd</a>
+        <a class="site-nav__link" href="#explorer">Projekty i pliki</a>
+        <a class="site-nav__link" href="../">Portfolio stron WWW ↗</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn--secondary" data-open-customizer="true" aria-label="Otwórz panel wyglądu i kolorów">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="3"></circle>
+            <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33h.08a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51h.08a1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82v.08a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+          </svg>
+          <span class="btn__label-desktop">Wygląd (8×7)</span>
+        </button>
+        <a
+          class="btn btn--ghost btn--hide-mobile"
+          href="https://github.com/adrianmikigo-cloud/01"
+          target="_blank"
+          rel="noopener noreferrer"
+        >GitHub ↗</a>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobileMenuBtn"
+          aria-label="Otwórz menu mobilne"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- SZUFLADA MOBILNA -->
+  <div class="mobile-nav-drawer" id="mobileNavDrawer" aria-hidden="true">
+    <div class="mobile-nav-drawer__panel" role="dialog" aria-label="Menu mobilne">
+      <div class="mobile-nav-drawer__head">
+        <strong>MULTIMEDIA PORTFOLIO</strong>
+        <button type="button" class="icon-btn" id="mobileNavCloseBtn" aria-label="Zamknij menu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="mobile-nav-drawer__links">
+        <a class="mobile-nav-drawer__link" href="#top">Przegląd repozytorium</a>
+        <a class="mobile-nav-drawer__link" href="#explorer">Projekty i zasoby</a>
+        <button type="button" class="mobile-nav-drawer__link" data-open-customizer="true">Układy (8) i Kolory (7)</button>
+        <a class="mobile-nav-drawer__link" href="../">Portfolio stron WWW ↗</a>
+        <a class="mobile-nav-drawer__link" href="https://github.com/adrianmikigo-cloud/01" target="_blank" rel="noopener noreferrer">Repozytorium GitHub ↗</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- GŁÓWNA ZAWARTOŚĆ -->
+  <main id="top">
+    <!-- DYNAMICZNA SEKCJA HERO (DOSTOSOWANA DO AKTYWNEGO UKŁADU) -->
+    <section class="hero-section" id="heroSection" aria-label="Podsumowanie repozytorium multimediów"></section>
+
+    <!-- WYSZUKIWARKA, FILTRY TYPÓW I 11 KATEGORII ORAZ SORTOWANIE -->
+    <section class="controls-section" id="explorer" aria-label="Wyszukiwanie i filtrowanie multimediów">
+      <div class="container">
+        <div class="controls-shell">
+          <div class="controls-top">
+            <div class="search-box">
+              <svg class="search-box__icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                <circle cx="11" cy="11" r="7"></circle>
+                <line x1="20" y1="20" x2="16.35" y2="16.35"></line>
+              </svg>
+              <label for="searchInput" class="sr-only">Szukaj po nazwie projektu, pliku, katalogu, rozszerzeniu lub kategorii</label>
+              <input
+                type="search"
+                id="searchInput"
+                class="search-box__input"
+                placeholder="Szukaj projektu, nazwy pliku, katalogu (np. g001, w01, mp4, mp3, pdf, psd, logo)…"
+                autocomplete="off"
+              />
+              <button type="button" id="searchClearBtn" class="search-box__clear" hidden aria-label="Wyczyść wyszukiwanie">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+              </button>
+            </div>
+
+            <div class="view-switch" role="group" aria-label="Tryb grupowania">
+              <button type="button" class="view-switch__btn is-active" id="viewProjectsBtn" aria-pressed="true">
+                Projekty
+              </button>
+              <button type="button" class="view-switch__btn" id="viewAssetsBtn" aria-pressed="false">
+                Wszystkie pliki
+              </button>
+            </div>
+
+            <div class="sort-wrap">
+              <label for="sortSelect" class="sr-only">Sortowanie</label>
+              <select id="sortSelect" class="sort-select" aria-label="Sortuj wyniki"></select>
+            </div>
+          </div>
+
+          <div class="filter-row" id="typeFiltersRow" role="group" aria-label="Filtr typu mediów"></div>
+          <div class="filter-row" id="categoryFiltersRow" role="group" aria-label="Filtr kategorii multimedialnych"></div>
+
+          <div class="controls-status">
+            <div class="results-counter" id="resultsCounter" aria-live="polite">Ładowanie indeksu multimediów…</div>
+            <button type="button" class="clear-filters-btn" id="clearFiltersBtn" hidden>
+              Wyczyść wszystkie filtry
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SCENA GALERII / PROJEKTÓW (8 UKŁADÓW) -->
+    <section class="gallery-section" aria-label="Galeria projektów i plików multimedialnych">
+      <div class="container">
+        <div class="gallery-stage" id="galleryStage"></div>
+        <div class="empty-state" id="emptyState" hidden>
+          <h2 class="empty-state__title">Brak wyników spełniających kryteria</h2>
+          <p class="empty-state__desc">
+            Żaden projekt ani plik multimedialny nie pasuje do wybranej kombinacji wyszukiwania i filtrów.
+          </p>
+          <button type="button" class="btn btn--primary" id="emptyResetBtn">Przywróć wszystkie multimedia</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- STOPKA -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div>
+          <h2 class="site-footer__title">MULTIMEDIA PORTFOLIO · Automatic Repository Discovery</h2>
+          <p class="site-footer__desc" id="footerStatsSummary">
+            Automatyczne skanowanie wszystkich zasobów kreatywnych w repozytorium z wykluczeniem katalogów stron WWW (www*).
+          </p>
+        </div>
+        <div>
+          <h3 class="customizer-group__title">OBSŁUGIWANE FORMATY</h3>
+          <ul class="site-footer__list">
+            <li>Obrazy: JPG, JPEG, PNG, WEBP, GIF, SVG, AVIF, BMP</li>
+            <li>Wideo i Audio: MP4, WEBM, MOV, M4V · MP3, WAV, OGG, M4A, FLAC</li>
+            <li>Dokumenty i 3D/Design: PDF, DOCX, PPTX, TXT, MD · PSD, AI, GLB, GLTF, OBJ, STL, BLEND</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="customizer-group__title">NAWIGACJA REPOZYTORIUM</h3>
+          <ul class="site-footer__list">
+            <li><a href="../">Portfolio projektów stron WWW (`www*`) ↗</a></li>
+            <li><a href="./data/media-index.json" target="_blank" rel="noopener noreferrer">Wygenerowany indeks `media-index.json` ↗</a></li>
+            <li><a href="https://github.com/adrianmikigo-cloud/01" target="_blank" rel="noopener noreferrer">Repozytorium GitHub `adrianmikigo-cloud/01` ↗</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="site-footer__bottom">
+        <span>8 UKŁADÓW × 7 MOTYWÓW KOLORYSTYCZNYCH (56 KOMBINACJI)</span>
+        <span>AKTUALIZACJA AUTOMATYCZNA PRZEZ GITHUB ACTIONS</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PŁYWAJĄCY PRZYCISK PERSONALIZACJI -->
+  <button
+    type="button"
+    class="floating-customizer-btn"
+    id="floatingCustomizerBtn"
+    aria-label="Otwórz panel personalizacji układu i kolorów"
+  >
+    <span class="floating-customizer-btn__dot" aria-hidden="true"></span>
+    <span>STUDIO WYGLĄDU</span>
+    <span id="floatingCustomizerCode">01·T1</span>
+  </button>
+
+  <!-- PANEL PERSONALIZACJI (8 UKŁADÓW × 7 MOTYWÓW) -->
+  <div class="customizer-drawer" id="customizerDrawer" aria-hidden="true">
+    <aside class="customizer-panel" role="dialog" aria-labelledby="customizerHeading">
+      <div class="customizer-panel__head">
+        <div>
+          <div class="viewer-topbar__eyebrow">DESIGN STUDIO · 56 KOMBINACJI</div>
+          <h2 class="viewer-topbar__title" id="customizerHeading">Układ portfolio i motyw kolorystyczny</h2>
+        </div>
+        <button type="button" class="icon-btn" id="customizerCloseBtn" aria-label="Zamknij panel wyglądu">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+        </button>
+      </div>
+      <div class="customizer-panel__body">
+        <section aria-labelledby="layoutGroupTitle">
+          <h3 class="customizer-group__title" id="layoutGroupTitle">LAYOUT — 8 UKŁADÓW PORTFOLIO</h3>
+          <div class="layout-picker-grid" id="layoutPickerGrid"></div>
+        </section>
+        <section aria-labelledby="themeGroupTitle">
+          <h3 class="customizer-group__title" id="themeGroupTitle">COLORS — 7 MOTYWÓW KOLORYSTYCZNYCH</h3>
+          <div class="theme-picker-grid" id="themePickerGrid"></div>
+        </section>
+      </div>
+      <div class="customizer-panel__foot">
+        <button type="button" class="btn btn--secondary" id="resetCustomizerBtn">
+          Reset do domyślnych
+        </button>
+        <span class="results-counter">Zapis w <code>localStorage</code></span>
+      </div>
+    </aside>
+  </div>
+
+  <!-- MODAL SZCZEGÓŁÓW PROJEKTU -->
+  <div class="modal-backdrop" id="projectDetailModal" aria-hidden="true">
+    <div class="project-dialog" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle">
+      <div class="viewer-topbar">
+        <div class="viewer-topbar__title-wrap">
+          <div class="viewer-topbar__eyebrow" id="projectModalEyebrow">PROJEKT</div>
+          <h2 class="viewer-topbar__title" id="projectModalTitle">Szczegóły projektu</h2>
+        </div>
+        <div class="viewer-topbar__actions">
+          <button type="button" class="icon-btn" id="projectModalCloseBtn" aria-label="Zamknij widok projektu">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+            <span>Zamknij</span>
+          </button>
+        </div>
+      </div>
+      <div class="project-body" id="projectModalBody"></div>
+    </div>
+  </div>
+
+  <!-- PROFESJONALNY MULTIMEDIA VIEWER (OBRAZY, WIDEO, AUDIO, PDF, DOKUMENTY, INNE) -->
+  <div class="modal-backdrop" id="mediaViewerModal" aria-hidden="true">
+    <div class="viewer-dialog" role="dialog" aria-modal="true" aria-labelledby="viewerTitle">
+      <div class="viewer-topbar">
+        <div class="viewer-topbar__title-wrap">
+          <div class="viewer-topbar__eyebrow" id="viewerEyebrow">PODGLĄD MULTIMEDIÓW</div>
+          <h2 class="viewer-topbar__title" id="viewerTitle">Plik</h2>
+        </div>
+        <div class="viewer-topbar__actions">
+          <button type="button" class="icon-btn" id="viewerZoomBtn" aria-label="Przybliż lub oddal obraz">1×</button>
+          <button type="button" class="icon-btn" id="viewerFullscreenBtn" aria-label="Tryb pełnoekranowy">Pełny ekran</button>
+          <button type="button" class="icon-btn" id="viewerCloseBtn" aria-label="Zamknij podgląd">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M18 6L6 18M6 6l12 12"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="viewer-content">
+        <div class="viewer-stage" id="viewerStage"></div>
+        <aside class="viewer-sidebar" id="viewerSidebar" aria-label="Informacje techniczne o pliku"></aside>
+      </div>
+    </div>
+  </div>
+
+  <div class="toast-stack" id="toastStack" aria-live="polite"></div>
+
+  <script src="./js/vendor/gsap.min.js"></script>
+  <script src="./js/vendor/ScrollTrigger.min.js"></script>
+  <script src="./js/vendor/lenis.min.js"></script>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

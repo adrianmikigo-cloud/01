@@ -1,0 +1,532 @@
+/* ==========================================================================
+   KOCIEWIE LIVE — responsywność globalna
+   Sprawdzone szerokości: 1920, 1440, 1024, 768, 430, 390, 360 px.
+   Zasada: brak poziomego przewijania, brak nakładania się treści.
+   ========================================================================== */
+
+/* — Duże monitory — */
+@media (min-width: 1920px) {
+  :root {
+    --container: 1480px;
+    --container-wide: 1720px;
+    --body-size: 1.04rem;
+    --grid-gap: 2rem;
+  }
+
+  .hero__title {
+    max-width: 22ch;
+  }
+}
+
+@media (min-width: 1440px) {
+  .container {
+    padding-inline: 2.5rem;
+  }
+}
+
+/* — Tablety poziomo / małe laptopy — */
+@media (max-width: 1200px) {
+  .hero__inner {
+    gap: 1.75rem;
+  }
+
+  .searchbar__select {
+    flex-basis: 9rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .hero__inner {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__side {
+    max-width: 40rem;
+  }
+
+  .section-head {
+    gap: 1rem;
+  }
+
+  .calendar-toolbar {
+    gap: 0.5rem;
+  }
+
+  .detail-aside {
+    position: static;
+  }
+
+  .map-teaser__overlay {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .site-footer__bottom {
+    align-items: flex-start;
+  }
+}
+
+/* — Tablety pionowo — */
+@media (max-width: 768px) {
+  :root {
+    --nav-height: 62px;
+    --grid-gap: 1rem;
+    --section-space: clamp(2.75rem, 8vw, 4rem);
+  }
+
+  .container {
+    padding-inline: 1.15rem;
+  }
+
+  h1 {
+    font-size: clamp(1.9rem, 7vw, 2.8rem);
+  }
+
+  h2 {
+    font-size: clamp(1.5rem, 5.5vw, 2rem);
+  }
+
+  .hero__inner {
+    padding-block: clamp(1.75rem, 5vw, 3rem);
+  }
+
+  .hero__stats {
+    gap: 1rem 1.75rem;
+  }
+
+  .hero__quick {
+    gap: 0.35rem;
+  }
+
+  .searchbar {
+    border-radius: var(--search-radius, var(--radius-md));
+  }
+
+  .searchbar__field {
+    flex-basis: 100%;
+    padding-inline: 0.6rem;
+  }
+
+  .searchbar__divider {
+    display: none;
+  }
+
+  .searchbar__select {
+    flex: 1 1 8rem;
+    border-top: 1px solid var(--border);
+    border-radius: 0;
+  }
+
+  .searchbar .btn {
+    flex: 1 1 100%;
+  }
+
+  .searchbar--slim .btn {
+    flex: 0 0 auto;
+  }
+
+  .searchbar--slim .searchbar__field {
+    flex-basis: 8rem;
+    border-top: 0;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .listing__grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .event-card--editorial {
+    grid-template-columns: 2.9rem minmax(0, 1fr);
+  }
+
+  .event-card--editorial .event-card__body {
+    grid-template-columns: 1fr;
+  }
+
+  .event-card--editorial .event-card__top,
+  .event-card--editorial .event-card__title,
+  .event-card--editorial .event-card__excerpt,
+  .event-card--editorial .event-card__meta,
+  .event-card--editorial .event-card__footer {
+    grid-column: 1;
+    grid-row: auto;
+  }
+
+  .event-card--editorial .event-card__top {
+    justify-content: space-between;
+  }
+
+  .event-card--minimal {
+    grid-template-columns: 6rem minmax(0, 1fr);
+  }
+
+  .calendar-nav__label {
+    font-size: 1rem;
+  }
+
+  .about-stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .spotlight,
+  .news-feature,
+  .about-hero,
+  .contact-layout,
+  .admin-layout,
+  .listing {
+    grid-template-columns: 1fr;
+  }
+
+  .article {
+    padding-inline: 0;
+  }
+
+  .site-footer__top {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+
+  .map-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .map-canvas {
+    height: 20rem;
+  }
+}
+
+/* — Telefony (430 px i mniej) — */
+@media (max-width: 560px) {
+  .container {
+    padding-inline: 1rem;
+  }
+
+  .card-grid,
+  .listing__grid,
+  .today-list {
+    grid-template-columns: 1fr;
+  }
+
+  .hero__title {
+    font-size: clamp(1.9rem, 10vw, 3rem);
+    line-height: 1.02;
+  }
+
+  .hero__stats {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.85rem;
+  }
+
+  .hero__stat b {
+    font-size: 1.3rem;
+  }
+
+  .hero__quick {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+    padding-bottom: 0.2rem;
+  }
+
+  .hero__quick::-webkit-scrollbar {
+    display: none;
+  }
+
+  .hero__quick .chip {
+    flex: none;
+  }
+
+  .section-head h2 {
+    font-size: clamp(1.45rem, 6.5vw, 1.9rem);
+  }
+
+  .section-head__actions {
+    width: 100%;
+  }
+
+  .section-head__actions .btn {
+    flex: 1;
+  }
+
+  .btn {
+    padding-inline: 1rem;
+  }
+
+  .event-card--premium .event-card__title {
+    font-size: 1.1rem;
+  }
+
+  .event-card--city .event-card__title {
+    font-size: 0.98rem;
+  }
+
+  .event-card--community .event-card__title {
+    font-size: 1.12rem;
+  }
+
+  .event-card--minimal {
+    grid-template-columns: 4.75rem minmax(0, 1fr);
+    gap: 0.75rem;
+  }
+
+  .event-card--minimal .event-card__title {
+    font-size: 0.95rem;
+  }
+
+  .cat-tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .cat-tile {
+    min-height: 7.5rem;
+    padding: 0.8rem;
+  }
+
+  .location-tiles,
+  .locations-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .newsletter {
+    padding: 1.25rem;
+  }
+
+  .site-footer__bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .design-panel {
+    width: 100%;
+    border-left: 0;
+  }
+
+  .design-panel__head {
+    padding: 0.9rem 1rem;
+  }
+
+  .design-panel__body {
+    padding: 0.9rem 1rem 1.5rem;
+  }
+
+  .layout-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.5rem;
+  }
+
+  .theme-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .toast-stack {
+    bottom: max(0.75rem, env(safe-area-inset-bottom));
+    width: calc(100vw - 1.5rem);
+  }
+
+  .design-fab {
+    right: 0.75rem;
+    bottom: 0.75rem;
+  }
+
+  .calendar-agenda {
+    padding: 0.6rem;
+  }
+
+  .calendar-nav__btn {
+    width: 34px;
+    height: 34px;
+  }
+
+  .map-toolbar {
+    gap: 0.4rem;
+  }
+
+  .map-toolbar .select {
+    flex: 1 1 8rem;
+    font-size: var(--text-xs);
+    min-height: 36px;
+  }
+
+  .map-view-toggle button {
+    padding: 0.35rem 0.6rem;
+  }
+
+  .share-btn span {
+    display: none;
+  }
+
+  .share-btn {
+    width: 42px;
+    justify-content: center;
+  }
+
+  .detail-hero {
+    min-height: 20rem;
+  }
+
+  .action-bar {
+    margin-inline: -1rem;
+    padding-inline: 1rem;
+  }
+
+  .modal {
+    padding: 0.75rem;
+  }
+
+  .modal__dialog {
+    padding: 1rem;
+    max-height: 92svh;
+  }
+
+  .sources-table {
+    min-width: 44rem;
+  }
+
+  .event-card__excerpt {
+    -webkit-line-clamp: 2;
+  }
+}
+
+/* — 390 px — */
+@media (max-width: 400px) {
+  .hero__title {
+    font-size: clamp(1.8rem, 9.6vw, 2.6rem);
+  }
+
+  .cat-tiles {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .cat-tile__name {
+    font-size: 0.9rem;
+  }
+
+  .calendar-grid {
+    gap: 2px;
+  }
+
+  .cal-cell {
+    min-height: 3rem;
+  }
+
+  .calendar-weekdays span {
+    font-size: 0.46rem;
+  }
+}
+
+/* — 360 px — */
+@media (max-width: 360px) {
+  .container {
+    padding-inline: 0.85rem;
+  }
+
+  .brand__name {
+    font-size: 1.05rem;
+  }
+
+  .brand__mark {
+    width: 36px;
+    height: 36px;
+  }
+
+  .searchbar__select {
+    flex-basis: 100%;
+    border-left: 0;
+  }
+
+  .event-card__body {
+    padding: 0.8rem 0.85rem 0.9rem;
+  }
+
+  .layout-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .map-canvas {
+    height: 17rem;
+  }
+
+  .detail-hero {
+    min-height: 17rem;
+  }
+
+  .detail-hero h1 {
+    font-size: 1.55rem;
+  }
+}
+
+/* — Preferencje systemowe — */
+@media (prefers-contrast: more) {
+  :root {
+    --border: color-mix(in srgb, currentColor 40%, transparent);
+    --border-strong: currentColor;
+  }
+
+  .event-card,
+  .filters,
+  .calendar-app,
+  .news-card {
+    border-width: 2px;
+  }
+}
+
+@media (forced-colors: active) {
+  .btn,
+  .chip,
+  .event-card,
+  .cal-cell,
+  .design-fab {
+    border: 1px solid ButtonText;
+  }
+
+  .event-card__flag,
+  .cal-cell__count {
+    forced-color-adjust: none;
+  }
+}
+
+/* — Wydruk — */
+@media print {
+  .site-header,
+  .site-footer,
+  .design-fab,
+  .design-panel,
+  .scrim,
+  .toast-stack,
+  .action-bar,
+  .share-row,
+  .mobile-filter-trigger,
+  .map-shell,
+  .newsletter,
+  .hero__search,
+  .scroll-progress {
+    display: none !important;
+  }
+
+  body {
+    background: #fff;
+    color: #000;
+  }
+
+  .event-card,
+  .detail-card,
+  .article {
+    border: 1px solid #ccc;
+    box-shadow: none;
+  }
+
+  .detail-layout {
+    display: block;
+  }
+
+  a[href^='http']::after {
+    content: ' (' attr(href) ')';
+    font-size: 0.7em;
+    color: #555;
+  }
+}

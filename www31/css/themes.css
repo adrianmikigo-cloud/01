@@ -1,0 +1,201 @@
+/* =========================================================================
+   7 COMPLETE COLOR THEMES — REKSIO FIGHT TEAM (www31)
+   Applied via html[data-theme="..."] with instant zero-reload switching.
+========================================================================= */
+
+/* THEME 1 – BLACK & RED (Default) */
+:root,
+html[data-theme="black-red"] {
+  --bg-base: #09090c;
+  --bg-alt: #0f1015;
+  --bg-surface: #14161d;
+  --bg-elevated: #1b1e28;
+  --bg-glass: rgba(12, 13, 18, 0.84);
+  --text-primary: #f8f9fb;
+  --text-secondary: #cbd0dc;
+  --text-muted: #8e96a8;
+  --accent: #e63946;
+  --accent-strong: #ff4d5a;
+  --accent-soft: rgba(230, 57, 70, 0.15);
+  --accent-glow: rgba(230, 57, 70, 0.36);
+  --accent-secondary: #ff7b54;
+  --text-on-accent: #ffffff;
+  --border-subtle: rgba(255, 255, 255, 0.09);
+  --border-strong: rgba(255, 255, 255, 0.2);
+  --hero-scrim: linear-gradient(102deg, rgba(7, 7, 10, 0.94) 0%, rgba(7, 7, 10, 0.76) 54%, rgba(7, 7, 10, 0.48) 100%);
+  --photo-scrim: linear-gradient(180deg, rgba(7, 7, 10, 0.08) 0%, rgba(7, 7, 10, 0.88) 100%);
+  --hero-text: #f8f9fb;
+  --hero-muted: #d1d5e0;
+  --shadow-card: 0 20px 46px rgba(0, 0, 0, 0.52);
+  --success: #22c55e;
+  --danger: #ff5a67;
+  color-scheme: dark;
+}
+
+/* THEME 2 – BLACK & GOLD */
+html[data-theme="black-gold"] {
+  --bg-base: #0a0907;
+  --bg-alt: #110f0b;
+  --bg-surface: #181510;
+  --bg-elevated: #221e16;
+  --bg-glass: rgba(14, 12, 9, 0.86);
+  --text-primary: #faf6ed;
+  --text-secondary: #ded5c3;
+  --text-muted: #a39882;
+  --accent: #d4af37;
+  --accent-strong: #ecc954;
+  --accent-soft: rgba(212, 175, 55, 0.16);
+  --accent-glow: rgba(212, 175, 55, 0.34);
+  --accent-secondary: #f59e0b;
+  --text-on-accent: #0c0a06;
+  --border-subtle: rgba(250, 246, 237, 0.1);
+  --border-strong: rgba(212, 175, 55, 0.32);
+  --hero-scrim: linear-gradient(102deg, rgba(9, 8, 5, 0.94) 0%, rgba(9, 8, 5, 0.77) 54%, rgba(9, 8, 5, 0.48) 100%);
+  --photo-scrim: linear-gradient(180deg, rgba(9, 8, 5, 0.08) 0%, rgba(9, 8, 5, 0.9) 100%);
+  --hero-text: #faf6ed;
+  --hero-muted: #ded5c3;
+  --shadow-card: 0 20px 48px rgba(0, 0, 0, 0.58);
+  --success: #22c55e;
+  --danger: #f87171;
+  color-scheme: dark;
+}
+
+/* THEME 3 – DARK BLUE */
+html[data-theme="dark-blue"] {
+  --bg-base: #060e1b;
+  --bg-alt: #0b1629;
+  --bg-surface: #101f38;
+  --bg-elevated: #172b4d;
+  --bg-glass: rgba(8, 17, 33, 0.86);
+  --text-primary: #f2f7ff;
+  --text-secondary: #c3d4ee;
+  --text-muted: #849ec4;
+  --accent: #2589ff;
+  --accent-strong: #4da3ff;
+  --accent-soft: rgba(37, 137, 255, 0.17);
+  --accent-glow: rgba(37, 137, 255, 0.36);
+  --accent-secondary: #38bdf8;
+  --text-on-accent: #ffffff;
+  --border-subtle: rgba(148, 192, 255, 0.13);
+  --border-strong: rgba(56, 189, 248, 0.32);
+  --hero-scrim: linear-gradient(102deg, rgba(5, 12, 25, 0.94) 0%, rgba(6, 15, 30, 0.76) 54%, rgba(6, 15, 30, 0.46) 100%);
+  --photo-scrim: linear-gradient(180deg, rgba(5, 12, 25, 0.08) 0%, rgba(5, 12, 25, 0.9) 100%);
+  --hero-text: #f2f7ff;
+  --hero-muted: #c8daf5;
+  --shadow-card: 0 20px 48px rgba(2, 7, 18, 0.6);
+  --success: #34d399;
+  --danger: #fb7185;
+  color-scheme: dark;
+}
+
+/* THEME 4 – GRAPHITE */
+html[data-theme="graphite"] {
+  --bg-base: #13161a;
+  --bg-alt: #181c22;
+  --bg-surface: #1f242c;
+  --bg-elevated: #282f3a;
+  --bg-glass: rgba(20, 24, 29, 0.86);
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --accent: #e2e8f0;
+  --accent-strong: #ffffff;
+  --accent-soft: rgba(226, 232, 240, 0.14);
+  --accent-glow: rgba(203, 213, 225, 0.28);
+  --accent-secondary: #94a3b8;
+  --text-on-accent: #0f1318;
+  --border-subtle: rgba(226, 232, 240, 0.12);
+  --border-strong: rgba(226, 232, 240, 0.28);
+  --hero-scrim: linear-gradient(102deg, rgba(16, 19, 23, 0.94) 0%, rgba(16, 19, 23, 0.78) 54%, rgba(16, 19, 23, 0.48) 100%);
+  --photo-scrim: linear-gradient(180deg, rgba(16, 19, 23, 0.08) 0%, rgba(16, 19, 23, 0.9) 100%);
+  --hero-text: #f8fafc;
+  --hero-muted: #cbd5e1;
+  --shadow-card: 0 20px 46px rgba(0, 0, 0, 0.46);
+  --success: #22c55e;
+  --danger: #f87171;
+  color-scheme: dark;
+}
+
+/* THEME 5 – WHITE & RED */
+html[data-theme="white-red"] {
+  --bg-base: #f6f7f9;
+  --bg-alt: #eceff4;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f1f3f8;
+  --bg-glass: rgba(255, 255, 255, 0.88);
+  --text-primary: #0f1218;
+  --text-secondary: #374151;
+  --text-muted: #5f6b7d;
+  --accent: #d92638;
+  --accent-strong: #b91c2c;
+  --accent-soft: rgba(217, 38, 56, 0.11);
+  --accent-glow: rgba(217, 38, 56, 0.24);
+  --accent-secondary: #111827;
+  --text-on-accent: #ffffff;
+  --border-subtle: rgba(15, 18, 24, 0.1);
+  --border-strong: rgba(15, 18, 24, 0.22);
+  --hero-scrim: linear-gradient(102deg, rgba(12, 14, 19, 0.9) 0%, rgba(12, 14, 19, 0.72) 56%, rgba(12, 14, 19, 0.44) 100%);
+  --photo-scrim: linear-gradient(180deg, rgba(12, 14, 19, 0.06) 0%, rgba(12, 14, 19, 0.86) 100%);
+  --hero-text: #f9fafb;
+  --hero-muted: #e5e7eb;
+  --shadow-card: 0 16px 38px rgba(15, 23, 42, 0.09);
+  --success: #15803d;
+  --danger: #dc2626;
+  color-scheme: light;
+}
+
+/* THEME 6 – MILITARY */
+html[data-theme="military"] {
+  --bg-base: #0d110b;
+  --bg-alt: #131910;
+  --bg-surface: #192115;
+  --bg-elevated: #222c1d;
+  --bg-glass: rgba(14, 19, 12, 0.86);
+  --text-primary: #f2efe6;
+  --text-secondary: #d6c8a9;
+  --text-muted: #9aa18e;
+  --accent: #88ae49;
+  --accent-strong: #a0c85c;
+  --accent-soft: rgba(136, 174, 73, 0.17);
+  --accent-glow: rgba(136, 174, 73, 0.34);
+  --accent-secondary: #d6c39a;
+  --text-on-accent: #0b0f08;
+  --border-subtle: rgba(214, 195, 154, 0.13);
+  --border-strong: rgba(136, 174, 73, 0.34);
+  --hero-scrim: linear-gradient(102deg, rgba(10, 14, 9, 0.94) 0%, rgba(10, 14, 9, 0.78) 54%, rgba(10, 14, 9, 0.48) 100%);
+  --photo-scrim: linear-gradient(180deg, rgba(10, 14, 9, 0.08) 0%, rgba(10, 14, 9, 0.9) 100%);
+  --hero-text: #f2efe6;
+  --hero-muted: #d6c8a9;
+  --shadow-card: 0 20px 46px rgba(0, 0, 0, 0.56);
+  --success: #84cc16;
+  --danger: #f87171;
+  color-scheme: dark;
+}
+
+/* THEME 7 – PURPLE NEON */
+html[data-theme="purple-neon"] {
+  --bg-base: #0b0616;
+  --bg-alt: #110922;
+  --bg-surface: #170e2e;
+  --bg-elevated: #221542;
+  --bg-glass: rgba(13, 7, 26, 0.86);
+  --text-primary: #f8f3ff;
+  --text-secondary: #d8c8f2;
+  --text-muted: #9e8ab8;
+  --accent: #b55cff;
+  --accent-strong: #cc85ff;
+  --accent-soft: rgba(181, 92, 255, 0.18);
+  --accent-glow: rgba(247, 37, 133, 0.36);
+  --accent-secondary: #f72585;
+  --text-on-accent: #ffffff;
+  --border-subtle: rgba(216, 200, 242, 0.13);
+  --border-strong: rgba(181, 92, 255, 0.36);
+  --hero-scrim: linear-gradient(102deg, rgba(10, 5, 22, 0.94) 0%, rgba(12, 6, 26, 0.76) 54%, rgba(18, 8, 38, 0.46) 100%);
+  --photo-scrim: linear-gradient(180deg, rgba(10, 5, 22, 0.08) 0%, rgba(10, 5, 22, 0.9) 100%);
+  --hero-text: #f8f3ff;
+  --hero-muted: #dfd0f7;
+  --shadow-card: 0 22px 50px rgba(4, 1, 12, 0.64);
+  --success: #34d399;
+  --danger: #fb7185;
+  color-scheme: dark;
+}

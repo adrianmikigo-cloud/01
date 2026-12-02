@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T00:52:45.807Z",
+  "generatedAt": "2026-12-02T00:53:41.693Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 28,
-    "publishedCount": 24,
+    "totalDetected": 31,
+    "publishedCount": 26,
     "unpublishedCount": 1,
-    "thumbnailsCount": 25,
+    "thumbnailsCount": 27,
     "skippedDirectories": [
       {
         "folder": "s001",
@@ -19,6 +19,10 @@
       {
         "folder": "s010",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "w01",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       }
     ]
   },
@@ -29,7 +33,7 @@
       "title": "PRECIZION music — Kompletny System Identyfikacji, Kolekcja & Kampania 360° (g001)",
       "description": "Kompletny system identyfikacji wizualnej, projekt 3 kolekcji odzieży i akcesoriów, sesja realistycznych mockupów, pełna biblioteka grafik reklamowych i social media, 20-stronicowy Brand Book PDF oraz dokumentacja strategiczna…",
       "url": "https://adrianmikigo-cloud.github.io/01/g001/",
-      "repoUrl": null,
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/g001",
       "thumbnail": "portfolio/thumbnails/g001.webp",
       "thumbnailFallback": "portfolio/thumbnails/g001.jpg",
       "hasThumbnail": true,
@@ -179,8 +183,8 @@
       "status": "unpublished",
       "statusLabel": "Niedostępny online",
       "verifiedOnline": false,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:29:48.610Z"
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-02T00:14:53Z"
     },
     {
       "folder": "m001",
@@ -280,7 +284,7 @@
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T01:52:45+01:00"
+      "lastUpdated": "2026-12-02T01:53:41+01:00"
     },
     {
       "folder": "www01",
@@ -373,8 +377,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T12:25:53Z"
     },
     {
       "folder": "www02",
@@ -467,8 +471,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T13:16:31Z"
     },
     {
       "folder": "www03",
@@ -577,8 +581,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T14:35:42Z"
     },
     {
       "folder": "www04",
@@ -704,8 +708,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T15:34:56Z"
     },
     {
       "folder": "www05",
@@ -837,8 +841,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T16:17:04Z"
     },
     {
       "folder": "www06",
@@ -970,8 +974,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T16:42:25Z"
     },
     {
       "folder": "www07",
@@ -1103,8 +1107,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T17:08:48Z"
     },
     {
       "folder": "www08",
@@ -1229,8 +1233,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T17:37:09Z"
     },
     {
       "folder": "www09",
@@ -1358,8 +1362,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T18:13:56Z"
     },
     {
       "folder": "www11",
@@ -1508,8 +1512,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T18:55:36Z"
     },
     {
       "folder": "www13",
@@ -1640,8 +1644,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T19:17:10Z"
     },
     {
       "folder": "www14",
@@ -1790,8 +1794,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T19:50:29Z"
     },
     {
       "folder": "www15",
@@ -1945,8 +1949,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T20:29:42Z"
     },
     {
       "folder": "www16",
@@ -2113,8 +2117,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-29T20:53:16Z"
     },
     {
       "folder": "www17",
@@ -2365,8 +2369,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T11:59:21Z"
     },
     {
       "folder": "www18",
@@ -2506,8 +2510,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T13:43:42Z"
     },
     {
       "folder": "www19",
@@ -2649,8 +2653,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T15:30:09Z"
     },
     {
       "folder": "www20",
@@ -2790,8 +2794,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T15:58:55Z"
     },
     {
       "folder": "www21",
@@ -2956,8 +2960,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T16:38:26Z"
     },
     {
       "folder": "www22",
@@ -3126,8 +3130,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T17:20:07Z"
     },
     {
       "folder": "www23",
@@ -3374,8 +3378,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-11-30T18:44:50Z"
     },
     {
       "folder": "www28",
@@ -3574,8 +3578,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T16:00:15Z"
     },
     {
       "folder": "www30",
@@ -3719,8 +3723,375 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-01T21:07:29+01:00"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T17:42:02Z"
+    },
+    {
+      "folder": "www31",
+      "displayCode": "WWW31",
+      "title": "REKSIO FIGHT TEAM — Boks · Kickboxing PZKb · Kettlebell | Skarszewy & Starogard Gdański",
+      "description": "Stowarzyszenie REKSIO Fight Team Skarszewy — licencjonowany klub Polskiego Związku Kickboxingu. Boks, Kickboxing, Kettlebell, Fitness i sekcje dziecięce pod okiem Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www31/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www31",
+      "thumbnail": "portfolio/thumbnails/www31.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www31.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "GSAP",
+        "Motion & Lenis"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 52 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 31,
+          "sizeKB": 4789,
+          "children": [
+            "druzyna-worki.jpg",
+            "druzyna-worki.webp",
+            "favicon.svg",
+            "galeria-druzyna.jpg",
+            "galeria-druzyna.webp",
+            "galeria-dzieci.jpg",
+            "galeria-dzieci.webp",
+            "galeria-gromda-win.jpg"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 69,
+          "children": [
+            "base.css",
+            "components.css",
+            "layouts.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 12,
+          "sizeKB": 242,
+          "children": [
+            "app.js",
+            "config",
+            "data",
+            "modules",
+            "theme-init.js",
+            "vendor"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 14
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 2
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 4,
+        "jsFiles": 12,
+        "jsonFiles": 0,
+        "totalFiles": 49,
+        "totalSizeKB": 5115,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T23:23:43Z"
+    },
+    {
+      "folder": "www32",
+      "displayCode": "WWW32",
+      "title": "KOCIEWIE LIVE — wydarzenia w Kociewiu: koncerty, festiwale, teatr, sport",
+      "description": "Regionalny portal wydarzeń Kociewia: Starogard Gdański, Tczew, Pelplin, Gniew, Skarszewy i cały region. Sprawdzony kalendarz, mapa, filtry i linki do oficjalnych źródeł.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www32/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www32",
+      "thumbnail": "portfolio/thumbnails/www32.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www32.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "Motion & Lenis",
+        "Leaflet Maps",
+        "PWA",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Moduły administracyjne",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 80 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Moduły administracyjne",
+          "evidence": "Panel administracyjny, panel sprzedawcy lub moduł importu feedów"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "78 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 144,
+          "sizeKB": 17580,
+          "children": [
+            "fonts",
+            "icons",
+            "images",
+            "posters",
+            "vendor"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 10,
+          "sizeKB": 229,
+          "children": [
+            "base.css",
+            "calendar.css",
+            "components.css",
+            "fonts.css",
+            "layouts.css",
+            "map.css",
+            "pages.css",
+            "responsive.css"
+          ]
+        },
+        {
+          "name": "data/",
+          "type": "dir",
+          "fileCount": 6,
+          "sizeKB": 195,
+          "children": [
+            "categories.json",
+            "config.json",
+            "events.json",
+            "locations.json",
+            "news.json",
+            "sources.json"
+          ]
+        },
+        {
+          "name": "docs/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 3,
+          "children": [
+            "DATA_SOURCES.md"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 34,
+          "sizeKB": 296,
+          "children": [
+            "app.js",
+            "components",
+            "core",
+            "views"
+          ]
+        },
+        {
+          "name": "scripts/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 21,
+          "children": [
+            "build-pages.mjs",
+            "check-data.mjs",
+            "migrate-legacy.mjs"
+          ]
+        },
+        {
+          "name": "wydarzenia/",
+          "type": "dir",
+          "fileCount": 76,
+          "sizeKB": 534,
+          "children": [
+            "20-urodziny-kulturalni-czarna-woda-2026.html",
+            "34-bieg-kociewski-z-polpharma-starogard-2026.html",
+            "35-final-wosp-w-pelplinie-2027.html",
+            "aktywni-dla-stasia-kleszczewo-koscierskie-2026.html",
+            "byc-kobieta-spektakl-sck-starogard-2027.html",
+            "charytatywne-motomikolajki-starogard-2026.html",
+            "cysterski-jarmark-bozonarodzeniowy-pelplin-2026.html",
+            "cztery-pory-milowania-koncert-starogard-2026.html"
+          ]
+        },
+        {
+          "name": "404.html",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 6
+        },
+        {
+          "name": "manifest.webmanifest",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "robots.txt",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "sitemap.xml",
+          "type": "file",
+          "sizeKB": 35
+        }
+      ],
+      "stats": {
+        "htmlFiles": 78,
+        "cssFiles": 11,
+        "jsFiles": 39,
+        "jsonFiles": 6,
+        "totalFiles": 280,
+        "totalSizeKB": 18906,
+        "subpages": 78
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-01T23:58:20Z"
     }
   ]
 }

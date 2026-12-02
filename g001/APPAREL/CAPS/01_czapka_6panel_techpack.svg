@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" width="2400" height="1350">
+      <rect width="2400" height="1350" fill="#070608"/>
+      <text x="90" y="88" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FF5A1F" letter-spacing="4px">PRECIZION APPAREL TECHPACK // PRZ-APP-08</text>
+      <text x="90" y="152" font-family="Oswald" font-size="58" font-weight="700" fill="#F4F1EC">CZAPKA Z DASZKIEM — 6-PANEL STRUCTURED CAP</text>
+      <text x="90" y="192" font-family="Inter" font-size="22" fill="#A39D96">Gruby diagonal bawełniany 320 GSM · profilowany daszek z pomarańczowym spodem · haft 3D Puff</text>
+
+      <!-- Front View Box -->
+      <rect x="90" y="230" width="700" height="990" rx="22" fill="#0E0D13" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+      <text x="130" y="285" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#FFB15C">WIDOK PRZODU (FRONT VIEW)</text>
+      <g transform="translate(440,720)">
+      <path d="M -175 45 C -175 -135 175 -135 175 45 Z" fill="#111015" stroke="#383542" stroke-width="3.5"/>
+      <path d="M -175 45 Q 0 115 215 72 Q 115 135 -140 65 Z" fill="#0B0A0F" stroke="#383542" stroke-width="3.5"/>
+      <line x1="0" y1="-90" x2="0" y2="45" stroke="#383542" stroke-width="2"/>
+      <circle cx="0" cy="-92" r="8" fill="#FF5A1F"/>
+    </g><g transform="translate(440,680) scale(0.72)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FF5A1F" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#0A090E" stroke="#FF5A1F" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FF5A1F" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FFB15C"/>
+    </g>
+
+      <!-- Back View Box -->
+      <rect x="820" y="230" width="700" height="990" rx="22" fill="#0E0D13" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+      <text x="860" y="285" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#FFB15C">WIDOK TYŁU (BACK VIEW)</text>
+      <g transform="translate(1170,720)">
+      <path d="M -175 45 C -175 -135 175 -135 175 45 Z" fill="#111015" stroke="#383542" stroke-width="3.5"/>
+      <path d="M -175 45 Q 0 115 215 72 Q 115 135 -140 65 Z" fill="#0B0A0F" stroke="#383542" stroke-width="3.5"/>
+      <line x1="0" y1="-90" x2="0" y2="45" stroke="#383542" stroke-width="2"/>
+      <circle cx="0" cy="-92" r="8" fill="#FF5A1F"/>
+    </g><text x="1170" y="725" text-anchor="middle" font-family="JetBrains Mono" font-size="22" font-weight="700" fill="#FF5A1F">@PRECIZION2026</text>
+
+      <!-- Detail & Placement Box -->
+      <rect x="1550" y="230" width="760" height="590" rx="22" fill="#0E0D13" stroke="#FF5A1F" stroke-opacity="0.45" stroke-width="2"/>
+      <text x="1590" y="285" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#FF5A1F">HAFT 3D PUFF NA PANELU PRZEDNIM (WYS. 48 MM)</text>
+      <rect x="1590" y="310" width="680" height="260" rx="14" fill="#15131C"/><g transform="translate(1930,440) scale(1.45)">
+      <line x1="0" y1="-50" x2="0" y2="-40" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="0" y1="40" x2="0" y2="50" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="-50" y1="0" x2="-40" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <line x1="40" y1="0" x2="50" y2="0" stroke="#F4F1EC" stroke-width="2.2"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 1 56 0" fill="none" stroke="#FF5A1F" stroke-width="5"/></g>
+      <circle cx="0" cy="0" r="26" fill="#0A090E" stroke="#FF5A1F" stroke-width="5"/>
+      <g transform="rotate(-18)"><path d="M -56 0 A 56 16 0 0 0 56 0" fill="none" stroke="#FF5A1F" stroke-width="6.5"/></g>
+      <circle cx="0" cy="0" r="7" fill="#FFB15C"/>
+    </g>
+      <text x="1590" y="620" font-family="Oswald" font-size="28" font-weight="700" fill="#F4F1EC">SPECYFIKACJA UMIEJSCOWIENIA LOGO:</text>
+      <text x="1590" y="665" font-family="Inter" font-size="20" fill="#F4F1EC">• Front centralnie: wypukły haft 3D Puff sygnetu Singularity</text><text x="1590" y="705" font-family="Inter" font-size="20" fill="#F4F1EC">• Tył nad regulacją: płaski haft łukowy @PRECIZION2026</text><text x="1590" y="745" font-family="Inter" font-size="20" fill="#F4F1EC">• Spód daszka: kontrastowa tkanina Accretion Orange #FF5A1F</text><text x="1590" y="785" font-family="Inter" font-size="20" fill="#F4F1EC">• Wewnątrz: drukowane taśmy szwów z logo marki</text>
+
+      <!-- Colorways Box -->
+      <rect x="1550" y="845" width="760" height="375" rx="22" fill="#0E0D13" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+      <text x="1590" y="888" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#FFB15C">WARIANTY KOLORYSTYCZNE KOLEKCJI</text>
+      
+        <rect x="1590" y="905" width="210" height="125" rx="14" fill="#070608" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+        <text x="1606" y="1062" font-family="Oswald" font-size="22" font-weight="700" fill="#F4F1EC">VOID BLACK</text>
+        <text x="1606" y="1090" font-family="JetBrains Mono" font-size="16" fill="#A39D96">#070608</text>
+        <rect x="1825" y="905" width="210" height="125" rx="14" fill="#FF5A1F" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+        <text x="1841" y="1062" font-family="Oswald" font-size="22" font-weight="700" fill="#F4F1EC">ACCRETION ORANGE</text>
+        <text x="1841" y="1090" font-family="JetBrains Mono" font-size="16" fill="#A39D96">#FF5A1F</text>
+        <rect x="2060" y="905" width="210" height="125" rx="14" fill="#F4F1EC" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+        <text x="2076" y="1062" font-family="Oswald" font-size="22" font-weight="700" fill="#F4F1EC">STARDUST BONE</text>
+        <text x="2076" y="1090" font-family="JetBrains Mono" font-size="16" fill="#A39D96">#F4F1EC</text>
+    </svg>
