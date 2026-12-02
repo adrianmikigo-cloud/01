@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T17:59:39.841Z",
+  "generatedAt": "2026-12-02T18:09:05.012Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 29,
+    "totalDetected": 30,
     "publishedCount": 29,
-    "unpublishedCount": 0,
-    "thumbnailsCount": 29,
+    "unpublishedCount": 1,
+    "thumbnailsCount": 30,
     "skippedDirectories": [
       {
         "folder": "s001",
@@ -22,6 +22,10 @@
       },
       {
         "folder": "w01",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "WYNIKI_30_UJEC",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       }
     ]
@@ -428,6 +432,116 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-02T00:56:51Z"
+    },
+    {
+      "folder": "ujecia",
+      "displayCode": "UJECIA",
+      "title": "W OTCHŁANI PUSTKI — 30 ujęć | Portfolio wideo",
+      "description": "Portfolio 30 filmowych ujęć stworzonych wyłącznie z materiału W01: zbliżenia, akcja, ujęcia filmowe, efekty i przejścia. Oglądaj i pobieraj pliki MP4.",
+      "url": "https://adrianmikigo-cloud.github.io/01/ujecia/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/ujecia",
+      "thumbnail": "portfolio/thumbnails/ujecia.webp",
+      "thumbnailFallback": "portfolio/thumbnails/ujecia.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Integracje z API i danymi",
+        "Odtwarzacz multimediów i sesji"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 3 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 36,
+          "sizeKB": 1302,
+          "children": [
+            "app.js",
+            "contact-sheet.jpg",
+            "data.js",
+            "data.json",
+            "hero.jpg",
+            "style.css",
+            "thumbs"
+          ]
+        },
+        {
+          "name": "downloads/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 88172,
+          "children": [
+            "WYNIKI_30_UJEC.zip",
+            "WYNIKI_30_UJEC_dokumenty.zip"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 10
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 2,
+        "jsonFiles": 1,
+        "totalFiles": 37,
+        "totalSizeKB": 1312,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-02T18:07:44Z"
     },
     {
       "folder": "www01",
