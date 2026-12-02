@@ -24,6 +24,7 @@ const THUMB_DIR = path.join(REPO_ROOT, 'portfolio', 'thumbnails');
 function loadToolModule(pkgName) {
   const candidates = [
     path.join(REPO_ROOT, 'package.json'),
+    path.join(REPO_ROOT, 'portfolio', 'package.json'),
     '/tmp/render_tools/package.json',
   ];
   for (const pkgPath of candidates) {
