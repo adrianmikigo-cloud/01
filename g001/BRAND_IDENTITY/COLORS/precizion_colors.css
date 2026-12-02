@@ -1,0 +1,10 @@
+/* PRECIZION music — Official Brand Color Tokens (HEX / RGB) */
+:root {
+  --prz-singularity-void: #070608; /* RGB(7, 6, 8) | CMYK(75, 68, 65, 90) | Black 6 C */
+  --prz-obsidian-surface: #121116; /* RGB(18, 17, 22) | CMYK(73, 67, 58, 82) | 419 C */
+  --prz-basalt-architecture: #1A181E; /* RGB(26, 24, 30) | CMYK(70, 64, 54, 74) | 426 C */
+  --prz-accretion-orange: #FF5A1F; /* RGB(255, 90, 31) | CMYK(0, 76, 92, 0) | 1655 C */
+  --prz-solar-core-amber: #FFB15C; /* RGB(255, 177, 92) | CMYK(0, 35, 68, 0) | 1365 C */
+  --prz-stardust-bone: #F4F1EC; /* RGB(244, 241, 236) | CMYK(3, 3, 6, 0) | Warm Gray 1 C */
+  --prz-lunar-ash: #A39D96; /* RGB(163, 157, 150) | CMYK(36, 31, 34, 6) | Warm Gray 6 C */
+}

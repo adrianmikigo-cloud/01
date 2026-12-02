@@ -1,0 +1,56 @@
+name: Update Multimedia Portfolio Index
+
+on:
+  push:
+    branches:
+      - main
+    paths-ignore:
+      - 'www*/**'
+      - 'portfolio/**'
+      - 'multimedia/data/**'
+      - 'multimedia/thumbnails/**'
+      - 'index.html'
+      - 'README.md'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-media-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Setup Python & multimedia preview tools
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install preview extractors (Pillow, pypdfium2, mutagen, ffmpeg, ImageMagick)
+        run: |
+          sudo apt-get update -y
+          sudo apt-get install -y ffmpeg imagemagick
+          pip install --quiet Pillow pypdfium2 mutagen
+
+      - name: Scan repository multimedia (excluding www*) and generate previews
+        run: |
+          node multimedia/scripts/scan-media.js
+
+      - name: Commit updated media-index.json and thumbnails if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add multimedia/data/media-index.json multimedia/thumbnails/
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(multimedia): automatyczna aktualizacja media-index.json i miniatur"
+            git push origin HEAD:main
+          fi

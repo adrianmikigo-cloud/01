@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1500 500" width="1500" height="500">
+  
+  <g transform="translate(240,250) scale(1.65)">
+    
+    <!-- Outer faint telemetry orbit -->
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#F4F1EC" stroke-opacity="0.22" stroke-width="1.6" stroke-dasharray="4 6"/>
+    <!-- Precision reticle ticks -->
+    <line x1="0" y1="-88" x2="0" y2="-72" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="0" y1="72" x2="0" y2="88" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="-88" y1="0" x2="-72" y2="0" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="72" y1="0" x2="88" y2="0" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Back half of tilted accretion disk (-18 deg) -->
+    <g transform="rotate(-18)">
+      <path d="M -96 0 A 96 28 0 0 1 96 0" fill="none" stroke="#FF5A1F" stroke-width="7.5" stroke-linecap="round" opacity="0.88"/>
+    </g>
+    <!-- Event Horizon Central Sphere -->
+    <circle cx="0" cy="0" r="46" fill="#0A0A0D" stroke="#FF5A1F" stroke-width="8"/>
+    <!-- Front half of tilted accretion disk slicing across front of black hole -->
+    <g transform="rotate(-18)">
+      <path d="M -96 0 A 96 28 0 0 0 96 0" fill="none" stroke="#FF5A1F" stroke-width="10.5" stroke-linecap="round"/>
+      <circle cx="-96" cy="0" r="4.5" fill="#FFB15C"/>
+      <circle cx="96" cy="0" r="4.5" fill="#FFB15C"/>
+    </g>
+    <!-- Singularity Core -->
+    <circle cx="0" cy="0" r="12" fill="#FFB15C"/>
+  </g>
+  <text x="470" y="285" font-family="Oswald" font-weight="700" font-size="168" letter-spacing="9px" fill="#F4F1EC">PRECI<tspan fill="#FF5A1F">Z</tspan>ION</text>
+  <text x="476" y="345" font-family="JetBrains Mono" font-weight="700" font-size="30" letter-spacing="16px" fill="#FF5A1F">GRAWITACJA SŁÓW</text>
+</svg>

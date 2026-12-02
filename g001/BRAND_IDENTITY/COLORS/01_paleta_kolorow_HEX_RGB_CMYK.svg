@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1400" width="2400" height="1400">
+  
+  <defs>
+    <linearGradient id="col_acc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5A1F"/>
+      <stop offset="55%" stop-color="#FF7838"/>
+      <stop offset="100%" stop-color="#FFB15C"/>
+    </linearGradient>
+    <radialGradient id="col_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#FF5A1F" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070608" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="col_bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#15131B"/>
+      <stop offset="100%" stop-color="#070608"/>
+    </radialGradient>
+    <linearGradient id="col_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16141C"/>
+      <stop offset="100%" stop-color="#0C0B10"/>
+    </linearGradient>
+  </defs>
+  <rect width="2400" height="1400" fill="#070608"/>
+  <text x="100" y="95" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FF5A1F" letter-spacing="5px">PRECIZION MUSIC // SYSTEM KOLORYSTYCZNY MARKI (WEB · PRINT · PANTONE)</text>
+  <text x="100" y="165" font-family="Oswald" font-size="64" font-weight="700" fill="#F4F1EC">OFICJALNA PALETA BARW — HEX / RGB / CMYK / PANTONE</text>
+
+  <g transform="translate(100, 235)">
+    <rect x="0" y="0" width="296" height="760" rx="22" fill="#111015" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="14" y="14" width="268" height="410" rx="14" fill="#070608" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="34" y="392" font-family="Oswald" font-weight="700" font-size="38" fill="#F4F1EC">#070608</text>
+    <text x="24" y="475" font-family="Oswald" font-weight="700" font-size="28" fill="#F4F1EC">SINGULARITY VOID</text>
+    <text x="24" y="510" font-family="Inter" font-weight="500" font-size="17" fill="#FF5A1F">Tło główne (60%)</text>
+    <line x1="24" y1="535" x2="272" y2="535" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="24" y="575" font-family="JetBrains Mono" font-size="17" fill="#A39D96">HEX: <tspan fill="#F4F1EC">#070608</tspan></text>
+    <text x="24" y="612" font-family="JetBrains Mono" font-size="17" fill="#A39D96">RGB: <tspan fill="#F4F1EC">7, 6, 8</tspan></text>
+    <text x="24" y="649" font-family="JetBrains Mono" font-size="17" fill="#A39D96">CMYK: <tspan fill="#F4F1EC">75, 68, 65, 90</tspan></text>
+    <text x="24" y="686" font-family="JetBrains Mono" font-size="17" fill="#A39D96">PMS: <tspan fill="#FFB15C">Black 6 C</tspan></text>
+  </g>
+  <g transform="translate(418, 235)">
+    <rect x="0" y="0" width="296" height="760" rx="22" fill="#111015" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="14" y="14" width="268" height="410" rx="14" fill="#121116" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="34" y="392" font-family="Oswald" font-weight="700" font-size="38" fill="#F4F1EC">#121116</text>
+    <text x="24" y="475" font-family="Oswald" font-weight="700" font-size="28" fill="#F4F1EC">OBSIDIAN SURFACE</text>
+    <text x="24" y="510" font-family="Inter" font-weight="500" font-size="17" fill="#FF5A1F">Karty i moduły UI (15%)</text>
+    <line x1="24" y1="535" x2="272" y2="535" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="24" y="575" font-family="JetBrains Mono" font-size="17" fill="#A39D96">HEX: <tspan fill="#F4F1EC">#121116</tspan></text>
+    <text x="24" y="612" font-family="JetBrains Mono" font-size="17" fill="#A39D96">RGB: <tspan fill="#F4F1EC">18, 17, 22</tspan></text>
+    <text x="24" y="649" font-family="JetBrains Mono" font-size="17" fill="#A39D96">CMYK: <tspan fill="#F4F1EC">73, 67, 58, 82</tspan></text>
+    <text x="24" y="686" font-family="JetBrains Mono" font-size="17" fill="#A39D96">PMS: <tspan fill="#FFB15C">419 C</tspan></text>
+  </g>
+  <g transform="translate(736, 235)">
+    <rect x="0" y="0" width="296" height="760" rx="22" fill="#111015" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="14" y="14" width="268" height="410" rx="14" fill="#1A181E" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="34" y="392" font-family="Oswald" font-weight="700" font-size="38" fill="#F4F1EC">#1A181E</text>
+    <text x="24" y="475" font-family="Oswald" font-weight="700" font-size="28" fill="#F4F1EC">BASALT ARCHITECTURE</text>
+    <text x="24" y="510" font-family="Inter" font-weight="500" font-size="17" fill="#FF5A1F">Kontenery / odzież grafit (5%)</text>
+    <line x1="24" y1="535" x2="272" y2="535" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="24" y="575" font-family="JetBrains Mono" font-size="17" fill="#A39D96">HEX: <tspan fill="#F4F1EC">#1A181E</tspan></text>
+    <text x="24" y="612" font-family="JetBrains Mono" font-size="17" fill="#A39D96">RGB: <tspan fill="#F4F1EC">26, 24, 30</tspan></text>
+    <text x="24" y="649" font-family="JetBrains Mono" font-size="17" fill="#A39D96">CMYK: <tspan fill="#F4F1EC">70, 64, 54, 74</tspan></text>
+    <text x="24" y="686" font-family="JetBrains Mono" font-size="17" fill="#A39D96">PMS: <tspan fill="#FFB15C">426 C</tspan></text>
+  </g>
+  <g transform="translate(1054, 235)">
+    <rect x="0" y="0" width="296" height="760" rx="22" fill="#111015" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="14" y="14" width="268" height="410" rx="14" fill="#FF5A1F" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="34" y="392" font-family="Oswald" font-weight="700" font-size="38" fill="#070608">#FF5A1F</text>
+    <text x="24" y="475" font-family="Oswald" font-weight="700" font-size="28" fill="#F4F1EC">ACCRETION ORANGE</text>
+    <text x="24" y="510" font-family="Inter" font-weight="500" font-size="17" fill="#FF5A1F">Akcent główny / energia (10%)</text>
+    <line x1="24" y1="535" x2="272" y2="535" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="24" y="575" font-family="JetBrains Mono" font-size="17" fill="#A39D96">HEX: <tspan fill="#F4F1EC">#FF5A1F</tspan></text>
+    <text x="24" y="612" font-family="JetBrains Mono" font-size="17" fill="#A39D96">RGB: <tspan fill="#F4F1EC">255, 90, 31</tspan></text>
+    <text x="24" y="649" font-family="JetBrains Mono" font-size="17" fill="#A39D96">CMYK: <tspan fill="#F4F1EC">0, 76, 92, 0</tspan></text>
+    <text x="24" y="686" font-family="JetBrains Mono" font-size="17" fill="#A39D96">PMS: <tspan fill="#FFB15C">1655 C</tspan></text>
+  </g>
+  <g transform="translate(1372, 235)">
+    <rect x="0" y="0" width="296" height="760" rx="22" fill="#111015" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="14" y="14" width="268" height="410" rx="14" fill="#FFB15C" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="34" y="392" font-family="Oswald" font-weight="700" font-size="38" fill="#070608">#FFB15C</text>
+    <text x="24" y="475" font-family="Oswald" font-weight="700" font-size="28" fill="#F4F1EC">SOLAR CORE AMBER</text>
+    <text x="24" y="510" font-family="Inter" font-weight="500" font-size="17" fill="#FF5A1F">Światło osobliwości (4%)</text>
+    <line x1="24" y1="535" x2="272" y2="535" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="24" y="575" font-family="JetBrains Mono" font-size="17" fill="#A39D96">HEX: <tspan fill="#F4F1EC">#FFB15C</tspan></text>
+    <text x="24" y="612" font-family="JetBrains Mono" font-size="17" fill="#A39D96">RGB: <tspan fill="#F4F1EC">255, 177, 92</tspan></text>
+    <text x="24" y="649" font-family="JetBrains Mono" font-size="17" fill="#A39D96">CMYK: <tspan fill="#F4F1EC">0, 35, 68, 0</tspan></text>
+    <text x="24" y="686" font-family="JetBrains Mono" font-size="17" fill="#A39D96">PMS: <tspan fill="#FFB15C">1365 C</tspan></text>
+  </g>
+  <g transform="translate(1690, 235)">
+    <rect x="0" y="0" width="296" height="760" rx="22" fill="#111015" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="14" y="14" width="268" height="410" rx="14" fill="#F4F1EC" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="34" y="392" font-family="Oswald" font-weight="700" font-size="38" fill="#070608">#F4F1EC</text>
+    <text x="24" y="475" font-family="Oswald" font-weight="700" font-size="28" fill="#F4F1EC">STARDUST BONE</text>
+    <text x="24" y="510" font-family="Inter" font-weight="500" font-size="17" fill="#FF5A1F">Typografia główna / jasne tło (4%)</text>
+    <line x1="24" y1="535" x2="272" y2="535" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="24" y="575" font-family="JetBrains Mono" font-size="17" fill="#A39D96">HEX: <tspan fill="#F4F1EC">#F4F1EC</tspan></text>
+    <text x="24" y="612" font-family="JetBrains Mono" font-size="17" fill="#A39D96">RGB: <tspan fill="#F4F1EC">244, 241, 236</tspan></text>
+    <text x="24" y="649" font-family="JetBrains Mono" font-size="17" fill="#A39D96">CMYK: <tspan fill="#F4F1EC">3, 3, 6, 0</tspan></text>
+    <text x="24" y="686" font-family="JetBrains Mono" font-size="17" fill="#A39D96">PMS: <tspan fill="#FFB15C">Warm Gray 1 C</tspan></text>
+  </g>
+  <g transform="translate(2008, 235)">
+    <rect x="0" y="0" width="296" height="760" rx="22" fill="#111015" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+    <rect x="14" y="14" width="268" height="410" rx="14" fill="#A39D96" stroke="#FFFFFF" stroke-opacity="0.12"/>
+    <text x="34" y="392" font-family="Oswald" font-weight="700" font-size="38" fill="#070608">#A39D96</text>
+    <text x="24" y="475" font-family="Oswald" font-weight="700" font-size="28" fill="#F4F1EC">LUNAR ASH</text>
+    <text x="24" y="510" font-family="Inter" font-weight="500" font-size="17" fill="#FF5A1F">Metadane i opisy techniczne (2%)</text>
+    <line x1="24" y1="535" x2="272" y2="535" stroke="#FFFFFF" stroke-opacity="0.1"/>
+    <text x="24" y="575" font-family="JetBrains Mono" font-size="17" fill="#A39D96">HEX: <tspan fill="#F4F1EC">#A39D96</tspan></text>
+    <text x="24" y="612" font-family="JetBrains Mono" font-size="17" fill="#A39D96">RGB: <tspan fill="#F4F1EC">163, 157, 150</tspan></text>
+    <text x="24" y="649" font-family="JetBrains Mono" font-size="17" fill="#A39D96">CMYK: <tspan fill="#F4F1EC">36, 31, 34, 6</tspan></text>
+    <text x="24" y="686" font-family="JetBrains Mono" font-size="17" fill="#A39D96">PMS: <tspan fill="#FFB15C">Warm Gray 6 C</tspan></text>
+  </g>
+  <!-- Proportion Bar -->
+  <text x="100" y="1080" font-family="Oswald" font-size="32" font-weight="700" fill="#F4F1EC" letter-spacing="2px">BALANS EKSPOZYCJI KOLORÓW W MATERIAŁACH MARKI (ZASADA NOKTURNU 80 / 14 / 6)</text>
+  <rect x="100" y="1115" width="1320" height="70" rx="12" fill="#070608" stroke="#FFFFFF" stroke-opacity="0.25"/>
+  <rect x="1430" y="1115" width="420" height="70" rx="12" fill="#121116" stroke="#FFFFFF" stroke-opacity="0.18"/>
+  <rect x="1860" y="1115" width="240" height="70" rx="12" fill="#FF5A1F"/>
+  <rect x="2110" y="1115" width="90" height="70" rx="12" fill="#FFB15C"/>
+  <rect x="2210" y="1115" width="90" height="70" rx="12" fill="#F4F1EC"/>
+  <text x="130" y="1158" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#F4F1EC">60% SINGULARITY VOID</text>
+  <text x="1455" y="1158" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#A39D96">20% OBSIDIAN/BASALT</text>
+  <text x="1882" y="1158" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#070608">10% ORANGE</text>
+  <text x="100" y="1255" font-family="Inter" font-size="22" fill="#A39D96">Kontrast WCAG 2.1 AAA: Stardust Bone (#F4F1EC) na Singularity Void (#070608) osiąga współczynnik 17.8:1 · Accretion Orange (#FF5A1F) osiąga 6.4:1 (AA Large/UI).</text>
+</svg>

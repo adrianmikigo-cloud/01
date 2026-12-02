@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1500" width="2400" height="1500">
+  
+  <defs>
+    <linearGradient id="cmp_acc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5A1F"/>
+      <stop offset="55%" stop-color="#FF7838"/>
+      <stop offset="100%" stop-color="#FFB15C"/>
+    </linearGradient>
+    <radialGradient id="cmp_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#FF5A1F" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070608" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cmp_bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#15131B"/>
+      <stop offset="100%" stop-color="#070608"/>
+    </radialGradient>
+    <linearGradient id="cmp_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16141C"/>
+      <stop offset="100%" stop-color="#0C0B10"/>
+    </linearGradient>
+  </defs>
+  <rect width="2400" height="1500" fill="#070608"/>
+  <!-- Header -->
+  <text x="100" y="95" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FF5A1F" letter-spacing="5px">PRECIZION MUSIC // BRAND IDENTITY PHASE 01 · EKSPLORACJA KONCEPCJI LOGO</text>
+  <text x="100" y="165" font-family="Oswald" font-size="64" font-weight="700" fill="#F4F1EC" letter-spacing="2px">PORÓWNANIE 3 KONCEPCJI ZNAKU I WYBÓR SYSTEMU GŁÓWNEGO</text>
+  <line x1="100" y1="200" x2="2300" y2="200" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+
+  <!-- Card 1: WINNER -->
+  <rect x="100" y="245" width="700" height="860" rx="24" fill="url(#cmp_card)" stroke="#FF5A1F" stroke-width="3"/>
+  <rect x="135" y="280" width="290" height="40" rx="20" fill="#FF5A1F"/>
+  <text x="280" y="307" text-anchor="middle" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#070608" letter-spacing="2px">WYBRANA KONCEPCJA #01</text>
+  
+  <g transform="translate(450,505) scale(1.35)">
+    <circle cx="0" cy="0" r="108" fill="url(#cmp_glow)"/>
+    <!-- Outer faint telemetry orbit -->
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#F4F1EC" stroke-opacity="0.22" stroke-width="1.6" stroke-dasharray="4 6"/>
+    <!-- Precision reticle ticks -->
+    <line x1="0" y1="-88" x2="0" y2="-72" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="0" y1="72" x2="0" y2="88" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="-88" y1="0" x2="-72" y2="0" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="72" y1="0" x2="88" y2="0" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Back half of tilted accretion disk (-18 deg) -->
+    <g transform="rotate(-18)">
+      <path d="M -96 0 A 96 28 0 0 1 96 0" fill="none" stroke="url(#cmp_acc)" stroke-width="7.5" stroke-linecap="round" opacity="0.88"/>
+    </g>
+    <!-- Event Horizon Central Sphere -->
+    <circle cx="0" cy="0" r="46" fill="#070608" stroke="url(#cmp_acc)" stroke-width="8"/>
+    <!-- Front half of tilted accretion disk slicing across front of black hole -->
+    <g transform="rotate(-18)">
+      <path d="M -96 0 A 96 28 0 0 0 96 0" fill="none" stroke="url(#cmp_acc)" stroke-width="10.5" stroke-linecap="round"/>
+      <circle cx="-96" cy="0" r="4.5" fill="#FFB15C"/>
+      <circle cx="96" cy="0" r="4.5" fill="#FFB15C"/>
+    </g>
+    <!-- Singularity Core -->
+    <circle cx="0" cy="0" r="12" fill="#FFB15C"/>
+  </g>
+  
+  <g>
+    <text x="450" y="725" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="84" letter-spacing="5px" fill="#F4F1EC">PRECI<tspan fill="#FF5A1F">Z</tspan>ION</text>
+    <text x="450" y="754" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="19" letter-spacing="6px" fill="#FFB15C">MUSIC</text>
+  </g>
+  <line x1="145" y1="800" x2="755" y2="800" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="145" y="848" font-family="Oswald" font-size="32" font-weight="700" fill="#F4F1EC">KONCEPT A: SINGULARITY RETICLE</text>
+  <text x="145" y="888" font-family="Inter" font-size="20" fill="#A39D96">Ewolucja istniejącego symbolu kanału @PRECIZION2026:</text>
+  <text x="145" y="920" font-family="Inter" font-size="20" fill="#A39D96">horyzont zdarzeń czarnej dziury (-18°) + siatka celownicza</text>
+  <text x="145" y="952" font-family="Inter" font-size="20" fill="#A39D96">precyzji akustycznej i cięta litera „Z” w logotypie.</text>
+  <text x="145" y="1010" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#4ADE80">OCENA AGENCJI: 9.8 / 10 (REKOMENDACJA MASTER)</text>
+  <text x="145" y="1045" font-family="Inter" font-size="18" fill="#F4F1EC">✓ 100% ciągłości z „Grawitacją” i „Czarną dziurą”</text>
+  <text x="145" y="1075" font-family="Inter" font-size="18" fill="#F4F1EC">✓ Idealny pod haft 3D, sitodruk, metki i favicon 16px</text>
+
+  <!-- Card 2: Concept B -->
+  <rect x="850" y="245" width="700" height="860" rx="24" fill="url(#cmp_card)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <rect x="885" y="280" width="210" height="40" rx="20" fill="#1E1C24"/>
+  <text x="990" y="307" text-anchor="middle" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#A39D96" letter-spacing="2px">KONCEPCJA #02</text>
+  <!-- Acoustic Pulse P Mark -->
+  <g transform="translate(1200,505)">
+    <circle cx="0" cy="0" r="105" fill="none" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="2"/>
+    <rect x="-68" y="-75" width="14" height="150" rx="7" fill="#FF5A1F"/>
+    <rect x="-40" y="-92" width="14" height="184" rx="7" fill="#FFB15C"/>
+    <rect x="-12" y="-65" width="14" height="92" rx="7" fill="#F4F1EC"/>
+    <rect x="16" y="-80" width="14" height="118" rx="7" fill="#FF5A1F"/>
+    <rect x="44" y="-52" width="14" height="68" rx="7" fill="#FFB15C"/>
+  </g>
+  <text x="1200" y="725" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="84" letter-spacing="5px" fill="#F4F1EC">PRECIZION</text>
+  <text x="1200" y="754" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="19" letter-spacing="13px" fill="#A39D96">AUDIO WAVE</text>
+  <line x1="895" y1="800" x2="1505" y2="800" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="895" y="848" font-family="Oswald" font-size="32" font-weight="700" fill="#F4F1EC">KONCEPT B: ACOUSTIC PULSE „P”</text>
+  <text x="895" y="888" font-family="Inter" font-size="20" fill="#A39D96">Pionowe pręty widma akustycznego układające się</text>
+  <text x="895" y="920" font-family="Inter" font-size="20" fill="#A39D96">w geometryczną literę P. Bezpośrednie skojarzenie</text>
+  <text x="895" y="952" font-family="Inter" font-size="20" fill="#A39D96">z equalizerem i streamingiem audio.</text>
+  <text x="895" y="1010" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#FFB15C">OCENA AGENCJI: 7.9 / 10 (MOTYW POMOCNICZY)</text>
+  <text x="895" y="1045" font-family="Inter" font-size="18" fill="#A39D96">✓ Czytelny kod muzyczny — włączony jako Brand Pattern</text>
+  <text x="895" y="1075" font-family="Inter" font-size="18" fill="#A39D96">– Mniejsza unikalność na tle aplikacji streamingowych</text>
+
+  <!-- Card 3: Concept C -->
+  <rect x="1600" y="245" width="700" height="860" rx="24" fill="url(#cmp_card)" stroke="#FFFFFF" stroke-opacity="0.14" stroke-width="2"/>
+  <rect x="1635" y="280" width="210" height="40" rx="20" fill="#1E1C24"/>
+  <text x="1740" y="307" text-anchor="middle" font-family="JetBrains Mono" font-size="16" font-weight="700" fill="#A39D96" letter-spacing="2px">KONCEPCJA #03</text>
+  <!-- Brutalist Z-Slash Monolith -->
+  <g transform="translate(1950,505)">
+    <rect x="-86" y="-86" width="172" height="172" rx="18" fill="none" stroke="#F4F1EC" stroke-width="10"/>
+    <path d="M -52 -48 L 52 -48 L -52 48 L 52 48" fill="none" stroke="#FF5A1F" stroke-width="16" stroke-linecap="square" stroke-linejoin="miter"/>
+    <line x1="-68" y1="0" x2="68" y2="0" stroke="#FFB15C" stroke-width="4"/>
+  </g>
+  <text x="1950" y="725" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="84" letter-spacing="5px" fill="#F4F1EC">PRECIZION</text>
+  <text x="1950" y="754" text-anchor="middle" font-family="JetBrains Mono" font-weight="700" font-size="19" letter-spacing="13px" fill="#A39D96">MONOLITH</text>
+  <line x1="1645" y1="800" x2="2255" y2="800" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="1645" y="848" font-family="Oswald" font-size="32" font-weight="700" fill="#F4F1EC">KONCEPT C: BRUTALIST Z-MONOLITH</text>
+  <text x="1645" y="888" font-family="Inter" font-size="20" fill="#A39D96">Surowa architektoniczna rama z monumentalną literą Z</text>
+  <text x="1645" y="920" font-family="Inter" font-size="20" fill="#A39D96">przeciętą osią horyzontu. Bardzo mocny charakter</text>
+  <text x="1645" y="952" font-family="Inter" font-size="20" fill="#A39D96">streetwearowy i industrialny.</text>
+  <text x="1645" y="1010" font-family="JetBrains Mono" font-size="18" font-weight="700" fill="#FFB15C">OCENA AGENCJI: 8.4 / 10 (ZAADAPTOWANY DO MONOGRAMU)</text>
+  <text x="1645" y="1045" font-family="Inter" font-size="18" fill="#A39D96">✓ Świetny na żakardowe wszywki — włączony jako Monogram PZ</text>
+  <text x="1645" y="1075" font-family="Inter" font-size="18" fill="#A39D96">– Zbyt odległy od istniejącego znaku kanału YouTube</text>
+
+  <!-- Decision Matrix Footer -->
+  <rect x="100" y="1150" width="2200" height="260" rx="20" fill="#100F14" stroke="#FFFFFF" stroke-opacity="0.1"/>
+  <text x="150" y="1208" font-family="Oswald" font-size="30" font-weight="700" fill="#FF5A1F" letter-spacing="2px">UZASADNIENIE WYBORU DYREKTORA KREATYWNEGO</text>
+  <text x="150" y="1255" font-family="Inter" font-size="22" fill="#F4F1EC">Koncepcja #01 (Singularity Reticle) zachowuje 100% autentycznego DNA kanału PRECIZION music (@PRECIZION2026) — pomarańczowy pierścień</text>
+  <text x="150" y="1290" font-family="Inter" font-size="22" fill="#F4F1EC">akrecji wokół czarnej dziury pod kątem -18° — jednocześnie podnosząc go do rangi kompletnego systemu luksusowego: dodano optyczną okluzję</text>
+  <text x="150" y="1325" font-family="Inter" font-size="22" fill="#F4F1EC">pierścienia przed horyzontem zdarzeń, 4 znaczniki kalibracji precyzji (Reticle Ticks) oraz dedykowaną geometrię logotypu Oswald Heavy z akcentem „Z”.</text>
+  <text x="150" y="1370" font-family="JetBrains Mono" font-size="18" fill="#FFB15C">STATUS: ZATWIERDZONY SYSTEM IDENTYFIKACJI WIZUALNEJ · WSZYSTKIE 10 WARIANTÓW WYGENEROWANE PONIŻEJ</text>
+</svg>

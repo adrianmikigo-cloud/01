@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2400 1350" width="2400" height="1350">
+  
+  <defs>
+    <linearGradient id="mu_acc" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF5A1F"/>
+      <stop offset="55%" stop-color="#FF7838"/>
+      <stop offset="100%" stop-color="#FFB15C"/>
+    </linearGradient>
+    <radialGradient id="mu_glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FF5A1F" stop-opacity="0.38"/>
+      <stop offset="55%" stop-color="#FF5A1F" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#070608" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="mu_bg" cx="50%" cy="45%" r="70%">
+      <stop offset="0%" stop-color="#15131B"/>
+      <stop offset="100%" stop-color="#070608"/>
+    </radialGradient>
+    <linearGradient id="mu_card" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#16141C"/>
+      <stop offset="100%" stop-color="#0C0B10"/>
+    </linearGradient>
+  </defs>
+  <rect width="2400" height="1350" fill="#070608"/>
+  <text x="100" y="95" font-family="JetBrains Mono" font-size="20" font-weight="700" fill="#FF5C5C" letter-spacing="5px">PRECIZION MUSIC // KONTROLA SPÓJNOŚCI · ZAKAZANE MODYFIKACJE</text>
+  <text x="100" y="162" font-family="Oswald" font-size="60" font-weight="700" fill="#F4F1EC">NIEDOZWOLONE ZASTOSOWANIA LOGO (DON’TS)</text>
+
+  <rect x="100" y="240" width="510" height="450" rx="20" fill="#111016" stroke="#FF5C5C" stroke-opacity="0.45" stroke-width="2"/>
+  <g transform="translate(350,415) scale(1.45,0.62)"><text text-anchor="middle" font-family="Oswald" font-weight="700" font-size="76" fill="#F4F1EC">PRECIZION</text></g>
+  <line x1="130" y1="270" x2="180" y2="320" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <line x1="180" y1="270" x2="130" y2="320" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <text x="130" y="645" font-family="JetBrains Mono" font-size="17" font-weight="700" fill="#FF5C5C">01. ZAKAZ ROZCIĄGANIA I DEFORMACJI</text>
+  <rect x="660" y="240" width="510" height="450" rx="20" fill="#111016" stroke="#FF5C5C" stroke-opacity="0.45" stroke-width="2"/>
+  
+  <g transform="translate(890,405) scale(0.95)">
+    
+    <!-- Outer faint telemetry orbit -->
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#F4F1EC" stroke-opacity="0.22" stroke-width="1.6" stroke-dasharray="4 6"/>
+    <!-- Precision reticle ticks -->
+    <line x1="0" y1="-88" x2="0" y2="-72" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="0" y1="72" x2="0" y2="88" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="-88" y1="0" x2="-72" y2="0" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="72" y1="0" x2="88" y2="0" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Back half of tilted accretion disk (-18 deg) -->
+    <g transform="rotate(42)">
+      <path d="M -96 0 A 96 28 0 0 1 96 0" fill="none" stroke="#FF5A1F" stroke-width="7.5" stroke-linecap="round" opacity="0.88"/>
+    </g>
+    <!-- Event Horizon Central Sphere -->
+    <circle cx="0" cy="0" r="46" fill="#070608" stroke="#FF5A1F" stroke-width="8"/>
+    <!-- Front half of tilted accretion disk slicing across front of black hole -->
+    <g transform="rotate(42)">
+      <path d="M -96 0 A 96 28 0 0 0 96 0" fill="none" stroke="#FF5A1F" stroke-width="10.5" stroke-linecap="round"/>
+      <circle cx="-96" cy="0" r="4.5" fill="#FFB15C"/>
+      <circle cx="96" cy="0" r="4.5" fill="#FFB15C"/>
+    </g>
+    <!-- Singularity Core -->
+    <circle cx="0" cy="0" r="12" fill="#FFB15C"/>
+  </g>
+  <line x1="690" y1="270" x2="740" y2="320" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <line x1="740" y1="270" x2="690" y2="320" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <text x="690" y="645" font-family="JetBrains Mono" font-size="17" font-weight="700" fill="#FF5C5C">02. ZAKAZ ZMIANY KĄTA PIERŚCIENIA (-18°)</text>
+  <rect x="1220" y="240" width="510" height="450" rx="20" fill="#111016" stroke="#FF5C5C" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="1480" y="425" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="78" fill="#00FFEA">PRECI<tspan fill="#FF00FF">Z</tspan>ION</text>
+  <line x1="1250" y1="270" x2="1300" y2="320" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1300" y1="270" x2="1250" y2="320" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <text x="1250" y="645" font-family="JetBrains Mono" font-size="17" font-weight="700" fill="#FF5C5C">03. ZAKAZ OBCYCH KOLORÓW (NP. NEON CYAN)</text>
+  <rect x="1780" y="240" width="510" height="450" rx="20" fill="#111016" stroke="#FF5C5C" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="2030" y="425" text-anchor="middle" font-family="DejaVu Serif" font-weight="700" font-size="64" fill="#F4F1EC">Precizion Music</text>
+  <line x1="1810" y1="270" x2="1860" y2="320" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1860" y1="270" x2="1810" y2="320" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <text x="1810" y="645" font-family="JetBrains Mono" font-size="17" font-weight="700" fill="#FF5C5C">04. ZAKAZ ZMIANY FONTU NA SZERYFOWY</text>
+  <rect x="100" y="760" width="510" height="450" rx="20" fill="#111016" stroke="#FF5C5C" stroke-opacity="0.45" stroke-width="2"/>
+  <rect x="130" y="790" width="440" height="250" rx="14" fill="#FF6A2B"/><text x="350" y="935" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="76" fill="#FF5A1F">PRECIZION</text>
+  <line x1="130" y1="790" x2="180" y2="840" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <line x1="180" y1="790" x2="130" y2="840" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <text x="130" y="1165" font-family="JetBrains Mono" font-size="17" font-weight="700" fill="#FF5C5C">05. ZAKAZ NISKIEGO KONTRASTU TŁA</text>
+  <rect x="660" y="760" width="510" height="450" rx="20" fill="#111016" stroke="#FF5C5C" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="898" y="943" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="78" fill="#FF5A1F" opacity="0.8">PRECIZION</text><text x="890" y="935" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="78" fill="#F4F1EC">PRECIZION</text>
+  <line x1="690" y1="790" x2="740" y2="840" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <line x1="740" y1="790" x2="690" y2="840" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <text x="690" y="1165" font-family="JetBrains Mono" font-size="17" font-weight="700" fill="#FF5C5C">06. ZAKAZ AGRESYWNYCH CIENI DROP-SHADOW</text>
+  <rect x="1220" y="760" width="510" height="450" rx="20" fill="#111016" stroke="#FF5C5C" stroke-opacity="0.45" stroke-width="2"/>
+  <text x="1480" y="935" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="78" fill="none" stroke="#FFB15C" stroke-width="3">PRECIZION</text>
+  <line x1="1250" y1="790" x2="1300" y2="840" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1300" y1="790" x2="1250" y2="840" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <text x="1250" y="1165" font-family="JetBrains Mono" font-size="17" font-weight="700" fill="#FF5C5C">07. ZAKAZ OBRYSÓW (OUTLINE) WOKÓŁ LITER</text>
+  <rect x="1780" y="760" width="510" height="450" rx="20" fill="#111016" stroke="#FF5C5C" stroke-opacity="0.45" stroke-width="2"/>
+  
+  <g transform="translate(2150,915) scale(0.72)">
+    
+    <!-- Outer faint telemetry orbit -->
+    <circle cx="0" cy="0" r="78" fill="none" stroke="#F4F1EC" stroke-opacity="0.22" stroke-width="1.6" stroke-dasharray="4 6"/>
+    <!-- Precision reticle ticks -->
+    <line x1="0" y1="-88" x2="0" y2="-72" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="0" y1="72" x2="0" y2="88" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="-88" y1="0" x2="-72" y2="0" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <line x1="72" y1="0" x2="88" y2="0" stroke="#F4F1EC" stroke-width="2.8" stroke-linecap="round"/>
+    <!-- Back half of tilted accretion disk (-18 deg) -->
+    <g transform="rotate(-18)">
+      <path d="M -96 0 A 96 28 0 0 1 96 0" fill="none" stroke="#FF5A1F" stroke-width="7.5" stroke-linecap="round" opacity="0.88"/>
+    </g>
+    <!-- Event Horizon Central Sphere -->
+    <circle cx="0" cy="0" r="46" fill="#070608" stroke="#FF5A1F" stroke-width="8"/>
+    <!-- Front half of tilted accretion disk slicing across front of black hole -->
+    <g transform="rotate(-18)">
+      <path d="M -96 0 A 96 28 0 0 0 96 0" fill="none" stroke="#FF5A1F" stroke-width="10.5" stroke-linecap="round"/>
+      <circle cx="-96" cy="0" r="4.5" fill="#FFB15C"/>
+      <circle cx="96" cy="0" r="4.5" fill="#FFB15C"/>
+    </g>
+    <!-- Singularity Core -->
+    <circle cx="0" cy="0" r="12" fill="#FFB15C"/>
+  </g><text x="1940" y="935" text-anchor="middle" font-family="Oswald" font-weight="700" font-size="62" fill="#F4F1EC">PRECIZION</text>
+  <line x1="1810" y1="790" x2="1860" y2="840" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <line x1="1860" y1="790" x2="1810" y2="840" stroke="#FF5C5C" stroke-width="5" stroke-linecap="round"/>
+  <text x="1810" y="1165" font-family="JetBrains Mono" font-size="17" font-weight="700" fill="#FF5C5C">08. ZAKAZ PRZESTAWIANIA UKŁADU SYGNETU</text>
+</svg>

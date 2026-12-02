@@ -1,0 +1,491 @@
+/* =========================================================================
+   EIGHT DISTINCT FUNCTIONAL PORTFOLIO LAYOUTS
+   1. creative-premium    2. dark-studio       3. masonry-gallery
+   4. minimal-grid        5. cinematic-showcase 6. editorial-magazine
+   7. media-wall          8. large-showcase
+========================================================================= */
+
+/* ======================== SHARED HERO PRIMITIVES ======================== */
+
+.hero-section {
+  position: relative;
+  padding: clamp(32px, 5vw, 68px) 0 clamp(20px, 3vw, 36px);
+  background-image: var(--hero-glow);
+  border-bottom: 1px solid var(--border);
+}
+
+.hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: var(--accent-soft);
+  border: 1px solid var(--border-strong);
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  font-weight: 700;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.hero-title {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-size: clamp(2rem, 4.6vw, 3.85rem);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.02em;
+}
+
+.hero-title__serif {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent);
+}
+
+.hero-lead {
+  margin: 0 0 24px;
+  font-size: clamp(0.96rem, 1.25vw, 1.12rem);
+  color: var(--text-secondary);
+  max-width: 62ch;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 26px;
+}
+
+.hero-kpis {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.hero-kpi {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--bg-surface);
+  border: 1px solid var(--border);
+}
+
+.hero-kpi__val {
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.2vw, 1.9rem);
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1.1;
+}
+
+.hero-kpi__label {
+  margin-top: 4px;
+  font-family: var(--font-mono);
+  font-size: 0.71rem;
+  color: var(--text-muted);
+}
+
+.hero-reel {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.hero-reel-card {
+  position: relative;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-surface);
+  aspect-ratio: 16 / 10;
+  cursor: pointer;
+  padding: 0;
+  text-align: left;
+}
+
+.hero-reel-card--wide {
+  grid-column: span 2;
+  aspect-ratio: 21 / 9;
+}
+
+.hero-reel-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 320ms ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero-reel-card:hover img {
+    transform: scale(1.04);
+  }
+}
+
+.hero-reel-card__caption {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 24px 14px 12px;
+  background: linear-gradient(to top, rgba(4, 6, 12, 0.90), transparent);
+  color: #f8fafc;
+}
+
+.hero-reel-card__tag {
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  color: var(--accent-2);
+}
+
+.hero-reel-card__name {
+  font-family: var(--font-display);
+  font-size: 0.92rem;
+  font-weight: 700;
+  margin-top: 2px;
+}
+
+/* =========================================================================
+   LAYOUT 1 — CREATIVE PREMIUM (Default)
+========================================================================= */
+
+html[data-layout="creative-premium"] .hero-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 32px;
+  align-items: center;
+}
+
+html[data-layout="creative-premium"] .gallery-stage {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 22px;
+}
+
+@media (min-width: 1025px) {
+  html[data-layout="creative-premium"] .gallery-stage > .media-card:first-child {
+    grid-column: span 2;
+  }
+  html[data-layout="creative-premium"] .gallery-stage > .media-card:first-child .media-card__visual {
+    aspect-ratio: 21 / 10;
+  }
+}
+
+/* =========================================================================
+   LAYOUT 2 — DARK STUDIO
+========================================================================= */
+
+html[data-layout="dark-studio"] .hero-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  padding: 24px;
+  border: 1px solid var(--border-strong);
+  background: var(--bg-secondary);
+}
+
+html[data-layout="dark-studio"] .gallery-stage {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1px;
+  background: var(--border-strong);
+  border: 1px solid var(--border-strong);
+}
+
+html[data-layout="dark-studio"] .media-card {
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+}
+
+html[data-layout="dark-studio"] .media-card__visual {
+  aspect-ratio: 16 / 9;
+}
+
+/* =========================================================================
+   LAYOUT 3 — MASONRY GALLERY
+========================================================================= */
+
+html[data-layout="masonry-gallery"] .hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+html[data-layout="masonry-gallery"] .gallery-stage {
+  display: block;
+  column-count: 4;
+  column-gap: 18px;
+}
+
+html[data-layout="masonry-gallery"] .media-card {
+  display: inline-flex;
+  width: 100%;
+  margin: 0 0 18px;
+  break-inside: avoid;
+}
+
+html[data-layout="masonry-gallery"] .media-card__visual {
+  aspect-ratio: auto;
+  min-height: 140px;
+}
+
+html[data-layout="masonry-gallery"] .media-card__thumb {
+  height: auto;
+  max-height: 520px;
+}
+
+/* =========================================================================
+   LAYOUT 4 — MINIMAL GRID
+========================================================================= */
+
+html[data-layout="minimal-grid"] .hero-section {
+  background-image: none;
+}
+
+html[data-layout="minimal-grid"] .hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: 880px;
+}
+
+html[data-layout="minimal-grid"] .gallery-stage {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px;
+}
+
+html[data-layout="minimal-grid"] .media-card {
+  border-radius: 6px;
+  box-shadow: none;
+  background: transparent;
+  border-color: var(--border);
+}
+
+html[data-layout="minimal-grid"] .media-card__visual {
+  aspect-ratio: 4 / 3;
+}
+
+html[data-layout="minimal-grid"] .media-card__desc {
+  display: none;
+}
+
+/* =========================================================================
+   LAYOUT 5 — CINEMATIC SHOWCASE
+========================================================================= */
+
+html[data-layout="cinematic-showcase"] .hero-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+}
+
+html[data-layout="cinematic-showcase"] .gallery-stage {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 26px;
+}
+
+@media (min-width: 900px) {
+  html[data-layout="cinematic-showcase"] .gallery-stage > .media-card:nth-child(3n + 1) {
+    grid-column: 1 / -1;
+  }
+  html[data-layout="cinematic-showcase"] .gallery-stage > .media-card:nth-child(3n + 1) .media-card__visual {
+    aspect-ratio: 21 / 9;
+  }
+}
+
+/* =========================================================================
+   LAYOUT 6 — EDITORIAL MAGAZINE
+========================================================================= */
+
+html[data-layout="editorial-magazine"] .hero-title {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  font-size: clamp(2.5rem, 5.6vw, 4.7rem);
+  letter-spacing: -0.01em;
+}
+
+html[data-layout="editorial-magazine"] .hero-grid {
+  display: grid;
+  grid-template-columns: 1.2fr 0.8fr;
+  gap: 32px;
+  align-items: end;
+}
+
+html[data-layout="editorial-magazine"] .gallery-stage {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: 22px;
+}
+
+html[data-layout="editorial-magazine"] .gallery-stage > .media-card {
+  grid-column: span 4;
+}
+
+@media (min-width: 1025px) {
+  html[data-layout="editorial-magazine"] .gallery-stage > .media-card:nth-child(5n + 1) {
+    grid-column: span 8;
+  }
+  html[data-layout="editorial-magazine"] .gallery-stage > .media-card:nth-child(5n + 2) {
+    grid-column: span 4;
+  }
+  html[data-layout="editorial-magazine"] .gallery-stage > .media-card:nth-child(5n + 1) .media-card__title {
+    font-size: 1.45rem;
+  }
+}
+
+/* =========================================================================
+   LAYOUT 7 — MEDIA WALL
+========================================================================= */
+
+html[data-layout="media-wall"] .hero-section {
+  padding: 24px 0 18px;
+}
+
+html[data-layout="media-wall"] .hero-grid {
+  display: grid;
+  grid-template-columns: 1.3fr 0.7fr;
+  gap: 20px;
+  align-items: center;
+}
+
+html[data-layout="media-wall"] .gallery-stage {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 12px;
+}
+
+html[data-layout="media-wall"] .media-card {
+  border-radius: 10px;
+}
+
+html[data-layout="media-wall"] .media-card__visual {
+  aspect-ratio: 1 / 1;
+}
+
+html[data-layout="media-wall"] .media-card__body {
+  padding: 10px 12px 12px;
+  gap: 6px;
+}
+
+html[data-layout="media-wall"] .media-card__title {
+  font-size: 0.86rem;
+}
+
+html[data-layout="media-wall"] .media-card__desc,
+html[data-layout="media-wall"] .media-card__tags {
+  display: none;
+}
+
+/* =========================================================================
+   LAYOUT 8 — LARGE SHOWCASE
+========================================================================= */
+
+html[data-layout="large-showcase"] .hero-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 32px;
+  align-items: center;
+}
+
+html[data-layout="large-showcase"] .gallery-stage {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 28px;
+}
+
+@media (min-width: 920px) {
+  html[data-layout="large-showcase"] .media-card {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    align-items: stretch;
+  }
+  html[data-layout="large-showcase"] .media-card__visual {
+    aspect-ratio: auto;
+    min-height: 330px;
+  }
+  html[data-layout="large-showcase"] .media-card__body {
+    padding: 26px 28px;
+    gap: 14px;
+  }
+  html[data-layout="large-showcase"] .media-card__title {
+    font-size: 1.4rem;
+  }
+  html[data-layout="large-showcase"] .media-card__desc {
+    -webkit-line-clamp: 4;
+  }
+}
+
+/* =========================================================================
+   RESPONSIVE BREAKPOINTS (1440 / 1024 / 768 / 430 / 390 / 360)
+========================================================================= */
+
+@media (max-width: 1200px) {
+  html[data-layout="masonry-gallery"] .gallery-stage {
+    column-count: 3;
+  }
+}
+
+@media (max-width: 1024px) {
+  html[data-layout="creative-premium"] .hero-grid,
+  html[data-layout="dark-studio"] .hero-grid,
+  html[data-layout="editorial-magazine"] .hero-grid,
+  html[data-layout="media-wall"] .hero-grid,
+  html[data-layout="large-showcase"] .hero-grid {
+    grid-template-columns: 1fr;
+  }
+
+  html[data-layout="creative-premium"] .gallery-stage,
+  html[data-layout="minimal-grid"] .gallery-stage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  html[data-layout="editorial-magazine"] .gallery-stage > .media-card {
+    grid-column: span 6;
+  }
+
+  .hero-kpis {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  html[data-layout="masonry-gallery"] .gallery-stage {
+    column-count: 2;
+    column-gap: 12px;
+  }
+
+  html[data-layout="dark-studio"] .gallery-stage,
+  html[data-layout="cinematic-showcase"] .gallery-stage {
+    grid-template-columns: 1fr;
+  }
+
+  html[data-layout="media-wall"] .gallery-stage {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+  }
+}
+
+@media (max-width: 540px) {
+  html[data-layout="creative-premium"] .gallery-stage,
+  html[data-layout="minimal-grid"] .gallery-stage {
+    grid-template-columns: 1fr;
+  }
+
+  html[data-layout="editorial-magazine"] .gallery-stage > .media-card {
+    grid-column: 1 / -1;
+  }
+
+  html[data-layout="masonry-gallery"] .gallery-stage {
+    column-count: 1;
+  }
+
+  .hero-reel {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-reel-card--wide {
+    grid-column: span 1;
+    aspect-ratio: 16 / 9;
+  }
+}
