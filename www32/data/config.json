@@ -1,0 +1,41 @@
+{
+  "site": {
+    "name": "KOCIEWIE LIVE",
+    "shortName": "Kociewie Live",
+    "tagline": "Wydarzenia, które są obok Ciebie",
+    "description": "Regionalny portal wydarzeń Kociewia: koncerty, festiwale, teatr, sport, warsztaty, jarmarki i inicjatywy lokalne. Sprawdzony kalendarz, mapa i wyszukiwarka wydarzeń.",
+    "url": "https://adrianmikigo-cloud.github.io/01/www32/",
+    "locale": "pl-PL",
+    "language": "pl",
+    "region": "Kociewie",
+    "defaultLayout": "event-premium",
+    "defaultTheme": "midnight",
+    "repoUrl": "https://github.com/adrianmikigo-cloud/01",
+    "issuesUrl": "https://github.com/adrianmikigo-cloud/01/issues",
+    "contactEmail": "",
+    "dataUpdatedAt": "2026-12-01",
+    "timezone": "Europe/Warsaw",
+    "mapCenter": [53.94, 18.6],
+    "mapZoom": 9
+  },
+  "features": {
+    "favorites": true,
+    "newsletter": true,
+    "adminPanel": true,
+    "languageSwitch": false
+  },
+  "languages": [
+    { "code": "pl", "label": "Polski", "active": true },
+    { "code": "en", "label": "English", "active": false, "note": "Struktura tłumaczeń przygotowana w js/core/i18n.js" }
+  ],
+  "navigation": [
+    { "path": "wydarzenia", "label": "Wydarzenia" },
+    { "path": "kalendarz", "label": "Kalendarz" },
+    { "path": "mapa", "label": "Mapa" },
+    { "path": "kategorie", "label": "Kategorie" },
+    { "path": "miejscowosci", "label": "Miejscowości" },
+    { "path": "aktualnosci", "label": "Aktualności" },
+    { "path": "o-portalu", "label": "O portalu" },
+    { "path": "kontakt", "label": "Kontakt" }
+  ]
+}

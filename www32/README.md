@@ -1,0 +1,105 @@
+# KOCIEWIE LIVE — portal wydarzeń Kociewia
+
+Statyczny portal wydarzeń dla Kociewia (Starogard Gdański, Tczew, Pelplin, Gniew,
+Skarszewy, Zblewo, Skórcz i inne miejscowości). Działa na GitHub Pages bez backendu.
+
+- **Adres docelowy:** https://adrianmikigo-cloud.github.io/01/www32/
+- **Domyślny wygląd:** Event Premium + Midnight
+- **Dane:** 76 wydarzeń (60 nadchodzących/trwających, 16 archiwalnych), 16 kategorii,
+  15 miejscowości, 11 źródeł + 1 źródło ograniczone, 9 aktualności.
+
+## Uruchomienie lokalne
+
+```bash
+cd www32
+python3 -m http.server 8000
+# http://localhost:8000/
+```
+
+Nie otwieraj `index.html` bezpośrednio z dysku (`file://`) — przeglądarka zablokuje
+`fetch` plików JSON.
+
+## Struktura
+
+```
+www32/
+├── index.html                 # powłoka aplikacji (hash routing)
+├── wydarzenia/<slug>.html     # 76 statycznych kart wydarzeń (SEO + JSON-LD)
+├── 404.html
+├── sitemap.xml, robots.txt, manifest.webmanifest
+├── css/                       # fonts, tokens, base, components, calendar, map,
+│                              # views, layouts, pages, responsive
+├── js/
+│   ├── app.js                 # bootstrap, router, handlery globalne
+│   ├── core/                  # dane, router, formaty, store, motion, ikony, i18n
+│   ├── components/            # karty, nagłówek, stopka, filtry, kalendarz, mapa,
+│   │                          # wyszukiwarka, galeria, udostępnianie, panel wyglądu
+│   └── views/                 # home, events, detail, calendar, map, categories,
+│                              # locations, news, about, contact, sources, admin, 404
+├── data/                      # events, categories, locations, sources, news, config
+├── assets/                    # zdjęcia (jpg/webp/avif), plakaty, fonty, Leaflet, ikony
+├── docs/DATA_SOURCES.md       # zasady danych i źródeł
+└── scripts/
+    ├── migrate-legacy.mjs     # jednorazowa migracja z www23 (zachowana dla historii)
+    ├── check-data.mjs         # walidacja danych (duplikaty, źródła, daty)
+    └── build-pages.mjs        # statyczne karty, sitemap, robots, manifest
+```
+
+## 8 układów × 7 motywów
+
+Przełączanie: przycisk **Wygląd** w prawym dolnym rogu, skróty `Alt+1…8` (układ)
+i `Alt+T` (następny motyw), reset w panelu. Ustawienia zapisują się w `localStorage`
+(`kl_layout_v1`, `kl_theme_v1`) i są aplikowane przed pierwszym malowaniem.
+
+Układy: Event Premium, Modern City, Dark Nightlife, Editorial Magazine,
+Immersive Cinematic, Local Community, Minimal Pro, Dynamic Discovery.
+Motywy: Midnight, Sunset, Forest, Royal, Light Premium, Neon, Warm Editorial.
+
+## Routing (hash)
+
+| Ścieżka | Widok |
+| --- | --- |
+| `#/` | strona główna |
+| `#/wydarzenia?q=&kategoria=&miejscowosc=&data=&od=&do=&cena=&rodzinne=&ulubione=&sort=&widok=` | lista |
+| `#/wydarzenie/<slug>` | karta wydarzenia |
+| `#/kalendarz?widok=month|week|list` | kalendarz |
+| `#/mapa` | mapa |
+| `#/kategorie`, `#/kategoria/<id>` | katalog i kategoria |
+| `#/miejscowosci`, `#/miejscowosc/<id>` | miejscowości |
+| `#/aktualnosci`, `#/aktualnosci/<id>` | aktualności |
+| `#/o-portalu`, `#/kontakt`, `#/zrodla`, `#/admin` | strony informacyjne |
+
+## Dodawanie wydarzeń
+
+1. `#/admin` → szkic lokalny (localStorage) + kopiowanie JSON.
+2. Wklej rekord do `data/events.json` (unikalne `id`/`slug`).
+3. `node scripts/check-data.mjs` — walidacja.
+4. `node scripts/build-pages.mjs` — statyczne karty + sitemap.
+5. Commit/push. GitHub Pages publikuje katalog bez buildu.
+
+Szczegóły i zasady źródeł: [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
+
+## Ograniczenia (świadome)
+
+- Brak backendu: brak logowania, publikacji z panelu, wysyłki maili.
+- Dane to migawka z 2026-12-01; odświeżanie jest ręczne.
+- Formularz kontaktowy przygotowuje zgłoszenie do GitHub Issues (wymaga konta),
+  nie wysyła wiadomości sam.
+- Newsletter zapisuje adres wyłącznie w `localStorage`.
+- Cztery lokalne serwisy (CKIS Tczew, Fabryka Sztuk, CKS Świecie, Skórcz) blokowały
+  automatyczny dostęp; ich wydarzenia pochodzą z kociewie24.eu i są oznaczone jako
+  źródło pośrednie.
+
+## Testy wykonane
+
+- 56 kombinacji układ × motyw (DOM/jsdom): hero, nagłówek, karty, stopka.
+- 300 renderów tras układów + wszystkie 76 kart, 16 kategorii, 15 miejscowości,
+  9 aktualności.
+- Interakcje: filtry, sortowanie, widok lista/siatka, „pokaż więcej”, kalendarz
+  (miesiąc/tydzień/lista), mapa z Leaflet 1.9.4 (29 znaczników, filtry, tryby),
+  ulubione, panel wyglądu, newsletter, kontakt, panel redakcyjny.
+- Statyczne karty: canonical, Open Graph, JSON-LD `Event`, preload ID.
+- HTML: html-validate (index, 404, wszystkie 76 kart) — bez błędów.
+- CSS: css-tree — bez błędów składni; wszystkie `url()` istnieją.
+- Dostępność: alt, etykiety pól, nazwy przycisków/linków, unikalne ID, jeden `h1`.
+- Linki wewnętrzne: 122 sprawdzone, bez martwych tras.

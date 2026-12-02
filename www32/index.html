@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pl" data-layout="event-premium" data-theme="midnight">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>KOCIEWIE LIVE — wydarzenia w Kociewiu: koncerty, festiwale, teatr, sport</title>
+  <meta name="description" content="Regionalny portal wydarzeń Kociewia: Starogard Gdański, Tczew, Pelplin, Gniew, Skarszewy i cały region. Sprawdzony kalendarz, mapa, filtry i linki do oficjalnych źródeł.">
+  <meta name="theme-color" content="#0b0e16">
+  <meta name="color-scheme" content="dark light">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://adrianmikigo-cloud.github.io/01/www32/">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KOCIEWIE LIVE">
+  <meta property="og:locale" content="pl_PL">
+  <meta property="og:title" content="KOCIEWIE LIVE — wydarzenia w Kociewiu">
+  <meta property="og:description" content="Koncerty, jarmarki, teatr, sport i wydarzenia rodzinne w Starogardzie Gdańskim, Tczewie, Pelplinie i całym Kociewiu. Kalendarz, mapa i źródła.">
+  <meta property="og:url" content="https://adrianmikigo-cloud.github.io/01/www32/">
+  <meta property="og:image" content="https://adrianmikigo-cloud.github.io/01/www32/assets/images/jpg/starogard-rynek-ratusz.jpg">
+  <meta property="og:image:alt" content="Rynek i ratusz w Starogardzie Gdańskim">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="KOCIEWIE LIVE — wydarzenia w Kociewiu">
+  <meta name="twitter:description" content="Sprawdzony kalendarz wydarzeń Kociewia z linkami do źródeł.">
+  <meta name="twitter:image" content="https://adrianmikigo-cloud.github.io/01/www32/assets/images/jpg/starogard-rynek-ratusz.jpg">
+
+  <script>
+    // Preferencje wyglądu przed pierwszym malowaniem (bez migotania motywu).
+    (function () {
+      try {
+        var layout = localStorage.getItem('kl_layout_v1');
+        var theme = localStorage.getItem('kl_theme_v1');
+        var layouts = ['event-premium', 'modern-city', 'dark-nightlife', 'editorial-magazine', 'immersive-cinematic', 'local-community', 'minimal-pro', 'dynamic-discovery'];
+        var themes = ['midnight', 'sunset', 'forest', 'royal', 'light-premium', 'neon', 'warm-editorial'];
+        if (layouts.indexOf(layout) === -1) layout = 'event-premium';
+        if (themes.indexOf(theme) === -1) theme = 'midnight';
+        document.documentElement.setAttribute('data-layout', layout);
+        document.documentElement.setAttribute('data-theme', theme);
+        document.documentElement.setAttribute('data-prefs', layout + ':' + theme);
+      } catch (error) {
+        /* brak localStorage — zostają wartości domyślne */
+      }
+    })();
+  </script>
+
+  <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/oswald-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,500&family=Fraunces:opsz,wght@9..144,400;9..144,600&display=swap">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/calendar.css">
+  <link rel="stylesheet" href="css/map.css">
+  <link rel="stylesheet" href="css/views.css">
+  <link rel="stylesheet" href="css/layouts.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "KOCIEWIE LIVE",
+    "url": "https://adrianmikigo-cloud.github.io/01/www32/",
+    "inLanguage": "pl-PL",
+    "description": "Regionalny portal wydarzeń Kociewia: koncerty, festiwale, teatr, sport, warsztaty, jarmarki i inicjatywy lokalne."
+  }
+  </script>
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do treści</a>
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__bar" id="scrollProgressBar"></span></div>
+
+  <header class="site-header" id="siteHeader">
+    <div class="container site-header__inner">
+      <a class="brand" href="#/" aria-label="KOCIEWIE LIVE — strona główna">
+        <span class="brand__mark">K</span>
+        <span class="brand__text"><span class="brand__name">KOCIEWIE<b>·</b>LIVE</span><span class="brand__tag">Wydarzenia, które są obok Ciebie</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <div class="container boot-skeleton" aria-live="polite">
+      <p class="boot-skeleton__label">Wczytywanie wydarzeń Kociewia…</p>
+      <div class="boot-skeleton__grid">
+        <span class="boot-skeleton__card"></span>
+        <span class="boot-skeleton__card"></span>
+        <span class="boot-skeleton__card"></span>
+        <span class="boot-skeleton__card"></span>
+        <span class="boot-skeleton__card"></span>
+        <span class="boot-skeleton__card"></span>
+      </div>
+    </div>
+    <noscript>
+      <div class="container util-block-2">
+        <h1>KOCIEWIE LIVE</h1>
+        <p>Portal wymaga włączonego JavaScriptu: dane wydarzeń są pobierane z plików JSON i renderowane po stronie przeglądarki. Włącz JavaScript lub skorzystaj z listy źródeł: <a href="data/sources.json">data/sources.json</a>.</p>
+      </div>
+    </noscript>
+  </main>
+
+  <footer class="site-footer" id="siteFooter"></footer>
+
+  <div class="drawer-scrim" id="siteScrim"></div>
+  <div id="customizerRoot"></div>
+
+  <script src="assets/vendor/lenis.min.js" defer></script>
+  <script src="assets/vendor/leaflet/leaflet.js" defer></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
