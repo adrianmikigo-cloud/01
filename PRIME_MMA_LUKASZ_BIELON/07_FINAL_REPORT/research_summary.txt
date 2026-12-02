@@ -1,0 +1,61 @@
+RESEARCH SUMMARY — PRIME MMA / ŁUKASZ "LUKAS" BIELON
+Data: 2026-12-02
+Status: research zakończony w zakresie dostępnym przez wyszukiwarkę; nie wykonano scrapingu zamkniętych platform społecznościowych.
+
+================================================================================
+1. NAJWAŻNIEJSZE USTALENIA
+================================================================================
+- Łukasz "Lukas" Bielon to polski zawodnik Prime Show MMA, kategoria ciężka/open.
+- Tożsamość potwierdzona w wielu niezależnych źródłach: Tapology, MMA.pl, FameLive, ETOTO, ZawodTyper, SportoweFakty, Meczyki, Wikipedia.
+- Wzrost ok. 185 cm; waga ok. 100–110 kg zależnie od gali; wiek ok. 35–36 lat wg źródeł z 2025/2026.
+- Trening: Zabrze; mieszkanie: Katowice (wg MMA.pl, za relacją zawodnika).
+- Popularność z TikToka i Instagrama: @lukas.bielon.
+- Rekord wg FameLive: 3-1; wygrane z Damianem Kubiszewskim (TKO), Grzegorzem Głuszczem (duszenie gilotynowe) i Pawłem Jóźwiakiem (TKO); przegrana z Pawłem Bombą przez przerwanie lekarskie.
+- Zawodnik jest opisywany jako pewny siebie, agresywny w stójce, konfliktowy medialnie; sam mówi o sobie "Jestem ulicznikiem".
+
+================================================================================
+2. CO ZOSTAŁO PRZYGOTOWANE
+================================================================================
+01_RESEARCH/company_profile.txt — profil PRIME MMA i ograniczenia prawne.
+01_RESEARCH/athlete_profile.txt — profil zawodnika, wyniki, dane fizyczne, ograniczenia.
+01_RESEARCH/sources.txt — 15 źródeł tekstowych, 12 kanałów/profili, 4 pliki graficzne i zapytania.
+01_RESEARCH/research_report.txt — pełny raport z wnioskami.
+
+02_REFERENCE_IMAGES/face|body|action/ — 4 miniatury z legalnego wyszukiwania obrazów z metadanymi w sources.txt.
+
+03_CHARACTER_SHEET/character_identity.txt — cechy potwierdzone i UNKNOWN.
+03_CHARACTER_SHEET/character_master_prompt.txt — master prompt i zasady identity.
+03_CHARACTER_SHEET/reference_sheet/README.txt — instrukcja uzupełnienia arkusza A–G.
+
+04_STYLE_GUIDE/colors.txt, lighting.txt, environments.txt, visual_style.txt — autorski styl premium MMA bez kopiowania marki.
+
+05_GOOGLE_FLOW/character_prompts.txt — biblioteka 7 referencji.
+05_GOOGLE_FLOW/30_scene_prompts.txt — 30 pełnych promptów EN z identity, kamerą, światłem, ruchem, duration i aspect ratio.
+05_GOOGLE_FLOW/negative_prompts.txt — wspólny negative prompt.
+05_GOOGLE_FLOW/camera_movements.txt — 12 ruchów kamery.
+05_GOOGLE_FLOW/scene_consistency_guide.txt — workflow, checklisty i log produkcji.
+
+06_STORYBOARD/scene_list.txt — lista 30 scen.
+06_STORYBOARD/production_order.txt — kolejność produkcji od identity do walki.
+06_STORYBOARD/scenes.json — dane strukturalne.
+06_STORYBOARD/storyboard/scene_01.txt ... scene_30.txt — 30 kart storyboardu.
+
+07_FINAL_REPORT/ — niniejsze podsumowanie, braki i instrukcja użycia.
+
+================================================================================
+3. OCENA GOTOWOŚCI
+================================================================================
+Research informacyjny: GOTOWY (z zastrzeżeniami).
+Research wizualny: CZĘŚCIOWY — tylko miniatury; brak pełnego, legalnego setu identity.
+Character Identity Sheet: GOTOWY JAKO SZABLON; pola UNKNOWN muszą zostać uzupełnione.
+Style Guide: GOTOWY jako autorski kierunek, nie jako pomiar marki PRIME.
+30 promptów: GOTOWE.
+Storyboard: GOTOWY.
+Produkcja filmów: NIE ROZPOCZĘTA — zgodnie z poleceniem.
+
+================================================================================
+4. NAJWAŻNIEJSZE OSTRZEŻENIE
+================================================================================
+Nie wolno generować filmów na podstawie samych promptów bez referencji. Bez legalnych zdjęć front/profil/45°/full body model nie zachowa prawdziwej tożsamości Łukasza Bielona. Prompt celowo nie zawiera zmyślonych cech twarzy.
+
+Nic nie zostało opublikowane na GitHubie ani w portfolio. Cały pakiet znajduje się wyłącznie w PRIME_MMA_LUKASZ_BIELON/.

@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 28: dynamiczna scena sportowej akcji
+================================================================================
+Kategoria: E — FIGHT PROMO
+Czas: 6s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+dynamiczna scena sportowej akcji. staged cinematic exchange: slip, counter punch, pivot out; no injury, no blood.
+
+ENVIRONMENT:
+E06 unbranded octagon, fictional opponent without identifiable face
+
+KAMERA / OBIEKTYW:
+CM07 controlled handheld + CM11 slow-motion pass; 35mm; full-body | 35mm
+
+ŚWIATŁO:
+ARENA: overhead key, rim, light haze
+
+EKSPRESJA:
+competitive focus
+
+RUCH:
+staged cinematic exchange: slip, counter punch, pivot out; no injury, no blood
+
+STRÓJ:
+plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text
+
+STYL:
+choreographed staged action, clear limbs
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

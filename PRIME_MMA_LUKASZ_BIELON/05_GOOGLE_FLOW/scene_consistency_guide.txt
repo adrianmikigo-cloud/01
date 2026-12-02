@@ -1,0 +1,92 @@
+SCENE CONSISTENCY GUIDE — GOOGLE FLOW
+Cel: maksymalna spójność Łukasza Bielona w 30 scenach.
+
+================================================================================
+1. PRZYGOTOWANIE PRZED PIERWSZĄ GENERACJĄ
+================================================================================
+- Zdobyć pisemną zgodę zawodnika na wykorzystanie wizerunku w AI.
+- Zebrać legalne referencje: front, profile, 45°, full body, 6 emocji, 6 akcji, 3 ubrania.
+- Zweryfikować każde zdjęcie: czy przedstawia Łukasza Bielona, z jakiego wydarzenia i czy ma licencję.
+- Uzupełnić wszystkie pola UNKNOWN w character_identity.txt.
+- Dopiero potem zatwierdzić CHARACTER_MASTER i FACE_REFERENCE.
+
+================================================================================
+2. ORGANIZACJA REFERENCJI W FLOW
+================================================================================
+CHARACTER_MASTER/   — 3–5 najlepszych, spójnych zdjęć identity (obowiązkowe).
+FACE_REFERENCE/     — front, left/right profile, left/right 45°, high resolution.
+BODY_REFERENCE/     — front, side, back full body, neutral fitted clothes.
+CLOTHING_REFERENCE/ — training, casual, fight; dokładnie te zestawy co w scenach.
+EXPRESSION_REFERENCE/ — 6 emocji z tej samej sesji.
+ENVIRONMENT_REFERENCE/ — dark prep room, gym, corridor, night street, arena, generic octagon.
+LIGHTING_REFERENCE/ — key/rim/haze examples zgodne ze style guide.
+
+Nie mieszać zdjęć z różnym zarostem/fryzurą w jednym secie. Jeśli wygląd zmienił się w czasie, wybrać JEDNĄ wersję (np. najnowszą) i trzymać się jej.
+
+================================================================================
+3. WORKFLOW DLA KAŻDEJ SCENY
+================================================================================
+Krok 1: wkleić CHARACTER MASTER PROMPT.
+Krok 2: dołączyć CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE.
+Krok 3: dołączyć właściwy CLOTHING_REFERENCE dla danej sekwencji.
+Krok 4: wkleić prompt sceny z 30_scene_prompts.txt.
+Krok 5: dodać negative prompt.
+Krok 6: ustawić 16:9, 24 fps look, czas trwania z promptu.
+Krok 7: wygenerować 2–4 warianty, wybrać najlepszy identity.
+Krok 8: sprawdzić twarz w klatce pierwszej, środkowej i ostatniej.
+Krok 9: zapisać seed/model/wersję/referencje w logu produkcji.
+Krok 10: dopiero po akceptacji identity przechodzić do kolejnej sceny.
+
+================================================================================
+4. KOLEJNOŚĆ PRODUKCJI
+================================================================================
+Najpierw sceny identity-critical: 1, 2, 3, 6, 19, 27, 30.
+Potem detale i ubrania: 4, 5, 7, 8, 9, 10, 11, 12.
+Potem cinematic: 13–18.
+Potem emocje i interakcje: 20–24.
+Na końcu akcja i fight promo: 25, 26, 28, 29.
+Ustalony wygląd z pierwszych scen jest wiążący dla pozostałych.
+
+================================================================================
+5. KONTROLA JAKOŚCI — CHECKLISTA
+================================================================================
+[ ] Ta sama twarz w pierwszej/środkowej/ostatniej klatce.
+[ ] Ta sama fryzura i linia włosów.
+[ ] Identyczny zarost lub jego brak.
+[ ] Ten sam kolor skóry i tekstura.
+[ ] Niezmienione proporcje ciała i wzrost.
+[ ] Ten sam strój w całej sekwencji; brak nowych logo.
+[ ] Dłonie: 5 palców, prawidłowe stawy, poprawne rękawice.
+[ ] Brak dodatkowych osób/twarzy w tle.
+[ ] Brak tekstu i znaków wodnych.
+[ ] Ruch naturalny, bez morphingu i ghostingu.
+[ ] Światło zgodne z sąsiednimi ujęciami.
+[ ] Brak sugestii, że to prawdziwa gala PRIME.
+
+================================================================================
+6. CO ROBIĆ PRZY DRIFT
+================================================================================
+- Nie akceptować ujęcia z inną twarzą.
+- Zawęzić prompt do identity block + mniej ruchu.
+- Zmniejszyć amplitudę ruchu kamery i ciała.
+- Użyć krótszego ujęcia (4–5 s) zamiast 8 s.
+- Zwiększyć wagę CHARACTER_MASTER/FACE_REFERENCE, jeśli narzędzie na to pozwala.
+- Użyć zatwierdzonej klatki poprzedniej jako dodatkowego anchora.
+- Nie naprawiać identity face swapem ani generatywnym retuszem twarzy.
+
+================================================================================
+7. LOG PRODUKCJI (szablon)
+================================================================================
+SCENE: __
+DATE: __
+MODEL/TOOL VERSION: __
+PROMPT FILE/VERSION: __
+CHARACTER REFERENCES USED: __
+WARDROBE SET: __
+SEED(S): __
+DURATION/ASPECT: __
+APPROVED TAKE: __
+IDENTITY CHECK: PASS/FAIL
+HAND CHECK: PASS/FAIL
+BRAND CHECK: PASS/FAIL
+NOTES: __

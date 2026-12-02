@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 14: samotny spacer nocą po mieście
+================================================================================
+Kategoria: C — CINEMATIC
+Czas: 8s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+samotny spacer nocą po mieście. walks alone, hands in jacket pockets, pauses under a lamp, looks aside.
+
+ENVIRONMENT:
+E04 night city side street, wet asphalt, closed shops, no readable signs
+
+KAMERA / OBIEKTYW:
+CM05 tracking follow and CM04 lateral dolly; 35mm; full-body | 35mm
+
+ŚWIATŁO:
+NIGHT CITY: amber practicals, cool storefront fill, natural reflections
+
+EKSPRESJA:
+introspective, guarded
+
+RUCH:
+walks alone, hands in jacket pockets, pauses under a lamp, looks aside
+
+STRÓJ:
+plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text
+
+STYL:
+no identifiable people, no license plates
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

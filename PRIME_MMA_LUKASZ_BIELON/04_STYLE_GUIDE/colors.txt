@@ -1,0 +1,24 @@
+STYLE GUIDE — COLORS (robocze, NIEOFICJALNE)
+Ważne: nie są to zmierzone kolory PRIME MMA. To autorska paleta produkcyjna "premium MMA night". Oficjalnej palety nie wolno zgadywać.
+
+PALETA BAZOWA
+- Graphite Black   #111318  | tła, ciemne pomieszczenia, night exterior
+- Anthracite      #1C2027  | siłownia, korytarz, odzież
+- Cool White      #E8EDF2  | key light, highlighty, tekst w postprodukcji
+- Amber Gold      #D99A3D  | rim light, akcenty, światło wejścia
+- Deep Red        #8F2D2D  | akcent konfliktu, używany oszczędnie
+- Steel Gray      #6B7280  | metal, siatka, sprzęt
+
+ZASADY
+- 70% kadru: grafit/antracyt.
+- 20%: chłodna biel i szarości.
+- 10%: bursztyn; czerwień tylko w scenach konfliktu.
+- Nie używać neonowego cyberpunku, tęczy, przesyconych kolorów.
+- Nie kopiować barw z logotypów PRIME bez zgody.
+
+COLOR GRADING
+- Kontrast filmowy, zachowana tekstura skóry.
+- Lekko chłodne cienie, ciepłe highlighty.
+- Bez teal-and-orange w skrajnej formie.
+- Bez nadmiernego wyostrzania i HDR.
+- Spójny grade we wszystkich 30 scenach: ten sam look, nie zmieniać go między ujęciami postaci.

@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 15: siedzi i myśli — close-up
+================================================================================
+Kategoria: C — CINEMATIC
+Czas: 7s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+siedzi i myśli — close-up. sits still, eyes lowered, then lifts gaze to lens.
+
+ENVIRONMENT:
+E01 dark prep room, chair near wall
+
+KAMERA / OBIEKTYW:
+CM02 slow push-in; 85mm; close-up | 85mm
+
+ŚWIATŁO:
+DARK ROOM PORTRAIT: soft key, deep shadow on one side
+
+EKSPRESJA:
+reflective, tired, thoughtful
+
+RUCH:
+sits still, eyes lowered, then lifts gaze to lens
+
+STRÓJ:
+plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text
+
+STYL:
+subtle emotion, no dialogue
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

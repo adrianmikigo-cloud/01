@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 06: spojrzenie prosto w kamerę
+================================================================================
+Kategoria: A — CHARACTER INTRO
+Czas: 5s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+spojrzenie prosto w kamerę. holds still, chin slightly lowered, then minimal nod.
+
+ENVIRONMENT:
+E01 dark prep room, symmetrical background
+
+KAMERA / OBIEKTYW:
+CM01 static lock-off; 85mm; chest-up portrait, direct eye contact | 85mm
+
+ŚWIATŁO:
+DARK ROOM PORTRAIT: soft key 45°, subtle amber rim
+
+EKSPRESJA:
+calm confidence, direct gaze, no smile
+
+RUCH:
+holds still, chin slightly lowered, then minimal nod
+
+STRÓJ:
+plain black rash guard, plain dark training shorts, black hand wraps, no logos, no text
+
+STYL:
+hero identity shot, no text
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

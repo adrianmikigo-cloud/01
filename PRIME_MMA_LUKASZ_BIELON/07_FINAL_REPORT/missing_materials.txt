@@ -1,0 +1,64 @@
+MISSING MATERIALS — LISTA BRAKÓW DO UZUPEŁNIENIA
+Data: 2026-12-02
+Zasada: braków nie wolno zastępować zgadywaniem. Oznaczyć w Flow jako reference gap.
+
+================================================================================
+A. KRYTYCZNE — BEZ TEGO NIE GENEROWAĆ FILMÓW Z TWARZĄ
+================================================================================
+[ ] Pisemna zgoda Łukasza Bielona na wykorzystanie wizerunku w AI/Google Flow.
+[ ] Licencje/prawa do wszystkich zdjęć referencyjnych.
+[ ] FRONT VIEW twarzy, wysoka rozdzielczość, neutralne światło, bez filtrów.
+[ ] LEFT PROFILE i RIGHT PROFILE twarzy.
+[ ] LEFT 45° i RIGHT 45° twarzy.
+[ ] FULL BODY front, side, back — ta sama sesja, dopasowane neutralne ubranie.
+[ ] Potwierdzenie aktualnej fryzury i zarostu (lub decyzja, którą wersję wyglądu wybieramy).
+[ ] Potwierdzenie koloru oczu, skóry, наличия tatuaży/blizn — tylko z referencji.
+
+================================================================================
+B. WAŻNE — DO CHARACTER REFERENCE SHEET
+================================================================================
+[ ] 6 wyrazów twarzy: neutral/focused, confident half-smile, anger, exhaustion, joy, reflection.
+[ ] 6 poz akcji: guardia, jab/cross, low kick lub footwork, clinch/grip, ground defense, victory pose.
+[ ] CLOTHING_REFERENCE: dokładne stroje treningowe, casual i fight, które będą użyte w filmach.
+[ ] Zdjęcia z konferencji PRIME z czytelnym tłem (do analizy stylu, niekoniecznie do Flow).
+[ ] Zdjęcia treningowe z widoczną sylwetką i ruchem.
+[ ] Film referencyjny chodu/ruchu (kilka sekund, legalny).
+[ ] Informacja o klubie i trenerach (opcjonalnie, do opisu świata).
+
+================================================================================
+C. BRAKI W DANYCH TEKSTOWYCH
+================================================================================
+[ ] Dokładna data urodzenia.
+[ ] Dokładny wzrost i waga z jednego oficjalnego źródła/aktualnego ważenia.
+[ ] Reach / zasięg ramion.
+[ ] Nazwa klubu i trener.
+[ ] Potwierdzenie miejsca pochodzenia (Pomorze vs Śląsk — źródła niespójne).
+[ ] Pełny, spójny rekord zawodowy z rozróżnieniem exhibition/pro.
+[ ] Oficjalna biografia PRIME.
+[ ] Bezpośredni URL TikToka i lista publicznych filmów.
+[ ] URL wywiadu Fightsport.pl wzmiankowanego przez MMA.pl.
+
+================================================================================
+D. IDENTYFIKACJA WIZUALNA PRIME
+================================================================================
+[ ] Oficjalny brandbook / logo w wektorze i zasady użycia.
+[ ] Dokładne kolory HEX/RGB.
+[ ] Typografia transmisji i plakatów.
+[ ] Zdjęcia oktagonu, maty, band, scenografii, konferencji.
+[ ] Zgoda PRIME na użycie nazwy/logo w filmach (jeśli w ogóle).
+
+================================================================================
+E. DOSTĘPNE, ALE NIEZATWIERDZONE
+================================================================================
+- 4 miniatury w 02_REFERENCE_IMAGES (źródła i rozmiary w 01_RESEARCH/sources.txt).
+- Nie są one wystarczające do CHARACTER_MASTER i nie mają potwierdzonych licencji.
+- Nie używać ich jako jedynego źródła identity w Flow.
+
+================================================================================
+F. CO ZROBIĆ, GDY CZEGOŚ BRAKUJE
+================================================================================
+- Zamiast zgadywać: wpisać UNKNOWN i zostawić neutralne w prompcie.
+- Zamiast kopiować PRIME: użyć generic unbranded environment z 04_STYLE_GUIDE.
+- Zamiast realnego przeciwnika: użyć fikcyjnej sylwetki bez twarzy.
+- Zamiast tekstu w generacji: zostawić negative space i dodać napis w postprodukcji.
+- Zamiast generować emocję bez referencji: użyć EXPRESSION_REFERENCE z tej samej sesji.

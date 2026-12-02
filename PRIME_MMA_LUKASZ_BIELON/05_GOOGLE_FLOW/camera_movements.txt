@@ -1,0 +1,50 @@
+CAMERA MOVEMENTS — BIBLIOTEKA DO 30 SCEN
+Zasada: ruch kamery wspiera identity, nie może go rozmywać. W scenach twarzowych preferować statyw/slider i 85 mm.
+
+CM01 STATIC LOCK-OFF
+- Statyw, zero ruchu. Do face studies, details, expressions.
+- Użycie: 1, 2, 3, 4, 5, 6, 19, 27.
+
+CM02 SLOW PUSH-IN
+- 5–8% zbliżenia w 6–8 s, oś na oczy.
+- Użycie: 2, 3, 6, 15, 19, 21, 27, 30.
+
+CM03 SLOW PULL-BACK
+- Od planu średniego do pełnej sylwetki/otoczenia.
+- Użycie: 12, 16, 30 (alternatywa).
+
+CM04 LATERAL DOLLY
+- Płynny ruch boczny 0.5–1.5 m, stała ostrość na zawodniku.
+- Użycie: 7, 8, 11, 13, 17, 25.
+
+CM05 TRACKING FOLLOW
+- Kamera podąża za zawodnikiem w walking pace, stabilnie.
+- Użycie: 13, 14, 17, 25.
+
+CM06 ARC / ORBIT (LIMITED)
+- Maks. 20–30°, wolno, bez pełnego obrotu.
+- Użycie: 18, 24, 26, 29.
+
+CM07 HANDHELD CONTROLLED
+- Krótki, kontrolowany handheld w akcji; bez szarpania.
+- Użycie: 7, 11, 23, 28.
+
+CM08 LOW ANGLE RISE
+- Niska pozycja, delikatny tilt w górę lub rise.
+- Użycie: 9, 10, 18, 25, 28.
+
+CM09 HIGH ANGLE DRIFT
+- Lekko z góry, powolny drift; nie robić z zawodnika małej postaci bez powodu.
+- Użycie: 12, 24.
+
+CM10 MACRO RACK FOCUS
+- 100 mm, ostrość z dłoni/rękawicy na oczy lub odwrotnie.
+- Użycie: 4, 5, 27.
+
+CM11 SLOW MOTION PASS
+- 48–60 fps look conformed to 24 fps; naturalny ruch.
+- Użycie: 28, 29.
+
+CM12 STATIC WIDE + SUBJECT MOVEMENT
+- Kamera nieruchoma, zawodnik wchodzi/przechodzi przez kadr.
+- Użycie: 1, 13, 16, 17, 30.

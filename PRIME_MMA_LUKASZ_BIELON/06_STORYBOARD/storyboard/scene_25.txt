@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 25: wejście do oktagonu
+================================================================================
+Kategoria: E — FIGHT PROMO
+Czas: 8s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+wejście do oktagonu. walks from tunnel to cage, climbs steps, enters through door.
+
+ENVIRONMENT:
+E06 unbranded octagon, entrance tunnel
+
+KAMERA / OBIEKTYW:
+CM04 lateral dolly + CM08 low angle; 35mm; full-body | 35mm
+
+ŚWIATŁO:
+ARENA ENTRANCE: backlight, haze, warm rim
+
+EKSPRESJA:
+focused, predatory calm
+
+RUCH:
+walks from tunnel to cage, climbs steps, enters through door
+
+STRÓJ:
+plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text
+
+STYL:
+no opponent, no branding, no text
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

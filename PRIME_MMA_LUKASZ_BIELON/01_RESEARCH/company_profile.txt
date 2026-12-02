@@ -1,0 +1,65 @@
+PRIME SHOW MMA (PRIME MMA) – PROFIL ORGANIZACJI I ŚWIATA WIZUALNEGO
+Data: 2026-12-02
+
+================================================================================
+1. PROFIL
+================================================================================
+Nazwa: Prime Show MMA, commonly Prime MMA / PRIME.
+Typ: polska federacja freak-fightowa; gale z walkami MMA, boksu w małych rękawicach, K-1, formule specjalne.
+Siedziba wg Tapology: Łódź, Polska.
+Właściciel wg Tapology: Tomasz Bezrąk (do weryfikacji w oficjalnych źródłach).
+Strony: https://www.primemma.pl oraz https://primemma.tv
+Kanały oficjalne: YouTube @PrimeMMAOfficial / @PRIMESHOWMMA, Instagram @primemma.pl, Facebook /primeshowmma/, TikTok @primeshowmma, X @primeshowmma.
+Transmisje: Canal+ i Canal+ online (2026); wcześniej PPV/PlayLive; część walk/otwarcia gal na YouTube.
+Skala: YouTube ok. 260 tys. subskrypcji (wynik wyszukiwania, 2026); duże zasięgi social mediów.
+
+================================================================================
+2. FORMAT I KLIMAT WYDARZEŃ
+================================================================================
+- Połączenie sportu, rozrywki, konfliktów personalnych i mocnej promocji w social mediach.
+- Konferencje prasowe z intensywnymi konfrontacjami i obecnością influencerów.
+- Gale w halach sportowych, studyjnych przestrzeniach i amfiteatrach.
+- Miejsca z researchu: Warszawa Studio Polsat 1200 (Prime 12), Pruszków Hala Sportowa "Znicz" (Prime 14), Częstochowa Hala Sportowa (Prime 17), Koszalin Amfiteatr (Prime 18), Ostrów Wielkopolski 3MK Arena Ostrów (Prime 19).
+- Elementy: wejścia zawodników, prezentacja w oktagonie, sędzia, ring/klatka, narożniki, publiczność, flagi i grafiki ekranowe (do weryfikacji na zdjęciach).
+
+================================================================================
+3. IDENTYFIKACJA WIZUALNA – CO MOŻNA POTWIERDZIĆ / CZEGO NIE WOLNO ZGADYWAĆ
+================================================================================
+Potwierdzone na poziomie ogólnym:
+- Nazwa PRIME / PRIME SHOW MMA występuje w oficjalnych materiałach.
+- Kanały używają ciemnych, sportowo-rozrywkowych miniaturek i mocnych matchupów zawodników (obserwacja z wyników wyszukiwania, nie pomiar kolorów).
+
+NIEPOTWIERDZONE bez analizy pikseli i oficjalnego brandbooka:
+- Dokładne wartości HEX/RGB kolorów.
+- Kształt i warianty logo, clearspace, typografia.
+- Dokładny wygląd oktagonu, maty, band, scenografii i oświetlenia.
+- Czcionki stosowane w transmisji.
+
+Zasada: w promptach nie kopiować logo ani znaków PRIME bez licencji. Zamiast tego stosować opis "generic premium MMA event atmosphere, unbranded cage, dark arena with amber and cool-white accents".
+Jeśli potrzebny jest napis PRIME MMA w scenie 30, traktować go wyłącznie jako placeholder do dodania w postprodukcji po uzyskaniu praw.
+
+================================================================================
+4. REKOMENDOWANY KIERUNEK STYLISTYCZNY (autorski, nie kopia marki)
+================================================================================
+- Kinowy realizm sportowy: ciemne tło, kontrast, kontrolowane światło konturowe.
+- Paleta robocza (NIE jest to oficjalna paleta PRIME): grafit #111318, antracyt #1C2027, chłodna biel #E8EDF2, bursztyn #D99A3D, przygaszona czerwień #8F2D2D jako akcent.
+- Światło: key light 45°, rim light, lekka mgła, wysoki kontrast, bez przesadnego neonu.
+- Kamery: 35 mm do pełnej sylwetki i otoczenia, 50 mm do planu średniego, 85 mm do portretów, 100 mm makro do detali dłoni/oczu.
+- Tekstury: skóra, pot, materiał rękawic, metal siatki, matowa podłoga oktagonu — bez przesadnego HDR i plastiku.
+
+================================================================================
+5. ZGODNOŚĆ PRAWNA I PRODUKCYJNA
+================================================================================
+- Logotypy, nazwa PRIME MMA, wizerunek zawodnika i nagrania gal są chronione.
+- Materiałów referencyjnych z wyszukiwarki nie wolno traktować jako licencji na generowanie komercyjne.
+- Do produkcji potrzebne są: zgoda zawodnika na wykorzystanie wizerunku, licencje na zdjęcia referencyjne, zgoda PRIME na użycie znaków (jeśli w ogóle).
+- Sceny walki w pakiecie 30 są inscenizacją filmową, nie dokumentacją rzeczywistych wydarzeń.
+- Nie używać prawdziwych przeciwników jako rozpoznawalnych postaci bez odrębnych zgód.
+
+================================================================================
+6. WNIOSKI DLA GOOGLE FLOW
+================================================================================
+- Budować klimat "premium MMA" bez kopiowania identyfikacji PRIME.
+- Utrzymywać spójność postaci przez CHARACTER_MASTER i referencje, a nie przez logo.
+- Tła i oświetlenie mogą być autorskie, dopóki nie sugerują fałszywego dokumentu z rzeczywistej gali.
+- W finalnych filmach unikać sugerowania, że wygenerowane sceny są prawdziwymi wydarzeniami PRIME MMA.

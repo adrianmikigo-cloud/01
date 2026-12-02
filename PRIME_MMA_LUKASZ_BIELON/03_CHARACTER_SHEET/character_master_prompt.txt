@@ -1,0 +1,43 @@
+CHARACTER MASTER PROMPT — GOOGLE FLOW / VEO
+Character: Łukasz "Lukas" Bielon (real athlete reference; use only with rights-cleared images)
+
+=== MASTER IDENTITY BLOCK (prepend to every prompt) ===
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+The character is a Polish heavyweight MMA fighter, approximately 185 cm tall, approximately 100–110 kg, around 35–36 years old, with a heavy, athletic build. He moves with economical, controlled power rather than acrobatic speed.
+All facial details — face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos — must be taken only from the supplied reference images. Do not invent or alter any identifying feature. If a detail is not visible in the references, leave it neutral and do not emphasize it.
+
+=== NEGATIVE IDENTITY BLOCK ===
+Do not make him younger, older, leaner, more muscular, taller or shorter.
+Do not change his hairline, hair color, facial hair, eye color, skin tone or body proportions.
+Do not add tattoos, scars, jewelry, piercings, logos, sponsor marks, championship belts or brand names.
+Do not beautify, reshape, de-age or stylize his face. No face swap artifacts, no waxy skin, no asymmetry drift, no extra fingers, no deformed hands, no duplicated person.
+
+=== NEUTRAL WARDROBE BLOCKS ===
+TRAINING: plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text.
+CASUAL: plain dark T-shirt or plain dark hoodie, dark straight trousers, plain dark shoes, no logos, no text.
+FIGHT: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text.
+If the reference images prove a different wardrobe, use the reference wardrobe consistently and record it in CLOTHING_REFERENCE.
+
+=== CONSISTENCY RULES ===
+1. Use the same character reference set for every shot.
+2. Keep one wardrobe per sequence.
+3. Generate clean plates without text; add titles in post.
+4. Prefer 24 fps, 180-degree shutter look, natural motion blur.
+5. Lock lens and lighting logic per scene; do not change identity through relighting.
+6. For multi-shot scenes, use the last approved frame as an additional visual anchor if the tool allows.
+7. Reject outputs with identity drift and regenerate; do not "fix" identity with face swap.
+
+=== REFERENCE IMAGE PLACEHOLDERS (must be supplied by user/rights holder) ===
+CHARACTER_MASTER: 3–5 sharp images of the same verified athlete, neutral light, no occlusion.
+FACE_REFERENCE: front, left profile, right profile, left 45°, right 45°, all high resolution.
+BODY_REFERENCE: front/side/back full body in neutral fitted clothing, same session.
+CLOTHING_REFERENCE: exact training, casual and fight outfits used in the films.
+EXPRESSION_REFERENCE: neutral, confident half-smile, anger, exhaustion, joy, reflection — same identity.
+ENVIRONMENT_REFERENCE: generic dark gym, corridor, arena entrance, unbranded octagon.
+LIGHTING_REFERENCE: key/rim examples matching the style guide.
+
+=== SAFETY/RIGHTS NOTE ===
+These prompts are for cinematic staged scenes, not documentary reconstructions. Do not use real opponents' likenesses or imply real events. Obtain written consent for the athlete's likeness and licenses for reference images before production.

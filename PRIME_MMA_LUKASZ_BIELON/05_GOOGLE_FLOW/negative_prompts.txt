@@ -1,0 +1,24 @@
+NEGATIVE PROMPTS — GOOGLE FLOW / ŁUKASZ BIELON
+Stosować jako wspólny negative prompt do wszystkich 30 scen.
+
+IDENTITY / FACE
+- different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed jawline, changed nose, changed eye color, changed hairline, changed hairstyle, changed facial hair, added beard, removed beard, de-aged face, older face, younger face, beauty filter, plastic skin, waxy skin, over-smoothed skin, asymmetrical eyes, lazy eye, distorted teeth, extra facial features, face melting, flickering identity.
+
+BODY
+- changed body proportions, bodybuilder physique, skinny body, obese body, shorter, taller, elongated limbs, shortened limbs, extra fingers, missing fingers, fused fingers, extra arms, extra legs, broken wrists, dislocated joints, deformed hands, warped gloves, duplicated person, cloned person.
+
+WARDROBE / BRAND
+- logos, brand names, sponsor text, PRIME logo, real federation branding, championship belt, random text, subtitles, watermark, jersey numbers, flag with text, misspelled text, changing outfit within a shot.
+
+IMAGE QUALITY
+- low resolution, blurry face, out-of-focus eyes, overexposure, underexposure, crushed skin detail, excessive noise, heavy HDR, oversharpening, cartoon, anime, illustration, 3D render look, video game look, CGI skin.
+
+CAMERA / MOTION
+- shaky uncontrolled camera, random zoom, sudden camera teleport, camera through solid objects, warped background, background breathing, time-lapse flicker, frame interpolation artifacts, unnatural slow motion, motion smear, ghosting, duplicated limbs during movement.
+
+SCENE LOGIC
+- real event recreation, real opponent face, real crowd faces, real arena branding, real injury detail, gore, blood spray, open wounds, broken bones, unconscious person, sexual content, hateful symbols, weapons.
+
+AUDIO (if generated)
+- spoken words, commentary, real names, crowd chants with intelligible speech, copyrighted music.
+Use clean ambience only; add licensed sound in post.

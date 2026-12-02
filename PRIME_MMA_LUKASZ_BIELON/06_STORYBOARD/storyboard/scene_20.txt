@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 20: uśmiech podczas rozmowy
+================================================================================
+Kategoria: D — EMOCJE
+Czas: 6s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+uśmiech podczas rozmowy. listens, smiles, nods once, natural eye movement off-camera.
+
+ENVIRONMENT:
+E07 interview/conversation area, second person only as shoulder blur
+
+KAMERA / OBIEKTYW:
+CM01 static; 50mm; medium close-up | 50mm
+
+ŚWIATŁO:
+INTERVIEW: soft key, warm practical background
+
+EKSPRESJA:
+genuine restrained smile, engaged
+
+RUCH:
+listens, smiles, nods once, natural eye movement off-camera
+
+STRÓJ:
+plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text
+
+STYL:
+natural teeth, no exaggerated laugh
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

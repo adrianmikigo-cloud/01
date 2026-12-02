@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 12: odpoczynek po ciężkim treningu
+================================================================================
+Kategoria: B — TRAINING
+Czas: 8s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+odpoczynek po ciężkim treningu. sits, forearms on knees, towel around neck, looks down then toward camera.
+
+ENVIRONMENT:
+E02 MMA gym: bench at edge of mat, towel and water bottle
+
+KAMERA / OBIEKTYW:
+CM03 slow pull-back + CM09 slight high angle drift; 50mm | 50mm
+
+ŚWIATŁO:
+TRAINING GYM: soft low-key, warm practical
+
+EKSPRESJA:
+exhaustion, quiet satisfaction, heavy breathing
+
+RUCH:
+sits, forearms on knees, towel around neck, looks down then toward camera
+
+STRÓJ:
+plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text
+
+STYL:
+understated emotion, no collapse
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

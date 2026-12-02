@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 26: stanięcie naprzeciw przeciwnika
+================================================================================
+Kategoria: E — FIGHT PROMO
+Czas: 7s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+stanięcie naprzeciw przeciwnika. stands toe-to-toe at distance, raises gloves slightly, holds stare.
+
+ENVIRONMENT:
+E06 unbranded octagon, opponent as generic silhouette without identifiable face
+
+KAMERA / OBIEKTYW:
+CM06 limited arc 25°; 50mm; medium two-shot, Bielon sharp | 50mm
+
+ŚWIATŁO:
+FACE-OFF: two opposing keys, amber rim, crowd bokeh
+
+EKSPRESJA:
+intense stare, controlled hostility
+
+RUCH:
+stands toe-to-toe at distance, raises gloves slightly, holds stare
+
+STRÓJ:
+plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text
+
+STYL:
+opponent fictional/generic, no real likeness
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

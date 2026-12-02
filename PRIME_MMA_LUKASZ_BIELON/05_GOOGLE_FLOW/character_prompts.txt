@@ -1,0 +1,50 @@
+GOOGLE FLOW — CHARACTER PROMPT LIBRARY
+==========================================================================================
+
+1) CHARACTER_MASTER
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+2) FACE_REFERENCE PROMPT
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+Use front, left profile, right profile, left 45-degree and right 45-degree references of the same verified athlete. Neutral expression, even soft light, no occlusion, no filters. High-resolution facial identity reference only.
+
+3) BODY_REFERENCE PROMPT
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+Full body front, side and back views in neutral fitted clothing, standing naturally, same session and lighting. Preserve real body proportions; no body reshaping.
+
+4) CLOTHING_REFERENCE
+TRAINING: plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text
+CASUAL: plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text
+FIGHT: plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text
+
+5) EXPRESSION_REFERENCE
+USE THE SAME CHARACTER AS IN THE PROVIDED CHARACTER REFERENCE IMAGES.
+Preserve the exact facial identity, facial proportions, hairstyle, facial hair, skin appearance and body proportions.
+Do not redesign the character. Do not change his identity between shots.
+
+CHARACTER: Łukasz "Lukas" Bielon, Polish heavyweight MMA fighter, approximately 185 cm, 100–110 kg, around 35–36 years old, heavy athletic build. All facial details (face shape, eyes, eyebrows, nose, lips, ears, skin texture, facial hair, hairstyle, scars, tattoos) must come only from the supplied reference images. Do not invent identifying features. If a detail is not visible, keep it neutral and unemphasized.
+
+Generate six expressions from the same identity and same session: neutral/focused, confident half-smile, anger/confrontation, pain/exhaustion, joy/victory, reflective/serious. Same light, lens and framing. No identity change.
+
+6) ENVIRONMENT_REFERENCE
+Generic unbranded locations only: dark prep room, MMA gym, backstage corridor, night city street, arena entrance, unbranded octagon, interview area. No logos, no text, no real federation trade dress.
+
+7) LIGHTING_REFERENCE
+Use setups from 04_STYLE_GUIDE/lighting.txt: dark room portrait, training gym, corridor/arena entrance, night city, smoke/hero, face-off. Keep lighting direction stable across shots.
+
+8) SHARED NEGATIVE PROMPT
+different person, changed identity, face drift, face morphing, face swap artifacts, altered facial proportions, changed hairline, changed facial hair, de-aged face, beauty filter, plastic skin, waxy skin, asymmetrical eyes, distorted teeth, bodybuilder physique, skinny body, obese body, elongated limbs, extra fingers, missing fingers, fused fingers, extra limbs, deformed hands, duplicated person, logos, brand names, sponsor text, PRIME logo, championship belt, random text, subtitles, watermark, low resolution, blurry face, cartoon, anime, 3D render look, shaky uncontrolled camera, random zoom, camera teleport, background warping, ghosting, gore, blood spray, open wounds, unconscious person
