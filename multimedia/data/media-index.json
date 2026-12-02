@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:36:56.567Z",
+  "generatedAt": "2026-12-02T19:08:51.856Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -277,7 +277,7 @@
       "extensions": [
         "MP4"
       ],
-      "lastModified": "2026-12-02T19:22:05+01:00",
+      "lastModified": "2026-12-02T18:47:55Z",
       "coverThumbnail": "../multimedia/thumbnails/m_d3753a752951.webp",
       "coverMediaType": "video",
       "coverExt": "mp4",
@@ -1217,7 +1217,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-02T18:36:37.037Z",
+      "lastModified": "2026-12-02T19:06:25.345Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1447,7 +1447,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-02T18:36:37.310Z",
+      "lastModified": "2026-12-02T19:06:25.683Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -2024,7 +2024,7 @@
       "sizeBytes": 15268961,
       "sizeFormatted": "15 MB",
       "sha1": "2e3d9e2e0844",
-      "lastModified": "2026-12-02T19:22:05+01:00",
+      "lastModified": "2026-12-02T18:47:55Z",
       "thumbnail": "../multimedia/thumbnails/m_d3753a752951.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_d3753a752951.webp",
       "previewSupported": true,
@@ -8247,7 +8247,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-02T18:36:37.037Z",
+      "lastModified": "2026-12-02T19:06:25.344Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -8407,7 +8407,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-02T18:36:37.037Z",
+      "lastModified": "2026-12-02T19:06:25.345Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -9055,7 +9055,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-02T18:36:37.310Z",
+      "lastModified": "2026-12-02T19:06:25.683Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
