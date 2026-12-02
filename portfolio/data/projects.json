@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:36:59.777Z",
+  "generatedAt": "2026-12-02T19:06:43.784Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -26,6 +26,10 @@
       },
       {
         "folder": "w01",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "w10",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       },
       {
