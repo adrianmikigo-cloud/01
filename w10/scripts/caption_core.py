@@ -35,7 +35,9 @@ RED_WORDS = {
     "ból", "bólu", "śmierć", "koniec", "przegrana", "przegrałem", "porażka",
     "medal", "medalu", "tytuł", "tytułu", "rekord", "rekordzie", "prawda", "siła",
     "siłę", "charakter", "honor", "wolność", "strach", "strachu", "upadek",
-    "wstaję", "wstać", "wstaje", "musisz", "trzeba", "wszystko", "nic",
+    "wstaję", "wstać", "wstaje", "musisz", "trzeba", "wszystko",
+    # dobór pod materiał BielonS001 (rzadkie, emocjonalne słowa)
+    "boisz", "boi", "obsrał", "obsrałeś", "jaj", "jaja", "wydyganiec", "wydygańcem",
 }
 YELLOW_WORDS = {
     "trening", "treningu", "treningi", "praca", "pracy", "pracę", "pot", "potu",
@@ -48,6 +50,8 @@ YELLOW_WORDS = {
     "początek", "początku", "szansa", "szansę", "zmiana", "zmiany", "zmienić",
     "motywacja", "energia", "serce", "sercu", "głowa", "głowie", "oczy",
     "najważniejsze", "ważne", "ważna", "prawdziwy", "prawdziwa", "prawdziwe",
+    # dobór pod materiał BielonS001
+    "mma", "dogadane", "dogadane", "kilo", "kilogramami", "dziewięćdziesiąt",
 }
 # Słowa funkcyjne — nie kończymy na nich grupy („NIGDY SIĘ NIE” | „PODDAWAJ” to błąd)
 FUNCTION_WORDS = {
@@ -58,7 +62,8 @@ FUNCTION_WORDS = {
 }
 
 # Dopuszczalne warianty z końcówkami (proste dopasowanie po rdzeniu)
-RED_STEMS = ("walcz", "zwycię", "wygry", "mistrz", "nokaut", "przegry", "poraż")
+RED_STEMS = ("walcz", "zwycię", "wygry", "mistrz", "nokaut", "przegry", "poraż",
+             "boi", "wydyga", "obsra")
 YELLOW_STEMS = ("trenow", "dyscyplin", "determinac", "doświadcz", "cierpliw", "motywac", "poddaw", "poddaj")
 
 
@@ -192,6 +197,7 @@ def _is_function(word: str) -> bool:
 def _limit_highlights(words: list[str]) -> list[tuple[str, str]]:
     """Maksymalnie 1 słowo czerwone i 1 żółte na grupę — bez „choinki”."""
     words = [w.rstrip(",.;:") if w.rstrip(",.;:") else w for w in words]
+    words = [w.upper() for w in words]      # styl rolek: wersaliki
     styled = [(w, style_for(w)) for w in words]
     red_idx = [i for i, (_w, st) in enumerate(styled) if st == RED]
     if len(red_idx) > 1:
@@ -260,12 +266,31 @@ def _group_words(words: list[str], max_words: int, max_chars: int) -> list[list[
     return [g for g in refined if g]
 
 
+def _split_clauses(words: list[str]) -> list[list[str]]:
+    """Dzieli wypowiedź na człony po przecinku/średniku/myślniku — naturalne pauzy mowy."""
+    clauses: list[list[str]] = []
+    current: list[str] = []
+    for word in words:
+        current.append(word)
+        if re.search(r"[,;:—–]$", word) and len(current) < 4:
+            clauses.append(current)
+            current = []
+    if current:
+        clauses.append(current)
+    return clauses
+
+
 def chunk_cue(cue: Cue, max_words: int = 3, max_chars: int = 22) -> list[Chunk]:
-    """Dzieli cue na grupy 2-3 słów, zachowując kolejność i proporcje czasu."""
+    """Dzieli cue na grupy 2-3 słów: najpierw człony zdania, potem zbalansowany podział."""
     words = split_words(cue.text)
     if not words:
         return []
-    groups = _group_words(words, max_words, max_chars)
+
+    groups: list[list[str]] = []
+    for clause in _split_clauses(words):
+        groups.extend(_group_words(clause, max_words, max_chars))
+    if not groups:
+        return []
 
     total_weight = sum(len(w) + 1 for w in words)
     duration = max(0.4, cue.end - cue.start)
@@ -284,7 +309,6 @@ def chunk_cue(cue: Cue, max_words: int = 3, max_chars: int = 22) -> list[Chunk]:
         cursor += span
     if chunks:
         chunks[-1].end = cue.end
-    # brak nachodzenia między grupami
     for i in range(len(chunks) - 1):
         if chunks[i].end > chunks[i + 1].start - 0.02:
             chunks[i].end = max(chunks[i].start + 0.25, chunks[i + 1].start - 0.02)
@@ -376,7 +400,7 @@ def text_width(word: str, fs: int) -> float:
 
 
 SAFETY = 1.08              # zapas na animację \fscx107 i outline
-MAX_TEXT_W = 900           # szerokość bloku w PlayRes (marginesy 90 px z każdej strony)
+MAX_TEXT_W = 968           # szerokość bloku w PlayRes (marginesy 56 px z każdej strony)
 
 
 def _line_width(words: list[str], fs: int) -> float:
