@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T00:57:40.543Z",
+  "generatedAt": "2026-12-02T17:20:23.988Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 27,
-    "publishedCount": 27,
+    "totalDetected": 28,
+    "publishedCount": 28,
     "unpublishedCount": 0,
-    "thumbnailsCount": 27,
+    "thumbnailsCount": 28,
     "skippedDirectories": [
       {
         "folder": "s001",
@@ -4075,6 +4075,149 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-01T23:58:20Z"
+    },
+    {
+      "folder": "www33",
+      "displayCode": "WWW33",
+      "title": "REKSIO FIGHT TEAM — Boks · Kickboxing PZKb · Kettlebell | Skarszewy & Starogard Gdański",
+      "description": "Stowarzyszenie REKSIO Fight Team Skarszewy — licencjonowany klub Polskiego Związku Kickboxingu. Boks, Kickboxing, Kettlebell, Fitness i sekcje dziecięce pod okiem Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www33/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www33",
+      "thumbnail": "portfolio/thumbnails/www33.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www33.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "GSAP",
+        "Motion & Lenis"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 53 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 31,
+          "sizeKB": 4789,
+          "children": [
+            "druzyna-worki.jpg",
+            "druzyna-worki.webp",
+            "favicon.svg",
+            "galeria-druzyna.jpg",
+            "galeria-druzyna.webp",
+            "galeria-dzieci.jpg",
+            "galeria-dzieci.webp",
+            "galeria-gromda-win.jpg"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 71,
+          "children": [
+            "base.css",
+            "components.css",
+            "layouts.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 12,
+          "sizeKB": 255,
+          "children": [
+            "app.js",
+            "config",
+            "data",
+            "modules",
+            "theme-init.js",
+            "vendor"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 14
+        },
+        {
+          "name": "RAPORT-AUDYT.md",
+          "type": "file",
+          "sizeKB": 20
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 4,
+        "jsFiles": 12,
+        "jsonFiles": 0,
+        "totalFiles": 50,
+        "totalSizeKB": 5152,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-02T17:11:44Z"
     }
   ]
 }
