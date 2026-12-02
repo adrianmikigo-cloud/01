@@ -52,5 +52,6 @@ jobs:
           git add multimedia/data/media-index.json multimedia/thumbnails/
           if ! git diff --cached --quiet; then
             git commit -m "chore(multimedia): automatyczna aktualizacja media-index.json i miniatur"
+            git pull --rebase origin main
             git push origin HEAD:main
           fi
