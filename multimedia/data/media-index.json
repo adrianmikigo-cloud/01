@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T18:09:12.400Z",
+  "generatedAt": "2026-12-02T18:28:25.612Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 302,
-    "totalProjects": 36,
-    "totalBytes": 323204441,
-    "totalSizeFormatted": "308 MB",
+    "totalFiles": 309,
+    "totalProjects": 37,
+    "totalBytes": 306375838,
+    "totalSizeFormatted": "292 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -124,10 +124,10 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 52,
+      "PHOTOGRAPHY": 60,
       "GRAPHIC DESIGN": 98,
       "DIGITAL ART": 18,
-      "VIDEO": 43,
+      "VIDEO": 42,
       "MUSIC & AUDIO": 2,
       "ANIMATION": 0,
       "LOGOS & BRANDING": 77,
@@ -137,22 +137,22 @@
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
-      "JPG": 104,
+      "JPG": 112,
       "MD": 9,
       "PNG": 64,
       "SVG": 58,
       "PDF": 7,
       "PSD": 4,
       "WEBP": 9,
-      "MP4": 43,
+      "MP4": 42,
       "MP3": 2,
       "TXT": 2
     },
     "mediaTypeCounts": {
-      "image": 235,
+      "image": 243,
       "document": 18,
       "design": 4,
-      "video": 43,
+      "video": 42,
       "audio": 2
     }
   },
@@ -1173,7 +1173,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-02T18:08:42.421Z",
+      "lastModified": "2026-12-02T18:28:00.396Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1403,7 +1403,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-02T18:08:42.752Z",
+      "lastModified": "2026-12-02T18:28:00.732Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -1450,10 +1450,10 @@
       "sourceDir": "ujecia/assets",
       "rootFolder": "ujecia",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/ujecia/assets",
-      "description": "Katalog źródłowy ujecia/assets — 2 pliki (JPG) o łącznym rozmiarze 758 KB.",
+      "description": "Katalog źródłowy ujecia/assets — 2 pliki (JPG) o łącznym rozmiarze 764 KB.",
       "fileCount": 2,
-      "totalBytes": 776516,
-      "totalSizeFormatted": "758 KB",
+      "totalBytes": 782663,
+      "totalSizeFormatted": "764 KB",
       "categories": [
         "PHOTOGRAPHY"
       ],
@@ -1467,7 +1467,7 @@
       "extensions": [
         "JPG"
       ],
-      "lastModified": "2026-12-02T18:07:44Z",
+      "lastModified": "2026-12-02T18:19:48Z",
       "coverThumbnail": "../multimedia/thumbnails/m_0be9c561d5bc.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1475,6 +1475,45 @@
       "assetIds": [
         "m_0be9c561d5bc",
         "m_36a8ff55d626"
+      ]
+    },
+    {
+      "id": "proj_bd0ccbbec3",
+      "title": "UJECIA — assets · source thumbs",
+      "sourceDir": "ujecia/assets/source-thumbs",
+      "rootFolder": "ujecia",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/ujecia/assets/source-thumbs",
+      "description": "Katalog źródłowy ujecia/assets/source-thumbs — 8 plików (JPG) o łącznym rozmiarze 169 KB.",
+      "fileCount": 8,
+      "totalBytes": 173061,
+      "totalSizeFormatted": "169 KB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-02T18:19:48Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_037b4a902637.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_037b4a902637",
+      "assetIds": [
+        "m_037b4a902637",
+        "m_77e3bba59175",
+        "m_898166ef6dde",
+        "m_afe3246db80a",
+        "m_30cd84ab2139",
+        "m_0a1417e3de22",
+        "m_73d256cf9866",
+        "m_67bc8ed928b9"
       ]
     },
     {
@@ -1583,10 +1622,10 @@
       "sourceDir": "WYNIKI_30_UJEC",
       "rootFolder": "WYNIKI_30_UJEC",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WYNIKI_30_UJEC",
-      "description": "Katalog źródłowy WYNIKI_30_UJEC — 33 plików (MP4, TXT) o łącznym rozmiarze 85 MB.",
-      "fileCount": 33,
-      "totalBytes": 89094731,
-      "totalSizeFormatted": "85 MB",
+      "description": "Katalog źródłowy WYNIKI_30_UJEC — 32 plików (MP4, TXT) o łącznym rozmiarze 69 MB.",
+      "fileCount": 32,
+      "totalBytes": 72086920,
+      "totalSizeFormatted": "69 MB",
       "categories": [
         "VIDEO",
         "DOCUMENTS"
@@ -1604,13 +1643,12 @@
         "MP4",
         "TXT"
       ],
-      "lastModified": "2026-12-02T18:07:44Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_917e403857e3.webp",
+      "lastModified": "2026-12-02T18:19:48Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_2b066f172c14.webp",
       "coverMediaType": "video",
       "coverExt": "mp4",
-      "coverAssetId": "m_917e403857e3",
+      "coverAssetId": "m_2b066f172c14",
       "assetIds": [
-        "m_917e403857e3",
         "m_2b066f172c14",
         "m_ff6d7fd3b599",
         "m_2373d41744a3",
@@ -8163,7 +8201,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-02T18:08:42.421Z",
+      "lastModified": "2026-12-02T18:28:00.395Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -8323,7 +8361,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-02T18:08:42.421Z",
+      "lastModified": "2026-12-02T18:28:00.396Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -8971,7 +9009,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-02T18:08:42.752Z",
+      "lastModified": "2026-12-02T18:28:00.732Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -9132,10 +9170,10 @@
       "rootFolder": "ujecia",
       "ext": "jpg",
       "mediaType": "image",
-      "sizeBytes": 142399,
-      "sizeFormatted": "139 KB",
-      "sha1": "47ca69457665",
-      "lastModified": "2026-12-02T18:07:44Z",
+      "sizeBytes": 148546,
+      "sizeFormatted": "145 KB",
+      "sha1": "edcde5b6970b",
+      "lastModified": "2026-12-02T18:19:48Z",
       "thumbnail": "../multimedia/thumbnails/m_36a8ff55d626.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_36a8ff55d626.webp",
       "previewSupported": true,
@@ -9150,6 +9188,254 @@
       ],
       "projectId": "proj_185cf104fc",
       "projectTitle": "UJECIA — assets"
+    },
+    {
+      "id": "m_037b4a902637",
+      "title": "source 01",
+      "fileName": "source_01.jpg",
+      "relPath": "ujecia/assets/source-thumbs/source_01.jpg",
+      "url": "../ujecia/assets/source-thumbs/source_01.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/ujecia/assets/source-thumbs/source_01.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/ujecia/assets/source-thumbs/source_01.jpg",
+      "dirPath": "ujecia/assets/source-thumbs",
+      "rootFolder": "ujecia",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 21423,
+      "sizeFormatted": "21 KB",
+      "sha1": "d22453520128",
+      "lastModified": "2026-12-02T18:19:48Z",
+      "thumbnail": "../multimedia/thumbnails/m_037b4a902637.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_037b4a902637.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 480,
+        "height": 270,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_bd0ccbbec3",
+      "projectTitle": "UJECIA — assets · source thumbs"
+    },
+    {
+      "id": "m_77e3bba59175",
+      "title": "source 02",
+      "fileName": "source_02.jpg",
+      "relPath": "ujecia/assets/source-thumbs/source_02.jpg",
+      "url": "../ujecia/assets/source-thumbs/source_02.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/ujecia/assets/source-thumbs/source_02.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/ujecia/assets/source-thumbs/source_02.jpg",
+      "dirPath": "ujecia/assets/source-thumbs",
+      "rootFolder": "ujecia",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 23670,
+      "sizeFormatted": "23 KB",
+      "sha1": "20524ba0d2d4",
+      "lastModified": "2026-12-02T18:19:48Z",
+      "thumbnail": "../multimedia/thumbnails/m_77e3bba59175.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_77e3bba59175.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 480,
+        "height": 270,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_bd0ccbbec3",
+      "projectTitle": "UJECIA — assets · source thumbs"
+    },
+    {
+      "id": "m_898166ef6dde",
+      "title": "source 03",
+      "fileName": "source_03.jpg",
+      "relPath": "ujecia/assets/source-thumbs/source_03.jpg",
+      "url": "../ujecia/assets/source-thumbs/source_03.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/ujecia/assets/source-thumbs/source_03.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/ujecia/assets/source-thumbs/source_03.jpg",
+      "dirPath": "ujecia/assets/source-thumbs",
+      "rootFolder": "ujecia",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 19525,
+      "sizeFormatted": "19 KB",
+      "sha1": "21e67d3bf71c",
+      "lastModified": "2026-12-02T18:19:48Z",
+      "thumbnail": "../multimedia/thumbnails/m_898166ef6dde.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_898166ef6dde.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 270,
+        "height": 480,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_bd0ccbbec3",
+      "projectTitle": "UJECIA — assets · source thumbs"
+    },
+    {
+      "id": "m_afe3246db80a",
+      "title": "source 04",
+      "fileName": "source_04.jpg",
+      "relPath": "ujecia/assets/source-thumbs/source_04.jpg",
+      "url": "../ujecia/assets/source-thumbs/source_04.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/ujecia/assets/source-thumbs/source_04.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/ujecia/assets/source-thumbs/source_04.jpg",
+      "dirPath": "ujecia/assets/source-thumbs",
+      "rootFolder": "ujecia",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 21847,
+      "sizeFormatted": "21 KB",
+      "sha1": "2067b9ddba6c",
+      "lastModified": "2026-12-02T18:19:48Z",
+      "thumbnail": "../multimedia/thumbnails/m_afe3246db80a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_afe3246db80a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 270,
+        "height": 480,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_bd0ccbbec3",
+      "projectTitle": "UJECIA — assets · source thumbs"
+    },
+    {
+      "id": "m_30cd84ab2139",
+      "title": "source 05",
+      "fileName": "source_05.jpg",
+      "relPath": "ujecia/assets/source-thumbs/source_05.jpg",
+      "url": "../ujecia/assets/source-thumbs/source_05.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/ujecia/assets/source-thumbs/source_05.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/ujecia/assets/source-thumbs/source_05.jpg",
+      "dirPath": "ujecia/assets/source-thumbs",
+      "rootFolder": "ujecia",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 19410,
+      "sizeFormatted": "19 KB",
+      "sha1": "ca1d13444501",
+      "lastModified": "2026-12-02T18:19:48Z",
+      "thumbnail": "../multimedia/thumbnails/m_30cd84ab2139.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_30cd84ab2139.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 480,
+        "height": 270,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_bd0ccbbec3",
+      "projectTitle": "UJECIA — assets · source thumbs"
+    },
+    {
+      "id": "m_0a1417e3de22",
+      "title": "source 06",
+      "fileName": "source_06.jpg",
+      "relPath": "ujecia/assets/source-thumbs/source_06.jpg",
+      "url": "../ujecia/assets/source-thumbs/source_06.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/ujecia/assets/source-thumbs/source_06.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/ujecia/assets/source-thumbs/source_06.jpg",
+      "dirPath": "ujecia/assets/source-thumbs",
+      "rootFolder": "ujecia",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 31425,
+      "sizeFormatted": "31 KB",
+      "sha1": "9d71359f3ef3",
+      "lastModified": "2026-12-02T18:19:48Z",
+      "thumbnail": "../multimedia/thumbnails/m_0a1417e3de22.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0a1417e3de22.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 270,
+        "height": 480,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_bd0ccbbec3",
+      "projectTitle": "UJECIA — assets · source thumbs"
+    },
+    {
+      "id": "m_73d256cf9866",
+      "title": "source 07",
+      "fileName": "source_07.jpg",
+      "relPath": "ujecia/assets/source-thumbs/source_07.jpg",
+      "url": "../ujecia/assets/source-thumbs/source_07.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/ujecia/assets/source-thumbs/source_07.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/ujecia/assets/source-thumbs/source_07.jpg",
+      "dirPath": "ujecia/assets/source-thumbs",
+      "rootFolder": "ujecia",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 17430,
+      "sizeFormatted": "17 KB",
+      "sha1": "f988145630ce",
+      "lastModified": "2026-12-02T18:19:48Z",
+      "thumbnail": "../multimedia/thumbnails/m_73d256cf9866.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_73d256cf9866.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 270,
+        "height": 480,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_bd0ccbbec3",
+      "projectTitle": "UJECIA — assets · source thumbs"
+    },
+    {
+      "id": "m_67bc8ed928b9",
+      "title": "source 08",
+      "fileName": "source_08.jpg",
+      "relPath": "ujecia/assets/source-thumbs/source_08.jpg",
+      "url": "../ujecia/assets/source-thumbs/source_08.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/ujecia/assets/source-thumbs/source_08.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/ujecia/assets/source-thumbs/source_08.jpg",
+      "dirPath": "ujecia/assets/source-thumbs",
+      "rootFolder": "ujecia",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 18331,
+      "sizeFormatted": "18 KB",
+      "sha1": "ec44393b9dff",
+      "lastModified": "2026-12-02T18:19:48Z",
+      "thumbnail": "../multimedia/thumbnails/m_67bc8ed928b9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_67bc8ed928b9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 480,
+        "height": 270,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_bd0ccbbec3",
+      "projectTitle": "UJECIA — assets · source thumbs"
     },
     {
       "id": "m_c6fa8c2114e9",
@@ -10354,40 +10640,6 @@
       "projectTitle": "W01"
     },
     {
-      "id": "m_917e403857e3",
-      "title": "BEST SHOTS",
-      "fileName": "BEST_SHOTS.mp4",
-      "relPath": "WYNIKI_30_UJEC/BEST_SHOTS.mp4",
-      "url": "../WYNIKI_30_UJEC/BEST_SHOTS.mp4",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WYNIKI_30_UJEC/BEST_SHOTS.mp4",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WYNIKI_30_UJEC/BEST_SHOTS.mp4",
-      "dirPath": "WYNIKI_30_UJEC",
-      "rootFolder": "WYNIKI_30_UJEC",
-      "ext": "mp4",
-      "mediaType": "video",
-      "sizeBytes": 17007895,
-      "sizeFormatted": "16 MB",
-      "sha1": "7ba22339fb79",
-      "lastModified": "2026-12-02T18:07:44Z",
-      "thumbnail": "../multimedia/thumbnails/m_917e403857e3.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_917e403857e3.webp",
-      "previewSupported": true,
-      "metadata": {
-        "duration": 45.83,
-        "bitrateKbps": 2968,
-        "videoCodec": "h264",
-        "width": 1280,
-        "height": 720,
-        "fps": 24
-      },
-      "category": "VIDEO",
-      "filterGroups": [
-        "videos"
-      ],
-      "projectId": "proj_633e747af6",
-      "projectTitle": "WYNIKI_30_UJEC"
-    },
-    {
       "id": "m_2b066f172c14",
       "title": "SHOT 01",
       "fileName": "SHOT_01.mp4",
@@ -11419,16 +11671,16 @@
       "rootFolder": "WYNIKI_30_UJEC",
       "ext": "txt",
       "mediaType": "document",
-      "sizeBytes": 15435,
+      "sizeBytes": 15519,
       "sizeFormatted": "15 KB",
-      "sha1": "04f5e45f7760",
-      "lastModified": "2026-12-02T18:07:44Z",
+      "sha1": "8975dfbbe6f6",
+      "lastModified": "2026-12-02T18:19:48Z",
       "thumbnail": null,
       "thumbnailRepoPath": null,
       "previewSupported": true,
       "metadata": {
         "lineCount": 284,
-        "wordCount": 1645,
+        "wordCount": 1658,
         "excerpt": "WYNIKI30UJEC — SHOT LIST"
       },
       "category": "DOCUMENTS",
