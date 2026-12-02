@@ -17,6 +17,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="assets/style.css">
   <script src="assets/data.js" defer></script>
+  <script src="assets/sources.js" defer></script>
   <script src="assets/app.js" defer></script>
 </head>
 <body>
@@ -29,7 +30,7 @@
       <span class="brand__sub">/ 30 UJĘĆ</span>
     </a>
     <nav class="nav" aria-label="Główna nawigacja">
-      <a href="#montaz">Montaż</a>
+      <a href="#zrodla">Oryginały W01</a>
       <a href="#ujecia">Ujęcia</a>
       <a href="#materialy">Materiały</a>
       <a class="nav__cta" href="downloads/WYNIKI_30_UJEC.zip" download>Pobierz wszystko</a>
@@ -46,35 +47,18 @@
         <h1 id="hero-title">30 ujęć.<br><span>Jedna opowieść.</span></h1>
         <p class="hero__lead">Filmowe portfolio stworzone wyłącznie z istniejących nagrań: zbliżenia, emocje, ruch, światło i rytm. Bez generowanych scen i bez zmian tożsamości bohaterów.</p>
         <div class="hero__actions">
-          <a class="button button--primary" href="#montaz">Obejrzyj montaż</a>
+          <a class="button button--primary" href="#zrodla">Obejrzyj oryginalne W01</a>
           <a class="button button--ghost" href="downloads/WYNIKI_30_UJEC.zip" download>Pobierz pakiet <span data-zip-size></span></a>
         </div>
         <dl class="stats">
           <div><dt>30</dt><dd>odrębnych ujęć</dd></div>
-          <div><dt data-total-duration>—</dt><dd>łączny czas</dd></div>
+          <div><dt data-total-duration>—</dt><dd>łączny czas ujęć</dd></div>
+          <div><dt>8 + MP3</dt><dd>oryginały W01</dd></div>
           <div><dt>24 fps</dt><dd>H.264 · Full HD</dd></div>
-          <div><dt>8</dt><dd>plików źródłowych</dd></div>
         </dl>
       </div>
     </section>
 
-    <section class="section montage" id="montaz" aria-labelledby="montaz-title">
-      <div class="section__head">
-        <p class="eyebrow">BEST SHOTS · 45,8 s</p>
-        <h2 id="montaz-title">Montaż najlepszych ujęć</h2>
-        <p>17 wybranych momentów połączonych płynnymi przejściami, z muzyką z materiału źródłowego W01.</p>
-      </div>
-      <div class="montage__player">
-        <video id="montage-video" controls preload="metadata" playsinline poster="assets/hero.jpg">
-          <source src="../WYNIKI_30_UJEC/BEST_SHOTS.mp4" type="video/mp4">
-          Twoja przeglądarka nie obsługuje odtwarzania wideo.
-        </video>
-      </div>
-      <div class="montage__actions">
-        <a class="button button--primary" href="../WYNIKI_30_UJEC/BEST_SHOTS.mp4" download>Pobierz BEST_SHOTS.mp4</a>
-        <a class="button button--ghost" href="#ujecia">Przeglądaj wszystkie ujęcia</a>
-      </div>
-    </section>
 
     <section class="section gallery-section" id="ujecia" aria-labelledby="ujecia-title">
       <div class="section__head section__head--row">
@@ -110,16 +94,30 @@
       <p class="empty" id="empty-state" hidden>Brak ujęć pasujących do wybranych filtrów.</p>
     </section>
 
+
+    <section class="section sources" id="zrodla" aria-labelledby="zrodla-title">
+      <div class="section__head section__head--row">
+        <div>
+          <p class="eyebrow">Materiał źródłowy · 8 plików</p>
+          <h2 id="zrodla-title">Oryginalne wideo W01</h2>
+          <p>Niezmienione nagrania, z których powstały wszystkie ujęcia. Bez montażu, bez zmian i bez dodanej muzyki.</p>
+        </div>
+        <a class="button button--ghost" href="downloads/W01_ORIGINALY.zip" download>Pobierz oryginały W01 · <span data-source-zip-size></span></a>
+      </div>
+      <div class="grid sources-grid" id="sources-grid"></div>
+      <p class="empty" id="sources-empty" hidden>Nie udało się wczytać listy materiałów źródłowych.</p>
+    </section>
+
     <section class="section materials" id="materialy" aria-labelledby="materialy-title">
       <div class="section__head">
         <p class="eyebrow">Do pobrania</p>
         <h2 id="materialy-title">Materiały i dokumentacja</h2>
-        <p>Oryginalne pliki pozostają bez zmian. Wszystkie ujęcia są w formacie H.264 / yuv420p, 24 fps.</p>
+        <p>Oryginalne pliki W01 są udostępnione bez zmian. Wszystkie ujęcia wynikowe są w formacie H.264 / yuv420p, 24 fps.</p>
       </div>
       <div class="downloads">
         <a class="download-card" href="downloads/WYNIKI_30_UJEC.zip" download>
           <span class="download-card__icon" aria-hidden="true">↓</span>
-          <span class="download-card__body"><strong>Cały pakiet ZIP</strong><small>30 ujęć + BEST_SHOTS + CONTACT_SHEET + dokumentacja · <span data-zip-size></span></small></span>
+          <span class="download-card__body"><strong>Cały pakiet ZIP</strong><small>30 ujęć + CONTACT_SHEET + dokumentacja · <span data-zip-size></span></small></span>
         </a>
         <a class="download-card" href="assets/contact-sheet.jpg" download="CONTACT_SHEET.jpg">
           <span class="download-card__icon" aria-hidden="true">▦</span>
@@ -137,11 +135,10 @@
           <span class="download-card__icon" aria-hidden="true">⇩</span>
           <span class="download-card__body"><strong>Dokumenty ZIP</strong><small>Plansza + SHOT_LIST + SOURCE_TIMECODES · 640 KB</small></span>
         </a>
-        <a class="download-card" href="../WYNIKI_30_UJEC/BEST_SHOTS.mp4" download>
-          <span class="download-card__icon" aria-hidden="true">▶</span>
-          <span class="download-card__body"><strong>Montaż BEST_SHOTS</strong><small>BEST_SHOTS.mp4 · 45,8 s · 1280×720 · z muzyką</small></span>
-        </a>
-      </div>
+        <a class="download-card" href="downloads/W01_ORIGINALY.zip" download>
+          <span class="download-card__icon" aria-hidden="true">⧉</span>
+          <span class="download-card__body"><strong>Oryginalne materiały W01</strong><small>8 plików MP4 z katalogu w01 · <span data-source-zip-size></span></small></span>
+        </a>      </div>
       <figure class="contact-sheet">
         <a href="assets/contact-sheet.jpg" target="_blank" rel="noopener">
           <img src="assets/contact-sheet.jpg" alt="Plansza kontaktowa wszystkich 30 ujęć" loading="lazy">
