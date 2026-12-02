@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T00:10:13.498Z",
+  "generatedAt": "2026-12-02T00:16:09.210Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 25,
+    "totalDetected": 26,
     "publishedCount": 25,
-    "unpublishedCount": 0,
-    "thumbnailsCount": 25,
+    "unpublishedCount": 1,
+    "thumbnailsCount": 26,
     "skippedDirectories": [
       {
         "folder": "s001",
@@ -27,6 +27,165 @@
     ]
   },
   "projects": [
+    {
+      "folder": "g001",
+      "displayCode": "G001",
+      "title": "PRECIZION music — Kompletny System Identyfikacji, Kolekcja & Kampania 360° (g001)",
+      "description": "Kompletny system identyfikacji wizualnej, projekt 3 kolekcji odzieży i akcesoriów, sesja realistycznych mockupów, pełna biblioteka grafik reklamowych i social media, 20-stronicowy Brand Book PDF oraz dokumentacja strategiczna…",
+      "url": "https://adrianmikigo-cloud.github.io/01/g001/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/g001",
+      "thumbnail": "portfolio/thumbnails/g001.webp",
+      "thumbnailFallback": "portfolio/thumbnails/g001.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Kalendarz"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        }
+      ],
+      "structure": [
+        {
+          "name": "APPAREL/",
+          "type": "dir",
+          "fileCount": 40,
+          "sizeKB": 2342,
+          "children": [
+            "ACCESSORIES",
+            "CAPS",
+            "HOODIES",
+            "MOCKUPS",
+            "TSHIRTS"
+          ]
+        },
+        {
+          "name": "BRAND_BOOK/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 5119,
+          "children": [
+            "Brand_Book_Kompletna_Specyfikacja_PL.md",
+            "PRECIZION_Music_Brand_Book_2026.pdf"
+          ]
+        },
+        {
+          "name": "BRAND_IDENTITY/",
+          "type": "dir",
+          "fileCount": 101,
+          "sizeKB": 2674,
+          "children": [
+            "COLORS",
+            "ICONS",
+            "LOGO",
+            "LOGO_VARIANTS",
+            "PATTERNS",
+            "TYPOGRAPHY"
+          ]
+        },
+        {
+          "name": "CAMPAIGN_STRATEGY/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 64,
+          "children": [
+            "01_Strategia_Marketingowa_PRECIZION.md",
+            "02_Trzy_Koncepcje_Kampanii_Reklamowych.md",
+            "03_Kalendarz_Social_Media_90_Dni.md",
+            "04_Kampanie_Reklam_Platnych_Ads.md",
+            "05_Gotowe_Teksty_Reklamowe_Copywriting.md"
+          ]
+        },
+        {
+          "name": "CAREER_PATH/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 9,
+          "children": [
+            "Sciezka_Rozwoju_Marki_i_Kariery_PRECIZION.md"
+          ]
+        },
+        {
+          "name": "EXPORTS/",
+          "type": "dir",
+          "fileCount": 19,
+          "sizeKB": 13705,
+          "children": [
+            "PRINT_PDF",
+            "PSD",
+            "WEB_WEBP"
+          ]
+        },
+        {
+          "name": "MARKETING/",
+          "type": "dir",
+          "fileCount": 28,
+          "sizeKB": 4118,
+          "children": [
+            "ADVERTISEMENTS",
+            "BANNERS",
+            "CAMPAIGNS",
+            "POSTERS"
+          ]
+        },
+        {
+          "name": "SOCIAL_MEDIA/",
+          "type": "dir",
+          "fileCount": 35,
+          "sizeKB": 3459,
+          "children": [
+            "FACEBOOK",
+            "INSTAGRAM",
+            "LINKEDIN",
+            "TIKTOK",
+            "YOUTUBE"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 26
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 6
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 0,
+        "jsonFiles": 1,
+        "totalFiles": 233,
+        "totalSizeKB": 31522,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-02T00:14:53Z"
+    },
     {
       "folder": "www01",
       "displayCode": "WWW01",
