@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T19:57:35.904Z",
+  "generatedAt": "2026-12-02T20:47:01.911Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 401,
-    "totalProjects": 55,
-    "totalBytes": 396076631,
+    "totalFiles": 410,
+    "totalProjects": 56,
+    "totalBytes": 396316629,
     "totalSizeFormatted": "378 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
@@ -148,7 +148,7 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 74,
+      "PHOTOGRAPHY": 83,
       "GRAPHIC DESIGN": 113,
       "DIGITAL ART": 29,
       "VIDEO": 43,
@@ -161,7 +161,7 @@
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
-      "JPG": 124,
+      "JPG": 133,
       "MD": 10,
       "MP4": 45,
       "PNG": 73,
@@ -173,7 +173,7 @@
       "MP3": 2
     },
     "mediaTypeCounts": {
-      "image": 280,
+      "image": 289,
       "document": 70,
       "video": 45,
       "design": 4,
@@ -264,6 +264,46 @@
         "m_b98838a89f7c",
         "m_d5da0593a5fd",
         "m_bbb378388768"
+      ]
+    },
+    {
+      "id": "proj_f8cd2cf18d",
+      "title": "BIELONIMG",
+      "sourceDir": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/BielonIMG",
+      "description": "Katalog źródłowy BielonIMG — 9 plików (JPG) o łącznym rozmiarze 234 KB.",
+      "fileCount": 9,
+      "totalBytes": 239998,
+      "totalSizeFormatted": "234 KB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "coverThumbnail": "../multimedia/thumbnails/m_79a84cd728a0.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_79a84cd728a0",
+      "assetIds": [
+        "m_79a84cd728a0",
+        "m_996bf663e4b2",
+        "m_69e8d30e85e8",
+        "m_9cc8cbf397a4",
+        "m_5d9d8c24f9fe",
+        "m_353d0e7b0e9f",
+        "m_3ed9e32db38c",
+        "m_e7bd6f239f0b",
+        "m_d64fa926def3"
       ]
     },
     {
@@ -1229,7 +1269,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-02T19:57:09.440Z",
+      "lastModified": "2026-12-02T20:46:11.695Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -2100,7 +2140,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-02T19:57:09.915Z",
+      "lastModified": "2026-12-02T20:46:12.108Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -2693,6 +2733,285 @@
       ],
       "projectId": "proj_494094247e",
       "projectTitle": "LAZZA — Website (8 Designs × 7 Farbwelten)"
+    },
+    {
+      "id": "m_79a84cd728a0",
+      "title": "1",
+      "fileName": "1.jpg",
+      "relPath": "BielonIMG/1.jpg",
+      "url": "../BielonIMG/1.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/1.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/1.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 24893,
+      "sizeFormatted": "24 KB",
+      "sha1": "5b845e46d760",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_79a84cd728a0.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_79a84cd728a0.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 400,
+        "height": 500,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_996bf663e4b2",
+      "title": "2",
+      "fileName": "2.jpg",
+      "relPath": "BielonIMG/2.jpg",
+      "url": "../BielonIMG/2.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/2.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/2.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 32899,
+      "sizeFormatted": "32 KB",
+      "sha1": "cb284b8f5238",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_996bf663e4b2.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_996bf663e4b2.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 399,
+        "height": 501,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_69e8d30e85e8",
+      "title": "3",
+      "fileName": "3.jpg",
+      "relPath": "BielonIMG/3.jpg",
+      "url": "../BielonIMG/3.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/3.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/3.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 25327,
+      "sizeFormatted": "25 KB",
+      "sha1": "177db1e6090b",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_69e8d30e85e8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_69e8d30e85e8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 405,
+        "height": 493,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_9cc8cbf397a4",
+      "title": "4",
+      "fileName": "4.jpg",
+      "relPath": "BielonIMG/4.jpg",
+      "url": "../BielonIMG/4.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/4.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/4.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 9242,
+      "sizeFormatted": "9.0 KB",
+      "sha1": "d7590bb474dd",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_9cc8cbf397a4.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_9cc8cbf397a4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 237,
+        "height": 212,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_5d9d8c24f9fe",
+      "title": "5",
+      "fileName": "5.jpg",
+      "relPath": "BielonIMG/5.jpg",
+      "url": "../BielonIMG/5.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/5.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/5.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 33915,
+      "sizeFormatted": "33 KB",
+      "sha1": "b85d93cfca01",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_5d9d8c24f9fe.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_5d9d8c24f9fe.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 415,
+        "height": 739,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_353d0e7b0e9f",
+      "title": "6",
+      "fileName": "6.jpg",
+      "relPath": "BielonIMG/6.jpg",
+      "url": "../BielonIMG/6.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/6.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/6.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 25446,
+      "sizeFormatted": "25 KB",
+      "sha1": "7d3ea5f0ccbb",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_353d0e7b0e9f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_353d0e7b0e9f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 399,
+        "height": 501,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_3ed9e32db38c",
+      "title": "7",
+      "fileName": "7.jpg",
+      "relPath": "BielonIMG/7.jpg",
+      "url": "../BielonIMG/7.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/7.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/7.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 30546,
+      "sizeFormatted": "30 KB",
+      "sha1": "98b683d36202",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_3ed9e32db38c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3ed9e32db38c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 335,
+        "height": 597,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_e7bd6f239f0b",
+      "title": "8",
+      "fileName": "8.jpg",
+      "relPath": "BielonIMG/8.jpg",
+      "url": "../BielonIMG/8.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/8.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/8.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 39384,
+      "sizeFormatted": "38 KB",
+      "sha1": "c2597cafc1ca",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_e7bd6f239f0b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e7bd6f239f0b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 335,
+        "height": 597,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_d64fa926def3",
+      "title": "9",
+      "fileName": "9.jpg",
+      "relPath": "BielonIMG/9.jpg",
+      "url": "../BielonIMG/9.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/9.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/9.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 18346,
+      "sizeFormatted": "18 KB",
+      "sha1": "8d6e76deacc0",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_d64fa926def3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d64fa926def3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 335,
+        "height": 597,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
     },
     {
       "id": "m_d3753a752951",
@@ -8932,7 +9251,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-02T19:57:09.439Z",
+      "lastModified": "2026-12-02T20:46:11.694Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -9092,7 +9411,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-02T19:57:09.440Z",
+      "lastModified": "2026-12-02T20:46:11.695Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -12598,7 +12917,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-02T19:57:09.915Z",
+      "lastModified": "2026-12-02T20:46:12.108Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
