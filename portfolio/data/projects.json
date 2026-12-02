@@ -1,13 +1,17 @@
 {
-  "generatedAt": "2026-12-02T18:09:05.012Z",
+  "generatedAt": "2026-12-02T18:27:18.465Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 30,
-    "publishedCount": 29,
-    "unpublishedCount": 1,
+    "publishedCount": 30,
+    "unpublishedCount": 0,
     "thumbnailsCount": 30,
     "skippedDirectories": [
+      {
+        "folder": "BielonS001",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
       {
         "folder": "s001",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
@@ -459,8 +463,7 @@
         "Filtrowanie",
         "Galerie zdjęć",
         "Interaktywne elementy",
-        "Integracje z API i danymi",
-        "Odtwarzacz multimediów i sesji"
+        "Integracje z API i danymi"
       ],
       "featureDetails": [
         {
@@ -490,34 +493,32 @@
         {
           "name": "Integracje z API i danymi",
           "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
-        },
-        {
-          "name": "Odtwarzacz multimediów i sesji",
-          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
         }
       ],
       "structure": [
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 36,
-          "sizeKB": 1302,
+          "fileCount": 46,
+          "sizeKB": 1487,
           "children": [
             "app.js",
             "contact-sheet.jpg",
             "data.js",
             "data.json",
             "hero.jpg",
-            "style.css",
-            "thumbs"
+            "source-thumbs",
+            "sources.js",
+            "sources.json"
           ]
         },
         {
           "name": "downloads/",
           "type": "dir",
-          "fileCount": 2,
-          "sizeKB": 88172,
+          "fileCount": 3,
+          "sizeKB": 104785,
           "children": [
+            "W01_ORIGINALY.zip",
             "WYNIKI_30_UJEC.zip",
             "WYNIKI_30_UJEC_dokumenty.zip"
           ]
@@ -531,17 +532,17 @@
       "stats": {
         "htmlFiles": 1,
         "cssFiles": 1,
-        "jsFiles": 2,
-        "jsonFiles": 1,
-        "totalFiles": 37,
-        "totalSizeKB": 1312,
+        "jsFiles": 3,
+        "jsonFiles": 2,
+        "totalFiles": 47,
+        "totalSizeKB": 1497,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
-      "lastUpdated": "2026-12-02T18:07:44Z"
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-02T18:19:48Z"
     },
     {
       "folder": "www01",
