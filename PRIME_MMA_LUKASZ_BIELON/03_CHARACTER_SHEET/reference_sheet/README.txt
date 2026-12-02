@@ -1,26 +1,23 @@
-CHARACTER REFERENCE SHEET — INSTRUKCJA UZUPEŁNIENIA
-Ten katalog ma zawierać finalny arkusz referencyjny dla Google Flow. Obecnie jest pusty, ponieważ nie ma wystarczających, legalnych i zweryfikowanych zdjęć.
+CHARACTER REFERENCE — ŁUKASZ "LUKAS" BIELON
+Data: 2026-12-02
 
-WYMAGANY UKŁAD ARKUSZA
-A. FRONT VIEW — twarz na wprost, neutralna mimika, oczy otwarte, równe światło.
-B. SIDE VIEW — profil lewy i prawy, ten sam dzień/sesja.
-C. THREE-QUARTER VIEW — 45° lewy i prawy.
-D. FULL BODY — front, bok, tył; neutralne dopasowane ubranie; cała sylwetka i stopy.
-E. FACIAL EXPRESSIONS — 6 emocji: neutral/focused, confident half-smile, anger, exhaustion, joy, reflection.
-F. ACTION POSES — 6 poz: guard, jab/cross, footwork, clinch/grip, ground defense, victory pose.
-G. CLOTHING REFERENCES — training, casual, fight; dokładnie te zestawy, które wystąpią w filmach.
+JEDEN DUŻY OBRAZ AI:
+reference_sheet/CHARACTER_REFERENCE_SHEET.png — 4096 x 4096, sekcje A-G.
+Animacja: animated_reference/CHARACTER_REFERENCE_SHEET_ANIMATED.mp4 (2048 x 2048, 16 s, 24 fps)
+oraz .webp (1536 x 1536, 12 fps). To ruch kamery i podświetlenia arkusza 2.5D,
+nie nowe ujęcia i nie animacja twarzy/sylwetki.
 
-ZASADY
-- Wszystkie ujęcia muszą przedstawiać tę samą osobę i ten sam etap wyglądu.
-- Każde zdjęcie opisz: źródło, autor, data, wydarzenie, licencja, ujęcie, uwagi.
-- Nie używaj zdjęć innych zawodników ani przypadkowych osób z wyszukiwarek.
-- Nie generuj brakujących ujęć AI przed zbudowaniem prawdziwego CHARACTER_MASTER.
-- Nie kopiuj logotypów PRIME/sponsorów do arkusza produkcyjnego bez praw.
-- Jeśli jakiegoś ujęcia brakuje, zostaw puste miejsce z etykietą MISSING — nie zgaduj.
+ORYGINALNE ZDJĘCIA:
+original_references/ORIGINAL_PHOTOS_REFERENCE_SHEET.png/.jpg — 4 oryginalne zdjęcia z opisami i hashami.
+original_references/ORIGINAL_SOURCE_FILES.zip — niezmienione pliki R01-R04.
+original_references/origin_manifest.json — provenance i SHA-256.
+original_references/ORIGINAL_PHOTOS_ANIMATED.mp4 — 2048 x 1600, 12 s, 24 fps.
+original_references/ORIGINAL_PHOTOS_ANIMATED.webp — 1280 x 1000, 12 fps.
 
-PLIKI ROBOCZE
-- manifest.csv — lista referencji z polami: id, typ, plik, zrodlo, autor, data, wydarzenie, licencja, status, uwagi.
-- contact_sheet.jpg — do wygenerowania po zebraniu legalnych zdjęć.
-- approved/ — tylko zdjęcia zatwierdzone do Flow.
-
-STATUS: BRAK ZATWIERDZONYCH REFERENCJI. Produkcja filmów wstrzymana do uzupełnienia.
+STATUS:
+Obrazy A-G są AI-assisted. Oryginały R01-R04 to niezatwierdzone miniatury z researchu.
+Żadne nie jest zweryfikowaną podobizną Łukasza Bielona ani licencjonowanym materiałem produkcyjnym.
+Przed użyciem trzeba potwierdzić tożsamość, autora, prawa i zgodę na wizerunek.
+Walki A-G są inscenizacją; oryginalne zdjęcia prasowe nie są dowodem identity.
+Nie dodawać prawdziwych przeciwników, logo PRIME, sponsorów, tatuaży ani blizn bez podstaw.
+Szczegóły: 01_RESEARCH/sources.txt, 07_FINAL_REPORT/missing_materials.txt i README.md.

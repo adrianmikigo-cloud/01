@@ -1,0 +1,61 @@
+{
+  "title": "Original reference photos — unverified research thumbnails",
+  "date": "2026-12-02",
+  "canvas": [
+    4096,
+    3200
+  ],
+  "source_files_unmodified": true,
+  "identity_verified": false,
+  "rights_cleared": false,
+  "assets": [
+    {
+      "id": "R001",
+      "file": "face/ukasz-bielon-lukas-prime-mma-1.jpg",
+      "pixel_size": [
+        447,
+        400
+      ],
+      "bytes": 37328,
+      "sha256": "33ad8182303bc0ba0b6361abecc9c962fcec4b23cad322397f1feabda0a20251",
+      "source_page": "https://www.tapology.com/fightcenter/fighters/497200-lukasz-bielon",
+      "status": "Unverified identity and image rights; original search-result thumbnail; not production-cleared."
+    },
+    {
+      "id": "R002",
+      "file": "body/ukasz-bielon-lukas-prime-mma-3.jpg",
+      "pixel_size": [
+        261,
+        261
+      ],
+      "bytes": 26172,
+      "sha256": "4193fd70e7863e5ba96a71a98d00ee985c4ca43adda37367ffa9635cf7ac034d",
+      "source_page": "https://www.tapology.com/fightcenter/bouts/996708-prime-show-mma-12-damian-wazkag21-kubiszewski-vs-lukasz-bielon",
+      "status": "Unverified identity and image rights; original search-result thumbnail; not production-cleared."
+    },
+    {
+      "id": "R003",
+      "file": "action/ukasz-bielon-lukas-prime-mma-2.jpg",
+      "pixel_size": [
+        1920,
+        1080
+      ],
+      "bytes": 245623,
+      "sha256": "b1074a5ce115bde1a86ca0290b1abbd510e31c3f9e10468d99f019dafbae891a",
+      "source_page": "https://fansportu.pl/2026/06/13/prime-17-jozwiak-przegral-pierwsza-walke-lukas-znokautowal-prezesa",
+      "status": "Unverified identity and image rights; original search-result thumbnail; not production-cleared."
+    },
+    {
+      "id": "R004",
+      "file": "action/ukasz-bielon-lukas-prime-mma-4.jpg",
+      "pixel_size": [
+        1200,
+        675
+      ],
+      "bytes": 59631,
+      "sha256": "1caada35a18c0f004acd2146b4ee2912d7e97b98a03c851591a22e11ac1e207a",
+      "source_page": "https://sportowefakty.wp.pl/mma/1253924/wideo-z-polski-niesie-sie-po-calym-swiecie-miliony-wyswietlen",
+      "status": "Unverified identity and image rights; original search-result thumbnail; not production-cleared."
+    }
+  ]
+}
