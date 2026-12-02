@@ -73,34 +73,42 @@ Styl: **The Simpsons × Futurama × PRIME MMA** · wersja 1.0 · 2026-12-02
 
 ---
 
-## 4. Status arkusza referencyjnego
+## 4. Metoda: zdjęcie → kreskówka (nie „wymyśl postać")
+
+Pierwsza próba (generowanie postaci z opisu) nie przeszła testu podobieństwa. Zmieniliśmy technikę na **konwersję zdjęcia**:
+
+1. `cand_C_photo2_toon.png` — plakat `2.jpg` przerysowany 1:1 na kreskówkę (źródło twarzy).
+2. `cand_D_photo4_toon.png` — zdjęcie `4.jpg` (pełna sylwetka) przerysowane na kreskówkę (źródło ciała i tatuaży).
+3. `01_full_body_front.png` — połączenie: ciało i strój z (2), twarz z (1). To jest **master**.
+
+Wniosek na przyszłość: każda nowa plansza powstaje przez edycję mastera lub zdjęcia, nigdy przez opis „od zera”.
+
+## 5. Status arkusza referencyjnego
 
 | # | Element | Plik | Ocena |
 |---|---|---|---|
-| 1 | Twarz przód | `02_face_front.png` | OK, do korekty: usta neutralne (obecnie cień uśmiechu) |
-| 2 | Twarz profil | `04_face_profile.png` | do korekty: kształt włosów na czubku |
-| 3 | Twarz 3/4 | `03_face_three_quarter.png` | do korekty: kierunek spojrzenia, włosy |
-| 4 | Sylwetka przód | `01_full_body_front.png` | **master — zatwierdzony kierunek** |
-| 5 | Sylwetka tył | `05_full_body_back.png` | do korekty: mniej owłosienia pleców, tatuaż nie wchodzi na tył głowy |
-| 6 | Sylwetka bok | `06_full_body_side.png` | **brak** — blokada moderacji, do powtórki |
-| 7 | Pozycja bojowa | `07_fighting_stance.png` | OK |
-| 8 | Twarz + znaki szczególne (zbliżenie) | — | do zrobienia |
+| 1 | Twarz przód | `02_face_front.png` | zgodna z masterem, ale to kadr pełnej sylwetki — do zrobienia portret |
+| 2 | Twarz profil | `04_face_profile.png` | struktura OK; **włosy do poprawy** (rysowane jako czapka, nie buzz cut) |
+| 3 | Twarz 3/4 | `03_face_three_quarter.png` | **do powtórki** (stara twarz) |
+| 4 | Sylwetka przód | `01_full_body_front.png` | **master — zatwierdzony kierunek** (ciężka budowa, brzuch, kołnierz, rękawy) |
+| 5 | Sylwetka tył | `05_full_body_back.png` | **do powtórki** (stara twarz, za dużo owłosienia) |
+| 6 | Sylwetka bok | `06_full_body_side.png` | brak |
+| 7 | Pozycja bojowa | `07_fighting_stance.png` | OK, do korekty: żółte mankiety (wyszły białe) |
+| 8 | Twarz + znaki szczególne | — | do zrobienia |
 | 9 | Tatuaże (zbliżenie) | — | do zrobienia |
-| 10 | Rękawice (zbliżenie) | `08_gloves_closeup.png` | **do powtórki** — twarz w tle i dłonie wyszły źle |
-| 11 | Spodenki + logotypy | `09_shorts_logos.png` | OK |
-| 12 | Dodatki | — | do zrobienia (beanie, IRAK) |
-| 13 | Mimika 7× | — | do zrobienia: neutralna, uśmiech, złość, skupienie, zaskoczenie, pewność siebie, agresja przed walką |
+| 10 | Rękawice (zbliżenie) | `08_gloves_closeup.png` | **do powtórki** |
+| 11 | Spodenki + logotypy | `09_shorts_logos.png` | OK (bez twarzy, zgodne) |
+| 12 | Dodatki (beanie, IRAK) | — | do zrobienia |
+| 13 | Mimika 7× | — | do zrobienia |
 
-Przegląd: `00_SHEET_CONTACT.jpg`.
+Kandydaci z procesu: `refs/_candidates/`.
 
----
-
-## 5. Zasady powtarzalności w Google Flow
+## 6. Zasady powtarzalności w Google Flow
 
 1. Zawsze dołączaj `01_full_body_front.png` + `02_face_front.png`; do profili `04_face_profile.png`.
 2. Blok **IDENTITY** wklejaj w całości — model nie pamięta postaci między generacjami.
 3. Nie opisuj twarzy słowami, których nie ma na zdjęciach („przystojny”, „młody”, „szczęka superbohatera”) — model doklei własny standard.
-4. Włosy opisuj zawsze tak samo: *very short dark buzz cut, receding hairline, widow's peak, shaved sides*.
+4. Włosy opisuj zawsze tak samo i dopisuj, że **tył i boki czaszki są nagie (shaved), a na czubku jest tylko cień 3 mm** — inaczej model rysuje ciemną „czapkę”.
 5. Tatuaże: *dense black-and-grey ornamental collar on the throat* + *dense black-and-grey full sleeves, both arms*. Nigdy „tribal”, „maori”, „chest piece”.
 6. Brzuch: *solid midsection with a slight belly* — nigdy „abs”, „shredded”, „V-taper”.
 7. Dłonie: sprawdzaj każdą klatkę (5 palców, kontr-kciuk).
@@ -108,7 +116,7 @@ Przegląd: `00_SHEET_CONTACT.jpg`.
 
 ---
 
-## 6. Checklista zgodności (przed akceptacją każdego kadru)
+## 7. Checklista zgodności (przed akceptacją każdego kadru)
 
 - [ ] Czaszka wydłużona, zakola + wdowi szpic
 - [ ] Zarost krótki, linia policzków czysta, wąs połączony
