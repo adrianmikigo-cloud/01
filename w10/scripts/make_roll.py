@@ -27,6 +27,7 @@ import math
 import os
 import shutil
 import subprocess
+import re
 import sys
 import tempfile
 from pathlib import Path
@@ -37,6 +38,49 @@ import caption_core as core  # noqa: E402
 FFMPEG = os.environ.get("FFMPEG_BIN") or "ffmpeg"
 OUT_W, OUT_H = 1080, 1920
 TEXT_MAX_WIDTH = 900
+
+
+def detect_silences(path: Path, noise_db: int = -32, min_dur: float = 0.35, total: float = 0.0):
+    """Zwraca listę (start, end) ciszy — do naprawy synchronizacji napisów."""
+    proc = run([FFMPEG, "-hide_banner", "-nostats", "-i", str(path.resolve()),
+                "-af", f"silencedetect=noise={noise_db}dB:d={min_dur}", "-f", "null", "-"])
+    spans, current = [], None
+    for match in re.finditer(r"silence_(start|end): ([\d.]+)", proc.stderr):
+        value = float(match.group(2))
+        if match.group(1) == "start":
+            current = value
+        elif current is not None:
+            spans.append((current, value))
+            current = None
+    if current is not None:
+        spans.append((current, total or current + 1.0))
+    return spans
+
+
+def snap_cues_to_speech(cues, silences, max_shift: float = 0.45):
+    """Dociąga granice napisów do początku/końca mowy (naprawa oczywistych błędów sync)."""
+    def inside(t, slack: float = 0.06):
+        for start, end in silences:
+            if start - slack <= t <= end + slack:
+                return (start, end)
+        return None
+
+    fixed = 0
+    out = []
+    for cue in cues:
+        start, end = cue.start, cue.end
+        span = inside(start)
+        if span and span[1] - start <= max_shift and span[1] < end:
+            start = span[1]
+            fixed += 1
+        span = inside(end)
+        if span and end - span[0] <= max_shift and span[0] > start + 0.30:
+            end = span[0]
+            fixed += 1
+        if end - start < 0.30:
+            start, end = cue.start, cue.end
+        out.append(core.Cue(start=round(start, 3), end=round(end, 3), text=cue.text))
+    return out, fixed
 
 
 # --------------------------------------------------------------------- ffmpeg
@@ -109,8 +153,31 @@ def detect_faces(path: Path, sample_fps: float = 2.0) -> list[tuple[float, float
     return faces
 
 
-def cluster_side_faces(faces) -> None:
-    return None
+def filter_faces(faces, src_w: int, src_h: int):
+    """Odrzuca fałszywe detekcje (logo, tekst, tło) — zostaje pas twarzy mówiącego."""
+    if not faces:
+        return []
+    heights = sorted(f[4] for f in faces)
+    centers_x = sorted(f[1] + f[3] / 2 for f in faces)
+    centers_y = sorted(f[2] + f[4] / 2 for f in faces)
+    med_h = heights[len(heights) // 2]
+    med_cx = centers_x[len(centers_x) // 2]
+    med_cy = centers_y[len(centers_y) // 2]
+
+    kept = []
+    for f in faces:
+        _t, x, y, w, h = f
+        cx, cy = x + w / 2, y + h / 2
+        if not (0.60 * med_h <= h <= 1.7 * med_h):
+            continue
+        if abs(cx - med_cx) > 0.32 * src_w:
+            continue
+        if abs(cy - med_cy) > 0.35 * src_h:
+            continue
+        if y + h > 0.92 * src_h:
+            continue
+        kept.append(f)
+    return kept
 
 
 def compute_crop(src_w: int, src_h: int, faces, smart: bool = True) -> tuple[int, int, int, int]:
@@ -139,7 +206,7 @@ def compute_crop(src_w: int, src_h: int, faces, smart: bool = True) -> tuple[int
 
 # ----------------------------------------------------------- pozycja napisów
 Y_CANDIDATES = (1440, 1510, 1360, 1290, 1600, 1210)   # 63%–83% wysokości kadru
-SAFE_BOTTOM = 1780                                      # margines na UI TikToka/IG
+SAFE_BOTTOM = 1700                                      # margines na UI TikToka/IG
 
 
 def map_faces(faces, crop, src_w: int, src_h: int) -> list[tuple[float, float, float, float, float]]:
@@ -184,7 +251,7 @@ def choose_caption_y(chunks: list[core.Chunk], faces_out) -> tuple[int, list[int
         return Y_CANDIDATES[0], [], 110
 
     half_h = {id(c): block_half_height(c) for c in chunks}
-    candidates = list(Y_CANDIDATES) + [1700, 1140, 1080, 1760]
+    candidates = [c for c in list(Y_CANDIDATES) + [1660, 1140, 1080] if c <= 1660]
     preferred = OUT_H * 0.76
 
     best_y, best_score = Y_CANDIDATES[0], None
@@ -219,15 +286,21 @@ def count_collisions(chunks, positions, faces_out) -> int:
 
 # ------------------------------------------------------------------- render
 def render(video: Path, ass_name: str, out_path: Path, crop, fps: float,
-           segments, duration: float, crf: int, zoom: bool) -> None:
+           segments, duration: float, crf: int, zoom: bool,
+           enhance: bool = False, denoise_audio: bool = False) -> None:
     x, y, w, h = crop
-    gear = f"crop={w}:{h}:{x}:{y},scale={OUT_W}:{OUT_H}:flags=lanczos,setsar=1,fps={fps}"
+    pre = ""
+    if enhance:
+        pre = "hqdn3d=2.2:1.9:6:6,unsharp=5:5:0.45:5:5:0.0,"
+    gear = f"{pre}crop={w}:{h}:{x}:{y},scale={OUT_W}:{OUT_H}:flags=lanczos,setsar=1,fps={fps}"
     if zoom:
         gear += f",zoompan=z='min(1+0.0004*on,1.05)':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)':d=1:s={OUT_W}x{OUT_H}"
     fonts_dir = (Path(__file__).resolve().parent.parent / "fonts").as_posix()
     gear += f",ass={ass_name}:fontsdir={fonts_dir},format=yuv420p"
 
     audio_filter = "loudnorm=I=-16:TP=-1.5:LRA=11"
+    if denoise_audio:
+        audio_filter = "highpass=f=90,afftdn=nr=6:nf=-40," + audio_filter
     has_audio = bool(probe(video).get("has_audio"))
     cuts_audio = segments and (len(segments) > 1 or segments[0][0] > 0.08 or segments[-1][1] < duration - 0.08)
 
@@ -286,6 +359,10 @@ def main() -> None:
     parser.add_argument("--max-words", type=int, default=3)
     parser.add_argument("--crf", type=int, default=19)
     parser.add_argument("--no-trim", action="store_true", help="nie usuwaj ciszy")
+    parser.add_argument("--keep-gaps", action="store_true",
+                        help="tnij tylko ciszę na początku/końcu (zostaw przerwy w środku)")
+    parser.add_argument("--enhance", action="store_true", help="odszum + wyostrzenie obrazu")
+    parser.add_argument("--denoise-audio", action="store_true", help="highpass + afftdn przed loudnorm")
     parser.add_argument("--no-smart-crop", action="store_true")
     parser.add_argument("--zoom", action="store_true", help="delikatny push-in")
     args = parser.parse_args()
@@ -309,10 +386,25 @@ def main() -> None:
     if not cues:
         raise SystemExit("SRT nie zawiera poprawnych napisów.")
     cues, sync_notes = core.fix_sync(cues)
+    silences = detect_silences(video, total=duration)
+    cues, snapped = snap_cues_to_speech(cues, silences)
+    if snapped:
+        sync_notes.append(f"dociągnięto {snapped} granic napisów do mowy")
 
     segments = [(0.0, duration)]
     trimmed = False
-    if not args.no_trim:
+    if args.no_trim:
+        segments = [(0.0, duration)]
+        cues_final = cues
+        video_duration = duration
+    elif args.keep_gaps:
+        head = max(0.0, cues[0].start - 0.15)
+        tail = min(duration, cues[-1].end + 0.45)
+        segments = [(head, tail)]
+        trimmed = head > 0.35 or tail < duration - 0.35
+        cues_final = core.remap_cues(cues, segments)
+        video_duration = tail - head
+    else:
         segments = core.plan_segments(cues, duration)
         coverage = sum(e - s for s, e in segments) / duration if duration else 1
         if len(segments) > 1 or coverage < 0.97:
@@ -323,15 +415,12 @@ def main() -> None:
             segments = [(0.0, duration)]
             cues_final = cues
             video_duration = duration
-    else:
-        cues_final = cues
-        video_duration = duration
 
     chunks = core.build_chunks(cues_final, max_words=args.max_words)
     if not chunks:
         raise SystemExit("Nie udało się zbudować grup napisów.")
 
-    faces = detect_faces(video)
+    faces = filter_faces(detect_faces(video), meta["width"], meta["height"])
     crop = compute_crop(meta["width"], meta["height"], faces, smart=not args.no_smart_crop)
     faces_out = map_faces(faces, crop, meta["width"], meta["height"])
     base_y, positions, _worst = choose_caption_y(chunks, faces_out)
@@ -348,7 +437,10 @@ def main() -> None:
     if trimmed:
         print(f"Cisza: wycięto {sum(e - s for s, e in segments):.2f}s z {duration:.2f}s (zachowane wypowiedzi)")
 
-    render(video, ass_path.name, final, crop, fps, segments if trimmed else [], duration if not trimmed else sum(e - s for s, e in segments), args.crf, args.zoom)
+    keep = segments if trimmed else []
+    span = sum(e - s for s, e in segments) if trimmed else duration
+    render(video, ass_path.name, final, crop, fps, keep, span, args.crf, args.zoom,
+           enhance=args.enhance, denoise_audio=args.denoise_audio)
 
     make_thumbnail(final, chunks, positions, out_dir / "miniatura.jpg")
 

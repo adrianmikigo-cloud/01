@@ -10,3 +10,7 @@ g001/*.zip
 __pycache__/
 node_modules/
 .DS_Store
+
+# Render rolki — duże pliki poza repozytorium
+/w10/output/*.mp4
+/w10/demo/out/*.mp4

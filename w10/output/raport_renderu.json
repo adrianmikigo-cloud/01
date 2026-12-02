@@ -1,0 +1,29 @@
+{
+  "source": "BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+  "srt": "BielonS001/BielonS001.srt",
+  "source_meta": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "duration": 81.76,
+    "has_audio": true
+  },
+  "output": "/home/user/01/w10/output/rolka_final.mp4",
+  "output_fps": 30.0,
+  "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280
+  },
+  "faces_detected": 179,
+  "caption_y": 1440,
+  "caption_y_percent": 75.0,
+  "caption_groups": 72,
+  "caption_face_collisions": 0,
+  "trimmed": true,
+  "kept_duration": 80.21,
+  "sync_fixes": [
+    "dociągnięto 24 granic napisów do mowy"
+  ]
+}
