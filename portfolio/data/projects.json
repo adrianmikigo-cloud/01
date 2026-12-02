@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-02T00:02:48.883Z",
+  "generatedAt": "2026-12-02T00:06:31.900Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 26,
-    "publishedCount": 24,
-    "unpublishedCount": 2,
+    "publishedCount": 25,
+    "unpublishedCount": 1,
     "thumbnailsCount": 25,
     "skippedDirectories": [
       {
@@ -3988,11 +3988,11 @@
         "totalSizeKB": 18906,
         "subpages": 78
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "manual-branch",
-      "lastUpdated": "2026-12-01T23:58:20+00:00"
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "manual-http-200",
+      "lastUpdated": "2026-12-02T00:06:31.900Z"
     }
   ]
 }
