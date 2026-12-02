@@ -51,17 +51,29 @@
 .site-nav {
   display: flex;
   align-items: center;
-  gap: 24px;
+  gap: 18px;
+  min-width: 0;
 }
 
 .site-nav__link {
-  font-size: 0.88rem;
+  font-size: 0.82rem;
   font-weight: 600;
   color: var(--text-secondary);
   transition: color 160ms var(--ease-out);
   min-height: 44px;
   display: inline-flex;
   align-items: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 1240px) and (min-width: 821px) {
+  .site-nav { gap: 12px; }
+  .site-nav__link { font-size: 0.76rem; }
+  .brand-mark__sub { display: none; }
+}
+
+@media (max-width: 1040px) and (min-width: 821px) {
+  .site-nav__link[href^="#"] { display: none; }
 }
 
 .site-nav__link:hover {
@@ -268,6 +280,15 @@
   .hero__grid {
     grid-template-columns: 1fr;
     gap: 28px;
+  }
+}
+
+@media (max-width: 1180px) and (min-width: 561px) {
+  .hero__stats {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .stat-card__label {
+    letter-spacing: 0.03em;
   }
 }
 
@@ -646,8 +667,14 @@
   padding-top: 14px;
   border-top: 1px solid var(--border);
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
   gap: 10px;
+}
+
+.project-card__actions .btn {
+  padding-inline: 12px;
+  min-width: 0;
+  white-space: nowrap;
 }
 
 @media (max-width: 420px) {
@@ -1330,5 +1357,20 @@
   }
   .video-feature__body {
     padding: 24px;
+  }
+}
+
+/* Wariant wyróżnienia Bielon — character reference */
+.video-feature__media--bielon {
+  background-color: #0b0b0d;
+  background-image: url("../../PRIME_MMA_LUKASZ_BIELON/assets/site/hero.jpg");
+  background-position: 74% 30%;
+  background-size: 118%;
+  background-repeat: no-repeat;
+}
+@media (max-width: 820px) {
+  .video-feature__media--bielon {
+    background-position: 62% 26%;
+    background-size: cover;
   }
 }

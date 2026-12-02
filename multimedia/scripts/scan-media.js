@@ -60,6 +60,7 @@ const TECHNICAL_DIRS = new Set([
   'skills',
   'portfolio',
   'multimedia',
+  'work',
   'Unselected files',
   'fonts',
 ]);
