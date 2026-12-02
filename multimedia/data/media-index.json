@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T00:19:05.773Z",
+  "generatedAt": "2026-12-02T00:54:26.086Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 223,
-    "totalProjects": 30,
-    "totalBytes": 87065243,
-    "totalSizeFormatted": "83 MB",
+    "totalFiles": 227,
+    "totalProjects": 31,
+    "totalBytes": 231434950,
+    "totalSizeFormatted": "221 MB",
     "excludedWwwCount": 25,
     "excludedWwwDirectories": [
       "www01",
@@ -117,9 +117,9 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 12,
-      "GRAPHIC DESIGN": 97,
+      "GRAPHIC DESIGN": 98,
       "DIGITAL ART": 18,
-      "VIDEO": 9,
+      "VIDEO": 12,
       "MUSIC & AUDIO": 2,
       "ANIMATION": 0,
       "LOGOS & BRANDING": 77,
@@ -131,20 +131,20 @@
     "formatCounts": {
       "PNG": 64,
       "SVG": 58,
-      "JPG": 63,
+      "JPG": 64,
       "MD": 7,
       "PDF": 7,
       "PSD": 4,
       "WEBP": 9,
-      "MP3": 2,
-      "MP4": 9
+      "MP4": 12,
+      "MP3": 2
     },
     "mediaTypeCounts": {
-      "image": 194,
+      "image": 195,
       "document": 14,
       "design": 4,
-      "audio": 2,
-      "video": 9
+      "video": 12,
+      "audio": 2
     }
   },
   "categories": [
@@ -1092,7 +1092,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-02T00:18:39.416Z",
+      "lastModified": "2026-12-02T00:54:02.382Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1228,6 +1228,46 @@
       ]
     },
     {
+      "id": "proj_9a6886c582",
+      "title": "M001 — PRECIZION „W otchłani pustki” · Oficjalny teledysk (multimedia)",
+      "sourceDir": "m001",
+      "rootFolder": "m001",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/m001",
+      "description": "Oficjalny teledysk PRECIZION do utworu „W otchłani pustki” — projekt multimedialny",
+      "fileCount": 4,
+      "totalBytes": 144369707,
+      "totalSizeFormatted": "138 MB",
+      "categories": [
+        "GRAPHIC DESIGN",
+        "VIDEO"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics",
+        "videos"
+      ],
+      "extensions": [
+        "JPG",
+        "MP4"
+      ],
+      "lastModified": "2026-12-02T00:53:00Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_8adab1c510ed.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_8adab1c510ed",
+      "assetIds": [
+        "m_8adab1c510ed",
+        "m_6b85103cae61",
+        "m_68874cbcdfbc",
+        "m_2a65bff79c09"
+      ]
+    },
+    {
       "id": "proj_75a5ff66b9",
       "title": "S001",
       "sourceDir": "s001",
@@ -1282,7 +1322,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-02T00:18:39.474Z",
+      "lastModified": "2026-12-02T00:54:02.672Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -7568,7 +7608,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-02T00:18:39.416Z",
+      "lastModified": "2026-12-02T00:54:02.381Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -7728,7 +7768,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-02T00:18:39.416Z",
+      "lastModified": "2026-12-02T00:54:02.382Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -8129,6 +8169,140 @@
       "projectTitle": "G001 — SOCIAL MEDIA · YOUTUBE"
     },
     {
+      "id": "m_8adab1c510ed",
+      "title": "poster",
+      "fileName": "poster.jpg",
+      "relPath": "m001/poster.jpg",
+      "url": "../m001/poster.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/m001/poster.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/m001/poster.jpg",
+      "dirPath": "m001",
+      "rootFolder": "m001",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 144412,
+      "sizeFormatted": "141 KB",
+      "sha1": "77e0e78503c3",
+      "lastModified": "2026-12-02T00:53:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_8adab1c510ed.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8adab1c510ed.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_9a6886c582",
+      "projectTitle": "M001 — PRECIZION „W otchłani pustki” · Oficjalny teledysk (multimedia)"
+    },
+    {
+      "id": "m_6b85103cae61",
+      "title": "PRECIZION MUSIC OFFICIAL VIDEO 720p",
+      "fileName": "PRECIZION_MUSIC_OFFICIAL_VIDEO_720p.mp4",
+      "relPath": "m001/PRECIZION_MUSIC_OFFICIAL_VIDEO_720p.mp4",
+      "url": "../m001/PRECIZION_MUSIC_OFFICIAL_VIDEO_720p.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/m001/PRECIZION_MUSIC_OFFICIAL_VIDEO_720p.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/m001/PRECIZION_MUSIC_OFFICIAL_VIDEO_720p.mp4",
+      "dirPath": "m001",
+      "rootFolder": "m001",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 42363228,
+      "sizeFormatted": "40 MB",
+      "sha1": "2d632e333dc2",
+      "lastModified": "2026-12-02T00:53:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_6b85103cae61.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6b85103cae61.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 247.84,
+        "bitrateKbps": 1367,
+        "videoCodec": "h264",
+        "width": 1280,
+        "height": 720,
+        "fps": 25
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_9a6886c582",
+      "projectTitle": "M001 — PRECIZION „W otchłani pustki” · Oficjalny teledysk (multimedia)"
+    },
+    {
+      "id": "m_68874cbcdfbc",
+      "title": "PRECIZION MUSIC OFFICIAL VIDEO",
+      "fileName": "PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4",
+      "relPath": "m001/PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4",
+      "url": "../m001/PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/m001/PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/m001/PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4",
+      "dirPath": "m001",
+      "rootFolder": "m001",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 88995960,
+      "sizeFormatted": "85 MB",
+      "sha1": "1ecb835d4dbf",
+      "lastModified": "2026-12-02T00:53:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_68874cbcdfbc.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_68874cbcdfbc.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 247.84,
+        "bitrateKbps": 2872,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 25
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_9a6886c582",
+      "projectTitle": "M001 — PRECIZION „W otchłani pustki” · Oficjalny teledysk (multimedia)"
+    },
+    {
+      "id": "m_2a65bff79c09",
+      "title": "PRECIZION PREVIEW 360p",
+      "fileName": "PRECIZION_PREVIEW_360p.mp4",
+      "relPath": "m001/PRECIZION_PREVIEW_360p.mp4",
+      "url": "../m001/PRECIZION_PREVIEW_360p.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/m001/PRECIZION_PREVIEW_360p.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/m001/PRECIZION_PREVIEW_360p.mp4",
+      "dirPath": "m001",
+      "rootFolder": "m001",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 12866107,
+      "sizeFormatted": "12 MB",
+      "sha1": "93a83230c181",
+      "lastModified": "2026-12-02T00:53:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_2a65bff79c09.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2a65bff79c09.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 247.84,
+        "bitrateKbps": 415,
+        "videoCodec": "h264",
+        "width": 640,
+        "height": 360,
+        "fps": 25
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_9a6886c582",
+      "projectTitle": "M001 — PRECIZION „W otchłani pustki” · Oficjalny teledysk (multimedia)"
+    },
+    {
       "id": "m_da0546edbd7f",
       "title": "PRECIZION GRAwitacja",
       "fileName": "PRECIZION - GRAwitacja.mp3",
@@ -8242,7 +8416,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-02T00:18:39.474Z",
+      "lastModified": "2026-12-02T00:54:02.672Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
