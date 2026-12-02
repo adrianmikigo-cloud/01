@@ -1,0 +1,63 @@
+{
+  "source": "Google Maps – öffentliche Rezensionen des Eintrags LAZZA (abgerufen am 02.12.2026). Auszüge, sinngemäß ins Deutsche übertragen.",
+  "summary": {
+    "value": 4.8,
+    "count": 131,
+    "distribution": "Sehr viele 5-Sterne-Bewertungen, kaum Kritik",
+    "keywords": ["falafel", "shawarma", "authentisch", "Familienbetrieb", "sauber", "freundlicher Chef"]
+  },
+  "reviews": [
+    {
+      "author": "Beatriz D.",
+      "rating": 5,
+      "date": "vor 6 Monaten",
+      "text": "Essen fantastisch und der Service großartig!!",
+      "original": "food amazing and the service great!!",
+      "lang": "en"
+    },
+    {
+      "author": "Aleks P.",
+      "rating": 5,
+      "date": "vor 4 Monaten",
+      "text": "Das Essen ist köstlich, die Betreuung durch den Inhaber ist hervorragend – aufmerksam und freundlich. Die Lage ist top, zu Fuß von der Uni erreichbar.",
+      "original": "The Food is delicious. The attention from the man is super! Atento y amable. Location great! Walking distance from uni",
+      "lang": "en"
+    },
+    {
+      "author": "Google-Nutzer",
+      "rating": 5,
+      "date": "vor 6 Monaten",
+      "text": "Sehr gutes Restaurant, köstlicher Geschmack.",
+      "original": "Very good restaurant, delicious taste",
+      "lang": "en"
+    },
+    {
+      "author": "Google-Nutzer",
+      "rating": 5,
+      "date": "vor 6 Monaten",
+      "text": "Leckeres Essen und ein sauberes Restaurant.",
+      "original": "Delicious food and a clean restaurant",
+      "lang": "en"
+    },
+    {
+      "author": "Google-Nutzer",
+      "rating": 5,
+      "date": "vor 5 Monaten",
+      "text": "Wir hatten Falafel und Shawarma-Sandwiches – beides frisch und reichlich belegt.",
+      "original": "We had falafel and shawarma sandwiches.",
+      "lang": "en"
+    }
+  ],
+  "thirdParty": [
+    {
+      "source": "coolibri.de",
+      "value": "8,8 / 10",
+      "detail": "101 Bewertungen, 90 % positive Meinungen (Stand 12.11.2026)"
+    },
+    {
+      "source": "Lieferando.de",
+      "value": "3,3 / 5",
+      "detail": "9 Bewertungen – noch kleine Stichprobe, Lieferbestellungen"
+    }
+  ]
+}
