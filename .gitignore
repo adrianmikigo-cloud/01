@@ -3,3 +3,10 @@ __pycache__/
 .DS_Store
 g001/*.zip
 /PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4
+
+# Pliki robocze renderowania i testów lokalnych
+/work/
+*.pyc
+__pycache__/
+node_modules/
+.DS_Store

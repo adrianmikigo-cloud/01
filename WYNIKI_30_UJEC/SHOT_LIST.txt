@@ -1,0 +1,284 @@
+WYNIKI_30_UJEC — SHOT LIST
+30 cinematic shots created exclusively from the W01 source recordings.
+Generated: 2026-12-02 | 24 fps | H.264 / AAC | original W01 files untouched
+==============================================================================
+
+SHOT_01.mp4  [ZBLIŻENIA I EMOCJE]  EXTREME CLOSE-UP — OCZY
+------------------------------------------------------------------------------
+  Opis: Extreme close-up on eyes; woman right of frame, gaze 4.5–6.0s, shallow DOF imitation, catchlight emphasis.
+  Zrodlo: W01/Man_and_woman_talking_bar_b18e2101.mp4
+  Timecode zrodlowy: 4.50s -> 8.00s  (dlugosc 3.50s)
+  Dlugosc ujecia wynikowego: 3.50s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, grading: cine, film grain 5, miekkie DOF
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_02.mp4  [ZBLIŻENIA I EMOCJE]  CLOSE-UP — TWARZ
+------------------------------------------------------------------------------
+  Opis: Full facial close-up of lead singer, 2.5–6.0s, warm stage grade.
+  Zrodlo: W01/Man_singing_into_microphone_d8d25ce7.mp4
+  Timecode zrodlowy: 2.50s -> 6.00s  (dlugosc 3.50s)
+  Dlugosc ujecia wynikowego: 3.50s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, grading: warm, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_03.mp4  [ZBLIŻENIA I EMOCJE]  SPOJRZENIE — RUCH OCZU
+------------------------------------------------------------------------------
+  Opis: Eye-line and micro-movements by window, 5.6–7.8s, window light.
+  Zrodlo: W01/Man_sitting_near_window_e4066d97.mp4
+  Timecode zrodlowy: 5.60s -> 7.80s  (dlugosc 2.20s)
+  Dlugosc ujecia wynikowego: 2.20s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, grading: soft, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_04.mp4  [ZBLIŻENIA I EMOCJE]  MIMIKA — EKSPRESJA
+------------------------------------------------------------------------------
+  Opis: Man's intensifying expression, 4.25–7.5s; left bar; cool noir grade.
+  Zrodlo: W01/Men_arguing_in_rock_bar_1c9cef3b.mp4
+  Timecode zrodlowy: 4.25s -> 7.50s  (dlugosc 3.25s)
+  Dlugosc ujecia wynikowego: 3.25s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, grading: noir, film grain 6
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_05.mp4  [ZBLIŻENIA I EMOCJE]  USMIECH
+------------------------------------------------------------------------------
+  Opis: Smile forming while singing, 3.25–6.0s, warm highlight rolloff.
+  Zrodlo: W01/Man_singing_into_microphone_d8d25ce7.mp4
+  Timecode zrodlowy: 3.25s -> 6.00s  (dlugosc 2.75s)
+  Dlugosc ujecia wynikowego: 2.75s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, grading: warm, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_06.mp4  [ZBLIŻENIA I EMOCJE]  USTA — SPIEW
+------------------------------------------------------------------------------
+  Opis: Mouth/chin close-up during vocal, 4.0–7.75s; original vocal audio.
+  Zrodlo: W01/Man_singing_into_microphone_d8d25ce7.mp4
+  Timecode zrodlowy: 4.00s -> 7.75s  (dlugosc 3.75s)
+  Dlugosc ujecia wynikowego: 3.75s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, grading: cine, film grain 5, miekkie DOF
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_07.mp4  [ZBLIŻENIA I EMOCJE]  SLOW PUSH-IN
+------------------------------------------------------------------------------
+  Opis: Slow digital push-in on seated man, 2.0–7.5s; soft window grade.
+  Zrodlo: W01/Man_sitting_near_window_e4066d97.mp4
+  Timecode zrodlowy: 2.00s -> 7.50s  (dlugosc 5.50s)
+  Dlugosc ujecia wynikowego: 5.50s  |  Format: 720x1280 @ 24 fps
+  Technika: animowany ruch kamery (zoompan), grading: soft, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_08.mp4  [ZBLIŻENIA I EMOCJE]  PROFIL TWARZY
+------------------------------------------------------------------------------
+  Opis: Profile silhouette at window, 0–3.5s; cool side-light grade.
+  Zrodlo: W01/Man_sitting_near_window_e4066d97.mp4
+  Timecode zrodlowy: 0.00s -> 3.50s  (dlugosc 3.50s)
+  Dlugosc ujecia wynikowego: 3.50s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, grading: cold, film grain 6, winieta
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_09.mp4  [AKCJA I RUCH]  KLUCZOWY MOMENT AKCJI
+------------------------------------------------------------------------------
+  Opis: The turn/lean-in action beat, 2.25–3.75s; tight extraction.
+  Zrodlo: W01/Man_and_woman_talking_bar_b18e2101.mp4
+  Timecode zrodlowy: 2.25s -> 3.75s  (dlugosc 1.50s)
+  Dlugosc ujecia wynikowego: 1.50s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, grading: noir, film grain 6
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_10.mp4  [AKCJA I RUCH]  PELNA SYLWETKA W RUCHU
+------------------------------------------------------------------------------
+  Opis: Full-body walk and celebration in field, 0.5–4.5s; golden grade.
+  Zrodlo: W01/Man_celebrating_in_open_field_9b6cb013.mp4
+  Timecode zrodlowy: 0.50s -> 4.50s  (dlugosc 4.00s)
+  Dlugosc ujecia wynikowego: 4.00s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, grading: golden, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_11.mp4  [AKCJA I RUCH]  PRZYSPIESZENIE
+------------------------------------------------------------------------------
+  Opis: Mountain road strides at 1.5x, 0–2.0s; dynamic walking rhythm.
+  Zrodlo: W01/Man_walking_on_mountain_road_6f57ec1f.mp4
+  Timecode zrodlowy: 0.00s -> 2.00s  (dlugosc 2.00s)
+  Dlugosc ujecia wynikowego: 1.33s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, predkosc 1.5x (atempo audio), grading: cold, film grain 6
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_12.mp4  [AKCJA I RUCH]  SLOW MOTION
+------------------------------------------------------------------------------
+  Opis: Singer's head turn in 50% slow motion, 2.75–5.25s (5s output).
+  Zrodlo: W01/Man_singing_into_microphone_d8d25ce7.mp4
+  Timecode zrodlowy: 2.75s -> 5.25s  (dlugosc 2.50s)
+  Dlugosc ujecia wynikowego: 5.00s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, predkosc 0.5x (atempo audio), grading: warm, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_13.mp4  [AKCJA I RUCH]  REAKCJA
+------------------------------------------------------------------------------
+  Opis: Listener's reaction during argument, 2.75–5.75s; tense close-up.
+  Zrodlo: W01/Men_arguing_in_rock_bar_1c9cef3b.mp4
+  Timecode zrodlowy: 2.75s -> 5.75s  (dlugosc 3.00s)
+  Dlugosc ujecia wynikowego: 3.00s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, grading: noir, film grain 6
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_14.mp4  [AKCJA I RUCH]  RUCH — INNA PERSPEKTYWA
+------------------------------------------------------------------------------
+  Opis: Low tight profile reframe of walking man, 1.0–6.5s (vertical crop).
+  Zrodlo: W01/Man_walking_in_field_9e1395d1.mp4
+  Timecode zrodlowy: 1.00s -> 6.50s  (dlugosc 5.50s)
+  Dlugosc ujecia wynikowego: 5.50s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, grading: golden, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_15.mp4  [AKCJA I RUCH]  DYNAMICZNY FRAGMENT
+------------------------------------------------------------------------------
+  Opis: 0.7s burst: the lunge into frame at 2.4s; abrupt dynamic punch-in.
+  Zrodlo: W01/Men_arguing_in_rock_bar_1c9cef3b.mp4
+  Timecode zrodlowy: 2.40s -> 3.10s  (dlugosc 0.70s)
+  Dlugosc ujecia wynikowego: 0.70s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, grading: noir, film grain 7
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_16.mp4  [AKCJA I RUCH]  NARASTANIE DO KULMINACJI
+------------------------------------------------------------------------------
+  Opis: Camera reframes from man to woman as tension peaks, 2.5–6.0s.
+  Zrodlo: W01/Man_and_woman_talking_bar_b18e2101.mp4
+  Timecode zrodlowy: 2.50s -> 6.00s  (dlugosc 3.50s)
+  Dlugosc ujecia wynikowego: 3.50s  |  Format: 1280x720 @ 24 fps
+  Technika: animowany ruch kamery (zoompan), grading: noir, film grain 6
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_17.mp4  [UJĘCIA FILMOWE]  CINEMATIC CLOSE-UP — PLYTKA GLĘBIA
+------------------------------------------------------------------------------
+  Opis: Close-up with synthesized shallow depth of field, 2.5–6.5s.
+  Zrodlo: W01/Man_sitting_near_window_e4066d97.mp4
+  Timecode zrodlowy: 2.50s -> 6.50s  (dlugosc 4.00s)
+  Dlugosc ujecia wynikowego: 4.00s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, syntetyczna plytka glebian ostrosci, grading: soft, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_18.mp4  [UJĘCIA FILMOWE]  SZEROKI KADR
+------------------------------------------------------------------------------
+  Opis: Full wide landscape, entire take; natural master shot.
+  Zrodlo: W01/Man_celebrating_in_open_field_9b6cb013.mp4
+  Timecode zrodlowy: 0.00s -> 7.90s  (dlugosc 7.90s)
+  Dlugosc ujecia wynikowego: 7.90s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, grading: cine, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_19.mp4  [UJĘCIA FILMOWE]  NISKA PERSPEKTYWA
+------------------------------------------------------------------------------
+  Opis: Low angle from road level, boots/legs striding, 0–3.5s.
+  Zrodlo: W01/Man_walking_on_mountain_road_6f57ec1f.mp4
+  Timecode zrodlowy: 0.00s -> 3.50s  (dlugosc 3.50s)
+  Dlugosc ujecia wynikowego: 3.50s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, grading: cold, film grain 6, winieta
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_20.mp4  [UJĘCIA FILMOWE]  WYSOKA PERSPEKTYWA
+------------------------------------------------------------------------------
+  Opis: High-angle style top crop over field and horizon, 0–4.0s.
+  Zrodlo: W01/Man_walking_in_field_9e1395d1.mp4
+  Timecode zrodlowy: 0.00s -> 4.00s  (dlugosc 4.00s)
+  Dlugosc ujecia wynikowego: 4.00s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, grading: cine, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_21.mp4  [UJĘCIA FILMOWE]  PRZESUNIĘCIE KADRU NA TWARZ
+------------------------------------------------------------------------------
+  Opis: Reframe drifting up from road to face as man smiles, 4.0–7.9s.
+  Zrodlo: W01/Man_walking_on_road_45b8c64b.mp4
+  Timecode zrodlowy: 4.00s -> 7.90s  (dlugosc 3.90s)
+  Dlugosc ujecia wynikowego: 3.90s  |  Format: 720x1280 @ 24 fps
+  Technika: animowany ruch kamery (zoompan), grading: golden, film grain 5
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_22.mp4  [UJĘCIA FILMOWE]  MOCNY KONTRAST — FILMOWY GRADING
+------------------------------------------------------------------------------
+  Opis: High-contrast confrontation beat, 6.25–7.8s; crushed blacks, grain.
+  Zrodlo: W01/Men_arguing_in_rock_bar_1c9cef3b.mp4
+  Timecode zrodlowy: 6.25s -> 7.80s  (dlugosc 1.55s)
+  Dlugosc ujecia wynikowego: 1.55s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, grading: noir, film grain 8, winieta
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_23.mp4  [UJĘCIA FILMOWE]  SYLWETKA NA TLE OTOCZENIA
+------------------------------------------------------------------------------
+  Opis: Backlit silhouette of celebrating man against field, 4.5–7.9s.
+  Zrodlo: W01/Man_celebrating_in_open_field_9b6cb013.mp4
+  Timecode zrodlowy: 4.50s -> 7.90s  (dlugosc 3.40s)
+  Dlugosc ujecia wynikowego: 3.40s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, film grain 6, winieta
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_24.mp4  [EFEKTY I PRZEJŚCIA]  SPEED RAMP
+------------------------------------------------------------------------------
+  Opis: Walk → celebration: 1.0x into 0.55x hero slow-mo at 2.0s.
+  Zrodlo: W01/Man_celebrating_in_open_field_9b6cb013.mp4
+  Timecode zrodlowy: 0.50s -> 4.00s  (dlugosc 3.50s)
+  Dlugosc ujecia wynikowego: 3.50s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, speed ramp 1.0x -> 0.55x, grading: golden, film grain 5
+  Dzwiek: bez dzwieku / montazowy
+
+SHOT_25.mp4  [EFEKTY I PRZEJŚCIA]  FREEZE FRAME
+------------------------------------------------------------------------------
+  Opis: Freeze on peak gesture (6.5s source), hold 1.2s, film grain, fade out.
+  Zrodlo: W01/Man_and_woman_talking_bar_b18e2101.mp4
+  Timecode zrodlowy: 4.50s -> 7.50s  (dlugosc 3.00s)
+  Dlugosc ujecia wynikowego: 3.00s  |  Format: 1280x720 @ 24 fps
+  Technika: reframing/crop, freeze frame, grading: cine, film grain 7, fade in/out
+  Dzwiek: bez dzwieku / montazowy
+
+SHOT_26.mp4  [EFEKTY I PRZEJŚCIA]  MATCH CUT
+------------------------------------------------------------------------------
+  Opis: Match cut: man's head turn in bar → man turning by window.
+  Zrodlo: W01/multi-source
+  Dlugosc ujecia wynikowego: 5.00s  |  Format: 1280x720 @ 24 fps
+  Technika: match cut (xfade), grading: soft, film grain 5
+  Dzwiek: bez dzwieku / montazowy
+
+SHOT_27.mp4  [EFEKTY I PRZEJŚCIA]  WHIP TRANSITION
+------------------------------------------------------------------------------
+  Opis: Two bar moments joined by fast pan with directional motion blur.
+  Zrodlo: W01/multi-source
+  Dlugosc ujecia wynikowego: 4.50s  |  Format: 1280x720 @ 24 fps
+  Technika: whip transition (motion blur + smoothleft, grading: cine, film grain 6
+  Dzwiek: bez dzwieku / montazowy
+
+SHOT_28.mp4  [EFEKTY I PRZEJŚCIA]  SUBTELNY MOTION BLUR
+------------------------------------------------------------------------------
+  Opis: Walking close-up with controlled 3-frame motion blur, 0–4.5s.
+  Zrodlo: W01/Man_walking_on_road_45b8c64b.mp4
+  Timecode zrodlowy: 0.00s -> 4.50s  (dlugosc 4.50s)
+  Dlugosc ujecia wynikowego: 4.50s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, grading: golden, film grain 4, kontrollowany motion blur
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_29.mp4  [EFEKTY I PRZEJŚCIA]  PRZEJŚCIE PRZEZ CIEMNOŚĆ
+------------------------------------------------------------------------------
+  Opis: Slow fade from/to black on mountain road, 0–4.5s; moody.
+  Zrodlo: W01/Man_walking_on_mountain_road_6f57ec1f.mp4
+  Timecode zrodlowy: 0.00s -> 4.50s  (dlugosc 4.50s)
+  Dlugosc ujecia wynikowego: 4.50s  |  Format: 720x1280 @ 24 fps
+  Technika: reframing/crop, grading: cold, film grain 6, fade in/out, fade in/out
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+SHOT_30.mp4  [EFEKTY I PRZEJŚCIA]  UJĘCIE KOŃCOWE — ODDA LENIE
+------------------------------------------------------------------------------
+  Opis: Slow pull-back from singer to wide stage; final fade to black.
+  Zrodlo: W01/Man_singing_into_microphone_d8d25ce7.mp4
+  Timecode zrodlowy: 3.00s -> 7.90s  (dlugosc 4.90s)
+  Dlugosc ujecia wynikowego: 4.90s  |  Format: 720x1280 @ 24 fps
+  Technika: animowany ruch kamery (zoompan), grading: cine, film grain 5, fade in/out
+  Dzwiek: zachowany (AAC 160 kb/s, 48 kHz stereo)
+
+==============================================================================
+MATERIAL ZRODLOWY W01 (oryginaly niezmienione):
+  - Man_and_woman_talking_bar_b18e2101.mp4
+  - Man_celebrating_in_open_field_9b6cb013.mp4
+  - Man_singing_into_microphone_d8d25ce7.mp4
+  - Man_sitting_near_window_e4066d97.mp4
+  - Man_walking_in_field_9e1395d1.mp4
+  - Man_walking_on_mountain_road_6f57ec1f.mp4
+  - Man_walking_on_road_45b8c64b.mp4
+  - Men_arguing_in_rock_bar_1c9cef3b.mp4
+  - PRECIZION - W otchłani pustki.mp3

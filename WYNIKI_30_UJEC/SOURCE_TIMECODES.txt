@@ -1,0 +1,86 @@
+SOURCE TIMECODES — dokladne znaczniki czasu materialow zrodlowych W01
+Format: SHOT | zrodlo | IN -> OUT | dlugosc | uwaga
+==========================================================================================
+SHOT_01 | Man_and_woman_talking_bar_b18e2101.mp4 | 4.50s -> 8.00s | 3.50s | predkosc 1.0x
+SHOT_02 | Man_singing_into_microphone_d8d25ce7.mp4 | 2.50s -> 6.00s | 3.50s | predkosc 1.0x
+SHOT_03 | Man_sitting_near_window_e4066d97.mp4 | 5.60s -> 7.80s | 2.20s | predkosc 1.0x
+SHOT_04 | Men_arguing_in_rock_bar_1c9cef3b.mp4 | 4.25s -> 7.50s | 3.25s | predkosc 1.0x
+SHOT_05 | Man_singing_into_microphone_d8d25ce7.mp4 | 3.25s -> 6.00s | 2.75s | predkosc 1.0x
+SHOT_06 | Man_singing_into_microphone_d8d25ce7.mp4 | 4.00s -> 7.75s | 3.75s | predkosc 1.0x
+SHOT_07 | Man_sitting_near_window_e4066d97.mp4 | 2.00s -> 7.50s | 5.50s | predkosc 1.0x
+SHOT_08 | Man_sitting_near_window_e4066d97.mp4 | 0.00s -> 3.50s | 3.50s | predkosc 1.0x
+SHOT_09 | Man_and_woman_talking_bar_b18e2101.mp4 | 2.25s -> 3.75s | 1.50s | predkosc 1.0x
+SHOT_10 | Man_celebrating_in_open_field_9b6cb013.mp4 | 0.50s -> 4.50s | 4.00s | predkosc 1.0x
+SHOT_11 | Man_walking_on_mountain_road_6f57ec1f.mp4 | 0.00s -> 2.00s | 2.00s | predkosc 1.5x
+SHOT_12 | Man_singing_into_microphone_d8d25ce7.mp4 | 2.75s -> 5.25s | 2.50s | predkosc 0.5x
+SHOT_13 | Men_arguing_in_rock_bar_1c9cef3b.mp4 | 2.75s -> 5.75s | 3.00s | predkosc 1.0x
+SHOT_14 | Man_walking_in_field_9e1395d1.mp4 | 1.00s -> 6.50s | 5.50s | predkosc 1.0x
+SHOT_15 | Men_arguing_in_rock_bar_1c9cef3b.mp4 | 2.40s -> 3.10s | 0.70s | predkosc 1.0x
+SHOT_16 | Man_and_woman_talking_bar_b18e2101.mp4 | 2.50s -> 6.00s | 3.50s | predkosc 1.0x
+SHOT_17 | Man_sitting_near_window_e4066d97.mp4 | 2.50s -> 6.50s | 4.00s | predkosc 1.0x
+SHOT_18 | Man_celebrating_in_open_field_9b6cb013.mp4 | 0.00s -> 7.90s | 7.90s | predkosc 1.0x
+SHOT_19 | Man_walking_on_mountain_road_6f57ec1f.mp4 | 0.00s -> 3.50s | 3.50s | predkosc 1.0x
+SHOT_20 | Man_walking_in_field_9e1395d1.mp4 | 0.00s -> 4.00s | 4.00s | predkosc 1.0x
+SHOT_21 | Man_walking_on_road_45b8c64b.mp4 | 4.00s -> 7.90s | 3.90s | predkosc 1.0x
+SHOT_22 | Men_arguing_in_rock_bar_1c9cef3b.mp4 | 6.25s -> 7.80s | 1.55s | predkosc 1.0x
+SHOT_23 | Man_celebrating_in_open_field_9b6cb013.mp4 | 4.50s -> 7.90s | 3.40s | predkosc 1.0x
+SHOT_24 | Man_celebrating_in_open_field_9b6cb013.mp4 | 0.50s -> 2.00s | 1.50s | 1.0x; potem 2.00s -> 4.00s | 2.00s | 0.55x (slow)
+SHOT_25 | Man_and_woman_talking_bar_b18e2101.mp4 | 4.50s -> 6.50s | 2.00s | + freeze klatki 6.50s przez 1.20s
+SHOT_26 | A: Men_arguing_in_rock_bar_1c9cef3b.mp4 | 3.00s -> 5.00s | 2.00s | match cut czesc 1
+SHOT_26 | B: Man_sitting_near_window_e4066d97.mp4 | 2.00s -> 5.00s | 3.00s | match cut czesc 2 (przejscie 0.30s)
+SHOT_27 | A: Man_and_woman_talking_bar_b18e2101.mp4 | 1.50s -> 3.00s | 1.50s | whip czesc 1
+SHOT_27 | B: Man_and_woman_talking_bar_b18e2101.mp4 | 3.50s -> 5.50s | 2.00s | whip czesc 2 (blur 0.3s)
+SHOT_28 | Man_walking_on_road_45b8c64b.mp4 | 0.00s -> 4.50s | 4.50s | predkosc 1.0x
+SHOT_29 | Man_walking_on_mountain_road_6f57ec1f.mp4 | 0.00s -> 4.50s | 4.50s | predkosc 1.0x
+SHOT_30 | Man_singing_into_microphone_d8d25ce7.mp4 | 3.00s -> 7.90s | 4.90s | predkosc 1.0x
+
+PODSUMOWANIE WG PLIKU ZRODLOWEGO:
+==========================================================================================
+
+Man_and_woman_talking_bar_b18e2101.mp4
+     1.50s ->   3.00s   SHOT_27 czesc a
+     2.25s ->   3.75s   SHOT_09
+     2.50s ->   6.00s   SHOT_16
+     3.50s ->   5.50s   SHOT_27 czesc b
+     4.50s ->   8.00s   SHOT_01
+     4.50s ->   7.50s   SHOT_25
+
+Man_celebrating_in_open_field_9b6cb013.mp4
+     0.00s ->   7.90s   SHOT_18
+     0.50s ->   4.50s   SHOT_10
+     0.50s ->   4.00s   SHOT_24
+     4.50s ->   7.90s   SHOT_23
+
+Man_singing_into_microphone_d8d25ce7.mp4
+     2.50s ->   6.00s   SHOT_02
+     2.75s ->   5.25s   SHOT_12
+     3.00s ->   7.90s   SHOT_30
+     3.25s ->   6.00s   SHOT_05
+     4.00s ->   7.75s   SHOT_06
+
+Man_sitting_near_window_e4066d97.mp4
+     0.00s ->   3.50s   SHOT_08
+     2.00s ->   7.50s   SHOT_07
+     2.00s ->   5.00s   SHOT_26 czesc b
+     2.50s ->   6.50s   SHOT_17
+     5.60s ->   7.80s   SHOT_03
+
+Man_walking_in_field_9e1395d1.mp4
+     0.00s ->   4.00s   SHOT_20
+     1.00s ->   6.50s   SHOT_14
+
+Man_walking_on_mountain_road_6f57ec1f.mp4
+     0.00s ->   2.00s   SHOT_11
+     0.00s ->   3.50s   SHOT_19
+     0.00s ->   4.50s   SHOT_29
+
+Man_walking_on_road_45b8c64b.mp4
+     0.00s ->   4.50s   SHOT_28
+     4.00s ->   7.90s   SHOT_21
+
+Men_arguing_in_rock_bar_1c9cef3b.mp4
+     2.40s ->   3.10s   SHOT_15
+     2.75s ->   5.75s   SHOT_13
+     3.00s ->   5.00s   SHOT_26 czesc a
+     4.25s ->   7.50s   SHOT_04
+     6.25s ->   7.80s   SHOT_22

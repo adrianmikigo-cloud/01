@@ -281,3 +281,17 @@ npx skills add adrianmikigo-cloud/01
 ```
 
 Szczegóły własnego pakietu: [`skills/README.md`](skills/README.md).
+
+---
+
+## 🎬 Portfolio wideo — „W Otchłani Pustki” (30 ujęć)
+
+Kinomowa galeria 30 filmowych ujęć stworzonych wyłącznie z materiału źródłowego `w01`.
+
+- **Podgląd online:** https://adrianmikigo-cloud.github.io/01/ujecia/
+- **Wersja z katalogu głównego:** https://adrianmikigo-cloud.github.io/01/ujecia.html
+- **Zawartość:** 30 plików `SHOT_01.mp4`–`SHOT_30.mp4`, montaż `BEST_SHOTS.mp4`, `CONTACT_SHEET.jpg`, `SHOT_LIST.txt`, `SOURCE_TIMECODES.txt`.
+- **Pobieranie:** pojedyncze ujęcia oraz pełny pakiet ZIP w katalogu `ujecia/downloads/`.
+- **Technologia:** statyczny HTML/CSS/JS, responsywna galeria, filtrowanie, wyszukiwarka, lightbox z odtwarzaniem i deep-linkami.
+
+Katalog wynikowy: `WYNIKI_30_UJEC/` · Strona portfolio: `ujecia/`
