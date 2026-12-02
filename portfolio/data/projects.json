@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T00:16:09.210Z",
+  "generatedAt": "2026-12-02T00:53:41.693Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 26,
-    "publishedCount": 25,
+    "totalDetected": 31,
+    "publishedCount": 26,
     "unpublishedCount": 1,
-    "thumbnailsCount": 26,
+    "thumbnailsCount": 27,
     "skippedDirectories": [
       {
         "folder": "s001",
@@ -185,6 +185,106 @@
       "verifiedOnline": false,
       "verificationMethod": "http-404",
       "lastUpdated": "2026-12-02T00:14:53Z"
+    },
+    {
+      "folder": "m001",
+      "displayCode": "M001",
+      "title": "PRECIZION „W otchłani pustki” — Oficjalny teledysk (Full HD, multimedia)",
+      "description": "Oficjalny teledysk PRECIZION zmontowany w całości z autorskich materiałów filmowych: 165 ujęć w 13 sekcjach, cięcia zsynchronizowane z beatem, kinowy grading, slow motion i speed rampy. Full HD 1920×1080, 25 fps, 4:07 — dokładnie długość utworu. Odtwarzacz, plakat i pobieranie w trzech wersjach jakościowych.",
+      "url": "https://adrianmikigo-cloud.github.io/01/m001/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/m001",
+      "thumbnail": "portfolio/thumbnails/m001.webp",
+      "thumbnailFallback": "portfolio/thumbnails/m001.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "HTML5 Video",
+        "JavaScript",
+        "MP4 / H.264"
+      ],
+      "features": [
+        "Odtwarzacz wideo",
+        "Pobieranie plików",
+        "Responsywny design",
+        "Skróty klawiszowe",
+        "Plakat / okładka",
+        "Full HD"
+      ],
+      "featureDetails": [
+        {
+          "name": "Odtwarzacz wideo",
+          "evidence": "Element <video> z plakatem, źródłem 1080p i fallbackiem 720p"
+        },
+        {
+          "name": "Pobieranie plików",
+          "evidence": "Trzy wersje jakościowe MP4 (1080p / 720p / 360p) z atrybutem download"
+        },
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + reguły @media dla wąskich ekranów"
+        },
+        {
+          "name": "Skróty klawiszowe",
+          "evidence": "Pełny ekran (F) i wyciszenie (M) obsługiwane w JS"
+        },
+        {
+          "name": "Plakat / okładka",
+          "evidence": "poster.jpg 1600×900 + miniatura 16:9 1280×720 (webp/jpg)"
+        },
+        {
+          "name": "Full HD",
+          "evidence": "Wideo 1920×1080, H.264 High, 25 fps, AAC 48 kHz"
+        }
+      ],
+      "structure": [
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 13
+        },
+        {
+          "name": "poster.jpg",
+          "type": "file",
+          "sizeKB": 141
+        },
+        {
+          "name": "PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4",
+          "type": "file",
+          "sizeKB": 86910
+        },
+        {
+          "name": "PRECIZION_MUSIC_OFFICIAL_VIDEO_720p.mp4",
+          "type": "file",
+          "sizeKB": 41370
+        },
+        {
+          "name": "PRECIZION_PREVIEW_360p.mp4",
+          "type": "file",
+          "sizeKB": 12565
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 0,
+        "jsFiles": 0,
+        "jsonFiles": 0,
+        "totalFiles": 6,
+        "totalSizeKB": 141000,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-02T01:53:41+01:00"
     },
     {
       "folder": "www01",
