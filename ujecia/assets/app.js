@@ -9,11 +9,15 @@
   const ASSET_BASE = new URL(".", scriptUrl);
   const SITE_BASE = new URL("../", ASSET_BASE);
   const MEDIA_BASE = new URL("../WYNIKI_30_UJEC/", SITE_BASE).href;
+  const SOURCE_BASE = new URL("../w01/", SITE_BASE).href;
   const THUMB_BASE = new URL("thumbs/", ASSET_BASE).href;
+  const SOURCE_THUMB_BASE = new URL("source-thumbs/", ASSET_BASE).href;
   const DATA_URL = new URL("data.json", ASSET_BASE).href;
   const state = {
     shots: [],
+    sources: [],
     filtered: [],
+    mode: "shot",
     category: "all",
     orientation: "all",
     query: "",
@@ -32,6 +36,8 @@
   const desc = document.getElementById("lightbox-desc");
   const tech = document.getElementById("lightbox-tech");
   const download = document.getElementById("lightbox-download");
+  const sourcesGrid = document.getElementById("sources-grid");
+  const sourcesEmpty = document.getElementById("sources-empty");
 
   const formatTime = (seconds) => {
     const s = Math.max(0, Math.round(Number(seconds) || 0));
@@ -121,6 +127,50 @@
     empty.hidden = state.filtered.length !== 0;
   }
 
+
+  function sourceCardFor(source) {
+    const card = el("article", "card");
+    card.dataset.sourceId = source.id;
+    const preview = el("button", "card__preview");
+    preview.type = "button";
+    preview.setAttribute("aria-label", `Odtwórz oryginał W01: ${source.title}`);
+    preview.addEventListener("click", () => openSource(source.id, preview));
+
+    const img = new Image();
+    img.src = SOURCE_THUMB_BASE + source.thumb;
+    img.alt = `Kadr z oryginalnego materiału W01: ${source.title}`;
+    img.loading = "lazy";
+    img.decoding = "async";
+    preview.append(img);
+    preview.append(
+      el("span", "card__number", `W01 · ${String(source.id).padStart(2, "0")}`),
+      el("span", "card__play", "▶"),
+      el("span", "card__duration", formatTime(source.duration))
+    );
+
+    const body = el("div", "card__body");
+    body.append(el("p", "card__category", "Oryginał W01 · bez zmian"));
+    body.append(el("h3", "card__title", source.title));
+    const footer = el("div", "card__footer");
+    const orientation = source.orientation === "portrait" ? "9:16 · pion" : "16:9 · poziom";
+    footer.append(el("span", "card__spec", `${orientation} · audio`));
+    const dl = el("a", "card__download", "↓");
+    dl.href = SOURCE_BASE + encodeURIComponent(source.file);
+    dl.download = source.file;
+    dl.title = `Pobierz ${source.file} (${formatBytes(source.size)})`;
+    dl.setAttribute("aria-label", `Pobierz oryginalny plik ${source.file}`);
+    dl.addEventListener("click", (event) => event.stopPropagation());
+    footer.append(dl);
+    body.append(footer);
+    card.append(preview, body);
+    return card;
+  }
+
+  function renderSources() {
+    sourcesGrid.replaceChildren(...state.sources.map(sourceCardFor));
+    sourcesEmpty.hidden = state.sources.length !== 0;
+  }
+
   function setFilter(button, key) {
     const value = button.dataset[key];
     const stateKey = key === "filter" ? "category" : key;
@@ -151,6 +201,7 @@
   function openShot(id, trigger) {
     const index = state.shots.findIndex((shot) => shot.id === id);
     if (index < 0) return;
+    state.mode = "shot";
     state.current = index;
     state.lastTrigger = trigger || document.activeElement;
     const shot = state.shots[index];
@@ -188,6 +239,42 @@
     try { history.replaceState(null, "", url); } catch (error) { /* keep lightbox usable */ }
   }
 
+
+  function openSource(id, trigger) {
+    const index = state.sources.findIndex((source) => source.id === id);
+    if (index < 0) return;
+    state.mode = "source";
+    state.current = index;
+    state.lastTrigger = trigger || document.activeElement;
+    const source = state.sources[index];
+    stage.replaceChildren();
+    const video = document.createElement("video");
+    video.controls = true;
+    video.autoplay = true;
+    video.playsInline = true;
+    video.preload = "metadata";
+    video.poster = SOURCE_THUMB_BASE + source.thumb;
+    video.src = SOURCE_BASE + encodeURIComponent(source.file);
+    if (source.orientation === "portrait") video.classList.add("is-portrait");
+    video.setAttribute("aria-label", `Oryginalny materiał W01: ${source.title}`);
+    stage.append(video);
+    video.play().catch(() => {});
+    category.textContent = `ORYGINAŁ W01 · ${String(source.id).padStart(2, "0")} · bez zmian`;
+    title.textContent = source.title;
+    desc.textContent = source.desc;
+    tech.textContent = [
+      `${source.width}×${source.height}`, "24 fps", formatTime(source.duration),
+      "oryginalny dźwięk AAC", formatBytes(source.size), `plik: ${source.file}`,
+    ].join(" · ");
+    download.href = SOURCE_BASE + encodeURIComponent(source.file);
+    download.download = source.file;
+    download.textContent = `Pobierz oryginał · ${formatBytes(source.size)}`;
+    lightbox.hidden = false;
+    document.body.classList.add("is-locked");
+    safeHistory(`#zrodlo-${String(source.id).padStart(2, "0")}`);
+    document.getElementById("lightbox-close")?.focus();
+  }
+
   function closeShot() {
     if (lightbox.hidden) return;
     const video = stage.querySelector("video");
@@ -200,9 +287,11 @@
   }
 
   function step(delta) {
-    if (!state.shots.length) return;
-    const next = (state.current + delta + state.shots.length) % state.shots.length;
-    openShot(state.shots[next].id, state.lastTrigger);
+    const list = state.mode === "source" ? state.sources : state.shots;
+    if (!list.length) return;
+    const next = (state.current + delta + list.length) % list.length;
+    if (state.mode === "source") openSource(list[next].id, state.lastTrigger);
+    else openShot(list[next].id, state.lastTrigger);
   }
 
   function bind() {
@@ -255,6 +344,22 @@
         node.textContent = `· ${formatBytes(data.zipSize)}`;
       });
       render();
+      let sourceData = window.SOURCE_DATA;
+      if (!sourceData || !Array.isArray(sourceData.sources)) {
+        const sourceResponse = await fetch(new URL("sources.json", ASSET_BASE).href, { cache: "no-cache" });
+        if (!sourceResponse.ok) throw new Error(`HTTP ${sourceResponse.status}`);
+        sourceData = await sourceResponse.json();
+      }
+      state.sources = sourceData.sources || [];
+      document.querySelectorAll("[data-source-zip-size]").forEach((node) => {
+        node.textContent = formatBytes(sourceData.zipSize || 0);
+      });
+      renderSources();
+      const sourceMatch = location.hash.match(/^#zrodlo-(\d{2})$/);
+      if (sourceMatch) {
+        const sourceId = Number(sourceMatch[1]);
+        if (state.sources.some((source) => source.id === sourceId)) openSource(sourceId, null);
+      }
       const match = location.hash.match(/^#shot-(\d{2})$/);
       if (match) {
         const id = Number(match[1]);
