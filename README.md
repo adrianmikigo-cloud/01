@@ -27,6 +27,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www21/              # Projekt 21 — KOCIEWIE ARENA & EVENTS: Całkowity redesign w stylu Modern Sports Magazine & Visual-First Portal (Oswald + Montserrat + Manrope, duże plakaty AVIF/WebP, 43 strony wydarzeń z Open Graph, Social Share FB/WA/Messenger/Telegram/WebShare)
 ├── www22/              # Projekt 22 — KOCIEWIE PULSE (Emil Kowalski Mobile-Native & Design Engineering Audit): magazyn sportowo-eventowy 100svh, Bebas Neue + Oswald + Montserrat + Inter + Manrope, szuflady Vaul z gestem 1:1, zakładki clip-path, 43 strony Open Graph, zero inline CSS
 ├── www28/              # Projekt 28 — PRECIZION2026: strona twórcy YouTube (@PRECIZION2026) — HTML5 + CSS3 + Vanilla JS ES modules, dane z YouTube Data API v3 lub migawki RSS, odtwarzanie na stronie, Shorts, galeria, projekty, kontakt, 404, polityka prywatności
+├── www32/              # Projekt 32 — KOCIEWIE LIVE: portal wydarzeń Kociewia (76 wydarzeń, 8 układów × 7 motywów, kalendarz, mapa Leaflet, 76 statycznych podstron SEO)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -216,6 +217,16 @@ Kompleksowa przebudowa oficjalnej strony **Stowarzyszenia REKSIO Fight Team Skar
 - [`www31/css/themes.css`](www31/css/themes.css) + [`www31/css/layouts.css`](www31/css/layouts.css) — **7 kompletnych motywów kolorystycznych** (`BLACK & RED` domyślny, `BLACK & GOLD`, `DARK BLUE`, `GRAPHITE`, `WHITE & RED`, `MILITARY`, `PURPLE NEON` — łącznie **56 kombinacji układ × motyw**), dyskretny panel *Studio Wyglądu (8×7)* z miniaturami układów, próbkami barw, przyciskiem *Domyślny wygląd* oraz automatycznym zapisem w `localStorage`
 - [`www31/js/modules/`](www31/js/modules/) + [`www31/assets/`](www31/assets/) — 10 sekcji (Hero, O klubie, Dyscypliny, Dlaczego my, Trenerzy Przemysław „Reksio” Rekowski i Marina Marzena Soczek, interaktywny Grafik Skarszewy + Starogard Gdański, Galeria z Lightboxem, Turnieje i Media, Kontakt z przełączalną mapą obu sal i formularzem zapisów, Stopka), płynne animacje GSAP + ScrollTrigger + Lenis z pełnym wsparciem `prefers-reduced-motion` oraz zoptymalizowane zasoby `.webp` + `.jpg/.png`
 
+### `www32/` — KOCIEWIE LIVE: portal wydarzeń Kociewia — 8 układów × 7 motywów, kalendarz, mapa i dane (`www32/index.html`)
+
+Nowa, samodzielna odsłona portalu wydarzeń dla Kociewia zbudowana na rzeczywistych danych z repozytorium (`www21`, `www23`, `www30`, `www31`) — bez backendu, bez frameworka i bez fikcyjnych wydarzeń:
+
+- [`www32/index.html`](www32/index.html) + [`www32/404.html`](www32/404.html) — strona główna, wydarzenia z wyszukiwarką i wielokryterialnymi filtrami (kategoria, miasto, data, odbiorca, cena, tylko bezpłatne), kalendarz miesięczny, mapa, kategorie, miasta, źródła, aktualności, o portalu, kontakt i panel redakcyjny; routing hash (`#/wydarzenia`, `#/kalendarz`, `#/mapa`, `#/wydarzenie/<slug>`, `#/admin` itd.)
+- [`www32/data/events.json`](www32/data/events.json) — **76 wydarzeń** (60 nadchodzących, 16 archiwalnych) z 16 kategorii i 15 miejscowości, każde z `sourceUrl`, współrzędnymi i statusem weryfikacji; brakujące godziny (13) i ceny (55) są oznaczone w interfejsie jako niepotwierdzone, a nie uzupełniane zgadywaniem; źródła zablokowane przez WAF/TLS opisano w [`www32/docs/DATA_SOURCES.md`](www32/docs/DATA_SOURCES.md)
+- [`www32/css/`](www32/css/) + [`www32/js/`](www32/js/) — 8 kompletnych układów (`event-premium`, `modern-city`, `dark-nightlife`, `editorial-magazine`, `immersive-cinematic`, `local-community`, `minimal-pro`, `dynamic-discovery`) × 7 motywów (`midnight`, `sunset`, `forest`, `royal`, `light-premium`, `neon`, `warm-editorial`), przełączanych panelem „Wygląd” lub skrótami `Alt+1…8` / `Alt+T` i zapisywanych w `localStorage`; moduły ES bez build-stepu, vendored Leaflet 1.9.4, `prefers-reduced-motion`, skip link i pełna obsługa klawiatury
+- [`www32/wydarzenia/`](www32/wydarzenia/) + [`www32/sitemap.xml`](www32/sitemap.xml) + [`www32/robots.txt`](www32/robots.txt) + [`www32/manifest.webmanifest`](www32/manifest.webmanifest) — **76 statycznych podstron** wydarzeń z canonical, Open Graph i JSON-LD `Event` (działających bez JS), sitemap bez adresów hash, robots i manifest PWA
+- [`www32/scripts/`](www32/scripts/) — `check-data.mjs` (walidacja danych: 0 błędów), `build-pages.mjs` (regeneracja 76 podstron, sitemap, robots i manifestu) oraz `migrate-legacy.mjs` (migracja danych ze starszych wersji); pełna instrukcja utrzymania i rozwoju w [`www32/README.md`](www32/README.md)
+
 **Podgląd lokalny:**
 
 ```bash
@@ -242,9 +253,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www22/
 # http://localhost:8080/www28/   (audyt: cd www28 && npm run check && npm test)
 # http://localhost:8080/www31/
+# http://localhost:8080/www32/   (dane: cd www32 && node scripts/check-data.mjs)
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — portfolio zbiorcze pod `/` oraz projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`–`/www22/`, `/www28/`–`/www31/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — portfolio zbiorcze pod `/` oraz projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`–`/www22/`, `/www28/`–`/www32/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 

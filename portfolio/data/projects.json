@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-01T23:23:43.358Z",
+  "generatedAt": "2026-12-02T00:02:48.883Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 25,
+    "totalDetected": 26,
     "publishedCount": 24,
-    "unpublishedCount": 1,
+    "unpublishedCount": 2,
     "thumbnailsCount": 25,
     "skippedDirectories": [
       {
@@ -3759,6 +3759,240 @@
       "verifiedOnline": true,
       "verificationMethod": "github-pages-api",
       "lastUpdated": "2026-12-01T23:21:10+00:00"
+    },
+    {
+      "folder": "www32",
+      "displayCode": "WWW32",
+      "title": "KOCIEWIE LIVE — portal wydarzeń Kociewia: koncerty, festiwale, teatr, sport",
+      "description": "Regionalny portal wydarzeń Kociewia: Starogard Gdański, Tczew, Pelplin, Gniew, Skarszewy i cały region. Sprawdzony kalendarz, mapa, filtry i linki do oficjalnych źródeł.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www32/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www32",
+      "thumbnail": null,
+      "thumbnailFallback": null,
+      "hasThumbnail": false,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "Motion & Lenis",
+        "Leaflet Maps",
+        "PWA",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Moduły administracyjne",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 80 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą widoków mobilnych i szuflady filtrów"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz kontaktowy z walidacją pól i uczciwą obsługą braku backendu"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie wydarzeń po tytule, opisie i miejscu w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Filtry kategorii, miasta, daty, odbiorcy, ceny i wydarzeń bezpłatnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS, IntersectionObserver i opcjonalny Lenis z prefers-reduced-motion"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wydarzenia z Lightboxem i optymalizacją AVIF/WebP"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, panel wyglądu, lightbox, ulubione i skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz miesięczny z listą wydarzeń wybranego dnia"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "8 układów × 7 motywów z podglądem i zapisem wyboru"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Preferencje wyglądu, ulubione i szkice redakcyjne w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Dane JSON przez fetch, mapy Leaflet/OpenStreetMap i linki do źródeł"
+        },
+        {
+          "name": "Moduły administracyjne",
+          "evidence": "Panel redakcyjny z walidacją danych, szkicami i eksportem JSON"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "78 plików HTML, canonical, Open Graph, JSON-LD Event i sitemap"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 144,
+          "sizeKB": 17580,
+          "children": [
+            "fonts",
+            "icons",
+            "images",
+            "posters",
+            "vendor"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 10,
+          "sizeKB": 229,
+          "children": [
+            "base.css",
+            "calendar.css",
+            "components.css",
+            "fonts.css",
+            "layouts.css",
+            "map.css",
+            "pages.css",
+            "responsive.css"
+          ]
+        },
+        {
+          "name": "data/",
+          "type": "dir",
+          "fileCount": 6,
+          "sizeKB": 195,
+          "children": [
+            "categories.json",
+            "config.json",
+            "events.json",
+            "locations.json",
+            "news.json",
+            "sources.json"
+          ]
+        },
+        {
+          "name": "docs/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 3,
+          "children": [
+            "DATA_SOURCES.md"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 34,
+          "sizeKB": 296,
+          "children": [
+            "app.js",
+            "components",
+            "core",
+            "views"
+          ]
+        },
+        {
+          "name": "scripts/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 21,
+          "children": [
+            "build-pages.mjs",
+            "check-data.mjs",
+            "migrate-legacy.mjs"
+          ]
+        },
+        {
+          "name": "wydarzenia/",
+          "type": "dir",
+          "fileCount": 76,
+          "sizeKB": 534,
+          "children": [
+            "20-urodziny-kulturalni-czarna-woda-2026.html",
+            "34-bieg-kociewski-z-polpharma-starogard-2026.html",
+            "35-final-wosp-w-pelplinie-2027.html",
+            "aktywni-dla-stasia-kleszczewo-koscierskie-2026.html",
+            "byc-kobieta-spektakl-sck-starogard-2027.html",
+            "charytatywne-motomikolajki-starogard-2026.html",
+            "cysterski-jarmark-bozonarodzeniowy-pelplin-2026.html",
+            "cztery-pory-milowania-koncert-starogard-2026.html"
+          ]
+        },
+        {
+          "name": "404.html",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 6
+        },
+        {
+          "name": "manifest.webmanifest",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "robots.txt",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "sitemap.xml",
+          "type": "file",
+          "sizeKB": 35
+        }
+      ],
+      "stats": {
+        "htmlFiles": 78,
+        "cssFiles": 11,
+        "jsFiles": 36,
+        "jsonFiles": 6,
+        "totalFiles": 280,
+        "totalSizeKB": 18906,
+        "subpages": 78
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "manual-branch",
+      "lastUpdated": "2026-12-01T23:58:20+00:00"
     }
   ]
 }
