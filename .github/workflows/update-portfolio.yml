@@ -32,6 +32,16 @@ jobs:
         working-directory: portfolio
         run: npm install --no-audit --no-fund
 
+      - name: Configure headless Chrome
+        run: |
+          CHROME_BIN="$(command -v google-chrome || command -v google-chrome-stable || command -v chromium || true)"
+          if [ -n "$CHROME_BIN" ]; then
+            echo "CHROME_PATH=$CHROME_BIN" >> "$GITHUB_ENV"
+            echo "Używam systemowego Chrome: $CHROME_BIN"
+          else
+            echo "Brak systemowego Chrome — fallback do @sparticuz/chromium"
+          fi
+
       - name: Scan all projects and capture fresh 16:9 thumbnails
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
