@@ -1,0 +1,27 @@
+{
+  "source": "w01/Man_sitting_near_window_e4066d97.mp4",
+  "srt": "w10/demo/style_test.srt",
+  "source_meta": {
+    "width": 720,
+    "height": 1280,
+    "fps": 24.0,
+    "duration": 7.93,
+    "has_audio": true
+  },
+  "output": "/home/user/01/w10/demo/out/rolka_final.mp4",
+  "output_fps": 30.0,
+  "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280
+  },
+  "faces_detected": 26,
+  "caption_y": 1510,
+  "caption_y_percent": 78.6,
+  "caption_groups": 5,
+  "caption_face_collisions": 0,
+  "trimmed": true,
+  "kept_duration": 7.16,
+  "sync_fixes": []
+}
