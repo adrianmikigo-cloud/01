@@ -1,0 +1,89 @@
+{
+  "note": "Gerichte laut öffentlichem TikTok-Kanal @lazze.food und Google-Maps-Kategorie. Preise werden bewusst nicht flächendeckend angezeigt, weil sie nicht offiziell bestätigt sind – nur die beiden öffentlich genannten Preise sind mit Quelle markiert.",
+  "categories": [
+    {
+      "id": "signature",
+      "title": "Signature",
+      "subtitle": "Das Bestellen die Stammgäste",
+      "items": [
+        {
+          "name": "Kass",
+          "de": "Irakischer Kebab vom Grill, im warmen Fladenbrot mit Salat, Gurke, Tomate und Tahini-Sauce.",
+          "tags": ["halal", "klassiker"],
+          "price": "4,99 €",
+          "priceNote": "Preis laut TikTok-Kanal (nicht offiziell bestätigt)",
+          "image": "assets/img/hero-kebab.jpg",
+          "featured": true
+        },
+        {
+          "name": "Kass Tashreeb",
+          "de": "Fladenbrot in kräftiger Lammbrühe, mit zartem Fleisch, Kichererbsen und Gewürzen – der irakische Seelenwärmer.",
+          "tags": ["halal", "hausgemacht"],
+          "image": "assets/img/tashreeb.jpg",
+          "featured": true
+        },
+        {
+          "name": "Smash Burger",
+          "de": "Zwei dünne Patties, geschmolzener Käse, Salat, Gurke und Sauce im getoasteten Bun.",
+          "tags": ["halal", "burger"],
+          "image": "assets/img/smash-burger.jpg",
+          "featured": true
+        }
+      ]
+    },
+    {
+      "id": "vegetarisch",
+      "title": "Vegetarisch & Vegan",
+      "subtitle": "Ohne Fleisch, ohne Kompromiss",
+      "items": [
+        {
+          "name": "Falafel-Teller",
+          "de": "Knusprige Falafel aus frischer Kichererbse mit Hummus, Salat, eingelegtem Rüben und Fladenbrot.",
+          "tags": ["vegetarisch", "vegan möglich"],
+          "price": "3,50 €",
+          "priceNote": "Preis laut TikTok-Kanal (nicht offiziell bestätigt)",
+          "image": "assets/img/falafel-plate.jpg",
+          "featured": true
+        },
+        {
+          "name": "Falafel-Sandwich",
+          "de": "Falafel im Fladenbrot mit Salat, Petersilie und Tahini – der schnelle Klassiker für unterwegs.",
+          "tags": ["vegetarisch", "vegan möglich"]
+        },
+        {
+          "name": "Omba",
+          "de": "Würzige irakische Sauce aus Mango, Chili und Gewürzen – als Beilage oder Dip.",
+          "tags": ["vegan", "scharf"]
+        },
+        {
+          "name": "Timman wa Fasolia",
+          "de": "Basmatireis mit weißen Bohnen in Tomatensauce, nach irakischer Art gewürzt.",
+          "tags": ["vegan", "hausgemacht"]
+        }
+      ]
+    },
+    {
+      "id": "extras",
+      "title": "Dazu",
+      "subtitle": "Kleinigkeiten, die den Unterschied machen",
+      "items": [
+        {
+          "name": "Baklava",
+          "de": "Pistazien-Baklava mit Honig, dazu ein Glas Minztee.",
+          "tags": ["dessert"],
+          "image": "assets/img/baklava.jpg"
+        },
+        {
+          "name": "Shawarma-Sandwich",
+          "de": "Dünn geschnittenes Fleisch im Fladenbrot mit Salat und Knoblauchsauce.",
+          "tags": ["halal"]
+        },
+        {
+          "name": "Salat & Pickles",
+          "de": "Frischer Salat, eingelegte Gurken und Rüben – wie in Bagdad dazu gereicht.",
+          "tags": ["vegetarisch"]
+        }
+      ]
+    }
+  ]
+}

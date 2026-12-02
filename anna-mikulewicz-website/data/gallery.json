@@ -1,0 +1,13 @@
+{
+  "note": "Bildmaterial: Für diese Version wurden eigens erstellte Illustrationsfotos verwendet (keine fremden Stock-Bilder, keine Wasserzeichen). Sie sind als Platzhalter gedacht und können 1:1 durch eigene Aufnahmen aus dem Laden ersetzt werden – Dateinamen beibehalten, dann tauscht sich alles automatisch.",
+  "items": [
+    { "src": "assets/img/hero-kebab.jpg",    "alt": "Irakischer Kass-Kebab im Fladenbrot mit Salat und Tahini", "caption": "Kass – irakischer Kebab im Fladenbrot", "span": "wide" },
+    { "src": "assets/img/falafel-plate.jpg", "alt": "Falafel-Teller mit Hummus, Salat und Fladenbrot",          "caption": "Falafel-Teller mit Hummus",            "span": "normal" },
+    { "src": "assets/img/cook-firespit.jpg", "alt": "Fleisch wird am Drehspieß frisch abgeschnitten",           "caption": "Frisch vom Spieß",                     "span": "tall" },
+    { "src": "assets/img/smash-burger.jpg",  "alt": "Smash Burger mit Käse und Sauce",                             "caption": "Smash Burger",                         "span": "normal" },
+    { "src": "assets/img/tashreeb.jpg",      "alt": "Irakisches Tashreeb mit Fladenbrot, Lamm und Kichererbsen",  "caption": "Tashreeb – Brot in Lammbrühe",         "span": "wide" },
+    { "src": "assets/img/interior.jpg",      "alt": "Gastraum von LAZZA mit warmem Licht und Holztischen",         "caption": "Der Gastraum in Heimfeld",             "span": "normal" },
+    { "src": "assets/img/sandwich-hands.jpg","alt": "Frisch eingewickeltes Kebab-Sandwich über der Theke",        "caption": "Zum Mitnehmen eingewickelt",           "span": "normal" },
+    { "src": "assets/img/baklava.jpg",       "alt": "Pistazien-Baklava mit Minztee",                               "caption": "Baklava zum Abschluss",                "span": "tall" }
+  ]
+}
