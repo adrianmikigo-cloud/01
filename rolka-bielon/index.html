@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ROLKA — BielonS001 | 9:16, napisy ASS, 1080×1920</title>
+<meta name="description" content="Rolka 9:16 z mówionego materiału: kadr 1080×1920, 72 grupy napisów ASS (Oswald Bold, akcenty żółty/czerwony), synchronizacja dociągnięta do mowy (2,9% ciszy), dźwięk −16 LUFS bez muzyki.">
+<meta property="og:title" content="ROLKA — BielonS001 | 9:16 z napisami">
+<meta property="og:description" content="1080×1920 · 30 fps · 80,7 s · napisy ASS z akcentami · audio −16 LUFS">
+<meta property="og:type" content="video.other">
+<meta property="og:image" content="assets/poster.jpg">
+<meta property="og:video" content="assets/rolka.mp4">
+<link rel="preload" href="assets/Oswald-Bold.ttf" as="font" type="font/ttf" crossorigin>
+<style>
+  @font-face{font-family:Oswald;src:url("assets/Oswald-Bold.ttf") format("truetype");font-weight:700;font-display:swap}
+  :root{
+    --bg:#08070c; --panel:#12101a; --line:#221f30; --text:#f2f0f7; --muted:#9a94ad;
+    --red:#ff3b46; --yellow:#ffd23f; --blue:#3fa9ff;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  body{
+    background:
+      radial-gradient(1100px 620px at 82% -12%, rgba(63,169,255,.16), transparent 60%),
+      radial-gradient(900px 520px at 8% 8%, rgba(255,59,70,.14), transparent 62%),
+      var(--bg);
+    color:var(--text);
+    font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+    min-height:100vh;
+  }
+  a{color:inherit}
+  .wrap{max-width:1180px;margin:0 auto;padding:28px 22px 64px}
+  .top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:26px;flex-wrap:wrap}
+  .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+  .dot{width:10px;height:10px;border-radius:50%;background:var(--red);box-shadow:0 0 18px var(--red)}
+  .brand b{font-size:13px;letter-spacing:.22em;text-transform:uppercase}
+  .brand span{font-size:11px;letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+  .back{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);text-decoration:none;border:1px solid var(--line);border-radius:999px;padding:9px 16px}
+  .back:hover{color:var(--text);border-color:#3a3550}
+
+  .hero{display:grid;grid-template-columns:minmax(0,420px) minmax(0,1fr);gap:44px;align-items:start}
+  @media (max-width:900px){.hero{grid-template-columns:1fr;gap:28px}}
+
+  .phone{
+    position:relative;border-radius:34px;padding:10px;
+    background:linear-gradient(160deg,#2a2438,#0d0b13 60%);
+    border:1px solid #2d2840;
+    box-shadow:0 40px 90px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.03) inset;
+  }
+  .phone::after{content:"";position:absolute;inset:auto 22% -26px;height:26px;background:radial-gradient(closest-side,rgba(255,59,70,.35),transparent);filter:blur(10px)}
+  .screen{position:relative;border-radius:26px;overflow:hidden;background:#000;aspect-ratio:9/16}
+  video{display:block;width:100%;height:100%;object-fit:cover;background:#000}
+  .notch{position:absolute;top:8px;left:50%;transform:translateX(-50%);width:96px;height:20px;border-radius:0 0 12px 12px;background:#0b0910;z-index:2;opacity:.9}
+
+  h1{font-family:Oswald,Impact,system-ui,sans-serif;font-size:clamp(38px,6vw,68px);line-height:.95;text-transform:uppercase;margin:6px 0 14px;letter-spacing:.01em}
+  h1 em{font-style:normal;color:var(--red)}
+  .kicker{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--yellow)}
+  .lede{color:#cfc9dd;font-size:16px;line-height:1.6;max-width:56ch;margin:0 0 22px}
+
+  .specs{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin:0 0 24px;padding:0;list-style:none}
+  .specs li{border:1px solid var(--line);border-radius:14px;padding:12px 14px;background:rgba(255,255,255,.02)}
+  .specs b{display:block;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:5px;font-weight:600}
+  .specs span{font-size:15px;font-weight:600}
+
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 26px;padding:0;list-style:none}
+  .chips li{font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#ded8ec;border:1px solid #2b2740;background:rgba(255,255,255,.03);border-radius:999px;padding:7px 12px}
+
+  .actions{display:flex;flex-wrap:wrap;gap:10px}
+  .btn{display:inline-flex;align-items:center;gap:9px;text-decoration:none;font-weight:700;font-size:13.5px;letter-spacing:.02em;padding:13px 20px;border-radius:12px;border:1px solid transparent;transition:transform .15s ease,background .15s ease}
+  .btn:hover{transform:translateY(-1px)}
+  .btn-main{background:var(--red);color:#fff;box-shadow:0 14px 30px rgba(255,59,70,.28)}
+  .btn-ghost{background:rgba(255,255,255,.04);border-color:#332e48;color:#efeaf9}
+
+  .grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:52px 0 0}
+  .card{border:1px solid var(--line);border-radius:18px;padding:20px 20px 18px;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.01))}
+  .card h2{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin:0 0 12px;font-weight:700}
+  .card p{margin:0;color:#cfc9dd;font-size:14.5px;line-height:1.6}
+  .card ul{margin:0;padding-left:18px;color:#cfc9dd;font-size:14.5px;line-height:1.7}
+  .card li::marker{color:var(--red)}
+
+  details.transcript{margin-top:18px;border:1px solid var(--line);border-radius:16px;background:rgba(255,255,255,.02);padding:0}
+  details.transcript summary{cursor:pointer;padding:16px 20px;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);font-weight:700;list-style:none}
+  details.transcript summary::-webkit-details-marker{display:none}
+  details.transcript[open] summary{border-bottom:1px solid var(--line);color:var(--text)}
+  .srt{max-height:320px;overflow:auto;margin:0;padding:16px 20px;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12.5px;line-height:1.6;color:#bdb6cd;white-space:pre-wrap}
+
+  footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+  footer a{text-decoration:none;border-bottom:1px solid #3a3550}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="top">
+    <a class="brand" href="../portfolio/"><span class="dot"></span><b>Rolka</b><span>BielonS001</span></a>
+    <a class="back" href="../portfolio/">← Portfolio</a>
+  </div>
+
+  <div class="hero">
+    <div class="phone">
+      <div class="notch"></div>
+      <div class="screen">
+        <video controls playsinline preload="metadata" poster="assets/poster.jpg" width="1080" height="1920">
+          <source src="assets/rolka.mp4" type="video/mp4">
+          Twoja przeglądarka nie odtwarza MP4. <a href="assets/rolka.mp4">Pobierz plik</a>.
+        </video>
+      </div>
+    </div>
+
+    <div>
+      <p class="kicker">Wideo · napisy · montaż</p>
+      <h1>Rolka <em>9:16</em><br>z mówionego materiału</h1>
+      <p class="lede">
+        Pionowa rolka z nagrania mówionego: kadr 1080×1920 bez obcinania głowy, 72 grupy napisów
+        w stylu rolek (Oswald Bold, akcenty żółty/czerwony), synchronizacja dociągnięta do mowy
+        i dźwięk wyrównany do −16 LUFS — bez muzyki zagłuszającej wypowiedź.
+      </p>
+
+      <ul class="specs">
+        <li><b>Format</b><span>1080×1920 · 9:16</span></li>
+        <li><b>Klatkaż</b><span>30 fps</span></li>
+        <li><b>Długość</b><span>80,7 s</span></li>
+        <li><b>Napisy</b><span>72 grupy ASS</span></li>
+        <li><b>Dźwięk</b><span>−16 LUFS · AAC</span></li>
+        <li><b>Sync</b><span>2,9% ciszy</span></li>
+      </ul>
+
+      <ul class="chips">
+        <li>H.264 High</li><li>+faststart</li><li>Oswald Bold 132 px</li><li>obrys 7 px</li>
+        <li>pop 107%→100%</li><li>highlight 21 słów</li><li>bez muzyki</li>
+      </ul>
+
+      <div class="actions">
+        <a class="btn btn-main" href="assets/rolka.mp4" download>Pobierz MP4</a>
+        <a class="btn btn-ghost" href="assets/napisy.srt" download>Napisy .SRT</a>
+        <a class="btn btn-ghost" href="assets/napisy.ass" download>Styl .ASS</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="grid2">
+    <div class="card">
+      <h2>Kadr i obraz</h2>
+      <p>Materiał źródłowy 720×1280 skalowany do 1080×1920 (lanczos + delikatne wyostrzenie),
+      odszumiony, z zachowanym światłem i kolorem neonów. Głowa i mimika w całości w kadrze,
+      twarz centrowana na podstawie detekcji (179 poprawnych detekcji po odfiltrowaniu fałszywych).</p>
+    </div>
+    <div class="card">
+      <h2>Napisy</h2>
+      <p>72 grupy po 2–3 słowa, dzielone najpierw po członach zdania, potem zbalansowane.
+      Pozycja Y = 1440 px (75% kadru), jedna wysokość dla całej rolki, zero kolizji z twarzą.
+      Kolor tylko na mocnych słowach: 9 czerwonych, 12 żółtych.</p>
+    </div>
+    <div class="card">
+      <h2>Dźwięk</h2>
+      <p>Oryginalny głos, bez podkładu. Highpass 90 Hz, odszumianie, normalizacja głośności
+      do −16 LUFS (LRA 3,7 LU) — głośność zgodna z platformami, mowa czytelna na telefonie.</p>
+    </div>
+    <div class="card">
+      <h2>Montaż</h2>
+      <ul>
+        <li>wycięta cisza na krańcach (0,5 s / 1,2 s),</li>
+        <li>zachowane pauzy wewnątrz — w tym 9,6 s przy zrzutach czatu,</li>
+        <li>kolejność i treść wypowiedzi bez zmian,</li>
+        <li>weryfikacja: 148 słów napisów = 148 słów w SRT.</li>
+      </ul>
+    </div>
+  </div>
+
+  <details class="transcript">
+    <summary>Pokaż transkrypt (SRT)</summary>
+    <pre class="srt" id="srt">Ładowanie…</pre>
+  </details>
+
+  <footer>
+    <span>Rolka · BielonS001 · 2026</span>
+    <span><a href="../portfolio/">Portfolio</a> · <a href="https://github.com/adrianmikigo-cloud/01/tree/main/rolka-bielon">Kod</a></span>
+  </footer>
+</div>
+
+<script>
+  fetch('assets/napisy.srt').then(r => r.text()).then(t => {
+    document.getElementById('srt').textContent = t.trim();
+  }).catch(() => {
+    document.getElementById('srt').textContent = 'Podgląd niedostępny — pobierz plik .SRT.';
+  });
+</script>
+</body>
+</html>
