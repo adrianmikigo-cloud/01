@@ -1,9 +1,9 @@
 {
-  "generatedAt": "2026-12-02T00:53:41.693Z",
+  "generatedAt": "2026-12-02T00:54:14.907Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 31,
+    "totalDetected": 27,
     "publishedCount": 26,
     "unpublishedCount": 1,
     "thumbnailsCount": 27,
@@ -180,17 +180,17 @@
         "totalSizeKB": 31522,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
       "lastUpdated": "2026-12-02T00:14:53Z"
     },
     {
       "folder": "m001",
       "displayCode": "M001",
-      "title": "PRECIZION „W otchłani pustki” — Oficjalny teledysk (Full HD, multimedia)",
-      "description": "Oficjalny teledysk PRECIZION zmontowany w całości z autorskich materiałów filmowych: 165 ujęć w 13 sekcjach, cięcia zsynchronizowane z beatem, kinowy grading, slow motion i speed rampy. Full HD 1920×1080, 25 fps, 4:07 — dokładnie długość utworu. Odtwarzacz, plakat i pobieranie w trzech wersjach jakościowych.",
+      "title": "PRECIZION — W otchłani pustki | Oficjalny teledysk (Full HD)",
+      "description": "Oficjalny teledysk PRECIZION do utworu „W otchłani pustki” — montaż z autorskich materiałów filmowych, cięcia zsynchronizowane z beatem, kinowy grading. Full HD 1920×1080, 25 fps, 4:07.",
       "url": "https://adrianmikigo-cloud.github.io/01/m001/",
       "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/m001",
       "thumbnail": "portfolio/thumbnails/m001.webp",
@@ -201,42 +201,25 @@
       "technologies": [
         "HTML5",
         "CSS3",
-        "HTML5 Video",
-        "JavaScript",
-        "MP4 / H.264"
+        "JavaScript"
       ],
       "features": [
-        "Odtwarzacz wideo",
-        "Pobieranie plików",
         "Responsywny design",
-        "Skróty klawiszowe",
-        "Plakat / okładka",
-        "Full HD"
+        "Nawigacja",
+        "Odtwarzacz multimediów i sesji"
       ],
       "featureDetails": [
         {
-          "name": "Odtwarzacz wideo",
-          "evidence": "Element <video> z plakatem, źródłem 1080p i fallbackiem 720p"
-        },
-        {
-          "name": "Pobieranie plików",
-          "evidence": "Trzy wersje jakościowe MP4 (1080p / 720p / 360p) z atrybutem download"
-        },
-        {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + reguły @media dla wąskich ekranów"
+          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
         },
         {
-          "name": "Skróty klawiszowe",
-          "evidence": "Pełny ekran (F) i wyciszenie (M) obsługiwane w JS"
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
         },
         {
-          "name": "Plakat / okładka",
-          "evidence": "poster.jpg 1600×900 + miniatura 16:9 1280×720 (webp/jpg)"
-        },
-        {
-          "name": "Full HD",
-          "evidence": "Wideo 1920×1080, H.264 High, 25 fps, AAC 48 kHz"
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
         }
       ],
       "structure": [
@@ -251,14 +234,14 @@
           "sizeKB": 141
         },
         {
-          "name": "PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4",
-          "type": "file",
-          "sizeKB": 86910
-        },
-        {
           "name": "PRECIZION_MUSIC_OFFICIAL_VIDEO_720p.mp4",
           "type": "file",
           "sizeKB": 41370
+        },
+        {
+          "name": "PRECIZION_MUSIC_OFFICIAL_VIDEO.mp4",
+          "type": "file",
+          "sizeKB": 86910
         },
         {
           "name": "PRECIZION_PREVIEW_360p.mp4",
@@ -277,14 +260,14 @@
         "jsFiles": 0,
         "jsonFiles": 0,
         "totalFiles": 6,
-        "totalSizeKB": 141000,
+        "totalSizeKB": 141001,
         "subpages": 1
       },
-      "status": "published",
-      "statusLabel": "Opublikowany",
-      "verifiedOnline": true,
-      "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T01:53:41+01:00"
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-02T00:53:00Z"
     },
     {
       "folder": "www01",
