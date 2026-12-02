@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T19:20:59.018Z",
+  "generatedAt": "2026-12-02T19:38:30.081Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 364,
-    "totalProjects": 48,
-    "totalBytes": 306944085,
-    "totalSizeFormatted": "293 MB",
+    "totalFiles": 367,
+    "totalProjects": 50,
+    "totalBytes": 333159107,
+    "totalSizeFormatted": "318 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -36,7 +36,7 @@
       "www32",
       "www33"
     ],
-    "duplicatesSkippedCount": 14,
+    "duplicatesSkippedCount": 15,
     "duplicatesSkipped": [
       {
         "skippedPath": "g001/APPAREL/MOCKUPS/03_mockup_hoodie_studio_front.jpg",
@@ -117,6 +117,12 @@
         "sizeBytes": 3973393
       },
       {
+        "skippedPath": "w10/output/miniatura.jpg",
+        "originalPath": "rolka-bielon/assets/poster.jpg",
+        "sha1": "21974fac3d49",
+        "sizeBytes": 257046
+      },
+      {
         "skippedPath": "WYNIKI_30_UJEC/CONTACT_SHEET.jpg",
         "originalPath": "ujecia/assets/contact-sheet.jpg",
         "sha1": "7dd400dc4e7c",
@@ -137,21 +143,21 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 64,
-      "GRAPHIC DESIGN": 98,
+      "GRAPHIC DESIGN": 99,
       "DIGITAL ART": 18,
-      "VIDEO": 42,
+      "VIDEO": 43,
       "MUSIC & AUDIO": 2,
       "ANIMATION": 0,
       "LOGOS & BRANDING": 77,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 62,
+      "DOCUMENTS": 63,
       "PRESENTATIONS": 1,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
-      "JPG": 116,
-      "MD": 9,
-      "MP4": 42,
+      "JPG": 117,
+      "MD": 10,
+      "MP4": 43,
       "PNG": 64,
       "SVG": 58,
       "PDF": 7,
@@ -161,9 +167,9 @@
       "MP3": 2
     },
     "mediaTypeCounts": {
-      "image": 247,
-      "document": 69,
-      "video": 42,
+      "image": 248,
+      "document": 70,
+      "video": 43,
       "design": 4,
       "audio": 2
     }
@@ -1217,7 +1223,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-02T19:20:29.502Z",
+      "lastModified": "2026-12-02T19:37:43.702Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1580,7 +1586,7 @@
       "extensions": [
         "TXT"
       ],
-      "lastModified": "2026-12-02T19:19:49Z",
+      "lastModified": "2026-12-02T19:32:56Z",
       "coverThumbnail": null,
       "coverMediaType": "document",
       "coverExt": "txt",
@@ -1789,6 +1795,44 @@
       ]
     },
     {
+      "id": "proj_7b380b5ebe",
+      "title": "ROLKA-BIELON — assets",
+      "sourceDir": "rolka-bielon/assets",
+      "rootFolder": "rolka-bielon",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/rolka-bielon/assets",
+      "description": "Katalog źródłowy rolka-bielon/assets — 2 pliki (JPG, MP4) o łącznym rozmiarze 25 MB.",
+      "fileCount": 2,
+      "totalBytes": 26210535,
+      "totalSizeFormatted": "25 MB",
+      "categories": [
+        "GRAPHIC DESIGN",
+        "VIDEO"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics",
+        "videos"
+      ],
+      "extensions": [
+        "JPG",
+        "MP4"
+      ],
+      "lastModified": "2026-12-02T19:36:36Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_58509c7e302b.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_58509c7e302b",
+      "assetIds": [
+        "m_58509c7e302b",
+        "m_d532568842c5"
+      ]
+    },
+    {
       "id": "proj_75a5ff66b9",
       "title": "S001",
       "sourceDir": "s001",
@@ -1843,7 +1887,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-02T19:20:29.925Z",
+      "lastModified": "2026-12-02T19:37:44.165Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -2022,6 +2066,38 @@
         "m_d8cd5ffb411f",
         "m_cc9a5c64ff98",
         "m_327509bc8697"
+      ]
+    },
+    {
+      "id": "proj_513ab39fca",
+      "title": "w10 — rolka 9:16 z napisami (BielonS001)",
+      "sourceDir": "w10",
+      "rootFolder": "w10",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/w10",
+      "description": "Gotowa rolka: w10/output/rolkafinal.mp4 + napisyfinal.srt, napisystylowane.ass, miniatura.jpg.",
+      "fileCount": 1,
+      "totalBytes": 4487,
+      "totalSizeFormatted": "4.4 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-02T19:30:50Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_8d64750fc9e9",
+      "assetIds": [
+        "m_8d64750fc9e9"
       ]
     },
     {
@@ -8643,7 +8719,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-02T19:20:29.502Z",
+      "lastModified": "2026-12-02T19:37:43.702Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -8803,7 +8879,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-02T19:20:29.502Z",
+      "lastModified": "2026-12-02T19:37:43.702Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -9662,7 +9738,7 @@
       "sizeBytes": 1693,
       "sizeFormatted": "1.7 KB",
       "sha1": "9079d4b6b755",
-      "lastModified": "2026-12-02T19:19:49Z",
+      "lastModified": "2026-12-02T19:32:56Z",
       "thumbnail": null,
       "thumbnailRepoPath": null,
       "previewSupported": true,
@@ -11043,6 +11119,72 @@
       "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 07 FINAL REPORT"
     },
     {
+      "id": "m_58509c7e302b",
+      "title": "poster",
+      "fileName": "poster.jpg",
+      "relPath": "rolka-bielon/assets/poster.jpg",
+      "url": "../rolka-bielon/assets/poster.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/rolka-bielon/assets/poster.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/rolka-bielon/assets/poster.jpg",
+      "dirPath": "rolka-bielon/assets",
+      "rootFolder": "rolka-bielon",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 257046,
+      "sizeFormatted": "251 KB",
+      "sha1": "21974fac3d49",
+      "lastModified": "2026-12-02T19:36:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_58509c7e302b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_58509c7e302b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1080,
+        "height": 1920,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b380b5ebe",
+      "projectTitle": "ROLKA-BIELON — assets"
+    },
+    {
+      "id": "m_d532568842c5",
+      "title": "rolka",
+      "fileName": "rolka.mp4",
+      "relPath": "rolka-bielon/assets/rolka.mp4",
+      "url": "../rolka-bielon/assets/rolka.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/rolka-bielon/assets/rolka.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/rolka-bielon/assets/rolka.mp4",
+      "dirPath": "rolka-bielon/assets",
+      "rootFolder": "rolka-bielon",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 25953489,
+      "sizeFormatted": "25 MB",
+      "sha1": "101bc1d53bf1",
+      "lastModified": "2026-12-02T19:36:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_d532568842c5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d532568842c5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 80.23,
+        "bitrateKbps": 2587,
+        "videoCodec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "fps": 30
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_7b380b5ebe",
+      "projectTitle": "ROLKA-BIELON — assets"
+    },
+    {
       "id": "m_da0546edbd7f",
       "title": "PRECIZION GRAwitacja",
       "fileName": "PRECIZION - GRAwitacja.mp3",
@@ -11156,7 +11298,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-02T19:20:29.925Z",
+      "lastModified": "2026-12-02T19:37:44.165Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -12751,6 +12893,38 @@
       ],
       "projectId": "proj_52ac7aa890",
       "projectTitle": "W01"
+    },
+    {
+      "id": "m_8d64750fc9e9",
+      "title": "RAPORT ANALIZA",
+      "fileName": "RAPORT_ANALIZA.md",
+      "relPath": "w10/RAPORT_ANALIZA.md",
+      "url": "../w10/RAPORT_ANALIZA.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/w10/RAPORT_ANALIZA.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/w10/RAPORT_ANALIZA.md",
+      "dirPath": "w10",
+      "rootFolder": "w10",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 4487,
+      "sizeFormatted": "4.4 KB",
+      "sha1": "828fce19de13",
+      "lastModified": "2026-12-02T19:30:50Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 98,
+        "wordCount": 644,
+        "documentHeading": "BielonS001 — analiza materiału i status rolki",
+        "excerpt": "Struktura wizualna (klatki kontrolne w w10/demo/):"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_513ab39fca",
+      "projectTitle": "w10 — rolka 9:16 z napisami (BielonS001)"
     },
     {
       "id": "m_2b066f172c14",
