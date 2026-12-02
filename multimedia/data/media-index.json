@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T19:42:06.361Z",
+  "generatedAt": "2026-12-02T19:56:23.174Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 386,
-    "totalProjects": 51,
-    "totalBytes": 368444849,
-    "totalSizeFormatted": "351 MB",
-    "excludedWwwCount": 25,
+    "totalFiles": 401,
+    "totalProjects": 55,
+    "totalBytes": 396076631,
+    "totalSizeFormatted": "378 MB",
+    "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
       "www02",
@@ -33,9 +33,10 @@
       "www28",
       "www30",
       "www31",
-      "www32"
+      "www32",
+      "www33"
     ],
-    "duplicatesSkippedCount": 13,
+    "duplicatesSkippedCount": 16,
     "duplicatesSkipped": [
       {
         "skippedPath": "g001/APPAREL/MOCKUPS/03_mockup_hoodie_studio_front.jpg",
@@ -104,10 +105,28 @@
         "sizeBytes": 91544
       },
       {
+        "skippedPath": "s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+        "originalPath": "BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+        "sha1": "2e3d9e2e0844",
+        "sizeBytes": 15268961
+      },
+      {
+        "skippedPath": "w01/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+        "originalPath": "BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+        "sha1": "2e3d9e2e0844",
+        "sizeBytes": 15268961
+      },
+      {
         "skippedPath": "w01/PRECIZION - W otchłani pustki.mp3",
         "originalPath": "s003/PRECIZION - W otchłani pustki.mp3",
         "sha1": "96bd8a383674",
         "sizeBytes": 3973393
+      },
+      {
+        "skippedPath": "w10/output/miniatura.jpg",
+        "originalPath": "rolka-bielon/assets/poster.jpg",
+        "sha1": "21974fac3d49",
+        "sizeBytes": 257046
       },
       {
         "skippedPath": "WYNIKI_30_UJEC/CONTACT_SHEET.jpg",
@@ -129,35 +148,35 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 65,
-      "GRAPHIC DESIGN": 111,
+      "PHOTOGRAPHY": 74,
+      "GRAPHIC DESIGN": 113,
       "DIGITAL ART": 29,
-      "VIDEO": 42,
+      "VIDEO": 43,
       "MUSIC & AUDIO": 2,
       "ANIMATION": 2,
       "LOGOS & BRANDING": 77,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 57,
+      "DOCUMENTS": 60,
       "PRESENTATIONS": 1,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
+      "JPG": 124,
+      "MD": 10,
+      "MP4": 45,
       "PNG": 73,
       "SVG": 58,
-      "JPG": 114,
-      "MD": 7,
       "PDF": 7,
       "PSD": 4,
-      "WEBP": 24,
-      "MP4": 44,
+      "WEBP": 25,
       "TXT": 53,
       "MP3": 2
     },
     "mediaTypeCounts": {
-      "image": 269,
-      "document": 67,
+      "image": 280,
+      "document": 70,
+      "video": 45,
       "design": 4,
-      "video": 44,
       "audio": 2
     }
   },
@@ -175,6 +194,110 @@
     "OTHER CREATIVE WORK"
   ],
   "projects": [
+    {
+      "id": "proj_494094247e",
+      "title": "LAZZA — Website (8 Designs × 7 Farbwelten)",
+      "sourceDir": "anna-mikulewicz-website",
+      "rootFolder": "anna-mikulewicz-website",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/anna-mikulewicz-website",
+      "description": "Komplette, responsive Website für LAZZA, das irakische Grill-/Kebab-Restaurant in",
+      "fileCount": 2,
+      "totalBytes": 9722,
+      "totalSizeFormatted": "9.5 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_035e17889ac0",
+      "assetIds": [
+        "m_035e17889ac0",
+        "m_8bbcfd63a29b"
+      ]
+    },
+    {
+      "id": "proj_b5c5e77518",
+      "title": "ANNA-MIKULEWICZ-WEBSITE — assets · img",
+      "sourceDir": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/anna-mikulewicz-website/assets/img",
+      "description": "Katalog źródłowy anna-mikulewicz-website/assets/img — 8 plików (JPG) o łącznym rozmiarze 1.3 MB.",
+      "fileCount": 8,
+      "totalBytes": 1387725,
+      "totalSizeFormatted": "1.3 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "coverThumbnail": "../multimedia/thumbnails/m_33a6ff0e4127.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_33a6ff0e4127",
+      "assetIds": [
+        "m_33a6ff0e4127",
+        "m_c0c0207db0c7",
+        "m_b440f42a25a1",
+        "m_d1ef81e9a60a",
+        "m_3aeaca25e01c",
+        "m_b98838a89f7c",
+        "m_d5da0593a5fd",
+        "m_bbb378388768"
+      ]
+    },
+    {
+      "id": "proj_f15203b551",
+      "title": "BIELONS001",
+      "sourceDir": "BielonS001",
+      "rootFolder": "BielonS001",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/BielonS001",
+      "description": "Katalog źródłowy BielonS001 — 1 plik (MP4) o łącznym rozmiarze 15 MB.",
+      "fileCount": 1,
+      "totalBytes": 15268961,
+      "totalSizeFormatted": "15 MB",
+      "categories": [
+        "VIDEO"
+      ],
+      "primaryCategory": "VIDEO",
+      "mediaTypes": [
+        "video"
+      ],
+      "filterGroups": [
+        "videos"
+      ],
+      "extensions": [
+        "MP4"
+      ],
+      "lastModified": "2026-12-02T18:47:55+00:00",
+      "coverThumbnail": "../multimedia/thumbnails/m_d3753a752951.webp",
+      "coverMediaType": "video",
+      "coverExt": "mp4",
+      "coverAssetId": "m_d3753a752951",
+      "assetIds": [
+        "m_d3753a752951"
+      ]
+    },
     {
       "id": "proj_e7f5e691d7",
       "title": "G001 — APPAREL · ACCESSORIES",
@@ -1773,10 +1896,10 @@
       "sourceDir": "PRIME_MMA_LUKASZ_BIELON/assets/site",
       "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/assets/site",
-      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/assets/site — 7 plików (WEBP, JPG) o łącznym rozmiarze 890 KB.",
-      "fileCount": 7,
-      "totalBytes": 911351,
-      "totalSizeFormatted": "890 KB",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/assets/site — 9 plików (WEBP, JPG) o łącznym rozmiarze 909 KB.",
+      "fileCount": 9,
+      "totalBytes": 930664,
+      "totalSizeFormatted": "909 KB",
       "categories": [
         "GRAPHIC DESIGN",
         "PHOTOGRAPHY"
@@ -1793,7 +1916,7 @@
         "WEBP",
         "JPG"
       ],
-      "lastModified": "2026-12-02T19:39:56.314Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "coverThumbnail": "../multimedia/thumbnails/m_4a8a9765983f.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -1801,6 +1924,8 @@
       "assetIds": [
         "m_4a8a9765983f",
         "m_685c0c165118",
+        "m_de2c9e1b2bef",
+        "m_88af1ea0e844",
         "m_54299f89ee44",
         "m_ed9dd8184ed4",
         "m_41b29102b7e8",
@@ -1831,7 +1956,7 @@
       "extensions": [
         "JPG"
       ],
-      "lastModified": "2026-12-02T19:40:01.162Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "coverThumbnail": "../multimedia/thumbnails/m_4281477af447.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1867,7 +1992,7 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-02T19:40:11.562Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "coverThumbnail": "../multimedia/thumbnails/m_94e7e38109d9.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -1880,6 +2005,44 @@
         "m_cefd75845124",
         "m_c9daf71c9c6e",
         "m_4994b5b75bae"
+      ]
+    },
+    {
+      "id": "proj_7b380b5ebe",
+      "title": "ROLKA-BIELON — assets",
+      "sourceDir": "rolka-bielon/assets",
+      "rootFolder": "rolka-bielon",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/rolka-bielon/assets",
+      "description": "Katalog źródłowy rolka-bielon/assets — 2 pliki (JPG, MP4) o łącznym rozmiarze 25 MB.",
+      "fileCount": 2,
+      "totalBytes": 26210535,
+      "totalSizeFormatted": "25 MB",
+      "categories": [
+        "GRAPHIC DESIGN",
+        "VIDEO"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics",
+        "videos"
+      ],
+      "extensions": [
+        "JPG",
+        "MP4"
+      ],
+      "lastModified": "2026-12-02T19:36:36+00:00",
+      "coverThumbnail": "../multimedia/thumbnails/m_58509c7e302b.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_58509c7e302b",
+      "assetIds": [
+        "m_58509c7e302b",
+        "m_d532568842c5"
       ]
     },
     {
@@ -1944,38 +2107,6 @@
       "coverAssetId": "m_6b916ba9e242",
       "assetIds": [
         "m_6b916ba9e242"
-      ]
-    },
-    {
-      "id": "proj_7898b94e5f",
-      "title": "S010",
-      "sourceDir": "s010",
-      "rootFolder": "s010",
-      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/s010",
-      "description": "Katalog źródłowy s010 — 1 plik (MP4) o łącznym rozmiarze 15 MB.",
-      "fileCount": 1,
-      "totalBytes": 15268961,
-      "totalSizeFormatted": "15 MB",
-      "categories": [
-        "VIDEO"
-      ],
-      "primaryCategory": "VIDEO",
-      "mediaTypes": [
-        "video"
-      ],
-      "filterGroups": [
-        "videos"
-      ],
-      "extensions": [
-        "MP4"
-      ],
-      "lastModified": "2026-12-02T17:20:24+00:00",
-      "coverThumbnail": "../multimedia/thumbnails/m_18087657ac01.webp",
-      "coverMediaType": "video",
-      "coverExt": "mp4",
-      "coverAssetId": "m_18087657ac01",
-      "assetIds": [
-        "m_18087657ac01"
       ]
     },
     {
@@ -2151,6 +2282,38 @@
       ]
     },
     {
+      "id": "proj_513ab39fca",
+      "title": "w10 — rolka 9:16 z napisami (BielonS001)",
+      "sourceDir": "w10",
+      "rootFolder": "w10",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/w10",
+      "description": "Gotowa rolka: w10/output/rolkafinal.mp4 + napisyfinal.srt, napisystylowane.ass, miniatura.jpg.",
+      "fileCount": 1,
+      "totalBytes": 4487,
+      "totalSizeFormatted": "4.4 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-02T19:30:50+00:00",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_8d64750fc9e9",
+      "assetIds": [
+        "m_8d64750fc9e9"
+      ]
+    },
+    {
       "id": "proj_633e747af6",
       "title": "WYNIKI_30_UJEC",
       "sourceDir": "WYNIKI_30_UJEC",
@@ -2219,6 +2382,352 @@
     }
   ],
   "items": [
+    {
+      "id": "m_33a6ff0e4127",
+      "title": "baklava",
+      "fileName": "baklava.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/baklava.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/baklava.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/baklava.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/baklava.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 128941,
+      "sizeFormatted": "126 KB",
+      "sha1": "b5dfbe3ea869",
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_33a6ff0e4127.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_33a6ff0e4127.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_c0c0207db0c7",
+      "title": "cook firespit",
+      "fileName": "cook-firespit.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/cook-firespit.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/cook-firespit.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/cook-firespit.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/cook-firespit.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 195514,
+      "sizeFormatted": "191 KB",
+      "sha1": "c3d5d4729cd6",
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_c0c0207db0c7.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c0c0207db0c7.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_b440f42a25a1",
+      "title": "falafel plate",
+      "fileName": "falafel-plate.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/falafel-plate.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/falafel-plate.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/falafel-plate.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/falafel-plate.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 238551,
+      "sizeFormatted": "233 KB",
+      "sha1": "5bea8210883e",
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_b440f42a25a1.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b440f42a25a1.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_d1ef81e9a60a",
+      "title": "hero kebab",
+      "fileName": "hero-kebab.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/hero-kebab.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/hero-kebab.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/hero-kebab.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/hero-kebab.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 132784,
+      "sizeFormatted": "130 KB",
+      "sha1": "cd10adc74b16",
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_d1ef81e9a60a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d1ef81e9a60a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_3aeaca25e01c",
+      "title": "interior",
+      "fileName": "interior.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/interior.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/interior.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/interior.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/interior.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 194524,
+      "sizeFormatted": "190 KB",
+      "sha1": "e2c783e3c275",
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_3aeaca25e01c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3aeaca25e01c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_b98838a89f7c",
+      "title": "sandwich hands",
+      "fileName": "sandwich-hands.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/sandwich-hands.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/sandwich-hands.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/sandwich-hands.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/sandwich-hands.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 136472,
+      "sizeFormatted": "133 KB",
+      "sha1": "84658ed3e495",
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_b98838a89f7c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b98838a89f7c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_d5da0593a5fd",
+      "title": "smash burger",
+      "fileName": "smash-burger.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/smash-burger.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/smash-burger.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/smash-burger.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/smash-burger.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 119918,
+      "sizeFormatted": "117 KB",
+      "sha1": "ff2506a4d93d",
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_d5da0593a5fd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d5da0593a5fd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_bbb378388768",
+      "title": "tashreeb",
+      "fileName": "tashreeb.jpg",
+      "relPath": "anna-mikulewicz-website/assets/img/tashreeb.jpg",
+      "url": "../anna-mikulewicz-website/assets/img/tashreeb.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/assets/img/tashreeb.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/assets/img/tashreeb.jpg",
+      "dirPath": "anna-mikulewicz-website/assets/img",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 241021,
+      "sizeFormatted": "235 KB",
+      "sha1": "379229506d98",
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_bbb378388768.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_bbb378388768.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_b5c5e77518",
+      "projectTitle": "ANNA-MIKULEWICZ-WEBSITE — assets · img"
+    },
+    {
+      "id": "m_035e17889ac0",
+      "title": "RESEARCH",
+      "fileName": "RESEARCH.md",
+      "relPath": "anna-mikulewicz-website/RESEARCH.md",
+      "url": "../anna-mikulewicz-website/RESEARCH.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/RESEARCH.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/RESEARCH.md",
+      "dirPath": "anna-mikulewicz-website",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 7096,
+      "sizeFormatted": "6.9 KB",
+      "sha1": "5867792cb6db",
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 125,
+        "wordCount": 957,
+        "documentHeading": "RESEARCH-BERICHT · LAZZA (Hamburg-Heimfeld)",
+        "excerpt": "Auftrag: Website für die Firma hinter dem Google-Maps-Link https://maps.app.goo.gl/k9zoQzENhgUc4GtVA"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_494094247e",
+      "projectTitle": "LAZZA — Website (8 Designs × 7 Farbwelten)"
+    },
+    {
+      "id": "m_8bbcfd63a29b",
+      "title": "SOURCES",
+      "fileName": "SOURCES.md",
+      "relPath": "anna-mikulewicz-website/SOURCES.md",
+      "url": "../anna-mikulewicz-website/SOURCES.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/SOURCES.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/anna-mikulewicz-website/SOURCES.md",
+      "dirPath": "anna-mikulewicz-website",
+      "rootFolder": "anna-mikulewicz-website",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 2626,
+      "sizeFormatted": "2.6 KB",
+      "sha1": "99c3b1d93be1",
+      "lastModified": "2026-12-02T17:57:50+00:00",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 39,
+        "wordCount": 325,
+        "documentHeading": "QUELLenLISTE / LISTA ŹRDEŁ",
+        "excerpt": "Alle Angaben der Website stammen aus öffentlich zugänglichen Quellen. Keine Quelle wurde hinter einer"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_494094247e",
+      "projectTitle": "LAZZA — Website (8 Designs × 7 Farbwelten)"
+    },
+    {
+      "id": "m_d3753a752951",
+      "title": "FDownloader.Net AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E 6aJ0TpFnMklH7D8Jy7NO0 Z2JRlMsf VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q 720p (HD)",
+      "fileName": "FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+      "relPath": "BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+      "url": "../BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+      "dirPath": "BielonS001",
+      "rootFolder": "BielonS001",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 15268961,
+      "sizeFormatted": "15 MB",
+      "sha1": "2e3d9e2e0844",
+      "lastModified": "2026-12-02T18:47:55+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_d3753a752951.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d3753a752951.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 81.76,
+        "bitrateKbps": 1494,
+        "videoCodec": "h264",
+        "width": 720,
+        "height": 1280,
+        "fps": 30
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_f15203b551",
+      "projectTitle": "BIELONS001"
+    },
     {
       "id": "m_dc6e910433d1",
       "title": "torba tote techpack",
@@ -11262,7 +11771,7 @@
       "sizeBytes": 152552,
       "sizeFormatted": "149 KB",
       "sha1": "799e9d671b46",
-      "lastModified": "2026-12-02T19:39:55.794Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_4a8a9765983f.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_4a8a9765983f.webp",
       "previewSupported": true,
@@ -11294,13 +11803,76 @@
       "sizeBytes": 85990,
       "sizeFormatted": "84 KB",
       "sha1": "3480f3134d58",
-      "lastModified": "2026-12-02T19:39:54.670Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_685c0c165118.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_685c0c165118.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1280,
         "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_de2c9e1b2bef",
+      "title": "hero mobile",
+      "fileName": "hero-mobile.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 139260,
+      "sizeFormatted": "136 KB",
+      "sha1": "7384280e140b",
+      "lastModified": "2026-12-02T19:55:17+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_de2c9e1b2bef.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_de2c9e1b2bef.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 945,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_88af1ea0e844",
+      "title": "hero mobile",
+      "fileName": "hero-mobile.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 71648,
+      "sizeFormatted": "70 KB",
+      "sha1": "f9b1d887b24c",
+      "lastModified": "2026-12-02T19:55:17+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_88af1ea0e844.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_88af1ea0e844.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 945,
         "colorMode": "RGB"
       },
       "category": "GRAPHIC DESIGN",
@@ -11323,10 +11895,10 @@
       "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
       "ext": "jpg",
       "mediaType": "image",
-      "sizeBytes": 233067,
-      "sizeFormatted": "228 KB",
-      "sha1": "b966643ff4f6",
-      "lastModified": "2026-12-02T19:39:52.802Z",
+      "sizeBytes": 113332,
+      "sizeFormatted": "111 KB",
+      "sha1": "84ba58971e0a",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_54299f89ee44.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_54299f89ee44.webp",
       "previewSupported": true,
@@ -11354,10 +11926,10 @@
       "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
       "ext": "webp",
       "mediaType": "image",
-      "sizeBytes": 117802,
-      "sizeFormatted": "115 KB",
-      "sha1": "1b776ef590f4",
-      "lastModified": "2026-12-02T19:39:52.786Z",
+      "sizeBytes": 45942,
+      "sizeFormatted": "45 KB",
+      "sha1": "aa289888396e",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_ed9dd8184ed4.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_ed9dd8184ed4.webp",
       "previewSupported": true,
@@ -11389,7 +11961,7 @@
       "sizeBytes": 67182,
       "sizeFormatted": "66 KB",
       "sha1": "4907c0cb8e18",
-      "lastModified": "2026-12-02T19:40:01.138Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_4281477af447.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_4281477af447.webp",
       "previewSupported": true,
@@ -11420,7 +11992,7 @@
       "sizeBytes": 32575,
       "sizeFormatted": "32 KB",
       "sha1": "b886b6e2075e",
-      "lastModified": "2026-12-02T19:40:01.138Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_f00af55c0a6f.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_f00af55c0a6f.webp",
       "previewSupported": true,
@@ -11451,7 +12023,7 @@
       "sizeBytes": 499539,
       "sizeFormatted": "488 KB",
       "sha1": "e3438f9c3547",
-      "lastModified": "2026-12-02T19:40:01.154Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_730d753b8b62.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_730d753b8b62.webp",
       "previewSupported": true,
@@ -11482,7 +12054,7 @@
       "sizeBytes": 136818,
       "sizeFormatted": "134 KB",
       "sha1": "95b8edfddb37",
-      "lastModified": "2026-12-02T19:40:01.162Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_fa7c3ac5a0e8.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_fa7c3ac5a0e8.webp",
       "previewSupported": true,
@@ -11513,7 +12085,7 @@
       "sizeBytes": 152410,
       "sizeFormatted": "149 KB",
       "sha1": "7c4bd5b44de4",
-      "lastModified": "2026-12-02T19:39:56.314Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_41b29102b7e8.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_41b29102b7e8.webp",
       "previewSupported": true,
@@ -11545,7 +12117,7 @@
       "sizeBytes": 91544,
       "sizeFormatted": "89 KB",
       "sha1": "2b5f40369af2",
-      "lastModified": "2026-12-02T19:39:55.010Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_0dbbb40f30d9.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_0dbbb40f30d9.webp",
       "previewSupported": true,
@@ -11577,7 +12149,7 @@
       "sizeBytes": 111762,
       "sizeFormatted": "109 KB",
       "sha1": "a45e32cc9c05",
-      "lastModified": "2026-12-02T19:40:10.182Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_94e7e38109d9.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_94e7e38109d9.webp",
       "previewSupported": true,
@@ -11609,7 +12181,7 @@
       "sizeBytes": 90880,
       "sizeFormatted": "89 KB",
       "sha1": "5ccb898bfb29",
-      "lastModified": "2026-12-02T19:40:10.418Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_d45c5110e5f9.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_d45c5110e5f9.webp",
       "previewSupported": true,
@@ -11641,7 +12213,7 @@
       "sizeBytes": 100248,
       "sizeFormatted": "98 KB",
       "sha1": "e1f35e293da5",
-      "lastModified": "2026-12-02T19:40:10.666Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_3ce6b28ac254.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_3ce6b28ac254.webp",
       "previewSupported": true,
@@ -11673,7 +12245,7 @@
       "sizeBytes": 31676,
       "sizeFormatted": "31 KB",
       "sha1": "874220f23950",
-      "lastModified": "2026-12-02T19:40:10.814Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_4dae359e3bdd.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_4dae359e3bdd.webp",
       "previewSupported": true,
@@ -11705,7 +12277,7 @@
       "sizeBytes": 147784,
       "sizeFormatted": "144 KB",
       "sha1": "6399f809a077",
-      "lastModified": "2026-12-02T19:40:11.134Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_cefd75845124.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_cefd75845124.webp",
       "previewSupported": true,
@@ -11737,7 +12309,7 @@
       "sizeBytes": 60934,
       "sizeFormatted": "60 KB",
       "sha1": "1a9965efabd0",
-      "lastModified": "2026-12-02T19:40:11.346Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_c9daf71c9c6e.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_c9daf71c9c6e.webp",
       "previewSupported": true,
@@ -11769,7 +12341,7 @@
       "sizeBytes": 72812,
       "sizeFormatted": "71 KB",
       "sha1": "0f741bbf14b9",
-      "lastModified": "2026-12-02T19:40:11.562Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_4994b5b75bae.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_4994b5b75bae.webp",
       "previewSupported": true,
@@ -11801,7 +12373,7 @@
       "sizeBytes": 77986,
       "sizeFormatted": "76 KB",
       "sha1": "7d9dc829553e",
-      "lastModified": "2026-12-02T19:39:53.614Z",
+      "lastModified": "2026-12-02T19:55:17+00:00",
       "thumbnail": "../multimedia/thumbnails/m_6fe9faea0b80.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6fe9faea0b80.webp",
       "previewSupported": true,
@@ -11817,6 +12389,72 @@
       ],
       "projectId": "proj_f67436c0bc",
       "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_58509c7e302b",
+      "title": "poster",
+      "fileName": "poster.jpg",
+      "relPath": "rolka-bielon/assets/poster.jpg",
+      "url": "../rolka-bielon/assets/poster.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/rolka-bielon/assets/poster.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/rolka-bielon/assets/poster.jpg",
+      "dirPath": "rolka-bielon/assets",
+      "rootFolder": "rolka-bielon",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 257046,
+      "sizeFormatted": "251 KB",
+      "sha1": "21974fac3d49",
+      "lastModified": "2026-12-02T19:36:36+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_58509c7e302b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_58509c7e302b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1080,
+        "height": 1920,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b380b5ebe",
+      "projectTitle": "ROLKA-BIELON — assets"
+    },
+    {
+      "id": "m_d532568842c5",
+      "title": "rolka",
+      "fileName": "rolka.mp4",
+      "relPath": "rolka-bielon/assets/rolka.mp4",
+      "url": "../rolka-bielon/assets/rolka.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/rolka-bielon/assets/rolka.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/rolka-bielon/assets/rolka.mp4",
+      "dirPath": "rolka-bielon/assets",
+      "rootFolder": "rolka-bielon",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 25953489,
+      "sizeFormatted": "25 MB",
+      "sha1": "101bc1d53bf1",
+      "lastModified": "2026-12-02T19:36:36+00:00",
+      "thumbnail": "../multimedia/thumbnails/m_d532568842c5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d532568842c5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 80.23,
+        "bitrateKbps": 2587,
+        "videoCodec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "fps": 30
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_7b380b5ebe",
+      "projectTitle": "ROLKA-BIELON — assets"
     },
     {
       "id": "m_da0546edbd7f",
@@ -12011,40 +12649,6 @@
       ],
       "projectId": "proj_54fe462c9f",
       "projectTitle": "S003"
-    },
-    {
-      "id": "m_18087657ac01",
-      "title": "FDownloader.Net AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E 6aJ0TpFnMklH7D8Jy7NO0 Z2JRlMsf VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q 720p (HD)",
-      "fileName": "FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
-      "relPath": "s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
-      "url": "../s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
-      "dirPath": "s010",
-      "rootFolder": "s010",
-      "ext": "mp4",
-      "mediaType": "video",
-      "sizeBytes": 15268961,
-      "sizeFormatted": "15 MB",
-      "sha1": "2e3d9e2e0844",
-      "lastModified": "2026-12-02T17:20:24+00:00",
-      "thumbnail": "../multimedia/thumbnails/m_18087657ac01.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_18087657ac01.webp",
-      "previewSupported": true,
-      "metadata": {
-        "duration": 81.76,
-        "bitrateKbps": 1494,
-        "videoCodec": "h264",
-        "width": 720,
-        "height": 1280,
-        "fps": 30
-      },
-      "category": "VIDEO",
-      "filterGroups": [
-        "videos"
-      ],
-      "projectId": "proj_7898b94e5f",
-      "projectTitle": "S010"
     },
     {
       "id": "m_0be9c561d5bc",
@@ -13557,6 +14161,38 @@
       ],
       "projectId": "proj_52ac7aa890",
       "projectTitle": "W01"
+    },
+    {
+      "id": "m_8d64750fc9e9",
+      "title": "RAPORT ANALIZA",
+      "fileName": "RAPORT_ANALIZA.md",
+      "relPath": "w10/RAPORT_ANALIZA.md",
+      "url": "../w10/RAPORT_ANALIZA.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/w10/RAPORT_ANALIZA.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/w10/RAPORT_ANALIZA.md",
+      "dirPath": "w10",
+      "rootFolder": "w10",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 4487,
+      "sizeFormatted": "4.4 KB",
+      "sha1": "828fce19de13",
+      "lastModified": "2026-12-02T19:30:50+00:00",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 98,
+        "wordCount": 644,
+        "documentHeading": "BielonS001 — analiza materiału i status rolki",
+        "excerpt": "Struktura wizualna (klatki kontrolne w w10/demo/):"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_513ab39fca",
+      "projectTitle": "w10 — rolka 9:16 z napisami (BielonS001)"
     },
     {
       "id": "m_2b066f172c14",

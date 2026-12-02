@@ -1,13 +1,17 @@
 {
-  "generatedAt": "2026-12-02T19:53:46.705Z",
+  "generatedAt": "2026-12-02T19:56:20.376Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 29,
-    "publishedCount": 28,
+    "totalDetected": 32,
+    "publishedCount": 31,
     "unpublishedCount": 1,
-    "thumbnailsCount": 29,
+    "thumbnailsCount": 32,
     "skippedDirectories": [
+      {
+        "folder": "BielonS001",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
       {
         "folder": "s001",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
@@ -25,6 +29,10 @@
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       },
       {
+        "folder": "w10",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
         "folder": "work",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       },
@@ -35,6 +43,166 @@
     ]
   },
   "projects": [
+    {
+      "folder": "anna-mikulewicz-website",
+      "displayCode": "ANNA-MIKULEWICZ-WEBSITE",
+      "title": "LAZZA · Irakischer Kebab & Falafel in Hamburg-Heimfeld",
+      "description": "LAZZA in Hamburg-Heimfeld: irakischer Kebab, Falafel, Tashreeb und Smash Burger – halal, frisch zubereitet. Haakestraße 3A, Di–So 12–21 Uhr, Lieferung über Lieferando & Uber Eats.",
+      "url": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/anna-mikulewicz-website",
+      "thumbnail": "portfolio/thumbnails/anna-mikulewicz-website.webp",
+      "thumbnailFallback": "portfolio/thumbnails/anna-mikulewicz-website.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 8,
+          "sizeKB": 1355,
+          "children": [
+            "img"
+          ]
+        },
+        {
+          "name": "config/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 5,
+          "children": [
+            "layouts.js",
+            "themes.js"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 52,
+          "children": [
+            "base.css",
+            "components.css",
+            "layouts.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "data/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 14,
+          "children": [
+            "company.json",
+            "faq.json",
+            "gallery.json",
+            "menu.json",
+            "reviews.json"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 9,
+          "sizeKB": 55,
+          "children": [
+            "animations.js",
+            "data.js",
+            "form.js",
+            "gallery.js",
+            "icons.js",
+            "main.js",
+            "sections.js",
+            "store.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 7
+        },
+        {
+          "name": "RESEARCH.md",
+          "type": "file",
+          "sizeKB": 7
+        },
+        {
+          "name": "SOURCES.md",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 4,
+        "jsFiles": 11,
+        "jsonFiles": 5,
+        "totalFiles": 32,
+        "totalSizeKB": 1501,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-02T19:56:11.863Z"
+    },
     {
       "folder": "g001",
       "displayCode": "G001",
@@ -456,7 +624,73 @@
       "statusLabel": "Niedostępny online",
       "verifiedOnline": false,
       "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T19:32:56+00:00"
+      "lastUpdated": "2026-12-02T19:55:17+00:00"
+    },
+    {
+      "folder": "rolka-bielon",
+      "displayCode": "ROLKA-BIELON",
+      "title": "ROLKA — BielonS001 | 9:16, napisy ASS, 1080×1920",
+      "description": "Rolka 9:16 z mówionego materiału: kadr 1080×1920, 72 grupy napisów ASS (Oswald Bold, akcenty żółty/czerwony), synchronizacja dociągnięta do mowy (2,9% ciszy), dźwięk −16 LUFS bez muzyki.",
+      "url": "https://adrianmikigo-cloud.github.io/01/rolka-bielon/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/rolka-bielon",
+      "thumbnail": "portfolio/thumbnails/rolka-bielon.webp",
+      "thumbnailFallback": "portfolio/thumbnails/rolka-bielon.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Odtwarzacz multimediów i sesji"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 25669,
+          "children": [
+            "Oswald-Bold.ttf",
+            "napisy.ass",
+            "napisy.srt",
+            "poster.jpg",
+            "rolka.mp4"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 10
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 0,
+        "jsFiles": 0,
+        "jsonFiles": 0,
+        "totalFiles": 6,
+        "totalSizeKB": 25680,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-02T19:56:11.947Z"
     },
     {
       "folder": "ujecia",
@@ -4371,6 +4605,149 @@
       "verifiedOnline": true,
       "verificationMethod": "github-pages-api",
       "lastUpdated": "2026-12-02T00:57:41+00:00"
+    },
+    {
+      "folder": "www33",
+      "displayCode": "WWW33",
+      "title": "REKSIO FIGHT TEAM — Boks · Kickboxing PZKb · Kettlebell | Skarszewy & Starogard Gdański",
+      "description": "Stowarzyszenie REKSIO Fight Team Skarszewy — licencjonowany klub Polskiego Związku Kickboxingu. Boks, Kickboxing, Kettlebell, Fitness i sekcje dziecięce pod okiem Przemysława „Reksia” Rekowskiego i Mariny Marzeny Soczek.",
+      "url": "https://adrianmikigo-cloud.github.io/01/www33/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www33",
+      "thumbnail": "portfolio/thumbnails/www33.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www33.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "GSAP",
+        "Motion & Lenis"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Kalendarz",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 53 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Kalendarz",
+          "evidence": "Interaktywny kalendarz wydarzeń, eksport .ics lub grafik zajęć"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 31,
+          "sizeKB": 4789,
+          "children": [
+            "druzyna-worki.jpg",
+            "druzyna-worki.webp",
+            "favicon.svg",
+            "galeria-druzyna.jpg",
+            "galeria-druzyna.webp",
+            "galeria-dzieci.jpg",
+            "galeria-dzieci.webp",
+            "galeria-gromda-win.jpg"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 71,
+          "children": [
+            "base.css",
+            "components.css",
+            "layouts.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 12,
+          "sizeKB": 255,
+          "children": [
+            "app.js",
+            "config",
+            "data",
+            "modules",
+            "theme-init.js",
+            "vendor"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 14
+        },
+        {
+          "name": "RAPORT-AUDYT.md",
+          "type": "file",
+          "sizeKB": 20
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 4,
+        "jsFiles": 12,
+        "jsonFiles": 0,
+        "totalFiles": 50,
+        "totalSizeKB": 5152,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-02T19:56:11.995Z"
     }
   ]
 }
