@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 04: zakładanie rękawic
+================================================================================
+Kategoria: A — CHARACTER INTRO
+Czas: 7s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+zakładanie rękawic. sits on bench, pulls on one glove, tightens wrist strap with teeth and other hand.
+
+ENVIRONMENT:
+E02 MMA gym: bench and heavy bag in background, no people
+
+KAMERA / OBIEKTYW:
+CM10 macro rack focus from glove to eyes; 50mm/100mm detail | 50mm + 100mm macro
+
+ŚWIATŁO:
+TRAINING GYM: soft side key, warm practical bokeh
+
+EKSPRESJA:
+focused, ritual-like concentration
+
+RUCH:
+sits on bench, pulls on one glove, tightens wrist strap with teeth and other hand
+
+STRÓJ:
+plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text
+
+STYL:
+tactile leather detail, realistic fingers
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

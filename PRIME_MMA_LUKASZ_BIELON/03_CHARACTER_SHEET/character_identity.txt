@@ -1,0 +1,127 @@
+CHARACTER IDENTITY — ŁUKASZ "LUKAS" BIELON
+Wersja: 1.0 | Data: 2026-12-02
+Status: DOKUMENT ROBOCZY. Pola UNKNOWN wymagają uzupełnienia na podstawie legalnych, zweryfikowanych zdjęć.
+Nie wolno zgadywać cech twarzy, zarostu, tatuaży, blizn ani proporcji.
+
+================================================================================
+A. DANE POTWIERDZONE ŹRÓDŁAMI PISEMNYMI
+================================================================================
+Tożsamość: Łukasz Bielon, pseudonim "Lukas" / "Lucas".
+Rola: zawodnik Prime Show MMA, kategoria ciężka/open.
+Wzrost: około 185 cm (deklaracja/źródła wtórne; nie pomiar medyczny).
+Waga: około 100–110 kg zależnie od gali; Tapology podaje 221.1 lbs (100.3 kg) przy Prime 14.
+Wiek: około 35–36 lat wg źródeł z 2025/2026; dokładna data urodzenia niepotwierdzona.
+Baza treningowa: Zabrze (wg MMA.pl); klub nieznany.
+Mieszkanie: Katowice (wg MMA.pl).
+Styl walki: presja, agresja, mocne uderzenia pięściami; wygrane przez TKO i duszenie gilotynowe.
+Charakter medialny: pewny siebie, konfliktowy, impulsywny, "ulicznik" (samookreślenie).
+
+================================================================================
+B. CECHY TWARZY — DO POTWIERDZENIA NA ZDJĘCIACH (NIE GENEROWAĆ Z DOMYSŁÓW)
+================================================================================
+Kształt twarzy: UNKNOWN.
+Proporcje: UNKNOWN (szerokość kości policzkowych, żuchwy, czoła, nosa, ust).
+Nos: UNKNOWN.
+Oczy: UNKNOWN (kolor, osadzenie, kształt, brwi).
+Usta/wargi: UNKNOWN.
+Uszy: UNKNOWN.
+Skóra: UNKNOWN (karnacja, textura, znamiona, blizny).
+Zarost: UNKNOWN (broda/wąsy/ogolenie, gęstość, linia, kolor).
+Fryzura: UNKNOWN (długość, kolor, linia włosów, tył głowy, boki).
+Tatuaże: UNKNOWN (obecność, lokalizacja, treść).
+Blizny/ślady po walkach: UNKNOWN.
+Asymetria twarzy: UNKNOWN.
+Wyraz neutralny: UNKNOWN.
+
+Do czasu uzupełnienia w każdym prompcie stosować:
+"Facial details must come only from the supplied reference images; do not invent scars, tattoos, facial hair or eye color."
+
+================================================================================
+C. BUDOWA CIAŁA — NA PODSTAWIE DANYCH LICZBOWYCH, BEZ DOPRECYZOWANIA
+================================================================================
+Wzrost: ok. 185 cm.
+Masa: ok. 100–110 kg, heavyweight.
+Typ: wysoki, ciężki zawodnik; nie definiować jako kulturysta ani jako osoba otyła.
+Proporcje ramion/nóg/torsu: UNKNOWN.
+Postawa: UNKNOWN.
+Umieśnienie: UNKNOWN.
+Stopy/dłonie: UNKNOWN.
+Chód/ruch: UNKNOWN; do scen dynamicznych stosować ciężki,controlled athletic movement bez przesadnej zwinności.
+
+================================================================================
+D. UBIÓR I WYPOSAŻENIE — WYŁĄCZNIE POTWIERDZONE LUB WARUNKOWE
+================================================================================
+Potwierdzone na poziomie formuły, nie konkretnego modelu:
+- Rękawice MMA / małe rękawice bokserskie podczas walk i treningu.
+- Strój zawodnika wagi ciężkiej: zwykle spodenki i brak koszulki w klatce — konkretny wygląd UNKNOWN.
+- Obuwie: nie zakładać; w oktagonie zawodnicy MMA zwykle walczą boso, ale należy potwierdzić na zdjęciach Bielona.
+
+Niepotwierdzone:
+- Kolor i marka spodenek, banerów, ochraniaczy, bandazy, skarpet, butów.
+- Ubiór codzienny, dres, czapka, kurtka, biżuteria.
+- Sponsorzy i nadruki na odzieży.
+- Wygląd narożnika i ekwipunku treningowego.
+
+Do czasu weryfikacji w promptach stosować ubrania NEUTRALNE:
+- trening: plain black rash guard, plain dark MMA shorts, black gloves, black hand wraps, no logos.
+- casual: plain dark T-shirt or plain dark hoodie, dark trousers, no brands.
+- fight: plain dark fight shorts, black MMA gloves, black hand wraps, barefoot, no logos.
+Nie odtwarzać strojów z rzeczywistych gal bez referencji.
+
+================================================================================
+E. EKSPRESJA I ZACHOWANIE — DO POTWIERDZENIA WIZUALNEGO
+================================================================================
+Relacjonowane:
+- Spokój i pewność siebie przed walką.
+- Intensywna koncentracja, agresja w wymianie.
+- Radość/uniesienie po zwycięstwie; zachowanie bywa impulsywne.
+- Konflikt, prowokacja, reakcja na prowokację.
+- Refleksja/ból po kontuzji (można inscenizować bez udawania rzeczywistego zdarzenia).
+
+Sześć emocji wymaganych w arkuszu:
+1. neutral / focused
+2. confident half-smile
+3. anger / confrontation
+4. pain / exhaustion
+5. joy / victory
+6. reflective / serious
+Wszystkie muszą być generowane z tych samych referencji twarzy; nie zmieniać identity.
+
+================================================================================
+F. GESTY I RUCH
+================================================================================
+Niepotwierdzone: charakterystyczny gest, garde, sposób chodzenia, celebracja.
+Roboczo dla filmu (inscenizacja, nie dokument):
+- ciężki, controlled krok; brak podskakiwania typu lekkie kategorie wagowe.
+- dłonie wysoko w gardzie, broda lekko schowana.
+- ruchy oszczędne, ekonomiczne, bez akrobacji.
+- celebracja: krótkie uniesienie pięści, bez kopiowania gestów z realnych walk.
+
+================================================================================
+G. CHARACTER REFERENCE SHEET — WYMAGANE UJĘCIA I STATUS
+================================================================================
+A. FRONT VIEW — BRAK zweryfikowanego pliku wysokiej jakości.
+B. SIDE VIEW — BRAK.
+C. THREE-QUARTER VIEW — BRAK.
+D. FULL BODY — BRAK.
+E. FACIAL EXPRESSIONS (6) — BRAK.
+F. ACTION POSES (6) — BRAK; dostępne są jedynie miniatury akcji z realnych gal, nieodpowiednie jako czyste referencje.
+G. CLOTHING REFERENCES — BRAK; stosować neutralne ubrania do czasu uzupełnienia.
+
+Obecne pliki w 02_REFERENCE_IMAGES są miniaturami referencyjnymi z wyszukiwarki, NIE zatwierdzonym arkuszem postaci. Przed użyciem w Flow należy:
+1. ręcznie obejrzeć każdą miniaturę,
+2. potwierdzić tożsamość,
+3. pozyskać legalne odpowiedniki wysokiej rozdzielczości,
+4. opisać ujęcie, wydarzenie, datę, źródło i licencję,
+5. dopiero potem uzupełnić pola UNKNOWN.
+
+================================================================================
+H. ZASADY NIEZMIENNICZE DLA WSZYSTKICH GENERACJI
+================================================================================
+- Ta sama twarz, fryzura, zarost, karnacja i proporcje ciała we wszystkich ujęciach.
+- Nie zmieniać wieku, wagi, muskulatury, koloru skóry, owłosienia.
+- Nie dodawać tatuaży, blizn, biżuterii, zarostu ani innych cech bez referencji.
+- Nie kopiować logo PRIME ani sponsorów.
+- Nie zmieniać ubioru w obrębie tej samej sekwencji.
+- Nie tworzyć dodatkowych osób z rozpoznawalnymi twarzami bez referencji i zgody.
+- Insce­nizowane walki nie mogą być przedstawiane jako prawdziwe wydarzenia.

@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 07: trening na worku bokserskim
+================================================================================
+Kategoria: B — TRAINING
+Czas: 7s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+trening na worku bokserskim. three-punch combination into heavy bag, hip rotation, guard returns high.
+
+ENVIRONMENT:
+E02 MMA gym: heavy bag, mat, dim background
+
+KAMERA / OBIEKTYW:
+CM07 controlled handheld + CM04 short lateral dolly; 35mm; full-body three-quarter | 35mm
+
+ŚWIATŁO:
+TRAINING GYM: soft overhead key, warm practicals, light haze
+
+EKSPRESJA:
+focused aggression, controlled breathing
+
+RUCH:
+three-punch combination into heavy bag, hip rotation, guard returns high
+
+STRÓJ:
+plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text
+
+STYL:
+impact realism, no gore, no logo
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

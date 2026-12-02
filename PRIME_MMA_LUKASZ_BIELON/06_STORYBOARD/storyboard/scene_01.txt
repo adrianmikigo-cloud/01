@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 01: samotny zawodnik w ciemnym pomieszczeniu
+================================================================================
+Kategoria: A — CHARACTER INTRO
+Czas: 6s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+samotny zawodnik w ciemnym pomieszczeniu. stands almost motionless, slow breathing, weight settled on both feet.
+
+ENVIRONMENT:
+E01 dark prep room: dark concrete wall, bench, heavy bag softly out of focus, one practical lamp
+
+KAMERA / OBIEKTYW:
+CM12 static wide + subject movement; 35mm; full-body composition, feet visible | 35mm
+
+ŚWIATŁO:
+DARK ROOM PORTRAIT: soft key 45° left, narrow neutral rim, deep detailed shadows
+
+EKSPRESJA:
+neutral, focused, unreadable emotion
+
+RUCH:
+stands almost motionless, slow breathing, weight settled on both feet
+
+STRÓJ:
+plain black rash guard, plain dark training shorts, black hand wraps, no logos, no text
+
+STYL:
+slow cinematic reveal, negative space, no text
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

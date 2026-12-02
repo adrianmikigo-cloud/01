@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T18:36:56.567Z",
+  "generatedAt": "2026-12-02T19:20:59.018Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 309,
-    "totalProjects": 37,
-    "totalBytes": 306375838,
-    "totalSizeFormatted": "292 MB",
+    "totalFiles": 364,
+    "totalProjects": 48,
+    "totalBytes": 306944085,
+    "totalSizeFormatted": "293 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -136,7 +136,7 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 60,
+      "PHOTOGRAPHY": 64,
       "GRAPHIC DESIGN": 98,
       "DIGITAL ART": 18,
       "VIDEO": 42,
@@ -144,12 +144,12 @@
       "ANIMATION": 0,
       "LOGOS & BRANDING": 77,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 11,
+      "DOCUMENTS": 62,
       "PRESENTATIONS": 1,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
-      "JPG": 112,
+      "JPG": 116,
       "MD": 9,
       "MP4": 42,
       "PNG": 64,
@@ -157,12 +157,12 @@
       "PDF": 7,
       "PSD": 4,
       "WEBP": 9,
-      "MP3": 2,
-      "TXT": 2
+      "TXT": 53,
+      "MP3": 2
     },
     "mediaTypeCounts": {
-      "image": 243,
-      "document": 18,
+      "image": 247,
+      "document": 69,
       "video": 42,
       "design": 4,
       "audio": 2
@@ -277,7 +277,7 @@
       "extensions": [
         "MP4"
       ],
-      "lastModified": "2026-12-02T19:22:05+01:00",
+      "lastModified": "2026-12-02T18:47:55Z",
       "coverThumbnail": "../multimedia/thumbnails/m_d3753a752951.webp",
       "coverMediaType": "video",
       "coverExt": "mp4",
@@ -1217,7 +1217,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-02T18:36:37.037Z",
+      "lastModified": "2026-12-02T19:20:29.502Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1393,6 +1393,402 @@
       ]
     },
     {
+      "id": "proj_a663a7944f",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 01 RESEARCH",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/01_RESEARCH",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/01_RESEARCH",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/01_RESEARCH — 4 pliki (TXT) o łącznym rozmiarze 26 KB.",
+      "fileCount": 4,
+      "totalBytes": 26811,
+      "totalSizeFormatted": "26 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "TXT"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "txt",
+      "coverAssetId": "m_0dcf019bde37",
+      "assetIds": [
+        "m_0dcf019bde37",
+        "m_194f6cbdd85b",
+        "m_925b42beb6a0",
+        "m_e5cd5492723b"
+      ]
+    },
+    {
+      "id": "proj_9779c55578",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 02 REFERENCE IMAGES · action",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action — 2 pliki (JPG) o łącznym rozmiarze 298 KB.",
+      "fileCount": 2,
+      "totalBytes": 305254,
+      "totalSizeFormatted": "298 KB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_a77f7d80afd8.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_a77f7d80afd8",
+      "assetIds": [
+        "m_a77f7d80afd8",
+        "m_9d3cddabff0e"
+      ]
+    },
+    {
+      "id": "proj_e16cd1f72d",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 02 REFERENCE IMAGES · body",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/body",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/body",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/body — 1 plik (JPG) o łącznym rozmiarze 26 KB.",
+      "fileCount": 1,
+      "totalBytes": 26172,
+      "totalSizeFormatted": "26 KB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_4545663327e8.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_4545663327e8",
+      "assetIds": [
+        "m_4545663327e8"
+      ]
+    },
+    {
+      "id": "proj_418453ca0d",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 02 REFERENCE IMAGES · face",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/face",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/face",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/face — 1 plik (JPG) o łącznym rozmiarze 36 KB.",
+      "fileCount": 1,
+      "totalBytes": 37328,
+      "totalSizeFormatted": "36 KB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_176a3efbc0ce.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_176a3efbc0ce",
+      "assetIds": [
+        "m_176a3efbc0ce"
+      ]
+    },
+    {
+      "id": "proj_0db31942bf",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 03 CHARACTER SHEET",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET — 2 pliki (TXT) o łącznym rozmiarze 10 KB.",
+      "fileCount": 2,
+      "totalBytes": 10416,
+      "totalSizeFormatted": "10 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "TXT"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "txt",
+      "coverAssetId": "m_ae76a5fd5801",
+      "assetIds": [
+        "m_ae76a5fd5801",
+        "m_39893a13543d"
+      ]
+    },
+    {
+      "id": "proj_e8db5b2472",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 03 CHARACTER SHEET · reference sheet",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet — 1 plik (TXT) o łącznym rozmiarze 1.7 KB.",
+      "fileCount": 1,
+      "totalBytes": 1693,
+      "totalSizeFormatted": "1.7 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "TXT"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "txt",
+      "coverAssetId": "m_2dd0dd05ce5c",
+      "assetIds": [
+        "m_2dd0dd05ce5c"
+      ]
+    },
+    {
+      "id": "proj_d11e934a77",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 04 STYLE GUIDE",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE — 4 pliki (TXT) o łącznym rozmiarze 6.2 KB.",
+      "fileCount": 4,
+      "totalBytes": 6313,
+      "totalSizeFormatted": "6.2 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "TXT"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "txt",
+      "coverAssetId": "m_e433698edafc",
+      "assetIds": [
+        "m_e433698edafc",
+        "m_fab8a4c9079e",
+        "m_432e3f85d606",
+        "m_cce8bd3651fd"
+      ]
+    },
+    {
+      "id": "proj_c353474388",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 05 GOOGLE FLOW",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW — 5 plików (TXT) o łącznym rozmiarze 100 KB.",
+      "fileCount": 5,
+      "totalBytes": 102319,
+      "totalSizeFormatted": "100 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "TXT"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "txt",
+      "coverAssetId": "m_40ee7e6eec9c",
+      "assetIds": [
+        "m_40ee7e6eec9c",
+        "m_c9d5f4b4d7eb",
+        "m_82a5668c3657",
+        "m_a23ee173e77b",
+        "m_2c12b077c4a8"
+      ]
+    },
+    {
+      "id": "proj_d3d654042e",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD — 2 pliki (TXT) o łącznym rozmiarze 4.0 KB.",
+      "fileCount": 2,
+      "totalBytes": 4117,
+      "totalSizeFormatted": "4.0 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "TXT"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "txt",
+      "coverAssetId": "m_3dad8b0c6484",
+      "assetIds": [
+        "m_3dad8b0c6484",
+        "m_1a5bc82cb156"
+      ]
+    },
+    {
+      "id": "proj_6418d5d904",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard — 30 plików (TXT) o łącznym rozmiarze 34 KB.",
+      "fileCount": 30,
+      "totalBytes": 34894,
+      "totalSizeFormatted": "34 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "TXT"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "txt",
+      "coverAssetId": "m_2d32cad00467",
+      "assetIds": [
+        "m_2d32cad00467",
+        "m_ec64a313c075",
+        "m_c13ef89a3ddb",
+        "m_e1395a960340",
+        "m_dd2543bf731d",
+        "m_06aed2f05086",
+        "m_701d19da978e",
+        "m_b5b36d89e073",
+        "m_1250ec2c09dd",
+        "m_e18f4fcf8cbf",
+        "m_3f98fde8c368",
+        "m_62a192b9aac1",
+        "m_fc1a468f84c0",
+        "m_1e1477584422",
+        "m_fd49a8fe1224",
+        "m_e1d321bbf8b5",
+        "m_a5382a1e6e76",
+        "m_cead5f0b949b",
+        "m_4c9f601f42c8",
+        "m_7d6e11e13c9d",
+        "m_8f475978e94e",
+        "m_7c8c0b72b347",
+        "m_d677611ea608",
+        "m_59b1b787fc3e",
+        "m_faf6d660c860",
+        "m_b351ec8be21c",
+        "m_18960347f53f",
+        "m_8e3fcf8dce1e",
+        "m_6f7b5e3431bc",
+        "m_1673ee6a3cc3"
+      ]
+    },
+    {
+      "id": "proj_06cf696fa7",
+      "title": "PRIME_MMA_LUKASZ_BIELON — 07 FINAL REPORT",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT — 3 pliki (TXT) o łącznym rozmiarze 13 KB.",
+      "fileCount": 3,
+      "totalBytes": 12930,
+      "totalSizeFormatted": "13 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "TXT"
+      ],
+      "lastModified": "2026-12-02T19:19:49Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "txt",
+      "coverAssetId": "m_dc0697840aa7",
+      "assetIds": [
+        "m_dc0697840aa7",
+        "m_8a01b4f6b840",
+        "m_f5afebd1097c"
+      ]
+    },
+    {
       "id": "proj_75a5ff66b9",
       "title": "S001",
       "sourceDir": "s001",
@@ -1447,7 +1843,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-02T18:36:37.310Z",
+      "lastModified": "2026-12-02T19:20:29.925Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -2024,7 +2420,7 @@
       "sizeBytes": 15268961,
       "sizeFormatted": "15 MB",
       "sha1": "2e3d9e2e0844",
-      "lastModified": "2026-12-02T19:22:05+01:00",
+      "lastModified": "2026-12-02T18:47:55Z",
       "thumbnail": "../multimedia/thumbnails/m_d3753a752951.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_d3753a752951.webp",
       "previewSupported": true,
@@ -8247,7 +8643,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-02T18:36:37.037Z",
+      "lastModified": "2026-12-02T19:20:29.502Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -8407,7 +8803,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-02T18:36:37.037Z",
+      "lastModified": "2026-12-02T19:20:29.502Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -8942,6 +9338,1711 @@
       "projectTitle": "M001 — PRECIZION „W otchłani pustki” · Oficjalny teledysk (multimedia)"
     },
     {
+      "id": "m_0dcf019bde37",
+      "title": "athlete profile",
+      "fileName": "athlete_profile.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/athlete_profile.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/athlete_profile.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/athlete_profile.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/athlete_profile.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/01_RESEARCH",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 6087,
+      "sizeFormatted": "5.9 KB",
+      "sha1": "0a337c388e9d",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 97,
+        "wordCount": 717,
+        "excerpt": "ŁUKASZ \"LUKAS\" BIELON – PROFIL ZAWODNIKA"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_a663a7944f",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 01 RESEARCH"
+    },
+    {
+      "id": "m_194f6cbdd85b",
+      "title": "company profile",
+      "fileName": "company_profile.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/company_profile.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/company_profile.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/company_profile.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/company_profile.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/01_RESEARCH",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 5025,
+      "sizeFormatted": "4.9 KB",
+      "sha1": "5e6c58b0f3e1",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 65,
+        "wordCount": 550,
+        "excerpt": "PRIME SHOW MMA (PRIME MMA) – PROFIL ORGANIZACJI I ŚWIATA WIZUALNEGO"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_a663a7944f",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 01 RESEARCH"
+    },
+    {
+      "id": "m_925b42beb6a0",
+      "title": "research report",
+      "fileName": "research_report.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/research_report.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/research_report.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/research_report.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/research_report.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/01_RESEARCH",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 4699,
+      "sizeFormatted": "4.6 KB",
+      "sha1": "5878f4a2d4ad",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 77,
+        "wordCount": 501,
+        "excerpt": "RAPORT RESEARCHU — PRIME MMA / ŁUKASZ \"LUKAS\" BIELON"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_a663a7944f",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 01 RESEARCH"
+    },
+    {
+      "id": "m_e5cd5492723b",
+      "title": "sources",
+      "fileName": "sources.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/sources.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/sources.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/sources.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/01_RESEARCH/sources.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/01_RESEARCH",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 11000,
+      "sizeFormatted": "11 KB",
+      "sha1": "6439b862510b",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 159,
+        "wordCount": 1089,
+        "excerpt": "PRIME MMA – ŁUKASZ \"LUKAS\" BIELON"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_a663a7944f",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 01 RESEARCH"
+    },
+    {
+      "id": "m_a77f7d80afd8",
+      "title": "ukasz bielon lukas prime mma 2",
+      "fileName": "ukasz-bielon-lukas-prime-mma-2.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action/ukasz-bielon-lukas-prime-mma-2.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action/ukasz-bielon-lukas-prime-mma-2.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action/ukasz-bielon-lukas-prime-mma-2.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action/ukasz-bielon-lukas-prime-mma-2.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 245623,
+      "sizeFormatted": "240 KB",
+      "sha1": "b2857586f5ea",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": "../multimedia/thumbnails/m_a77f7d80afd8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a77f7d80afd8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_9779c55578",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 02 REFERENCE IMAGES · action"
+    },
+    {
+      "id": "m_9d3cddabff0e",
+      "title": "ukasz bielon lukas prime mma 4",
+      "fileName": "ukasz-bielon-lukas-prime-mma-4.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action/ukasz-bielon-lukas-prime-mma-4.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action/ukasz-bielon-lukas-prime-mma-4.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action/ukasz-bielon-lukas-prime-mma-4.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action/ukasz-bielon-lukas-prime-mma-4.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/action",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 59631,
+      "sizeFormatted": "58 KB",
+      "sha1": "dcfa353c0ac2",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": "../multimedia/thumbnails/m_9d3cddabff0e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_9d3cddabff0e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 675,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_9779c55578",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 02 REFERENCE IMAGES · action"
+    },
+    {
+      "id": "m_4545663327e8",
+      "title": "ukasz bielon lukas prime mma 3",
+      "fileName": "ukasz-bielon-lukas-prime-mma-3.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/body/ukasz-bielon-lukas-prime-mma-3.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/body/ukasz-bielon-lukas-prime-mma-3.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/body/ukasz-bielon-lukas-prime-mma-3.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/body/ukasz-bielon-lukas-prime-mma-3.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/body",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 26172,
+      "sizeFormatted": "26 KB",
+      "sha1": "c974b69e7970",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": "../multimedia/thumbnails/m_4545663327e8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4545663327e8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 261,
+        "height": 261,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_e16cd1f72d",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 02 REFERENCE IMAGES · body"
+    },
+    {
+      "id": "m_176a3efbc0ce",
+      "title": "ukasz bielon lukas prime mma 1",
+      "fileName": "ukasz-bielon-lukas-prime-mma-1.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/face/ukasz-bielon-lukas-prime-mma-1.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/face/ukasz-bielon-lukas-prime-mma-1.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/face/ukasz-bielon-lukas-prime-mma-1.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/face/ukasz-bielon-lukas-prime-mma-1.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/02_REFERENCE_IMAGES/face",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 37328,
+      "sizeFormatted": "36 KB",
+      "sha1": "468150559820",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": "../multimedia/thumbnails/m_176a3efbc0ce.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_176a3efbc0ce.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 447,
+        "height": 400,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_418453ca0d",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 02 REFERENCE IMAGES · face"
+    },
+    {
+      "id": "m_ae76a5fd5801",
+      "title": "character identity",
+      "fileName": "character_identity.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/character_identity.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/character_identity.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/character_identity.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/character_identity.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 6961,
+      "sizeFormatted": "6.8 KB",
+      "sha1": "0178a26b6746",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 127,
+        "wordCount": 768,
+        "excerpt": "CHARACTER IDENTITY — ŁUKASZ \"LUKAS\" BIELON"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_0db31942bf",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 03 CHARACTER SHEET"
+    },
+    {
+      "id": "m_39893a13543d",
+      "title": "character master prompt",
+      "fileName": "character_master_prompt.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/character_master_prompt.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/character_master_prompt.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/character_master_prompt.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/character_master_prompt.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 3455,
+      "sizeFormatted": "3.4 KB",
+      "sha1": "dc12102cab05",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 43,
+        "wordCount": 516,
+        "excerpt": "CHARACTER MASTER PROMPT — GOOGLE FLOW / VEO"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_0db31942bf",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 03 CHARACTER SHEET"
+    },
+    {
+      "id": "m_2dd0dd05ce5c",
+      "title": "README",
+      "fileName": "README.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/README.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/README.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/README.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/README.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1693,
+      "sizeFormatted": "1.7 KB",
+      "sha1": "9079d4b6b755",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 26,
+        "wordCount": 232,
+        "excerpt": "CHARACTER REFERENCE SHEET — INSTRUKCJA UZUPEŁNIENIA"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_e8db5b2472",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 03 CHARACTER SHEET · reference sheet"
+    },
+    {
+      "id": "m_e433698edafc",
+      "title": "colors",
+      "fileName": "colors.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/colors.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/colors.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/colors.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/colors.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1122,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "534bc795055f",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 24,
+        "wordCount": 161,
+        "excerpt": "STYLE GUIDE — COLORS (robocze, NIEOFICJALNE)"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d11e934a77",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 04 STYLE GUIDE"
+    },
+    {
+      "id": "m_fab8a4c9079e",
+      "title": "environments",
+      "fileName": "environments.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/environments.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/environments.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/environments.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/environments.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1895,
+      "sizeFormatted": "1.9 KB",
+      "sha1": "f186394702f2",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 45,
+        "wordCount": 277,
+        "excerpt": "STYLE GUIDE — ENVIRONMENTS / SCENOGRAPHY"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d11e934a77",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 04 STYLE GUIDE"
+    },
+    {
+      "id": "m_432e3f85d606",
+      "title": "lighting",
+      "fileName": "lighting.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/lighting.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/lighting.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/lighting.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/lighting.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1785,
+      "sizeFormatted": "1.7 KB",
+      "sha1": "b238b6a9d9a3",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 41,
+        "wordCount": 277,
+        "excerpt": "Zasada nadrzędna: światło ma rzeźbić twarz i sylwetkę, ale nie zmieniać identity."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d11e934a77",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 04 STYLE GUIDE"
+    },
+    {
+      "id": "m_cce8bd3651fd",
+      "title": "visual style",
+      "fileName": "visual_style.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/visual_style.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/visual_style.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/visual_style.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE/visual_style.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/04_STYLE_GUIDE",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1511,
+      "sizeFormatted": "1.5 KB",
+      "sha1": "b17b8b3b3a18",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 38,
+        "wordCount": 242,
+        "excerpt": "STYLE GUIDE — VISUAL LANGUAGE / CAMERA"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d11e934a77",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 04 STYLE GUIDE"
+    },
+    {
+      "id": "m_40ee7e6eec9c",
+      "title": "scene prompts",
+      "fileName": "30_scene_prompts.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/30_scene_prompts.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/30_scene_prompts.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/30_scene_prompts.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/30_scene_prompts.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 89071,
+      "sizeFormatted": "87 KB",
+      "sha1": "5d6f86e70a8f",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 935,
+        "wordCount": 12410,
+        "excerpt": "30 SCENE PROMPTS — GOOGLE FLOW / ŁUKASZ \"LUKAS\" BIELON"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_c353474388",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 05 GOOGLE FLOW"
+    },
+    {
+      "id": "m_c9d5f4b4d7eb",
+      "title": "camera movements",
+      "fileName": "camera_movements.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/camera_movements.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/camera_movements.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/camera_movements.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/camera_movements.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1491,
+      "sizeFormatted": "1.5 KB",
+      "sha1": "2e4cd805fe0d",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 50,
+        "wordCount": 257,
+        "excerpt": "CAMERA MOVEMENTS — BIBLIOTEKA DO 30 SCEN"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_c353474388",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 05 GOOGLE FLOW"
+    },
+    {
+      "id": "m_82a5668c3657",
+      "title": "character prompts",
+      "fileName": "character_prompts.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/character_prompts.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/character_prompts.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/character_prompts.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/character_prompts.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 5053,
+      "sizeFormatted": "4.9 KB",
+      "sha1": "147f2b9eff46",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 50,
+        "wordCount": 692,
+        "excerpt": "GOOGLE FLOW — CHARACTER PROMPT LIBRARY"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_c353474388",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 05 GOOGLE FLOW"
+    },
+    {
+      "id": "m_a23ee173e77b",
+      "title": "negative prompts",
+      "fileName": "negative_prompts.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/negative_prompts.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/negative_prompts.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/negative_prompts.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/negative_prompts.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 2027,
+      "sizeFormatted": "2.0 KB",
+      "sha1": "2ca30495c6fa",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 24,
+        "wordCount": 273,
+        "excerpt": "NEGATIVE PROMPTS — GOOGLE FLOW / ŁUKASZ BIELON"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_c353474388",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 05 GOOGLE FLOW"
+    },
+    {
+      "id": "m_2c12b077c4a8",
+      "title": "scene consistency guide",
+      "fileName": "scene_consistency_guide.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/scene_consistency_guide.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/scene_consistency_guide.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/scene_consistency_guide.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW/scene_consistency_guide.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/05_GOOGLE_FLOW",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 4677,
+      "sizeFormatted": "4.6 KB",
+      "sha1": "26546fa63c2b",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 92,
+        "wordCount": 523,
+        "excerpt": "SCENE CONSISTENCY GUIDE — GOOGLE FLOW"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_c353474388",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 05 GOOGLE FLOW"
+    },
+    {
+      "id": "m_3dad8b0c6484",
+      "title": "production order",
+      "fileName": "production_order.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/production_order.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/production_order.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/production_order.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/production_order.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 805,
+      "sizeFormatted": "805 B",
+      "sha1": "b337c30744da",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 16,
+        "wordCount": 113,
+        "excerpt": "PRODUCTION ORDER — 30 SCEN"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d3d654042e",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD"
+    },
+    {
+      "id": "m_1a5bc82cb156",
+      "title": "scene list",
+      "fileName": "scene_list.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/scene_list.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/scene_list.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/scene_list.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/scene_list.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 3312,
+      "sizeFormatted": "3.2 KB",
+      "sha1": "ea4496ae06f2",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 40,
+        "wordCount": 685,
+        "excerpt": "SCENE LIST — 30 SCEN / ŁUKASZ \"LUKAS\" BIELON"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d3d654042e",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD"
+    },
+    {
+      "id": "m_2d32cad00467",
+      "title": "scene 01",
+      "fileName": "scene_01.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_01.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_01.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_01.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_01.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1296,
+      "sizeFormatted": "1.3 KB",
+      "sha1": "2efa9dd5187b",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 172,
+        "excerpt": "STORYBOARD — SCENA 01: samotny zawodnik w ciemnym pomieszczeniu"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_ec64a313c075",
+      "title": "scene 02",
+      "fileName": "scene_02.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_02.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_02.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_02.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_02.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1244,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "a3288ac4fe8d",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 165,
+        "excerpt": "STORYBOARD — SCENA 02: powolne zbliżenie na oczy"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_c13ef89a3ddb",
+      "title": "scene 03",
+      "fileName": "scene_03.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_03.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_03.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_03.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_03.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1180,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "fda8fc41e7f6",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 156,
+        "excerpt": "STORYBOARD — SCENA 03: zbliżenie na twarz i mimikę"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_e1395a960340",
+      "title": "scene 04",
+      "fileName": "scene_04.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_04.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_04.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_04.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_04.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1210,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "a8621a8e4488",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 167,
+        "excerpt": "STORYBOARD — SCENA 04: zakładanie rękawic"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_dd2543bf731d",
+      "title": "scene 05",
+      "fileName": "scene_05.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_05.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_05.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_05.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_05.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1181,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "169ef8989d11",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 158,
+        "excerpt": "STORYBOARD — SCENA 05: bandażowanie dłoni"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_06aed2f05086",
+      "title": "scene 06",
+      "fileName": "scene_06.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_06.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_06.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_06.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_06.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1122,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "513c87d089e7",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 149,
+        "excerpt": "STORYBOARD — SCENA 06: spojrzenie prosto w kamerę"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_701d19da978e",
+      "title": "scene 07",
+      "fileName": "scene_07.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_07.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_07.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_07.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_07.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1202,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "88eeedf643a3",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 158,
+        "excerpt": "STORYBOARD — SCENA 07: trening na worku bokserskim"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_b5b36d89e073",
+      "title": "scene 08",
+      "fileName": "scene_08.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_08.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_08.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_08.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_08.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1166,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "a14ce146d10c",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 158,
+        "excerpt": "STORYBOARD — SCENA 08: dynamiczna praca nóg"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_1250ec2c09dd",
+      "title": "scene 09",
+      "fileName": "scene_09.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_09.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_09.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_09.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_09.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1170,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "7d4ccf5b77aa",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 157,
+        "excerpt": "STORYBOARD — SCENA 09: trening siłowy"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_e18f4fcf8cbf",
+      "title": "scene 10",
+      "fileName": "scene_10.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_10.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_10.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_10.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_10.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1126,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "8e7678dd4454",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 146,
+        "excerpt": "STORYBOARD — SCENA 10: ćwiczenia na macie"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_3f98fde8c368",
+      "title": "scene 11",
+      "fileName": "scene_11.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_11.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_11.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_11.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_11.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1165,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "e6386e41ac6f",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 150,
+        "excerpt": "STORYBOARD — SCENA 11: intensywny trening w sali MMA"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_62a192b9aac1",
+      "title": "scene 12",
+      "fileName": "scene_12.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_12.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_12.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_12.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_12.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1191,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "f8e21b77f5eb",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 161,
+        "excerpt": "STORYBOARD — SCENA 12: odpoczynek po ciężkim treningu"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_fc1a468f84c0",
+      "title": "scene 13",
+      "fileName": "scene_13.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_13.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_13.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_13.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_13.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1179,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "d2d592a0617b",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 154,
+        "excerpt": "STORYBOARD — SCENA 13: korytarz w stronę światła"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_1e1477584422",
+      "title": "scene 14",
+      "fileName": "scene_14.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_14.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_14.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_14.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_14.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1197,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "ac89c7591f15",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 159,
+        "excerpt": "STORYBOARD — SCENA 14: samotny spacer nocą po mieście"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_fd49a8fe1224",
+      "title": "scene 15",
+      "fileName": "scene_15.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_15.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_15.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_15.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_15.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1058,
+      "sizeFormatted": "1.0 KB",
+      "sha1": "6fcca498f131",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 144,
+        "excerpt": "STORYBOARD — SCENA 15: siedzi i myśli — close-up"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_e1d321bbf8b5",
+      "title": "scene 16",
+      "fileName": "scene_16.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_16.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_16.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_16.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_16.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1133,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "d030fda43bb8",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 156,
+        "excerpt": "STORYBOARD — SCENA 16: sylwetka w dymie i mocnym świetle"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_a5382a1e6e76",
+      "title": "scene 17",
+      "fileName": "scene_17.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_17.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_17.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_17.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_17.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1133,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "6e3d030704ba",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 145,
+        "excerpt": "STORYBOARD — SCENA 17: wchodzi do hali sportowej"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_cead5f0b949b",
+      "title": "scene 18",
+      "fileName": "scene_18.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_18.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_18.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_18.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_18.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1119,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "11fcf45f73d9",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 151,
+        "excerpt": "STORYBOARD — SCENA 18: wchodzi do oktagonu"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_4c9f601f42c8",
+      "title": "scene 19",
+      "fileName": "scene_19.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_19.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_19.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_19.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_19.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1104,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "14b49f96b022",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 140,
+        "excerpt": "STORYBOARD — SCENA 19: spokojne pewne siebie spojrzenie"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_7d6e11e13c9d",
+      "title": "scene 20",
+      "fileName": "scene_20.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_20.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_20.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_20.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_20.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1106,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "cbfda142cf0f",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 138,
+        "excerpt": "STORYBOARD — SCENA 20: uśmiech podczas rozmowy"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_8f475978e94e",
+      "title": "scene 21",
+      "fileName": "scene_21.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_21.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_21.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_21.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_21.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1116,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "ca566204ebc2",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 142,
+        "excerpt": "STORYBOARD — SCENA 21: intensywna koncentracja przed walką"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_7c8c0b72b347",
+      "title": "scene 22",
+      "fileName": "scene_22.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_22.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_22.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_22.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_22.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1153,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "0e37080028b5",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 146,
+        "excerpt": "STORYBOARD — SCENA 22: rozmowa z innym zawodnikiem"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_d677611ea608",
+      "title": "scene 23",
+      "fileName": "scene_23.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_23.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_23.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_23.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_23.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1184,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "fa7a7f6ee124",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 148,
+        "excerpt": "STORYBOARD — SCENA 23: dynamiczna reakcja na prowokację"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_59b1b787fc3e",
+      "title": "scene 24",
+      "fileName": "scene_24.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_24.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_24.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_24.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_24.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1158,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "fca379840afe",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 156,
+        "excerpt": "STORYBOARD — SCENA 24: radość po zwycięstwie"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_faf6d660c860",
+      "title": "scene 25",
+      "fileName": "scene_25.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_25.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_25.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_25.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_25.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1085,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "beb3ab4cbb0d",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 145,
+        "excerpt": "STORYBOARD — SCENA 25: wejście do oktagonu"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_b351ec8be21c",
+      "title": "scene 26",
+      "fileName": "scene_26.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_26.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_26.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_26.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_26.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1201,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "c809ecf92f32",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 150,
+        "excerpt": "STORYBOARD — SCENA 26: stanięcie naprzeciw przeciwnika"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_18960347f53f",
+      "title": "scene 27",
+      "fileName": "scene_27.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_27.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_27.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_27.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_27.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1112,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "aa03abe3f3de",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 146,
+        "excerpt": "STORYBOARD — SCENA 27: zbliżenie na oczy przed walką"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_8e3fcf8dce1e",
+      "title": "scene 28",
+      "fileName": "scene_28.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_28.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_28.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_28.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_28.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1183,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "0251c422ed5d",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 152,
+        "excerpt": "STORYBOARD — SCENA 28: dynamiczna scena sportowej akcji"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_6f7b5e3431bc",
+      "title": "scene 29",
+      "fileName": "scene_29.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_29.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_29.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_29.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_29.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1148,
+      "sizeFormatted": "1.1 KB",
+      "sha1": "f9cd01083f71",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 154,
+        "excerpt": "STORYBOARD — SCENA 29: filmowy slow motion"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_1673ee6a3cc3",
+      "title": "scene 30",
+      "fileName": "scene_30.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_30.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_30.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_30.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard/scene_30.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/06_STORYBOARD/storyboard",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1272,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "5a64ab3f8625",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 36,
+        "wordCount": 179,
+        "excerpt": "STORYBOARD — SCENA 30: końcowe spojrzenie w kamerę + miejsce na napis"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_6418d5d904",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 06 STORYBOARD · storyboard"
+    },
+    {
+      "id": "m_dc0697840aa7",
+      "title": "missing materials",
+      "fileName": "missing_materials.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/missing_materials.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/missing_materials.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/missing_materials.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/missing_materials.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 3873,
+      "sizeFormatted": "3.8 KB",
+      "sha1": "f2f06a8d3634",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 64,
+        "wordCount": 437,
+        "excerpt": "MISSING MATERIALS — LISTA BRAKÓW DO UZUPEŁNIENIA"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_06cf696fa7",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 07 FINAL REPORT"
+    },
+    {
+      "id": "m_8a01b4f6b840",
+      "title": "research summary",
+      "fileName": "research_summary.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/research_summary.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/research_summary.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/research_summary.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/research_summary.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 4110,
+      "sizeFormatted": "4.0 KB",
+      "sha1": "9aef0bf665b2",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 61,
+        "wordCount": 395,
+        "excerpt": "RESEARCH SUMMARY — PRIME MMA / ŁUKASZ \"LUKAS\" BIELON"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_06cf696fa7",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 07 FINAL REPORT"
+    },
+    {
+      "id": "m_f5afebd1097c",
+      "title": "usage notes",
+      "fileName": "usage_notes.txt",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/usage_notes.txt",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/usage_notes.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/usage_notes.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT/usage_notes.txt",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/07_FINAL_REPORT",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 4947,
+      "sizeFormatted": "4.8 KB",
+      "sha1": "7d2ed2fad00e",
+      "lastModified": "2026-12-02T19:19:49Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 88,
+        "wordCount": 475,
+        "excerpt": "USAGE NOTES — JAK UŻYĆ PAKIETU W GOOGLE FLOW"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_06cf696fa7",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 07 FINAL REPORT"
+    },
+    {
       "id": "m_da0546edbd7f",
       "title": "PRECIZION GRAwitacja",
       "fileName": "PRECIZION - GRAwitacja.mp3",
@@ -9055,7 +11156,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-02T18:36:37.310Z",
+      "lastModified": "2026-12-02T19:20:29.925Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,

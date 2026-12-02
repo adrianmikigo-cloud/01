@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 18: wchodzi do oktagonu
+================================================================================
+Kategoria: C — CINEMATIC
+Czas: 8s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+wchodzi do oktagonu. steps through cage door, walks to center, stops in neutral stance.
+
+ENVIRONMENT:
+E06 unbranded octagon, dark arena
+
+KAMERA / OBIEKTYW:
+CM06 limited arc 20° + CM08 low angle; 35mm; full-body | 35mm
+
+ŚWIATŁO:
+ARENA ENTRANCE: overhead arena key, amber rim, light haze
+
+EKSPRESJA:
+fight focus, controlled intensity
+
+RUCH:
+steps through cage door, walks to center, stops in neutral stance
+
+STRÓJ:
+plain dark fight shorts, black hand wraps, black MMA gloves, barefoot, no logos, no text
+
+STYL:
+no real federation marks, no opponent
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

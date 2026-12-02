@@ -1,0 +1,40 @@
+SCENE LIST — 30 SCEN / ŁUKASZ "LUKAS" BIELON
+Wszystkie sceny są inscenizacją filmową, nie dokumentacją rzeczywistych wydarzeń.
+====================================================================================================
+01 | A — CHARACTER INTRO | samotny zawodnik w ciemnym pomieszczeniu | 6s | 16:9 | 35mm | plain black rash guard
+02 | A — CHARACTER INTRO | powolne zbliżenie na oczy | 6s | 16:9 | 100mm macro | plain black rash guard
+03 | A — CHARACTER INTRO | zbliżenie na twarz i mimikę | 6s | 16:9 | 85mm | plain black rash guard
+04 | A — CHARACTER INTRO | zakładanie rękawic | 7s | 16:9 | 50mm + 100mm macro | plain black rash guard
+05 | A — CHARACTER INTRO | bandażowanie dłoni | 7s | 16:9 | 100mm macro | plain black rash guard
+06 | A — CHARACTER INTRO | spojrzenie prosto w kamerę | 5s | 16:9 | 85mm | plain black rash guard
+07 | B — TRAINING | trening na worku bokserskim | 7s | 16:9 | 35mm | plain black rash guard
+08 | B — TRAINING | dynamiczna praca nóg | 6s | 16:9 | 35mm | plain black rash guard
+09 | B — TRAINING | trening siłowy | 7s | 16:9 | 35mm | plain black rash guard
+10 | B — TRAINING | ćwiczenia na macie | 7s | 16:9 | 50mm | plain black rash guard
+11 | B — TRAINING | intensywny trening w sali MMA | 6s | 16:9 | 35mm | plain black rash guard
+12 | B — TRAINING | odpoczynek po ciężkim treningu | 8s | 16:9 | 50mm | plain black rash guard
+13 | C — CINEMATIC | korytarz w stronę światła | 8s | 16:9 | 35mm | plain dark T-shirt
+14 | C — CINEMATIC | samotny spacer nocą po mieście | 8s | 16:9 | 35mm | plain dark T-shirt
+15 | C — CINEMATIC | siedzi i myśli — close-up | 7s | 16:9 | 85mm | plain dark T-shirt
+16 | C — CINEMATIC | sylwetka w dymie i mocnym świetle | 7s | 16:9 | 35mm | plain dark T-shirt
+17 | C — CINEMATIC | wchodzi do hali sportowej | 7s | 16:9 | 35mm | plain dark T-shirt
+18 | C — CINEMATIC | wchodzi do oktagonu | 8s | 16:9 | 35mm | plain dark fight shorts
+19 | D — EMOCJE | spokojne pewne siebie spojrzenie | 6s | 16:9 | 85mm | plain black rash guard
+20 | D — EMOCJE | uśmiech podczas rozmowy | 6s | 16:9 | 50mm | plain dark T-shirt
+21 | D — EMOCJE | intensywna koncentracja przed walką | 6s | 16:9 | 85mm | plain dark fight shorts
+22 | D — EMOCJE | rozmowa z innym zawodnikiem | 7s | 16:9 | 50mm | plain dark T-shirt
+23 | D — EMOCJE | dynamiczna reakcja na prowokację | 6s | 16:9 | 50mm | plain dark T-shirt
+24 | D — EMOCJE | radość po zwycięstwie | 7s | 16:9 | 35mm | plain dark fight shorts
+25 | E — FIGHT PROMO | wejście do oktagonu | 8s | 16:9 | 35mm | plain dark fight shorts
+26 | E — FIGHT PROMO | stanięcie naprzeciw przeciwnika | 7s | 16:9 | 50mm | plain dark fight shorts
+27 | E — FIGHT PROMO | zbliżenie na oczy przed walką | 5s | 16:9 | 100mm macro | plain dark fight shorts
+28 | E — FIGHT PROMO | dynamiczna scena sportowej akcji | 6s | 16:9 | 35mm | plain dark fight shorts
+29 | E — FIGHT PROMO | filmowy slow motion | 7s | 16:9 | 85mm | plain dark fight shorts
+30 | E — FIGHT PROMO | końcowe spojrzenie w kamerę + miejsce na napis | 8s | 16:9 | 85mm | plain dark fight shorts
+
+KOLEJNOŚĆ PRODUKCJI:
+1) Identity: 01, 02, 03, 06, 19, 27, 30
+2) Detale/trening: 04, 05, 07–12
+3) Cinematic: 13–18
+4) Emocje: 20–24
+5) Walka/promo: 25, 26, 28, 29

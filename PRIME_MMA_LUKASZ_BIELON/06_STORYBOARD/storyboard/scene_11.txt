@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 11: intensywny trening w sali MMA
+================================================================================
+Kategoria: B — TRAINING
+Czas: 6s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+intensywny trening w sali MMA. pad-work-inspired solo combination, short burst, then reset stance.
+
+ENVIRONMENT:
+E02 MMA gym: bags and mat area, training equipment
+
+KAMERA / OBIEKTYW:
+CM07 controlled handheld; 35mm; medium-wide | 35mm
+
+ŚWIATŁO:
+TRAINING GYM: mixed practicals, light haze, warm/cool contrast
+
+EKSPRESJA:
+intensity, controlled fatigue
+
+RUCH:
+pad-work-inspired solo combination, short burst, then reset stance
+
+STRÓJ:
+plain black rash guard, plain dark MMA shorts, black hand wraps, black MMA gloves, no logos, no text
+
+STYL:
+sweat and fabric texture, no readable brands
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

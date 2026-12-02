@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 19: spokojne pewne siebie spojrzenie
+================================================================================
+Kategoria: D — EMOCJE
+Czas: 6s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+spokojne pewne siebie spojrzenie. holds gaze, tiny exhale, almost imperceptible smile.
+
+ENVIRONMENT:
+E01 dark prep room, clean background
+
+KAMERA / OBIEKTYW:
+CM02 very slow push-in; 85mm; tight portrait | 85mm
+
+ŚWIATŁO:
+DARK ROOM PORTRAIT: soft key 45°, subtle rim
+
+EKSPRESJA:
+calm confidence, self-belief, no aggression
+
+RUCH:
+holds gaze, tiny exhale, almost imperceptible smile
+
+STRÓJ:
+plain black rash guard, plain dark training shorts, black hand wraps, no logos, no text
+
+STYL:
+identity-critical expression reference
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

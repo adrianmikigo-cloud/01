@@ -1,0 +1,36 @@
+STORYBOARD — SCENA 17: wchodzi do hali sportowej
+================================================================================
+Kategoria: C — CINEMATIC
+Czas: 7s | Format: 16:9 | 24 fps look
+
+OPIS KADRU:
+wchodzi do hali sportowej. walks through entrance, adjusts jacket cuff, keeps guard-like posture.
+
+ENVIRONMENT:
+E05 generic arena entrance, crowd as abstract bokeh only
+
+KAMERA / OBIEKTYW:
+CM05 tracking follow from front; 35mm; full-body | 35mm
+
+ŚWIATŁO:
+ARENA ENTRANCE: bright arena backlight, soft face fill
+
+EKSPRESJA:
+focused, energized but controlled
+
+RUCH:
+walks through entrance, adjusts jacket cuff, keeps guard-like posture
+
+STRÓJ:
+plain dark T-shirt, dark straight trousers, plain dark shoes, no logos, no text
+
+STYL:
+no recognizable crowd faces
+
+KLATKI KLUCZOWE DO SPRAWDZENIA:
+- pierwsza: identity, strój, tło
+- środkowa: ruch i anatomia
+- ostatnia: identity, brak morphingu, miejsce na cięcie
+
+REFERENCJE: CHARACTER_MASTER + FACE_REFERENCE + BODY_REFERENCE + właściwy CLOTHING_REFERENCE + ENVIRONMENT/LIGHTING REFERENCE.
+STATUS: DO WYGENEROWANIA PO UZUPEŁNIENIU I WERYFIKACJI ZDJĘĆ REFERENCYJNYCH.

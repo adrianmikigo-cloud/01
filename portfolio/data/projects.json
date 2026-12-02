@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:36:26.657Z",
+  "generatedAt": "2026-12-02T19:37:10.913Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -10,6 +10,10 @@
     "skippedDirectories": [
       {
         "folder": "BielonS001",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "PRIME_MMA_LUKASZ_BIELON",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       },
       {
@@ -505,7 +509,7 @@
       "statusLabel": "Niedostępny online",
       "verifiedOnline": false,
       "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T19:35:06.863Z"
+      "lastUpdated": "2026-12-02T19:36:36+00:00"
     },
     {
       "folder": "ujecia",
