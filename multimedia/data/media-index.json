@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:28:25.612Z",
+  "generatedAt": "2026-12-02T18:36:56.567Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -36,7 +36,7 @@
       "www32",
       "www33"
     ],
-    "duplicatesSkippedCount": 12,
+    "duplicatesSkippedCount": 14,
     "duplicatesSkipped": [
       {
         "skippedPath": "g001/APPAREL/MOCKUPS/03_mockup_hoodie_studio_front.jpg",
@@ -99,6 +99,18 @@
         "sizeBytes": 53478
       },
       {
+        "skippedPath": "s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+        "originalPath": "BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+        "sha1": "2e3d9e2e0844",
+        "sizeBytes": 15268961
+      },
+      {
+        "skippedPath": "w01/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+        "originalPath": "BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+        "sha1": "2e3d9e2e0844",
+        "sizeBytes": 15268961
+      },
+      {
         "skippedPath": "w01/PRECIZION - W otchłani pustki.mp3",
         "originalPath": "s003/PRECIZION - W otchłani pustki.mp3",
         "sha1": "96bd8a383674",
@@ -139,20 +151,20 @@
     "formatCounts": {
       "JPG": 112,
       "MD": 9,
+      "MP4": 42,
       "PNG": 64,
       "SVG": 58,
       "PDF": 7,
       "PSD": 4,
       "WEBP": 9,
-      "MP4": 42,
       "MP3": 2,
       "TXT": 2
     },
     "mediaTypeCounts": {
       "image": 243,
       "document": 18,
-      "design": 4,
       "video": 42,
+      "design": 4,
       "audio": 2
     }
   },
@@ -240,6 +252,38 @@
         "m_b98838a89f7c",
         "m_d5da0593a5fd",
         "m_bbb378388768"
+      ]
+    },
+    {
+      "id": "proj_f15203b551",
+      "title": "BIELONS001",
+      "sourceDir": "BielonS001",
+      "rootFolder": "BielonS001",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/BielonS001",
+      "description": "Katalog źródłowy BielonS001 — 1 plik (MP4) o łącznym rozmiarze 15 MB.",
+      "fileCount": 1,
+      "totalBytes": 15268961,
+      "totalSizeFormatted": "15 MB",
+      "categories": [
+        "VIDEO"
+      ],
+      "primaryCategory": "VIDEO",
+      "mediaTypes": [
+        "video"
+      ],
+      "filterGroups": [
+        "videos"
+      ],
+      "extensions": [
+        "MP4"
+      ],
+      "lastModified": "2026-12-02T19:22:05+01:00",
+      "coverThumbnail": "../multimedia/thumbnails/m_d3753a752951.webp",
+      "coverMediaType": "video",
+      "coverExt": "mp4",
+      "coverAssetId": "m_d3753a752951",
+      "assetIds": [
+        "m_d3753a752951"
       ]
     },
     {
@@ -1173,7 +1217,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-02T18:28:00.396Z",
+      "lastModified": "2026-12-02T18:36:37.037Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1403,45 +1447,13 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-02T18:28:00.732Z",
+      "lastModified": "2026-12-02T18:36:37.310Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
       "coverAssetId": "m_6b916ba9e242",
       "assetIds": [
         "m_6b916ba9e242"
-      ]
-    },
-    {
-      "id": "proj_7898b94e5f",
-      "title": "S010",
-      "sourceDir": "s010",
-      "rootFolder": "s010",
-      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/s010",
-      "description": "Katalog źródłowy s010 — 1 plik (MP4) o łącznym rozmiarze 15 MB.",
-      "fileCount": 1,
-      "totalBytes": 15268961,
-      "totalSizeFormatted": "15 MB",
-      "categories": [
-        "VIDEO"
-      ],
-      "primaryCategory": "VIDEO",
-      "mediaTypes": [
-        "video"
-      ],
-      "filterGroups": [
-        "videos"
-      ],
-      "extensions": [
-        "MP4"
-      ],
-      "lastModified": "2026-12-01T21:07:29+01:00",
-      "coverThumbnail": "../multimedia/thumbnails/m_18087657ac01.webp",
-      "coverMediaType": "video",
-      "coverExt": "mp4",
-      "coverAssetId": "m_18087657ac01",
-      "assetIds": [
-        "m_18087657ac01"
       ]
     },
     {
@@ -1996,6 +2008,40 @@
       ],
       "projectId": "proj_494094247e",
       "projectTitle": "LAZZA — Website (8 Designs × 7 Farbwelten)"
+    },
+    {
+      "id": "m_d3753a752951",
+      "title": "FDownloader.Net AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E 6aJ0TpFnMklH7D8Jy7NO0 Z2JRlMsf VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q 720p (HD)",
+      "fileName": "FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+      "relPath": "BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+      "url": "../BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
+      "dirPath": "BielonS001",
+      "rootFolder": "BielonS001",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 15268961,
+      "sizeFormatted": "15 MB",
+      "sha1": "2e3d9e2e0844",
+      "lastModified": "2026-12-02T19:22:05+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_d3753a752951.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d3753a752951.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 81.76,
+        "bitrateKbps": 1494,
+        "videoCodec": "h264",
+        "width": 720,
+        "height": 1280,
+        "fps": 30
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_f15203b551",
+      "projectTitle": "BIELONS001"
     },
     {
       "id": "m_dc6e910433d1",
@@ -8201,7 +8247,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-02T18:28:00.395Z",
+      "lastModified": "2026-12-02T18:36:37.037Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -8361,7 +8407,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-02T18:28:00.396Z",
+      "lastModified": "2026-12-02T18:36:37.037Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -9009,7 +9055,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-02T18:28:00.732Z",
+      "lastModified": "2026-12-02T18:36:37.310Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -9092,40 +9138,6 @@
       ],
       "projectId": "proj_54fe462c9f",
       "projectTitle": "S003"
-    },
-    {
-      "id": "m_18087657ac01",
-      "title": "FDownloader.Net AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E 6aJ0TpFnMklH7D8Jy7NO0 Z2JRlMsf VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q 720p (HD)",
-      "fileName": "FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
-      "relPath": "s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
-      "url": "../s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
-      "dirPath": "s010",
-      "rootFolder": "s010",
-      "ext": "mp4",
-      "mediaType": "video",
-      "sizeBytes": 15268961,
-      "sizeFormatted": "15 MB",
-      "sha1": "2e3d9e2e0844",
-      "lastModified": "2026-12-01T21:07:29+01:00",
-      "thumbnail": "../multimedia/thumbnails/m_18087657ac01.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_18087657ac01.webp",
-      "previewSupported": true,
-      "metadata": {
-        "duration": 81.76,
-        "bitrateKbps": 1494,
-        "videoCodec": "h264",
-        "width": 720,
-        "height": 1280,
-        "fps": 30
-      },
-      "category": "VIDEO",
-      "filterGroups": [
-        "videos"
-      ],
-      "projectId": "proj_7898b94e5f",
-      "projectTitle": "S010"
     },
     {
       "id": "m_0be9c561d5bc",
