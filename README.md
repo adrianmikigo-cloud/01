@@ -296,3 +296,18 @@ Kinomowa galeria 30 filmowych ujęć stworzonych wyłącznie z materiału źród
 - **Technologia:** statyczny HTML/CSS/JS, responsywna galeria, filtrowanie, wyszukiwarka, lightbox z odtwarzaniem i deep-linkami.
 
 Katalog wynikowy: `WYNIKI_30_UJEC/` · Strona portfolio: `ujecia/`
+
+---
+
+## 🥊 Character reference — Łukasz „Lukas” Bielon (PRIME MMA)
+
+Kompletny pakiet researchu i materiałów wizualnych: arkusz postaci A–G, animowane wersje arkuszy,
+oryginalne zdjęcia źródłowe z provenance oraz 30 promptów i storyboardów do Google Flow.
+
+- **Podgląd online:** https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/
+- **Zawartość:** `CHARACTER_REFERENCE_SHEET.png` (4096 × 4096), panel A–G, animacje MP4/WebP 2.5D, plansza oryginałów R01–R04, `ORIGINAL_SOURCE_FILES.zip`, research, style guide, 30 promptów, 30 kart storyboardu, raport końcowy.
+- **Oryginały:** cztery niezmienione miniatury researchowe z SHA-256 w `03_CHARACTER_SHEET/original_references/origin_manifest.json`; bez retuszu i bez generatywnej modyfikacji.
+- **Pobieranie:** pojedyncze pliki oraz `PRIME_MMA_LUKASZ_BIELON_COMPLETE.zip` (pełny pakiet).
+- **Status:** AI-assisted. Tożsamość, autorstwo, licencje i zgody **nie są potwierdzone**; sceny walki są inscenizacją, nie dokumentem.
+
+Katalog: `PRIME_MMA_LUKASZ_BIELON/` · Wpis w katalogu portfolio i galerii multimediów jest generowany automatycznie.

@@ -16,6 +16,20 @@
   align-items: stretch;
 }
 
+@media (max-width: 1240px) {
+  [data-layout="grid"] .projects-gallery,
+  :root:not([data-layout]) .projects-gallery {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  [data-layout="grid"] .projects-gallery,
+  :root:not([data-layout]) .projects-gallery {
+    grid-template-columns: 1fr;
+  }
+}
+
 @media (min-width: 1540px) {
   [data-layout="grid"] .projects-gallery,
   :root:not([data-layout]) .projects-gallery {

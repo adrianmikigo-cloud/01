@@ -10,7 +10,7 @@
   "rights_cleared": false,
   "assets": [
     {
-      "id": "R001",
+      "id": "R01",
       "file": "face/ukasz-bielon-lukas-prime-mma-1.jpg",
       "pixel_size": [
         447,
@@ -22,7 +22,7 @@
       "status": "Unverified identity and image rights; original search-result thumbnail; not production-cleared."
     },
     {
-      "id": "R002",
+      "id": "R02",
       "file": "body/ukasz-bielon-lukas-prime-mma-3.jpg",
       "pixel_size": [
         261,
@@ -34,7 +34,7 @@
       "status": "Unverified identity and image rights; original search-result thumbnail; not production-cleared."
     },
     {
-      "id": "R003",
+      "id": "R03",
       "file": "action/ukasz-bielon-lukas-prime-mma-2.jpg",
       "pixel_size": [
         1920,
@@ -46,7 +46,7 @@
       "status": "Unverified identity and image rights; original search-result thumbnail; not production-cleared."
     },
     {
-      "id": "R004",
+      "id": "R04",
       "file": "action/ukasz-bielon-lukas-prime-mma-4.jpg",
       "pixel_size": [
         1200,
