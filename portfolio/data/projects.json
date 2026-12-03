@@ -1,13 +1,17 @@
 {
-  "generatedAt": "2026-12-03T00:08:56.362Z",
+  "generatedAt": "2026-12-03T08:07:42.599Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 33,
-    "publishedCount": 32,
-    "unpublishedCount": 1,
+    "publishedCount": 33,
+    "unpublishedCount": 0,
     "thumbnailsCount": 33,
     "skippedDirectories": [
+      {
+        "folder": "02",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
       {
         "folder": "bielon-fighter",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
@@ -758,10 +762,10 @@
         "totalSizeKB": 10499,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
       "lastUpdated": "2026-12-03T00:07:53Z"
     },
     {
