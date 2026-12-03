@@ -1,15 +1,27 @@
 {
-  "generatedAt": "2026-12-02T19:37:10.913Z",
+  "generatedAt": "2026-12-03T00:07:43.012Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 31,
-    "publishedCount": 30,
+    "totalDetected": 32,
+    "publishedCount": 31,
     "unpublishedCount": 1,
-    "thumbnailsCount": 31,
+    "thumbnailsCount": 32,
     "skippedDirectories": [
       {
+        "folder": "bielon-fighter",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "BielonIMG",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
         "folder": "BielonS001",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "BielonS002",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       },
       {
@@ -451,7 +463,7 @@
       "title": "ROLKA — BielonS001 | 9:16, napisy ASS, 1080×1920",
       "description": "Rolka 9:16 z mówionego materiału: kadr 1080×1920, 72 grupy napisów ASS (Oswald Bold, akcenty żółty/czerwony), synchronizacja dociągnięta do mowy (2,9% ciszy), dźwięk −16 LUFS bez muzyki.",
       "url": "https://adrianmikigo-cloud.github.io/01/rolka-bielon/",
-      "repoUrl": null,
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/rolka-bielon",
       "thumbnail": "portfolio/thumbnails/rolka-bielon.webp",
       "thumbnailFallback": "portfolio/thumbnails/rolka-bielon.jpg",
       "hasThumbnail": true,
@@ -505,11 +517,77 @@
         "totalSizeKB": 25680,
         "subpages": 1
       },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-02T19:36:36+00:00"
+    },
+    {
+      "folder": "rolka-bielon-s002",
+      "displayCode": "ROLKA-BIELON-S002",
+      "title": "ROLKA 002 — BielonS002 | 9:16, napisy góra+dół, 1080×1920",
+      "description": "Druga rolka 9:16 z materiału BielonS002: 1080×1920 @30 fps, napisy jednocześnie u góry (mocne hasła) i u dołu (treść), 15 grup ASS, 5 subtelnych light sweepów, dźwięk −15,7 LUFS bez dodanej muzyki.",
+      "url": "https://adrianmikigo-cloud.github.io/01/rolka-bielon-s002/",
+      "repoUrl": null,
+      "thumbnail": "portfolio/thumbnails/rolka-bielon-s002.webp",
+      "thumbnailFallback": "portfolio/thumbnails/rolka-bielon-s002.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Odtwarzacz multimediów i sesji"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 10489,
+          "children": [
+            "Oswald-Bold.ttf",
+            "napisy.ass",
+            "napisy.srt",
+            "poster.jpg",
+            "rolka.mp4"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 10
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 0,
+        "jsFiles": 0,
+        "jsonFiles": 0,
+        "totalFiles": 6,
+        "totalSizeKB": 10499,
+        "subpages": 1
+      },
       "status": "unpublished",
       "statusLabel": "Niedostępny online",
       "verifiedOnline": false,
       "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-02T19:36:36+00:00"
+      "lastUpdated": "2026-12-03T00:07:20.955Z"
     },
     {
       "folder": "ujecia",
