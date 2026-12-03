@@ -1,0 +1,14 @@
+# Pliki systemowe i edytorów
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# Zależności i cache narzędzi CLI
+node_modules/
+.npm/
+*.log
+
+# Pliki środowiskowe i sekrety (nigdy nie commitować)
+.env
+.env.*
