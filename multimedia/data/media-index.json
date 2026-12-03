@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T20:47:01.911Z",
+  "generatedAt": "2026-12-03T00:09:10.030Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 410,
-    "totalProjects": 56,
-    "totalBytes": 396316629,
-    "totalSizeFormatted": "378 MB",
+    "totalFiles": 439,
+    "totalProjects": 61,
+    "totalBytes": 447182138,
+    "totalSizeFormatted": "426 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -36,8 +36,62 @@
       "www32",
       "www33"
     ],
-    "duplicatesSkippedCount": 16,
+    "duplicatesSkippedCount": 26,
     "duplicatesSkipped": [
+      {
+        "skippedPath": "BielonIMG/1.jpg",
+        "originalPath": "bielon-fighter/docs/1.jpg",
+        "sha1": "5b845e46d760",
+        "sizeBytes": 24893
+      },
+      {
+        "skippedPath": "BielonIMG/2.jpg",
+        "originalPath": "bielon-fighter/docs/2.jpg",
+        "sha1": "cb284b8f5238",
+        "sizeBytes": 32899
+      },
+      {
+        "skippedPath": "BielonIMG/3.jpg",
+        "originalPath": "bielon-fighter/docs/3.jpg",
+        "sha1": "177db1e6090b",
+        "sizeBytes": 25327
+      },
+      {
+        "skippedPath": "BielonIMG/4.jpg",
+        "originalPath": "bielon-fighter/docs/4.jpg",
+        "sha1": "d7590bb474dd",
+        "sizeBytes": 9242
+      },
+      {
+        "skippedPath": "BielonIMG/5.jpg",
+        "originalPath": "bielon-fighter/docs/5.jpg",
+        "sha1": "b85d93cfca01",
+        "sizeBytes": 33915
+      },
+      {
+        "skippedPath": "BielonIMG/6.jpg",
+        "originalPath": "bielon-fighter/docs/6.jpg",
+        "sha1": "7d3ea5f0ccbb",
+        "sizeBytes": 25446
+      },
+      {
+        "skippedPath": "BielonIMG/7.jpg",
+        "originalPath": "bielon-fighter/docs/7.jpg",
+        "sha1": "98b683d36202",
+        "sizeBytes": 30546
+      },
+      {
+        "skippedPath": "BielonIMG/8.jpg",
+        "originalPath": "bielon-fighter/docs/8.jpg",
+        "sha1": "c2597cafc1ca",
+        "sizeBytes": 39384
+      },
+      {
+        "skippedPath": "BielonIMG/9.jpg",
+        "originalPath": "bielon-fighter/docs/9.jpg",
+        "sha1": "8d6e76deacc0",
+        "sizeBytes": 18346
+      },
       {
         "skippedPath": "g001/APPAREL/MOCKUPS/03_mockup_hoodie_studio_front.jpg",
         "originalPath": "g001/APPAREL/HOODIES/06_wizualizacja_produktu_hoodie.jpg",
@@ -105,6 +159,18 @@
         "sizeBytes": 91544
       },
       {
+        "skippedPath": "rolka-bielon-s002/assets/poster.jpg",
+        "originalPath": "BielonS002/miniatura.jpg",
+        "sha1": "eb7320bb9aa0",
+        "sizeBytes": 239448
+      },
+      {
+        "skippedPath": "rolka-bielon-s002/assets/rolka.mp4",
+        "originalPath": "BielonS002/rolka_final.mp4",
+        "sha1": "f32383c99286",
+        "sizeBytes": 10438723
+      },
+      {
         "skippedPath": "s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
         "originalPath": "BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
         "sha1": "2e3d9e2e0844",
@@ -121,12 +187,6 @@
         "originalPath": "s003/PRECIZION - W otchłani pustki.mp3",
         "sha1": "96bd8a383674",
         "sizeBytes": 3973393
-      },
-      {
-        "skippedPath": "w10/output/miniatura.jpg",
-        "originalPath": "rolka-bielon/assets/poster.jpg",
-        "sha1": "21974fac3d49",
-        "sizeBytes": 257046
       },
       {
         "skippedPath": "WYNIKI_30_UJEC/CONTACT_SHEET.jpg",
@@ -148,34 +208,34 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 83,
-      "GRAPHIC DESIGN": 113,
+      "PHOTOGRAPHY": 87,
+      "GRAPHIC DESIGN": 131,
       "DIGITAL ART": 29,
-      "VIDEO": 43,
+      "VIDEO": 45,
       "MUSIC & AUDIO": 2,
       "ANIMATION": 2,
       "LOGOS & BRANDING": 77,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 60,
+      "DOCUMENTS": 65,
       "PRESENTATIONS": 1,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
-      "JPG": 133,
-      "MD": 10,
-      "MP4": 45,
-      "PNG": 73,
+      "JPG": 136,
+      "MD": 14,
+      "PNG": 92,
+      "MP4": 47,
+      "TXT": 54,
       "SVG": 58,
       "PDF": 7,
       "PSD": 4,
       "WEBP": 25,
-      "TXT": 53,
       "MP3": 2
     },
     "mediaTypeCounts": {
-      "image": 289,
-      "document": 70,
-      "video": 45,
+      "image": 311,
+      "document": 75,
+      "video": 47,
       "design": 4,
       "audio": 2
     }
@@ -267,43 +327,206 @@
       ]
     },
     {
-      "id": "proj_f8cd2cf18d",
-      "title": "BIELONIMG",
-      "sourceDir": "BielonIMG",
-      "rootFolder": "BielonIMG",
-      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/BielonIMG",
-      "description": "Katalog źródłowy BielonIMG — 9 plików (JPG) o łącznym rozmiarze 234 KB.",
-      "fileCount": 9,
-      "totalBytes": 239998,
-      "totalSizeFormatted": "234 KB",
+      "id": "proj_cad7083774",
+      "title": "BIELON-FIGHTER — docs",
+      "sourceDir": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/bielon-fighter/docs",
+      "description": "Katalog źródłowy bielon-fighter/docs — 11 plików (JPG, MD) o łącznym rozmiarze 250 KB.",
+      "fileCount": 11,
+      "totalBytes": 256030,
+      "totalSizeFormatted": "250 KB",
       "categories": [
-        "PHOTOGRAPHY"
+        "PHOTOGRAPHY",
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image",
+        "document"
+      ],
+      "filterGroups": [
+        "images",
+        "documents"
+      ],
+      "extensions": [
+        "JPG",
+        "MD"
+      ],
+      "lastModified": "2026-12-02T20:52:16Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_33b8a5c102af.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_33b8a5c102af",
+      "assetIds": [
+        "m_33b8a5c102af",
+        "m_0623636548b5",
+        "m_7de596d87411",
+        "m_17fd357cd505",
+        "m_f334f1b9a8b5",
+        "m_f6012f85a7c7",
+        "m_a86ca79ecd7e",
+        "m_0b4b1a041167",
+        "m_1bfc1181d80f",
+        "m_ce242f73351b",
+        "m_3bde909500d9"
+      ]
+    },
+    {
+      "id": "proj_8d3728a583",
+      "title": "BIELON-FIGHTER — refs",
+      "sourceDir": "bielon-fighter/refs",
+      "rootFolder": "bielon-fighter",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/bielon-fighter/refs",
+      "description": "Katalog źródłowy bielon-fighter/refs — 8 plików (JPG, PNG) o łącznym rozmiarze 16 MB.",
+      "fileCount": 8,
+      "totalBytes": 16636195,
+      "totalSizeFormatted": "16 MB",
+      "categories": [
+        "PHOTOGRAPHY",
+        "GRAPHIC DESIGN"
       ],
       "primaryCategory": "PHOTOGRAPHY",
       "mediaTypes": [
         "image"
       ],
       "filterGroups": [
-        "images"
+        "images",
+        "graphics"
       ],
       "extensions": [
-        "JPG"
+        "JPG",
+        "PNG"
       ],
-      "lastModified": "2026-12-02T21:45:45+01:00",
-      "coverThumbnail": "../multimedia/thumbnails/m_79a84cd728a0.webp",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_2490d3fee1e2.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
-      "coverAssetId": "m_79a84cd728a0",
+      "coverAssetId": "m_2490d3fee1e2",
       "assetIds": [
-        "m_79a84cd728a0",
-        "m_996bf663e4b2",
-        "m_69e8d30e85e8",
-        "m_9cc8cbf397a4",
-        "m_5d9d8c24f9fe",
-        "m_353d0e7b0e9f",
-        "m_3ed9e32db38c",
-        "m_e7bd6f239f0b",
-        "m_d64fa926def3"
+        "m_2490d3fee1e2",
+        "m_1dbcafb5507e",
+        "m_1c117ac4e36a",
+        "m_6ec71ccabb90",
+        "m_db6e9e5eb498",
+        "m_c30a56499e69",
+        "m_f7e4d256cf58",
+        "m_32f191aa2e4c"
+      ]
+    },
+    {
+      "id": "proj_a647224e95",
+      "title": "BIELON-FIGHTER — toon",
+      "sourceDir": "bielon-fighter/toon",
+      "rootFolder": "bielon-fighter",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/bielon-fighter/toon",
+      "description": "Katalog źródłowy bielon-fighter/toon — 3 pliki (JPG, MD) o łącznym rozmiarze 467 KB.",
+      "fileCount": 3,
+      "totalBytes": 477715,
+      "totalSizeFormatted": "467 KB",
+      "categories": [
+        "PHOTOGRAPHY",
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image",
+        "document"
+      ],
+      "filterGroups": [
+        "images",
+        "documents"
+      ],
+      "extensions": [
+        "JPG",
+        "MD"
+      ],
+      "lastModified": "2026-12-02T21:09:59Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_3b97688724dc.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_3b97688724dc",
+      "assetIds": [
+        "m_3b97688724dc",
+        "m_2f436d5387df",
+        "m_32883527d73e"
+      ]
+    },
+    {
+      "id": "proj_7b11ba24d8",
+      "title": "BIELON-FIGHTER — toon · refs",
+      "sourceDir": "bielon-fighter/toon/refs",
+      "rootFolder": "bielon-fighter",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/bielon-fighter/toon/refs",
+      "description": "Katalog źródłowy bielon-fighter/toon/refs — 8 plików (PNG) o łącznym rozmiarze 14 MB.",
+      "fileCount": 8,
+      "totalBytes": 14634189,
+      "totalSizeFormatted": "14 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-02T21:09:59Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_2ebd660f2f3e.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_2ebd660f2f3e",
+      "assetIds": [
+        "m_2ebd660f2f3e",
+        "m_4c19988b16f3",
+        "m_851dc77b417a",
+        "m_edc12633ce3f",
+        "m_65362760ed68",
+        "m_04b2d2528144",
+        "m_d2871ffd8dca",
+        "m_ebcb7d20b606"
+      ]
+    },
+    {
+      "id": "proj_9023b0d62c",
+      "title": "BIELON-FIGHTER — toon · refs ·  candidates",
+      "sourceDir": "bielon-fighter/toon/refs/_candidates",
+      "rootFolder": "bielon-fighter",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/bielon-fighter/toon/refs/_candidates",
+      "description": "Katalog źródłowy bielon-fighter/toon/refs/_candidates — 4 pliki (PNG) o łącznym rozmiarze 5.3 MB.",
+      "fileCount": 4,
+      "totalBytes": 5541739,
+      "totalSizeFormatted": "5.3 MB",
+      "categories": [
+        "GRAPHIC DESIGN",
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-02T21:09:59Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_27cfd821b715.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_27cfd821b715",
+      "assetIds": [
+        "m_27cfd821b715",
+        "m_5bfacfb9254b",
+        "m_f2f08ce6c6ba",
+        "m_2a0b1e37feea"
       ]
     },
     {
@@ -336,6 +559,50 @@
       "coverAssetId": "m_d3753a752951",
       "assetIds": [
         "m_d3753a752951"
+      ]
+    },
+    {
+      "id": "proj_3070ccf4d1",
+      "title": "BIELONS002",
+      "sourceDir": "BielonS002",
+      "rootFolder": "BielonS002",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/BielonS002",
+      "description": "Katalog źródłowy BielonS002 — 4 pliki (MP4, JPG, TXT) o łącznym rozmiarze 13 MB.",
+      "fileCount": 4,
+      "totalBytes": 13559639,
+      "totalSizeFormatted": "13 MB",
+      "categories": [
+        "VIDEO",
+        "GRAPHIC DESIGN",
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "VIDEO",
+      "mediaTypes": [
+        "video",
+        "image",
+        "document"
+      ],
+      "filterGroups": [
+        "videos",
+        "images",
+        "graphics",
+        "documents"
+      ],
+      "extensions": [
+        "MP4",
+        "JPG",
+        "TXT"
+      ],
+      "lastModified": "2026-12-03T00:15:05+01:00",
+      "coverThumbnail": "../multimedia/thumbnails/m_ca988c6bd863.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_ca988c6bd863",
+      "assetIds": [
+        "m_fdf14fadb798",
+        "m_ca988c6bd863",
+        "m_33f8cfe4fe86",
+        "m_690cb98e6a0e"
       ]
     },
     {
@@ -1269,7 +1536,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-02T20:46:11.695Z",
+      "lastModified": "2026-12-03T00:08:39.511Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -2140,7 +2407,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-02T20:46:12.108Z",
+      "lastModified": "2026-12-03T00:08:39.990Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -2735,23 +3002,23 @@
       "projectTitle": "LAZZA — Website (8 Designs × 7 Farbwelten)"
     },
     {
-      "id": "m_79a84cd728a0",
+      "id": "m_33b8a5c102af",
       "title": "1",
       "fileName": "1.jpg",
-      "relPath": "BielonIMG/1.jpg",
-      "url": "../BielonIMG/1.jpg",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/1.jpg",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/1.jpg",
-      "dirPath": "BielonIMG",
-      "rootFolder": "BielonIMG",
+      "relPath": "bielon-fighter/docs/1.jpg",
+      "url": "../bielon-fighter/docs/1.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/1.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/1.jpg",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
       "ext": "jpg",
       "mediaType": "image",
       "sizeBytes": 24893,
       "sizeFormatted": "24 KB",
       "sha1": "5b845e46d760",
-      "lastModified": "2026-12-02T21:45:45+01:00",
-      "thumbnail": "../multimedia/thumbnails/m_79a84cd728a0.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_79a84cd728a0.webp",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_33b8a5c102af.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_33b8a5c102af.webp",
       "previewSupported": true,
       "metadata": {
         "width": 400,
@@ -2762,27 +3029,27 @@
       "filterGroups": [
         "images"
       ],
-      "projectId": "proj_f8cd2cf18d",
-      "projectTitle": "BIELONIMG"
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
     },
     {
-      "id": "m_996bf663e4b2",
+      "id": "m_0623636548b5",
       "title": "2",
       "fileName": "2.jpg",
-      "relPath": "BielonIMG/2.jpg",
-      "url": "../BielonIMG/2.jpg",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/2.jpg",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/2.jpg",
-      "dirPath": "BielonIMG",
-      "rootFolder": "BielonIMG",
+      "relPath": "bielon-fighter/docs/2.jpg",
+      "url": "../bielon-fighter/docs/2.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/2.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/2.jpg",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
       "ext": "jpg",
       "mediaType": "image",
       "sizeBytes": 32899,
       "sizeFormatted": "32 KB",
       "sha1": "cb284b8f5238",
-      "lastModified": "2026-12-02T21:45:45+01:00",
-      "thumbnail": "../multimedia/thumbnails/m_996bf663e4b2.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_996bf663e4b2.webp",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_0623636548b5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0623636548b5.webp",
       "previewSupported": true,
       "metadata": {
         "width": 399,
@@ -2793,27 +3060,27 @@
       "filterGroups": [
         "images"
       ],
-      "projectId": "proj_f8cd2cf18d",
-      "projectTitle": "BIELONIMG"
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
     },
     {
-      "id": "m_69e8d30e85e8",
+      "id": "m_7de596d87411",
       "title": "3",
       "fileName": "3.jpg",
-      "relPath": "BielonIMG/3.jpg",
-      "url": "../BielonIMG/3.jpg",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/3.jpg",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/3.jpg",
-      "dirPath": "BielonIMG",
-      "rootFolder": "BielonIMG",
+      "relPath": "bielon-fighter/docs/3.jpg",
+      "url": "../bielon-fighter/docs/3.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/3.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/3.jpg",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
       "ext": "jpg",
       "mediaType": "image",
       "sizeBytes": 25327,
       "sizeFormatted": "25 KB",
       "sha1": "177db1e6090b",
-      "lastModified": "2026-12-02T21:45:45+01:00",
-      "thumbnail": "../multimedia/thumbnails/m_69e8d30e85e8.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_69e8d30e85e8.webp",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_7de596d87411.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7de596d87411.webp",
       "previewSupported": true,
       "metadata": {
         "width": 405,
@@ -2824,27 +3091,27 @@
       "filterGroups": [
         "images"
       ],
-      "projectId": "proj_f8cd2cf18d",
-      "projectTitle": "BIELONIMG"
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
     },
     {
-      "id": "m_9cc8cbf397a4",
+      "id": "m_17fd357cd505",
       "title": "4",
       "fileName": "4.jpg",
-      "relPath": "BielonIMG/4.jpg",
-      "url": "../BielonIMG/4.jpg",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/4.jpg",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/4.jpg",
-      "dirPath": "BielonIMG",
-      "rootFolder": "BielonIMG",
+      "relPath": "bielon-fighter/docs/4.jpg",
+      "url": "../bielon-fighter/docs/4.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/4.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/4.jpg",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
       "ext": "jpg",
       "mediaType": "image",
       "sizeBytes": 9242,
       "sizeFormatted": "9.0 KB",
       "sha1": "d7590bb474dd",
-      "lastModified": "2026-12-02T21:45:45+01:00",
-      "thumbnail": "../multimedia/thumbnails/m_9cc8cbf397a4.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_9cc8cbf397a4.webp",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_17fd357cd505.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_17fd357cd505.webp",
       "previewSupported": true,
       "metadata": {
         "width": 237,
@@ -2855,27 +3122,27 @@
       "filterGroups": [
         "images"
       ],
-      "projectId": "proj_f8cd2cf18d",
-      "projectTitle": "BIELONIMG"
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
     },
     {
-      "id": "m_5d9d8c24f9fe",
+      "id": "m_f334f1b9a8b5",
       "title": "5",
       "fileName": "5.jpg",
-      "relPath": "BielonIMG/5.jpg",
-      "url": "../BielonIMG/5.jpg",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/5.jpg",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/5.jpg",
-      "dirPath": "BielonIMG",
-      "rootFolder": "BielonIMG",
+      "relPath": "bielon-fighter/docs/5.jpg",
+      "url": "../bielon-fighter/docs/5.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/5.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/5.jpg",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
       "ext": "jpg",
       "mediaType": "image",
       "sizeBytes": 33915,
       "sizeFormatted": "33 KB",
       "sha1": "b85d93cfca01",
-      "lastModified": "2026-12-02T21:45:45+01:00",
-      "thumbnail": "../multimedia/thumbnails/m_5d9d8c24f9fe.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_5d9d8c24f9fe.webp",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_f334f1b9a8b5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f334f1b9a8b5.webp",
       "previewSupported": true,
       "metadata": {
         "width": 415,
@@ -2886,27 +3153,27 @@
       "filterGroups": [
         "images"
       ],
-      "projectId": "proj_f8cd2cf18d",
-      "projectTitle": "BIELONIMG"
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
     },
     {
-      "id": "m_353d0e7b0e9f",
+      "id": "m_f6012f85a7c7",
       "title": "6",
       "fileName": "6.jpg",
-      "relPath": "BielonIMG/6.jpg",
-      "url": "../BielonIMG/6.jpg",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/6.jpg",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/6.jpg",
-      "dirPath": "BielonIMG",
-      "rootFolder": "BielonIMG",
+      "relPath": "bielon-fighter/docs/6.jpg",
+      "url": "../bielon-fighter/docs/6.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/6.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/6.jpg",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
       "ext": "jpg",
       "mediaType": "image",
       "sizeBytes": 25446,
       "sizeFormatted": "25 KB",
       "sha1": "7d3ea5f0ccbb",
-      "lastModified": "2026-12-02T21:45:45+01:00",
-      "thumbnail": "../multimedia/thumbnails/m_353d0e7b0e9f.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_353d0e7b0e9f.webp",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_f6012f85a7c7.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f6012f85a7c7.webp",
       "previewSupported": true,
       "metadata": {
         "width": 399,
@@ -2917,27 +3184,27 @@
       "filterGroups": [
         "images"
       ],
-      "projectId": "proj_f8cd2cf18d",
-      "projectTitle": "BIELONIMG"
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
     },
     {
-      "id": "m_3ed9e32db38c",
+      "id": "m_a86ca79ecd7e",
       "title": "7",
       "fileName": "7.jpg",
-      "relPath": "BielonIMG/7.jpg",
-      "url": "../BielonIMG/7.jpg",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/7.jpg",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/7.jpg",
-      "dirPath": "BielonIMG",
-      "rootFolder": "BielonIMG",
+      "relPath": "bielon-fighter/docs/7.jpg",
+      "url": "../bielon-fighter/docs/7.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/7.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/7.jpg",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
       "ext": "jpg",
       "mediaType": "image",
       "sizeBytes": 30546,
       "sizeFormatted": "30 KB",
       "sha1": "98b683d36202",
-      "lastModified": "2026-12-02T21:45:45+01:00",
-      "thumbnail": "../multimedia/thumbnails/m_3ed9e32db38c.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_3ed9e32db38c.webp",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_a86ca79ecd7e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a86ca79ecd7e.webp",
       "previewSupported": true,
       "metadata": {
         "width": 335,
@@ -2948,27 +3215,27 @@
       "filterGroups": [
         "images"
       ],
-      "projectId": "proj_f8cd2cf18d",
-      "projectTitle": "BIELONIMG"
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
     },
     {
-      "id": "m_e7bd6f239f0b",
+      "id": "m_0b4b1a041167",
       "title": "8",
       "fileName": "8.jpg",
-      "relPath": "BielonIMG/8.jpg",
-      "url": "../BielonIMG/8.jpg",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/8.jpg",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/8.jpg",
-      "dirPath": "BielonIMG",
-      "rootFolder": "BielonIMG",
+      "relPath": "bielon-fighter/docs/8.jpg",
+      "url": "../bielon-fighter/docs/8.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/8.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/8.jpg",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
       "ext": "jpg",
       "mediaType": "image",
       "sizeBytes": 39384,
       "sizeFormatted": "38 KB",
       "sha1": "c2597cafc1ca",
-      "lastModified": "2026-12-02T21:45:45+01:00",
-      "thumbnail": "../multimedia/thumbnails/m_e7bd6f239f0b.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_e7bd6f239f0b.webp",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_0b4b1a041167.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0b4b1a041167.webp",
       "previewSupported": true,
       "metadata": {
         "width": 335,
@@ -2979,27 +3246,27 @@
       "filterGroups": [
         "images"
       ],
-      "projectId": "proj_f8cd2cf18d",
-      "projectTitle": "BIELONIMG"
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
     },
     {
-      "id": "m_d64fa926def3",
+      "id": "m_1bfc1181d80f",
       "title": "9",
       "fileName": "9.jpg",
-      "relPath": "BielonIMG/9.jpg",
-      "url": "../BielonIMG/9.jpg",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/9.jpg",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/9.jpg",
-      "dirPath": "BielonIMG",
-      "rootFolder": "BielonIMG",
+      "relPath": "bielon-fighter/docs/9.jpg",
+      "url": "../bielon-fighter/docs/9.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/9.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/9.jpg",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
       "ext": "jpg",
       "mediaType": "image",
       "sizeBytes": 18346,
       "sizeFormatted": "18 KB",
       "sha1": "8d6e76deacc0",
-      "lastModified": "2026-12-02T21:45:45+01:00",
-      "thumbnail": "../multimedia/thumbnails/m_d64fa926def3.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_d64fa926def3.webp",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_1bfc1181d80f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1bfc1181d80f.webp",
       "previewSupported": true,
       "metadata": {
         "width": 335,
@@ -3010,8 +3277,804 @@
       "filterGroups": [
         "images"
       ],
-      "projectId": "proj_f8cd2cf18d",
-      "projectTitle": "BIELONIMG"
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
+    },
+    {
+      "id": "m_ce242f73351b",
+      "title": "CHARACTER BIBLE",
+      "fileName": "CHARACTER_BIBLE.md",
+      "relPath": "bielon-fighter/docs/CHARACTER_BIBLE.md",
+      "url": "../bielon-fighter/docs/CHARACTER_BIBLE.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/CHARACTER_BIBLE.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/CHARACTER_BIBLE.md",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 7848,
+      "sizeFormatted": "7.7 KB",
+      "sha1": "25263f244881",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 110,
+        "wordCount": 1141,
+        "documentHeading": "BIELON — MMA FIGHTER · CHARACTER BIBLE",
+        "excerpt": "Wersja 1.0 · 2026-12-02 · pakiet pod Google Flow"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
+    },
+    {
+      "id": "m_3bde909500d9",
+      "title": "FLOW PROMPTS",
+      "fileName": "FLOW_PROMPTS.md",
+      "relPath": "bielon-fighter/docs/FLOW_PROMPTS.md",
+      "url": "../bielon-fighter/docs/FLOW_PROMPTS.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/docs/FLOW_PROMPTS.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/docs/FLOW_PROMPTS.md",
+      "dirPath": "bielon-fighter/docs",
+      "rootFolder": "bielon-fighter",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 8184,
+      "sizeFormatted": "8.0 KB",
+      "sha1": "69fee4387baa",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 157,
+        "wordCount": 1292,
+        "documentHeading": "GOOGLE FLOW — PROMPT PACK",
+        "excerpt": "Postać: ŁUKASZ „LUKAS” BIELON · wersja 1.0"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_cad7083774",
+      "projectTitle": "BIELON-FIGHTER — docs"
+    },
+    {
+      "id": "m_2490d3fee1e2",
+      "title": "SHEET CONTACT",
+      "fileName": "00_SHEET_CONTACT.jpg",
+      "relPath": "bielon-fighter/refs/00_SHEET_CONTACT.jpg",
+      "url": "../bielon-fighter/refs/00_SHEET_CONTACT.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/refs/00_SHEET_CONTACT.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/refs/00_SHEET_CONTACT.jpg",
+      "dirPath": "bielon-fighter/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 474619,
+      "sizeFormatted": "463 KB",
+      "sha1": "12e0835def92",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_2490d3fee1e2.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2490d3fee1e2.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1680,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_8d3728a583",
+      "projectTitle": "BIELON-FIGHTER — refs"
+    },
+    {
+      "id": "m_1dbcafb5507e",
+      "title": "master full body front",
+      "fileName": "01_master_full_body_front.png",
+      "relPath": "bielon-fighter/refs/01_master_full_body_front.png",
+      "url": "../bielon-fighter/refs/01_master_full_body_front.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/refs/01_master_full_body_front.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/refs/01_master_full_body_front.png",
+      "dirPath": "bielon-fighter/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2066368,
+      "sizeFormatted": "2.0 MB",
+      "sha1": "15a53be23012",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_1dbcafb5507e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1dbcafb5507e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 843,
+        "height": 1264,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8d3728a583",
+      "projectTitle": "BIELON-FIGHTER — refs"
+    },
+    {
+      "id": "m_1c117ac4e36a",
+      "title": "face front",
+      "fileName": "02_face_front.png",
+      "relPath": "bielon-fighter/refs/02_face_front.png",
+      "url": "../bielon-fighter/refs/02_face_front.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/refs/02_face_front.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/refs/02_face_front.png",
+      "dirPath": "bielon-fighter/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2478013,
+      "sizeFormatted": "2.4 MB",
+      "sha1": "882f3058a9d8",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_1c117ac4e36a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1c117ac4e36a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 843,
+        "height": 1264,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8d3728a583",
+      "projectTitle": "BIELON-FIGHTER — refs"
+    },
+    {
+      "id": "m_6ec71ccabb90",
+      "title": "face profile",
+      "fileName": "03_face_profile.png",
+      "relPath": "bielon-fighter/refs/03_face_profile.png",
+      "url": "../bielon-fighter/refs/03_face_profile.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/refs/03_face_profile.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/refs/03_face_profile.png",
+      "dirPath": "bielon-fighter/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2614045,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "0f5c2215478e",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_6ec71ccabb90.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6ec71ccabb90.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 843,
+        "height": 1264,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8d3728a583",
+      "projectTitle": "BIELON-FIGHTER — refs"
+    },
+    {
+      "id": "m_db6e9e5eb498",
+      "title": "full body back",
+      "fileName": "04_full_body_back.png",
+      "relPath": "bielon-fighter/refs/04_full_body_back.png",
+      "url": "../bielon-fighter/refs/04_full_body_back.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/refs/04_full_body_back.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/refs/04_full_body_back.png",
+      "dirPath": "bielon-fighter/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2200723,
+      "sizeFormatted": "2.1 MB",
+      "sha1": "7d9c14728e60",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_db6e9e5eb498.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_db6e9e5eb498.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 843,
+        "height": 1264,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8d3728a583",
+      "projectTitle": "BIELON-FIGHTER — refs"
+    },
+    {
+      "id": "m_c30a56499e69",
+      "title": "full body side",
+      "fileName": "05_full_body_side.png",
+      "relPath": "bielon-fighter/refs/05_full_body_side.png",
+      "url": "../bielon-fighter/refs/05_full_body_side.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/refs/05_full_body_side.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/refs/05_full_body_side.png",
+      "dirPath": "bielon-fighter/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2175329,
+      "sizeFormatted": "2.1 MB",
+      "sha1": "721fe407dba8",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_c30a56499e69.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c30a56499e69.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 843,
+        "height": 1264,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8d3728a583",
+      "projectTitle": "BIELON-FIGHTER — refs"
+    },
+    {
+      "id": "m_f7e4d256cf58",
+      "title": "gear gloves shorts",
+      "fileName": "07_gear_gloves_shorts.png",
+      "relPath": "bielon-fighter/refs/07_gear_gloves_shorts.png",
+      "url": "../bielon-fighter/refs/07_gear_gloves_shorts.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/refs/07_gear_gloves_shorts.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/refs/07_gear_gloves_shorts.png",
+      "dirPath": "bielon-fighter/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2322488,
+      "sizeFormatted": "2.2 MB",
+      "sha1": "50f422cc3c88",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_f7e4d256cf58.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f7e4d256cf58.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 843,
+        "height": 1264,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8d3728a583",
+      "projectTitle": "BIELON-FIGHTER — refs"
+    },
+    {
+      "id": "m_32f191aa2e4c",
+      "title": "fighting stance",
+      "fileName": "10_fighting_stance.png",
+      "relPath": "bielon-fighter/refs/10_fighting_stance.png",
+      "url": "../bielon-fighter/refs/10_fighting_stance.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/refs/10_fighting_stance.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/refs/10_fighting_stance.png",
+      "dirPath": "bielon-fighter/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2304610,
+      "sizeFormatted": "2.2 MB",
+      "sha1": "ba492db8b53a",
+      "lastModified": "2026-12-02T20:52:16Z",
+      "thumbnail": "../multimedia/thumbnails/m_32f191aa2e4c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_32f191aa2e4c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 843,
+        "height": 1264,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8d3728a583",
+      "projectTitle": "BIELON-FIGHTER — refs"
+    },
+    {
+      "id": "m_3b97688724dc",
+      "title": "SHEET CONTACT",
+      "fileName": "00_SHEET_CONTACT.jpg",
+      "relPath": "bielon-fighter/toon/00_SHEET_CONTACT.jpg",
+      "url": "../bielon-fighter/toon/00_SHEET_CONTACT.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/00_SHEET_CONTACT.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/00_SHEET_CONTACT.jpg",
+      "dirPath": "bielon-fighter/toon",
+      "rootFolder": "bielon-fighter",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 461820,
+      "sizeFormatted": "451 KB",
+      "sha1": "2ebf0e27e9d2",
+      "lastModified": "2026-12-02T21:09:59Z",
+      "thumbnail": "../multimedia/thumbnails/m_3b97688724dc.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3b97688724dc.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1720,
+        "height": 1200,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_a647224e95",
+      "projectTitle": "BIELON-FIGHTER — toon"
+    },
+    {
+      "id": "m_2f436d5387df",
+      "title": "CHARACTER BIBLE",
+      "fileName": "CHARACTER_BIBLE.md",
+      "relPath": "bielon-fighter/toon/CHARACTER_BIBLE.md",
+      "url": "../bielon-fighter/toon/CHARACTER_BIBLE.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/CHARACTER_BIBLE.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/CHARACTER_BIBLE.md",
+      "dirPath": "bielon-fighter/toon",
+      "rootFolder": "bielon-fighter",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 8315,
+      "sizeFormatted": "8.1 KB",
+      "sha1": "306f8a999c38",
+      "lastModified": "2026-12-02T21:09:59Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 132,
+        "wordCount": 1249,
+        "documentHeading": "BIELON — KRESKÓWKOWY ZAWODNIK MMA · CHARACTER BIBLE",
+        "excerpt": "Styl: The Simpsons × Futurama × PRIME MMA · wersja 1.0 · 2026-12-02"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_a647224e95",
+      "projectTitle": "BIELON-FIGHTER — toon"
+    },
+    {
+      "id": "m_32883527d73e",
+      "title": "FLOW PROMPTS TOON",
+      "fileName": "FLOW_PROMPTS_TOON.md",
+      "relPath": "bielon-fighter/toon/FLOW_PROMPTS_TOON.md",
+      "url": "../bielon-fighter/toon/FLOW_PROMPTS_TOON.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/FLOW_PROMPTS_TOON.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/FLOW_PROMPTS_TOON.md",
+      "dirPath": "bielon-fighter/toon",
+      "rootFolder": "bielon-fighter",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 7580,
+      "sizeFormatted": "7.4 KB",
+      "sha1": "35426d39056a",
+      "lastModified": "2026-12-02T21:01:27Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 165,
+        "wordCount": 1222,
+        "documentHeading": "GOOGLE FLOW — PROMPTY (wersja kreskówkowa)",
+        "excerpt": "Styl: The Simpsons × Futurama × PRIME MMA · 12 scen"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_a647224e95",
+      "projectTitle": "BIELON-FIGHTER — toon"
+    },
+    {
+      "id": "m_27cfd821b715",
+      "title": "cand A face front",
+      "fileName": "cand_A_face_front.png",
+      "relPath": "bielon-fighter/toon/refs/_candidates/cand_A_face_front.png",
+      "url": "../bielon-fighter/toon/refs/_candidates/cand_A_face_front.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/_candidates/cand_A_face_front.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/_candidates/cand_A_face_front.png",
+      "dirPath": "bielon-fighter/toon/refs/_candidates",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1560403,
+      "sizeFormatted": "1.5 MB",
+      "sha1": "2ea6e4efc2e8",
+      "lastModified": "2026-12-02T21:09:59Z",
+      "thumbnail": "../multimedia/thumbnails/m_27cfd821b715.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_27cfd821b715.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 917,
+        "height": 1152,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_9023b0d62c",
+      "projectTitle": "BIELON-FIGHTER — toon · refs ·  candidates"
+    },
+    {
+      "id": "m_5bfacfb9254b",
+      "title": "cand B face 3q",
+      "fileName": "cand_B_face_3q.png",
+      "relPath": "bielon-fighter/toon/refs/_candidates/cand_B_face_3q.png",
+      "url": "../bielon-fighter/toon/refs/_candidates/cand_B_face_3q.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/_candidates/cand_B_face_3q.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/_candidates/cand_B_face_3q.png",
+      "dirPath": "bielon-fighter/toon/refs/_candidates",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1369812,
+      "sizeFormatted": "1.3 MB",
+      "sha1": "2021fbeda37b",
+      "lastModified": "2026-12-02T21:09:59Z",
+      "thumbnail": "../multimedia/thumbnails/m_5bfacfb9254b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_5bfacfb9254b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 917,
+        "height": 1152,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_9023b0d62c",
+      "projectTitle": "BIELON-FIGHTER — toon · refs ·  candidates"
+    },
+    {
+      "id": "m_f2f08ce6c6ba",
+      "title": "cand C photo2 toon",
+      "fileName": "cand_C_photo2_toon.png",
+      "relPath": "bielon-fighter/toon/refs/_candidates/cand_C_photo2_toon.png",
+      "url": "../bielon-fighter/toon/refs/_candidates/cand_C_photo2_toon.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/_candidates/cand_C_photo2_toon.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/_candidates/cand_C_photo2_toon.png",
+      "dirPath": "bielon-fighter/toon/refs/_candidates",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1369604,
+      "sizeFormatted": "1.3 MB",
+      "sha1": "9668ffbc3fe7",
+      "lastModified": "2026-12-02T21:09:59Z",
+      "thumbnail": "../multimedia/thumbnails/m_f2f08ce6c6ba.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f2f08ce6c6ba.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 917,
+        "height": 1152,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_9023b0d62c",
+      "projectTitle": "BIELON-FIGHTER — toon · refs ·  candidates"
+    },
+    {
+      "id": "m_2a0b1e37feea",
+      "title": "cand D photo4 toon",
+      "fileName": "cand_D_photo4_toon.png",
+      "relPath": "bielon-fighter/toon/refs/_candidates/cand_D_photo4_toon.png",
+      "url": "../bielon-fighter/toon/refs/_candidates/cand_D_photo4_toon.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/_candidates/cand_D_photo4_toon.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/_candidates/cand_D_photo4_toon.png",
+      "dirPath": "bielon-fighter/toon/refs/_candidates",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1241920,
+      "sizeFormatted": "1.2 MB",
+      "sha1": "0122590a37a4",
+      "lastModified": "2026-12-02T21:09:59Z",
+      "thumbnail": "../multimedia/thumbnails/m_2a0b1e37feea.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2a0b1e37feea.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1091,
+        "height": 976,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_9023b0d62c",
+      "projectTitle": "BIELON-FIGHTER — toon · refs ·  candidates"
+    },
+    {
+      "id": "m_2ebd660f2f3e",
+      "title": "full body front",
+      "fileName": "01_full_body_front.png",
+      "relPath": "bielon-fighter/toon/refs/01_full_body_front.png",
+      "url": "../bielon-fighter/toon/refs/01_full_body_front.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/01_full_body_front.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/01_full_body_front.png",
+      "dirPath": "bielon-fighter/toon/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1585458,
+      "sizeFormatted": "1.5 MB",
+      "sha1": "d86f17a0daba",
+      "lastModified": "2026-12-02T21:09:59Z",
+      "thumbnail": "../multimedia/thumbnails/m_2ebd660f2f3e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2ebd660f2f3e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 912,
+        "height": 1146,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b11ba24d8",
+      "projectTitle": "BIELON-FIGHTER — toon · refs"
+    },
+    {
+      "id": "m_4c19988b16f3",
+      "title": "face front",
+      "fileName": "02_face_front.png",
+      "relPath": "bielon-fighter/toon/refs/02_face_front.png",
+      "url": "../bielon-fighter/toon/refs/02_face_front.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/02_face_front.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/02_face_front.png",
+      "dirPath": "bielon-fighter/toon/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1809224,
+      "sizeFormatted": "1.7 MB",
+      "sha1": "bb1ad855e53b",
+      "lastModified": "2026-12-02T21:09:59Z",
+      "thumbnail": "../multimedia/thumbnails/m_4c19988b16f3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4c19988b16f3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 912,
+        "height": 1146,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b11ba24d8",
+      "projectTitle": "BIELON-FIGHTER — toon · refs"
+    },
+    {
+      "id": "m_851dc77b417a",
+      "title": "face three quarter",
+      "fileName": "03_face_three_quarter.png",
+      "relPath": "bielon-fighter/toon/refs/03_face_three_quarter.png",
+      "url": "../bielon-fighter/toon/refs/03_face_three_quarter.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/03_face_three_quarter.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/03_face_three_quarter.png",
+      "dirPath": "bielon-fighter/toon/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2020621,
+      "sizeFormatted": "1.9 MB",
+      "sha1": "b3732acc0da3",
+      "lastModified": "2026-12-02T21:01:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_851dc77b417a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_851dc77b417a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 912,
+        "height": 1146,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b11ba24d8",
+      "projectTitle": "BIELON-FIGHTER — toon · refs"
+    },
+    {
+      "id": "m_edc12633ce3f",
+      "title": "face profile",
+      "fileName": "04_face_profile.png",
+      "relPath": "bielon-fighter/toon/refs/04_face_profile.png",
+      "url": "../bielon-fighter/toon/refs/04_face_profile.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/04_face_profile.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/04_face_profile.png",
+      "dirPath": "bielon-fighter/toon/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 980848,
+      "sizeFormatted": "958 KB",
+      "sha1": "7d76a3d75b91",
+      "lastModified": "2026-12-02T21:09:59Z",
+      "thumbnail": "../multimedia/thumbnails/m_edc12633ce3f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_edc12633ce3f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 912,
+        "height": 1146,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b11ba24d8",
+      "projectTitle": "BIELON-FIGHTER — toon · refs"
+    },
+    {
+      "id": "m_65362760ed68",
+      "title": "full body back",
+      "fileName": "05_full_body_back.png",
+      "relPath": "bielon-fighter/toon/refs/05_full_body_back.png",
+      "url": "../bielon-fighter/toon/refs/05_full_body_back.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/05_full_body_back.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/05_full_body_back.png",
+      "dirPath": "bielon-fighter/toon/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2041332,
+      "sizeFormatted": "1.9 MB",
+      "sha1": "f0b31cb27875",
+      "lastModified": "2026-12-02T21:01:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_65362760ed68.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_65362760ed68.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 912,
+        "height": 1146,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b11ba24d8",
+      "projectTitle": "BIELON-FIGHTER — toon · refs"
+    },
+    {
+      "id": "m_04b2d2528144",
+      "title": "fighting stance",
+      "fileName": "07_fighting_stance.png",
+      "relPath": "bielon-fighter/toon/refs/07_fighting_stance.png",
+      "url": "../bielon-fighter/toon/refs/07_fighting_stance.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/07_fighting_stance.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/07_fighting_stance.png",
+      "dirPath": "bielon-fighter/toon/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1907633,
+      "sizeFormatted": "1.8 MB",
+      "sha1": "c1a878cb80b6",
+      "lastModified": "2026-12-02T21:09:59Z",
+      "thumbnail": "../multimedia/thumbnails/m_04b2d2528144.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_04b2d2528144.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 912,
+        "height": 1146,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b11ba24d8",
+      "projectTitle": "BIELON-FIGHTER — toon · refs"
+    },
+    {
+      "id": "m_d2871ffd8dca",
+      "title": "gloves closeup",
+      "fileName": "08_gloves_closeup.png",
+      "relPath": "bielon-fighter/toon/refs/08_gloves_closeup.png",
+      "url": "../bielon-fighter/toon/refs/08_gloves_closeup.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/08_gloves_closeup.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/08_gloves_closeup.png",
+      "dirPath": "bielon-fighter/toon/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2315928,
+      "sizeFormatted": "2.2 MB",
+      "sha1": "a64150fc8523",
+      "lastModified": "2026-12-02T21:01:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_d2871ffd8dca.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d2871ffd8dca.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 912,
+        "height": 1146,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b11ba24d8",
+      "projectTitle": "BIELON-FIGHTER — toon · refs"
+    },
+    {
+      "id": "m_ebcb7d20b606",
+      "title": "shorts logos",
+      "fileName": "09_shorts_logos.png",
+      "relPath": "bielon-fighter/toon/refs/09_shorts_logos.png",
+      "url": "../bielon-fighter/toon/refs/09_shorts_logos.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/bielon-fighter/toon/refs/09_shorts_logos.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/bielon-fighter/toon/refs/09_shorts_logos.png",
+      "dirPath": "bielon-fighter/toon/refs",
+      "rootFolder": "bielon-fighter",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1973145,
+      "sizeFormatted": "1.9 MB",
+      "sha1": "ae94ca2dcb4d",
+      "lastModified": "2026-12-02T21:01:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_ebcb7d20b606.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ebcb7d20b606.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 912,
+        "height": 1146,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b11ba24d8",
+      "projectTitle": "BIELON-FIGHTER — toon · refs"
     },
     {
       "id": "m_d3753a752951",
@@ -3046,6 +4109,137 @@
       ],
       "projectId": "proj_f15203b551",
       "projectTitle": "BIELONS001"
+    },
+    {
+      "id": "m_fdf14fadb798",
+      "title": "BielonS002",
+      "fileName": "BielonS002.mp4",
+      "relPath": "BielonS002/BielonS002.mp4",
+      "url": "../BielonS002/BielonS002.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonS002/BielonS002.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonS002/BielonS002.mp4",
+      "dirPath": "BielonS002",
+      "rootFolder": "BielonS002",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 2879927,
+      "sizeFormatted": "2.7 MB",
+      "sha1": "020cb53a0c37",
+      "lastModified": "2026-12-03T00:15:05+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_fdf14fadb798.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_fdf14fadb798.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 22.29,
+        "bitrateKbps": 1033,
+        "videoCodec": "h264",
+        "width": 720,
+        "height": 1280,
+        "fps": 30
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_3070ccf4d1",
+      "projectTitle": "BIELONS002"
+    },
+    {
+      "id": "m_ca988c6bd863",
+      "title": "miniatura",
+      "fileName": "miniatura.jpg",
+      "relPath": "BielonS002/miniatura.jpg",
+      "url": "../BielonS002/miniatura.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonS002/miniatura.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonS002/miniatura.jpg",
+      "dirPath": "BielonS002",
+      "rootFolder": "BielonS002",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 239448,
+      "sizeFormatted": "234 KB",
+      "sha1": "eb7320bb9aa0",
+      "lastModified": "2026-12-03T00:02:13Z",
+      "thumbnail": "../multimedia/thumbnails/m_ca988c6bd863.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ca988c6bd863.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1080,
+        "height": 1920,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_3070ccf4d1",
+      "projectTitle": "BIELONS002"
+    },
+    {
+      "id": "m_33f8cfe4fe86",
+      "title": "render log",
+      "fileName": "render_log.txt",
+      "relPath": "BielonS002/render_log.txt",
+      "url": "../BielonS002/render_log.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonS002/render_log.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonS002/render_log.txt",
+      "dirPath": "BielonS002",
+      "rootFolder": "BielonS002",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1541,
+      "sizeFormatted": "1.5 KB",
+      "sha1": "a5d0c49cc5cf",
+      "lastModified": "2026-12-03T00:02:13Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 32,
+        "wordCount": 213,
+        "excerpt": "RENDER LOG — BielonS002 / rolkafinal.mp4"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_3070ccf4d1",
+      "projectTitle": "BIELONS002"
+    },
+    {
+      "id": "m_690cb98e6a0e",
+      "title": "rolka final",
+      "fileName": "rolka_final.mp4",
+      "relPath": "BielonS002/rolka_final.mp4",
+      "url": "../BielonS002/rolka_final.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonS002/rolka_final.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonS002/rolka_final.mp4",
+      "dirPath": "BielonS002",
+      "rootFolder": "BielonS002",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 10438723,
+      "sizeFormatted": "10.0 MB",
+      "sha1": "f32383c99286",
+      "lastModified": "2026-12-03T00:02:13Z",
+      "thumbnail": "../multimedia/thumbnails/m_690cb98e6a0e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_690cb98e6a0e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 21.37,
+        "bitrateKbps": 3908,
+        "videoCodec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "fps": 30
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_3070ccf4d1",
+      "projectTitle": "BIELONS002"
     },
     {
       "id": "m_dc6e910433d1",
@@ -9251,7 +10445,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-02T20:46:11.694Z",
+      "lastModified": "2026-12-03T00:08:39.511Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -9411,7 +10605,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-02T20:46:11.695Z",
+      "lastModified": "2026-12-03T00:08:39.511Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -12917,7 +14111,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-02T20:46:12.108Z",
+      "lastModified": "2026-12-03T00:08:39.990Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
