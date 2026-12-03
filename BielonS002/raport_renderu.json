@@ -1,0 +1,38 @@
+{
+  "source": "BielonS002/BielonS002.mp4",
+  "srt": "BielonS002/BielonS002.srt",
+  "source_meta": {
+    "width": 720,
+    "height": 1280,
+    "fps": 30.0,
+    "duration": 22.29,
+    "has_audio": true
+  },
+  "output": "/home/user/01/BielonS002/rolka_final.mp4",
+  "output_res": [
+    1080,
+    1920
+  ],
+  "output_fps": 30.0,
+  "crop": {
+    "x": 0,
+    "y": 0,
+    "w": 720,
+    "h": 1280
+  },
+  "caption_y": 1440,
+  "caption_y_percent": 75.0,
+  "caption_groups": 15,
+  "caption_face_collisions": 0,
+  "hero_captions": 2,
+  "light_sweeps": 5,
+  "duration_out": 21.4,
+  "sync_notes": [],
+  "segments": [
+    [
+      0.89,
+      22.29
+    ]
+  ],
+  "grading": "hqdn3d+unsharp+eq(contrast 1.055/sat 1.07)+colorbalance+vignette"
+}
