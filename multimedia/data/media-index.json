@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T08:08:04.542Z",
+  "generatedAt": "2026-12-03T08:32:24.270Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 439,
-    "totalProjects": 61,
-    "totalBytes": 447182138,
-    "totalSizeFormatted": "426 MB",
+    "totalFiles": 440,
+    "totalProjects": 62,
+    "totalBytes": 447300665,
+    "totalSizeFormatted": "427 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -209,7 +209,7 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 87,
-      "GRAPHIC DESIGN": 131,
+      "GRAPHIC DESIGN": 132,
       "DIGITAL ART": 29,
       "VIDEO": 45,
       "MUSIC & AUDIO": 2,
@@ -221,20 +221,20 @@
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
+      "PDF": 8,
       "JPG": 136,
       "MD": 14,
       "PNG": 92,
       "MP4": 47,
       "TXT": 54,
       "SVG": 58,
-      "PDF": 7,
       "PSD": 4,
       "WEBP": 25,
       "MP3": 2
     },
     "mediaTypeCounts": {
+      "document": 76,
       "image": 311,
-      "document": 75,
       "video": 47,
       "design": 4,
       "audio": 2
@@ -254,6 +254,39 @@
     "OTHER CREATIVE WORK"
   ],
   "projects": [
+    {
+      "id": "proj_106185f9c1",
+      "title": "02 — PDF",
+      "sourceDir": "02/PDF",
+      "rootFolder": "02",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/02/PDF",
+      "description": "Katalog źródłowy 02/PDF — 1 plik (PDF) o łącznym rozmiarze 116 KB.",
+      "fileCount": 1,
+      "totalBytes": 118527,
+      "totalSizeFormatted": "116 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents",
+        "graphics"
+      ],
+      "extensions": [
+        "PDF"
+      ],
+      "lastModified": "2026-12-03T08:30:42Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_f162c335b4fb.webp",
+      "coverMediaType": "document",
+      "coverExt": "pdf",
+      "coverAssetId": "m_f162c335b4fb",
+      "assetIds": [
+        "m_f162c335b4fb"
+      ]
+    },
     {
       "id": "proj_494094247e",
       "title": "LAZZA — Website (8 Designs × 7 Farbwelten)",
@@ -1536,7 +1569,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-03T08:07:26.249Z",
+      "lastModified": "2026-12-03T08:31:51.002Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -2407,7 +2440,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-03T08:07:26.738Z",
+      "lastModified": "2026-12-03T08:31:51.401Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -2689,6 +2722,38 @@
     }
   ],
   "items": [
+    {
+      "id": "m_f162c335b4fb",
+      "title": "KATALOG SKILLS",
+      "fileName": "KATALOG_SKILLS.pdf",
+      "relPath": "02/PDF/KATALOG_SKILLS.pdf",
+      "url": "../02/PDF/KATALOG_SKILLS.pdf",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/02/PDF/KATALOG_SKILLS.pdf",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/02/PDF/KATALOG_SKILLS.pdf",
+      "dirPath": "02/PDF",
+      "rootFolder": "02",
+      "ext": "pdf",
+      "mediaType": "document",
+      "sizeBytes": 118527,
+      "sizeFormatted": "116 KB",
+      "sha1": "2e33d71366bc",
+      "lastModified": "2026-12-03T08:30:42Z",
+      "thumbnail": "../multimedia/thumbnails/m_f162c335b4fb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f162c335b4fb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "pageCount": 9,
+        "width": 595,
+        "height": 842
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "documents",
+        "graphics"
+      ],
+      "projectId": "proj_106185f9c1",
+      "projectTitle": "02 — PDF"
+    },
     {
       "id": "m_33a6ff0e4127",
       "title": "baklava",
@@ -10445,7 +10510,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-03T08:07:26.248Z",
+      "lastModified": "2026-12-03T08:31:51.002Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -10605,7 +10670,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-03T08:07:26.249Z",
+      "lastModified": "2026-12-03T08:31:51.002Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -14111,7 +14176,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-03T08:07:26.738Z",
+      "lastModified": "2026-12-03T08:31:51.401Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
