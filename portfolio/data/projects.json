@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-03T00:07:43.012Z",
+  "generatedAt": "2026-12-03T00:08:00.005Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 32,
-    "publishedCount": 31,
+    "totalDetected": 33,
+    "publishedCount": 32,
     "unpublishedCount": 1,
-    "thumbnailsCount": 32,
+    "thumbnailsCount": 33,
     "skippedDirectories": [
       {
         "folder": "bielon-fighter",
@@ -22,10 +22,6 @@
       },
       {
         "folder": "BielonS002",
-        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
-      },
-      {
-        "folder": "PRIME_MMA_LUKASZ_BIELON",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       },
       {
@@ -458,6 +454,185 @@
       "lastUpdated": "2026-12-02T00:57:41+00:00"
     },
     {
+      "folder": "PRIME_MMA_LUKASZ_BIELON",
+      "displayCode": "PRIME_MMA_LUKASZ_BIELON",
+      "title": "Łukasz „Lukas” Bielon — character research i reference sheets | PRIME MMA",
+      "description": "Kompletny research i wizualne materiały robocze Łukasza Bielona: arkusz A–G, animacje 2.5D, oryginalne miniatury źródłowe, 30 promptów Google Flow i storyboardi. AI-assisted; identity i prawa niepotwierdzone.",
+      "url": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON",
+      "thumbnail": "portfolio/thumbnails/PRIME_MMA_LUKASZ_BIELON.webp",
+      "thumbnailFallback": "portfolio/thumbnails/PRIME_MMA_LUKASZ_BIELON.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Integracje z API i danymi",
+        "Odtwarzacz multimediów i sesji"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        }
+      ],
+      "structure": [
+        {
+          "name": "01_RESEARCH/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 26,
+          "children": [
+            "athlete_profile.txt",
+            "company_profile.txt",
+            "research_report.txt",
+            "sources.txt"
+          ]
+        },
+        {
+          "name": "02_REFERENCE_IMAGES/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 360,
+          "children": [
+            "action",
+            "body",
+            "face"
+          ]
+        },
+        {
+          "name": "03_CHARACTER_SHEET/",
+          "type": "dir",
+          "fileCount": 20,
+          "sizeKB": 59588,
+          "children": [
+            "animated_reference",
+            "character_identity.txt",
+            "character_master_prompt.txt",
+            "original_references",
+            "reference_sheet"
+          ]
+        },
+        {
+          "name": "04_STYLE_GUIDE/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 6,
+          "children": [
+            "colors.txt",
+            "environments.txt",
+            "lighting.txt",
+            "visual_style.txt"
+          ]
+        },
+        {
+          "name": "05_GOOGLE_FLOW/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 100,
+          "children": [
+            "30_scene_prompts.txt",
+            "camera_movements.txt",
+            "character_prompts.txt",
+            "negative_prompts.txt",
+            "scene_consistency_guide.txt"
+          ]
+        },
+        {
+          "name": "06_STORYBOARD/",
+          "type": "dir",
+          "fileCount": 34,
+          "sizeKB": 246,
+          "children": [
+            "portfolio_scenes.js",
+            "production_order.txt",
+            "scene_list.txt",
+            "scenes.json",
+            "storyboard"
+          ]
+        },
+        {
+          "name": "07_FINAL_REPORT/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 13,
+          "children": [
+            "missing_materials.txt",
+            "research_summary.txt",
+            "usage_notes.txt"
+          ]
+        },
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 24,
+          "sizeKB": 2359,
+          "children": [
+            "site"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 20
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 2,
+        "jsonFiles": 3,
+        "totalFiles": 99,
+        "totalSizeKB": 62362,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-02T19:19:49+00:00"
+    },
+    {
       "folder": "rolka-bielon",
       "displayCode": "ROLKA-BIELON",
       "title": "ROLKA — BielonS001 | 9:16, napisy ASS, 1080×1920",
@@ -587,7 +762,7 @@
       "statusLabel": "Niedostępny online",
       "verifiedOnline": false,
       "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-03T00:07:20.955Z"
+      "lastUpdated": "2026-12-03T00:07:53+00:00"
     },
     {
       "folder": "ujecia",

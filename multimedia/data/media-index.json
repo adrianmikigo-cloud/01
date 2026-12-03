@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-02T19:20:59.018Z",
+  "generatedAt": "2026-12-02T20:47:01.911Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 364,
-    "totalProjects": 48,
-    "totalBytes": 306944085,
-    "totalSizeFormatted": "293 MB",
+    "totalFiles": 410,
+    "totalProjects": 56,
+    "totalBytes": 396316629,
+    "totalSizeFormatted": "378 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -36,7 +36,7 @@
       "www32",
       "www33"
     ],
-    "duplicatesSkippedCount": 14,
+    "duplicatesSkippedCount": 16,
     "duplicatesSkipped": [
       {
         "skippedPath": "g001/APPAREL/MOCKUPS/03_mockup_hoodie_studio_front.jpg",
@@ -99,6 +99,12 @@
         "sizeBytes": 53478
       },
       {
+        "skippedPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals-preview.webp",
+        "originalPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals-animation-poster.webp",
+        "sha1": "2b5f40369af2",
+        "sizeBytes": 91544
+      },
+      {
         "skippedPath": "s010/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
         "originalPath": "BielonS001/FDownloader.Net_AQMLNSITNahERo7Egsoh6BjUmMHpv9cTTlBS78E_6aJ0TpFnMklH7D8Jy7NO0-Z2JRlMsf-VOVY6vmcx70OtOrHKmXs8J0el8Eg4svJa2Q_720p_(HD).mp4",
         "sha1": "2e3d9e2e0844",
@@ -115,6 +121,12 @@
         "originalPath": "s003/PRECIZION - W otchłani pustki.mp3",
         "sha1": "96bd8a383674",
         "sizeBytes": 3973393
+      },
+      {
+        "skippedPath": "w10/output/miniatura.jpg",
+        "originalPath": "rolka-bielon/assets/poster.jpg",
+        "sha1": "21974fac3d49",
+        "sizeBytes": 257046
       },
       {
         "skippedPath": "WYNIKI_30_UJEC/CONTACT_SHEET.jpg",
@@ -136,34 +148,34 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 64,
-      "GRAPHIC DESIGN": 98,
-      "DIGITAL ART": 18,
-      "VIDEO": 42,
+      "PHOTOGRAPHY": 83,
+      "GRAPHIC DESIGN": 113,
+      "DIGITAL ART": 29,
+      "VIDEO": 43,
       "MUSIC & AUDIO": 2,
-      "ANIMATION": 0,
+      "ANIMATION": 2,
       "LOGOS & BRANDING": 77,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 62,
+      "DOCUMENTS": 60,
       "PRESENTATIONS": 1,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
-      "JPG": 116,
-      "MD": 9,
-      "MP4": 42,
-      "PNG": 64,
+      "JPG": 133,
+      "MD": 10,
+      "MP4": 45,
+      "PNG": 73,
       "SVG": 58,
       "PDF": 7,
       "PSD": 4,
-      "WEBP": 9,
+      "WEBP": 25,
       "TXT": 53,
       "MP3": 2
     },
     "mediaTypeCounts": {
-      "image": 247,
-      "document": 69,
-      "video": 42,
+      "image": 289,
+      "document": 70,
+      "video": 45,
       "design": 4,
       "audio": 2
     }
@@ -252,6 +264,46 @@
         "m_b98838a89f7c",
         "m_d5da0593a5fd",
         "m_bbb378388768"
+      ]
+    },
+    {
+      "id": "proj_f8cd2cf18d",
+      "title": "BIELONIMG",
+      "sourceDir": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/BielonIMG",
+      "description": "Katalog źródłowy BielonIMG — 9 plików (JPG) o łącznym rozmiarze 234 KB.",
+      "fileCount": 9,
+      "totalBytes": 239998,
+      "totalSizeFormatted": "234 KB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "coverThumbnail": "../multimedia/thumbnails/m_79a84cd728a0.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_79a84cd728a0",
+      "assetIds": [
+        "m_79a84cd728a0",
+        "m_996bf663e4b2",
+        "m_69e8d30e85e8",
+        "m_9cc8cbf397a4",
+        "m_5d9d8c24f9fe",
+        "m_353d0e7b0e9f",
+        "m_3ed9e32db38c",
+        "m_e7bd6f239f0b",
+        "m_d64fa926def3"
       ]
     },
     {
@@ -1217,7 +1269,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-02T19:20:29.502Z",
+      "lastModified": "2026-12-02T20:46:11.695Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1535,14 +1587,15 @@
       "totalBytes": 10416,
       "totalSizeFormatted": "10 KB",
       "categories": [
-        "DOCUMENTS"
+        "DIGITAL ART"
       ],
-      "primaryCategory": "DOCUMENTS",
+      "primaryCategory": "DIGITAL ART",
       "mediaTypes": [
         "document"
       ],
       "filterGroups": [
-        "documents"
+        "documents",
+        "graphics"
       ],
       "extensions": [
         "TXT"
@@ -1558,35 +1611,124 @@
       ]
     },
     {
+      "id": "proj_2d55f15352",
+      "title": "BIELON — ANIMOWANE ARKUSZE",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference — 2 pliki (MP4, WEBP) o łącznym rozmiarze 20 MB.",
+      "fileCount": 2,
+      "totalBytes": 21095378,
+      "totalSizeFormatted": "20 MB",
+      "categories": [
+        "ANIMATION"
+      ],
+      "primaryCategory": "ANIMATION",
+      "mediaTypes": [
+        "video",
+        "image"
+      ],
+      "filterGroups": [
+        "videos",
+        "animations",
+        "images"
+      ],
+      "extensions": [
+        "MP4",
+        "WEBP"
+      ],
+      "lastModified": "2026-12-02T19:32:56Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_278668897808.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_278668897808",
+      "assetIds": [
+        "m_ed8b98016831",
+        "m_278668897808"
+      ]
+    },
+    {
+      "id": "proj_55e9fb2657",
+      "title": "BIELON — ORYGINALNE ZDJĘCIA ŹRÓDŁOWE",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references — 4 pliki (MP4, WEBP, JPG, PNG) o łącznym rozmiarze 17 MB.",
+      "fileCount": 4,
+      "totalBytes": 18169532,
+      "totalSizeFormatted": "17 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "video",
+        "image"
+      ],
+      "filterGroups": [
+        "videos",
+        "images"
+      ],
+      "extensions": [
+        "MP4",
+        "WEBP",
+        "JPG",
+        "PNG"
+      ],
+      "lastModified": "2026-12-02T19:32:56Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_b2eab751bfec.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_b2eab751bfec",
+      "assetIds": [
+        "m_5e9e916c4d94",
+        "m_b2eab751bfec",
+        "m_1adc65e6fd2a",
+        "m_08afadc11698"
+      ]
+    },
+    {
       "id": "proj_e8db5b2472",
-      "title": "PRIME_MMA_LUKASZ_BIELON — 03 CHARACTER SHEET · reference sheet",
+      "title": "BIELON — ARKUSZ POSTACI A–G",
       "sourceDir": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
       "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
-      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet — 1 plik (TXT) o łącznym rozmiarze 1.7 KB.",
-      "fileCount": 1,
-      "totalBytes": 1693,
-      "totalSizeFormatted": "1.7 KB",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet — 9 plików (PNG, TXT) o łącznym rozmiarze 20 MB.",
+      "fileCount": 9,
+      "totalBytes": 21371433,
+      "totalSizeFormatted": "20 MB",
       "categories": [
-        "DOCUMENTS"
+        "DIGITAL ART"
       ],
-      "primaryCategory": "DOCUMENTS",
+      "primaryCategory": "DIGITAL ART",
       "mediaTypes": [
+        "image",
         "document"
       ],
       "filterGroups": [
+        "images",
+        "graphics",
         "documents"
       ],
       "extensions": [
+        "PNG",
         "TXT"
       ],
-      "lastModified": "2026-12-02T19:19:49Z",
-      "coverThumbnail": null,
-      "coverMediaType": "document",
-      "coverExt": "txt",
-      "coverAssetId": "m_2dd0dd05ce5c",
+      "lastModified": "2026-12-02T19:32:56Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_85ba3674f12b.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_85ba3674f12b",
       "assetIds": [
-        "m_2dd0dd05ce5c"
+        "m_85ba3674f12b",
+        "m_3de3df5e1b13",
+        "m_96241a75e5e6",
+        "m_52c878e311cb",
+        "m_9f6ae7e287d8",
+        "m_e7fc92f0828e",
+        "m_2dd0dd05ce5c",
+        "m_3d6f93415f50",
+        "m_2ea6327d4077"
       ]
     },
     {
@@ -1789,6 +1931,161 @@
       ]
     },
     {
+      "id": "proj_f67436c0bc",
+      "title": "PRIME_MMA_LUKASZ_BIELON — assets · site",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/assets/site — 9 plików (WEBP, JPG) o łącznym rozmiarze 909 KB.",
+      "fileCount": 9,
+      "totalBytes": 930664,
+      "totalSizeFormatted": "909 KB",
+      "categories": [
+        "GRAPHIC DESIGN",
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP",
+        "JPG"
+      ],
+      "lastModified": "2026-12-02T19:55:17Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_4a8a9765983f.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_4a8a9765983f",
+      "assetIds": [
+        "m_4a8a9765983f",
+        "m_685c0c165118",
+        "m_de2c9e1b2bef",
+        "m_88af1ea0e844",
+        "m_54299f89ee44",
+        "m_ed9dd8184ed4",
+        "m_41b29102b7e8",
+        "m_0dbbb40f30d9",
+        "m_6fe9faea0b80"
+      ]
+    },
+    {
+      "id": "proj_7f9a50b9eb",
+      "title": "PRIME_MMA_LUKASZ_BIELON — assets · site · originals",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/assets/site/originals",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/assets/site/originals — 4 pliki (JPG) o łącznym rozmiarze 719 KB.",
+      "fileCount": 4,
+      "totalBytes": 736114,
+      "totalSizeFormatted": "719 KB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-02T19:55:17Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_4281477af447.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_4281477af447",
+      "assetIds": [
+        "m_4281477af447",
+        "m_f00af55c0a6f",
+        "m_730d753b8b62",
+        "m_fa7c3ac5a0e8"
+      ]
+    },
+    {
+      "id": "proj_8f5a661177",
+      "title": "PRIME_MMA_LUKASZ_BIELON — assets · site · sections",
+      "sourceDir": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/PRIME_MMA_LUKASZ_BIELON/assets/site/sections",
+      "description": "Katalog źródłowy PRIME_MMA_LUKASZ_BIELON/assets/site/sections — 7 plików (WEBP) o łącznym rozmiarze 602 KB.",
+      "fileCount": 7,
+      "totalBytes": 616096,
+      "totalSizeFormatted": "602 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP"
+      ],
+      "lastModified": "2026-12-02T19:55:17Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_94e7e38109d9.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_94e7e38109d9",
+      "assetIds": [
+        "m_94e7e38109d9",
+        "m_d45c5110e5f9",
+        "m_3ce6b28ac254",
+        "m_4dae359e3bdd",
+        "m_cefd75845124",
+        "m_c9daf71c9c6e",
+        "m_4994b5b75bae"
+      ]
+    },
+    {
+      "id": "proj_7b380b5ebe",
+      "title": "ROLKA-BIELON — assets",
+      "sourceDir": "rolka-bielon/assets",
+      "rootFolder": "rolka-bielon",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/rolka-bielon/assets",
+      "description": "Katalog źródłowy rolka-bielon/assets — 2 pliki (JPG, MP4) o łącznym rozmiarze 25 MB.",
+      "fileCount": 2,
+      "totalBytes": 26210535,
+      "totalSizeFormatted": "25 MB",
+      "categories": [
+        "GRAPHIC DESIGN",
+        "VIDEO"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics",
+        "videos"
+      ],
+      "extensions": [
+        "JPG",
+        "MP4"
+      ],
+      "lastModified": "2026-12-02T19:36:36Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_58509c7e302b.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_58509c7e302b",
+      "assetIds": [
+        "m_58509c7e302b",
+        "m_d532568842c5"
+      ]
+    },
+    {
       "id": "proj_75a5ff66b9",
       "title": "S001",
       "sourceDir": "s001",
@@ -1843,7 +2140,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-02T19:20:29.925Z",
+      "lastModified": "2026-12-02T20:46:12.108Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -2022,6 +2319,38 @@
         "m_d8cd5ffb411f",
         "m_cc9a5c64ff98",
         "m_327509bc8697"
+      ]
+    },
+    {
+      "id": "proj_513ab39fca",
+      "title": "w10 — rolka 9:16 z napisami (BielonS001)",
+      "sourceDir": "w10",
+      "rootFolder": "w10",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/w10",
+      "description": "Gotowa rolka: w10/output/rolkafinal.mp4 + napisyfinal.srt, napisystylowane.ass, miniatura.jpg.",
+      "fileCount": 1,
+      "totalBytes": 4487,
+      "totalSizeFormatted": "4.4 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-02T19:30:50Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_8d64750fc9e9",
+      "assetIds": [
+        "m_8d64750fc9e9"
       ]
     },
     {
@@ -2404,6 +2733,285 @@
       ],
       "projectId": "proj_494094247e",
       "projectTitle": "LAZZA — Website (8 Designs × 7 Farbwelten)"
+    },
+    {
+      "id": "m_79a84cd728a0",
+      "title": "1",
+      "fileName": "1.jpg",
+      "relPath": "BielonIMG/1.jpg",
+      "url": "../BielonIMG/1.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/1.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/1.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 24893,
+      "sizeFormatted": "24 KB",
+      "sha1": "5b845e46d760",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_79a84cd728a0.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_79a84cd728a0.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 400,
+        "height": 500,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_996bf663e4b2",
+      "title": "2",
+      "fileName": "2.jpg",
+      "relPath": "BielonIMG/2.jpg",
+      "url": "../BielonIMG/2.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/2.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/2.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 32899,
+      "sizeFormatted": "32 KB",
+      "sha1": "cb284b8f5238",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_996bf663e4b2.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_996bf663e4b2.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 399,
+        "height": 501,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_69e8d30e85e8",
+      "title": "3",
+      "fileName": "3.jpg",
+      "relPath": "BielonIMG/3.jpg",
+      "url": "../BielonIMG/3.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/3.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/3.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 25327,
+      "sizeFormatted": "25 KB",
+      "sha1": "177db1e6090b",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_69e8d30e85e8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_69e8d30e85e8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 405,
+        "height": 493,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_9cc8cbf397a4",
+      "title": "4",
+      "fileName": "4.jpg",
+      "relPath": "BielonIMG/4.jpg",
+      "url": "../BielonIMG/4.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/4.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/4.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 9242,
+      "sizeFormatted": "9.0 KB",
+      "sha1": "d7590bb474dd",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_9cc8cbf397a4.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_9cc8cbf397a4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 237,
+        "height": 212,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_5d9d8c24f9fe",
+      "title": "5",
+      "fileName": "5.jpg",
+      "relPath": "BielonIMG/5.jpg",
+      "url": "../BielonIMG/5.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/5.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/5.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 33915,
+      "sizeFormatted": "33 KB",
+      "sha1": "b85d93cfca01",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_5d9d8c24f9fe.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_5d9d8c24f9fe.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 415,
+        "height": 739,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_353d0e7b0e9f",
+      "title": "6",
+      "fileName": "6.jpg",
+      "relPath": "BielonIMG/6.jpg",
+      "url": "../BielonIMG/6.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/6.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/6.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 25446,
+      "sizeFormatted": "25 KB",
+      "sha1": "7d3ea5f0ccbb",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_353d0e7b0e9f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_353d0e7b0e9f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 399,
+        "height": 501,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_3ed9e32db38c",
+      "title": "7",
+      "fileName": "7.jpg",
+      "relPath": "BielonIMG/7.jpg",
+      "url": "../BielonIMG/7.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/7.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/7.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 30546,
+      "sizeFormatted": "30 KB",
+      "sha1": "98b683d36202",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_3ed9e32db38c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3ed9e32db38c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 335,
+        "height": 597,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_e7bd6f239f0b",
+      "title": "8",
+      "fileName": "8.jpg",
+      "relPath": "BielonIMG/8.jpg",
+      "url": "../BielonIMG/8.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/8.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/8.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 39384,
+      "sizeFormatted": "38 KB",
+      "sha1": "c2597cafc1ca",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_e7bd6f239f0b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e7bd6f239f0b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 335,
+        "height": 597,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
+    },
+    {
+      "id": "m_d64fa926def3",
+      "title": "9",
+      "fileName": "9.jpg",
+      "relPath": "BielonIMG/9.jpg",
+      "url": "../BielonIMG/9.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/BielonIMG/9.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/BielonIMG/9.jpg",
+      "dirPath": "BielonIMG",
+      "rootFolder": "BielonIMG",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 18346,
+      "sizeFormatted": "18 KB",
+      "sha1": "8d6e76deacc0",
+      "lastModified": "2026-12-02T21:45:45+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_d64fa926def3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d64fa926def3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 335,
+        "height": 597,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f8cd2cf18d",
+      "projectTitle": "BIELONIMG"
     },
     {
       "id": "m_d3753a752951",
@@ -8643,7 +9251,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-02T19:20:29.502Z",
+      "lastModified": "2026-12-02T20:46:11.694Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -8803,7 +9411,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-02T19:20:29.502Z",
+      "lastModified": "2026-12-02T20:46:11.695Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -9586,6 +10194,73 @@
       "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 02 REFERENCE IMAGES · face"
     },
     {
+      "id": "m_ed8b98016831",
+      "title": "CHARACTER REFERENCE SHEET ANIMATED",
+      "fileName": "CHARACTER_REFERENCE_SHEET_ANIMATED.mp4",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference/CHARACTER_REFERENCE_SHEET_ANIMATED.mp4",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference/CHARACTER_REFERENCE_SHEET_ANIMATED.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference/CHARACTER_REFERENCE_SHEET_ANIMATED.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference/CHARACTER_REFERENCE_SHEET_ANIMATED.mp4",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 8008532,
+      "sizeFormatted": "7.6 MB",
+      "sha1": "b26c7804212a",
+      "lastModified": "2026-12-02T19:32:56Z",
+      "thumbnail": "../multimedia/thumbnails/m_ed8b98016831.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ed8b98016831.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 16,
+        "bitrateKbps": 4004,
+        "videoCodec": "h264",
+        "width": 2048,
+        "height": 2048,
+        "fps": 24
+      },
+      "category": "ANIMATION",
+      "filterGroups": [
+        "videos",
+        "animations"
+      ],
+      "projectId": "proj_2d55f15352",
+      "projectTitle": "BIELON — ANIMOWANE ARKUSZE"
+    },
+    {
+      "id": "m_278668897808",
+      "title": "CHARACTER REFERENCE SHEET ANIMATED",
+      "fileName": "CHARACTER_REFERENCE_SHEET_ANIMATED.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference/CHARACTER_REFERENCE_SHEET_ANIMATED.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference/CHARACTER_REFERENCE_SHEET_ANIMATED.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference/CHARACTER_REFERENCE_SHEET_ANIMATED.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference/CHARACTER_REFERENCE_SHEET_ANIMATED.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/animated_reference",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 13086846,
+      "sizeFormatted": "12 MB",
+      "sha1": "93d389a7100b",
+      "lastModified": "2026-12-02T19:32:56Z",
+      "thumbnail": "../multimedia/thumbnails/m_278668897808.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_278668897808.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1536,
+        "height": 1536,
+        "colorMode": "RGBA"
+      },
+      "category": "ANIMATION",
+      "filterGroups": [
+        "images",
+        "animations"
+      ],
+      "projectId": "proj_2d55f15352",
+      "projectTitle": "BIELON — ANIMOWANE ARKUSZE"
+    },
+    {
       "id": "m_ae76a5fd5801",
       "title": "character identity",
       "fileName": "character_identity.txt",
@@ -9609,9 +10284,10 @@
         "wordCount": 768,
         "excerpt": "CHARACTER IDENTITY — ŁUKASZ \"LUKAS\" BIELON"
       },
-      "category": "DOCUMENTS",
+      "category": "DIGITAL ART",
       "filterGroups": [
-        "documents"
+        "documents",
+        "graphics"
       ],
       "projectId": "proj_0db31942bf",
       "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 03 CHARACTER SHEET"
@@ -9640,12 +10316,332 @@
         "wordCount": 516,
         "excerpt": "CHARACTER MASTER PROMPT — GOOGLE FLOW / VEO"
       },
-      "category": "DOCUMENTS",
+      "category": "DIGITAL ART",
       "filterGroups": [
-        "documents"
+        "documents",
+        "graphics"
       ],
       "projectId": "proj_0db31942bf",
       "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 03 CHARACTER SHEET"
+    },
+    {
+      "id": "m_5e9e916c4d94",
+      "title": "ORIGINAL PHOTOS ANIMATED",
+      "fileName": "ORIGINAL_PHOTOS_ANIMATED.mp4",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_ANIMATED.mp4",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_ANIMATED.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_ANIMATED.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_ANIMATED.mp4",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 4870982,
+      "sizeFormatted": "4.6 MB",
+      "sha1": "0f5a095a45fa",
+      "lastModified": "2026-12-02T19:32:56Z",
+      "thumbnail": "../multimedia/thumbnails/m_5e9e916c4d94.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_5e9e916c4d94.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 12,
+        "bitrateKbps": 3247,
+        "videoCodec": "h264",
+        "width": 2048,
+        "height": 1600,
+        "fps": 24
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_55e9fb2657",
+      "projectTitle": "BIELON — ORYGINALNE ZDJĘCIA ŹRÓDŁOWE"
+    },
+    {
+      "id": "m_b2eab751bfec",
+      "title": "ORIGINAL PHOTOS ANIMATED",
+      "fileName": "ORIGINAL_PHOTOS_ANIMATED.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_ANIMATED.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_ANIMATED.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_ANIMATED.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_ANIMATED.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 8606914,
+      "sizeFormatted": "8.2 MB",
+      "sha1": "72e531f80021",
+      "lastModified": "2026-12-02T19:32:56Z",
+      "thumbnail": "../multimedia/thumbnails/m_b2eab751bfec.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b2eab751bfec.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1280,
+        "height": 1000,
+        "colorMode": "RGBA"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_55e9fb2657",
+      "projectTitle": "BIELON — ORYGINALNE ZDJĘCIA ŹRÓDŁOWE"
+    },
+    {
+      "id": "m_1adc65e6fd2a",
+      "title": "ORIGINAL PHOTOS REFERENCE SHEET",
+      "fileName": "ORIGINAL_PHOTOS_REFERENCE_SHEET.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_REFERENCE_SHEET.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_REFERENCE_SHEET.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_REFERENCE_SHEET.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_REFERENCE_SHEET.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 1606489,
+      "sizeFormatted": "1.5 MB",
+      "sha1": "a7247674fbfa",
+      "lastModified": "2026-12-02T19:32:56Z",
+      "thumbnail": "../multimedia/thumbnails/m_1adc65e6fd2a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1adc65e6fd2a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 4096,
+        "height": 3200,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_55e9fb2657",
+      "projectTitle": "BIELON — ORYGINALNE ZDJĘCIA ŹRÓDŁOWE"
+    },
+    {
+      "id": "m_08afadc11698",
+      "title": "ORIGINAL PHOTOS REFERENCE SHEET",
+      "fileName": "ORIGINAL_PHOTOS_REFERENCE_SHEET.png",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_REFERENCE_SHEET.png",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_REFERENCE_SHEET.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_REFERENCE_SHEET.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references/ORIGINAL_PHOTOS_REFERENCE_SHEET.png",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/original_references",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3085147,
+      "sizeFormatted": "2.9 MB",
+      "sha1": "8492295c85a3",
+      "lastModified": "2026-12-02T19:32:56Z",
+      "thumbnail": "../multimedia/thumbnails/m_08afadc11698.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_08afadc11698.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 4096,
+        "height": 3200,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_55e9fb2657",
+      "projectTitle": "BIELON — ORYGINALNE ZDJĘCIA ŹRÓDŁOWE"
+    },
+    {
+      "id": "m_85ba3674f12b",
+      "title": "action poses",
+      "fileName": "action_poses.png",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/action_poses.png",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/action_poses.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/action_poses.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/action_poses.png",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1810093,
+      "sizeFormatted": "1.7 MB",
+      "sha1": "cb77fd304d2f",
+      "lastModified": "2026-12-02T19:25:25Z",
+      "thumbnail": "../multimedia/thumbnails/m_85ba3674f12b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_85ba3674f12b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1024,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "DIGITAL ART",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e8db5b2472",
+      "projectTitle": "BIELON — ARKUSZ POSTACI A–G"
+    },
+    {
+      "id": "m_3de3df5e1b13",
+      "title": "CHARACTER REFERENCE SHEET",
+      "fileName": "CHARACTER_REFERENCE_SHEET.png",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/CHARACTER_REFERENCE_SHEET.png",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/CHARACTER_REFERENCE_SHEET.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/CHARACTER_REFERENCE_SHEET.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/CHARACTER_REFERENCE_SHEET.png",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 7454017,
+      "sizeFormatted": "7.1 MB",
+      "sha1": "6831a7ddc41b",
+      "lastModified": "2026-12-02T19:32:56Z",
+      "thumbnail": "../multimedia/thumbnails/m_3de3df5e1b13.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3de3df5e1b13.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 4096,
+        "height": 4096,
+        "colorMode": "RGB"
+      },
+      "category": "DIGITAL ART",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e8db5b2472",
+      "projectTitle": "BIELON — ARKUSZ POSTACI A–G"
+    },
+    {
+      "id": "m_96241a75e5e6",
+      "title": "clothing refs",
+      "fileName": "clothing_refs.png",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/clothing_refs.png",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/clothing_refs.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/clothing_refs.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/clothing_refs.png",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1904092,
+      "sizeFormatted": "1.8 MB",
+      "sha1": "e7c854153e5d",
+      "lastModified": "2026-12-02T19:25:25Z",
+      "thumbnail": "../multimedia/thumbnails/m_96241a75e5e6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_96241a75e5e6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1024,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "DIGITAL ART",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e8db5b2472",
+      "projectTitle": "BIELON — ARKUSZ POSTACI A–G"
+    },
+    {
+      "id": "m_52c878e311cb",
+      "title": "expressions",
+      "fileName": "expressions.png",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/expressions.png",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/expressions.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/expressions.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/expressions.png",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2338386,
+      "sizeFormatted": "2.2 MB",
+      "sha1": "03ac3fb9bb8c",
+      "lastModified": "2026-12-02T19:25:25Z",
+      "thumbnail": "../multimedia/thumbnails/m_52c878e311cb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_52c878e311cb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1024,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "DIGITAL ART",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e8db5b2472",
+      "projectTitle": "BIELON — ARKUSZ POSTACI A–G"
+    },
+    {
+      "id": "m_9f6ae7e287d8",
+      "title": "full body",
+      "fileName": "full_body.png",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/full_body.png",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/full_body.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/full_body.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/full_body.png",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1572181,
+      "sizeFormatted": "1.5 MB",
+      "sha1": "c6fca086097c",
+      "lastModified": "2026-12-02T19:25:25Z",
+      "thumbnail": "../multimedia/thumbnails/m_9f6ae7e287d8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_9f6ae7e287d8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1024,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "DIGITAL ART",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e8db5b2472",
+      "projectTitle": "BIELON — ARKUSZ POSTACI A–G"
+    },
+    {
+      "id": "m_e7fc92f0828e",
+      "title": "master front",
+      "fileName": "master_front.png",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/master_front.png",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/master_front.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/master_front.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/master_front.png",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2174183,
+      "sizeFormatted": "2.1 MB",
+      "sha1": "66599032afa2",
+      "lastModified": "2026-12-02T19:25:25Z",
+      "thumbnail": "../multimedia/thumbnails/m_e7fc92f0828e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e7fc92f0828e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1024,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "DIGITAL ART",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e8db5b2472",
+      "projectTitle": "BIELON — ARKUSZ POSTACI A–G"
     },
     {
       "id": "m_2dd0dd05ce5c",
@@ -9659,24 +10655,89 @@
       "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
       "ext": "txt",
       "mediaType": "document",
-      "sizeBytes": 1693,
-      "sizeFormatted": "1.7 KB",
-      "sha1": "9079d4b6b755",
-      "lastModified": "2026-12-02T19:19:49Z",
+      "sizeBytes": 1374,
+      "sizeFormatted": "1.3 KB",
+      "sha1": "0bdef571e36c",
+      "lastModified": "2026-12-02T19:32:56Z",
       "thumbnail": null,
       "thumbnailRepoPath": null,
       "previewSupported": true,
       "metadata": {
-        "lineCount": 26,
-        "wordCount": 232,
-        "excerpt": "CHARACTER REFERENCE SHEET — INSTRUKCJA UZUPEŁNIENIA"
+        "lineCount": 23,
+        "wordCount": 148,
+        "excerpt": "CHARACTER REFERENCE — ŁUKASZ \"LUKAS\" BIELON"
       },
-      "category": "DOCUMENTS",
+      "category": "DIGITAL ART",
       "filterGroups": [
-        "documents"
+        "documents",
+        "graphics"
       ],
       "projectId": "proj_e8db5b2472",
-      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 03 CHARACTER SHEET · reference sheet"
+      "projectTitle": "BIELON — ARKUSZ POSTACI A–G"
+    },
+    {
+      "id": "m_3d6f93415f50",
+      "title": "side profile",
+      "fileName": "side_profile.png",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/side_profile.png",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/side_profile.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/side_profile.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/side_profile.png",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2006074,
+      "sizeFormatted": "1.9 MB",
+      "sha1": "253b4f59995b",
+      "lastModified": "2026-12-02T19:25:25Z",
+      "thumbnail": "../multimedia/thumbnails/m_3d6f93415f50.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3d6f93415f50.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1024,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "DIGITAL ART",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e8db5b2472",
+      "projectTitle": "BIELON — ARKUSZ POSTACI A–G"
+    },
+    {
+      "id": "m_2ea6327d4077",
+      "title": "three quarter",
+      "fileName": "three_quarter.png",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/three_quarter.png",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/three_quarter.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/three_quarter.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet/three_quarter.png",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/03_CHARACTER_SHEET/reference_sheet",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2111033,
+      "sizeFormatted": "2.0 MB",
+      "sha1": "a5575d68edfe",
+      "lastModified": "2026-12-02T19:25:25Z",
+      "thumbnail": "../multimedia/thumbnails/m_2ea6327d4077.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2ea6327d4077.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1024,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "DIGITAL ART",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e8db5b2472",
+      "projectTitle": "BIELON — ARKUSZ POSTACI A–G"
     },
     {
       "id": "m_e433698edafc",
@@ -11043,6 +12104,706 @@
       "projectTitle": "PRIME_MMA_LUKASZ_BIELON — 07 FINAL REPORT"
     },
     {
+      "id": "m_4a8a9765983f",
+      "title": "animation poster video",
+      "fileName": "animation-poster-video.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/animation-poster-video.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/animation-poster-video.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/animation-poster-video.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/animation-poster-video.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 152552,
+      "sizeFormatted": "149 KB",
+      "sha1": "799e9d671b46",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_4a8a9765983f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4a8a9765983f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 2048,
+        "height": 2048,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_685c0c165118",
+      "title": "animation poster",
+      "fileName": "animation-poster.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/animation-poster.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/animation-poster.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/animation-poster.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/animation-poster.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 85990,
+      "sizeFormatted": "84 KB",
+      "sha1": "3480f3134d58",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_685c0c165118.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_685c0c165118.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1280,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_de2c9e1b2bef",
+      "title": "hero mobile",
+      "fileName": "hero-mobile.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 139260,
+      "sizeFormatted": "136 KB",
+      "sha1": "7384280e140b",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_de2c9e1b2bef.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_de2c9e1b2bef.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 945,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_88af1ea0e844",
+      "title": "hero mobile",
+      "fileName": "hero-mobile.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/hero-mobile.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 71648,
+      "sizeFormatted": "70 KB",
+      "sha1": "f9b1d887b24c",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_88af1ea0e844.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_88af1ea0e844.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 945,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_54299f89ee44",
+      "title": "hero",
+      "fileName": "hero.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/hero.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/hero.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/hero.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/hero.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 113332,
+      "sizeFormatted": "111 KB",
+      "sha1": "84ba58971e0a",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_54299f89ee44.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_54299f89ee44.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1200,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_ed9dd8184ed4",
+      "title": "hero",
+      "fileName": "hero.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/hero.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/hero.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/hero.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/hero.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 45942,
+      "sizeFormatted": "45 KB",
+      "sha1": "aa289888396e",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_ed9dd8184ed4.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ed9dd8184ed4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1200,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_4281477af447",
+      "title": "R01",
+      "fileName": "R01.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R01.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R01.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R01.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R01.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 67182,
+      "sizeFormatted": "66 KB",
+      "sha1": "4907c0cb8e18",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_4281477af447.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4281477af447.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 447,
+        "height": 400,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_7f9a50b9eb",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · originals"
+    },
+    {
+      "id": "m_f00af55c0a6f",
+      "title": "R02",
+      "fileName": "R02.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R02.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R02.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R02.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R02.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 32575,
+      "sizeFormatted": "32 KB",
+      "sha1": "b886b6e2075e",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_f00af55c0a6f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f00af55c0a6f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 261,
+        "height": 261,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_7f9a50b9eb",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · originals"
+    },
+    {
+      "id": "m_730d753b8b62",
+      "title": "R03",
+      "fileName": "R03.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R03.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R03.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R03.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R03.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 499539,
+      "sizeFormatted": "488 KB",
+      "sha1": "e3438f9c3547",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_730d753b8b62.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_730d753b8b62.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_7f9a50b9eb",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · originals"
+    },
+    {
+      "id": "m_fa7c3ac5a0e8",
+      "title": "R04",
+      "fileName": "R04.jpg",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R04.jpg",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R04.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R04.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/originals/R04.jpg",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 136818,
+      "sizeFormatted": "134 KB",
+      "sha1": "95b8edfddb37",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_fa7c3ac5a0e8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_fa7c3ac5a0e8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 675,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_7f9a50b9eb",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · originals"
+    },
+    {
+      "id": "m_41b29102b7e8",
+      "title": "originals animation poster video",
+      "fileName": "originals-animation-poster-video.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals-animation-poster-video.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/originals-animation-poster-video.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/originals-animation-poster-video.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/originals-animation-poster-video.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 152410,
+      "sizeFormatted": "149 KB",
+      "sha1": "7c4bd5b44de4",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_41b29102b7e8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_41b29102b7e8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 2048,
+        "height": 1600,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_0dbbb40f30d9",
+      "title": "originals animation poster",
+      "fileName": "originals-animation-poster.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals-animation-poster.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/originals-animation-poster.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/originals-animation-poster.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/originals-animation-poster.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 91544,
+      "sizeFormatted": "89 KB",
+      "sha1": "2b5f40369af2",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_0dbbb40f30d9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0dbbb40f30d9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1280,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_94e7e38109d9",
+      "title": "A",
+      "fileName": "A.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections/A.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/sections/A.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/A.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/A.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 111762,
+      "sizeFormatted": "109 KB",
+      "sha1": "a45e32cc9c05",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_94e7e38109d9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_94e7e38109d9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8f5a661177",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · sections"
+    },
+    {
+      "id": "m_d45c5110e5f9",
+      "title": "B",
+      "fileName": "B.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections/B.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/sections/B.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/B.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/B.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 90880,
+      "sizeFormatted": "89 KB",
+      "sha1": "5ccb898bfb29",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_d45c5110e5f9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d45c5110e5f9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8f5a661177",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · sections"
+    },
+    {
+      "id": "m_3ce6b28ac254",
+      "title": "C",
+      "fileName": "C.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections/C.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/sections/C.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/C.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/C.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 100248,
+      "sizeFormatted": "98 KB",
+      "sha1": "e1f35e293da5",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_3ce6b28ac254.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3ce6b28ac254.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8f5a661177",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · sections"
+    },
+    {
+      "id": "m_4dae359e3bdd",
+      "title": "D",
+      "fileName": "D.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections/D.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/sections/D.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/D.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/D.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 31676,
+      "sizeFormatted": "31 KB",
+      "sha1": "874220f23950",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_4dae359e3bdd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4dae359e3bdd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8f5a661177",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · sections"
+    },
+    {
+      "id": "m_cefd75845124",
+      "title": "E",
+      "fileName": "E.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections/E.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/sections/E.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/E.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/E.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 147784,
+      "sizeFormatted": "144 KB",
+      "sha1": "6399f809a077",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_cefd75845124.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_cefd75845124.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8f5a661177",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · sections"
+    },
+    {
+      "id": "m_c9daf71c9c6e",
+      "title": "F",
+      "fileName": "F.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections/F.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/sections/F.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/F.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/F.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 60934,
+      "sizeFormatted": "60 KB",
+      "sha1": "1a9965efabd0",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_c9daf71c9c6e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c9daf71c9c6e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8f5a661177",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · sections"
+    },
+    {
+      "id": "m_4994b5b75bae",
+      "title": "G",
+      "fileName": "G.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections/G.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/sections/G.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/G.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/sections/G.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sections",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 72812,
+      "sizeFormatted": "71 KB",
+      "sha1": "0f741bbf14b9",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_4994b5b75bae.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4994b5b75bae.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1000,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_8f5a661177",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site · sections"
+    },
+    {
+      "id": "m_6fe9faea0b80",
+      "title": "sheet preview",
+      "fileName": "sheet-preview.webp",
+      "relPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/sheet-preview.webp",
+      "url": "../PRIME_MMA_LUKASZ_BIELON/assets/site/sheet-preview.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/assets/site/sheet-preview.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/PRIME_MMA_LUKASZ_BIELON/assets/site/sheet-preview.webp",
+      "dirPath": "PRIME_MMA_LUKASZ_BIELON/assets/site",
+      "rootFolder": "PRIME_MMA_LUKASZ_BIELON",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 77986,
+      "sizeFormatted": "76 KB",
+      "sha1": "7d9dc829553e",
+      "lastModified": "2026-12-02T19:55:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_6fe9faea0b80.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6fe9faea0b80.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 1200,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f67436c0bc",
+      "projectTitle": "PRIME_MMA_LUKASZ_BIELON — assets · site"
+    },
+    {
+      "id": "m_58509c7e302b",
+      "title": "poster",
+      "fileName": "poster.jpg",
+      "relPath": "rolka-bielon/assets/poster.jpg",
+      "url": "../rolka-bielon/assets/poster.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/rolka-bielon/assets/poster.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/rolka-bielon/assets/poster.jpg",
+      "dirPath": "rolka-bielon/assets",
+      "rootFolder": "rolka-bielon",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 257046,
+      "sizeFormatted": "251 KB",
+      "sha1": "21974fac3d49",
+      "lastModified": "2026-12-02T19:36:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_58509c7e302b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_58509c7e302b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1080,
+        "height": 1920,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7b380b5ebe",
+      "projectTitle": "ROLKA-BIELON — assets"
+    },
+    {
+      "id": "m_d532568842c5",
+      "title": "rolka",
+      "fileName": "rolka.mp4",
+      "relPath": "rolka-bielon/assets/rolka.mp4",
+      "url": "../rolka-bielon/assets/rolka.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/rolka-bielon/assets/rolka.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/rolka-bielon/assets/rolka.mp4",
+      "dirPath": "rolka-bielon/assets",
+      "rootFolder": "rolka-bielon",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 25953489,
+      "sizeFormatted": "25 MB",
+      "sha1": "101bc1d53bf1",
+      "lastModified": "2026-12-02T19:36:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_d532568842c5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d532568842c5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 80.23,
+        "bitrateKbps": 2587,
+        "videoCodec": "h264",
+        "width": 1080,
+        "height": 1920,
+        "fps": 30
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_7b380b5ebe",
+      "projectTitle": "ROLKA-BIELON — assets"
+    },
+    {
       "id": "m_da0546edbd7f",
       "title": "PRECIZION GRAwitacja",
       "fileName": "PRECIZION - GRAwitacja.mp3",
@@ -11156,7 +12917,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-02T19:20:29.925Z",
+      "lastModified": "2026-12-02T20:46:12.108Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -12751,6 +14512,38 @@
       ],
       "projectId": "proj_52ac7aa890",
       "projectTitle": "W01"
+    },
+    {
+      "id": "m_8d64750fc9e9",
+      "title": "RAPORT ANALIZA",
+      "fileName": "RAPORT_ANALIZA.md",
+      "relPath": "w10/RAPORT_ANALIZA.md",
+      "url": "../w10/RAPORT_ANALIZA.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/w10/RAPORT_ANALIZA.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/w10/RAPORT_ANALIZA.md",
+      "dirPath": "w10",
+      "rootFolder": "w10",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 4487,
+      "sizeFormatted": "4.4 KB",
+      "sha1": "828fce19de13",
+      "lastModified": "2026-12-02T19:30:50Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 98,
+        "wordCount": 644,
+        "documentHeading": "BielonS001 — analiza materiału i status rolki",
+        "excerpt": "Struktura wizualna (klatki kontrolne w w10/demo/):"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_513ab39fca",
+      "projectTitle": "w10 — rolka 9:16 z napisami (BielonS001)"
     },
     {
       "id": "m_2b066f172c14",
