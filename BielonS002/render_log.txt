@@ -1,0 +1,32 @@
+RENDER LOG — BielonS002 / rolka_final.mp4
+==============================================
+data: 2026-12-02
+źródło: BielonS002/BielonS002.mp4 (720x1280, 30 fps, 22.29 s, AAC 44,1 kHz)
+napisy wejściowe: BielonS002/BielonS002.srt (5 cue, 42 słowa)
+
+MONTAŻ
+  segmenty (s): [[0.89, 22.29]] (bez wycinania — brak długich ciszy)
+  długość wynikowa: 21.4 s
+  fade in 0,28 s / fade out 0,55 s (obraz) oraz 0,20 s / 0,45 s (dźwięk)
+
+OBRAZ
+  źródło już 9:16 (720x1280) → crop 0,0,720,1280, skala 1080x1920 (lanczos), bez rozciągania
+  grading: hqdn3d+unsharp+eq(contrast 1.055/sat 1.07)+colorbalance+vignette
+  kurtyna górna (scrim): WYŁĄCZONA — źródło nie ma wypalonych napisów/logo, kadr zostaje czysty
+
+NAPISY
+  grupy dolne: 15 (Y=1440, 75.0% kadru, strefa bezpieczna)
+  kolizje z twarzą: 0
+  hasła górne: 2 („MUSISZ” 13,0 s, „DZIEŃ” 20,2 s)
+  light sweeps: 5 (delikatne, alpha &HB4/&HBC)
+  styl: Oswald Bold 132, biel + obrys 7 px + cień, słowa-klucze żółty/czerwony,
+        pop-up 106%→100%, glow pod hasłem, spójniki („I”) doklejone do sąsiedniej grupy
+
+AUDIO
+  highpass 90 Hz → afftdn (nr=6) → loudnorm I=-16 LUFS, TP=-1.5 → AAC 192 kb/s 48 kHz
+  pomiar: -15,7 LUFS, true peak -2,5 dBFS (bez przesterowania), bez muzyki dodanej
+
+QC
+  ffmpeg -f null: 0 błędów dekodowania, film odtwarza się do końca
+  1080x1920, 30 fps, H.264 High, AAC 48 kHz stereo, 5 cue / 42 słowa zgodne 1:1
+  twarz niezasłonięta (0 kolizji), napisy nad i pod kadrem, miniatura z realnej klatki 17,8 s
