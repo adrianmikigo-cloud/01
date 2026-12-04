@@ -275,3 +275,21 @@ h3 { font-size: 1.35rem; letter-spacing: -.02em; }
   html { scroll-behavior: auto; }
   *, *::before, *::after { transition-duration: .01ms !important; animation-duration: .01ms !important; }
 }
+/* 31—50: nowy rozdział */
+.premiere { display: grid; grid-template-columns: 1fr 1.1fr; gap: clamp(32px, 6vw, 90px); align-items: center; padding-block: 110px; }
+.premiere__copy h2 span { color: var(--accent); }
+.premiere__copy > p:not(.eyebrow) { color: var(--muted); max-width: 510px; margin: 24px 0; }
+.premiere__copy .premiere__note { font-size: .78rem; margin-top: 18px !important; }
+.premiere__tags { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 26px; }
+.premiere__tags span { border: 1px solid var(--line); border-radius: 999px; color: #d5c8b6; font-size: .72rem; padding: 6px 11px; }
+.premiere__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.premiere__screen { overflow: hidden; border: 1px solid rgba(232,184,109,.25); border-radius: var(--radius); background: var(--panel); box-shadow: var(--shadow); }
+.premiere__screen-top, .premiere__screen-bottom { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 16px 20px; font-size: .7rem; letter-spacing: .1em; color: var(--accent); }
+.premiere__screen-top span:last-child, .premiere__screen-bottom > span { color: var(--muted); }
+.premiere__screen video { width: 100%; aspect-ratio: 16 / 9; background: #000; }
+.premiere__screen-bottom div { display: grid; gap: 4px; }
+.premiere__screen-bottom strong { font-family: "Space Grotesk", sans-serif; color: var(--text); font-size: 1rem; letter-spacing: 0; }
+.premiere__screen-bottom small { color: var(--muted); }
+.chip--new:not(.is-active), .download-card--new { border-color: rgba(232,184,109,.55); color: var(--accent); }
+@media (max-width: 900px) { .premiere { grid-template-columns: 1fr; gap: 36px; } }
+@media (max-width: 680px) { .premiere { padding-block: 72px; } .premiere__actions .button { width: 100%; } .premiere__screen-top, .premiere__screen-bottom { padding: 13px; } }

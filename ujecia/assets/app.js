@@ -9,6 +9,8 @@
   const ASSET_BASE = new URL(".", scriptUrl);
   const SITE_BASE = new URL("../", ASSET_BASE);
   const MEDIA_BASE = new URL("../WYNIKI_30_UJEC/", SITE_BASE).href;
+  const NEW_MEDIA_BASE = new URL("nowe/", SITE_BASE).href;
+  const mediaUrl = (shot) => (shot.mediaDir === "nowe" ? NEW_MEDIA_BASE : MEDIA_BASE) + encodeURIComponent(shot.file);
   const SOURCE_BASE = new URL("../w01/", SITE_BASE).href;
   const THUMB_BASE = new URL("thumbs/", ASSET_BASE).href;
   const SOURCE_THUMB_BASE = new URL("source-thumbs/", ASSET_BASE).href;
@@ -67,7 +69,8 @@
   };
 
   function matches(shot) {
-    if (state.category !== "all" && shot.category !== state.category) return false;
+    if (state.category === "new" && shot.mediaDir !== "nowe") return false;
+    if (state.category !== "all" && state.category !== "new" && shot.category !== state.category) return false;
     if (state.orientation !== "all" && shot.orientation !== state.orientation) return false;
     if (!state.query) return true;
     const haystack = [
@@ -100,7 +103,7 @@
     preview.append(number, play, duration);
 
     const body = el("div", "card__body");
-    body.append(el("p", "card__category", shot.categoryName));
+    body.append(el("p", "card__category", `${shot.mediaDir === "nowe" ? "NOWE · " : ""}${shot.categoryName}`));
     body.append(el("h3", "card__title", shot.title));
 
     const footer = el("div", "card__footer");
@@ -108,7 +111,7 @@
     footer.append(el("span", "card__spec", `${orientation} · ${shot.audio ? "audio" : "bez audio"}`));
 
     const dl = el("a", "card__download", "↓");
-    dl.href = MEDIA_BASE + shot.file;
+    dl.href = mediaUrl(shot);
     dl.download = shot.file;
     dl.title = `Pobierz ${shot.file} (${formatBytes(shot.size)})`;
     dl.setAttribute("aria-label", `Pobierz ${shot.file}`);
@@ -188,7 +191,7 @@
       `${shot.width}×${shot.height}`,
       "24 fps",
       formatTime(shot.duration),
-      shot.audio ? "dźwięk AAC" : "ujęcie montażowe bez dźwięku",
+      shot.mediaDir === "nowe" ? "lektor syntetyczny + muzyka · AAC" : (shot.audio ? "dźwięk AAC" : "ujęcie montażowe bez dźwięku"),
       formatBytes(shot.size),
     ];
     if (shot.source) parts.push(`źródło: ${shot.source.replace(/_/g, " ")}`);
@@ -213,7 +216,7 @@
     video.playsInline = true;
     video.preload = "metadata";
     video.poster = `${THUMB_BASE}SHOT_${String(shot.id).padStart(2, "0")}.jpg`;
-    video.src = MEDIA_BASE + shot.file;
+    video.src = mediaUrl(shot);
     if (shot.orientation === "portrait") video.classList.add("is-portrait");
     video.setAttribute("aria-label", `${shot.title} — odtwarzacz wideo`);
     stage.append(video);
@@ -223,7 +226,7 @@
     title.textContent = shot.title;
     desc.textContent = shot.desc;
     tech.textContent = buildTech(shot);
-    download.href = MEDIA_BASE + shot.file;
+    download.href = mediaUrl(shot);
     download.download = shot.file;
     download.textContent = `Pobierz MP4 · ${formatBytes(shot.size)}`;
 
@@ -287,9 +290,12 @@
   }
 
   function step(delta) {
-    const list = state.mode === "source" ? state.sources : state.shots;
+    const currentShot = state.shots[state.current];
+    const list = state.mode === "source" ? state.sources
+      : (state.filtered.some((shot) => shot.id === currentShot?.id) ? state.filtered : state.shots);
     if (!list.length) return;
-    const next = (state.current + delta + list.length) % list.length;
+    const currentIndex = state.mode === "source" ? state.current : list.findIndex((shot) => shot.id === currentShot?.id);
+    const next = (currentIndex + delta + list.length) % list.length;
     if (state.mode === "source") openSource(list[next].id, state.lastTrigger);
     else openShot(list[next].id, state.lastTrigger);
   }
@@ -302,6 +308,12 @@
       button.addEventListener("click", () => setFilter(button, "orientation"));
     });
     search.addEventListener("input", () => { state.query = search.value.trim(); render(); });
+    document.querySelectorAll("[data-show-new]").forEach((button) => button.addEventListener("click", () => {
+      search.value = ""; state.query = "";
+      setFilter(document.querySelector('[data-orientation="all"]'), "orientation");
+      setFilter(document.querySelector('[data-filter="new"]'), "filter");
+      document.getElementById("ujecia").scrollIntoView({ behavior: "smooth" });
+    }));
 
     lightbox.querySelectorAll("[data-close]").forEach((node) => node.addEventListener("click", closeShot));
     document.getElementById("prev-shot").addEventListener("click", () => step(-1));
