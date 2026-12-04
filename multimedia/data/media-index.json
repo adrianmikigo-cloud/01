@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T19:38:52.778Z",
+  "generatedAt": "2026-12-04T20:11:52.928Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 491,
-    "totalProjects": 64,
-    "totalBytes": 467823983,
+    "totalFiles": 493,
+    "totalProjects": 65,
+    "totalBytes": 468144684,
     "totalSizeFormatted": "446 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
@@ -208,7 +208,7 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 107,
+      "PHOTOGRAPHY": 109,
       "GRAPHIC DESIGN": 132,
       "DIGITAL ART": 29,
       "VIDEO": 65,
@@ -222,7 +222,7 @@
     },
     "formatCounts": {
       "PDF": 8,
-      "JPG": 156,
+      "JPG": 158,
       "MD": 14,
       "PNG": 92,
       "MP4": 67,
@@ -234,7 +234,7 @@
     },
     "mediaTypeCounts": {
       "document": 77,
-      "image": 331,
+      "image": 333,
       "video": 67,
       "design": 4,
       "audio": 12
@@ -1569,7 +1569,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-04T19:38:21.116Z",
+      "lastModified": "2026-12-04T20:10:54.138Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1742,6 +1742,39 @@
         "m_6b85103cae61",
         "m_68874cbcdfbc",
         "m_2a65bff79c09"
+      ]
+    },
+    {
+      "id": "proj_c40368d101",
+      "title": "NOWE-PROJEKTY — assets",
+      "sourceDir": "nowe-projekty/assets",
+      "rootFolder": "nowe-projekty",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/nowe-projekty/assets",
+      "description": "Katalog źródłowy nowe-projekty/assets — 2 pliki (JPG) o łącznym rozmiarze 313 KB.",
+      "fileCount": 2,
+      "totalBytes": 320701,
+      "totalSizeFormatted": "313 KB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-04T20:10:17Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_5f353a9c419d.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_5f353a9c419d",
+      "assetIds": [
+        "m_5f353a9c419d",
+        "m_e7c392db3dff"
       ]
     },
     {
@@ -2440,7 +2473,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-04T19:38:21.606Z",
+      "lastModified": "2026-12-04T20:10:54.563Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -10627,7 +10660,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-04T19:38:21.115Z",
+      "lastModified": "2026-12-04T20:10:54.137Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -10787,7 +10820,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-04T19:38:21.116Z",
+      "lastModified": "2026-12-04T20:10:54.138Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -11320,6 +11353,68 @@
       ],
       "projectId": "proj_9a6886c582",
       "projectTitle": "M001 — PRECIZION „W otchłani pustki” · Oficjalny teledysk (multimedia)"
+    },
+    {
+      "id": "m_5f353a9c419d",
+      "title": "architecture",
+      "fileName": "architecture.jpg",
+      "relPath": "nowe-projekty/assets/architecture.jpg",
+      "url": "../nowe-projekty/assets/architecture.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/nowe-projekty/assets/architecture.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/nowe-projekty/assets/architecture.jpg",
+      "dirPath": "nowe-projekty/assets",
+      "rootFolder": "nowe-projekty",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 156823,
+      "sizeFormatted": "153 KB",
+      "sha1": "813ed86bc9ba",
+      "lastModified": "2026-12-04T20:10:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_5f353a9c419d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_5f353a9c419d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c40368d101",
+      "projectTitle": "NOWE-PROJEKTY — assets"
+    },
+    {
+      "id": "m_e7c392db3dff",
+      "title": "hypezone",
+      "fileName": "hypezone.jpg",
+      "relPath": "nowe-projekty/assets/hypezone.jpg",
+      "url": "../nowe-projekty/assets/hypezone.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/nowe-projekty/assets/hypezone.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/nowe-projekty/assets/hypezone.jpg",
+      "dirPath": "nowe-projekty/assets",
+      "rootFolder": "nowe-projekty",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 163878,
+      "sizeFormatted": "160 KB",
+      "sha1": "4f70b95ef063",
+      "lastModified": "2026-12-04T20:10:17Z",
+      "thumbnail": "../multimedia/thumbnails/m_e7c392db3dff.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e7c392db3dff.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c40368d101",
+      "projectTitle": "NOWE-PROJEKTY — assets"
     },
     {
       "id": "m_0dcf019bde37",
@@ -14293,7 +14388,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-04T19:38:21.606Z",
+      "lastModified": "2026-12-04T20:10:54.563Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
