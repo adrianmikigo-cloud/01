@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T19:38:34.059Z",
+  "generatedAt": "2026-12-04T20:11:05.729Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 33,
+    "totalDetected": 34,
     "publishedCount": 33,
-    "unpublishedCount": 0,
-    "thumbnailsCount": 33,
+    "unpublishedCount": 1,
+    "thumbnailsCount": 34,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -456,6 +456,173 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-02T00:56:51Z"
+    },
+    {
+      "folder": "nowe-projekty",
+      "displayCode": "NOWE-PROJEKTY",
+      "title": "ONE — przestrzeń na pomysły",
+      "description": "Koncepcja nowej minimalistycznej strony kreatywnego studia.",
+      "url": "https://adrianmikigo-cloud.github.io/01/nowe-projekty/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/nowe-projekty",
+      "thumbnail": "portfolio/thumbnails/nowe-projekty.webp",
+      "thumbnailFallback": "portfolio/thumbnails/nowe-projekty.jpg",
+      "hasThumbnail": true,
+      "entryFile": "1/index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Interaktywne elementy",
+        "Zapisywanie danych",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 6 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "9 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "1/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 3,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "akbau/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 3,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "akbau-group/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 2,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "akbau-projekt/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 4,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "aksos/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 3,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 337,
+          "children": [
+            "app.js",
+            "architecture.jpg",
+            "base.css",
+            "hypezone.jpg"
+          ]
+        },
+        {
+          "name": "erp/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 4,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "hypezone/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 4,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "numipro/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 3,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "securechat/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 2,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 9,
+        "cssFiles": 1,
+        "jsFiles": 1,
+        "jsonFiles": 0,
+        "totalFiles": 14,
+        "totalSizeKB": 367,
+        "subpages": 9
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-04T20:10:17Z"
     },
     {
       "folder": "PRIME_MMA_LUKASZ_BIELON",
