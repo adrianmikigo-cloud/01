@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101014" />
+    <meta
+      name="description"
+      content="LokiStudio — kreatywna przestrzeń robocza dla stron WWW, animacji, produkcji wideo, AI, gier i oprogramowania (15 katalogów, 8 szablonów startowych)."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:title" content="LokiStudio — Kreatywna przestrzeń robocza" />
+    <meta
+      property="og:description"
+      content="Centralny dashboard LokiStudio: 15 obszarów produkcyjnych (01–15), 8 gotowych szablonów projektów i biblioteka Agent Skills."
+    />
+    <meta
+      property="og:url"
+      content="https://adrianmikigo-cloud.github.io/01/LokiStudio/"
+    />
+    <title>LokiStudio — Kreatywna przestrzeń robocza</title>
+    <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="assets/css/studio.css" />
+    <script defer src="assets/js/projects.js"></script>
+    <script defer src="assets/js/app.js"></script>
+  </head>
+  <body>
+    <a class="skip" href="#main">Przejdź do treści</a>
+    <aside id="sidebar">
+      <a class="brand" href="#dashboard"
+        ><span class="mark">L<span>↗</span></span
+        ><span>LOKI<span class="brand-sub">STUDIO / WORKSPACE</span></span></a
+      ><span class="nav-label">WORKSPACE</span>
+      <nav id="navigation" aria-label="Nawigacja LokiStudio"></nav>
+      <div class="sidebar-bottom">
+        <div class="workspace-note">
+          <span class="online"></span> Struktura 01–15<small
+            >Jedno studio. Wszystkie projekty.</small
+          >
+        </div>
+        <a
+          class="repo-link"
+          href="https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio"
+          target="_blank"
+          rel="noopener"
+          >↗ Otwórz katalog <span>GitHub</span></a
+        >
+        <a class="repo-link" href="../"
+          >← Portfolio główne <span>repo 01</span></a
+        >
+      </div>
+    </aside>
+    <div class="shell">
+      <header class="topbar">
+        <button
+          id="menu"
+          class="icon-button"
+          aria-controls="sidebar"
+          aria-expanded="false"
+          aria-label="Przełącz menu nawigacji"
+        >
+          ☰
+        </button>
+        <div class="breadcrumb">
+          LokiStudio <span>/</span> <strong id="crumb">Dashboard</strong>
+        </div>
+        <span class="local-label"
+          ><span class="online"></span> STUDIO ONLINE</span
+        ><a class="avatar" href="#docs" aria-label="Dokumentacja studia">L</a>
+      </header>
+      <main id="main" tabindex="-1">
+        <div class="page-heading">
+          <div>
+            <div class="eyebrow">KREATYWNY SYSTEM PRACY</div>
+            <h1 id="page-title">
+              Przegląd studia<span class="purple">.</span>
+            </h1>
+            <p id="page-description">
+              Jedna przestrzeń robocza dla stron WWW, animacji, wideo, AI, gier i
+              oprogramowania.
+            </p>
+          </div>
+          <button class="primary" id="new-project">＋ Nowy projekt</button>
+        </div>
+        <div id="view"></div>
+      </main>
+      <footer>
+        <span>© <span id="year"></span> LokiStudio</span
+        ><span
+          >Gotowe do tworzenia. Zaprojektowane do rozwoju.
+          <span class="purple">↗</span></span
+        >
+      </footer>
+    </div>
+    <dialog id="project-dialog" aria-label="Generator nowego projektu">
+      <form method="dialog">
+        <button class="close icon-button" aria-label="Zamknij okno">×</button>
+      </form>
+      <div class="eyebrow">ROZPOCZNIJ NOWY PROJEKT</div>
+      <h2>Nowa przestrzeń do tworzenia.</h2>
+      <p>
+        Wybierz gotowy szablon z <code>10-TEMPLATES/</code>, skopiuj go do
+        właściwego katalogu i dopisz projekt do rejestru.
+      </p>
+      <label for="template-select">Szablon projektu</label
+      ><select id="template-select"></select>
+      <pre id="copy-command"></pre>
+      <button id="copy-template" class="primary">Kopiuj polecenie</button
+      ><a id="template-link" class="text-link" target="_blank" rel="noopener"
+        >Zobacz szablon ↗</a
+      >
+      <p class="small" id="copy-status" role="status">
+        Polecenie uruchom lokalnie w katalogu głównym repozytorium 01 —
+        statyczny dashboard nie modyfikuje GitHuba.
+      </p>
+    </dialog>
+    <noscript
+      ><p class="noscript">
+        Włącz JavaScript, aby przeglądać interaktywny dashboard LokiStudio.
+        Możesz też otworzyć
+        <a
+          href="https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio"
+          >katalog LokiStudio na GitHubie</a
+        >.
+      </p></noscript
+    >
+  </body>
+</html>
