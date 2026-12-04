@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T20:11:05.729Z",
+  "generatedAt": "2026-12-04T21:47:09.967Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 34,
+    "totalDetected": 35,
     "publishedCount": 33,
-    "unpublishedCount": 1,
-    "thumbnailsCount": 34,
+    "unpublishedCount": 2,
+    "thumbnailsCount": 35,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -373,6 +373,235 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-02T00:14:53Z"
+    },
+    {
+      "folder": "LokiStudio",
+      "displayCode": "LOKISTUDIO",
+      "title": "LokiStudio — Kreatywna przestrzeń robocza",
+      "description": "LokiStudio — kreatywna przestrzeń robocza dla stron WWW, animacji, produkcji wideo, AI, gier i oprogramowania (15 katalogów, 8 szablonów startowych).",
+      "url": "https://adrianmikigo-cloud.github.io/01/LokiStudio/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio",
+      "thumbnail": "portfolio/thumbnails/LokiStudio.webp",
+      "thumbnailFallback": "portfolio/thumbnails/LokiStudio.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Animacje",
+        "Interaktywne elementy"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        }
+      ],
+      "structure": [
+        {
+          "name": "01-WEBSITES/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "02-WEB-APPS/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "03-ANIMATION/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "04-VIDEO-PRODUCTION/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "05-AI-GENERATION/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "06-GAMES/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "07-GRAPHIC-DESIGN/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "08-AUDIO-STUDIO/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "09-TOOLS-AND-SOFTWARE/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "10-TEMPLATES/",
+          "type": "dir",
+          "fileCount": 57,
+          "sizeKB": 20,
+          "children": [
+            "README.md",
+            "ai-generation",
+            "anime",
+            "browser-game",
+            "desktop-software",
+            "graphic-design",
+            "video-production",
+            "web-app"
+          ]
+        },
+        {
+          "name": "11-ASSETS-LIBRARY/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "12-CLIENT-PROJECTS/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "13-EXPERIMENTS/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "14-PORTFOLIO/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "README.md"
+          ]
+        },
+        {
+          "name": "15-DOCUMENTATION/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 3,
+          "children": [
+            "MEDIA-AND-SECURITY.md",
+            "PROJECTS.md",
+            "README.md"
+          ]
+        },
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 38,
+          "children": [
+            "css",
+            "img",
+            "js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 2
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 2,
+        "jsonFiles": 0,
+        "totalFiles": 79,
+        "totalSizeKB": 78,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-04T21:46:14Z"
     },
     {
       "folder": "m001",
