@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T21:47:14.003Z",
+  "generatedAt": "2026-12-04T23:46:14.565Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 497,
-    "totalProjects": 68,
-    "totalBytes": 468146533,
-    "totalSizeFormatted": "446 MB",
+    "totalFiles": 507,
+    "totalProjects": 69,
+    "totalBytes": 493714608,
+    "totalSizeFormatted": "471 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -251,7 +251,7 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 109,
-      "GRAPHIC DESIGN": 133,
+      "GRAPHIC DESIGN": 143,
       "DIGITAL ART": 29,
       "VIDEO": 65,
       "MUSIC & AUDIO": 12,
@@ -266,7 +266,7 @@
       "PDF": 8,
       "JPG": 158,
       "MD": 17,
-      "PNG": 92,
+      "PNG": 102,
       "MP4": 67,
       "TXT": 55,
       "SVG": 59,
@@ -276,7 +276,7 @@
     },
     "mediaTypeCounts": {
       "document": 80,
-      "image": 334,
+      "image": 344,
       "video": 67,
       "design": 4,
       "audio": 12
@@ -1611,7 +1611,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-04T21:46:47.561Z",
+      "lastModified": "2026-12-04T23:45:43.436Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1744,6 +1744,48 @@
         "m_ba4b62cd3ad3",
         "m_0b5e37996545",
         "m_d15159054103"
+      ]
+    },
+    {
+      "id": "proj_331d2bb352",
+      "title": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze",
+      "sourceDir": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "description": "Katalog źródłowy LokiStudio/07-GRAPHIC-DESIGN/Wnetrze — 10 plików (PNG) o łącznym rozmiarze 24 MB.",
+      "fileCount": 10,
+      "totalBytes": 25568075,
+      "totalSizeFormatted": "24 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "coverThumbnail": "../multimedia/thumbnails/m_6b45cadf3758.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_6b45cadf3758",
+      "assetIds": [
+        "m_6b45cadf3758",
+        "m_d3db928d31e3",
+        "m_cc2c58b74a48",
+        "m_d7bc3bbd4c82",
+        "m_b5d37844e19a",
+        "m_65938aec51c5",
+        "m_e793bdd72cbc",
+        "m_05be651ee56f",
+        "m_e13a6b8edf44",
+        "m_98d7f3e79467"
       ]
     },
     {
@@ -2613,7 +2655,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-04T21:46:48.048Z",
+      "lastModified": "2026-12-04T23:45:43.938Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -10800,7 +10842,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-04T21:46:47.560Z",
+      "lastModified": "2026-12-04T23:45:43.435Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -10960,7 +11002,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-04T21:46:47.561Z",
+      "lastModified": "2026-12-04T23:45:43.436Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -11359,6 +11401,326 @@
       ],
       "projectId": "proj_bf89e4379d",
       "projectTitle": "G001 — SOCIAL MEDIA · YOUTUBE"
+    },
+    {
+      "id": "m_6b45cadf3758",
+      "title": "file 00000000053881f4b50a610a7a956dc3",
+      "fileName": "file_00000000053881f4b50a610a7a956dc3.png",
+      "relPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000053881f4b50a610a7a956dc3.png",
+      "url": "../LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000053881f4b50a610a7a956dc3.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000053881f4b50a610a7a956dc3.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000053881f4b50a610a7a956dc3.png",
+      "dirPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2575070,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "21970768b2c1",
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_6b45cadf3758.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6b45cadf3758.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1448,
+        "height": 1086,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_331d2bb352",
+      "projectTitle": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze"
+    },
+    {
+      "id": "m_d3db928d31e3",
+      "title": "file 000000000838821087f42ddf7e5bc2f8",
+      "fileName": "file_000000000838821087f42ddf7e5bc2f8.png",
+      "relPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_000000000838821087f42ddf7e5bc2f8.png",
+      "url": "../LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_000000000838821087f42ddf7e5bc2f8.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_000000000838821087f42ddf7e5bc2f8.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_000000000838821087f42ddf7e5bc2f8.png",
+      "dirPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2599403,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "69c6fcecd2e5",
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_d3db928d31e3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d3db928d31e3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1672,
+        "height": 941,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_331d2bb352",
+      "projectTitle": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze"
+    },
+    {
+      "id": "m_cc2c58b74a48",
+      "title": "file 00000000180482108db1cb4246776aa3",
+      "fileName": "file_00000000180482108db1cb4246776aa3.png",
+      "relPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000180482108db1cb4246776aa3.png",
+      "url": "../LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000180482108db1cb4246776aa3.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000180482108db1cb4246776aa3.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000180482108db1cb4246776aa3.png",
+      "dirPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2503082,
+      "sizeFormatted": "2.4 MB",
+      "sha1": "624c7366fc20",
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_cc2c58b74a48.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_cc2c58b74a48.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_331d2bb352",
+      "projectTitle": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze"
+    },
+    {
+      "id": "m_d7bc3bbd4c82",
+      "title": "file 00000000187482438435e02f626cf6c0",
+      "fileName": "file_00000000187482438435e02f626cf6c0.png",
+      "relPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000187482438435e02f626cf6c0.png",
+      "url": "../LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000187482438435e02f626cf6c0.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000187482438435e02f626cf6c0.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000187482438435e02f626cf6c0.png",
+      "dirPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2626227,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "e67ebbc85451",
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_d7bc3bbd4c82.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d7bc3bbd4c82.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1448,
+        "height": 1086,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_331d2bb352",
+      "projectTitle": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze"
+    },
+    {
+      "id": "m_b5d37844e19a",
+      "title": "file 0000000037c08210a6a18df7fba9d190",
+      "fileName": "file_0000000037c08210a6a18df7fba9d190.png",
+      "relPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_0000000037c08210a6a18df7fba9d190.png",
+      "url": "../LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_0000000037c08210a6a18df7fba9d190.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_0000000037c08210a6a18df7fba9d190.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_0000000037c08210a6a18df7fba9d190.png",
+      "dirPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2608042,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "24bde8c57cc7",
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_b5d37844e19a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b5d37844e19a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1448,
+        "height": 1086,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_331d2bb352",
+      "projectTitle": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze"
+    },
+    {
+      "id": "m_65938aec51c5",
+      "title": "file 0000000053388210b82c81006256e4e5",
+      "fileName": "file_0000000053388210b82c81006256e4e5.png",
+      "relPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_0000000053388210b82c81006256e4e5.png",
+      "url": "../LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_0000000053388210b82c81006256e4e5.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_0000000053388210b82c81006256e4e5.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_0000000053388210b82c81006256e4e5.png",
+      "dirPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2482843,
+      "sizeFormatted": "2.4 MB",
+      "sha1": "4247dbf1f321",
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_65938aec51c5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_65938aec51c5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1448,
+        "height": 1086,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_331d2bb352",
+      "projectTitle": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze"
+    },
+    {
+      "id": "m_e793bdd72cbc",
+      "title": "file 00000000574c81f49d7163e83de6e216",
+      "fileName": "file_00000000574c81f49d7163e83de6e216.png",
+      "relPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000574c81f49d7163e83de6e216.png",
+      "url": "../LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000574c81f49d7163e83de6e216.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000574c81f49d7163e83de6e216.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000574c81f49d7163e83de6e216.png",
+      "dirPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2716778,
+      "sizeFormatted": "2.6 MB",
+      "sha1": "0979328e0067",
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_e793bdd72cbc.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e793bdd72cbc.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1448,
+        "height": 1086,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_331d2bb352",
+      "projectTitle": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze"
+    },
+    {
+      "id": "m_05be651ee56f",
+      "title": "file 000000007f688210906ad0db62130fa6",
+      "fileName": "file_000000007f688210906ad0db62130fa6.png",
+      "relPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_000000007f688210906ad0db62130fa6.png",
+      "url": "../LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_000000007f688210906ad0db62130fa6.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_000000007f688210906ad0db62130fa6.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_000000007f688210906ad0db62130fa6.png",
+      "dirPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2582734,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "272ec23cd8bb",
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_05be651ee56f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_05be651ee56f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1448,
+        "height": 1086,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_331d2bb352",
+      "projectTitle": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze"
+    },
+    {
+      "id": "m_e13a6b8edf44",
+      "title": "file 00000000d72881f498be3398dfe32844",
+      "fileName": "file_00000000d72881f498be3398dfe32844.png",
+      "relPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000d72881f498be3398dfe32844.png",
+      "url": "../LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000d72881f498be3398dfe32844.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000d72881f498be3398dfe32844.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000d72881f498be3398dfe32844.png",
+      "dirPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2435626,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "7a94684e7581",
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_e13a6b8edf44.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e13a6b8edf44.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1672,
+        "height": 941,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_331d2bb352",
+      "projectTitle": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze"
+    },
+    {
+      "id": "m_98d7f3e79467",
+      "title": "file 00000000f19481f48751adb46ad59420",
+      "fileName": "file_00000000f19481f48751adb46ad59420.png",
+      "relPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000f19481f48751adb46ad59420.png",
+      "url": "../LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000f19481f48751adb46ad59420.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000f19481f48751adb46ad59420.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/07-GRAPHIC-DESIGN/Wnetrze/file_00000000f19481f48751adb46ad59420.png",
+      "dirPath": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
+      "rootFolder": "LokiStudio",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2438270,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "859bf8e995f5",
+      "lastModified": "2026-12-05T00:45:07+01:00",
+      "thumbnail": "../multimedia/thumbnails/m_98d7f3e79467.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_98d7f3e79467.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1672,
+        "height": 941,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_331d2bb352",
+      "projectTitle": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze"
     },
     {
       "id": "m_76f592f6af7c",
@@ -14656,7 +15018,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-04T21:46:48.048Z",
+      "lastModified": "2026-12-04T23:45:43.938Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
