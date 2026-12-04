@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T21:47:09.967Z",
+  "generatedAt": "2026-12-04T23:45:58.221Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 35,
-    "publishedCount": 33,
-    "unpublishedCount": 2,
+    "publishedCount": 34,
+    "unpublishedCount": 1,
     "thumbnailsCount": 35,
     "skippedDirectories": [
       {
@@ -479,10 +479,11 @@
         {
           "name": "07-GRAPHIC-DESIGN/",
           "type": "dir",
-          "fileCount": 1,
-          "sizeKB": 1,
+          "fileCount": 11,
+          "sizeKB": 24970,
           "children": [
-            "README.md"
+            "README.md",
+            "Wnetrze"
           ]
         },
         {
@@ -593,15 +594,15 @@
         "cssFiles": 1,
         "jsFiles": 2,
         "jsonFiles": 0,
-        "totalFiles": 79,
-        "totalSizeKB": 78,
+        "totalFiles": 89,
+        "totalSizeKB": 25047,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
-      "lastUpdated": "2026-12-04T21:46:14Z"
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T00:45:07+01:00"
     },
     {
       "folder": "m001",
