@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-04T20:11:52.928Z",
+  "generatedAt": "2026-12-04T21:47:14.003Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 493,
-    "totalProjects": 65,
-    "totalBytes": 468144684,
+    "totalFiles": 497,
+    "totalProjects": 68,
+    "totalBytes": 468146533,
     "totalSizeFormatted": "446 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
@@ -36,7 +36,7 @@
       "www32",
       "www33"
     ],
-    "duplicatesSkippedCount": 26,
+    "duplicatesSkippedCount": 33,
     "duplicatesSkipped": [
       {
         "skippedPath": "BielonIMG/1.jpg",
@@ -153,6 +153,48 @@
         "sizeBytes": 53478
       },
       {
+        "skippedPath": "LokiStudio/10-TEMPLATES/anime/documentation/BRIEF.md",
+        "originalPath": "LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+        "sha1": "584c9d038352",
+        "sizeBytes": 252
+      },
+      {
+        "skippedPath": "LokiStudio/10-TEMPLATES/browser-game/documentation/BRIEF.md",
+        "originalPath": "LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+        "sha1": "584c9d038352",
+        "sizeBytes": 252
+      },
+      {
+        "skippedPath": "LokiStudio/10-TEMPLATES/desktop-software/documentation/BRIEF.md",
+        "originalPath": "LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+        "sha1": "584c9d038352",
+        "sizeBytes": 252
+      },
+      {
+        "skippedPath": "LokiStudio/10-TEMPLATES/graphic-design/documentation/BRIEF.md",
+        "originalPath": "LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+        "sha1": "584c9d038352",
+        "sizeBytes": 252
+      },
+      {
+        "skippedPath": "LokiStudio/10-TEMPLATES/video-production/documentation/BRIEF.md",
+        "originalPath": "LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+        "sha1": "584c9d038352",
+        "sizeBytes": 252
+      },
+      {
+        "skippedPath": "LokiStudio/10-TEMPLATES/web-app/documentation/BRIEF.md",
+        "originalPath": "LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+        "sha1": "584c9d038352",
+        "sizeBytes": 252
+      },
+      {
+        "skippedPath": "LokiStudio/10-TEMPLATES/website/documentation/BRIEF.md",
+        "originalPath": "LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+        "sha1": "584c9d038352",
+        "sizeBytes": 252
+      },
+      {
         "skippedPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals-preview.webp",
         "originalPath": "PRIME_MMA_LUKASZ_BIELON/assets/site/originals-animation-poster.webp",
         "sha1": "2b5f40369af2",
@@ -209,32 +251,32 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 109,
-      "GRAPHIC DESIGN": 132,
+      "GRAPHIC DESIGN": 133,
       "DIGITAL ART": 29,
       "VIDEO": 65,
       "MUSIC & AUDIO": 12,
       "ANIMATION": 2,
       "LOGOS & BRANDING": 77,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 66,
+      "DOCUMENTS": 69,
       "PRESENTATIONS": 1,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
       "PDF": 8,
       "JPG": 158,
-      "MD": 14,
+      "MD": 17,
       "PNG": 92,
       "MP4": 67,
       "TXT": 55,
-      "SVG": 58,
+      "SVG": 59,
       "PSD": 4,
       "WEBP": 25,
       "MP3": 12
     },
     "mediaTypeCounts": {
-      "document": 77,
-      "image": 333,
+      "document": 80,
+      "image": 334,
       "video": 67,
       "design": 4,
       "audio": 12
@@ -1569,7 +1611,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-04T20:10:54.138Z",
+      "lastModified": "2026-12-04T21:46:47.561Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1702,6 +1744,104 @@
         "m_ba4b62cd3ad3",
         "m_0b5e37996545",
         "m_d15159054103"
+      ]
+    },
+    {
+      "id": "proj_a76c1fb2f2",
+      "title": "LOKISTUDIO — 10 TEMPLATES · ai generation · documentation",
+      "sourceDir": "LokiStudio/10-TEMPLATES/ai-generation/documentation",
+      "rootFolder": "LokiStudio",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/10-TEMPLATES/ai-generation/documentation",
+      "description": "Katalog źródłowy LokiStudio/10-TEMPLATES/ai-generation/documentation — 1 plik (MD) o łącznym rozmiarze 252 B.",
+      "fileCount": 1,
+      "totalBytes": 252,
+      "totalSizeFormatted": "252 B",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-04T21:46:14Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_76f592f6af7c",
+      "assetIds": [
+        "m_76f592f6af7c"
+      ]
+    },
+    {
+      "id": "proj_67f55e1342",
+      "title": "LOKISTUDIO — 15 DOCUMENTATION",
+      "sourceDir": "LokiStudio/15-DOCUMENTATION",
+      "rootFolder": "LokiStudio",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/15-DOCUMENTATION",
+      "description": "Katalog źródłowy LokiStudio/15-DOCUMENTATION — 2 pliki (MD) o łącznym rozmiarze 1.4 KB.",
+      "fileCount": 2,
+      "totalBytes": 1430,
+      "totalSizeFormatted": "1.4 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-04T21:46:14Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_6de249fc5d05",
+      "assetIds": [
+        "m_6de249fc5d05",
+        "m_f54eeae94d90"
+      ]
+    },
+    {
+      "id": "proj_fd9d877dac",
+      "title": "LOKISTUDIO — assets · img",
+      "sourceDir": "LokiStudio/assets/img",
+      "rootFolder": "LokiStudio",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/assets/img",
+      "description": "Katalog źródłowy LokiStudio/assets/img — 1 plik (SVG) o łącznym rozmiarze 167 B.",
+      "fileCount": 1,
+      "totalBytes": 167,
+      "totalSizeFormatted": "167 B",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "SVG"
+      ],
+      "lastModified": "2026-12-04T21:46:14Z",
+      "coverThumbnail": "../LokiStudio/assets/img/mark.svg",
+      "coverMediaType": "image",
+      "coverExt": "svg",
+      "coverAssetId": "m_d7c29b1b77de",
+      "assetIds": [
+        "m_d7c29b1b77de"
       ]
     },
     {
@@ -2473,7 +2613,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-04T20:10:54.563Z",
+      "lastModified": "2026-12-04T21:46:48.048Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -10660,7 +10800,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-04T20:10:54.137Z",
+      "lastModified": "2026-12-04T21:46:47.560Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -10820,7 +10960,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-04T20:10:54.138Z",
+      "lastModified": "2026-12-04T21:46:47.561Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -11219,6 +11359,134 @@
       ],
       "projectId": "proj_bf89e4379d",
       "projectTitle": "G001 — SOCIAL MEDIA · YOUTUBE"
+    },
+    {
+      "id": "m_76f592f6af7c",
+      "title": "BRIEF",
+      "fileName": "BRIEF.md",
+      "relPath": "LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+      "url": "../LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/10-TEMPLATES/ai-generation/documentation/BRIEF.md",
+      "dirPath": "LokiStudio/10-TEMPLATES/ai-generation/documentation",
+      "rootFolder": "LokiStudio",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 252,
+      "sizeFormatted": "252 B",
+      "sha1": "584c9d038352",
+      "lastModified": "2026-12-04T21:46:14Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 13,
+        "wordCount": 35,
+        "documentHeading": "Brief produkcyjny",
+        "excerpt": "Do ustalenia przed rozpoczęciem produkcji."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_a76c1fb2f2",
+      "projectTitle": "LOKISTUDIO — 10 TEMPLATES · ai generation · documentation"
+    },
+    {
+      "id": "m_6de249fc5d05",
+      "title": "MEDIA AND SECURITY",
+      "fileName": "MEDIA-AND-SECURITY.md",
+      "relPath": "LokiStudio/15-DOCUMENTATION/MEDIA-AND-SECURITY.md",
+      "url": "../LokiStudio/15-DOCUMENTATION/MEDIA-AND-SECURITY.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/15-DOCUMENTATION/MEDIA-AND-SECURITY.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/15-DOCUMENTATION/MEDIA-AND-SECURITY.md",
+      "dirPath": "LokiStudio/15-DOCUMENTATION",
+      "rootFolder": "LokiStudio",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 714,
+      "sizeFormatted": "714 B",
+      "sha1": "7fd638f195a2",
+      "lastModified": "2026-12-04T21:46:14Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 8,
+        "wordCount": 91,
+        "documentHeading": "Media i bezpieczeństwo",
+        "excerpt": "- Nigdy nie umieszczaj w Git tokenów API, haseł, kluczy prywatnych, danych osobowych klientów ani prywatnych nagrań."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_67f55e1342",
+      "projectTitle": "LOKISTUDIO — 15 DOCUMENTATION"
+    },
+    {
+      "id": "m_f54eeae94d90",
+      "title": "PROJECTS",
+      "fileName": "PROJECTS.md",
+      "relPath": "LokiStudio/15-DOCUMENTATION/PROJECTS.md",
+      "url": "../LokiStudio/15-DOCUMENTATION/PROJECTS.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/15-DOCUMENTATION/PROJECTS.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/15-DOCUMENTATION/PROJECTS.md",
+      "dirPath": "LokiStudio/15-DOCUMENTATION",
+      "rootFolder": "LokiStudio",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 716,
+      "sizeFormatted": "716 B",
+      "sha1": "9e203e4cb93a",
+      "lastModified": "2026-12-04T21:46:14Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 17,
+        "wordCount": 105,
+        "documentHeading": "Rejestr projektów LokiStudio",
+        "excerpt": "Lista rzeczywistych projektów prowadzonych w katalogu LokiStudio/."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_67f55e1342",
+      "projectTitle": "LOKISTUDIO — 15 DOCUMENTATION"
+    },
+    {
+      "id": "m_d7c29b1b77de",
+      "title": "mark",
+      "fileName": "mark.svg",
+      "relPath": "LokiStudio/assets/img/mark.svg",
+      "url": "../LokiStudio/assets/img/mark.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/assets/img/mark.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/assets/img/mark.svg",
+      "dirPath": "LokiStudio/assets/img",
+      "rootFolder": "LokiStudio",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 167,
+      "sizeFormatted": "167 B",
+      "sha1": "6539b94109c3",
+      "lastModified": "2026-12-04T21:46:14Z",
+      "thumbnail": "../LokiStudio/assets/img/mark.svg",
+      "thumbnailRepoPath": "LokiStudio/assets/img/mark.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 64,
+        "height": 64,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fd9d877dac",
+      "projectTitle": "LOKISTUDIO — assets · img"
     },
     {
       "id": "m_8adab1c510ed",
@@ -14388,7 +14656,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-04T20:10:54.563Z",
+      "lastModified": "2026-12-04T21:46:48.048Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
