@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:32:23.714Z",
+  "generatedAt": "2026-12-04T19:38:34.059Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -771,8 +771,8 @@
     {
       "folder": "ujecia",
       "displayCode": "UJECIA",
-      "title": "W OTCHŁANI PUSTKI — 30 ujęć | Portfolio wideo",
-      "description": "Portfolio 30 filmowych ujęć stworzonych wyłącznie z materiału W01: zbliżenia, akcja, ujęcia filmowe, efekty i przejścia. Oglądaj i pobieraj pliki MP4.",
+      "title": "W OTCHŁANI PUSTKI — 50 ujęć | Portfolio wideo",
+      "description": "50 filmowych ujęć z materiałów W01: 30 kadrów oraz 20 krótkich teaserów, wejść i zapowiedzi z lektorem i muzyką.",
       "url": "https://adrianmikigo-cloud.github.io/01/ujecia/",
       "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/ujecia",
       "thumbnail": "portfolio/thumbnails/ujecia.webp",
@@ -794,12 +794,13 @@
         "Filtrowanie",
         "Galerie zdjęć",
         "Interaktywne elementy",
-        "Integracje z API i danymi"
+        "Integracje z API i danymi",
+        "Odtwarzacz multimediów i sesji"
       ],
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 3 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -824,14 +825,18 @@
         {
           "name": "Integracje z API i danymi",
           "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
         }
       ],
       "structure": [
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 46,
-          "sizeKB": 1487,
+          "fileCount": 66,
+          "sizeKB": 2746,
           "children": [
             "app.js",
             "contact-sheet.jpg",
@@ -846,18 +851,60 @@
         {
           "name": "downloads/",
           "type": "dir",
-          "fileCount": 3,
-          "sizeKB": 104785,
+          "fileCount": 4,
+          "sizeKB": 123270,
           "children": [
+            "NOWE_20_UJEC.zip",
             "W01_ORIGINALY.zip",
             "WYNIKI_30_UJEC.zip",
             "WYNIKI_30_UJEC_dokumenty.zip"
           ]
         },
         {
+          "name": "nowe/",
+          "type": "dir",
+          "fileCount": 21,
+          "sizeKB": 18483,
+          "children": [
+            "README.txt",
+            "SHOT_31.mp4",
+            "SHOT_32.mp4",
+            "SHOT_33.mp4",
+            "SHOT_34.mp4",
+            "SHOT_35.mp4",
+            "SHOT_36.mp4",
+            "SHOT_37.mp4"
+          ]
+        },
+        {
+          "name": "tools/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 9,
+          "children": [
+            "render_nowe.py"
+          ]
+        },
+        {
+          "name": "voice/",
+          "type": "dir",
+          "fileCount": 10,
+          "sizeKB": 335,
+          "children": [
+            "voice_01.mp3",
+            "voice_02.mp3",
+            "voice_03.mp3",
+            "voice_04.mp3",
+            "voice_05.mp3",
+            "voice_06.mp3",
+            "voice_07.mp3",
+            "voice_08.mp3"
+          ]
+        },
+        {
           "name": "index.html",
           "type": "file",
-          "sizeKB": 10
+          "sizeKB": 13
         }
       ],
       "stats": {
@@ -865,15 +912,15 @@
         "cssFiles": 1,
         "jsFiles": 3,
         "jsonFiles": 2,
-        "totalFiles": 47,
-        "totalSizeKB": 1497,
+        "totalFiles": 99,
+        "totalSizeKB": 21585,
         "subpages": 1
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-02T18:19:48Z"
+      "lastUpdated": "2026-12-04T19:37:43Z"
     },
     {
       "folder": "www01",
