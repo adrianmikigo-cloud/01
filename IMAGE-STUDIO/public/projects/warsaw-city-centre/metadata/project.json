@@ -1,0 +1,83 @@
+{
+  "project": {
+    "id": "prj_warsaw_sample",
+    "name": "Warsaw \u00b7 City Centre",
+    "slug": "warsaw-city-centre",
+    "createdAt": 1764930000000,
+    "updatedAt": 1764930600000,
+    "notes": "One aerial photo of Warsaw city centre, turned into four independent interpretations (photorealistic, Japanese anime, hand-drawn, stylized 3D) with the studio's image model, using the same prompt structure the generator writes: style direction + Mode A exact-location preservation + aspect/resolution."
+  },
+  "source": {
+    "id": "src_warsaw",
+    "fileName": "warsaw-city-centre_drone-in-warsaw-2.jpg",
+    "file": "source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+    "width": 1780,
+    "height": 1186,
+    "mime": "image/jpeg",
+    "bytes": 454095,
+    "createdAt": 1764930000000
+  },
+  "variants": [
+    {
+      "id": "var_warsaw_photo",
+      "file": "realistic/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "name": "01_ORIGINAL_PHOTOREALISTIC_4K",
+      "styleId": "ultra-realistic",
+      "styleName": "Ultra Realistic",
+      "category": "realistic",
+      "kind": "styled",
+      "mode": "exact",
+      "aspect": "16:9",
+      "width": 1376,
+      "height": 768,
+      "upscaled": false,
+      "resolutionNote": "1376 x 768 delivered by the model; not upscaled"
+    },
+    {
+      "id": "var_warsaw_anime",
+      "file": "anime/02_JAPANESE_ANIME_4K.png",
+      "name": "02_JAPANESE_ANIME_4K",
+      "styleId": "anime-movie-background",
+      "styleName": "Anime Movie Background",
+      "category": "anime",
+      "kind": "styled",
+      "mode": "exact",
+      "aspect": "16:9",
+      "width": 1376,
+      "height": 768,
+      "upscaled": false,
+      "resolutionNote": "1376 x 768 delivered by the model; not upscaled"
+    },
+    {
+      "id": "var_warsaw_drawn",
+      "file": "drawn/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "name": "03_HAND_DRAWN_ILLUSTRATION_4K",
+      "styleId": "hand-drawn",
+      "styleName": "Hand Drawn",
+      "category": "drawn",
+      "kind": "styled",
+      "mode": "exact",
+      "aspect": "16:9",
+      "width": 1376,
+      "height": 768,
+      "upscaled": false,
+      "resolutionNote": "1376 x 768 delivered by the model; not upscaled"
+    },
+    {
+      "id": "var_warsaw_3d",
+      "file": "3d-animation/04_STYLIZED_3D_ANIMATION_4K.png",
+      "name": "04_STYLIZED_3D_ANIMATION_4K",
+      "styleId": "stylized-3d",
+      "styleName": "Stylized 3D",
+      "category": "3d",
+      "kind": "styled",
+      "mode": "exact",
+      "aspect": "16:9",
+      "width": 1376,
+      "height": 768,
+      "upscaled": false,
+      "resolutionNote": "1376 x 768 delivered by the model; not upscaled"
+    }
+  ],
+  "note": "Sample project shipped with the studio so the gallery, comparison view and exports can be tried without uploading anything first. File names follow the requested 4K naming; the image model returned 1376 x 768 px per file and nothing was upscaled \u2014 the real pixel size is recorded on every variant."
+}
