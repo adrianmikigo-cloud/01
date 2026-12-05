@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T17:40:08.356Z",
+  "generatedAt": "2026-12-05T17:57:29.314Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1039,
-    "totalProjects": 158,
-    "totalBytes": 860063060,
-    "totalSizeFormatted": "820 MB",
+    "totalFiles": 1051,
+    "totalProjects": 163,
+    "totalBytes": 860786453,
+    "totalSizeFormatted": "821 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -1062,33 +1062,33 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 205,
-      "GRAPHIC DESIGN": 517,
+      "GRAPHIC DESIGN": 520,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
       "ANIMATION": 2,
-      "LOGOS & BRANDING": 85,
+      "LOGOS & BRANDING": 86,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 81,
+      "DOCUMENTS": 89,
       "PRESENTATIONS": 7,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
       "PDF": 17,
       "JPG": 230,
-      "MD": 24,
-      "PNG": 252,
+      "MD": 31,
+      "PNG": 254,
       "MP4": 77,
-      "TXT": 57,
+      "TXT": 58,
       "WEBP": 213,
-      "SVG": 127,
+      "SVG": 129,
       "PSD": 4,
       "WAV": 26,
       "MP3": 12
     },
     "mediaTypeCounts": {
-      "document": 98,
-      "image": 822,
+      "document": 106,
+      "image": 826,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -2784,7 +2784,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T17:39:31.029Z",
+      "lastModified": "2026-12-05T17:56:51.852Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -4616,6 +4616,176 @@
       ]
     },
     {
+      "id": "proj_aeb8464ea8",
+      "title": "OPEN KNOWLEDGE & DIGITAL ASSET HUB",
+      "sourceDir": "open-knowledge-hub",
+      "rootFolder": "open-knowledge-hub",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/open-knowledge-hub",
+      "description": "Centralny, lokalny hub otwartej wiedzy, API i zasobów cyfrowych dla stron, aplikacji, gier, animacji, filmów, AI, edukacji, historii, CRM i portfolio.",
+      "fileCount": 2,
+      "totalBytes": 17047,
+      "totalSizeFormatted": "17 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-05T17:53:42Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_17c3633c47ea",
+      "assetIds": [
+        "m_17c3633c47ea",
+        "m_eb1703325f90"
+      ]
+    },
+    {
+      "id": "proj_355b78b35b",
+      "title": "OPEN-KNOWLEDGE-HUB — assets",
+      "sourceDir": "open-knowledge-hub/assets",
+      "rootFolder": "open-knowledge-hub",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/open-knowledge-hub/assets",
+      "description": "Katalog źródłowy open-knowledge-hub/assets — 2 pliki (SVG) o łącznym rozmiarze 1.6 KB.",
+      "fileCount": 2,
+      "totalBytes": 1653,
+      "totalSizeFormatted": "1.6 KB",
+      "categories": [
+        "LOGOS & BRANDING",
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "LOGOS & BRANDING",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "SVG"
+      ],
+      "lastModified": "2026-12-05T17:53:42Z",
+      "coverThumbnail": "../open-knowledge-hub/assets/favicon.svg",
+      "coverMediaType": "image",
+      "coverExt": "svg",
+      "coverAssetId": "m_196e5ee436b0",
+      "assetIds": [
+        "m_196e5ee436b0",
+        "m_fbab8dcf83e2"
+      ]
+    },
+    {
+      "id": "proj_c85e58e221",
+      "title": "OPEN-KNOWLEDGE-HUB — docs",
+      "sourceDir": "open-knowledge-hub/docs",
+      "rootFolder": "open-knowledge-hub",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/open-knowledge-hub/docs",
+      "description": "Katalog źródłowy open-knowledge-hub/docs — 5 plików (MD) o łącznym rozmiarze 25 KB.",
+      "fileCount": 5,
+      "totalBytes": 26029,
+      "totalSizeFormatted": "25 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-05T17:53:42Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_90b677f59fec",
+      "assetIds": [
+        "m_90b677f59fec",
+        "m_11b2a4ac285f",
+        "m_e1f2f8849752",
+        "m_1eb7caa37c7a",
+        "m_0576e0bc00e1"
+      ]
+    },
+    {
+      "id": "proj_a94fbe219f",
+      "title": "OPEN-KNOWLEDGE-HUB — screenshots",
+      "sourceDir": "open-knowledge-hub/screenshots",
+      "rootFolder": "open-knowledge-hub",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/open-knowledge-hub/screenshots",
+      "description": "Katalog źródłowy open-knowledge-hub/screenshots — 2 pliki (PNG) o łącznym rozmiarze 663 KB.",
+      "fileCount": 2,
+      "totalBytes": 678556,
+      "totalSizeFormatted": "663 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T17:53:42Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_61a2ce26498b.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_61a2ce26498b",
+      "assetIds": [
+        "m_61a2ce26498b",
+        "m_80eb33128dca"
+      ]
+    },
+    {
+      "id": "proj_84a3496230",
+      "title": "OPEN-KNOWLEDGE-HUB — tests · fixtures",
+      "sourceDir": "open-knowledge-hub/tests/fixtures",
+      "rootFolder": "open-knowledge-hub",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/open-knowledge-hub/tests/fixtures",
+      "description": "Katalog źródłowy open-knowledge-hub/tests/fixtures — 1 plik (TXT) o łącznym rozmiarze 108 B.",
+      "fileCount": 1,
+      "totalBytes": 108,
+      "totalSizeFormatted": "108 B",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "TXT"
+      ],
+      "lastModified": "2026-12-05T17:53:42Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "txt",
+      "coverAssetId": "m_6ceeb02b5949",
+      "assetIds": [
+        "m_6ceeb02b5949"
+      ]
+    },
+    {
       "id": "proj_a663a7944f",
       "title": "PRIME_MMA_LUKASZ_BIELON — 01 RESEARCH",
       "sourceDir": "PRIME_MMA_LUKASZ_BIELON/01_RESEARCH",
@@ -5311,7 +5481,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T17:39:31.573Z",
+      "lastModified": "2026-12-05T17:56:52.403Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -17321,7 +17491,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T17:39:31.028Z",
+      "lastModified": "2026-12-05T17:56:51.852Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -17481,7 +17651,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T17:39:31.029Z",
+      "lastModified": "2026-12-05T17:56:51.852Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -28931,6 +29101,389 @@
       "projectTitle": "NOWE-PROJEKTY — assets"
     },
     {
+      "id": "m_196e5ee436b0",
+      "title": "favicon",
+      "fileName": "favicon.svg",
+      "relPath": "open-knowledge-hub/assets/favicon.svg",
+      "url": "../open-knowledge-hub/assets/favicon.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/assets/favicon.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/assets/favicon.svg",
+      "dirPath": "open-knowledge-hub/assets",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 375,
+      "sizeFormatted": "375 B",
+      "sha1": "655bdafe6ddf",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": "../open-knowledge-hub/assets/favicon.svg",
+      "thumbnailRepoPath": "open-knowledge-hub/assets/favicon.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 64,
+        "height": 64,
+        "isVector": true
+      },
+      "category": "LOGOS & BRANDING",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_355b78b35b",
+      "projectTitle": "OPEN-KNOWLEDGE-HUB — assets"
+    },
+    {
+      "id": "m_fbab8dcf83e2",
+      "title": "og cover",
+      "fileName": "og-cover.svg",
+      "relPath": "open-knowledge-hub/assets/og-cover.svg",
+      "url": "../open-knowledge-hub/assets/og-cover.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/assets/og-cover.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/assets/og-cover.svg",
+      "dirPath": "open-knowledge-hub/assets",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 1278,
+      "sizeFormatted": "1.2 KB",
+      "sha1": "6a5f2f342a7a",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": "../open-knowledge-hub/assets/og-cover.svg",
+      "thumbnailRepoPath": "open-knowledge-hub/assets/og-cover.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 630,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_355b78b35b",
+      "projectTitle": "OPEN-KNOWLEDGE-HUB — assets"
+    },
+    {
+      "id": "m_17c3633c47ea",
+      "title": "AUDYT SRODOWISKA",
+      "fileName": "AUDYT-SRODOWISKA.md",
+      "relPath": "open-knowledge-hub/AUDYT-SRODOWISKA.md",
+      "url": "../open-knowledge-hub/AUDYT-SRODOWISKA.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/AUDYT-SRODOWISKA.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/AUDYT-SRODOWISKA.md",
+      "dirPath": "open-knowledge-hub",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 9248,
+      "sizeFormatted": "9.0 KB",
+      "sha1": "25064bc4763b",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 141,
+        "wordCount": 1457,
+        "documentHeading": "AUDYT ŚRODOWISKA, SKILLS, KONEKTORÓW I KOSZTÓW",
+        "excerpt": "Data audytu: 2026-12-05"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_aeb8464ea8",
+      "projectTitle": "OPEN KNOWLEDGE & DIGITAL ASSET HUB"
+    },
+    {
+      "id": "m_90b677f59fec",
+      "title": "API",
+      "fileName": "API.md",
+      "relPath": "open-knowledge-hub/docs/API.md",
+      "url": "../open-knowledge-hub/docs/API.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/docs/API.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/docs/API.md",
+      "dirPath": "open-knowledge-hub/docs",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 6520,
+      "sizeFormatted": "6.4 KB",
+      "sha1": "e853bfc4321c",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 164,
+        "wordCount": 875,
+        "documentHeading": "API I INTEGRACJE",
+        "excerpt": "- API Explorer zawiera 31 rzeczywistych usług."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_c85e58e221",
+      "projectTitle": "OPEN-KNOWLEDGE-HUB — docs"
+    },
+    {
+      "id": "m_11b2a4ac285f",
+      "title": "ARCHITECTURE",
+      "fileName": "ARCHITECTURE.md",
+      "relPath": "open-knowledge-hub/docs/ARCHITECTURE.md",
+      "url": "../open-knowledge-hub/docs/ARCHITECTURE.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/docs/ARCHITECTURE.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/docs/ARCHITECTURE.md",
+      "dirPath": "open-knowledge-hub/docs",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 5260,
+      "sizeFormatted": "5.1 KB",
+      "sha1": "05cd46a7be45",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 202,
+        "wordCount": 712,
+        "documentHeading": "ARCHITEKTURA",
+        "excerpt": "Open Knowledge Hub jest statyczną aplikacją klienta. Nie ma serwera aplikacyjnego, kont użytkowników ani zdalnej bazy danych."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_c85e58e221",
+      "projectTitle": "OPEN-KNOWLEDGE-HUB — docs"
+    },
+    {
+      "id": "m_e1f2f8849752",
+      "title": "LICENSES",
+      "fileName": "LICENSES.md",
+      "relPath": "open-knowledge-hub/docs/LICENSES.md",
+      "url": "../open-knowledge-hub/docs/LICENSES.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/docs/LICENSES.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/docs/LICENSES.md",
+      "dirPath": "open-knowledge-hub/docs",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 4079,
+      "sizeFormatted": "4.0 KB",
+      "sha1": "ce527cc8f5e4",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 140,
+        "wordCount": 552,
+        "documentHeading": "LICENCJE I ATRYBUCJA",
+        "excerpt": "Darmowy dostęp nie oznacza open license, a open license nie zawsze oznacza brak warunków."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_c85e58e221",
+      "projectTitle": "OPEN-KNOWLEDGE-HUB — docs"
+    },
+    {
+      "id": "m_1eb7caa37c7a",
+      "title": "SECURITY",
+      "fileName": "SECURITY.md",
+      "relPath": "open-knowledge-hub/docs/SECURITY.md",
+      "url": "../open-knowledge-hub/docs/SECURITY.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/docs/SECURITY.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/docs/SECURITY.md",
+      "dirPath": "open-knowledge-hub/docs",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 3637,
+      "sizeFormatted": "3.6 KB",
+      "sha1": "5020b9fbdbb5",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 137,
+        "wordCount": 519,
+        "documentHeading": "BEZPIECZEŃSTWO I PRYWATNOŚĆ",
+        "excerpt": "Aplikacja jest statyczna i działa w przeglądarce użytkownika. Najważniejsze zagrożenia:"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_c85e58e221",
+      "projectTitle": "OPEN-KNOWLEDGE-HUB — docs"
+    },
+    {
+      "id": "m_0576e0bc00e1",
+      "title": "SOURCES",
+      "fileName": "SOURCES.md",
+      "relPath": "open-knowledge-hub/docs/SOURCES.md",
+      "url": "../open-knowledge-hub/docs/SOURCES.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/docs/SOURCES.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/docs/SOURCES.md",
+      "dirPath": "open-knowledge-hub/docs",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 6533,
+      "sizeFormatted": "6.4 KB",
+      "sha1": "7289648bd9ec",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 207,
+        "wordCount": 848,
+        "documentHeading": "METODOLOGIA ŹRÓDEŁ I DISCOVERY",
+        "excerpt": "Data przeglądu: 2026-12-05"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_c85e58e221",
+      "projectTitle": "OPEN-KNOWLEDGE-HUB — docs"
+    },
+    {
+      "id": "m_61a2ce26498b",
+      "title": "dashboard desktop",
+      "fileName": "dashboard-desktop.png",
+      "relPath": "open-knowledge-hub/screenshots/dashboard-desktop.png",
+      "url": "../open-knowledge-hub/screenshots/dashboard-desktop.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/screenshots/dashboard-desktop.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/screenshots/dashboard-desktop.png",
+      "dirPath": "open-knowledge-hub/screenshots",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 346153,
+      "sizeFormatted": "338 KB",
+      "sha1": "7bce59310585",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": "../multimedia/thumbnails/m_61a2ce26498b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_61a2ce26498b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1440,
+        "height": 2059,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_a94fbe219f",
+      "projectTitle": "OPEN-KNOWLEDGE-HUB — screenshots"
+    },
+    {
+      "id": "m_80eb33128dca",
+      "title": "dashboard mobile",
+      "fileName": "dashboard-mobile.png",
+      "relPath": "open-knowledge-hub/screenshots/dashboard-mobile.png",
+      "url": "../open-knowledge-hub/screenshots/dashboard-mobile.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/screenshots/dashboard-mobile.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/screenshots/dashboard-mobile.png",
+      "dirPath": "open-knowledge-hub/screenshots",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 332403,
+      "sizeFormatted": "325 KB",
+      "sha1": "181a54d10283",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": "../multimedia/thumbnails/m_80eb33128dca.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_80eb33128dca.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 375,
+        "height": 5126,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_a94fbe219f",
+      "projectTitle": "OPEN-KNOWLEDGE-HUB — screenshots"
+    },
+    {
+      "id": "m_eb1703325f90",
+      "title": "TEST REPORT",
+      "fileName": "TEST-REPORT.md",
+      "relPath": "open-knowledge-hub/TEST-REPORT.md",
+      "url": "../open-knowledge-hub/TEST-REPORT.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/TEST-REPORT.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/TEST-REPORT.md",
+      "dirPath": "open-knowledge-hub",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 7799,
+      "sizeFormatted": "7.6 KB",
+      "sha1": "03789f54fe2a",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 204,
+        "wordCount": 1076,
+        "documentHeading": "RAPORT TESTÓW — OPEN KNOWLEDGE HUB",
+        "excerpt": "Zakres: katalog, logika, interfejs, trwałość danych, import/eksport, upload, responsywność i obrona przed fikcyjnymi wynikami API."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_aeb8464ea8",
+      "projectTitle": "OPEN KNOWLEDGE & DIGITAL ASSET HUB"
+    },
+    {
+      "id": "m_6ceeb02b5949",
+      "title": "asset",
+      "fileName": "asset.txt",
+      "relPath": "open-knowledge-hub/tests/fixtures/asset.txt",
+      "url": "../open-knowledge-hub/tests/fixtures/asset.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/tests/fixtures/asset.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/open-knowledge-hub/tests/fixtures/asset.txt",
+      "dirPath": "open-knowledge-hub/tests/fixtures",
+      "rootFolder": "open-knowledge-hub",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 108,
+      "sizeFormatted": "108 B",
+      "sha1": "78e045fa3ee7",
+      "lastModified": "2026-12-05T17:53:42Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 2,
+        "wordCount": 16,
+        "excerpt": "Open Knowledge Hub — test pliku lokalnego."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_84a3496230",
+      "projectTitle": "OPEN-KNOWLEDGE-HUB — tests · fixtures"
+    },
+    {
       "id": "m_0dcf019bde37",
       "title": "athlete profile",
       "fileName": "athlete_profile.txt",
@@ -31902,7 +32455,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T17:39:31.573Z",
+      "lastModified": "2026-12-05T17:56:52.403Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
