@@ -7,15 +7,20 @@
   <style>
     :root {
       --bg: #faf6ef; --card: #ffffff; --ink: #2f362f; --muted: #5c665c;
-      --accent: #5c725c; --sand: #efe7da; --border: #e2ddd2;
+      --accent: #5c725c; --sand: #efe7da; --rose: #f3e4e2; --border: #e2ddd2;
     }
     * { box-sizing: border-box; }
     body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .nav { position: sticky; top: 0; z-index: 20; background: rgba(250,246,239,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .nav-inner { max-width: 1180px; margin: 0 auto; padding: 10px 20px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.88rem; }
+    .nav-links a { color: var(--ink); text-decoration: none; font-weight: 600; }
+    .nav-links a:hover { color: var(--accent); }
     .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
     header { padding: 36px 0 28px; border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 28px; align-items: center; }
     header img { width: 100%; border-radius: 16px; border: 1px solid var(--border); object-fit: cover; max-height: 320px; }
     h1 { font-family: Georgia, 'Times New Roman', serif; margin: 0 0 10px; font-size: clamp(1.7rem, 3.2vw, 2.5rem); line-height: 1.2; }
-    h2 { font-family: Georgia, 'Times New Roman', serif; margin: 44px 0 16px; font-size: 1.45rem; border-left: 4px solid var(--accent); padding-left: 12px; }
+    h2 { font-family: Georgia, 'Times New Roman', serif; margin: 48px 0 16px; font-size: 1.5rem; border-left: 4px solid var(--accent); padding-left: 12px; }
     p.lead { margin: 0 0 14px; color: var(--muted); }
     .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
     .grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
@@ -23,16 +28,36 @@
     .card h3 { margin: 0 0 8px; font-size: 1.12rem; }
     .card p { margin: 0 0 14px; color: var(--muted); font-size: 0.93rem; }
     .btns { display: flex; flex-wrap: wrap; gap: 8px; }
-    a.btn { display: inline-block; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.88rem; background: var(--accent); color: #fff; }
-    a.btn.sec { background: var(--sand); color: var(--ink); }
+    a.btn, button.btn { display: inline-block; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.86rem; background: var(--accent); color: #fff; border: 0; cursor: pointer; }
+    a.btn.sec, button.btn.sec { background: var(--sand); color: var(--ink); }
     .gal-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
     .gal-card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block; }
     .gal-card div { padding: 10px 12px; font-size: 0.88rem; font-weight: 600; color: var(--muted); }
+    .daily { background: linear-gradient(135deg, #fff, var(--rose)); border: 1px solid var(--border); border-radius: 16px; padding: 24px 28px; }
+    .controls-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; align-items: center; }
+    .controls-bar input { padding: 9px 14px; border-radius: 8px; border: 1px solid var(--border); min-width: 240px; font-size: 0.92rem; }
+    .quote-box { border-left: 4px solid var(--accent); background: #f6f8f4; padding: 12px 16px; border-radius: 8px; margin: 10px 0; font-style: italic; color: var(--ink); }
+    .hidden { display: none; }
     footer { margin: 56px 0 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
     @media (max-width: 780px) { header { grid-template-columns: 1fr; } }
   </style>
 </head>
 <body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <strong>FLOW · Joga i Motywacja</strong>
+      <div class="nav-links">
+        <a href="#prezentacje">Prezentacje</a>
+        <a href="./presenter-guide/">Nauka prezentera</a>
+        <a href="#mysl">Myśl na dziś</a>
+        <a href="#czytelnia">Czytelnia FLOW</a>
+        <a href="#artykuly">Artykuły</a>
+        <a href="#pdf">Materiały PDF</a>
+        <a href="#bibliografia">Bibliografia</a>
+      </div>
+    </div>
+  </nav>
+
   <div class="wrap">
     <header>
       <div>
@@ -40,8 +65,8 @@
         <p class="lead">„W strefie przepływu (flow) – jak projektować warunki dla głębokiej motywacji wewnętrznej?” — kompletny projekt edukacyjny łączący psychologię stanu flow z jogą, oddechem i świadomym ruchem.</p>
         <div class="btns">
           <a class="btn" href="#prezentacje">3 Wersje Prezentacji</a>
-          <a class="btn sec" href="./presenter-guide/">Poradnik Prezentera (11 części) ↗</a>
-          <a class="btn sec" href="./pdf/Materialy_Uczestnika_Flow_Joga.pdf" target="_blank">Materiały PDF ↗</a>
+          <a class="btn sec" href="./presenter-guide/">Poradnik Prezentera ↗</a>
+          <a class="btn sec" href="#czytelnia">Czytelnia FLOW ↓</a>
           <a class="btn sec" href="../portfolio/">← Portfolio</a>
         </div>
       </div>
@@ -66,6 +91,36 @@
       </div>
     </section>
 
+    <section id="mysl">
+      <h2>Myśl na dziś</h2>
+      <div class="daily" id="dailyBox"></div>
+    </section>
+
+    <section id="czytelnia">
+      <h2>Czytelnia FLOW — Cytaty, Myśli i Inspiracje (16 źródeł)</h2>
+      <div class="controls-bar">
+        <input type="search" id="searchInput" placeholder="Szukaj cytatu, autora lub tematu..." />
+        <div class="btns" id="topicFilters"></div>
+      </div>
+      <div class="grid3" id="quotesGrid"></div>
+    </section>
+
+    <section id="artykuly">
+      <h2>Artykuły Edukacyjne (6 pogłębionych tekstów)</h2>
+      <div class="grid3" id="articlesGrid"></div>
+    </section>
+
+    <section id="pdf">
+      <h2>Materiały PDF do pobrania</h2>
+      <div class="card">
+        <p>Pobierz pełne materiały do nauki, warsztatów i czytania:</p>
+        <div class="btns">
+          <a class="btn" href="./pdf/CZYTELNIA_FLOW_CYTATY_I_INSPIRACJE.pdf" target="_blank">Czytelnia FLOW (PDF) ↗</a>
+          <a class="btn sec" href="./pdf/Materialy_Uczestnika_Flow_Joga.pdf" target="_blank">Materiały Uczestnika (PDF) ↗</a>
+        </div>
+      </div>
+    </section>
+
     <section>
       <h2>Galeria Wygenerowanych Grafik (8 ilustracji i infografik)</h2>
       <div class="grid4">
@@ -80,7 +135,7 @@
       </div>
     </section>
 
-    <section>
+    <section id="bibliografia">
       <h2>Bibliografia naukowa</h2>
       <ul>
         <li>Abuhamdeh, S., &amp; Csikszentmihalyi, M. (2012). The importance of challenge for the enjoyment of intrinsically motivated, goal-directed activities. <em>Personality and Social Psychology Bulletin</em>, 38(3), 317–330.</li>
@@ -91,5 +146,72 @@
 
     <footer>FLOW – Joga, Uważność i Motywacja Wewnętrzna · GitHub Pages</footer>
   </div>
+
+  <script src="./assets/js/czytelnia-data.js"></script>
+  <script>
+    const D = window.CZYTELNIA_DATA;
+    document.getElementById("dailyBox").innerHTML = `
+      <p><strong>MYŚL:</strong> ${D.dailyThought.thought}</p>
+      <p><strong>REFLEKSJA:</strong> ${D.dailyThought.reflection}</p>
+      <p style="margin:0;"><strong>MAŁE WYZWANIE:</strong> ${D.dailyThought.challenge}</p>
+    `;
+
+    const topics = ["Wszystkie", ...new Set(D.quotes.map(q => q.topic))];
+    let activeTopic = "Wszystkie";
+    const filterBox = document.getElementById("topicFilters");
+    const qGrid = document.getElementById("quotesGrid");
+    const searchInput = document.getElementById("searchInput");
+
+    function renderFilters() {
+      filterBox.innerHTML = topics.map(t => `<button class="btn ${t === activeTopic ? '' : 'sec'}" onclick="setTopic('${t}')">${t}</button>`).join("");
+    }
+    window.setTopic = (t) => { activeTopic = t; renderFilters(); renderQuotes(); };
+
+    function renderQuotes() {
+      const term = searchInput.value.trim().toLowerCase();
+      const list = D.quotes.filter(q =>
+        (activeTopic === "Wszystkie" || q.topic === activeTopic) &&
+        (!term || (q.quote + q.author + q.intro + q.interpretation + q.topic).toLowerCase().includes(term))
+      );
+      qGrid.innerHTML = list.map(q => `
+        <article class="card">
+          <div>
+            <div style="font-size:0.78rem;font-weight:700;color:var(--accent);text-transform:uppercase;">${q.topic}</div>
+            <p style="margin-top:6px;">${q.intro}</p>
+            <div class="quote-box">„${q.quote}”<br/><small style="font-style:normal;color:var(--muted);">— ${q.author}, <em>${q.work}</em> (${q.year})</small></div>
+            <p class="hidden" id="interp-${q.id}">${q.interpretation}</p>
+          </div>
+          <div class="btns">
+            <button class="btn" onclick="toggleInterp(${q.id})">Czytaj więcej</button>
+            <button class="btn sec" onclick="navigator.clipboard.writeText('${q.quote.replace(/'/g, "\\'")}')">Kopiuj cytat</button>
+            <a class="btn sec" href="${q.sourceUrl}" target="_blank" rel="noopener">Źródło ↗</a>
+          </div>
+        </article>
+      `).join("");
+    }
+    window.toggleInterp = (id) => { document.getElementById("interp-" + id).classList.toggle("hidden"); };
+    searchInput.addEventListener("input", renderQuotes);
+    renderFilters();
+    renderQuotes();
+
+    document.getElementById("articlesGrid").innerHTML = D.articles.map(a => `
+      <article class="card">
+        <div>
+          <div style="font-size:0.78rem;font-weight:700;color:var(--accent);">${a.slideRef}</div>
+          <h3>${a.title}</h3>
+          <p>${a.intro}</p>
+          <div class="hidden" id="${a.id}">
+            <p>${a.body}</p>
+            <p><strong>Przykład z jogi:</strong> ${a.yogaExample}</p>
+            <p><strong>Wniosek:</strong> ${a.takeaway}</p>
+          </div>
+        </div>
+        <div class="btns">
+          <button class="btn" onclick="document.getElementById('${a.id}').classList.toggle('hidden')">Rozwiń artykuł</button>
+          <a class="btn sec" href="./presentations/version-a.html">Zobacz w prezentacji ↗</a>
+        </div>
+      </article>
+    `).join("");
+  </script>
 </body>
 </html>
