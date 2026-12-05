@@ -1,0 +1,32 @@
+{
+  "name": "little-world-adventure",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Little World Adventure — The Missing Key (Episode 01). Hand-painted 2D point & click adventure built with Phaser 3, TypeScript and Vite.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "typecheck": "tsc --noEmit",
+    "test": "node tests/smoke.mjs && node tests/ui-dom.mjs",
+    "assets": "python3 tools/gen_sprites.py && python3 tools/gen_audio.py",
+    "test:logic": "node tests/smoke.mjs",
+    "test:ui": "node tests/ui-dom.mjs",
+    "data": "node tools/export-data.mjs"
+  },
+  "dependencies": {
+    "@fontsource/baloo-2": "^5.3.0",
+    "@fontsource/caveat": "^5.3.0",
+    "gsap": "^3.15.1",
+    "howler": "^2.2.4",
+    "phaser": "3.90.0"
+  },
+  "devDependencies": {
+    "@types/howler": "^2.2.13",
+    "@types/node": "^26.6.11",
+    "jsdom": "^31.0.1",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.1"
+  }
+}
