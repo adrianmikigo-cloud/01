@@ -127,6 +127,22 @@
     "width": 614,
     "height": 768
   },
+  "characters/portraits/halina-wroblewska-portrait.png": {
+    "src": "assets/img/characters/portraits/halina-wroblewska-portrait.png",
+    "thumb": "assets/thumbs/characters/portraits/halina-wroblewska-portrait.webp",
+    "thumb2x": "assets/thumbs/characters/portraits/halina-wroblewska-portrait@2x.webp",
+    "webp": "assets/img-webp/characters/portraits/halina-wroblewska-portrait.webp",
+    "width": 614,
+    "height": 768
+  },
+  "characters/portraits/jadwiga-nowak-portrait.png": {
+    "src": "assets/img/characters/portraits/jadwiga-nowak-portrait.png",
+    "thumb": "assets/thumbs/characters/portraits/jadwiga-nowak-portrait.webp",
+    "thumb2x": "assets/thumbs/characters/portraits/jadwiga-nowak-portrait@2x.webp",
+    "webp": "assets/img-webp/characters/portraits/jadwiga-nowak-portrait.webp",
+    "width": 768,
+    "height": 960
+  },
   "characters/portraits/kuba-nowak-portrait.png": {
     "src": "assets/img/characters/portraits/kuba-nowak-portrait.png",
     "thumb": "assets/thumbs/characters/portraits/kuba-nowak-portrait.webp",
@@ -151,6 +167,14 @@
     "width": 768,
     "height": 960
   },
+  "characters/portraits/wiktor-baran-portrait.png": {
+    "src": "assets/img/characters/portraits/wiktor-baran-portrait.png",
+    "thumb": "assets/thumbs/characters/portraits/wiktor-baran-portrait.webp",
+    "thumb2x": "assets/thumbs/characters/portraits/wiktor-baran-portrait@2x.webp",
+    "webp": "assets/img-webp/characters/portraits/wiktor-baran-portrait.webp",
+    "width": 614,
+    "height": 768
+  },
   "characters/portraits/zosia-wisniewska-portrait.png": {
     "src": "assets/img/characters/portraits/zosia-wisniewska-portrait.png",
     "thumb": "assets/thumbs/characters/portraits/zosia-wisniewska-portrait.webp",
@@ -158,6 +182,22 @@
     "webp": "assets/img-webp/characters/portraits/zosia-wisniewska-portrait.webp",
     "width": 768,
     "height": 960
+  },
+  "characters/turnarounds/kuba-nowak-turnaround.png": {
+    "src": "assets/img/characters/turnarounds/kuba-nowak-turnaround.png",
+    "thumb": "assets/thumbs/characters/turnarounds/kuba-nowak-turnaround.webp",
+    "thumb2x": "assets/thumbs/characters/turnarounds/kuba-nowak-turnaround@2x.webp",
+    "webp": "assets/img-webp/characters/turnarounds/kuba-nowak-turnaround.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/turnarounds/zosia-wisniewska-turnaround.png": {
+    "src": "assets/img/characters/turnarounds/zosia-wisniewska-turnaround.png",
+    "thumb": "assets/thumbs/characters/turnarounds/zosia-wisniewska-turnaround.webp",
+    "thumb2x": "assets/thumbs/characters/turnarounds/zosia-wisniewska-turnaround@2x.webp",
+    "webp": "assets/img-webp/characters/turnarounds/zosia-wisniewska-turnaround.webp",
+    "width": 1408,
+    "height": 768
   },
   "concept-art/early-skyline.png": {
     "src": "assets/img/concept-art/early-skyline.png",
@@ -199,6 +239,22 @@
     "width": 1600,
     "height": 672
   },
+  "locations/location-library-rooftop-garden.png": {
+    "src": "assets/img/locations/location-library-rooftop-garden.png",
+    "thumb": "assets/thumbs/locations/location-library-rooftop-garden.webp",
+    "thumb2x": "assets/thumbs/locations/location-library-rooftop-garden@2x.webp",
+    "webp": "assets/img-webp/locations/location-library-rooftop-garden.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-neon-courtyard-praga.png": {
+    "src": "assets/img/locations/location-neon-courtyard-praga.png",
+    "thumb": "assets/thumbs/locations/location-neon-courtyard-praga.webp",
+    "thumb2x": "assets/thumbs/locations/location-neon-courtyard-praga@2x.webp",
+    "webp": "assets/img-webp/locations/location-neon-courtyard-praga.webp",
+    "width": 1600,
+    "height": 672
+  },
   "locations/location-ochota-athletics-track-dawn.png": {
     "src": "assets/img/locations/location-ochota-athletics-track-dawn.png",
     "thumb": "assets/thumbs/locations/location-ochota-athletics-track-dawn.webp",
@@ -212,6 +268,14 @@
     "thumb": "assets/thumbs/locations/location-old-town-square-winter.webp",
     "thumb2x": "assets/thumbs/locations/location-old-town-square-winter@2x.webp",
     "webp": "assets/img-webp/locations/location-old-town-square-winter.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-palace-foyer-interior.png": {
+    "src": "assets/img/locations/location-palace-foyer-interior.png",
+    "thumb": "assets/thumbs/locations/location-palace-foyer-interior.webp",
+    "thumb2x": "assets/thumbs/locations/location-palace-foyer-interior@2x.webp",
+    "webp": "assets/img-webp/locations/location-palace-foyer-interior.webp",
     "width": 1600,
     "height": 672
   },
@@ -244,6 +308,22 @@
     "thumb": "assets/thumbs/locations/location-srodmiescie-courtyard-rain.webp",
     "thumb2x": "assets/thumbs/locations/location-srodmiescie-courtyard-rain@2x.webp",
     "webp": "assets/img-webp/locations/location-srodmiescie-courtyard-rain.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-tram-depot-night.png": {
+    "src": "assets/img/locations/location-tram-depot-night.png",
+    "thumb": "assets/thumbs/locations/location-tram-depot-night.webp",
+    "thumb2x": "assets/thumbs/locations/location-tram-depot-night@2x.webp",
+    "webp": "assets/img-webp/locations/location-tram-depot-night.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-vistula-beach-dusk.png": {
+    "src": "assets/img/locations/location-vistula-beach-dusk.png",
+    "thumb": "assets/thumbs/locations/location-vistula-beach-dusk.webp",
+    "thumb2x": "assets/thumbs/locations/location-vistula-beach-dusk@2x.webp",
+    "webp": "assets/img-webp/locations/location-vistula-beach-dusk.webp",
     "width": 1600,
     "height": 672
   },

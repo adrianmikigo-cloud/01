@@ -92,6 +92,8 @@ function renderOverview() {
   const counts = [
     ['Character designs', DATA.characters.length],
     ['Portraits', DATA.characters.length],
+    ['Supporting cast', (DATA.supporting || []).length],
+    ['Model sheets', DATA.characters.filter((c) => c.turnaround).length],
     ['Locations & environments', DATA.locations.length],
     ['Scene illustrations', DATA.scenes.filter((s) => !s.pending).length],
     ['Background plates', DATA.backgrounds.length],
@@ -165,6 +167,20 @@ function renderCharacters() {
               <span class="media-tag">Full body</span>
             </figure>
           </div>
+          ${
+            c.turnaround
+              ? `<div class="turnaround-block">
+                   <p class="turnaround-label">Model sheet · four views</p>
+                   <div class="turnaround-media" data-art="turnaround:${esc(c.id)}" tabindex="0" role="button"
+                     aria-label="View the ${esc(c.name)} four-view model sheet full size">
+                     ${fill(c.turnaround.file, {
+                       alt: c.name + ' — front, three-quarter, profile and back views',
+                       sizes: '(max-width: 900px) 92vw, 40vw',
+                     })}
+                   </div>
+                 </div>`
+              : ''
+          }
         </div>
         <div class="profile-body">
           <p class="profile-index">${String(i + 1).padStart(2, '0')} — ${esc(c.district)}</p>
@@ -201,6 +217,29 @@ function renderCharacters() {
 }
 
 /* ---------- render: locations ------------------------------------------- */
+
+function renderSupport() {
+  const grid = $('#supportGrid');
+  if (!grid || !DATA.supporting) return;
+  grid.innerHTML = DATA.supporting
+    .map((c) => `<article class="support-card reveal">
+        <div class="support-media" data-art="support:${esc(c.id)}" tabindex="0" role="button"
+          aria-label="View ${esc(c.name)} portrait full size">
+          ${fill(c.file, {
+            alt: 'Portrait of ' + c.name,
+            sizes: '(max-width: 720px) 92vw, (max-width: 1080px) 46vw, 31vw',
+          })}
+        </div>
+        <div class="support-body">
+          <p class="support-index">${esc(c.district)} · ${esc(c.age)}</p>
+          <h3 class="support-name">${esc(c.name)}</h3>
+          <p class="support-role">${esc(c.role)}</p>
+          <p class="support-logline">${esc(c.logline)}</p>
+          <p class="support-bio">${esc(c.bio)}</p>
+        </div>
+      </article>`)
+    .join('');
+}
 
 function renderLocations() {
   const grid = $('#locationGrid');
@@ -452,6 +491,7 @@ function buildIndex() {
     push('characters/portraits/' + (c.slug || c.id) + '-portrait.png', c.name + ' — Portrait', c.role + ' · ' + c.epithet, 'Characters');
     push('characters/full-body/' + (c.slug || c.id) + '-full-body.png', c.name + ' — Full Body', 'Character design, full figure', 'Characters');
     if (c.expression) push(c.expression.file, c.name + ' — ' + c.expression.title, 'Expression study · ' + c.expression.note, 'Characters');
+    if (c.turnaround) push(c.turnaround.file, c.name + ' — Model Sheet', 'Four-view turnaround: front, three-quarter, profile, back', 'Characters');
   });
   DATA.locations.forEach((l) => push('locations/' + l.file, l.name, l.district + ' · ' + l.role, 'Locations'));
   DATA.scenes.filter((s) => !s.pending).forEach((s) => push('scenes/' + s.file, s.title, s.act + ' · ' + s.caption, 'Scenes'));
@@ -462,6 +502,7 @@ function buildIndex() {
   DATA.reference.forEach((i) => push('reference/' + i.id + '.png', i.title, i.note, 'Reference'));
   (DATA.props || []).forEach((i) => push(i.file, i.title, i.note, 'Props'));
   (DATA.vehicles || []).forEach((i) => push(i.file, i.title, i.role, 'Vehicles'));
+  (DATA.supporting || []).forEach((i) => push(i.file, i.name, i.role + ' · ' + i.logline, 'Cast'));
   if (DATA.poster) push(DATA.poster.file, DATA.poster.title, DATA.poster.note, 'Cover');
   push('cover/key-art-warsaw-dusk.png', 'Key Art — Warsaw at Dusk', 'Main series key art', 'Cover');
   return out;
@@ -621,6 +662,17 @@ function collectionFor(token) {
   const vh = (DATA.vehicles || []).find((x) => x.id === id);
   if (kind === 'vehicle' && vh) return { items: [entry(vh.file, vh.title, vh.role + ' · ' + vh.note, 'Vehicles')], index: 0 };
   if (kind === 'prop' && pr) return { items: [entry(pr.file, pr.title, pr.note, 'Props')], index: 0 };
+  if (kind === 'turnaround' && c && c.turnaround) {
+    const items = [
+      entry('characters/portraits/' + (c.slug || c.id) + '-portrait.png', c.name + ' — Portrait', c.role, 'Characters'),
+      entry('characters/full-body/' + (c.slug || c.id) + '-full-body.png', c.name + ' — Full Body', 'Character design, full figure', 'Characters'),
+    ];
+    if (c.expression) items.push(entry(c.expression.file, c.name + ' — ' + c.expression.title, 'Expression study', 'Characters'));
+    items.push(entry(c.turnaround.file, c.name + ' — Model Sheet', 'Front, three-quarter, profile and back', 'Characters'));
+    return { items, index: items.length - 1 };
+  }
+  const sp = (DATA.supporting || []).find((x) => x.id === id);
+  if (kind === 'support' && sp) return { items: [entry(sp.file, sp.name, sp.role + ' · ' + sp.logline, 'Cast')], index: 0 };
   if (kind === 'location' && loc) return { items: [entry('locations/' + loc.file, loc.name, loc.district + ' · ' + loc.role, 'Locations')], index: 0 };
   if (kind === 'scene' && sc) return { items: [entry('scenes/' + sc.file, sc.title, sc.act + ' · ' + sc.caption, 'Scenes')], index: 0 };
   if (kind === 'concept' && ca) return { items: [entry('concept-art/' + ca.id + '.png', ca.title, ca.note, 'Concept art')], index: 0 };
@@ -814,6 +866,7 @@ async function boot() {
 
   renderOverview();
   renderCharacters();
+  renderSupport();
   renderLocations();
   renderScenes();
   renderBackgrounds();

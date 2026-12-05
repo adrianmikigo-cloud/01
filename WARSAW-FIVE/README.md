@@ -37,7 +37,8 @@ WARSAW-FIVE/
 │   │   ├── characters/
 │   │   │   ├── portraits/        # head-and-shoulders portraits, one per character
 │   │   │   ├── full-body/        # full-figure character designs, one per character
-│   │   │   └── expressions/      # one expression study per character
+│   │   │   ├── expressions/      # one expression study per character
+│   │   │   └── turnarounds/      # four-view model sheets
 │   │   ├── props/                # hero objects and personal props
 │   │   ├── vehicles/             # vehicle design sheets (trams, vans)
 │   │   ├── locations/            # environment plates (Warsaw locations), 2.39:1
@@ -87,6 +88,20 @@ No spaces, no Polish diacritics in filenames (diacritics are kept in the visible
 Each character has a **portrait** (head and shoulders, defined lighting) and a **full-body design**
 (complete figure on a neutral studio ground). Profiles with biography, wants/fears/flaws and colour
 palette live in `assets/data/project.json` and are rendered by the site.
+
+## Supporting cast
+
+| Character | Age | Role | Function |
+|---|---|---|---|
+| Jadwiga Nowak | 78 | The Keeper | Kuba's grandmother; she has seen this map before |
+| Halina Wróblewska | 54 | The Clerk | Runs the records office; the archive does not match the city |
+| Wiktor Baran | 17 | The Heir | Wants the same map, for a version of the city where his family is still on it |
+
+## Model sheets
+
+Zosia and Kuba have full four-view turnarounds — **front, three-quarter, profile and back** — on one line at one
+height, which is what the modelling and 2D teams work from. Each sheet sits inside the character's profile and
+opens in the viewer alongside their portrait, expression study and full-body design.
 
 ## Locations
 
@@ -142,6 +157,20 @@ be dropped into any shot.
 | `vehicles/vehicle-warsaw-tram-1948.png` | Warsaw Tram, 1948 | Cream over deep red, wooden window frames, one round headlight — the tram that should not be running |
 | `vehicles/vehicle-kuba-repair-van.png` | Kuba's Repair Van | 1970s box van repainted mustard over pale blue; starts on the third try, every time |
 
+## Supporting cast
+
+| Character | Age | Role | Function |
+|---|---|---|---|
+| Jadwiga Nowak | 78 | The Keeper | Kuba's grandmother; she has seen this map before |
+| Halina Wróblewska | 54 | The Clerk | Runs the records office; the archive does not match the city |
+| Wiktor Baran | 17 | The Heir | Wants the same map, for a version of the city where his family is still on it |
+
+## Model sheets
+
+Zosia and Kuba have full four-view turnarounds — **front, three-quarter, profile and back** — on one line at one
+height, which is what the modelling and 2D teams work from. Each sheet sits inside the character's profile and
+opens in the viewer alongside their portrait, expression study and full-body design.
+
 ## Locations added after the first pass
 
 | File | Location | Role |
@@ -149,6 +178,11 @@ be dropped into any shot.
 | `locations/location-kuba-workshop-praga-night.png` | Kuba's Workshop, Praga | Where the past is stored and the first clue turns up |
 | `locations/location-old-town-square-winter.png` | Old Town Market Square | The one square rebuilt from paintings — which is why the map is accurate here |
 | `locations/location-sklad-ze-slizgawka.png` | The Slide Lot, Wola | An abandoned lot with a rusted slide; the five go here to not be found |
+| `locations/location-vistula-beach-dusk.png` | Vistula Beach, Powiśle | The only place where they can be loud and unheard |
+| `locations/location-tram-depot-night.png` | The Tram Depot, Wola | Where they find out the night tram is real |
+| `locations/location-library-rooftop-garden.png` | Library Rooftop Garden | Neutral ground, high enough to see who is coming |
+| `locations/location-palace-foyer-interior.png` | Palace Foyer | The institution that owns the version of the city on record |
+| `locations/location-neon-courtyard-praga.png` | Neon Courtyard, Praga | Nina's territory — salvaged signs, salvaged history |
 
 ## Concept art
 
@@ -176,7 +210,8 @@ A single static page with hash navigation — no routing server needed, works on
 |---|---|---|
 | Hero | `#top` | Key art, logline, format metadata, live art count |
 | Overview | `#overview` | Project description, fact table, contents index |
-| Characters | `#characters` | Five-card strip + five full profiles (portrait, full body, bio, traits, palette, expression study) |
+| Characters | `#characters` | Five-card strip + five full profiles (portrait, full body, bio, traits, palette, expression study, four-view model sheet) |
+| Supporting cast | `#support` | Three adults outside the group, each with a logline and a role |
 | Locations | `#locations` | Editorial grid of six Warsaw plates, first one featured |
 | Backgrounds | `#backgrounds` | Two reusable interior/backdrop plates |
 | Scenes | `#scenes` | Five alternating large-frame scene illustrations with act labels |
@@ -193,9 +228,11 @@ A single static page with hash navigation — no routing server needed, works on
 |---|---|---|
 | Poster | 1 | `poster/` |
 | Characters (portrait + full body + expression) | 5 + 5 + 5 | `characters/portraits/`, `characters/full-body/`, `characters/expressions/` |
+| Four-view model sheets | 2 | `characters/turnarounds/` |
+| Supporting cast | 3 | `characters/portraits/` |
 | Props & hero objects | 4 | `props/` |
 | Vehicle designs | 2 | `vehicles/` |
-| Locations | 9 | `locations/` |
+| Locations | 14 | `locations/` |
 | Background plates | 3 | `backgrounds/` |
 | Scene illustrations | 7 | `scenes/` |
 | Style studies | 10 | `styles/` |
@@ -203,7 +240,7 @@ A single static page with hash navigation — no routing server needed, works on
 | Behind the scenes | 2 | `behind-the-scenes/` |
 | Reference plate | 1 | `reference/` |
 | Key art | 1 | `cover/` |
-| **Total** | **57** | |
+| **Total** | **67** | |
 
 **Design** — near-black surface (`#0a0c0f`), warm amber accent (`#e5a340`), teal secondary
 (`#4e9d95`), condensed display type over a neutral body face. Motion is limited to short, purposeful

@@ -105,6 +105,12 @@ check(
 const names = [...profiles].map((p) => p.querySelector('.profile-name').textContent.trim());
 check('names match data', JSON.stringify(names) === JSON.stringify(data.characters.map((c) => c.name)), names.join(', '));
 
+/* ----------------------- supporting cast + sheet ------------------------ */
+const supportCards = document.querySelectorAll('#supportGrid .support-card');
+check('3 supporting cast cards', supportCards.length === 3, String(supportCards.length));
+check('supporting cast have bios', [...supportCards].every((c) => (c.querySelector('.support-bio')?.textContent || '').length > 80));
+check('2 four-view model sheets', document.querySelectorAll('.turnaround-block').length === 2);
+
 /* --------------------- expressions, props, poster ------------------------ */
 check('every character has an expression study', document.querySelectorAll('#profiles .expression-block').length === 5);
 check('expression studies have their own art', [...document.querySelectorAll('.expression-media img')].every((i) => !!i.getAttribute('src')));
@@ -118,7 +124,7 @@ check('vehicles have their own art', [...document.querySelectorAll('.vehicle-med
 
 /* ------------------------------- locations ------------------------------- */
 const locs = document.querySelectorAll('#locationGrid .location-card');
-check('9 location cards', locs.length === 9, String(locs.length));
+check('14 location cards', locs.length === 14, String(locs.length));
 check('every location has a name + role', [...locs].every((l) => l.querySelector('.location-name')?.textContent && l.querySelector('.location-role')?.textContent));
 
 /* --------------------------------- scenes -------------------------------- */
@@ -158,7 +164,7 @@ check('All filter active by default', filters[0].getAttribute('aria-pressed') ==
 const characterFilter = [...filters].find((f) => f.dataset.cat === 'Characters');
 characterFilter.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 const visibleTiles = [...tiles].filter((t) => !t.hidden);
-check('character filter shows 15 tiles', visibleTiles.length === 15, String(visibleTiles.length));
+check('character filter shows 17 tiles', visibleTiles.length === 17, String(visibleTiles.length));
 filters[0].dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 check('All restores every tile', [...tiles].every((t) => !t.hidden));
 
@@ -186,7 +192,7 @@ document.querySelector('#lbClose').dispatchEvent(new window.MouseEvent('click', 
 await new Promise((r) => setTimeout(r, 320));
 
 /* --------------------------------- nav ---------------------------------- */
-check('8 nav links', document.querySelectorAll('#siteNav a').length === 8, String(document.querySelectorAll('#siteNav a').length));
+check('10 nav links', document.querySelectorAll('#siteNav a').length === 10, String(document.querySelectorAll('#siteNav a').length));
 check('nav toggle exists', !!document.querySelector('#navToggle'));
 document.querySelector('#navToggle').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 check('nav opens on mobile toggle', document.querySelector('#siteNav').classList.contains('is-open'));
