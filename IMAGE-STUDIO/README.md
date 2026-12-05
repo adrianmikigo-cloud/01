@@ -119,7 +119,9 @@ IMAGE-STUDIO/
 ## Bundled example
 
 `public/projects/warsaw-city-centre/` holds one aerial photograph of Warsaw and
-four independent interpretations of it (photorealistic, Japanese anime,
-hand-drawn, stylized 3D) in the real folder structure with a `metadata/project.json`.
+**ten** independent interpretations of it — photorealistic, Japanese anime,
+pencil & ink, stylized 3D, digital painting, comic book, watercolour, Unreal
+Engine 5, semi-realistic animation and architectural concept art — in the real
+folder structure with a `metadata/project.json`.
 The app loads it into IndexedDB on first run so the gallery, comparison slider and
 ZIP export can be tried without uploading anything. It deletes like any project.

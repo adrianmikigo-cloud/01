@@ -4,8 +4,8 @@
     "name": "Warsaw \u00b7 City Centre",
     "slug": "warsaw-city-centre",
     "createdAt": 1764930000000,
-    "updatedAt": 1764930600000,
-    "notes": "One aerial photo of Warsaw city centre, turned into four independent interpretations (photorealistic, Japanese anime, hand-drawn, stylized 3D) with the studio's image model, using the same prompt structure the generator writes: style direction + Mode A exact-location preservation + aspect/resolution."
+    "updatedAt": 1764940000000,
+    "notes": "One aerial photo of Warsaw city centre, transformed into ten independent artistic versions (photorealistic, Japanese anime, pencil & ink, stylized 3D, digital painting, comic book, watercolour, Unreal Engine 5, semi-realistic animation, architectural concept art). Every version keeps the same buildings, street layout, object positions and camera angle \u2014 only the rendering style changes (Mode A)."
   },
   "source": {
     "id": "src_warsaw",
@@ -19,7 +19,7 @@
   },
   "variants": [
     {
-      "id": "var_warsaw_photo",
+      "id": "var_warsaw_original",
       "file": "realistic/01_ORIGINAL_PHOTOREALISTIC_4K.png",
       "name": "01_ORIGINAL_PHOTOREALISTIC_4K",
       "styleId": "ultra-realistic",
@@ -28,13 +28,12 @@
       "kind": "styled",
       "mode": "exact",
       "aspect": "16:9",
-      "width": 1376,
-      "height": 768,
-      "upscaled": false,
-      "resolutionNote": "1376 x 768 delivered by the model; not upscaled"
+      "width": 1264,
+      "height": 842,
+      "resolutionNote": "1264 x 842 delivered by the model; not upscaled"
     },
     {
-      "id": "var_warsaw_anime",
+      "id": "var_warsaw_japanese",
       "file": "anime/02_JAPANESE_ANIME_4K.png",
       "name": "02_JAPANESE_ANIME_4K",
       "styleId": "anime-movie-background",
@@ -45,26 +44,24 @@
       "aspect": "16:9",
       "width": 1376,
       "height": 768,
-      "upscaled": false,
       "resolutionNote": "1376 x 768 delivered by the model; not upscaled"
     },
     {
-      "id": "var_warsaw_drawn",
-      "file": "drawn/03_HAND_DRAWN_ILLUSTRATION_4K.png",
-      "name": "03_HAND_DRAWN_ILLUSTRATION_4K",
+      "id": "var_warsaw_hand",
+      "file": "drawn/03_HAND_DRAWN_PENCIL_INK_4K.png",
+      "name": "03_HAND_DRAWN_PENCIL_INK_4K",
       "styleId": "hand-drawn",
       "styleName": "Hand Drawn",
       "category": "drawn",
       "kind": "styled",
       "mode": "exact",
       "aspect": "16:9",
-      "width": 1376,
-      "height": 768,
-      "upscaled": false,
-      "resolutionNote": "1376 x 768 delivered by the model; not upscaled"
+      "width": 1264,
+      "height": 842,
+      "resolutionNote": "1264 x 842 delivered by the model; not upscaled"
     },
     {
-      "id": "var_warsaw_3d",
+      "id": "var_warsaw_stylized",
       "file": "3d-animation/04_STYLIZED_3D_ANIMATION_4K.png",
       "name": "04_STYLIZED_3D_ANIMATION_4K",
       "styleId": "stylized-3d",
@@ -73,11 +70,94 @@
       "kind": "styled",
       "mode": "exact",
       "aspect": "16:9",
-      "width": 1376,
-      "height": 768,
-      "upscaled": false,
-      "resolutionNote": "1376 x 768 delivered by the model; not upscaled"
+      "width": 1264,
+      "height": 842,
+      "resolutionNote": "1264 x 842 delivered by the model; not upscaled"
+    },
+    {
+      "id": "var_warsaw_realistic",
+      "file": "drawn/05_REALISTIC_DIGITAL_PAINTING_4K.png",
+      "name": "05_REALISTIC_DIGITAL_PAINTING_4K",
+      "styleId": "digital-painting",
+      "styleName": "Digital Painting",
+      "category": "drawn",
+      "kind": "styled",
+      "mode": "exact",
+      "aspect": "16:9",
+      "width": 1264,
+      "height": 842,
+      "resolutionNote": "1264 x 842 delivered by the model; not upscaled"
+    },
+    {
+      "id": "var_warsaw_comic",
+      "file": "drawn/06_COMIC_BOOK_GRAPHIC_NOVEL_4K.png",
+      "name": "06_COMIC_BOOK_GRAPHIC_NOVEL_4K",
+      "styleId": "comic-book",
+      "styleName": "Comic Book",
+      "category": "drawn",
+      "kind": "styled",
+      "mode": "exact",
+      "aspect": "16:9",
+      "width": 1264,
+      "height": 842,
+      "resolutionNote": "1264 x 842 delivered by the model; not upscaled"
+    },
+    {
+      "id": "var_warsaw_watercolor",
+      "file": "drawn/07_WATERCOLOR_ARCHITECTURAL_4K.png",
+      "name": "07_WATERCOLOR_ARCHITECTURAL_4K",
+      "styleId": "watercolor",
+      "styleName": "Watercolor",
+      "category": "drawn",
+      "kind": "styled",
+      "mode": "exact",
+      "aspect": "16:9",
+      "width": 1264,
+      "height": 842,
+      "resolutionNote": "1264 x 842 delivered by the model; not upscaled"
+    },
+    {
+      "id": "var_warsaw_unreal",
+      "file": "3d-animation/08_UNREAL_ENGINE_5_ENVIRONMENT_4K.png",
+      "name": "08_UNREAL_ENGINE_5_ENVIRONMENT_4K",
+      "styleId": "game-environment",
+      "styleName": "Game Environment",
+      "category": "3d",
+      "kind": "styled",
+      "mode": "exact",
+      "aspect": "16:9",
+      "width": 1264,
+      "height": 842,
+      "resolutionNote": "1264 x 842 delivered by the model; not upscaled"
+    },
+    {
+      "id": "var_warsaw_semi",
+      "file": "3d-animation/09_SEMI_REALISTIC_ANIMATED_MOVIE_4K.png",
+      "name": "09_SEMI_REALISTIC_ANIMATED_MOVIE_4K",
+      "styleId": "family-animation",
+      "styleName": "Family Animation",
+      "category": "3d",
+      "kind": "styled",
+      "mode": "exact",
+      "aspect": "16:9",
+      "width": 1264,
+      "height": 842,
+      "resolutionNote": "1264 x 842 delivered by the model; not upscaled"
+    },
+    {
+      "id": "var_warsaw_architectural",
+      "file": "drawn/10_ARCHITECTURAL_CONCEPT_ART_4K.png",
+      "name": "10_ARCHITECTURAL_CONCEPT_ART_4K",
+      "styleId": "concept-art",
+      "styleName": "Concept Art",
+      "category": "drawn",
+      "kind": "styled",
+      "mode": "exact",
+      "aspect": "16:9",
+      "width": 1264,
+      "height": 842,
+      "resolutionNote": "1264 x 842 delivered by the model; not upscaled"
     }
   ],
-  "note": "Sample project shipped with the studio so the gallery, comparison view and exports can be tried without uploading anything first. File names follow the requested 4K naming; the image model returned 1376 x 768 px per file and nothing was upscaled \u2014 the real pixel size is recorded on every variant."
+  "note": "Every image is a separate file, generated image-to-image from the one source photo. File names follow the requested 4K naming; the model returned the pixel sizes recorded below and nothing was upscaled."
 }

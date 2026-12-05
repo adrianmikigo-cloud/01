@@ -85,9 +85,10 @@ check('sample manifest exists', existsSync(manifestPath));
 if (existsSync(manifestPath)) {
   const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
   check('sample has a source photo on disk', existsSync(path.join(sampleDir, manifest.source.file)));
-  check('sample has 4 variants', manifest.variants.length === 4);
+  check('sample has 10 variants', manifest.variants.length === 10, String(manifest.variants.length));
   check('all sample files exist', manifest.variants.every((v) => existsSync(path.join(sampleDir, v.file))));
-  check('sample covers 4 different categories', new Set(manifest.variants.map((v) => v.category)).size === 4);
+  check('sample covers 4 categories', new Set(manifest.variants.map((v) => v.category)).size === 4);
+  check('every sample variant keeps Mode A', manifest.variants.every((v) => v.mode === 'exact'));
   check('sample variants are 16:9', manifest.variants.every((v) => v.aspect === '16:9'));
 }
 
