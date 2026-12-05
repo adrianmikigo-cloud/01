@@ -344,6 +344,7 @@ oraz — w module **Cinema studio** — dziesięć filmowych ujęć kamery wylic
 - **Prywatność:** zdjęcia, projekty i prompty zostają w przeglądarce (IndexedDB); brak serwera i brak wysyłania plików.
 - **Uczciwie:** studio **nie renderuje wideo** — animuje kamerę na zdjęciu, eksportuje kadry i pisze prompty do animacji w Google Flow.
 - **Technologia:** React 19 + TypeScript (strict) + Vite 7, testy `npm test` (93 logiki + 70 DOM), build publikowany do `app/`.
+- **Prompty bez aplikacji:** [`IMAGE-STUDIO/prompts/10-losowych-efektow.md`](IMAGE-STUDIO/prompts/10-losowych-efektow.md) — prompt-rozrzutnik, który losuje 10 efektów, plus 10 gotowych zestawów do skopiowania (wersja `.txt` do wklejenia w całości).
 - **Przykładowy projekt:** Pałac Kultury i Nauki w Warszawie — jedno zdjęcie źródłowe (`warsaw-city-centre`) i 10 ujęć wokół niego.
 
 Katalog: `IMAGE-STUDIO/` · Build: `IMAGE-STUDIO/app/` · Wpis w katalogu portfolio generowany automatycznie.

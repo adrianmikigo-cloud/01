@@ -1,0 +1,228 @@
+10 LOSOWYCH EFEKTÓW — SAM PROMPT (BEZ APLIKACJI)
+================================================
+
+Wszystko w jednym pliku:
+  A. prompt-rozrzutnik  — wklejasz do modelu, on losuje 10 efektów
+  B. 10 gotowych efektów z losowania — od razu do kopiowania
+  C. krótka lista kadrów — co przygotować
+
+Zasada: jeden kadr wchodzi, dziesięć wersji wychodzi. Efekt zmienia światło,
+kolor, pogodę i teksturę — nigdy geometrię budynku.
+
+
+=====================================================================
+A. PROMPT-ROZRZUTNIK
+=====================================================================
+
+Wklej całość, podmień {{ZDJĘCIE}} na swoją nazwę pliku.
+
+--- 8< ---
+
+Masz jedno zdjęcie architektury: {{ZDJĘCIE}}.
+
+ZADANIE
+Wygeneruj 10 niezależnych wersji tego samego kadru, każdą w innym LOSOWYM efekcie
+wizualnym. Losuj naprawdę — nie wybieraj najprostszych ani najbardziej podobnych
+do siebie. Każdy efekt z innej rodziny: inna pogoda, inna pora dnia, inne światło,
+inna tekstura obrazu, inne medium.
+
+ZASADY NIENARUSZALNE (każda wersja)
+- Ten sam kadr, obiekt, odległość i ogniskowa.
+- Zero deformacji: proporcje budynku, pionowe krawędzie, liczba pięter, układ okien,
+  rytm elewacji i sąsiednia zabudowa identyczne jak na źródle.
+- Zero dopowiadania nowych budynków, wież, anten, billboardów i ludzi, których
+  nie ma na zdjęciu.
+- Efekt jest warstwą na zdjęciu, nie zamiast niego — źródło rozpoznawalne od razu.
+- Bez tekstu, znaków wodnych, ramek i podpisów.
+- Format i kadr identyczne ze źródłem (nie kadruj ponownie).
+
+DLA KAŻDEJ WERSJI PODAJ
+1. Numer 01–10 i nazwę efektu (2–4 słowa).
+2. Prompt do modelu obrazu po angielsku, 35–60 słów: światło, kolor, pogoda,
+   tekstura. Bez listy tagów.
+3. Negatyw: deformacja, nowe obiekty, tekst, HDR.
+4. Statyczny czy animowany; jeśli animowany — jeden ruch kamery
+   (powolny push / dryf w bok / tilt) i czas 4–10 s.
+5. Jedno zdanie po polsku: co efekt robi z nastrojem.
+
+FORMAT ODPOWIEDZI
+Tabela: numer | nazwa | ruch/statyczny | czas | zdanie PL.
+Pod tabelą 10 bloków z promptem EN i negatywem.
+Na końcu: "SEED: <liczba>".
+
+--- 8< ---
+
+
+Wariant krótki — do generatora obrazu, bez tabelki:
+
+--- 8< ---
+
+Ten sam kadr co źródło, ta sama geometria i perspektywa, bez deformacji budynku.
+Efekt: {{EFEKT}}.
+Zachowaj: proporcje, układ okien, liczbę pięter, sąsiednią zabudowę, kadr i format.
+Nie dodawaj: nowych obiektów, tekstu, ludzi, znaków wodnych.
+Fotorealistyczne światło, spójna perspektywa, ziarno jak z aparatu, bez HDR.
+
+--- 8< ---
+
+
+Losowanie bez modelu: dwie kości K10. Pierwsza = numer efektu, druga = pora dnia
+(1–3 dzień, 4–6 złota godzina, 7–8 błękitna godzina, 9–10 noc).
+
+
+=====================================================================
+B. DZIESIĘĆ EFEKTÓW Z TEGO LOSOWANIA
+=====================================================================
+
+{FRAME} = Twój kadr, {ASPECT} = format (16:9 / 9:16 / 4:3 / 1:1).
+
+
+01. FROST — szron (statyczny)
+    Nastrojowo: kamień robi się kruchy i cichy.
+
+    Use {FRAME} as the exact base image, same crop, same aspect {ASPECT}.
+    Add a hard freeze: white rime on railings, sills, cornices and roof edges,
+    thin ice crystals on the stone, pale cyan winter light, cold blue shadows,
+    clean dry air. Every facade line, window and floor count stays identical.
+    Photorealistic, no new structures, no text.
+
+    Negatyw: deformed building, changed perspective, extra floors, snow covering
+    whole facade, warm light, text, watermark
+
+
+02. ARCHIVAL 1950s — odbitka prasowa (statyczny)
+    Nastrojowo: kadr jak z archiwum miejskiego.
+
+    Use {FRAME} as the exact base image, same crop and aspect {ASPECT}.
+    Render it as a 1950s archival press photograph: warm sepia and silver tones,
+    soft contrast, gentle paper texture, slightly soft corners, fine film grain,
+    small dust specks. Architecture, geometry and framing stay exactly as source.
+    No heavy vignette, no added people, no text.
+
+    Negatyw: modern color, HDR, oversharpened, distorted verticals, added objects,
+    text, border
+
+
+03. HOLI POWDER — pył kolorów (animowany, 6 s, dryf pyłu)
+    Nastrojowo: budynek dostaje energię ulicy.
+
+    Use {FRAME} as the exact base image, same crop and aspect {ASPECT}.
+    Add clouds of coloured powder drifting through the air around the building:
+    magenta, saffron and turquoise haze, backlit particles, soft light scatter.
+    The stone keeps its colour where it is not covered; geometry unchanged.
+    Cinematic photography, 35 mm, no text, no people added.
+
+    Negatyw: painted-over building, changed window grid, added crowd, text,
+    watermark, blurry facade
+
+
+04. CYANOTYPE — błękit (statyczny)
+    Nastrojowo: z fotografii robi się rysunek techniczny.
+
+    Use {FRAME} as the exact base image, same crop and aspect {ASPECT}.
+    Cyanotype / blueprint treatment: Prussian blue monochrome, visible paper
+    fibre, soft edge bleed, fine grain, deep blue shadows, pale highlights.
+    All architectural detail stays readable like a technical drawing.
+    No added lines, no labels, no text, no grid overlay.
+
+    Negatyw: extra annotations, arrows, labels, text, warped geometry,
+    glossy modern look
+
+
+05. GOD RAYS — smugi światła (animowany, 8 s, bardzo powolny push)
+    Nastrojowo: światło robi z fasady scenę.
+
+    Use {FRAME} as the exact base image, same crop and aspect {ASPECT}.
+    Volumetric sun rays breaking between clouds behind the building, visible dust
+    in the light beams, gentle warm spill on the facade, cooler shadows.
+    The building silhouette, floors and windows stay identical to the source.
+    Photoreal, 50 mm, no lens dirt, no text.
+
+    Negatyw: silhouette-only building, blown highlights, clouds covering
+    architecture, text
+
+
+06. BLUE HOUR — błękitna godzina (animowany, 10 s, dryf w prawo)
+    Nastrojowo: spokój, miasto już świeci, ale jeszcze nie noc.
+
+    Use {FRAME} as the exact base image, same crop and aspect {ASPECT}.
+    Same scene at blue hour: deep blue sky, windows lit warm from inside,
+    street lamps just switching on, first reflections on the pavement,
+    even soft light, no direct sun. Geometry and framing unchanged.
+    Photorealistic, 35 mm, natural contrast, no text.
+
+    Negatyw: full night, black sky, neon overload, changed layout, text, watermark
+
+
+07. WET NIGHT — noc po deszczu (animowany, 8 s, powolny push)
+    Nastrojowo: najbardziej filmowy kadr z zestawu.
+
+    Use {FRAME} as the exact base image, same crop and aspect {ASPECT}.
+    Night after rain: black wet asphalt mirroring warm street lamps and window
+    light, sodium and cool white sources, damp stone, wet reflections under the
+    facade. The building outline, floors and window rhythm remain identical.
+    Cinematic, 35 mm, deep blacks, no text.
+
+    Negatyw: cyan-heavy grade, extra signage, changed building shape, text,
+    watermark, heavy bloom
+
+
+08. LOW FOG — mgła przy ziemi (animowany, 9 s, tilt up)
+    Nastrojowo: budynek wyrasta z mgły.
+
+    Use {FRAME} as the exact base image, same crop and aspect {ASPECT}.
+    Low ground fog only at street level, dense white layer up to the first floors,
+    clear clean air above it, soft morning light coming through.
+    Upper floors and roofline fully sharp; geometry and framing unchanged.
+    Photorealistic, 85 mm compression, no text.
+
+    Negatyw: fog covering whole building, milky frame, loss of detail,
+    changed floors, text
+
+
+09. PAPARAZZI FLASHES — flesze (animowany, 5 s, statyczna kamera)
+    Nastrojowo: reporterski kadr, budynek jak gwiazda.
+
+    Use {FRAME} as the exact base image, same crop and aspect {ASPECT}.
+    Night scene with bursts of cold white camera flashes from street level,
+    small bright pops and light spill on the lower facade, deep blue ambience
+    above, slight movement in the light, tripod-stable frame. Architecture
+    unchanged. Reportage photography, high ISO grain, no text.
+
+    Negatyw: added crowd, blurry building, strobe flattening detail, text,
+    watermark, fake bokeh
+
+
+10. SUNRISE HAZE — mgiełka o wschodzie (animowany, 10 s, dryf w lewo)
+    Nastrojowo: najspokojniejszy kadr, dobry na zakończenie.
+
+    Use {FRAME} as the exact base image, same crop and aspect {ASPECT}.
+    Sunrise haze: pale peach and rose sky, soft low sun grazing the facade,
+    long gentle shadows across the plaza, thin mist in the streets below,
+    quiet low-contrast light. Geometry, floors and framing stay identical.
+    Photorealistic, 35 mm, natural film response, no text.
+
+    Negatyw: orange oversaturation, silhouetted facade, added people,
+    distorted lines, text, watermark
+
+
+=====================================================================
+C. KADRY — CO PRZYGOTOWAĆ
+=====================================================================
+
+1. Jeden kadr na jeden efekt. Z jednego zdjęcia zrób 3–4 kadry
+   (szeroki, średni, detal, detal okna) — 10 efektów × 4 kadry = 40 wariantów
+   bez ani jednego nowego zdjęcia.
+2. Format pod model docelowy: 16:9 do wideo, 9:16 do Shorts/Reels,
+   4:3 i 1:1 tylko gdy model nie kadruje sam.
+3. Nie prostuj pionów i nie kadruj "na styk" przed eksportem — model dokłada
+   efekt do istniejącej geometrii, każde wcześniejsze zniekształcenie pogorszy.
+4. Nazwy plików: kadr-03_detal__07-wet-night.png — od razu widać, co gdzie.
+5. Animuj: 03, 05, 06, 07, 08, 09, 10 (5–10 s).
+   Statyczne do galerii: 01, 02, 04.
+6. Spójność serii: jeden kadr bazowy i jedna pora dnia na serię.
+   Mieszaj teksturę i pogodę, nie geometrię.
+
+Czego te prompty nie robią: nie generują wideo, nie zmieniają architektury
+i nie "poprawiają" zdjęcia. To warstwy nastroju. Jeśli model zmienia budynek —
+wracasz do negatywu i skracasz prompt.

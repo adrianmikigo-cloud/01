@@ -103,6 +103,18 @@ buildings measured on that photograph (Palace of Culture, PKiN spire, Złota 44,
 Złote Tarasy, the hotels, the colonnade, Plac Defilad) as one-click selections.
 Other photos simply use the marquee.
 
+## Prompt pack without the app
+
+`prompts/10-losowych-efektow.md` (and the plain `.txt` twin) is a standalone prompt
+sheet: a "shuffler" prompt that makes a model pick ten genuinely different visual
+effects for one frame, ten ready-to-paste effect prompts from the current draw
+(frost, archival 1950s, holi powder, cyanotype, god rays, blue hour, wet night,
+low fog, paparazzi flashes, sunrise haze), and a short list of what to prepare in
+the frames. Every prompt keeps geometry, floor count and perspective locked —
+the effect is a layer on the photo, never a redraw.
+
+---
+
 ## Style library (40)
 
 - **Realistic (10)** — Original Photography, Photorealistic, Ultra Realistic, Cinematic Photography, Architectural Photography, Golden Hour, Night Photography, Rainy Atmosphere, Foggy Morning, Dramatic Lighting
