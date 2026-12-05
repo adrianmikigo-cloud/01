@@ -1,10 +1,10 @@
 {
-  "generatedAt": "2026-12-05T12:37:53.560Z",
+  "generatedAt": "2026-12-05T12:46:49.084Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 38,
-    "publishedCount": 37,
+    "publishedCount": 36,
     "unpublishedCount": 1,
     "thumbnailsCount": 38,
     "skippedDirectories": [
@@ -512,15 +512,15 @@
     {
       "folder": "IMAGE-STUDIO",
       "displayCode": "IMAGE-STUDIO",
-      "title": "Image Studio — one photo, many styles",
-      "description": "Local-first studio: one source photograph into styled variants, camera frames and animation prompts. Projects, prompts and images stay in your browser.",
+      "title": "IMAGE STUDIO",
+      "description": "One photo → many styles → camera frames → animation prompts.",
       "url": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/",
       "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/IMAGE-STUDIO",
       "thumbnail": "portfolio/thumbnails/IMAGE-STUDIO.webp",
       "thumbnailFallback": "portfolio/thumbnails/IMAGE-STUDIO.jpg",
       "hasThumbnail": true,
       "entryFile": "index.html",
-      "redirectTarget": "studio.html",
+      "redirectTarget": "app/",
       "technologies": [
         "HTML5",
         "CSS3",
@@ -572,20 +572,19 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "4 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "3 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
         {
           "name": "app/",
           "type": "dir",
-          "fileCount": 11,
-          "sizeKB": 11055,
+          "fileCount": 10,
+          "sizeKB": 11054,
           "children": [
             "assets",
             "index.html",
-            "projects",
-            "studio.html"
+            "projects"
           ]
         },
         {
@@ -601,7 +600,7 @@
           "name": "scripts/",
           "type": "dir",
           "fileCount": 1,
-          "sizeKB": 2,
+          "sizeKB": 1,
           "children": [
             "postbuild.mjs"
           ]
@@ -633,6 +632,11 @@
           ]
         },
         {
+          "name": "app.html",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
           "name": "index.html",
           "type": "file",
           "sizeKB": 1
@@ -653,11 +657,6 @@
           "sizeKB": 6
         },
         {
-          "name": "studio.html",
-          "type": "file",
-          "sizeKB": 1
-        },
-        {
           "name": "tsconfig.json",
           "type": "file",
           "sizeKB": 1
@@ -669,19 +668,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 4,
+        "htmlFiles": 3,
         "cssFiles": 2,
         "jsFiles": 33,
         "jsonFiles": 4,
-        "totalFiles": 57,
-        "totalSizeKB": 22048,
-        "subpages": 4
+        "totalFiles": 56,
+        "totalSizeKB": 22047,
+        "subpages": 3
       },
-      "status": "published",
-      "statusLabel": "Opublikowany",
+      "status": "needs-check",
+      "statusLabel": "Wymaga sprawdzenia",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T12:31:09Z"
+      "lastUpdated": "2026-12-05T12:45:51Z"
     },
     {
       "folder": "LLGames",
