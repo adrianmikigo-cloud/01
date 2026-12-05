@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>W strefie przepływu (flow) — Kompletny Projekt Edukacyjny</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0e17;
+      --card: #131826;
+      --border: #232c42;
+      --text: #eef2ff;
+      --muted: #94a3b8;
+      --accent: #e8b86d;
+      --blue: #38bdf8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.55;
+    }
+    .wrap { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+    header { padding: 40px 0 24px; border-bottom: 1px solid var(--border); }
+    h1 { margin: 0 0 10px; font-size: clamp(1.6rem, 3.2vw, 2.5rem); }
+    h2 { margin: 42px 0 16px; font-size: 1.35rem; border-left: 3px solid var(--accent); padding-left: 12px; }
+    p.lead { margin: 0; color: var(--muted); max-width: 78ch; }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px; font-size: 0.88rem; color: var(--accent); }
+    .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 18px; }
+    .grid2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(340px, 1fr)); gap: 18px; }
+    .card {
+      background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px;
+      display: flex; flex-direction: column; justify-content: space-between;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.15rem; }
+    .card p { margin: 0 0 14px; color: var(--muted); font-size: 0.94rem; }
+    .btns { display: flex; flex-wrap: wrap; gap: 8px; }
+    a.btn {
+      display: inline-block; padding: 8px 14px; border-radius: 8px; text-decoration: none;
+      font-weight: 600; font-size: 0.88rem; background: var(--accent); color: #111;
+    }
+    a.btn.sec { background: #1e293b; color: var(--text); }
+    ul { padding-left: 20px; color: var(--muted); }
+    li { margin-bottom: 6px; }
+    footer { margin: 56px 0 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>W strefie przepływu (flow) — jak projektować warunki dla głębokiej motywacji wewnętrznej?</h1>
+      <p class="lead">Kompletny projekt edukacyjny (3 warianty prezentacji na 8–10 minut, cele SMART, protokół wejścia w flow, ćwiczenie praktyczne, materiały PDF oraz bibliografia naukowa).</p>
+      <div class="badges">
+        <span>Czas prezentacji: ~9:00 min</span>
+        <span>•</span>
+        <span>11 slajdów w każdej wersji</span>
+        <span>•</span>
+        <span>Podstawa: Abuhamdeh &amp; Csíkszentmihályi (2012)</span>
+        <span>•</span>
+        <a href="../portfolio/" style="color:var(--blue);text-decoration:none;">← Portfolio</a>
+      </div>
+    </header>
+
+    <section>
+      <h2>3 Warianty Prezentacji (wybierz lub porównaj)</h2>
+      <div class="grid3">
+        <article class="card">
+          <div>
+            <h3>Wersja A — Naukowa i Profesjonalna</h3>
+            <p>Elegancka prezentacja akademicka: teoria flow, motywacja wewnętrzna, wykres Kanału Flow (Wyzwanie vs Umiejętności) oraz bibliografia. Idealna na zajęcia lub przed prowadzącym.</p>
+          </div>
+          <div class="btns">
+            <a class="btn" href="./presentations/version-a.html">Otwórz prezentację ↗</a>
+            <a class="btn sec" href="./pdf/Prezentacja_Flow_Wersja_A.pdf" target="_blank">Pobierz PDF</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Wersja B — Warsztatowa i Praktyczna</h3>
+            <p>Minimum teorii, maksimum praktyki: codzienne pułapki skupienia, kalibracja wyzwania (+4%), cele SMART, 8-krokowy protokół wejścia w flow i ćwiczenie na żywo.</p>
+          </div>
+          <div class="btns">
+            <a class="btn" href="./presentations/version-b.html">Otwórz prezentację ↗</a>
+            <a class="btn sec" href="./pdf/Prezentacja_Flow_Wersja_B.pdf" target="_blank">Pobierz PDF</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <h3>Wersja C — Nowoczesna i Multimedialna</h3>
+            <p>Dynamiczny storytelling, mocne hasła, ciemny motyw z gradientami, karty porównawcze i zwięzły scenariusz mówiony na 9 minut.</p>
+          </div>
+          <div class="btns">
+            <a class="btn" href="./presentations/version-c.html">Otwórz prezentację ↗</a>
+            <a class="btn sec" href="./pdf/Prezentacja_Flow_Wersja_C.pdf" target="_blank">Pobierz PDF</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section>
+      <h2>Cele SMART Miniwarsztatu</h2>
+      <div class="grid2">
+        <div class="card">
+          <h3>Cel główny</h3>
+          <p>Uczestnik po 9-minutowej prezentacji rozumie mechanizm stanu flow i potrafi zaprojektować własną sesję głębokiej pracy z użyciem celu SMART i protokołu 8 kroków.</p>
+        </div>
+        <div class="card">
+          <h3>Mierzalne rezultaty</h3>
+          <ul>
+            <li>Wyjaśni różnicę między nudą, przeciążeniem a strefą flow.</li>
+            <li>Sformułuje 1 własny cel SMART na najbliższe 30 minut pracy.</li>
+            <li>Wskaże co najmniej 1 rozpraszacz do usunięcia przed startem.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Materiały do pobrania (PDF)</h2>
+      <div class="card">
+        <p>Pobierz komplet materiałów dla uczestników (karta ćwiczenia, jednostronicowa ściąga „Jak wejść w flow?”, cele SMART i bibliografia):</p>
+        <div class="btns">
+          <a class="btn" href="./pdf/Materialy_Uczestnika_Flow.pdf" target="_blank">Materialy_Uczestnika_Flow.pdf ↗</a>
+          <a class="btn sec" href="./README.md" target="_blank">README.md</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Bibliografia naukowa</h2>
+      <ul>
+        <li>Abuhamdeh, S., &amp; Csikszentmihalyi, M. (2012). The importance of challenge for the enjoyment of intrinsically motivated, goal-directed activities. <em>Personality and Social Psychology Bulletin</em>, 38(3), 317–330.</li>
+        <li>Csikszentmihalyi, M. (1990). <em>Flow: The Psychology of Optimal Experience</em>. Harper &amp; Row.</li>
+        <li>Ryan, R. M., &amp; Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation, social development, and well-being. <em>American Psychologist</em>, 55(1), 68–78.</li>
+      </ul>
+    </section>
+
+    <footer>
+      Projekt edukacyjny · W strefie przepływu (flow) · Opublikowano na GitHub Pages.
+    </footer>
+  </div>
+</body>
+</html>

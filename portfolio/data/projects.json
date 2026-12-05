@@ -60,6 +60,17 @@
   },
   "projects": [
     {
+      "id": "flow-motywacja-wewnetrzna",
+      "title": "W strefie przepływu (flow) — Projekt Edukacyjny (3 wersje)",
+      "category": "education",
+      "folder": "FLOW-MOTYWACJA-WEWNETRZNA",
+      "url": "https://adrianmikigo-cloud.github.io/01/FLOW-MOTYWACJA-WEWNETRZNA/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/FLOW-MOTYWACJA-WEWNETRZNA",
+      "thumbnail": "portfolio/thumbnails/flow-motywacja.jpg",
+      "thumbnailFallback": "portfolio/thumbnails/flow-motywacja.jpg",
+      "description": "Kompletny projekt edukacyjny (3 warianty prezentacji po ~9 min: Naukowa, Warsztatowa, Nowoczesna), cele SMART, ćwiczenie praktyczne i materiały PDF."
+    },
+    {
       "id": "cinematic-animations-10-shots",
       "title": "Warsaw City Centre — 10 Cinematic Animations",
       "category": "video",

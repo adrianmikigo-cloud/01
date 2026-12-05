@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wersja C (Nowoczesna) — W strefie przepływu (flow)</title>
+  <style>
+    :root {
+      --bg: #070913;
+      --surface: #0f1526;
+      --ink: #f0f4ff;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent2: #a855f7;
+      --border: #1e293b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top right, #172554 0%, var(--bg) 55%);
+      color: var(--ink); height: 100dvh; display: flex; flex-direction: column;
+    }
+    header.topbar {
+      display: flex; justify-content: space-between; align-items: center; padding: 10px 20px;
+      background: rgba(15,21,38,0.85); border-bottom: 1px solid var(--border); font-size: 0.9rem;
+    }
+    .topbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 20px; overflow: hidden; }
+    .slide {
+      display: none; width: 100%; max-width: 1060px; min-height: 520px;
+      background: linear-gradient(145deg, rgba(15,21,38,0.95), rgba(10,14,26,0.98));
+      border: 1px solid var(--border); border-radius: 18px;
+      padding: 44px 52px; box-shadow: 0 20px 50px rgba(0,0,0,0.45);
+      flex-direction: column; justify-content: center;
+      animation: fadeSlide 0.28s ease-out;
+    }
+    @keyframes fadeSlide { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+    .slide.active { display: flex; }
+    .tag { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 12px; }
+    h1, h2 { margin: 0 0 18px; line-height: 1.15; }
+    h1 {
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      background: linear-gradient(90deg, #fff, var(--accent)); -webkit-background-clip: text; color: transparent;
+    }
+    h2 { font-size: clamp(1.6rem, 3vw, 2.3rem); color: #fff; }
+    p, li { font-size: 1.08rem; line-height: 1.55; color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 14px; }
+    .card {
+      background: rgba(30,41,59,0.45); border: 1px solid var(--border); border-radius: 12px; padding: 16px;
+    }
+    .card strong { color: var(--accent); display: block; margin-bottom: 6px; }
+    .controls {
+      display: flex; justify-content: space-between; align-items: center; padding: 12px 20px;
+      background: rgba(15,21,38,0.9); border-top: 1px solid var(--border); gap: 12px; flex-wrap: wrap;
+    }
+    button {
+      background: linear-gradient(90deg, var(--accent), var(--accent2)); color: #fff; border: 0;
+      padding: 8px 18px; border-radius: 8px; cursor: pointer; font-weight: 700; font-size: 0.92rem;
+    }
+    button.secondary { background: #1e293b; color: var(--ink); }
+    .script-panel {
+      background: #020617; color: #e2e8f0; padding: 14px 20px; font-size: 0.95rem; line-height: 1.5;
+      display: none; border-top: 2px solid var(--accent);
+    }
+    .script-panel.open { display: block; }
+    @media (max-width: 760px) { .slide { padding: 24px 20px; min-height: auto; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div><strong>Wersja C · Nowoczesna i Multimedialna</strong> · Czas: 9:00 min</div>
+    <div style="display:flex;gap:14px;align-items:center;">
+      <a href="../pdf/Prezentacja_Flow_Wersja_C.pdf" target="_blank">PDF ↗</a>
+      <a href="../index.html">← Powrót</a>
+    </div>
+  </header>
+
+  <main class="stage">
+    <section class="slide active" data-time="0:40" data-script="Wyobraź sobie, że pracujesz nad projektem i nagle orientujesz się, że minęły dwie godziny, a Ty ani razu nie spojrzałeś na telefon. To nie magia — to stan flow. Dziś pokażę, jak go projektować.">
+      <div class="tag">Slajd 01 / 11 · 0:40</div>
+      <h1>W strefie przepływu (flow)</h1>
+      <p style="font-size:1.25rem;color:#e2e8f0;">Jak projektować warunki dla głębokiej motywacji wewnętrznej?</p>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Dlaczego jednego dnia wchodzimy w pełne skupienie, a innego walczymy z każdą minutą? Bo nasz mózg potrzebuje odpowiedniego balansu między wyzwaniem a umiejętnościami.">
+      <div class="tag">Slajd 02 / 11 · 0:45</div>
+      <h2>Paradoks skupienia</h2>
+      <p>Godziny pełnego zaangażowania vs. 5 minut walki z rozproszeniem. Różnica nie leży w „silnej woli”, lecz w architekturze zadania.</p>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Flow to stan optymalnego doświadczenia opisany przez Mihálya Csíkszentmihályiego: pełna uwaga, poczucie kontroli i czysta satysfakcja z działania.">
+      <div class="tag">Slajd 03 / 11 · 0:45</div>
+      <h2>Czym jest flow?</h2>
+      <div class="cards">
+        <div class="card"><strong>100% Uwagi</strong>Zero rozproszeń, pełne zanurzenie.</div>
+        <div class="card"><strong>Kontrola</strong>Wiesz dokładnie, co robić dalej.</div>
+        <div class="card"><strong>Nagroda w działaniu</strong>Sama czynność daje energię.</div>
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Motywacja zewnętrzna działa jak paliwo na krótki dystans. Motywacja wewnętrzna — ciekawość i wyzwanie — napędza nas długo i bez przymusu.">
+      <div class="tag">Slajd 04 / 11 · 0:45</div>
+      <h2>Paliwo wewnętrzne vs zewnętrzne</h2>
+      <div class="cards">
+        <div class="card"><strong>Motywacja wewnętrzna</strong>Robisz to, bo samo zadanie jest fascynujące i rozwijające.</div>
+        <div class="card"><strong>Motywacja zewnętrzna</strong>Robisz to dla oceny, nagrody lub uniknięcia kary.</div>
+      </div>
+    </section>
+
+    <section class="slide" data-time="1:00" data-script="Badania Abuhamdeha i Csíkszentmihályiego (2012) pokazują, że największą przyjemność daje wyzwanie dopasowane do naszych umiejętności. Za łatwe = nuda. Za trudne = stres. Środek = flow.">
+      <div class="tag">Slajd 05 / 11 · 1:00</div>
+      <h2>Strefa optymalnego wyzwania</h2>
+      <div class="cards">
+        <div class="card"><strong>Za łatwe → Nuda</strong>Brak bodźca do skupienia.</div>
+        <div class="card" style="border-color:var(--accent);"><strong>Dopasowane → FLOW</strong>Maksymalne zaangażowanie i przyjemność.</div>
+        <div class="card"><strong>Za trudne → Niepokój</strong>Przeciążenie i chęć ucieczki.</div>
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:50" data-script="Sześć warunków flow: jasny cel, dobrana trudność, szybki feedback, jedno zadanie, brak rozpraszaczy i poczucie kontroli.">
+      <div class="tag">Slajd 06 / 11 · 0:50</div>
+      <h2>6 warunków głębokiego flow</h2>
+      <div class="cards">
+        <div class="card"><strong>Jasny cel</strong></div>
+        <div class="card"><strong>Dobrana trudność</strong></div>
+        <div class="card"><strong>Szybki feedback</strong></div>
+        <div class="card"><strong>Jedno zadanie</strong></div>
+        <div class="card"><strong>Brak rozpraszaczy</strong></div>
+        <div class="card"><strong>Poczucie kontroli</strong></div>
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:55" data-script="Metoda SMART zamienia mgliste postanowienia w konkretny plan działania, który mózg potrafi zrealizować.">
+      <div class="tag">Slajd 07 / 11 · 0:55</div>
+      <h2>Cele SMART: od ogółu do konkretu</h2>
+      <div class="card" style="margin-bottom:12px;"><strong>Zły cel:</strong> „Chcę się lepiej uczyć.”</div>
+      <div class="card" style="border-color:var(--accent);"><strong>Cel SMART:</strong> „Przez najbliższe 14 dni będę codziennie uczyć się biologii przez 30 minut, rozwiązując minimum 10 zadań, a postępy sprawdzę po każdym tygodniu.”</div>
+    </section>
+
+    <section class="slide" data-time="0:55" data-script="8 kroków wejścia w flow: od wyboru jednego zadania i celu SMART, przez usunięcie rozpraszaczy, aż po ocenę zaangażowania.">
+      <div class="tag">Slajd 08 / 11 · 0:55</div>
+      <h2>Protokół wejścia w flow</h2>
+      <ol style="columns:2;gap:32px;color:#e2e8f0;">
+        <li>Wybierz jedno zadanie.</li>
+        <li>Określ cel SMART.</li>
+        <li>Dopasuj trudność.</li>
+        <li>Podziel na etapy.</li>
+        <li>Usuń rozpraszacze.</li>
+        <li>Ustal czas skupienia.</li>
+        <li>Monitoruj feedback.</li>
+        <li>Oceń zaangażowanie.</li>
+      </ol>
+    </section>
+
+    <section class="slide" data-time="1:05" data-script="Mini-ćwiczenie: wybierz jedno zadanie na dziś, oceń umiejętności 1-10, skalibruj trudność i zapisz swój cel SMART.">
+      <div class="tag">Slajd 09 / 11 · 1:05</div>
+      <h2>Twoje 60 sekund kalibracji</h2>
+      <p>Wybierz 1 zadanie → Oceń umiejętności (1–10) → Dopasuj trudność → Zapisz 1 cel SMART → Wyłącz 1 rozpraszacz.</p>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Podsumowując: flow nie jest przypadkiem. To efekt świadomego projektowania wyzwań, celów i środowiska. Dziękuję!">
+      <div class="tag">Slajd 10 / 11 · 0:45</div>
+      <h2>Podsumowanie</h2>
+      <ul>
+        <li>Flow można projektować — nie trzeba czekać na „wenę”.</li>
+        <li>Kluczem jest balans wyzwania i umiejętności.</li>
+        <li>Jasny cel SMART i brak rozpraszaczy otwierają drogę do głębokiej pracy.</li>
+      </ul>
+    </section>
+
+    <section class="slide" data-time="0:40" data-script="Źródła naukowe: Abuhamdeh & Csíkszentmihályi (2012), Csíkszentmihályi (1990), Ryan & Deci (2000).">
+      <div class="tag">Slajd 11 / 11 · 0:40</div>
+      <h2>Źródła</h2>
+      <ul>
+        <li>Abuhamdeh, S., &amp; Csikszentmihalyi, M. (2012). <em>Personality and Social Psychology Bulletin</em>, 38(3), 317–330.</li>
+        <li>Csikszentmihalyi, M. (1990). <em>Flow: The Psychology of Optimal Experience</em>.</li>
+        <li>Ryan, R. M., &amp; Deci, E. L. (2000). <em>American Psychologist</em>, 55(1), 68–78.</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="script-panel" id="scriptPanel"></div>
+
+  <footer class="controls">
+    <div style="display:flex;gap:8px;">
+      <button onclick="prev()">← Poprzedni</button>
+      <button onclick="next()">Następny →</button>
+    </div>
+    <div id="counter" style="font-weight:700;">Slajd 1 / 11 · 0:40</div>
+    <div style="display:flex;gap:8px;">
+      <button class="secondary" onclick="toggleScript()">Scenariusz</button>
+      <button class="secondary" onclick="toggleFS()">Pełny ekran</button>
+    </div>
+  </footer>
+
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    let idx = 0;
+    const counter = document.getElementById('counter');
+    const scriptPanel = document.getElementById('scriptPanel');
+    function show(n) {
+      idx = Math.max(0, Math.min(slides.length - 1, n));
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      const cur = slides[idx];
+      counter.textContent = `Slajd ${idx + 1} / ${slides.length} · ${cur.dataset.time}`;
+      scriptPanel.textContent = cur.dataset.script;
+    }
+    function next() { show(idx + 1); }
+    function prev() { show(idx - 1); }
+    function toggleScript() { scriptPanel.classList.toggle('open'); }
+    function toggleFS() {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+      else document.exitFullscreen();
+    }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === ' ') next();
+      if (e.key === 'ArrowLeft') prev();
+    });
+    show(0);
+  </script>
+</body>
+</html>
