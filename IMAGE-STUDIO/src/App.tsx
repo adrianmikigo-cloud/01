@@ -6,6 +6,7 @@ import { Sources } from './pages/Sources';
 import { Generator } from './pages/Generator';
 import { Gallery } from './pages/Gallery';
 import { Animation } from './pages/Animation';
+import { Cinema } from './pages/Cinema';
 import { Compare } from './pages/Compare';
 import { SettingsPage } from './pages/Settings';
 import { ProjectPicker } from './components/ProjectPicker';
@@ -17,6 +18,7 @@ const NAV: Array<{ id: RouteId; label: string; icon: string }> = [
   { id: 'gallery', label: 'Gallery', icon: '▦' },
   { id: 'compare', label: 'Compare', icon: '⇄' },
   { id: 'animation', label: 'Animation', icon: '🎞' },
+  { id: 'cinema', label: 'Cinema studio', icon: '🎬' },
   { id: 'settings', label: 'Settings', icon: '⚙' },
 ];
 
@@ -42,6 +44,7 @@ export function App() {
     gallery: studio.variants.length,
     compare: null,
     animation: studio.animations.length,
+    cinema: null,
     settings: null,
   }), [studio.sources.length, studio.variants.length, studio.animations.length]);
 
@@ -51,6 +54,7 @@ export function App() {
       case 'generator': return <Generator onDone={() => go('gallery')} />;
       case 'gallery': return <Gallery onCompare={() => go('compare')} />;
       case 'animation': return <Animation />;
+      case 'cinema': return <Cinema />;
       case 'compare': return <Compare />;
       case 'settings': return <SettingsPage />;
       default: return <Dashboard go={go} />;

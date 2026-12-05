@@ -4,9 +4,9 @@
  * themselves (as Blobs, not data URLs, so large photos do not bloat memory).
  */
 const DB_NAME = 'image-studio';
-const DB_VERSION = 1;
+const DB_VERSION = 2;
 
-export type StoreName = 'projects' | 'sources' | 'variants' | 'animations' | 'blobs' | 'meta';
+export type StoreName = 'projects' | 'sources' | 'variants' | 'animations' | 'blobs' | 'meta' | 'cinema';
 
 let dbp: Promise<IDBDatabase> | null = null;
 
@@ -30,6 +30,11 @@ export function openDb(): Promise<IDBDatabase> {
       if (!db.objectStoreNames.contains('animations')) {
         const s = db.createObjectStore('animations', { keyPath: 'id' });
         s.createIndex('projectId', 'projectId');
+      }
+      if (!db.objectStoreNames.contains('cinema')) {
+        const s = db.createObjectStore('cinema', { keyPath: 'id' });
+        s.createIndex('projectId', 'projectId');
+        s.createIndex('sourceId', 'sourceId');
       }
       if (!db.objectStoreNames.contains('blobs')) db.createObjectStore('blobs');
       if (!db.objectStoreNames.contains('meta')) db.createObjectStore('meta');

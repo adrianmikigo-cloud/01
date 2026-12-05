@@ -62,12 +62,46 @@ the gallery, comparison view and exports exactly like imported images.
 | **Gallery** | search, filter by project and style, 4 sort orders, lightbox with full metadata, download, copy prompt, delete |
 | **Compare** | side-by-side and a draggable before/after slider, 4 quick presets (original↔realistic, original↔anime, realistic↔3D, anime↔drawn) |
 | **Animation** | pick any image, 15 camera moves, 12 atmosphere effects, 5/8/10/15 s, 16:9 / 9:16 / 1:1, motion strength, full English Google Flow prompt, save + copy + download `.txt` |
+| **Cinema studio** | one source photo → select the building → **10 cinematic camera shots** with real crop geometry, 10 cards with start/end thumbnails, animated camera preview, frame editor, 15 effects, 10 unique Google Flow prompts, 4K frame export, project ZIP/JSON/TXT |
 | **Projects** | per-project folders (`source/`, `realistic/`, `3d-animation/`, `anime/`, `drawn/`, `graphic-styles/`, `camera-frames/`, `animation-prompts/`, `metadata/`), rename, delete |
 | **Export** | project ZIP mirroring that structure, plus a JSON metadata export |
 | **Settings** | dark/light theme, thumbnail density, generator defaults, provider status, storage overview, clear-all |
 | **Persistence** | IndexedDB for projects, photos, images, prompts and blobs; localStorage for settings — survives refresh |
 
 ---
+
+## Cinema studio — 10 camera shots from one photograph
+
+`#/cinema` turns a single city / street / building photo into ten filmic framings
+of **the same building**. Nothing is generated: every frame is a crop of your
+photograph, computed from a real camera model, and every prompt says so.
+
+**The ten shots** — Slow Zoom In · Extreme Detail Zoom · Cinematic Crop In ·
+Dolly In · Pan To Building · Tilt Up · Window Focus · Parallax 2.5D ·
+Cinematic Reveal · Final Hero Shot.
+
+| Piece | What it really does |
+|---|---|
+| Frame editor | drag to move the frame, wheel / pinch to zoom, marquee the building, click the detail point, draw a foreground mask; 16:9 / 9:16 / 4:3 / 1:1 |
+| Camera model | `cx, cy, zoom` in normalised image space; `visibleRect()` derives the crop, zoom interpolates geometrically so pans feel constant |
+| Shot planner | `planShot()` turns the building box + a preset factor into start/end cameras, guarded so every frame stays inside the photo and every shot actually moves |
+| Shot cards | number, name, start and end thumbnails drawn from the photo, motion description, duration, zoom %, aspect, easing, Preview / Edit / Copy prompt / Google Flow |
+| Preview player | animates the real camera at 24 fps on the canvas — a crop, not a fake render |
+| Effects | 15 optional looks (Slow Zoom In … Rain Overlay); the preview paints them, the prompts describe them, none is forced |
+| 2.5D parallax | separate depth planes (your mask, or the lower band of the photo) move at different speeds — silhouettes are never repainted |
+| Detail point | edge-energy analysis of the source picks the most detailed spot inside the building, so extreme crops land on stonework instead of sky |
+| Prompts | ten different Google Flow prompts: source photo, building position in %, start/end framing, travel, pace, easing, architectural guard rails, duration, aspect, 4K |
+| Export | 10 end frames + 10 start frames PNG at the crop's real resolution (never padded to 4K), prompt pack `.txt`, project `cinema.json`, whole folder as ZIP |
+| Storage | `cinema` object store in the same IndexedDB database (schema v2), linked to the source photo by `sourceId` / `sourceBlobId` |
+
+The honest limit: **no video is rendered.** The studio animates a still camera
+on a canvas for the preview, exports real cropped frames and writes the prompts
+you paste into Google Flow — it never claims a clip exists.
+
+The bundled Warsaw project also ships `metadata/buildings.json`, a short list of
+buildings measured on that photograph (Palace of Culture, PKiN spire, Złota 44,
+Złote Tarasy, the hotels, the colonnade, Plac Defilad) as one-click selections.
+Other photos simply use the marquee.
 
 ## Style library (40)
 
@@ -90,7 +124,7 @@ localStorage for settings · zero runtime dependencies beyond React.
 ```bash
 npm install
 npm run dev        # http://localhost:5180/app.html
-npm test           # 37 logic checks + 44 DOM checks
+npm test           # 93 logic checks + 70 DOM checks (cinema included)
 npm run build      # typecheck + production build into dist/
 ```
 
@@ -108,10 +142,13 @@ IMAGE-STUDIO/
 ├─ app.html / index.html ← Vite entry + landing page (source files)
 ├─ public/projects/      ← bundled example project (Warsaw city centre)
 ├─ src/
-│  ├─ data/              styles.ts · frames.ts · animation.ts   (the whole library)
+│  ├─ data/              styles.ts · frames.ts · animation.ts · cinema.ts
 │  ├─ lib/               db · prompts · export · zip · generator · images
-│  ├─ pages/             Dashboard · Sources · Generator · Gallery · Compare · Animation · Settings
-│  ├─ components/        ui primitives, thumbs, project picker
+│  │                     cinema (geometry) · cinemaPlan · cinemaPrompt · cinemaRender
+│  │                     cinemaExport · cinemaSession
+│  ├─ pages/             Dashboard · Sources · Generator · Gallery · Compare · Animation · Cinema · Settings
+│  ├─ components/        ui primitives, thumbs, project picker, CinemaStage, ShotCard, EffectPanel
+│  ├─ styles/            app.css (existing shell) + cinema.css (the dark cutting room)
 │  └─ store/             React context over IndexedDB
 └─ tests/                run.mjs (logic) · dom.mjs (jsdom + fake IndexedDB)
 ```

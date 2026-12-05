@@ -34,6 +34,7 @@ export function Dashboard({ go }: { go: (r: RouteId) => void }) {
         </div>
         <div className="row">
           <button className="btn" onClick={() => go('sources')}>🖼 Upload a photo</button>
+          <button className="btn" onClick={() => go('cinema')}>🎬 10 cinematic shots</button>
           <button className="btn primary" onClick={() => go('generator')}>✦ Build a style set</button>
         </div>
       </div>

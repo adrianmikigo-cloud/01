@@ -42,6 +42,9 @@ globalThis.IDBKeyRange = window.IDBKeyRange;
 globalThis.localStorage = window.localStorage;
 globalThis.IS_REACT_ACT_ENVIRONMENT = false;
 window.scrollTo = () => {};
+globalThis.ResizeObserver = window.ResizeObserver = class { observe() {} unobserve() {} disconnect() {} };
+Object.defineProperty(window.HTMLElement.prototype, 'clientWidth', { configurable: true, get() { return 760; } });
+Object.defineProperty(window.HTMLElement.prototype, 'clientHeight', { configurable: true, get() { return 430; } });
 window.matchMedia = () => ({ matches: false, addListener() {}, removeListener() {}, addEventListener() {}, removeEventListener() {} });
 Object.defineProperty(window.navigator, 'clipboard', {
   value: { writeText: async (t) => { window.__CLIP__ = t; } },
@@ -54,10 +57,19 @@ window.URL.createObjectURL = globalThis.URL.createObjectURL;
 // stub canvas rendering: the app only uses it to build thumbnails
 const ctx = {
   imageSmoothingQuality: 'high',
-  drawImage() {},
+  imageSmoothingEnabled: true,
+  globalAlpha: 1, globalCompositeOperation: 'source-over',
+  fillStyle: '', strokeStyle: '', lineWidth: 1,
+  drawImage() {}, save() {}, restore() {}, clearRect() {}, fillRect() {}, beginPath() {},
+  moveTo() {}, lineTo() {}, closePath() {}, clip() {}, fill() {}, stroke() {},
+  createLinearGradient() { return { addColorStop() {} }; },
+  createRadialGradient() { return { addColorStop() {} }; },
+  getImageData() { return { data: new Uint8ClampedArray(4) }; },
+  putImageData() {},
 };
 window.HTMLCanvasElement.prototype.getContext = () => ctx;
 window.HTMLCanvasElement.prototype.toDataURL = () => 'data:image/jpeg;base64,AAA';
+window.HTMLCanvasElement.prototype.toBlob = function (cb) { cb(new Blob([new Uint8Array([137, 80, 78, 71])], { type: 'image/png' })); };
 
 class FakeImage {
   naturalWidth = 1600; naturalHeight = 1000; width = 1600; height = 1000;
@@ -129,7 +141,8 @@ const text = () => document.body.textContent ?? '';
 const click = (el) => el?.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 
 check('app mounted', !!$('.shell'));
-check('sidebar has all sections', $$('.nav-item').length === 7, String($$('.nav-item').length));
+check('sidebar has all sections', $$('.nav-item').length === 8, String($$('.nav-item').length));
+check('cinema studio is in the sidebar', $$('.nav-item').some((b) => /Cinema/.test(b.textContent)));
 check('dashboard is the default route', /Dashboard/.test(text()));
 check('no runtime errors on boot', errors.length === 0, errors[0]);
 
@@ -241,6 +254,84 @@ check('duration change lands in the prompt', /15 seconds/.test($('.prompt-box')?
 click($$('button').find((b) => /Save to project/.test(b.textContent)));
 await wait(150);
 check('animation prompt saved', !!(window.__store_dummy__ ?? true) && /Saved animation prompts/.test(text()));
+
+
+console.log('▶ Cinema studio');
+nav('Cinema studio');
+await wait(260);
+check('cinema studio opens', !!$('.cinema-layout'), text().slice(0, 0));
+check('source photo is preselected', /warsaw-city-centre_drone-in-warsaw-2\.jpg/.test(text()));
+check('frame editor stage renders', !!$('.cine-stage') && !!$('.cine-stage canvas'));
+check('ten shot cards', $$('.shot-card').length === 10, String($$('.shot-card').length));
+check('every card has start and end thumbnails', $$('.shot-card').every((c) => c.querySelectorAll('.shot-thumb canvas').length === 2));
+check('every card carries the metadata block', $$('.shot-card').every((c) => !!c.querySelector('.shot-meta')));
+check('effect library lists 15 effects', $$('.fx-item').length === 15, String($$('.fx-item').length));
+check('effect library is grouped', $$('.fx-group').length === 4);
+check('building presets are offered', /Pałac Kultury/.test(text()));
+
+const card = $$('.shot-card')[0];
+const btn = (root, re) => [...root.querySelectorAll('button')].find((b) => re.test(b.textContent));
+check('card has Preview / Edit / Copy / Flow buttons',
+  !!btn(card, /Podgląd/) && !!btn(card, /Edytuj/) && !!btn(card, /KOPIUJ PROMPT/) && !!btn(card, /GOOGLE FLOW/));
+
+click(btn(card, /Edytuj/));
+await wait(140);
+check('editing a shot opens its settings', /Ustawienia wybranego ujęcia/.test(text()) && !!$('.cinema-tabs button.on'));
+check('duration control present', $$('.seg button').some((b) => b.textContent === '10s'));
+
+const segs = $$('.seg');
+const durationSeg = $$('.seg').find((s) => [...s.querySelectorAll('button')].some((b) => b.textContent === '10s'));
+click([...durationSeg.querySelectorAll('button')].find((b) => b.textContent === '10s'));
+await wait(120);
+check('changing duration updates the card', /10s/.test($$('.shot-card')[0].textContent ?? ''));
+
+click($$('.cinema-tabs button').find((b) => /Kadr/.test(b.textContent)));
+await wait(120);
+check('building selection tab lists numeric controls', $$('.grid-form input[type=number]').length >= 6);
+click($$('button').find((b) => /Złota 44/.test(b.textContent)));
+await wait(120);
+check('choosing a building updates the prompt', /Złota 44|0\.4[0-9]|4[0-9] %/.test(text()));
+
+click($$('button').find((b) => /Odtwórz/.test(b.textContent)));
+await wait(200);
+check('camera preview player runs', !!$('.cine-progress i'));
+
+click($$('.cinema-tabs button').find((b) => /Efekty/.test(b.textContent)));
+await wait(80);
+const fx = $$('.fx-item')[0];
+click(fx);
+await wait(120);
+check('effects can be toggled on', $$('.fx-item.on').length >= 1);
+
+click($$('.cinema-tabs button').find((b) => /Eksport/.test(b.textContent)));
+await wait(80);
+check('export tab offers every format',
+  $$('button').some((b) => /10 klatek/.test(b.textContent)) &&
+  $$('button').some((b) => /Prompty Google Flow/.test(b.textContent)) &&
+  $$('button').some((b) => /Ustawienia projektu/.test(b.textContent)) &&
+  $$('button').some((b) => /Zapisz 10 ujęć/.test(b.textContent)));
+
+const firstCard = $$('.shot-card')[1];
+click(btn(firstCard, /KOPIUJ PROMPT/));
+await wait(120);
+check('copy prompt writes a Google Flow prompt to the clipboard',
+  /Do not change the location/i.test(window.__CLIP__ ?? '') && /extreme/i.test(window.__CLIP__ ?? ''));
+
+click(btn($$('.shot-card')[2], /GOOGLE FLOW/));
+await wait(140);
+check('Google Flow modal opens with the prompt', !!$('.modal') && /GOOGLE FLOW PROMPT|Do not change the location/i.test($('.modal')?.textContent ?? ''));
+check('flow modal explains the steps', /Frames to video|Wgraj zdjęcie/.test($('.modal')?.textContent ?? ''));
+click($('.modal-close'));
+await wait(100);
+
+click($$('.cinema-tabs button').find((b) => /Eksport/.test(b.textContent)));
+await wait(80);
+click($$('button').find((b) => /Zapisz 10 ujęć/.test(b.textContent)));
+await wait(220);
+check('session saved to the project', /Zapisane sesje/.test(text()) && $$('.list-row').length >= 1);
+
+const beforeCinema = $$('.nav-item').length;
+check('existing modules untouched', beforeCinema === 8 && !!$$('.nav-item').find((b) => /Style generator/.test(b.textContent)));
 
 console.log('▶ Export');
 nav('Settings');

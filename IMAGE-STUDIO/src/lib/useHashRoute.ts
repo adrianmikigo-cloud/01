@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 
-export type RouteId = 'dashboard' | 'sources' | 'generator' | 'gallery' | 'animation' | 'compare' | 'settings';
+export type RouteId = 'dashboard' | 'sources' | 'generator' | 'gallery' | 'animation' | 'cinema' | 'compare' | 'settings';
 
-const ROUTES: RouteId[] = ['dashboard', 'sources', 'generator', 'gallery', 'animation', 'compare', 'settings'];
+const ROUTES: RouteId[] = ['dashboard', 'sources', 'generator', 'gallery', 'animation', 'cinema', 'compare', 'settings'];
 
 export function parseHash(hash: string): RouteId {
   const clean = hash.replace(/^#\/?/, '').split('?')[0];
