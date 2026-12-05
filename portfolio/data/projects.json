@@ -60,6 +60,17 @@
   },
   "projects": [
     {
+      "id": "cinematic-animations-10-shots",
+      "title": "Warsaw City Centre — 10 Cinematic Animations",
+      "category": "video",
+      "folder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "url": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/CINEMATIC_ANIMATIONS_10_SHOTS",
+      "thumbnail": "portfolio/thumbnails/cinematic-animations-10-shots.jpg",
+      "thumbnailFallback": "portfolio/thumbnails/cinematic-animations-10-shots.jpg",
+      "description": "10 separate Full HD (1920x1080, 16:9, 24fps) cinematic camera movement clips rendered from the Warsaw City Centre aerial photograph."
+    },
+    {
       "folder": "anna-mikulewicz-website",
       "displayCode": "ANNA-MIKULEWICZ-WEBSITE",
       "title": "LAZZA · Irakischer Kebab & Falafel in Hamburg-Heimfeld",

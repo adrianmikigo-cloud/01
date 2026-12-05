@@ -1,0 +1,62 @@
+[
+  {
+    "id": "01",
+    "file": "01_SLOW_CINEMATIC_ZOOM_IN.mp4",
+    "title": "Slow Cinematic Zoom In",
+    "prompt": "Wide aerial view of Warsaw city centre slowly zooming in toward the Palace of Culture and Science facade."
+  },
+  {
+    "id": "02",
+    "file": "02_EXTREME_DETAIL_ZOOM.mp4",
+    "title": "Extreme Detail Zoom",
+    "prompt": "Full Palace of Culture and Science zooming in to an extreme close-up of the clock tower and spire."
+  },
+  {
+    "id": "03",
+    "file": "03_CINEMATIC_CROP_IN.mp4",
+    "title": "Cinematic Crop In",
+    "prompt": "Progressive framing crop from the entire Warsaw skyline until the Palace of Culture and Science dominates the screen."
+  },
+  {
+    "id": "04",
+    "file": "04_DOLLY_IN_CAMERA.mp4",
+    "title": "Dolly In Camera Movement",
+    "prompt": "Smooth forward dolly-in toward Zlota 44 and the Palace of Culture and Science across Plac Defilad."
+  },
+  {
+    "id": "05",
+    "file": "05_CINEMATIC_PAN.mp4",
+    "title": "Cinematic Pan",
+    "prompt": "Horizontal pan from Zlote Tarasy and Warsaw Centralna across Zlota 44, settling on the Palace of Culture and Science."
+  },
+  {
+    "id": "06",
+    "file": "06_TILT_UP.mp4",
+    "title": "Tilt Up",
+    "prompt": "Start at the lower neoclassical colonnade and plaza, smoothly tilting up to the clock tower and spire."
+  },
+  {
+    "id": "07",
+    "file": "07_WINDOW_FOCUS.mp4",
+    "title": "Window Focus",
+    "prompt": "Transition from a wide architectural view into a close-up of the upper facade windows and clock faces."
+  },
+  {
+    "id": "08",
+    "file": "08_2_5D_PARALLAX.mp4",
+    "title": "2.5D Parallax Animation",
+    "prompt": "Multi-layer 2.5D depth parallax separating foreground plaza, midground buildings, and background sky."
+  },
+  {
+    "id": "09",
+    "file": "09_CINEMATIC_REVEAL.mp4",
+    "title": "Cinematic Reveal",
+    "prompt": "Lateral camera reveal moving across foreground trees and plaza to reveal the Palace of Culture and Science."
+  },
+  {
+    "id": "10",
+    "file": "10_FINAL_HERO_SHOT.mp4",
+    "title": "Final Hero Shot",
+    "prompt": "Premium cinematic push-in toward the Palace of Culture and Science with subtle vignette and cinematic color grading."
+  }
+]
