@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T11:19:45.638Z",
+  "generatedAt": "2026-12-05T11:36:39.693Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 37,
-    "publishedCount": 35,
-    "unpublishedCount": 2,
+    "publishedCount": 36,
+    "unpublishedCount": 1,
     "thumbnailsCount": 37,
     "skippedDirectories": [
       {
@@ -486,7 +486,12 @@
         {
           "name": "index.html",
           "type": "file",
-          "sizeKB": 19
+          "sizeKB": 21
+        },
+        {
+          "name": "SCENARIUSZ_I_MISJE.md",
+          "type": "file",
+          "sizeKB": 10
         }
       ],
       "stats": {
@@ -494,15 +499,15 @@
         "cssFiles": 0,
         "jsFiles": 0,
         "jsonFiles": 0,
-        "totalFiles": 39,
-        "totalSizeKB": 84908,
+        "totalFiles": 40,
+        "totalSizeKB": 84921,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
-      "lastUpdated": "2026-12-05T11:17:21Z"
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T11:35:53Z"
     },
     {
       "folder": "LLGames",
@@ -530,6 +535,7 @@
       "features": [
         "Responsywny design",
         "Nawigacja",
+        "Wyszukiwarka",
         "Animacje",
         "Galerie zdjęć",
         "Interaktywne elementy",
@@ -545,6 +551,10 @@
         {
           "name": "Nawigacja",
           "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
         },
         {
           "name": "Animacje",
@@ -568,7 +578,7 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "4 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "5 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -654,6 +664,15 @@
             "src",
             "tests",
             "tools"
+          ]
+        },
+        {
+          "name": "llg02/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 11,
+          "children": [
+            "index.html"
           ]
         },
         {
@@ -756,19 +775,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 4,
+        "htmlFiles": 5,
         "cssFiles": 2,
         "jsFiles": 29,
         "jsonFiles": 17,
-        "totalFiles": 285,
-        "totalSizeKB": 12361,
-        "subpages": 4
+        "totalFiles": 286,
+        "totalSizeKB": 12371,
+        "subpages": 5
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T11:18:50Z"
+      "lastUpdated": "2026-12-05T12:36:03+01:00"
     },
     {
       "folder": "LokiStudio",
