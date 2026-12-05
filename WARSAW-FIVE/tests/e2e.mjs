@@ -114,13 +114,12 @@ check('every location has a name + role', [...locs].every((l) => l.querySelector
 const scenes = document.querySelectorAll('#sceneList .scene');
 const scenesReady = [...scenes].filter((s) => s.querySelector('img'));
 const scenesPending = [...scenes].filter((s) => s.querySelector('.is-pending'));
-check('5 scene slots', scenes.length === 5, String(scenes.length));
-check('scene slots are either finished art or clearly labelled', scenesReady.length + scenesPending.length === 5);
+check('5 scene illustrations', scenes.length === 5, String(scenes.length));
+check('no scene is left in production', scenesPending.length === 0, String(scenesPending.length) + ' pending');
 check(
-  'every finished scene is its own file',
-  new Set(scenesReady.map((s) => s.querySelector('img').getAttribute('src'))).size === scenesReady.length
+  'every scene is its own separate file',
+  new Set(scenesReady.map((s) => s.querySelector('img').getAttribute('src'))).size === 5
 );
-check('no scene references a missing image', scenesReady.every((s) => s.querySelector('img')));
 
 /* ----------------------------- development ------------------------------- */
 check('2 background plates', document.querySelectorAll('#backgroundGrid .plate-card').length === 2);
@@ -130,7 +129,8 @@ check(
   'each style study is a separate image',
   new Set([...styleCards].map((s) => s.querySelector('img').getAttribute('src'))).size === 10
 );
-check('2 concept art slots', document.querySelectorAll('#conceptGrid .duo-card').length === 2);
+check('2 concept art studies', document.querySelectorAll('#conceptGrid .duo-card').length === 2);
+check('concept art is all painted', document.querySelectorAll('#conceptGrid .is-pending').length === 0);
 check('no broken concept art images', [...document.querySelectorAll('#conceptGrid img')].every((i) => !!i.getAttribute('src')));
 check('reference plate present', document.querySelectorAll('#referenceBlock .reference-card').length === 1);
 check('process steps rendered', document.querySelectorAll('#processLayout .process-steps li').length === 5);
