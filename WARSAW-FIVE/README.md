@@ -298,7 +298,21 @@ node tools/check_assets.mjs
 
 The end-to-end test loads the real page in jsdom, runs the real `site.js`, and asserts that every
 section rendered, every referenced image resolves, the filters work and the lightbox opens, pages and
-closes. `check_assets.mjs` verifies the data → file mapping without a browser.
+closes. It also walks **all 75 `[data-art]` triggers** one at a time and checks that none of them show
+arrow buttons that do nothing — a viewer with a single frame must hide its arrows instead. `check_assets.mjs`
+verifies the data → file mapping without a browser.
+
+### Viewer behaviour
+
+The lightbox is a *collection* viewer, not a single-image viewer. Clicking a portrait, a full-body
+design, an expression study or a model sheet opens that character's whole set and lands on the frame you
+clicked; clicking a prop, a vehicle, a location, a scene or a piece of concept art opens that whole
+category. So the arrows always have somewhere to go.
+
+Navigation: **← →** keys, the two round buttons, and a horizontal **swipe** on touch. Neighbouring frames
+are preloaded so a tap switches immediately instead of appearing to stall. `Tab` is trapped inside the
+dialog, `Esc` closes it, and focus returns to whatever you clicked. A one-frame collection (the single
+drone reference plate) hides its arrows rather than showing dead controls.
 
 ---
 

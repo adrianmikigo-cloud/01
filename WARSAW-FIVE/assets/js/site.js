@@ -575,6 +575,27 @@ function lbShow(i) {
   if (!img || !LB.items.length) return;
   LB.index = (i + LB.items.length) % LB.items.length;
   const item = LB.items[LB.index];
+
+  // A collection of one cannot be stepped: hide the arrows instead of leaving
+  // two buttons that appear to do nothing.
+  const many = LB.items.length > 1;
+  ['#lbPrev', '#lbNext'].forEach((sel) => {
+    const b = $(sel);
+    if (b) b.hidden = !many;
+  });
+
+  // Preload the neighbours so the next tap switches instantly instead of
+  // looking like it was ignored while the file is still arriving.
+  if (many && typeof window !== 'undefined' && typeof window.Image === 'function') {
+    [LB.index + 1, LB.index - 1].forEach((n) => {
+      const sib = LB.items[(n + LB.items.length) % LB.items.length];
+      if (sib && sib !== item) {
+        const pre = new window.Image();
+        pre.src = sib.thumb2x || sib.webp;
+      }
+    });
+  }
+
   img.src = item.webp;
   img.srcset = `${item.thumb} 720w, ${item.thumb2x} 1400w`;
   img.sizes = '92vw';
@@ -583,7 +604,9 @@ function lbShow(i) {
   img.alt = item.title + (item.caption ? ' — ' + item.caption : '');
   if (title) title.textContent = item.title;
   if (caption) caption.textContent = item.caption || '';
-  if (foot) foot.textContent = `${LB.index + 1} / ${LB.items.length} · ${item.category}`;
+  if (foot) foot.textContent = many
+    ? `${LB.index + 1} / ${LB.items.length} · ${item.category}`
+    : item.category;
   if (download) {
     download.href = item.webp;
     download.download = item.webp.split('/').pop() || 'image.webp';
@@ -619,6 +642,7 @@ function lbClose() {
 }
 
 function lbStep(dir) {
+  if (LB.items.length < 2) return;
   lbShow(LB.index + dir);
 }
 
@@ -660,8 +684,14 @@ function collectionFor(token) {
   }
   const pr = (DATA.props || []).find((x) => x.id === id);
   const vh = (DATA.vehicles || []).find((x) => x.id === id);
-  if (kind === 'vehicle' && vh) return { items: [entry(vh.file, vh.title, vh.role + ' · ' + vh.note, 'Vehicles')], index: 0 };
-  if (kind === 'prop' && pr) return { items: [entry(pr.file, pr.title, pr.note, 'Props')], index: 0 };
+  if (kind === 'vehicle' && vh) {
+    const items = DATA.vehicles.map((x) => entry(x.file, x.title, x.role + ' · ' + x.note, 'Vehicles'));
+    return { items, index: DATA.vehicles.indexOf(vh) };
+  }
+  if (kind === 'prop' && pr) {
+    const items = DATA.props.map((x) => entry(x.file, x.title, x.note, 'Props'));
+    return { items, index: DATA.props.indexOf(pr) };
+  }
   if (kind === 'turnaround' && c && c.turnaround) {
     const items = [
       entry('characters/portraits/' + (c.slug || c.id) + '-portrait.png', c.name + ' — Portrait', c.role, 'Characters'),
@@ -672,21 +702,42 @@ function collectionFor(token) {
     return { items, index: items.length - 1 };
   }
   const sp = (DATA.supporting || []).find((x) => x.id === id);
-  if (kind === 'support' && sp) return { items: [entry(sp.file, sp.name, sp.role + ' · ' + sp.logline, 'Cast')], index: 0 };
-  if (kind === 'location' && loc) return { items: [entry('locations/' + loc.file, loc.name, loc.district + ' · ' + loc.role, 'Locations')], index: 0 };
-  if (kind === 'scene' && sc) return { items: [entry('scenes/' + sc.file, sc.title, sc.act + ' · ' + sc.caption, 'Scenes')], index: 0 };
-  if (kind === 'concept' && ca) return { items: [entry('concept-art/' + ca.id + '.png', ca.title, ca.note, 'Concept art')], index: 0 };
-  if (kind === 'bts' && bt) return { items: [entry(bt.file || 'behind-the-scenes/' + bt.id + '.png', bt.title, bt.note, 'Process')], index: 0 };
   const bg = (DATA.backgrounds || []).find((x) => x.id === id);
   const st = (DATA.styles || []).find((x) => x.id === id);
-  if (kind === 'background' && bg) return { items: [entry('backgrounds/' + bg.file, bg.title, 'Background plate', 'Backgrounds')], index: 0 };
+  if (kind === 'support' && sp) {
+    const items = DATA.supporting.map((x) => entry(x.file, x.name, x.role + ' · ' + x.logline, 'Cast'));
+    return { items, index: DATA.supporting.indexOf(sp) };
+  }
+  if (kind === 'location' && loc) {
+    const items = DATA.locations.map((x) => entry('locations/' + x.file, x.name, x.district + ' · ' + x.role, 'Locations'));
+    return { items, index: DATA.locations.indexOf(loc) };
+  }
+  if (kind === 'scene' && sc) {
+    const items = DATA.scenes.filter((x) => !x.pending).map((x) => entry('scenes/' + x.file, x.title, x.act + ' · ' + x.caption, 'Scenes'));
+    return { items, index: items.findIndex((_, i) => DATA.scenes.filter((x) => !x.pending)[i] === sc) };
+  }
+  if (kind === 'concept' && ca) {
+    const items = DATA.conceptArt.filter((x) => !x.pending).map((x) => entry('concept-art/' + x.id + '.png', x.title, x.note, 'Concept art'));
+    return { items, index: items.findIndex((_, i) => DATA.conceptArt.filter((x) => !x.pending)[i] === ca) };
+  }
+  if (kind === 'bts' && bt) {
+    const items = DATA.behindTheScenes.map((x) => entry(x.file || 'behind-the-scenes/' + x.id + '.png', x.title, x.note, 'Process'));
+    return { items, index: DATA.behindTheScenes.indexOf(bt) };
+  }
+  if (kind === 'background' && bg) {
+    const items = DATA.backgrounds.map((x) => entry('backgrounds/' + x.file, x.title, x.note, 'Backgrounds'));
+    return { items, index: DATA.backgrounds.indexOf(bg) };
+  }
   if (kind === 'style' && st) {
     const items = DATA.styles.map((x) =>
       entry('styles/' + x.id + '.png', x.title, 'Style study · Śródmieście', 'Styles')
     );
     return { items, index: DATA.styles.findIndex((x) => x.id === id) };
   }
-  if (kind === 'reference' && rf) return { items: [entry('reference/' + rf.id + '.png', rf.title, rf.note, 'Reference')], index: 0 };
+  if (kind === 'reference' && rf) {
+    const items = DATA.reference.map((x) => entry('reference/' + x.id + '.png', x.title, x.note, 'Reference'));
+    return { items, index: DATA.reference.indexOf(rf) };
+  }
   return { items: [], index: 0 };
 }
 
@@ -732,17 +783,56 @@ function wireLightbox() {
 
   document.addEventListener('keydown', (e) => {
     if (!LB.open) return;
+    if (e.metaKey || e.ctrlKey || e.altKey) return;
     if (e.key === 'Escape') {
       e.preventDefault();
       lbClose();
     } else if (e.key === 'ArrowLeft') {
       e.preventDefault();
+      e.stopPropagation();
       lbStep(-1);
     } else if (e.key === 'ArrowRight') {
       e.preventDefault();
+      e.stopPropagation();
       lbStep(1);
+    } else if (e.key === 'Tab') {
+      // keep the dialog's focus order inside the viewer
+      const focusable = $$('#lightbox button:not([hidden]), #lightbox a[href]').filter((el) => !el.hidden);
+      if (!focusable.length) return;
+      const first = focusable[0];
+      const last = focusable[focusable.length - 1];
+      if (e.shiftKey && document.activeElement === first) {
+        e.preventDefault();
+        last.focus();
+      } else if (!e.shiftKey && document.activeElement === last) {
+        e.preventDefault();
+        first.focus();
+      }
     }
   });
+
+  // Swipe on touch, so the viewer is usable where the buttons are thumb-sized
+  let touchX = 0;
+  let touchY = 0;
+  document.addEventListener(
+    'touchstart',
+    (e) => {
+      if (!LB.open || e.touches.length !== 1) return;
+      touchX = e.touches[0].clientX;
+      touchY = e.touches[0].clientY;
+    },
+    { passive: true }
+  );
+  document.addEventListener(
+    'touchend',
+    (e) => {
+      if (!LB.open || !e.changedTouches.length) return;
+      const dx = e.changedTouches[0].clientX - touchX;
+      const dy = e.changedTouches[0].clientY - touchY;
+      if (Math.abs(dx) > 55 && Math.abs(dx) > Math.abs(dy) * 1.6) lbStep(dx < 0 ? 1 : -1);
+    },
+    { passive: true }
+  );
 
   // Keyboard activation for the figure-style triggers
   document.addEventListener('keydown', (e) => {
