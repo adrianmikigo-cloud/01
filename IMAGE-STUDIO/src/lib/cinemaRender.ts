@@ -300,6 +300,8 @@ export function paintParallaxFrame(
 export function pickDetailPoint(
   img: CanvasImageSource, imageW: number, imageH: number,
   subject: { x: number; y: number; w: number; h: number },
+  /** size of the tightest crop this point has to fill, normalised to the photo */
+  crop?: { w: number; h: number },
 ): { x: number; y: number } {
   const W = 220;
   const H = Math.max(40, Math.round((W * imageH) / Math.max(1, imageW)));
@@ -318,12 +320,14 @@ export function pickDetailPoint(
   for (let i = 0; i < W * H; i++) {
     lum[i] = 0.299 * data[i * 4] + 0.587 * data[i * 4 + 1] + 0.114 * data[i * 4 + 2];
   }
-  const margin = 0.12;
+  const margin = 0.16;
   const x0 = Math.round((subject.x + subject.w * margin) * W);
   const x1 = Math.round((subject.x + subject.w * (1 - margin)) * W);
   const y0 = Math.round((subject.y + subject.h * margin) * H);
   const y1 = Math.round((subject.y + subject.h * (1 - margin)) * H);
-  const r = Math.max(2, Math.round(W * 0.035));
+  // measure detail inside a window the size of the final crop, so the point
+  // lands where a tight frame would be full of architecture rather than sky
+  const r = clamp(Math.round(((crop?.w ?? subject.w * 0.14) * W) / 2), 2, 16);
   let best = { x: subject.x + subject.w / 2, y: subject.y + subject.h * 0.4, score: -1 };
   for (let y = Math.max(1, y0); y < Math.min(H - 1, y1); y += 2) {
     for (let x = Math.max(1, x0); x < Math.min(W - 1, x1); x += 2) {
@@ -339,9 +343,28 @@ export function pickDetailPoint(
           energy += gx + gy;
         }
       }
-      // prefer the middle of the building a little, but detail wins
+      // a flat sky patch can still score on noise: smooth pale areas (high
+      // luminance, low local variance) are discounted so the crop lands on stone
+      let local = 0;
+      let localN = 0;
+      let localSq = 0;
+      for (let dy = -r; dy <= r; dy += 2) {
+        for (let dx = -r; dx <= r; dx += 2) {
+          const px = x + dx;
+          const py = y + dy;
+          if (px < 0 || py < 0 || px >= W || py >= H) continue;
+          const v = lum[py * W + px];
+          local += v;
+          localSq += v * v;
+          localN++;
+        }
+      }
+      const mean = localN ? local / localN : 0;
+      const variance = localN ? Math.max(0, localSq / localN - mean * mean) : 0;
+      const paleness = mean / 255;
+      const skyPenalty = paleness > 0.68 && variance < 110 ? 0.05 : 1;
       const centreBias = 1 - 0.25 * (Math.abs(x / W - (subject.x + subject.w / 2)) / Math.max(0.01, subject.w / 2));
-      const score = energy * centreBias;
+      const score = energy * centreBias * skyPenalty;
       if (score > best.score) best = { x: x / W, y: y / H, score };
     }
   }

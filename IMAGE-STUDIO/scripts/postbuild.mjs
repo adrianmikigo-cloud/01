@@ -23,7 +23,7 @@ if (!existsSync(path.join(DIST, 'studio.html'))) {
 // the bundled example project lives in public/projects and Vite copies public/
 // into dist/ on its own — nothing to duplicate here
 
-// 2. landing page: /IMAGE-STUDIO/ -> /IMAGE-STUDIO/app/studio.html
+// 2. landing page: /IMAGE-STUDIO/ -> /IMAGE-STUDIO/app/studio.html (the build)
 const landing = await readFile(path.join(ROOT, 'index.html'), 'utf8');
 await writeFile(path.join(DIST, 'index.html'), landing);
 
@@ -32,8 +32,9 @@ await rm(APP, { recursive: true, force: true });
 await mkdir(APP, { recursive: true });
 await cp(DIST, APP, { recursive: true });
 
-// inside app/, index.html sits next to studio.html
-await writeFile(path.join(APP, 'index.html'), landing);
+// inside app/, index.html sits next to studio.html, so the landing page there
+// must forward to ./studio.html instead of ./app/studio.html
+await writeFile(path.join(APP, 'index.html'), landing.replaceAll('./app/studio.html', './studio.html'));
 
 const files = [];
 const walk = async (dir, base = '') => {

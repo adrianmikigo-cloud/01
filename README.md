@@ -28,6 +28,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www22/              # Projekt 22 — KOCIEWIE PULSE (Emil Kowalski Mobile-Native & Design Engineering Audit): magazyn sportowo-eventowy 100svh, Bebas Neue + Oswald + Montserrat + Inter + Manrope, szuflady Vaul z gestem 1:1, zakładki clip-path, 43 strony Open Graph, zero inline CSS
 ├── www28/              # Projekt 28 — PRECIZION2026: strona twórcy YouTube (@PRECIZION2026) — HTML5 + CSS3 + Vanilla JS ES modules, dane z YouTube Data API v3 lub migawki RSS, odtwarzanie na stronie, Shorts, galeria, projekty, kontakt, 404, polityka prywatności
 ├── www32/              # Projekt 32 — KOCIEWIE LIVE: portal wydarzeń Kociewia (76 wydarzeń, 8 układów × 7 motywów, kalendarz, mapa Leaflet, 76 statycznych podstron SEO)
+├── IMAGE-STUDIO/       # Image Studio — jedno zdjęcie, 4 style, 10 ujęć kamery (React + TypeScript + Vite, publikowane z app/)
 ├── LLGames/            # Projekt 34 — LLGames: prosta gra sandbox dla dzieci w stylu Toca Boca (16 pomieszczeń, 4 postacie × 4 emocje, 20 przedmiotów, plecak, autozapis)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
@@ -324,3 +325,25 @@ oryginalne zdjęcia źródłowe z provenance oraz 30 promptów i storyboardów d
 - **Status:** AI-assisted. Tożsamość, autorstwo, licencje i zgody **nie są potwierdzone**; sceny walki są inscenizacją, nie dokumentem.
 
 Katalog: `PRIME_MMA_LUKASZ_BIELON/` · Wpis w katalogu portfolio i galerii multimediów jest generowany automatycznie.
+
+---
+
+## 🎞️ Image Studio — jedno zdjęcie, wiele stylów, 10 ujęć kamery
+
+Lokalne studio obrazu: ze zdjęcia (miasto, ulica, budynek) powstają cztery interpretacje stylistyczne
+oraz — w module **Cinema studio** — dziesięć filmowych ujęć kamery wyliczonych z jednego pliku.
+
+- **Podgląd online:** https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/ (wejście przekierowuje na build w `app/studio.html`)
+- **Cinema studio:** https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/app/studio.html#/cinema
+- **Style:** fotorealizm, anime, rysunek (ink + akwarela), stylizowane 3D — osobne pliki, zachowane proporcje i perspektywa budynków.
+- **10 ujęć kamery:** slow zoom in, extreme detail zoom, cinematic crop in, dolly in, pan to building, tilt up, window focus, parallax 2.5D, cinematic reveal, final hero shot — każde z własnym ruchem kamery, czasem trwania i easowaniem.
+- **Edytor kadru:** zaznaczenie budynku, punkt ostrości, formaty 16:9 / 9:16 / 4:3 / 1:1, siatka i podgląd ruchu (24 fps).
+- **15 efektów:** m.in. film grain, day-to-night, cinematic light, haze, depth of field, deszcz i motion blur — warstwa rysowana na canvasie.
+- **Prompt pack:** każde ujęcie ma gotowy prompt do Google Flow (parametry kamery, skala, czas, easowanie) z kopiowaniem jednym kliknięciem.
+- **Eksport:** 10 klatek PNG (prawdziwe kadry wycięte ze zdjęcia), prompty `.txt` i projekt `.json` w jednym ZIP.
+- **Prywatność:** zdjęcia, projekty i prompty zostają w przeglądarce (IndexedDB); brak serwera i brak wysyłania plików.
+- **Uczciwie:** studio **nie renderuje wideo** — animuje kamerę na zdjęciu, eksportuje kadry i pisze prompty do animacji w Google Flow.
+- **Technologia:** React 19 + TypeScript (strict) + Vite 7, testy `npm test` (92 logiki + 70 DOM), build publikowany do `app/`.
+- **Przykładowy projekt:** Pałac Kultury i Nauki w Warszawie — jedno zdjęcie źródłowe (`warsaw-city-centre`) i 10 ujęć wokół niego.
+
+Katalog: `IMAGE-STUDIO/` · Build: `IMAGE-STUDIO/app/` · Wpis w katalogu portfolio generowany automatycznie.

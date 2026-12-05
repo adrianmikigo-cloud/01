@@ -144,7 +144,7 @@ export function Cinema() {
     if (!image) return;
     if (focusTouched.current) return;
     const id = window.setTimeout(() => {
-      setFocus(pickDetailPoint(image, imageW, imageH, subject));
+      setFocus(pickDetailPoint(image, imageW, imageH, subject, { w: subject.w * 0.14, h: subject.h * 0.14 }));
     }, 90);
     return () => window.clearTimeout(id);
     // eslint-disable-next-line react-hooks/exhaustive-deps

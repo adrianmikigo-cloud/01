@@ -155,12 +155,13 @@ export function planShot(preset: ShotPreset, ctx: PlanContext, s: ShotSettings):
       break;
     }
     case 'rack-focus': {
-      // starts on the building, ends on the chosen detail point
-      const size = frameSize(end.zoom, ctx.imageRatio, s.aspect);
+      // opens on the building itself, then racks onto the chosen detail point
+      const z = end.zoom * clamp(0.22 + 0.5 * clamp(s.zoomStart, 0, 1), 0.18, 0.9);
+      const size = frameSize(z, ctx.imageRatio, s.aspect);
       start = clampCamera({
-        cx: clamp(lerp(0.5, end.cx, clamp(s.zoomStart, 0, 1) * 0.8), size.w / 2, 1 - size.w / 2),
-        cy: clamp(lerp(0.5, end.cy, clamp(s.zoomStart, 0, 1) * 0.8), size.h / 2, 1 - size.h / 2),
-        zoom: lerpZoom(Math.max(MIN_ZOOM, end.zoom * 0.18), end.zoom, clamp(s.zoomStart, 0, 1)),
+        cx: clamp(subjectCentre.x, size.w / 2, 1 - size.w / 2),
+        cy: clamp(subjectCentre.y, size.h / 2, 1 - size.h / 2),
+        zoom: z,
       }, ctx.imageRatio, aspectRatioOf(s.aspect));
       break;
     }
@@ -168,11 +169,15 @@ export function planShot(preset: ShotPreset, ctx: PlanContext, s: ShotSettings):
       start = startFromFull(subjectCentre);
   }
 
-  // the detail shots end on the user's chosen point instead of the box centre
+  // the detail shots end on the chosen point, but never outside the building
+  const detailPoint = {
+    x: clamp(ctx.focus.x, ctx.subject.x + ctx.subject.w * 0.12, ctx.subject.x + ctx.subject.w * 0.88),
+    y: clamp(ctx.focus.y, ctx.subject.y + ctx.subject.h * 0.1, ctx.subject.y + ctx.subject.h * 0.9),
+  };
   const endFinal: CameraState = preset.id === 'extreme-detail-zoom' || preset.id === 'window-focus'
     ? clampCamera({
-      cx: ctx.focus.x,
-      cy: ctx.focus.y,
+      cx: detailPoint.x,
+      cy: detailPoint.y,
       zoom: end.zoom,
     }, ctx.imageRatio, aspectRatioOf(s.aspect))
     : preset.id === 'tilt-up'
