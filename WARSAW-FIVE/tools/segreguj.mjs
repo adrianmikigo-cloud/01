@@ -45,15 +45,17 @@ const slug = (s) =>
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/(^-|-$)/g, '');
 
-/** Akt dla sceny: pole „act” → numer w id → numer w pliku. */
+/** Akt dla sceny: pole „act” (najbardziej wiarygodne) → numer w id/pliku → kolejność. */
 function aktSceny(scena, i) {
-  const zPola = String(scena.act || '').toLowerCase();
+  const RZYM = { i: 1, ii: 2, iii: 3, iv: 4 };
+  const zPola = String(scena.act || '').toLowerCase().replace(/[^iv]/g, '');
+  if (RZYM[zPola]) return AKTY[RZYM[zPola] - 1];
+
+  // brak pola „act”: numer sceny w id lub w nazwie pliku, 3 sceny na akt
   const zId = /(\d+)/.exec(scena.id || '');
   const zPliku = /scene-(\d+)/.exec(scena.file || '');
-  const numer = zPola.includes('iv') ? 4 : zPola.includes('iii') ? 3 : zPola.includes('ii') ? 2 : zPola.includes('i') ? 1
-    : Number(zId?.[1] || zPliku?.[1] || i + 1);
-  const n = Math.min(4, Math.max(1, Math.ceil(numer / 3)));
-  return AKTY[n - 1];
+  const numer = Number(zId?.[1] || zPliku?.[1] || i + 1);
+  return AKTY[Math.min(4, Math.max(1, Math.ceil(numer / 3))) - 1];
 }
 
 /** Ścieżki pochodnych: katalog gry + nazwa bez rozszerzenia. */
@@ -75,7 +77,16 @@ projekt.scenes.forEach((s, i) => {
       'srodmiescie'
   ) || 'srodmiescie';
   const p = pochodne('scene', s.file);
-  plan.push({ akt, dzielnica, kategoria: 'sceny', tytul: s.title, scena: s.id, plik: p.baza, pliki: p, opis: s.caption || '' });
+  plan.push({
+    akt,
+    dzielnica,
+    kategoria: 'sceny',
+    tytul: s.title,
+    scena: s.id,
+    plik: p.baza,
+    pliki: p,
+    opis: s.caption || s.logline || '',
+  });
 });
 
 // 2) Lokalizacje (dzielnica z danych, akt: wszystkie — pojawiają się w każdym akcie)
@@ -184,7 +195,8 @@ fs.writeFileSync(path.join(SEG, 'index.json'), `${JSON.stringify({ wygenerowano:
 // ── SCENY.md: czytelna tabela scen z aktami i dzielnicami
 const sceny = projekt.scenes.map((s, i) => ({ ...s, akt: aktSceny(s, i) }));
 const wiersze = sceny.map(
-  (s) => `| ${s.id} | ${s.title} | ${AKT_NAZWA[s.akt]} | ${s.caption || '—'} |`
+  // część scen ma „caption”, pozostałe „logline” — bierzemy to, co jest
+  (s) => `| ${s.id} | ${s.title} | ${AKT_NAZWA[s.akt]} | ${s.caption || s.logline || '—'} |`
 );
 const md = `# Sceny i akty — segregacja zdjęć
 
