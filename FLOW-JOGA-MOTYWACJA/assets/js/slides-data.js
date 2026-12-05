@@ -1,6 +1,7 @@
 window.FLOW_SLIDES = [
   {
     id: 1,
+    intro: "Stan przepływu (flow) to moment pełnego, spokojnego zaangażowania w wykonywaną czynność. Zamiast czekać na przypadkową motywację, możemy świadomie zaprojektować warunki, które sprzyjają głębokiej koncentracji.",
     time: "0:40",
     tag: "Slajd 01 / 11 · Tytuł",
     title: "W strefie przepływu (flow) – jak projektować warunki dla głębokiej motywacji wewnętrznej?",
@@ -25,6 +26,7 @@ window.FLOW_SLIDES = [
   },
   {
     id: 2,
+    intro: "Każdy zna sytuację, w której czas mija błyskawicznie, oraz momenty, gdy trudno skupić się choćby przez minutę. Różnica wynika z jasności celu, poziomu trudności i liczby rozpraszaczy.",
     time: "0:45",
     tag: "Slajd 02 / 11 · Problem",
     title: "Dlaczego raz działamy w pełnym skupieniu, a innym razem trudno nam zacząć?",
@@ -49,6 +51,7 @@ window.FLOW_SLIDES = [
   },
   {
     id: 3,
+    intro: "Mihály Csíkszentmihályi opisał flow jako stan optymalnego doświadczenia: uwaga jest w pełni skupiona na jednej czynności, a samo działanie przynosi satysfakcję.",
     time: "0:50",
     tag: "Slajd 03 / 11 · Czym jest Flow?",
     title: "Stan flow według Mihálya Csíkszentmihályiego",
@@ -73,6 +76,7 @@ window.FLOW_SLIDES = [
   },
   {
     id: 4,
+    intro: "W psychologii rozróżniamy działanie dla zewnętrznej nagrody oraz działanie wynikające z wewnętrznego zainteresowania i przyjemności z samego procesu.",
     time: "0:50",
     tag: "Slajd 04 / 11 · Motywacja wewnętrzna",
     title: "Motywacja wewnętrzna a zewnętrzna",
@@ -97,6 +101,7 @@ window.FLOW_SLIDES = [
   },
   {
     id: 5,
+    intro: "Badania Abuhamdeha i Csíkszentmihályiego (2012) pokazują, że największą przyjemność w czynnościach motywowanych wewnętrznie daje wyzwanie dopasowane do naszych umiejętności.",
     time: "1:00",
     tag: "Slajd 05 / 11 · Wyzwanie a umiejętności",
     title: "Zależność między wyzwaniem a umiejętnościami",
@@ -121,6 +126,7 @@ window.FLOW_SLIDES = [
   },
   {
     id: 6,
+    intro: "Wejście w stan głębokiego skupienia ułatwia spełnienie kilku prostych warunków — zarówno na macie do jogi, jak i przy biurku podczas nauki czy pracy.",
     time: "0:50",
     tag: "Slajd 06 / 11 · Warunki sprzyjające flow",
     title: "7 praktycznych warunków wejścia w flow",
@@ -145,6 +151,7 @@ window.FLOW_SLIDES = [
   },
   {
     id: 7,
+    intro: "Ogólne postanowienia szybko tracą moc. Metoda SMART zamienia chęć działania w konkretny, mierzalny plan osadzony w czasie.",
     time: "0:55",
     tag: "Slajd 07 / 11 · Cele SMART",
     title: "Projektowanie jasnego celu metodą SMART",
@@ -169,6 +176,7 @@ window.FLOW_SLIDES = [
   },
   {
     id: 8,
+    intro: "Zamiast zaczynać chaotycznie, warto przejść przez krótki, 8-krokowy protokół przygotowujący umysł i ciało do spokojnej, głębokiej pracy.",
     time: "0:50",
     tag: "Slajd 08 / 11 · Protokół wejścia w flow",
     title: "8 kroków przygotowania do głębokiego skupienia",
@@ -192,6 +200,7 @@ window.FLOW_SLIDES = [
   },
   {
     id: 9,
+    intro: "Krótkie, bezpieczne doświadczenie uważności i oddechu pozwala zaobserwować, jak zmienia się nasza koncentracja. Każdy ruch można pominąć lub dostosować do siebie.",
     time: "1:05",
     tag: "Slajd 09 / 11 · Ćwiczenie praktyczne",
     title: "„5 minut świadomego skupienia”",
@@ -216,6 +225,7 @@ window.FLOW_SLIDES = [
   },
   {
     id: 10,
+    intro: "Zasady psychologii flow można przenieść do codzienności: od krótkiej praktyki jogi po naukę do egzaminu i pracę projektową.",
     time: "0:45",
     tag: "Slajd 10 / 11 · Podsumowanie",
     title: "Najważniejsze wnioski",
@@ -240,6 +250,7 @@ window.FLOW_SLIDES = [
   },
   {
     id: 11,
+    intro: "Wszystkie założenia psychologiczne prezentacji opierają się na zweryfikowanych publikacjach naukowych z zakresu psychologii motywacji i teorii flow.",
     time: "0:40",
     tag: "Slajd 11 / 11 · Źródła",
     title: "Bibliografia i źródła naukowe",
