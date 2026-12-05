@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-04T23:46:14.565Z",
+  "generatedAt": "2026-12-05T00:17:04.434Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 507,
-    "totalProjects": 69,
-    "totalBytes": 493714608,
-    "totalSizeFormatted": "471 MB",
+    "totalFiles": 550,
+    "totalProjects": 75,
+    "totalBytes": 502507877,
+    "totalSizeFormatted": "479 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -250,13 +250,13 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 109,
+      "PHOTOGRAPHY": 151,
       "GRAPHIC DESIGN": 143,
       "DIGITAL ART": 29,
       "VIDEO": 65,
       "MUSIC & AUDIO": 12,
       "ANIMATION": 2,
-      "LOGOS & BRANDING": 77,
+      "LOGOS & BRANDING": 78,
       "3D PROJECTS": 0,
       "DOCUMENTS": 69,
       "PRESENTATIONS": 1,
@@ -264,19 +264,19 @@
     },
     "formatCounts": {
       "PDF": 8,
-      "JPG": 158,
+      "JPG": 200,
       "MD": 17,
       "PNG": 102,
       "MP4": 67,
       "TXT": 55,
-      "SVG": 59,
+      "SVG": 60,
       "PSD": 4,
       "WEBP": 25,
       "MP3": 12
     },
     "mediaTypeCounts": {
       "document": 80,
-      "image": 344,
+      "image": 387,
       "video": 67,
       "design": 4,
       "audio": 12
@@ -1611,7 +1611,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-04T23:45:43.436Z",
+      "lastModified": "2026-12-05T00:16:33.327Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1747,6 +1747,236 @@
       ]
     },
     {
+      "id": "proj_e7fcf8fb4e",
+      "title": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · icons",
+      "sourceDir": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons",
+      "rootFolder": "LokiStudio",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons",
+      "description": "Katalog źródłowy LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons — 1 plik (SVG) o łącznym rozmiarze 281 B.",
+      "fileCount": 1,
+      "totalBytes": 281,
+      "totalSizeFormatted": "281 B",
+      "categories": [
+        "LOGOS & BRANDING"
+      ],
+      "primaryCategory": "LOGOS & BRANDING",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "SVG"
+      ],
+      "lastModified": "2026-12-05T00:15:51Z",
+      "coverThumbnail": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons/favicon.svg",
+      "coverMediaType": "image",
+      "coverExt": "svg",
+      "coverAssetId": "m_a5c7ec9917d3",
+      "assetIds": [
+        "m_a5c7ec9917d3"
+      ]
+    },
+    {
+      "id": "proj_c946998c82",
+      "title": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details",
+      "sourceDir": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "description": "Katalog źródłowy LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details — 16 plików (JPG) o łącznym rozmiarze 2.4 MB.",
+      "fileCount": 16,
+      "totalBytes": 2534198,
+      "totalSizeFormatted": "2.4 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-05T00:15:51Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_00179239b6e3.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_00179239b6e3",
+      "assetIds": [
+        "m_00179239b6e3",
+        "m_8a437bf5b70e",
+        "m_ec8e32a3451b",
+        "m_261b89db0169",
+        "m_c3325bacb179",
+        "m_4538ae2f4612",
+        "m_0659149393d1",
+        "m_f70b6f240490",
+        "m_801b2f126b69",
+        "m_2be583ae1a73",
+        "m_16edb67ad6c8",
+        "m_fe8fcffa9f82",
+        "m_2eaae3ef97c4",
+        "m_43808ba74ed3",
+        "m_ea41fa5cc203",
+        "m_244d3c53ed1f"
+      ]
+    },
+    {
+      "id": "proj_699892c53d",
+      "title": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · hero",
+      "sourceDir": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero",
+      "rootFolder": "LokiStudio",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero",
+      "description": "Katalog źródłowy LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero — 5 plików (JPG) o łącznym rozmiarze 1.7 MB.",
+      "fileCount": 5,
+      "totalBytes": 1786873,
+      "totalSizeFormatted": "1.7 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-05T00:15:51Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_ddedfd217e7f.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_ddedfd217e7f",
+      "assetIds": [
+        "m_ddedfd217e7f",
+        "m_87dc49c7c44a",
+        "m_322f91d920d6",
+        "m_11e123538c7f",
+        "m_c6d831f32c64"
+      ]
+    },
+    {
+      "id": "proj_5691f3a5c4",
+      "title": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · inspiration",
+      "sourceDir": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration",
+      "rootFolder": "LokiStudio",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration",
+      "description": "Katalog źródłowy LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration — 7 plików (JPG) o łącznym rozmiarze 1.7 MB.",
+      "fileCount": 7,
+      "totalBytes": 1735310,
+      "totalSizeFormatted": "1.7 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-05T00:15:51Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_e86bf3f2a828.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_e86bf3f2a828",
+      "assetIds": [
+        "m_e86bf3f2a828",
+        "m_c23f75c8f15e",
+        "m_7f9d86cf4b37",
+        "m_ffc06a9cd182",
+        "m_d35815ea008c",
+        "m_0430e166ff29",
+        "m_634b29dba528"
+      ]
+    },
+    {
+      "id": "proj_d28cdacf37",
+      "title": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · materials",
+      "sourceDir": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials",
+      "rootFolder": "LokiStudio",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials",
+      "description": "Katalog źródłowy LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials — 8 plików (JPG) o łącznym rozmiarze 1.3 MB.",
+      "fileCount": 8,
+      "totalBytes": 1344810,
+      "totalSizeFormatted": "1.3 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-05T00:15:51Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_e8045a176721.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_e8045a176721",
+      "assetIds": [
+        "m_e8045a176721",
+        "m_ca42d36bbc07",
+        "m_17ea50a2610f",
+        "m_143769e670ab",
+        "m_b6c175683b00",
+        "m_d5935f04382a",
+        "m_b93fce090b84",
+        "m_c9b11359f37b"
+      ]
+    },
+    {
+      "id": "proj_7d0a81400e",
+      "title": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · services",
+      "sourceDir": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services",
+      "rootFolder": "LokiStudio",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services",
+      "description": "Katalog źródłowy LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services — 6 plików (JPG) o łącznym rozmiarze 1.3 MB.",
+      "fileCount": 6,
+      "totalBytes": 1391523,
+      "totalSizeFormatted": "1.3 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-05T00:15:51Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_7f6fb5d7d129.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_7f6fb5d7d129",
+      "assetIds": [
+        "m_7f6fb5d7d129",
+        "m_d23a78b80c2b",
+        "m_bb651cd84cbb",
+        "m_a41b9fb78bf4",
+        "m_53be344f65f2",
+        "m_64186782ecc5"
+      ]
+    },
+    {
       "id": "proj_331d2bb352",
       "title": "LOKISTUDIO — 07 GRAPHIC DESIGN · Wnetrze",
       "sourceDir": "LokiStudio/07-GRAPHIC-DESIGN/Wnetrze",
@@ -1826,10 +2056,10 @@
       "sourceDir": "LokiStudio/15-DOCUMENTATION",
       "rootFolder": "LokiStudio",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/15-DOCUMENTATION",
-      "description": "Katalog źródłowy LokiStudio/15-DOCUMENTATION — 2 pliki (MD) o łącznym rozmiarze 1.4 KB.",
+      "description": "Katalog źródłowy LokiStudio/15-DOCUMENTATION — 2 pliki (MD) o łącznym rozmiarze 1.7 KB.",
       "fileCount": 2,
-      "totalBytes": 1430,
-      "totalSizeFormatted": "1.4 KB",
+      "totalBytes": 1704,
+      "totalSizeFormatted": "1.7 KB",
       "categories": [
         "DOCUMENTS"
       ],
@@ -1843,7 +2073,7 @@
       "extensions": [
         "MD"
       ],
-      "lastModified": "2026-12-04T21:46:14Z",
+      "lastModified": "2026-12-05T00:15:51Z",
       "coverThumbnail": null,
       "coverMediaType": "document",
       "coverExt": "md",
@@ -2655,7 +2885,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-04T23:45:43.938Z",
+      "lastModified": "2026-12-05T00:16:33.755Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -10842,7 +11072,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-04T23:45:43.435Z",
+      "lastModified": "2026-12-05T00:16:33.326Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -11002,7 +11232,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-04T23:45:43.436Z",
+      "lastModified": "2026-12-05T00:16:33.327Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -11403,6 +11633,1340 @@
       "projectTitle": "G001 — SOCIAL MEDIA · YOUTUBE"
     },
     {
+      "id": "m_a5c7ec9917d3",
+      "title": "favicon",
+      "fileName": "favicon.svg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons/favicon.svg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons/favicon.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons/favicon.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons/favicon.svg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons",
+      "rootFolder": "LokiStudio",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 281,
+      "sizeFormatted": "281 B",
+      "sha1": "d5eb474dca06",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons/favicon.svg",
+      "thumbnailRepoPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/icons/favicon.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 64,
+        "height": 64,
+        "isVector": true
+      },
+      "category": "LOGOS & BRANDING",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e7fcf8fb4e",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · icons"
+    },
+    {
+      "id": "m_00179239b6e3",
+      "title": "det attic rafters",
+      "fileName": "det-attic-rafters.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-attic-rafters.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-attic-rafters.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-attic-rafters.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-attic-rafters.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 232292,
+      "sizeFormatted": "227 KB",
+      "sha1": "b3f65cfb4c6a",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_00179239b6e3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_00179239b6e3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_8a437bf5b70e",
+      "title": "det attic window",
+      "fileName": "det-attic-window.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-attic-window.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-attic-window.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-attic-window.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-attic-window.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 221899,
+      "sizeFormatted": "217 KB",
+      "sha1": "6d2f24a6a3a7",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_8a437bf5b70e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8a437bf5b70e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_ec8e32a3451b",
+      "title": "det bath mirror",
+      "fileName": "det-bath-mirror.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bath-mirror.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bath-mirror.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bath-mirror.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bath-mirror.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 108273,
+      "sizeFormatted": "106 KB",
+      "sha1": "d67e8ec2cf15",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_ec8e32a3451b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ec8e32a3451b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_261b89db0169",
+      "title": "det bath tub",
+      "fileName": "det-bath-tub.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bath-tub.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bath-tub.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bath-tub.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bath-tub.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 130660,
+      "sizeFormatted": "128 KB",
+      "sha1": "9a8e4dfbdbe8",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_261b89db0169.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_261b89db0169.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_c3325bacb179",
+      "title": "det bedroom lamp",
+      "fileName": "det-bedroom-lamp.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bedroom-lamp.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bedroom-lamp.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bedroom-lamp.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-bedroom-lamp.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 141119,
+      "sizeFormatted": "138 KB",
+      "sha1": "fafa68735444",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_c3325bacb179.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c3325bacb179.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_4538ae2f4612",
+      "title": "det dining arch",
+      "fileName": "det-dining-arch.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-dining-arch.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-dining-arch.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-dining-arch.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-dining-arch.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 98275,
+      "sizeFormatted": "96 KB",
+      "sha1": "b81599a7e27e",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_4538ae2f4612.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4538ae2f4612.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_0659149393d1",
+      "title": "det fireplace charcoal",
+      "fileName": "det-fireplace-charcoal.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-fireplace-charcoal.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-fireplace-charcoal.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-fireplace-charcoal.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-fireplace-charcoal.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 164825,
+      "sizeFormatted": "161 KB",
+      "sha1": "c8cb0fc92539",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_0659149393d1.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0659149393d1.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_f70b6f240490",
+      "title": "det fireplace ivory",
+      "fileName": "det-fireplace-ivory.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-fireplace-ivory.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-fireplace-ivory.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-fireplace-ivory.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-fireplace-ivory.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 157843,
+      "sizeFormatted": "154 KB",
+      "sha1": "2e130f8f839d",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_f70b6f240490.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f70b6f240490.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_801b2f126b69",
+      "title": "det island brass",
+      "fileName": "det-island-brass.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-island-brass.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-island-brass.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-island-brass.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-island-brass.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 152964,
+      "sizeFormatted": "149 KB",
+      "sha1": "8f5b4690d8c7",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_801b2f126b69.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_801b2f126b69.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_2be583ae1a73",
+      "title": "det island travertine",
+      "fileName": "det-island-travertine.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-island-travertine.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-island-travertine.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-island-travertine.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-island-travertine.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 98182,
+      "sizeFormatted": "96 KB",
+      "sha1": "d06290d40e08",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_2be583ae1a73.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2be583ae1a73.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_16edb67ad6c8",
+      "title": "det pebble lamps",
+      "fileName": "det-pebble-lamps.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-pebble-lamps.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-pebble-lamps.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-pebble-lamps.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-pebble-lamps.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 156903,
+      "sizeFormatted": "153 KB",
+      "sha1": "e8d23cb9cfd7",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_16edb67ad6c8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_16edb67ad6c8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_fe8fcffa9f82",
+      "title": "det petal art",
+      "fileName": "det-petal-art.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-petal-art.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-petal-art.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-petal-art.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-petal-art.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 150140,
+      "sizeFormatted": "147 KB",
+      "sha1": "8f396deafab2",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_fe8fcffa9f82.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_fe8fcffa9f82.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_2eaae3ef97c4",
+      "title": "det table organic",
+      "fileName": "det-table-organic.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-table-organic.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-table-organic.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-table-organic.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-table-organic.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 186127,
+      "sizeFormatted": "182 KB",
+      "sha1": "e6f9da188e32",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_2eaae3ef97c4.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2eaae3ef97c4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_43808ba74ed3",
+      "title": "det table round",
+      "fileName": "det-table-round.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-table-round.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-table-round.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-table-round.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-table-round.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 136990,
+      "sizeFormatted": "134 KB",
+      "sha1": "e2c871a3cfc8",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_43808ba74ed3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_43808ba74ed3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_ea41fa5cc203",
+      "title": "det terrace olive",
+      "fileName": "det-terrace-olive.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-terrace-olive.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-terrace-olive.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-terrace-olive.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-terrace-olive.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 197273,
+      "sizeFormatted": "193 KB",
+      "sha1": "40b90910e5ba",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_ea41fa5cc203.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ea41fa5cc203.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_244d3c53ed1f",
+      "title": "det walnut dining",
+      "fileName": "det-walnut-dining.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-walnut-dining.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-walnut-dining.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-walnut-dining.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-walnut-dining.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 200433,
+      "sizeFormatted": "196 KB",
+      "sha1": "b588d8993801",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_244d3c53ed1f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_244d3c53ed1f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 960,
+        "height": 1280,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_c946998c82",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · details"
+    },
+    {
+      "id": "m_ddedfd217e7f",
+      "title": "hero 01",
+      "fileName": "hero-01.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-01.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-01.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-01.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-01.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 342702,
+      "sizeFormatted": "335 KB",
+      "sha1": "3d12177c4a1e",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_ddedfd217e7f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ddedfd217e7f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_699892c53d",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · hero"
+    },
+    {
+      "id": "m_87dc49c7c44a",
+      "title": "hero 02",
+      "fileName": "hero-02.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-02.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-02.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-02.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-02.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 387607,
+      "sizeFormatted": "379 KB",
+      "sha1": "ce37f3b59902",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_87dc49c7c44a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_87dc49c7c44a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_699892c53d",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · hero"
+    },
+    {
+      "id": "m_322f91d920d6",
+      "title": "hero 03",
+      "fileName": "hero-03.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-03.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-03.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-03.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-03.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 381639,
+      "sizeFormatted": "373 KB",
+      "sha1": "dedb688291bd",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_322f91d920d6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_322f91d920d6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_699892c53d",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · hero"
+    },
+    {
+      "id": "m_11e123538c7f",
+      "title": "hero 04",
+      "fileName": "hero-04.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-04.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-04.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-04.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-04.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 318044,
+      "sizeFormatted": "311 KB",
+      "sha1": "3b69aca3d161",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_11e123538c7f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_11e123538c7f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_699892c53d",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · hero"
+    },
+    {
+      "id": "m_c6d831f32c64",
+      "title": "hero 05",
+      "fileName": "hero-05.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-05.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-05.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-05.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-05.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 356881,
+      "sizeFormatted": "349 KB",
+      "sha1": "eed248eb0236",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_c6d831f32c64.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c6d831f32c64.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_699892c53d",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · hero"
+    },
+    {
+      "id": "m_e86bf3f2a828",
+      "title": "art 01 salon",
+      "fileName": "art-01-salon.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-01-salon.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-01-salon.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-01-salon.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-01-salon.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 245270,
+      "sizeFormatted": "240 KB",
+      "sha1": "7a1ff00007e3",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_e86bf3f2a828.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e86bf3f2a828.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_5691f3a5c4",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · inspiration"
+    },
+    {
+      "id": "m_c23f75c8f15e",
+      "title": "art 02 drewno",
+      "fileName": "art-02-drewno.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-02-drewno.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-02-drewno.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-02-drewno.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-02-drewno.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 304686,
+      "sizeFormatted": "298 KB",
+      "sha1": "c1cf95060689",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_c23f75c8f15e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c23f75c8f15e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_5691f3a5c4",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · inspiration"
+    },
+    {
+      "id": "m_7f9d86cf4b37",
+      "title": "art 03 bez kamien",
+      "fileName": "art-03-bez-kamien.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-03-bez-kamien.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-03-bez-kamien.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-03-bez-kamien.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-03-bez-kamien.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 183927,
+      "sizeFormatted": "180 KB",
+      "sha1": "24a91889491f",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_7f9d86cf4b37.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7f9d86cf4b37.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_5691f3a5c4",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · inspiration"
+    },
+    {
+      "id": "m_ffc06a9cd182",
+      "title": "art 04 oswietlenie",
+      "fileName": "art-04-oswietlenie.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-04-oswietlenie.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-04-oswietlenie.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-04-oswietlenie.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-04-oswietlenie.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 295645,
+      "sizeFormatted": "289 KB",
+      "sha1": "4d2812a58769",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_ffc06a9cd182.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ffc06a9cd182.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_5691f3a5c4",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · inspiration"
+    },
+    {
+      "id": "m_d35815ea008c",
+      "title": "art 05 lazienka",
+      "fileName": "art-05-lazienka.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-05-lazienka.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-05-lazienka.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-05-lazienka.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-05-lazienka.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 170202,
+      "sizeFormatted": "166 KB",
+      "sha1": "f28f3a16d987",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_d35815ea008c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d35815ea008c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_5691f3a5c4",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · inspiration"
+    },
+    {
+      "id": "m_0430e166ff29",
+      "title": "art 06 minimalizm",
+      "fileName": "art-06-minimalizm.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-06-minimalizm.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-06-minimalizm.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-06-minimalizm.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-06-minimalizm.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 255406,
+      "sizeFormatted": "249 KB",
+      "sha1": "6ad10766c042",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_0430e166ff29.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0430e166ff29.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_5691f3a5c4",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · inspiration"
+    },
+    {
+      "id": "m_634b29dba528",
+      "title": "art 07 kolorystyka",
+      "fileName": "art-07-kolorystyka.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-07-kolorystyka.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-07-kolorystyka.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-07-kolorystyka.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration/art-07-kolorystyka.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/inspiration",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 280174,
+      "sizeFormatted": "274 KB",
+      "sha1": "4612833266fb",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_634b29dba528.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_634b29dba528.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1000,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_5691f3a5c4",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · inspiration"
+    },
+    {
+      "id": "m_e8045a176721",
+      "title": "mat ceramics",
+      "fileName": "mat-ceramics.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-ceramics.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-ceramics.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-ceramics.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-ceramics.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 97164,
+      "sizeFormatted": "95 KB",
+      "sha1": "159c59960a37",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_e8045a176721.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e8045a176721.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_d28cdacf37",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · materials"
+    },
+    {
+      "id": "m_ca42d36bbc07",
+      "title": "mat colors",
+      "fileName": "mat-colors.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-colors.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-colors.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-colors.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-colors.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 195456,
+      "sizeFormatted": "191 KB",
+      "sha1": "cca9383d63c6",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_ca42d36bbc07.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ca42d36bbc07.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_d28cdacf37",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · materials"
+    },
+    {
+      "id": "m_17ea50a2610f",
+      "title": "mat concrete",
+      "fileName": "mat-concrete.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-concrete.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-concrete.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-concrete.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-concrete.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 137077,
+      "sizeFormatted": "134 KB",
+      "sha1": "fa954f109c4b",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_17ea50a2610f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_17ea50a2610f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_d28cdacf37",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · materials"
+    },
+    {
+      "id": "m_143769e670ab",
+      "title": "mat marble",
+      "fileName": "mat-marble.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-marble.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-marble.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-marble.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-marble.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 91297,
+      "sizeFormatted": "89 KB",
+      "sha1": "5e06e1865ab2",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_143769e670ab.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_143769e670ab.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_d28cdacf37",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · materials"
+    },
+    {
+      "id": "m_b6c175683b00",
+      "title": "mat metals",
+      "fileName": "mat-metals.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-metals.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-metals.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-metals.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-metals.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 110946,
+      "sizeFormatted": "108 KB",
+      "sha1": "f80850033e42",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_b6c175683b00.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b6c175683b00.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_d28cdacf37",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · materials"
+    },
+    {
+      "id": "m_d5935f04382a",
+      "title": "mat stone",
+      "fileName": "mat-stone.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-stone.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-stone.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-stone.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-stone.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 202280,
+      "sizeFormatted": "198 KB",
+      "sha1": "aa57bbd6bc85",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_d5935f04382a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d5935f04382a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1280,
+        "height": 960,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_d28cdacf37",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · materials"
+    },
+    {
+      "id": "m_b93fce090b84",
+      "title": "mat textiles",
+      "fileName": "mat-textiles.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-textiles.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-textiles.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-textiles.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-textiles.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 247105,
+      "sizeFormatted": "241 KB",
+      "sha1": "218216ea1dab",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_b93fce090b84.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b93fce090b84.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_d28cdacf37",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · materials"
+    },
+    {
+      "id": "m_c9b11359f37b",
+      "title": "mat wood",
+      "fileName": "mat-wood.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-wood.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-wood.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-wood.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials/mat-wood.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/materials",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 263485,
+      "sizeFormatted": "257 KB",
+      "sha1": "2fae86bc5ddf",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_c9b11359f37b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c9b11359f37b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1280,
+        "height": 960,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_d28cdacf37",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · materials"
+    },
+    {
+      "id": "m_7f6fb5d7d129",
+      "title": "svc apartments",
+      "fileName": "svc-apartments.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-apartments.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-apartments.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-apartments.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-apartments.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 198733,
+      "sizeFormatted": "194 KB",
+      "sha1": "efb453f9ee21",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_7f6fb5d7d129.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7f6fb5d7d129.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1066,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_7d0a81400e",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · services"
+    },
+    {
+      "id": "m_d23a78b80c2b",
+      "title": "svc bathroom",
+      "fileName": "svc-bathroom.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-bathroom.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-bathroom.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-bathroom.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-bathroom.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 195150,
+      "sizeFormatted": "191 KB",
+      "sha1": "3de4b672a9af",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_d23a78b80c2b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d23a78b80c2b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1066,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_7d0a81400e",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · services"
+    },
+    {
+      "id": "m_bb651cd84cbb",
+      "title": "svc consult",
+      "fileName": "svc-consult.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-consult.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-consult.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-consult.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-consult.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 280598,
+      "sizeFormatted": "274 KB",
+      "sha1": "92c65412b022",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_bb651cd84cbb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_bb651cd84cbb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1066,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_7d0a81400e",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · services"
+    },
+    {
+      "id": "m_a41b9fb78bf4",
+      "title": "svc interior",
+      "fileName": "svc-interior.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-interior.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-interior.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-interior.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-interior.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 287740,
+      "sizeFormatted": "281 KB",
+      "sha1": "86a81d9befc6",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_a41b9fb78bf4.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a41b9fb78bf4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1066,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_7d0a81400e",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · services"
+    },
+    {
+      "id": "m_53be344f65f2",
+      "title": "svc kitchen",
+      "fileName": "svc-kitchen.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-kitchen.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-kitchen.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-kitchen.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-kitchen.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 194914,
+      "sizeFormatted": "190 KB",
+      "sha1": "49bd24973491",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_53be344f65f2.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_53be344f65f2.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1066,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_7d0a81400e",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · services"
+    },
+    {
+      "id": "m_64186782ecc5",
+      "title": "svc materials",
+      "fileName": "svc-materials.jpg",
+      "relPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-materials.jpg",
+      "url": "../LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-materials.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-materials.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-materials.jpg",
+      "dirPath": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services",
+      "rootFolder": "LokiStudio",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 234388,
+      "sizeFormatted": "229 KB",
+      "sha1": "d420e0ea97db",
+      "lastModified": "2026-12-05T00:15:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_64186782ecc5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_64186782ecc5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1066,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_7d0a81400e",
+      "projectTitle": "LOKISTUDIO — 01 WEBSITES · LOKI STUDIO · assets · images · services"
+    },
+    {
       "id": "m_6b45cadf3758",
       "title": "file 00000000053881f4b50a610a7a956dc3",
       "fileName": "file_00000000053881f4b50a610a7a956dc3.png",
@@ -11798,16 +13362,16 @@
       "rootFolder": "LokiStudio",
       "ext": "md",
       "mediaType": "document",
-      "sizeBytes": 716,
-      "sizeFormatted": "716 B",
-      "sha1": "9e203e4cb93a",
-      "lastModified": "2026-12-04T21:46:14Z",
+      "sizeBytes": 990,
+      "sizeFormatted": "990 B",
+      "sha1": "3b6209668f55",
+      "lastModified": "2026-12-05T00:15:51Z",
       "thumbnail": null,
       "thumbnailRepoPath": null,
       "previewSupported": true,
       "metadata": {
-        "lineCount": 17,
-        "wordCount": 105,
+        "lineCount": 18,
+        "wordCount": 137,
         "documentHeading": "Rejestr projektów LokiStudio",
         "excerpt": "Lista rzeczywistych projektów prowadzonych w katalogu LokiStudio/."
       },
@@ -15018,7 +16582,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-04T23:45:43.938Z",
+      "lastModified": "2026-12-05T00:16:33.755Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
