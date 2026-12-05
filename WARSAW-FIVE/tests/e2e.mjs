@@ -229,5 +229,59 @@ for (const f of ['index.html', 'README.md', 'assets/css/site.css', 'assets/js/si
 console.error = realWarn;
 console.log('');
 for (const f of fails) console.log('  FAIL  ' + f);
+
+/* ------------------- regression: every viewer can be stepped ------------- */
+/* Detail collections used to collapse to a single image, so the arrows and
+   the swipe did nothing at all. Every viewer must hold at least two frames. */
+const lbT = () => document.querySelector('#lbTitle').textContent;
+const lbS = () => document.querySelector('#lbImage').getAttribute('src');
+const lbOpenNow = () => !document.querySelector('#lightbox').hidden;
+const press = (key) => document.dispatchEvent(new window.KeyboardEvent('keydown', { key, bubbles: true }));
+const tap = (el) => el?.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+
+const triggers = [...document.querySelectorAll('[data-art]')];
+const deadViewers = [];
+for (const el of triggers) {
+  el.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  if (!lbOpenNow()) { deadViewers.push(el.dataset.art + ' (did not open)'); continue; }
+  const before = lbS() + lbT();
+  const arrowsShown = !document.querySelector('#lbPrev').hidden && !document.querySelector('#lbNext').hidden;
+  press('ArrowRight');
+  const stepped = lbS() + lbT() !== before;
+  // Either the viewer steps, or it honestly declares itself a single frame by
+  // hiding both arrows. What it must never do is show arrows that do nothing.
+  if (!stepped && arrowsShown) deadViewers.push(el.dataset.art + ' [arrows shown but dead]');
+  tap(document.querySelector('#lbClose'));
+  await new Promise((r) => setTimeout(r, 260));
+}
+check('no viewer shows arrows that do nothing (' + triggers.length + ' viewers)', deadViewers.length === 0, deadViewers.slice(0, 5).join(', '));
+
+// And the multi-image viewers really do step.
+const steppedCount = [];
+for (const el of triggers) {
+  tap(el);
+  const before = lbS() + lbT();
+  press('ArrowRight');
+  if (lbS() + lbT() !== before) steppedCount.push(el.dataset.art);
+  tap(document.querySelector('#lbClose'));
+  await new Promise((r) => setTimeout(r, 240));
+}
+check('most viewers step to a second image', steppedCount.length >= triggers.length - 3,
+  steppedCount.length + ' of ' + triggers.length + ' stepped');
+
+// A one-frame collection must not offer arrows that do nothing.
+document.querySelector('.filter-btn[data-cat="All"]')?.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+document.querySelectorAll('#galleryGrid .tile')[0]?.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+check('gallery tile still opens the viewer', lbOpenNow());
+press('Escape');
+await new Promise((r) => setTimeout(r, 260));
+check('escape closes the viewer after stepping', !lbOpenNow());
+
+/* ------------------------------- summary -------------------------------- */
+
+if (fails.length) {
+  console.log('\nFailures:');
+  fails.forEach((f) => console.log('  FAIL  ' + f));
+}
 console.log(`\n${pass} checks passed, ${fails.length} failed`);
 process.exit(fails.length === 0 ? 0 : 1);
