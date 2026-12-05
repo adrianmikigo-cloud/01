@@ -42,6 +42,15 @@ const dom = new JSDOM(html, { url: 'http://localhost/LLGames/index.html', preten
 dom.window.HTMLMediaElement.prototype.play = () => Promise.resolve();
 dom.window.matchMedia = () => ({ matches: false, addEventListener() {} });
 dom.window.requestFullscreen = () => {};
+dom.window.HTMLElement.prototype.scrollIntoView = () => {};
+dom.window.Element.prototype.setPointerCapture = () => {};
+dom.window.Element.prototype.releasePointerCapture = () => {};
+dom.window.Element.prototype.getBoundingClientRect = function () {
+  return { x: 0, y: 0, left: 0, top: 0, right: 1200, bottom: 750, width: 1200, height: 750 };
+};
+dom.window.PointerEvent = dom.window.PointerEvent || class PointerEvent extends dom.window.MouseEvent {};
+global.requestAnimationFrame = (fn) => setTimeout(fn, 16);
+global.cancelAnimationFrame = (id) => clearTimeout(id);
 
 const { window } = dom;
 global.window = window;
@@ -134,6 +143,40 @@ sprawdz(d.querySelectorAll('#exits .exit').length >= 1, 'pokój ma przyciski wyj
 const celId = rms.WYJSCIA.kuchnia[0];
 d.querySelectorAll('#exits .exit')[0].click();
 sprawdz(d.querySelector('#roomName').textContent === rms.RMS[celId].nazwa, 'przejście do sąsiedniego pokoju działa');
+
+// ── sterowanie postacią
+const charBox = d.querySelector('#roomChar');
+sprawdz(!!charBox, 'postać jest w pokoju (element #roomChar)');
+sprawdz(!!d.querySelector('#roomFloor'), 'istnieje strefa podłogi do chodzenia');
+const pozPrzed = JSON.parse(window.localStorage.getItem('llgames-stan-v1') || '{}').poz || {};
+
+// dotknięcie podłogi przesuwa postać i zapisuje pozycję
+const floor = d.querySelector('#roomFloor');
+const evDown = new window.PointerEvent('pointerdown', { clientX: 900, clientY: 600, bubbles: true });
+floor.dispatchEvent(evDown);
+const stanPoKroku = JSON.parse(window.localStorage.getItem('llgames-stan-v1') || '{}');
+const pozPo = stanPoKroku.poz || {};
+sprawdz(Object.keys(pozPo).length >= 1, 'dotknięcie podłogi zapisuje pozycję postaci');
+sprawdz(pozPo[stanPoKroku.pokoj] > 50, `postać poszła w prawo (${pozPo[stanPoKroku.pokoj]}%)`);
+sprawdz(charBox.style.left !== '', 'postać ma ustawioną pozycję CSS left');
+
+// klawiatura: strzałka w lewo cofa postać
+const przed = Number(String(charBox.style.left).replace('%', ''));
+d.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'ArrowLeft', bubbles: true }));
+const po = Number(String(charBox.style.left).replace('%', ''));
+sprawdz(po < przed, `strzałka ← przesuwa postać (${przed}% → ${po}%)`);
+
+// przeciąganie: pointerdown + pointermove na postaci
+charBox.dispatchEvent(new window.PointerEvent('pointerdown', { clientX: 500, clientY: 600, bubbles: true }));
+charBox.dispatchEvent(new window.PointerEvent('pointermove', { clientX: 200, clientY: 600, bubbles: true }));
+charBox.dispatchEvent(new window.PointerEvent('pointerup', { clientX: 200, clientY: 600, bubbles: true }));
+const poDrag = Number(String(charBox.style.left).replace('%', ''));
+sprawdz(poDrag < po, `przeciąganie postaci działa (${po}% → ${poDrag}%)`);
+
+// hotspot nadal reaguje (klik po podejściu)
+d.querySelectorAll('#roomHotspots .hotspot')[0].click();
+await new Promise((r) => setTimeout(r, 200));
+sprawdz(!d.querySelector('#toast').hidden || d.querySelectorAll('#bagSlots .slot--full').length >= 1, 'klik w hotspot daje reakcję');
 
 // powrót
 d.querySelector('#btnBack').click();

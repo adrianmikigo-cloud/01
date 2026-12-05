@@ -112,13 +112,13 @@
       <div class="steps">
         <article class="step step--pink">
           <span class="step__num">1</span>
-          <h3>Dotknij</h3>
-          <p>Każdy błyszczący punkt w pomieszczeniu coś robi: wydaje dźwięk, pokazuje zdanie albo chowa przedmiot.</p>
+          <h3>Prowadź postać</h3>
+          <p>Przeciągnij postać palcem lub myszką, dotknij podłogi, żeby tam podeszła, albo użyj strzałek ← →. Postać pamięta, gdzie stała w każdym pokoju.</p>
         </article>
         <article class="step step--turq">
           <span class="step__num">2</span>
-          <h3>Zbieraj</h3>
-          <p>Przedmioty trafiają do plecaka (5 miejsc). Kliknij przedmiot, a potem hotspot, żeby go użyć.</p>
+          <h3>Dotknij i zbieraj</h3>
+          <p>Postać sama podchodzi do błyszczącego punktu. Przedmioty trafiają do plecaka (5 miejsc): kliknij przedmiot, potem hotspot, żeby go użyć.</p>
         </article>
         <article class="step step--violet">
           <span class="step__num">3</span>
@@ -156,6 +156,7 @@
   <div class="room" id="room" role="dialog" aria-modal="true" aria-labelledby="roomName" hidden>
     <div class="room__stage">
       <img class="room__bg" id="roomBg" src="./rms/kuchnia.svg" alt="" />
+      <div class="room__floor" id="roomFloor" aria-label="Podłoga — dotknij, żeby podejść"></div>
       <div class="room__hotspots" id="roomHotspots"></div>
 
       <div class="room__top">
@@ -166,10 +167,10 @@
         <div class="room__badge" id="roomArea">Dom</div>
       </div>
 
-      <div class="room__char" id="roomChar">
-        <img id="roomCharImg" src="./chr/mila-radosc.svg" alt="Postać w pomieszczeniu" />
-        <span class="room__say" id="roomSay" hidden></span>
+      <div class="room__char" id="roomChar" role="button" tabindex="0" aria-label="Twoja postać — przeciągnij ją lub użyj strzałek">
+        <img id="roomCharImg" src="./chr/mila-radosc.svg" alt="Postać w pomieszczeniu" draggable="false" />
       </div>
+      <span class="room__say" id="roomSay" hidden></span>
 
       <div class="room__bottom">
         <div class="bag" id="bag" aria-label="Plecak">
@@ -179,7 +180,7 @@
         <div class="exits" id="exits" aria-label="Wyjścia"></div>
       </div>
 
-      <p class="room__hint" id="roomHint">Kliknij błyszczący punkt, żeby coś się stało.</p>
+      <p class="room__hint" id="roomHint">Przeciągnij postać, dotknij podłogi albo użyj strzałek ← →</p>
     </div>
   </div>
 
