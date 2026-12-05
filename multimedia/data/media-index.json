@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T16:25:27.951Z",
+  "generatedAt": "2026-12-05T16:35:35.270Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 950,
+    "totalFiles": 951,
     "totalProjects": 139,
-    "totalBytes": 818795536,
+    "totalBytes": 819202929,
     "totalSizeFormatted": "781 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
@@ -1069,12 +1069,12 @@
       "ANIMATION": 2,
       "LOGOS & BRANDING": 85,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 79,
+      "DOCUMENTS": 80,
       "PRESENTATIONS": 7,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
-      "PDF": 16,
+      "PDF": 17,
       "JPG": 230,
       "MD": 23,
       "PNG": 236,
@@ -1087,7 +1087,7 @@
       "MP3": 12
     },
     "mediaTypeCounts": {
-      "document": 96,
+      "document": 97,
       "image": 735,
       "video": 77,
       "design": 4,
@@ -1635,10 +1635,10 @@
       "sourceDir": "FLOW-JOGA-MOTYWACJA/pdf",
       "rootFolder": "FLOW-JOGA-MOTYWACJA",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/FLOW-JOGA-MOTYWACJA/pdf",
-      "description": "Katalog źródłowy FLOW-JOGA-MOTYWACJA/pdf — 4 pliki (PDF) o łącznym rozmiarze 2.1 MB.",
-      "fileCount": 4,
-      "totalBytes": 2165544,
-      "totalSizeFormatted": "2.1 MB",
+      "description": "Katalog źródłowy FLOW-JOGA-MOTYWACJA/pdf — 5 plików (PDF) o łącznym rozmiarze 2.5 MB.",
+      "fileCount": 5,
+      "totalBytes": 2572937,
+      "totalSizeFormatted": "2.5 MB",
       "categories": [
         "DOCUMENTS",
         "PRESENTATIONS"
@@ -1653,12 +1653,13 @@
       "extensions": [
         "PDF"
       ],
-      "lastModified": "2026-12-05T15:58:00Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_d6bfe07b13b5.webp",
+      "lastModified": "2026-12-05T16:33:49Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_8b548472294c.webp",
       "coverMediaType": "document",
       "coverExt": "pdf",
-      "coverAssetId": "m_d6bfe07b13b5",
+      "coverAssetId": "m_8b548472294c",
       "assetIds": [
+        "m_8b548472294c",
         "m_d6bfe07b13b5",
         "m_8e4c7fba721e",
         "m_98f36016983b",
@@ -2632,7 +2633,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T16:24:50.696Z",
+      "lastModified": "2026-12-05T16:34:32.921Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -5159,7 +5160,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T16:24:51.229Z",
+      "lastModified": "2026-12-05T16:34:33.418Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -9373,6 +9374,37 @@
       ],
       "projectId": "proj_e73c6d210e",
       "projectTitle": "FLOW-JOGA-MOTYWACJA — assets · images"
+    },
+    {
+      "id": "m_8b548472294c",
+      "title": "CZYTELNIA FLOW CYTATY I INSPIRACJE",
+      "fileName": "CZYTELNIA_FLOW_CYTATY_I_INSPIRACJE.pdf",
+      "relPath": "FLOW-JOGA-MOTYWACJA/pdf/CZYTELNIA_FLOW_CYTATY_I_INSPIRACJE.pdf",
+      "url": "../FLOW-JOGA-MOTYWACJA/pdf/CZYTELNIA_FLOW_CYTATY_I_INSPIRACJE.pdf",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/pdf/CZYTELNIA_FLOW_CYTATY_I_INSPIRACJE.pdf",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/pdf/CZYTELNIA_FLOW_CYTATY_I_INSPIRACJE.pdf",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/pdf",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "pdf",
+      "mediaType": "document",
+      "sizeBytes": 407393,
+      "sizeFormatted": "398 KB",
+      "sha1": "28daf3fffdef",
+      "lastModified": "2026-12-05T16:33:49Z",
+      "thumbnail": "../multimedia/thumbnails/m_8b548472294c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8b548472294c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "pageCount": 5,
+        "width": 1240,
+        "height": 1754
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d03bf97d54",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — pdf"
     },
     {
       "id": "m_d6bfe07b13b5",
@@ -15826,7 +15858,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T16:24:50.695Z",
+      "lastModified": "2026-12-05T16:34:32.921Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -15986,7 +16018,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T16:24:50.696Z",
+      "lastModified": "2026-12-05T16:34:32.921Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -30407,7 +30439,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T16:24:51.229Z",
+      "lastModified": "2026-12-05T16:34:33.418Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
