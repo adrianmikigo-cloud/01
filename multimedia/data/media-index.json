@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T19:35:10.065Z",
+  "generatedAt": "2026-12-05T22:43:27.121Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1260,
+    "totalFiles": 1271,
     "totalProjects": 176,
-    "totalBytes": 982125801,
+    "totalBytes": 982180586,
     "totalSizeFormatted": "937 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
@@ -1038,33 +1038,33 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 220,
-      "GRAPHIC DESIGN": 713,
+      "GRAPHIC DESIGN": 723,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
       "ANIMATION": 2,
       "LOGOS & BRANDING": 86,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 90,
+      "DOCUMENTS": 91,
       "PRESENTATIONS": 7,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
       "PDF": 17,
       "JPG": 231,
-      "MD": 32,
+      "MD": 33,
       "PNG": 304,
       "MP4": 77,
       "TXT": 58,
       "WEBP": 370,
-      "SVG": 129,
+      "SVG": 139,
       "PSD": 4,
       "WAV": 26,
       "MP3": 12
     },
     "mediaTypeCounts": {
-      "document": 107,
-      "image": 1034,
+      "document": 108,
+      "image": 1044,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -2760,7 +2760,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T19:34:32.048Z",
+      "lastModified": "2026-12-05T22:42:56.495Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -3334,9 +3334,9 @@
       "rootFolder": "LLGames",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LLGames",
       "description": "Prosta gra sandbox dla dzieci w stylu Toca Boca: bez przegrywania, bez czasu, bez reklam.",
-      "fileCount": 2,
-      "totalBytes": 5573,
-      "totalSizeFormatted": "5.4 KB",
+      "fileCount": 3,
+      "totalBytes": 10835,
+      "totalSizeFormatted": "11 KB",
       "categories": [
         "DOCUMENTS"
       ],
@@ -3351,12 +3351,13 @@
         "MD",
         "TXT"
       ],
-      "lastModified": "2026-12-05T10:27:47Z",
+      "lastModified": "2026-12-05T22:42:17Z",
       "coverThumbnail": null,
       "coverMediaType": "document",
       "coverExt": "md",
-      "coverAssetId": "m_55641b2b5b88",
+      "coverAssetId": "m_16d16241642b",
       "assetIds": [
+        "m_16d16241642b",
         "m_55641b2b5b88",
         "m_eabc9f317429"
       ]
@@ -3367,10 +3368,10 @@
       "sourceDir": "LLGames/chr",
       "rootFolder": "LLGames",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LLGames/chr",
-      "description": "Katalog źródłowy LLGames/chr — 16 plików (SVG) o łącznym rozmiarze 42 KB.",
-      "fileCount": 16,
-      "totalBytes": 42824,
-      "totalSizeFormatted": "42 KB",
+      "description": "Katalog źródłowy LLGames/chr — 24 plików (SVG) o łącznym rozmiarze 63 KB.",
+      "fileCount": 24,
+      "totalBytes": 64354,
+      "totalSizeFormatted": "63 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -3385,7 +3386,7 @@
       "extensions": [
         "SVG"
       ],
-      "lastModified": "2026-12-05T10:27:47Z",
+      "lastModified": "2026-12-05T22:42:17Z",
       "coverThumbnail": "../LLGames/chr/bobo-radosc.svg",
       "coverMediaType": "image",
       "coverExt": "svg",
@@ -3399,6 +3400,10 @@
         "m_41c78ab2080d",
         "m_41dd808781ee",
         "m_567db3b2b826",
+        "m_4f646f81e76f",
+        "m_54aca4db1abe",
+        "m_d76554eb9e5b",
+        "m_9c617dd8a399",
         "m_730e09f52d88",
         "m_50d68292ec1f",
         "m_5db0cf791fd8",
@@ -3406,7 +3411,11 @@
         "m_0b4ad5971969",
         "m_488acf2dd176",
         "m_5998d4e7b23a",
-        "m_9cf2b39860d7"
+        "m_9cf2b39860d7",
+        "m_3c2154bd320c",
+        "m_a7e98dba52e3",
+        "m_8c94bd6e924f",
+        "m_e85bce4114fc"
       ]
     },
     {
@@ -4033,10 +4042,10 @@
       "sourceDir": "LLGames/rms",
       "rootFolder": "LLGames",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LLGames/rms",
-      "description": "Katalog źródłowy LLGames/rms — 16 plików (SVG) o łącznym rozmiarze 112 KB.",
-      "fileCount": 16,
-      "totalBytes": 114574,
-      "totalSizeFormatted": "112 KB",
+      "description": "Katalog źródłowy LLGames/rms — 18 plików (SVG) o łącznym rozmiarze 139 KB.",
+      "fileCount": 18,
+      "totalBytes": 142567,
+      "totalSizeFormatted": "139 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -4051,7 +4060,7 @@
       "extensions": [
         "SVG"
       ],
-      "lastModified": "2026-12-05T10:27:47Z",
+      "lastModified": "2026-12-05T22:42:17Z",
       "coverThumbnail": "../LLGames/rms/basen.svg",
       "coverMediaType": "image",
       "coverExt": "svg",
@@ -4062,6 +4071,8 @@
         "m_7032db9fcbd4",
         "m_ed32e3f37199",
         "m_a64c42a3205a",
+        "m_dfa003894aec",
+        "m_b055800b3d20",
         "m_74ca437e30ee",
         "m_35e0444a5b87",
         "m_aceda678ea34",
@@ -5457,7 +5468,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T19:34:32.541Z",
+      "lastModified": "2026-12-05T22:42:57.053Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -18093,7 +18104,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T19:34:32.048Z",
+      "lastModified": "2026-12-05T22:42:56.494Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -18253,7 +18264,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T19:34:32.048Z",
+      "lastModified": "2026-12-05T22:42:56.495Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -20508,6 +20519,134 @@
       "projectTitle": "LLGAMES — chr"
     },
     {
+      "id": "m_4f646f81e76f",
+      "title": "kuba radosc",
+      "fileName": "kuba-radosc.svg",
+      "relPath": "LLGames/chr/kuba-radosc.svg",
+      "url": "../LLGames/chr/kuba-radosc.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/chr/kuba-radosc.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/chr/kuba-radosc.svg",
+      "dirPath": "LLGames/chr",
+      "rootFolder": "LLGames",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2608,
+      "sizeFormatted": "2.5 KB",
+      "sha1": "7678dba2c4c7",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": "../LLGames/chr/kuba-radosc.svg",
+      "thumbnailRepoPath": "LLGames/chr/kuba-radosc.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 512,
+        "height": 512,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_35a760a824",
+      "projectTitle": "LLGAMES — chr"
+    },
+    {
+      "id": "m_54aca4db1abe",
+      "title": "kuba smiech",
+      "fileName": "kuba-smiech.svg",
+      "relPath": "LLGames/chr/kuba-smiech.svg",
+      "url": "../LLGames/chr/kuba-smiech.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/chr/kuba-smiech.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/chr/kuba-smiech.svg",
+      "dirPath": "LLGames/chr",
+      "rootFolder": "LLGames",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2608,
+      "sizeFormatted": "2.5 KB",
+      "sha1": "f9a7a656e094",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": "../LLGames/chr/kuba-smiech.svg",
+      "thumbnailRepoPath": "LLGames/chr/kuba-smiech.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 512,
+        "height": 512,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_35a760a824",
+      "projectTitle": "LLGAMES — chr"
+    },
+    {
+      "id": "m_d76554eb9e5b",
+      "title": "kuba smutek",
+      "fileName": "kuba-smutek.svg",
+      "relPath": "LLGames/chr/kuba-smutek.svg",
+      "url": "../LLGames/chr/kuba-smutek.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/chr/kuba-smutek.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/chr/kuba-smutek.svg",
+      "dirPath": "LLGames/chr",
+      "rootFolder": "LLGames",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2809,
+      "sizeFormatted": "2.7 KB",
+      "sha1": "323514ee3c8e",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": "../LLGames/chr/kuba-smutek.svg",
+      "thumbnailRepoPath": "LLGames/chr/kuba-smutek.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 512,
+        "height": 512,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_35a760a824",
+      "projectTitle": "LLGAMES — chr"
+    },
+    {
+      "id": "m_9c617dd8a399",
+      "title": "kuba zdziwienie",
+      "fileName": "kuba-zdziwienie.svg",
+      "relPath": "LLGames/chr/kuba-zdziwienie.svg",
+      "url": "../LLGames/chr/kuba-zdziwienie.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/chr/kuba-zdziwienie.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/chr/kuba-zdziwienie.svg",
+      "dirPath": "LLGames/chr",
+      "rootFolder": "LLGames",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2666,
+      "sizeFormatted": "2.6 KB",
+      "sha1": "6cd82ce8f698",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": "../LLGames/chr/kuba-zdziwienie.svg",
+      "thumbnailRepoPath": "LLGames/chr/kuba-zdziwienie.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 512,
+        "height": 512,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_35a760a824",
+      "projectTitle": "LLGAMES — chr"
+    },
+    {
       "id": "m_730e09f52d88",
       "title": "mila radosc",
       "fileName": "mila-radosc.svg",
@@ -20749,6 +20888,134 @@
       "lastModified": "2026-12-05T10:27:47Z",
       "thumbnail": "../LLGames/chr/zek-zdziwienie.svg",
       "thumbnailRepoPath": "LLGames/chr/zek-zdziwienie.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 512,
+        "height": 512,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_35a760a824",
+      "projectTitle": "LLGAMES — chr"
+    },
+    {
+      "id": "m_3c2154bd320c",
+      "title": "zosia radosc",
+      "fileName": "zosia-radosc.svg",
+      "relPath": "LLGames/chr/zosia-radosc.svg",
+      "url": "../LLGames/chr/zosia-radosc.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/chr/zosia-radosc.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/chr/zosia-radosc.svg",
+      "dirPath": "LLGames/chr",
+      "rootFolder": "LLGames",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2645,
+      "sizeFormatted": "2.6 KB",
+      "sha1": "88ac3f94479d",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": "../LLGames/chr/zosia-radosc.svg",
+      "thumbnailRepoPath": "LLGames/chr/zosia-radosc.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 512,
+        "height": 512,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_35a760a824",
+      "projectTitle": "LLGAMES — chr"
+    },
+    {
+      "id": "m_a7e98dba52e3",
+      "title": "zosia smiech",
+      "fileName": "zosia-smiech.svg",
+      "relPath": "LLGames/chr/zosia-smiech.svg",
+      "url": "../LLGames/chr/zosia-smiech.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/chr/zosia-smiech.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/chr/zosia-smiech.svg",
+      "dirPath": "LLGames/chr",
+      "rootFolder": "LLGames",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2645,
+      "sizeFormatted": "2.6 KB",
+      "sha1": "3a7b45f9a0d7",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": "../LLGames/chr/zosia-smiech.svg",
+      "thumbnailRepoPath": "LLGames/chr/zosia-smiech.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 512,
+        "height": 512,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_35a760a824",
+      "projectTitle": "LLGAMES — chr"
+    },
+    {
+      "id": "m_8c94bd6e924f",
+      "title": "zosia smutek",
+      "fileName": "zosia-smutek.svg",
+      "relPath": "LLGames/chr/zosia-smutek.svg",
+      "url": "../LLGames/chr/zosia-smutek.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/chr/zosia-smutek.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/chr/zosia-smutek.svg",
+      "dirPath": "LLGames/chr",
+      "rootFolder": "LLGames",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2846,
+      "sizeFormatted": "2.8 KB",
+      "sha1": "a83a8d9ed4a2",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": "../LLGames/chr/zosia-smutek.svg",
+      "thumbnailRepoPath": "LLGames/chr/zosia-smutek.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 512,
+        "height": 512,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_35a760a824",
+      "projectTitle": "LLGAMES — chr"
+    },
+    {
+      "id": "m_e85bce4114fc",
+      "title": "zosia zdziwienie",
+      "fileName": "zosia-zdziwienie.svg",
+      "relPath": "LLGames/chr/zosia-zdziwienie.svg",
+      "url": "../LLGames/chr/zosia-zdziwienie.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/chr/zosia-zdziwienie.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/chr/zosia-zdziwienie.svg",
+      "dirPath": "LLGames/chr",
+      "rootFolder": "LLGames",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2703,
+      "sizeFormatted": "2.6 KB",
+      "sha1": "65bd2466d91d",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": "../LLGames/chr/zosia-zdziwienie.svg",
+      "thumbnailRepoPath": "LLGames/chr/zosia-zdziwienie.svg",
       "previewSupported": true,
       "metadata": {
         "width": 512,
@@ -26764,6 +27031,38 @@
       "projectTitle": "LLGAMES — llg04 · public · assets · rooms"
     },
     {
+      "id": "m_16d16241642b",
+      "title": "PLAN NOWA GRA",
+      "fileName": "PLAN-NOWA-GRA.md",
+      "relPath": "LLGames/PLAN-NOWA-GRA.md",
+      "url": "../LLGames/PLAN-NOWA-GRA.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/PLAN-NOWA-GRA.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/PLAN-NOWA-GRA.md",
+      "dirPath": "LLGames",
+      "rootFolder": "LLGames",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 5262,
+      "sizeFormatted": "5.1 KB",
+      "sha1": "f25c19107c34",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 82,
+        "wordCount": 745,
+        "documentHeading": "Plan nowej gry — Lofty Praga · Śródmieście",
+        "excerpt": "Status: przygotowanie (brief + layout + dane zdjęć; gra jeszcze nie napisana)."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_a75cd6b3af",
+      "projectTitle": "LLGames — Słoneczne Wzgórze"
+    },
+    {
       "id": "m_55641b2b5b88",
       "title": "PROMPT",
       "fileName": "PROMPT.md",
@@ -26941,6 +27240,70 @@
       "lastModified": "2026-12-05T10:27:47Z",
       "thumbnail": "../LLGames/rms/lody.svg",
       "thumbnailRepoPath": "LLGames/rms/lody.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1000,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_18d90dd580",
+      "projectTitle": "LLGAMES — rms"
+    },
+    {
+      "id": "m_dfa003894aec",
+      "title": "loft praga",
+      "fileName": "loft-praga.svg",
+      "relPath": "LLGames/rms/loft-praga.svg",
+      "url": "../LLGames/rms/loft-praga.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/rms/loft-praga.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/rms/loft-praga.svg",
+      "dirPath": "LLGames/rms",
+      "rootFolder": "LLGames",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 21996,
+      "sizeFormatted": "21 KB",
+      "sha1": "1133d59712e5",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": "../LLGames/rms/loft-praga.svg",
+      "thumbnailRepoPath": "LLGames/rms/loft-praga.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 1000,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_18d90dd580",
+      "projectTitle": "LLGAMES — rms"
+    },
+    {
+      "id": "m_b055800b3d20",
+      "title": "loft srodmiescie",
+      "fileName": "loft-srodmiescie.svg",
+      "relPath": "LLGames/rms/loft-srodmiescie.svg",
+      "url": "../LLGames/rms/loft-srodmiescie.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/LLGames/rms/loft-srodmiescie.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/LLGames/rms/loft-srodmiescie.svg",
+      "dirPath": "LLGames/rms",
+      "rootFolder": "LLGames",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 5997,
+      "sizeFormatted": "5.9 KB",
+      "sha1": "e0a10e081e78",
+      "lastModified": "2026-12-05T22:42:17Z",
+      "thumbnail": "../LLGames/rms/loft-srodmiescie.svg",
+      "thumbnailRepoPath": "LLGames/rms/loft-srodmiescie.svg",
       "previewSupported": true,
       "metadata": {
         "width": 1600,
@@ -33057,7 +33420,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T19:34:32.541Z",
+      "lastModified": "2026-12-05T22:42:57.053Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
