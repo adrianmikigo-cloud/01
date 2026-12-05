@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T11:36:39.693Z",
+  "generatedAt": "2026-12-05T12:13:54.463Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -546,7 +546,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 9 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 13 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -578,7 +578,7 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "5 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "7 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -653,8 +653,8 @@
         {
           "name": "llg01/",
           "type": "dir",
-          "fileCount": 194,
-          "sizeKB": 11941,
+          "fileCount": 200,
+          "sizeKB": 12242,
           "children": [
             "README.md",
             "app",
@@ -673,6 +673,22 @@
           "sizeKB": 11,
           "children": [
             "index.html"
+          ]
+        },
+        {
+          "name": "llg04/",
+          "type": "dir",
+          "fileCount": 81,
+          "sizeKB": 48930,
+          "children": [
+            "ASSET-SOURCES.md",
+            "GAME-SCENARIO.md",
+            "README.md",
+            "game.css",
+            "index.html",
+            "package-lock.json",
+            "package.json",
+            "public"
           ]
         },
         {
@@ -775,19 +791,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 5,
-        "cssFiles": 2,
-        "jsFiles": 29,
-        "jsonFiles": 17,
-        "totalFiles": 286,
-        "totalSizeKB": 12371,
-        "subpages": 5
+        "htmlFiles": 7,
+        "cssFiles": 3,
+        "jsFiles": 41,
+        "jsonFiles": 22,
+        "totalFiles": 373,
+        "totalSizeKB": 61603,
+        "subpages": 7
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T12:36:03+01:00"
+      "lastUpdated": "2026-12-05T13:13:07+01:00"
     },
     {
       "folder": "LokiStudio",
