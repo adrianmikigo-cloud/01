@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T14:50:12.496Z",
+  "generatedAt": "2026-12-05T15:48:23.502Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 823,
-    "totalProjects": 112,
-    "totalBytes": 736537975,
-    "totalSizeFormatted": "702 MB",
+    "totalFiles": 827,
+    "totalProjects": 113,
+    "totalBytes": 738986261,
+    "totalSizeFormatted": "705 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -985,12 +985,12 @@
       "ANIMATION": 2,
       "LOGOS & BRANDING": 84,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 77,
-      "PRESENTATIONS": 1,
+      "DOCUMENTS": 78,
+      "PRESENTATIONS": 4,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
-      "PDF": 8,
+      "PDF": 12,
       "JPG": 230,
       "MD": 23,
       "PNG": 207,
@@ -1003,7 +1003,7 @@
       "MP3": 12
     },
     "mediaTypeCounts": {
-      "document": 88,
+      "document": 92,
       "image": 616,
       "video": 77,
       "design": 4,
@@ -1503,6 +1503,42 @@
         "m_81257790e182",
         "m_57ad67a6274b",
         "m_a9661129fade"
+      ]
+    },
+    {
+      "id": "proj_1fbdedeaf4",
+      "title": "FLOW-MOTYWACJA-WEWNETRZNA — pdf",
+      "sourceDir": "FLOW-MOTYWACJA-WEWNETRZNA/pdf",
+      "rootFolder": "FLOW-MOTYWACJA-WEWNETRZNA",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/FLOW-MOTYWACJA-WEWNETRZNA/pdf",
+      "description": "Katalog źródłowy FLOW-MOTYWACJA-WEWNETRZNA/pdf — 4 pliki (PDF) o łącznym rozmiarze 2.3 MB.",
+      "fileCount": 4,
+      "totalBytes": 2448286,
+      "totalSizeFormatted": "2.3 MB",
+      "categories": [
+        "DOCUMENTS",
+        "PRESENTATIONS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "PDF"
+      ],
+      "lastModified": "2026-12-05T15:10:51Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_dd84fe03ff79.webp",
+      "coverMediaType": "document",
+      "coverExt": "pdf",
+      "coverAssetId": "m_dd84fe03ff79",
+      "assetIds": [
+        "m_dd84fe03ff79",
+        "m_befbc11dc62c",
+        "m_d38f41d5a145",
+        "m_3c06f6de68a6"
       ]
     },
     {
@@ -2436,7 +2472,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T14:49:38.808Z",
+      "lastModified": "2026-12-05T15:47:39.185Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -4963,7 +4999,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T14:49:39.261Z",
+      "lastModified": "2026-12-05T15:47:39.718Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -8043,6 +8079,130 @@
       ],
       "projectId": "proj_51f4a0a9a9",
       "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_dd84fe03ff79",
+      "title": "Materialy Uczestnika Flow",
+      "fileName": "Materialy_Uczestnika_Flow.pdf",
+      "relPath": "FLOW-MOTYWACJA-WEWNETRZNA/pdf/Materialy_Uczestnika_Flow.pdf",
+      "url": "../FLOW-MOTYWACJA-WEWNETRZNA/pdf/Materialy_Uczestnika_Flow.pdf",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-MOTYWACJA-WEWNETRZNA/pdf/Materialy_Uczestnika_Flow.pdf",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-MOTYWACJA-WEWNETRZNA/pdf/Materialy_Uczestnika_Flow.pdf",
+      "dirPath": "FLOW-MOTYWACJA-WEWNETRZNA/pdf",
+      "rootFolder": "FLOW-MOTYWACJA-WEWNETRZNA",
+      "ext": "pdf",
+      "mediaType": "document",
+      "sizeBytes": 281331,
+      "sizeFormatted": "275 KB",
+      "sha1": "d3cc1d8b6279",
+      "lastModified": "2026-12-05T15:10:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_dd84fe03ff79.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_dd84fe03ff79.webp",
+      "previewSupported": true,
+      "metadata": {
+        "pageCount": 3,
+        "width": 1240,
+        "height": 1754
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_1fbdedeaf4",
+      "projectTitle": "FLOW-MOTYWACJA-WEWNETRZNA — pdf"
+    },
+    {
+      "id": "m_befbc11dc62c",
+      "title": "Prezentacja Flow Wersja A",
+      "fileName": "Prezentacja_Flow_Wersja_A.pdf",
+      "relPath": "FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_A.pdf",
+      "url": "../FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_A.pdf",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_A.pdf",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_A.pdf",
+      "dirPath": "FLOW-MOTYWACJA-WEWNETRZNA/pdf",
+      "rootFolder": "FLOW-MOTYWACJA-WEWNETRZNA",
+      "ext": "pdf",
+      "mediaType": "document",
+      "sizeBytes": 723948,
+      "sizeFormatted": "707 KB",
+      "sha1": "67ba85e0cf8c",
+      "lastModified": "2026-12-05T15:10:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_befbc11dc62c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_befbc11dc62c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "pageCount": 11,
+        "width": 1600,
+        "height": 900
+      },
+      "category": "PRESENTATIONS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_1fbdedeaf4",
+      "projectTitle": "FLOW-MOTYWACJA-WEWNETRZNA — pdf"
+    },
+    {
+      "id": "m_d38f41d5a145",
+      "title": "Prezentacja Flow Wersja B",
+      "fileName": "Prezentacja_Flow_Wersja_B.pdf",
+      "relPath": "FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_B.pdf",
+      "url": "../FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_B.pdf",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_B.pdf",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_B.pdf",
+      "dirPath": "FLOW-MOTYWACJA-WEWNETRZNA/pdf",
+      "rootFolder": "FLOW-MOTYWACJA-WEWNETRZNA",
+      "ext": "pdf",
+      "mediaType": "document",
+      "sizeBytes": 719135,
+      "sizeFormatted": "702 KB",
+      "sha1": "107ec8eb0ace",
+      "lastModified": "2026-12-05T15:10:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_d38f41d5a145.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d38f41d5a145.webp",
+      "previewSupported": true,
+      "metadata": {
+        "pageCount": 11,
+        "width": 1600,
+        "height": 900
+      },
+      "category": "PRESENTATIONS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_1fbdedeaf4",
+      "projectTitle": "FLOW-MOTYWACJA-WEWNETRZNA — pdf"
+    },
+    {
+      "id": "m_3c06f6de68a6",
+      "title": "Prezentacja Flow Wersja C",
+      "fileName": "Prezentacja_Flow_Wersja_C.pdf",
+      "relPath": "FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_C.pdf",
+      "url": "../FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_C.pdf",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_C.pdf",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-MOTYWACJA-WEWNETRZNA/pdf/Prezentacja_Flow_Wersja_C.pdf",
+      "dirPath": "FLOW-MOTYWACJA-WEWNETRZNA/pdf",
+      "rootFolder": "FLOW-MOTYWACJA-WEWNETRZNA",
+      "ext": "pdf",
+      "mediaType": "document",
+      "sizeBytes": 723872,
+      "sizeFormatted": "707 KB",
+      "sha1": "5b4f9b269614",
+      "lastModified": "2026-12-05T15:10:51Z",
+      "thumbnail": "../multimedia/thumbnails/m_3c06f6de68a6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3c06f6de68a6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "pageCount": 11,
+        "width": 1600,
+        "height": 900
+      },
+      "category": "PRESENTATIONS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_1fbdedeaf4",
+      "projectTitle": "FLOW-MOTYWACJA-WEWNETRZNA — pdf"
     },
     {
       "id": "m_dc6e910433d1",
@@ -14248,7 +14408,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T14:49:38.808Z",
+      "lastModified": "2026-12-05T15:47:39.185Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -14408,7 +14568,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T14:49:38.808Z",
+      "lastModified": "2026-12-05T15:47:39.185Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -28829,7 +28989,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T14:49:39.261Z",
+      "lastModified": "2026-12-05T15:47:39.718Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
