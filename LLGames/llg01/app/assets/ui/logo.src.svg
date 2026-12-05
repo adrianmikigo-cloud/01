@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <defs>
+    <radialGradient id="sky" cx="50%" cy="35%" r="75%">
+      <stop offset="0" stop-color="#f7d79b"/><stop offset="55%" stop-color="#e8a93b"/><stop offset="100%" stop-color="#c4613b"/>
+    </radialGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ca46b"/><stop offset="1" stop-color="#5f7a4c"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#d9694b"/><stop offset="1" stop-color="#a0482c"/>
+    </linearGradient>
+    <filter id="soft"><feGaussianBlur stdDeviation="6"/></filter>
+  </defs>
+  <rect width="512" height="512" rx="96" fill="url(#sky)"/>
+  <!-- sun -->
+  <circle cx="352" cy="150" r="58" fill="#fdf1cf" opacity=".95"/>
+  <circle cx="352" cy="150" r="84" fill="#fdf1cf" opacity=".28" filter="url(#soft)"/>
+  <!-- clouds -->
+  <g fill="#fdf6e6" opacity=".8">
+    <ellipse cx="130" cy="130" rx="54" ry="24"/><ellipse cx="168" cy="126" rx="40" ry="20"/>
+    <ellipse cx="400" cy="228" rx="44" ry="18"/>
+  </g>
+  <!-- hills -->
+  <path d="M-10 372 Q120 302 262 356 Q392 404 522 336 L522 512 L-10 512Z" fill="url(#hill)"/>
+  <path d="M-10 416 Q140 386 300 418 Q420 442 522 408 L522 512 L-10 512Z" fill="#4f6a40" opacity=".85"/>
+  <!-- cottage -->
+  <g>
+    <rect x="176" y="248" width="160" height="118" rx="10" fill="#f6e7c9" stroke="#2b201a" stroke-width="7"/>
+    <path d="M164 252 L256 186 L348 252 Z" fill="url(#roof)" stroke="#2b201a" stroke-width="7" stroke-linejoin="round"/>
+    <rect x="232" y="304" width="48" height="62" rx="6" fill="#8b5a34" stroke="#2b201a" stroke-width="6"/>
+    <circle cx="268" cy="336" r="4" fill="#e8a93b"/>
+    <rect x="192" y="276" width="34" height="34" rx="4" fill="#f7d79b" stroke="#2b201a" stroke-width="6"/>
+    <rect x="288" y="276" width="34" height="34" rx="4" fill="#f7d79b" stroke="#2b201a" stroke-width="6"/>
+    <rect x="238" y="196" width="20" height="34" rx="4" fill="#a0482c" stroke="#2b201a" stroke-width="5"/>
+  </g>
+  <!-- key badge -->
+  <g transform="translate(256 404)">
+    <circle r="66" fill="#fdf6e6" stroke="#2b201a" stroke-width="8"/>
+    <circle r="52" fill="#e8a93b" opacity=".28"/>
+    <g transform="rotate(-18)" fill="#d9ae4a" stroke="#2b201a" stroke-width="6" stroke-linejoin="round">
+      <circle cx="-22" cy="0" r="22"/>
+      <rect x="0" y="-8" width="52" height="16" rx="5"/>
+      <rect x="34" y="6" width="12" height="18" rx="3"/>
+      <rect x="14" y="6" width="12" height="14" rx="3"/>
+    </g>
+    <circle cx="-22" cy="0" r="8" fill="#fdf6e6" stroke="#2b201a" stroke-width="5"/>
+  </g>
+  <!-- flowers -->
+  <g stroke="#2b201a" stroke-width="4">
+    <g fill="#c4613b"><circle cx="104" cy="430" r="11"/><circle cx="104" cy="430" r="4" fill="#f7d79b"/></g>
+    <g fill="#a794c4"><circle cx="404" cy="446" r="10"/><circle cx="404" cy="446" r="4" fill="#f7d79b"/></g>
+  </g>
+</svg>
