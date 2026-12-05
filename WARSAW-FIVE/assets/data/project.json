@@ -78,6 +78,11 @@
         "title": "Determination",
         "file": "characters/expressions/zosia-wisniewska-determination.png",
         "note": "The set jaw she gets before she does something she has not told anyone about."
+      },
+      "turnaround": {
+        "title": "Four-view model sheet",
+        "file": "characters/turnarounds/zosia-wisniewska-turnaround.png",
+        "note": "Front, three-quarter, profile and back, on one line at one height — the sheet the modelling and 2D teams work from."
       }
     },
     {
@@ -122,6 +127,11 @@
         "title": "Laughter",
         "file": "characters/expressions/kuba-nowak-laughter.png",
         "note": "The one time he forgets to be guarded — usually at someone else's bad idea."
+      },
+      "turnaround": {
+        "title": "Four-view model sheet",
+        "file": "characters/turnarounds/kuba-nowak-turnaround.png",
+        "note": "Front, three-quarter, profile and back, on one line at one height — the sheet the modelling and 2D teams work from."
       }
     },
     {
@@ -338,6 +348,51 @@
       "image": "locations/location-sklad-ze-slizgawka.png",
       "role": "Where the five go when they need to not be found",
       "text": "An abandoned industrial lot with a rusted slide nobody remembers being built. Kids find these places before adults do, and this one is theirs."
+    },
+    {
+      "id": "vistula-beach",
+      "name": "Vistula Beach",
+      "district": "Powiśle",
+      "file": "location-vistula-beach-dusk.png",
+      "image": "locations/location-vistula-beach-dusk.png",
+      "role": "The only place where they can be loud and unheard",
+      "text": "Driftwood benches, a cold fire pit, sand that stays warm after the sun is gone. The river does the listening."
+    },
+    {
+      "id": "tram-depot",
+      "name": "The Tram Depot",
+      "district": "Wola",
+      "file": "location-tram-depot-night.png",
+      "image": "locations/location-tram-depot-night.png",
+      "role": "Where they find out the night tram is real",
+      "text": "Three vintage trams under inspection lamps, one of them lit from inside. The depot is supposed to be locked after midnight."
+    },
+    {
+      "id": "library-garden",
+      "name": "Library Rooftop Garden",
+      "district": "Powiśle",
+      "file": "location-library-rooftop-garden.png",
+      "image": "locations/location-library-rooftop-garden.png",
+      "role": "Neutral ground — where they meet people they do not trust",
+      "text": "Grasses turning gold above the traffic, glass walkways, a bench nobody else uses. High enough that you can see who is coming."
+    },
+    {
+      "id": "palace-foyer",
+      "name": "Palace Foyer",
+      "district": "Śródmieście",
+      "file": "location-palace-foyer-interior.png",
+      "image": "locations/location-palace-foyer-interior.png",
+      "role": "The institution that owns the version of the city on record",
+      "text": "Polished stone, chandeliers, marbled stairs. Empty at night it feels less like a lobby and more like a vault."
+    },
+    {
+      "id": "neon-courtyard",
+      "name": "Neon Courtyard",
+      "district": "Praga",
+      "file": "location-neon-courtyard-praga.png",
+      "image": "locations/location-neon-courtyard-praga.png",
+      "role": "Nina's territory — salvaged signs, salvaged history",
+      "text": "Old signs wired back to life on a brick wall. Everything here was thrown out by someone else first."
     }
   ],
   "backgrounds": [
@@ -585,5 +640,43 @@
     "title": "Season 01 Poster",
     "file": "poster/poster-warsaw-five-vertical.png",
     "note": "The one-sheet. Five kids on a rooftop, the city behind them, the wind doing the rest. Cropped from the same rooftop rig as the key art so the characters and the skyline stay consistent."
-  }
+  },
+  "supporting": [
+    {
+      "id": "jadwiga",
+      "slug": "jadwiga-nowak",
+      "name": "Jadwiga Nowak",
+      "shortName": "Jadwiga",
+      "age": "78",
+      "role": "The Keeper",
+      "district": "Praga",
+      "file": "characters/portraits/jadwiga-nowak-portrait.png",
+      "logline": "Kuba's grandmother. She has seen this map before.",
+      "bio": "She has lived on the same street for fifty-eight years and has opinions about all of them. Jadwiga keeps the workshop's real inventory in her head, remembers which neighbours moved out and which were moved, and decides within four seconds whether a stranger is worth her time. She tells the children the truth in instalments."
+    },
+    {
+      "id": "halina",
+      "slug": "halina-wroblewska",
+      "name": "Halina Wróblewska",
+      "shortName": "Halina",
+      "age": "54",
+      "role": "The Clerk",
+      "district": "Śródmieście",
+      "file": "characters/portraits/halina-wroblewska-portrait.png",
+      "logline": "Runs the records office, and has been quietly photocopying the same file for years.",
+      "bio": "Professionally unimpressed, permanently tired, and the only adult in the building who knows the archive does not match the city. She cannot help them officially. She can leave a drawer unlocked, and she can be very slow to notice."
+    },
+    {
+      "id": "wiktor",
+      "slug": "wiktor-baran",
+      "name": "Wiktor Baran",
+      "shortName": "Wiktor",
+      "age": "17",
+      "role": "The Heir",
+      "district": "Śródmieście",
+      "file": "characters/portraits/wiktor-baran-portrait.png",
+      "logline": "Wants the same map the five want — but he wants the version where his family is still on it.",
+      "bio": "Polite, expensive, and faintly contemptuous of anyone who has to try. Wiktor is not lying about his history, which is what makes him dangerous: he has the documents, the money and the patience, and the only thing he is missing is the one person who can read the map."
+    }
+  ]
 }

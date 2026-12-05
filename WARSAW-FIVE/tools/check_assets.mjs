@@ -36,6 +36,10 @@ data.scenes.filter((s) => !s.pending).forEach((s) => expected.push([`scenes/${s.
 (data.styles || []).forEach((st) => expected.push([`styles/${st.id}.png`, `style: ${st.title}`]));
 data.conceptArt.filter((i) => !i.pending).forEach((i) => expected.push([`concept-art/${i.id}.png`, `concept: ${i.title}`]));
 (data.props || []).forEach((i) => expected.push([i.file, `prop: ${i.title}`]));
+(data.supporting || []).forEach((i) => expected.push([i.file, `supporting: ${i.name}`]));
+data.characters.filter((c) => c.turnaround).forEach((c) =>
+  expected.push([c.turnaround.file, `turnaround: ${c.name}`])
+);
 (data.vehicles || []).forEach((i) => expected.push([i.file, `vehicle: ${i.title}`]));
 data.characters.filter((c) => c.expression).forEach((c) =>
   expected.push([c.expression.file, `expression: ${c.name}`])
