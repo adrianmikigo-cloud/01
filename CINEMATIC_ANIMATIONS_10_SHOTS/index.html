@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Warsaw City Centre — 10 Cinematic Animations</title>
+  <title>Warsaw City Centre — Kompletna Strona Projektu (10 Animacji + Style 4K)</title>
   <style>
     :root {
       color-scheme: dark;
@@ -22,24 +22,27 @@
       color: var(--text);
       line-height: 1.5;
     }
+    .wrap { max-width: 1320px; margin: 0 auto; padding: 0 20px; }
     header {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 32px 20px 16px;
+      padding: 36px 0 22px;
       border-bottom: 1px solid var(--border);
     }
-    h1 { margin: 0 0 8px; font-size: clamp(1.5rem, 3vw, 2.25rem); }
-    p.lead { margin: 0; color: var(--muted); max-width: 78ch; }
+    h1 { margin: 0 0 8px; font-size: clamp(1.6rem, 3.2vw, 2.4rem); }
+    h2 { margin: 44px 0 16px; font-size: 1.4rem; border-left: 3px solid var(--accent); padding-left: 12px; }
+    p.lead { margin: 0; color: var(--muted); max-width: 80ch; }
     .meta {
       display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; font-size: 0.9rem; color: var(--accent);
     }
+    .meta a { color: inherit; text-decoration: none; border-bottom: 1px dotted var(--accent); }
     .grid {
-      max-width: 1280px;
-      margin: 28px auto 64px;
-      padding: 0 20px;
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
       gap: 20px;
+    }
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
     }
     .card {
       background: var(--card);
@@ -49,54 +52,178 @@
       display: flex;
       flex-direction: column;
     }
-    video {
+    video, img.resp {
       width: 100%;
       aspect-ratio: 16 / 9;
+      object-fit: cover;
       background: #000;
       display: block;
     }
     .body { padding: 14px 16px 18px; }
-    .title { font-weight: 600; margin: 0 0 6px; font-size: 1.05rem; }
-    .desc { margin: 0; color: var(--muted); font-size: 0.9rem; }
+    .title { font-weight: 600; margin: 0 0 6px; font-size: 1.02rem; }
+    .desc { margin: 0; color: var(--muted); font-size: 0.88rem; }
+    .frames-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    .frames-row a {
+      display: block;
+      font-size: 0.78rem;
+      color: var(--muted);
+      text-decoration: none;
+    }
+    .frames-row img {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      object-fit: cover;
+      border-radius: 6px;
+      border: 1px solid var(--border);
+      display: block;
+      margin-bottom: 4px;
+    }
+    .source-box {
+      display: grid;
+      grid-template-columns: minmax(280px, 1.2fr) 1fr;
+      gap: 20px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 16px;
+      align-items: center;
+    }
+    @media (max-width: 760px) {
+      .source-box { grid-template-columns: 1fr; }
+    }
+    footer {
+      margin: 56px 0 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
   </style>
 </head>
 <body>
-  <header>
-    <h1>Warsaw City Centre — 10 Cinematic Animations</h1>
-    <p class="lead">10 separate Full HD (1920 × 1080, 16:9, 24 fps, 7.0 s) cinematic camera movements rendered from the original Warsaw City Centre aerial photograph.</p>
-    <div class="meta">
-      <span>10 MP4 Clips</span>
-      <span>•</span>
-      <span>1920 × 1080 (16:9)</span>
-      <span>•</span>
-      <span>24 fps / H.264</span>
-      <span>•</span>
-      <a href="./CONTACT_SHEET.jpg" style="color:inherit">Contact Sheet ↗</a>
-      <span>•</span>
-      <a href="../portfolio/" style="color:inherit">Portfolio ↗</a>
-    </div>
-  </header>
-  <main class="grid" id="grid"></main>
+  <div class="wrap">
+    <header>
+      <h1>Warsaw City Centre — Kompletna Strona Projektu</h1>
+      <p class="lead">Wszystkie materiały projektu w jednym miejscu: 10 animacji filmowych Full HD (1920 × 1080, 16:9, 24 fps, 7.0 s), klatki start/end, stykówka, zdjęcie źródłowe oraz warianty stylistyczne 4K.</p>
+      <div class="meta">
+        <a href="#animacje">10 Animacji MP4</a>
+        <span>•</span>
+        <a href="#stykówka">Stykówka</a>
+        <span>•</span>
+        <a href="#style4k">Warianty 4K</a>
+        <span>•</span>
+        <a href="#studio">Warianty Image Studio</a>
+        <span>•</span>
+        <a href="../portfolio/">Powrót do Portfolio ↗</a>
+      </div>
+    </header>
+
+    <section id="zrodlo">
+      <h2>Zdjęcie źródłowe</h2>
+      <div class="source-box">
+        <img class="resp" src="./00_SOURCE_original.jpg" alt="Warsaw City Centre — zdjęcie źródłowe" style="border-radius:8px;" />
+        <div>
+          <p class="title">WARSAW_4K_STYLES/00_SOURCE_original.jpg</p>
+          <p class="desc">Oryginalne zdjęcie lotnicze centrum Warszawy (Pałac Kultury i Nauki, Złota 44, Złote Tarasy, Plac Defilad). Wszystkie 10 animacji oraz warianty stylistyczne bazują bezpośrednio na tym ujęciu.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="animacje">
+      <h2>10 Animacji Filmowych (1920 × 1080 · 24 fps · 7.0 s)</h2>
+      <div class="grid" id="grid"></div>
+    </section>
+
+    <section id="stykówka">
+      <h2>Stykówka (Contact Sheet 5×2)</h2>
+      <div class="card">
+        <a href="./CONTACT_SHEET.jpg" target="_blank" rel="noopener">
+          <img src="./CONTACT_SHEET.jpg" alt="Contact Sheet 10 ujęć" style="width:100%;display:block;" />
+        </a>
+      </div>
+    </section>
+
+    <section id="style4k">
+      <h2>Warianty Stylistyczne 4K (WARSAW_4K_STYLES)</h2>
+      <div class="grid-4">
+        <article class="card">
+          <a href="../WARSAW_4K_STYLES/web_jpg/01_ORIGINAL_PHOTOREALISTIC_4K_3840x2160.jpg" target="_blank"><img class="resp" src="../WARSAW_4K_STYLES/web_jpg/01_ORIGINAL_PHOTOREALISTIC_4K_3840x2160.jpg" alt="Photorealistic 4K" /></a>
+          <div class="body"><p class="title">01 — Photorealistic 4K</p></div>
+        </article>
+        <article class="card">
+          <a href="../WARSAW_4K_STYLES/web_jpg/02_JAPANESE_ANIME_4K_3840x2160.jpg" target="_blank"><img class="resp" src="../WARSAW_4K_STYLES/web_jpg/02_JAPANESE_ANIME_4K_3840x2160.jpg" alt="Japanese Anime 4K" /></a>
+          <div class="body"><p class="title">02 — Japanese Anime 4K</p></div>
+        </article>
+        <article class="card">
+          <a href="../WARSAW_4K_STYLES/web_jpg/03_HAND_DRAWN_ILLUSTRATION_4K_3840x2160.jpg" target="_blank"><img class="resp" src="../WARSAW_4K_STYLES/web_jpg/03_HAND_DRAWN_ILLUSTRATION_4K_3840x2160.jpg" alt="Hand-Drawn Illustration 4K" /></a>
+          <div class="body"><p class="title">03 — Hand-Drawn Illustration 4K</p></div>
+        </article>
+        <article class="card">
+          <a href="../WARSAW_4K_STYLES/web_jpg/04_STYLIZED_3D_ANIMATION_4K_3840x2160.jpg" target="_blank"><img class="resp" src="../WARSAW_4K_STYLES/web_jpg/04_STYLIZED_3D_ANIMATION_4K_3840x2160.jpg" alt="Stylized 3D Animation 4K" /></a>
+          <div class="body"><p class="title">04 — Stylized 3D Animation 4K</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="studio">
+      <h2>Dodatkowe Warianty (IMAGE-STUDIO)</h2>
+      <div class="grid-4" id="studio-grid"></div>
+    </section>
+
+    <footer>
+      Warsaw City Centre · Wszystkie pliki wideo i grafiki znajdują się w repozytorium GitHub (`CINEMATIC_ANIMATIONS_10_SHOTS/`, `WARSAW_4K_STYLES/`, `IMAGE-STUDIO/`).
+    </footer>
+  </div>
+
   <script>
     fetch('./prompts.json')
       .then(r => r.json())
       .then(items => {
         const grid = document.getElementById('grid');
         for (const item of items) {
+          const stem = item.file.replace('.mp4', '');
           const card = document.createElement('article');
           card.className = 'card';
           card.innerHTML = `
-            <video controls preload="metadata" playsinline poster="./frames/${item.file.replace('.mp4', '_start.jpg')}">
+            <video controls preload="metadata" playsinline poster="./frames/${stem}_start.jpg">
               <source src="./${item.file}" type="video/mp4" />
             </video>
             <div class="body">
-              <h2 class="title">${item.id} — ${item.title}</h2>
+              <h3 class="title">${item.id} — ${item.title}</h3>
               <p class="desc">${item.prompt}</p>
+              <div class="frames-row">
+                <a href="./frames/${stem}_start.jpg" target="_blank"><img src="./frames/${stem}_start.jpg" alt="Start frame" />Klatka startowa</a>
+                <a href="./frames/${stem}_end.jpg" target="_blank"><img src="./frames/${stem}_end.jpg" alt="End frame" />Klatka końcowa</a>
+              </div>
             </div>
           `;
           grid.appendChild(card);
         }
       });
+
+    const studioVariants = [
+      ['05 — Digital Painting', '../IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn/05_REALISTIC_DIGITAL_PAINTING_4K.png'],
+      ['06 — Comic Book', '../IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn/06_COMIC_BOOK_GRAPHIC_NOVEL_4K.png'],
+      ['07 — Watercolor', '../IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn/07_WATERCOLOR_ARCHITECTURAL_4K.png'],
+      ['08 — Unreal Engine 5', '../IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation/08_UNREAL_ENGINE_5_ENVIRONMENT_4K.png'],
+      ['09 — Semi-Realistic 3D', '../IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation/09_SEMI_REALISTIC_ANIMATED_MOVIE_4K.png'],
+      ['10 — Architectural Concept', '../IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn/10_ARCHITECTURAL_CONCEPT_ART_4K.png'],
+    ];
+    const sGrid = document.getElementById('studio-grid');
+    for (const [label, src] of studioVariants) {
+      const card = document.createElement('article');
+      card.className = 'card';
+      card.innerHTML = `
+        <a href="${src}" target="_blank"><img class="resp" src="${src}" alt="${label}" /></a>
+        <div class="body"><p class="title">${label}</p></div>
+      `;
+      sGrid.appendChild(card);
+    }
   </script>
 </body>
 </html>
