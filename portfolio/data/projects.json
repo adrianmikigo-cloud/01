@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:15:16.016Z",
+  "generatedAt": "2026-12-05T13:50:30.743Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -579,8 +579,8 @@
         {
           "name": "app/",
           "type": "dir",
-          "fileCount": 10,
-          "sizeKB": 11054,
+          "fileCount": 16,
+          "sizeKB": 26702,
           "children": [
             "assets",
             "index.html",
@@ -590,8 +590,8 @@
         {
           "name": "public/",
           "type": "dir",
-          "fileCount": 7,
-          "sizeKB": 10736,
+          "fileCount": 13,
+          "sizeKB": 26384,
           "children": [
             "projects"
           ]
@@ -672,15 +672,15 @@
         "cssFiles": 2,
         "jsFiles": 33,
         "jsonFiles": 4,
-        "totalFiles": 56,
-        "totalSizeKB": 22047,
+        "totalFiles": 68,
+        "totalSizeKB": 53342,
         "subpages": 3
       },
       "status": "needs-check",
       "statusLabel": "Wymaga sprawdzenia",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T12:45:51Z"
+      "lastUpdated": "2026-12-05T13:49:32Z"
     },
     {
       "folder": "LLGames",
