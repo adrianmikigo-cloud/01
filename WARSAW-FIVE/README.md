@@ -33,9 +33,12 @@ WARSAW-FIVE/
 │   ├── favicon.svg
 │   ├── img/                      # ORIGINAL full-quality PNGs (never modified)
 │   │   ├── cover/                # main key art
+│   │   ├── poster/               # vertical season one one-sheet
 │   │   ├── characters/
 │   │   │   ├── portraits/        # head-and-shoulders portraits, one per character
-│   │   │   └── full-body/        # full-figure character designs, one per character
+│   │   │   ├── full-body/        # full-figure character designs, one per character
+│   │   │   └── expressions/      # one expression study per character
+│   │   ├── props/                # hero objects and personal props
 │   │   ├── locations/            # environment plates (Warsaw locations), 2.39:1
 │   │   ├── backgrounds/          # reusable interior / backdrop plates
 │   │   ├── scenes/               # finished scene illustrations, one file per scene
@@ -99,11 +102,50 @@ palette live in `assets/data/project.json` and are rendered by the site.
 
 Five finished frames, each a separate illustration (never a sheet or collage):
 
-1. **The Night Tram** (Act I) — a number 4 tram that should not be running at 1 a.m.
-2. **The Ledger** (Act I) — grandfather's workbench drawer, seventy years of maps in one notebook
-3. **Five Against the Skyline** (Act II) — the first real fight, on a roof
-4. **Under the Courtyard** (Act III) — the tree comes up
-5. **The River Keeps It** (Act III) — they give the map back to the water
+1. **The Night Tram** (Act I) — `scene-01-the-night-tram.png` — a yellow tram on a river bridge at 1 a.m., all five inside
+2. **The Ledger** (Act I) — `scene-02-the-ledger.png` — the workbench drawer, and a notebook of hand-drawn city plans
+3. **Five Against the Skyline** (Act II) — `scene-03-five-against-the-skyline.png` — the first real fight, on a roof
+4. **Under the Courtyard** (Act II) — `scene-04-under-the-courtyard.png` — the tree comes up, steps go down
+5. **The River Keeps It** (Act III) — `scene-05-the-river-keeps-it.png` — they give the map back to the water
+
+## Expression studies
+
+Each character has exactly one pushed expression — the moment their default mask drops:
+
+| Character | Study | What it reveals |
+|---|---|---|
+| Zosia | Determination | The set jaw she gets before doing something she has not told anyone about |
+| Kuba | Laughter | The one time he forgets to be guarded |
+| Mila | Exhaustion | Caught after the last lap, when nobody is watching |
+| Antek | Fear | Not of the dark — of being right and nobody believing him |
+| Nina | Resolve | The moment she stops asking and starts deciding |
+
+## Props
+
+| File | Object | Note |
+|---|---|---|
+| `props/prop-zosia-sketchbook.png` | Zosia's Sketchbook | The only place the map exists in full |
+| `props/prop-antenna-key.png` | The Antenna Key | Brass, one piece; what the whole first season is walking toward |
+| `props/prop-nina-cassette-recorder.png` | Nina's Cassette Recorder | Her archive of the city's sound |
+
+All props are painted on the same neutral studio ground as the characters, with the same key light, so they can
+be dropped into any shot.
+
+## Concept art
+
+| File | Study | What it settled |
+|---|---|---|
+| `concept-art/early-skyline.png` | Skyline Silhouette Study | That a skyline-only frame reads instantly but says nothing about the kids — so the season moved down onto the rooftops |
+| `concept-art/palette-lock.png` | Palette Lock | One painted colour strip per character over a single shared lighting rule: teal in shadow, amber in the light |
+
+## Style studies — one city, ten ways to paint it
+
+All ten are separate files in `assets/img/styles/`, built from the **same** drone frame of Śródmieście, so the
+composition is identical and only the rendering changes:
+
+`Japanese anime` · `hand-drawn pencil & ink` · `stylized 3D animation` · `realistic digital painting` ·
+`comic book / graphic novel` · `watercolour architectural` · `Unreal Engine 5 environment` ·
+`semi-realistic animated movie` (= the locked target look) · `architectural concept art` · `photorealistic original`
 
 ---
 
@@ -115,13 +157,32 @@ A single static page with hash navigation — no routing server needed, works on
 |---|---|---|
 | Hero | `#top` | Key art, logline, format metadata, live art count |
 | Overview | `#overview` | Project description, fact table, contents index |
-| Characters | `#characters` | Five-card strip + five full profiles (portrait, full body, bio, traits, palette) |
-| Locations | `#locations` | Editorial grid, first plate featured |
-| Scenes | `#scenes` | Alternating large-frame scene illustrations with act labels |
-| Illustrations | `#illustrations` | Style explorations |
+| Characters | `#characters` | Five-card strip + five full profiles (portrait, full body, bio, traits, palette, expression study) |
+| Locations | `#locations` | Editorial grid of six Warsaw plates, first one featured |
+| Backgrounds | `#backgrounds` | Two reusable interior/backdrop plates |
+| Scenes | `#scenes` | Five alternating large-frame scene illustrations with act labels |
+| Props | `#props` | Three hero objects on the neutral studio ground |
+| Style studies | `#styles` | The ten rendering styles of the same frame, in one contact grid |
 | Development | `#development` | Concept art + the photographic reference plate |
-| Process | `#process` | Behind-the-scenes frame and the five-step pipeline |
+| Process | `#process` | Behind-the-scenes board and the five-step pipeline |
 | Gallery | `#gallery` | Every piece, filterable, masonry, opens the lightbox |
+
+### Contents at a glance
+
+| Category | Count | Folder |
+|---|---|---|
+| Poster | 1 | `poster/` |
+| Characters (portrait + full body + expression) | 5 + 5 + 5 | `characters/portraits/`, `characters/full-body/`, `characters/expressions/` |
+| Props & hero objects | 3 | `props/` |
+| Locations | 6 | `locations/` |
+| Background plates | 2 | `backgrounds/` |
+| Scene illustrations | 5 | `scenes/` |
+| Style studies | 10 | `styles/` |
+| Concept art | 2 | `concept-art/` |
+| Behind the scenes | 1 | `behind-the-scenes/` |
+| Reference plate | 1 | `reference/` |
+| Key art | 1 | `cover/` |
+| **Total** | **47** | |
 
 **Design** — near-black surface (`#0a0c0f`), warm amber accent (`#e5a340`), teal secondary
 (`#4e9d95`), condensed display type over a neutral body face. Motion is limited to short, purposeful

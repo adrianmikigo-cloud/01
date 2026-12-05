@@ -105,6 +105,14 @@ check(
 const names = [...profiles].map((p) => p.querySelector('.profile-name').textContent.trim());
 check('names match data', JSON.stringify(names) === JSON.stringify(data.characters.map((c) => c.name)), names.join(', '));
 
+/* --------------------- expressions, props, poster ------------------------ */
+check('every character has an expression study', document.querySelectorAll('#profiles .expression-block').length === 5);
+check('expression studies have their own art', [...document.querySelectorAll('.expression-media img')].every((i) => !!i.getAttribute('src')));
+const propCards = document.querySelectorAll('#propGrid .prop-card');
+check('3 prop cards', propCards.length === 3, String(propCards.length));
+check('props are credited to owners', [...propCards].every((c) => c.querySelector('.prop-owner')?.textContent.trim()));
+check('poster rendered in hero', !!document.querySelector('#posterFrame img'));
+
 /* ------------------------------- locations ------------------------------- */
 const locs = document.querySelectorAll('#locationGrid .location-card');
 check('6 location cards', locs.length === 6, String(locs.length));
@@ -114,13 +122,12 @@ check('every location has a name + role', [...locs].every((l) => l.querySelector
 const scenes = document.querySelectorAll('#sceneList .scene');
 const scenesReady = [...scenes].filter((s) => s.querySelector('img'));
 const scenesPending = [...scenes].filter((s) => s.querySelector('.is-pending'));
-check('5 scene slots', scenes.length === 5, String(scenes.length));
-check('scene slots are either finished art or clearly labelled', scenesReady.length + scenesPending.length === 5);
+check('5 scene illustrations', scenes.length === 5, String(scenes.length));
+check('no scene is left in production', scenesPending.length === 0, String(scenesPending.length) + ' pending');
 check(
-  'every finished scene is its own file',
-  new Set(scenesReady.map((s) => s.querySelector('img').getAttribute('src'))).size === scenesReady.length
+  'every scene is its own separate file',
+  new Set(scenesReady.map((s) => s.querySelector('img').getAttribute('src'))).size === 5
 );
-check('no scene references a missing image', scenesReady.every((s) => s.querySelector('img')));
 
 /* ----------------------------- development ------------------------------- */
 check('2 background plates', document.querySelectorAll('#backgroundGrid .plate-card').length === 2);
@@ -130,7 +137,8 @@ check(
   'each style study is a separate image',
   new Set([...styleCards].map((s) => s.querySelector('img').getAttribute('src'))).size === 10
 );
-check('2 concept art slots', document.querySelectorAll('#conceptGrid .duo-card').length === 2);
+check('2 concept art studies', document.querySelectorAll('#conceptGrid .duo-card').length === 2);
+check('concept art is all painted', document.querySelectorAll('#conceptGrid .is-pending').length === 0);
 check('no broken concept art images', [...document.querySelectorAll('#conceptGrid img')].every((i) => !!i.getAttribute('src')));
 check('reference plate present', document.querySelectorAll('#referenceBlock .reference-card').length === 1);
 check('process steps rendered', document.querySelectorAll('#processLayout .process-steps li').length === 5);
@@ -140,13 +148,13 @@ const tiles = document.querySelectorAll('#galleryGrid .tile');
 check('gallery renders every piece', tiles.length >= 20, String(tiles.length));
 check('gallery count is announced', Number(document.querySelector('#artCount').textContent) > 0);
 const filters = document.querySelectorAll('#filterBar .filter-btn');
-check('filter bar has All + categories', filters.length >= 6, String(filters.length));
+check('filter bar has All + categories', filters.length >= 7, String(filters.length));
 check('All filter active by default', filters[0].getAttribute('aria-pressed') === 'true');
 
 const characterFilter = [...filters].find((f) => f.dataset.cat === 'Characters');
 characterFilter.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 const visibleTiles = [...tiles].filter((t) => !t.hidden);
-check('character filter shows 10 tiles', visibleTiles.length === 10, String(visibleTiles.length));
+check('character filter shows 15 tiles', visibleTiles.length === 15, String(visibleTiles.length));
 filters[0].dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 check('All restores every tile', [...tiles].every((t) => !t.hidden));
 
@@ -174,7 +182,7 @@ document.querySelector('#lbClose').dispatchEvent(new window.MouseEvent('click', 
 await new Promise((r) => setTimeout(r, 320));
 
 /* --------------------------------- nav ---------------------------------- */
-check('6 nav links', document.querySelectorAll('#siteNav a').length === 6, String(document.querySelectorAll('#siteNav a').length));
+check('7 nav links', document.querySelectorAll('#siteNav a').length === 7, String(document.querySelectorAll('#siteNav a').length));
 check('nav toggle exists', !!document.querySelector('#navToggle'));
 document.querySelector('#navToggle').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 check('nav opens on mobile toggle', document.querySelector('#siteNav').classList.contains('is-open'));

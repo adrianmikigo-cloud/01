@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T17:51:51.017Z",
+  "generatedAt": "2026-12-05T17:54:54.420Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -2082,14 +2082,14 @@
         "jsFiles": 30,
         "jsonFiles": 4,
         "totalFiles": 52,
-        "totalSizeKB": 1061,
+        "totalSizeKB": 1062,
         "subpages": 1
       },
       "status": "unpublished",
       "statusLabel": "Niedostępny online",
       "verifiedOnline": false,
       "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-05T17:48:15.255Z"
+      "lastUpdated": "2026-12-05T17:53:42+00:00"
     },
     {
       "folder": "PRIME_MMA_LUKASZ_BIELON",
@@ -2587,7 +2587,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 9 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 13 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -2618,8 +2618,8 @@
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 129,
-          "sizeKB": 83083,
+          "fileCount": 193,
+          "sizeKB": 122593,
           "children": [
             "css",
             "data",
@@ -2634,7 +2634,7 @@
           "name": "tests/",
           "type": "dir",
           "fileCount": 1,
-          "sizeKB": 11,
+          "sizeKB": 12,
           "children": [
             "e2e.mjs"
           ]
@@ -2652,12 +2652,12 @@
         {
           "name": "index.html",
           "type": "file",
-          "sizeKB": 14
+          "sizeKB": 16
         },
         {
           "name": "README.md",
           "type": "file",
-          "sizeKB": 9
+          "sizeKB": 12
         }
       ],
       "stats": {
@@ -2665,8 +2665,8 @@
         "cssFiles": 1,
         "jsFiles": 3,
         "jsonFiles": 2,
-        "totalFiles": 134,
-        "totalSizeKB": 83124,
+        "totalFiles": 198,
+        "totalSizeKB": 122640,
         "subpages": 1
       },
       "status": "published",

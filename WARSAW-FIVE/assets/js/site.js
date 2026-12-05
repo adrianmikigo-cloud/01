@@ -95,6 +95,8 @@ function renderOverview() {
     ['Locations & environments', DATA.locations.length],
     ['Scene illustrations', DATA.scenes.filter((s) => !s.pending).length],
     ['Background plates', DATA.backgrounds.length],
+    ['Expression studies', DATA.characters.filter((c) => c.expression).length],
+    ['Props & hero objects', (DATA.props || []).length],
     ['Style studies', DATA.styles.length],
     ['Concept art studies', DATA.conceptArt.filter((i) => !i.pending).length],
   ];
@@ -169,6 +171,23 @@ function renderCharacters() {
           <p class="profile-role">${esc(c.role)} · ${esc(c.age)} years old</p>
           <p class="profile-epithet">${esc(c.epithet)}</p>
           <p class="profile-bio">${esc(c.bio)}</p>
+          ${
+            c.expression
+              ? `<div class="expression-block">
+                   <div class="expression-media" data-art="expression:${esc(c.id)}" tabindex="0" role="button"
+                     aria-label="View the ${esc(c.expression.title)} expression study full size">
+                     ${fill(c.expression.file, {
+                       alt: c.name + ' — ' + c.expression.title + ' expression study',
+                       sizes: '(max-width: 900px) 92vw, 34vw',
+                     })}
+                   </div>
+                   <div class="expression-copy">
+                     <p class="expression-label">Expression · ${esc(c.expression.title)}</p>
+                     <p class="expression-note">${esc(c.expression.note)}</p>
+                   </div>
+                 </div>`
+              : ''
+          }
           <dl class="trait-grid">${traits}</dl>
           <div class="profile-foot">
             <div class="palette" aria-label="Character colour palette">${palette}</div>
@@ -300,6 +319,32 @@ function renderBackgrounds() {
     .join('');
 }
 
+function renderProps() {
+  const grid = $('#propGrid');
+  if (!grid || !DATA.props) return;
+  grid.innerHTML = DATA.props
+    .map((p) => {
+      const owner = p.owner ? DATA.characters.find((c) => c.id === p.owner) : null;
+      return `<article class="prop-card reveal">
+        <div class="prop-media" data-art="prop:${esc(p.id)}" tabindex="0" role="button"
+          aria-label="View ${esc(p.title)} full size">
+          ${fill(p.file, {
+            alt: p.title,
+            sizes: '(max-width: 720px) 92vw, (max-width: 1080px) 46vw, 31vw',
+          })}
+        </div>
+        <div class="prop-body">
+          <div class="prop-head">
+            <h3 class="prop-title">${esc(p.title)}</h3>
+            ${owner ? `<span class="prop-owner">${esc(owner.shortName)}</span>` : '<span class="prop-owner">Story object</span>'}
+          </div>
+          <p class="prop-note">${esc(p.note)}</p>
+        </div>
+      </article>`;
+    })
+    .join('');
+}
+
 function renderStyles() {
   const grid = $('#styleGrid');
   if (!grid) return;
@@ -382,6 +427,7 @@ function buildIndex() {
   DATA.characters.forEach((c) => {
     push('characters/portraits/' + (c.slug || c.id) + '-portrait.png', c.name + ' — Portrait', c.role + ' · ' + c.epithet, 'Characters');
     push('characters/full-body/' + (c.slug || c.id) + '-full-body.png', c.name + ' — Full Body', 'Character design, full figure', 'Characters');
+    if (c.expression) push(c.expression.file, c.name + ' — ' + c.expression.title, 'Expression study · ' + c.expression.note, 'Characters');
   });
   DATA.locations.forEach((l) => push('locations/' + l.file, l.name, l.district + ' · ' + l.role, 'Locations'));
   DATA.scenes.filter((s) => !s.pending).forEach((s) => push('scenes/' + s.file, s.title, s.act + ' · ' + s.caption, 'Scenes'));
@@ -390,6 +436,8 @@ function buildIndex() {
   DATA.conceptArt.filter((i) => !i.pending).forEach((i) => push('concept-art/' + i.id + '.png', i.title, i.note, 'Concept art'));
   DATA.behindTheScenes.forEach((i) => push('behind-the-scenes/' + i.id + '.png', i.title, i.note, 'Process'));
   DATA.reference.forEach((i) => push('reference/' + i.id + '.png', i.title, i.note, 'Reference'));
+  (DATA.props || []).forEach((i) => push(i.file, i.title, i.note, 'Props'));
+  if (DATA.poster) push(DATA.poster.file, DATA.poster.title, DATA.poster.note, 'Cover');
   push('cover/key-art-warsaw-dusk.png', 'Key Art — Warsaw at Dusk', 'Main series key art', 'Cover');
   return out;
 }
@@ -536,6 +584,16 @@ function collectionFor(token) {
       index: 1,
     };
   }
+  if (kind === 'expression' && c && c.expression) {
+    const items = [
+      entry('characters/portraits/' + (c.slug || c.id) + '-portrait.png', c.name + ' — Portrait', c.role, 'Characters'),
+      entry(c.expression.file, c.name + ' — ' + c.expression.title, 'Expression study · ' + c.expression.note, 'Characters'),
+      entry('characters/full-body/' + (c.slug || c.id) + '-full-body.png', c.name + ' — Full Body', 'Character design, full figure', 'Characters'),
+    ];
+    return { items, index: 1 };
+  }
+  const pr = (DATA.props || []).find((x) => x.id === id);
+  if (kind === 'prop' && pr) return { items: [entry(pr.file, pr.title, pr.note, 'Props')], index: 0 };
   if (kind === 'location' && loc) return { items: [entry('locations/' + loc.file, loc.name, loc.district + ' · ' + loc.role, 'Locations')], index: 0 };
   if (kind === 'scene' && sc) return { items: [entry('scenes/' + sc.file, sc.title, sc.act + ' · ' + sc.caption, 'Scenes')], index: 0 };
   if (kind === 'concept' && ca) return { items: [entry('concept-art/' + ca.id + '.png', ca.title, ca.note, 'Concept art')], index: 0 };
@@ -644,6 +702,12 @@ function wireNav() {
     toggle?.setAttribute('aria-expanded', 'false');
   });
 
+  const posterFrame = $('#posterFrame');
+  posterFrame?.addEventListener('click', (e) => {
+    e.preventDefault();
+    if (DATA?.poster) lbOpen([entry(DATA.poster.file, DATA.poster.title, DATA.poster.note, 'Cover')], 0);
+  });
+
   // Character strip → profile anchors (with offset handled by CSS scroll-margin)
   $$('[data-character]').forEach((link) => {
     link.addEventListener('click', () => {
@@ -726,6 +790,7 @@ async function boot() {
   renderLocations();
   renderScenes();
   renderBackgrounds();
+  renderProps();
   renderStyles();
   renderDuo('#conceptGrid', DATA.conceptArt, 'concept-art/', 'concept', 'Concept');
   renderReference();

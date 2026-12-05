@@ -73,7 +73,12 @@
           "value": "Paint-stained cuffs, a pencil behind the ear"
         }
       ],
-      "voice": "Fast, warm, apologises mid-sentence and then says the sharpest thing in the room."
+      "voice": "Fast, warm, apologises mid-sentence and then says the sharpest thing in the room.",
+      "expression": {
+        "title": "Determination",
+        "file": "characters/expressions/zosia-wisniewska-determination.png",
+        "note": "The set jaw she gets before she does something she has not told anyone about."
+      }
     },
     {
       "id": "kuba",
@@ -112,7 +117,12 @@
           "value": "Goggles on the forehead, grease on one knuckle"
         }
       ],
-      "voice": "Dry, low, one-line answers. Talks to objects more easily than to people."
+      "voice": "Dry, low, one-line answers. Talks to objects more easily than to people.",
+      "expression": {
+        "title": "Laughter",
+        "file": "characters/expressions/kuba-nowak-laughter.png",
+        "note": "The one time he forgets to be guarded — usually at someone else's bad idea."
+      }
     },
     {
       "id": "mila",
@@ -151,7 +161,12 @@
           "value": "Braids, whistle, fingerless gloves"
         }
       ],
-      "voice": "Clipped, direct, counts under her breath when she is nervous."
+      "voice": "Clipped, direct, counts under her breath when she is nervous.",
+      "expression": {
+        "title": "Exhaustion",
+        "file": "characters/expressions/mila-kowalczyk-exhaustion.png",
+        "note": "Caught after the last lap, when nobody is watching and the grin has to come off."
+      }
     },
     {
       "id": "antek",
@@ -190,7 +205,12 @@
           "value": "Too-big glasses, too-big parka, pencil behind the ear"
         }
       ],
-      "voice": "Precise, a little breathless, cites dates and then checks if anyone minded."
+      "voice": "Precise, a little breathless, cites dates and then checks if anyone minded.",
+      "expression": {
+        "title": "Fear",
+        "file": "characters/expressions/antek-zielinski-fear.png",
+        "note": "Not of the dark. Of being right and nobody believing him."
+      }
     },
     {
       "id": "nina",
@@ -229,7 +249,12 @@
           "value": "Leopard coat, cassette player, orange headphones"
         }
       ],
-      "voice": "Low and amused, drops a devastating question and lets it sit."
+      "voice": "Low and amused, drops a devastating question and lets it sit.",
+      "expression": {
+        "title": "Resolve",
+        "file": "characters/expressions/nina-sokolowska-resolve.png",
+        "note": "The moment she stops asking questions and starts making a decision."
+      }
     }
   ],
   "locations": [
@@ -311,8 +336,7 @@
       "act": "Act I",
       "image": "scenes/scene-01-the-night-tram.png",
       "caption": "A number 4 tram that should not be running at 1 a.m. leads them across the river.",
-      "file": "scene-01-the-night-tram.png",
-      "pending": true
+      "file": "scene-01-the-night-tram.png"
     },
     {
       "id": "workshop-discovery",
@@ -320,8 +344,7 @@
       "act": "Act I",
       "image": "scenes/scene-02-the-ledger.png",
       "caption": "Kuba opens his grandfather's workbench drawer and finds seventy years of maps in one notebook.",
-      "file": "scene-02-the-ledger.png",
-      "pending": true
+      "file": "scene-02-the-ledger.png"
     },
     {
       "id": "rooftop-argument",
@@ -329,8 +352,7 @@
       "act": "Act II",
       "image": "scenes/scene-03-five-against-the-skyline.png",
       "caption": "The first real fight, on a roof, with the whole city pretending not to listen.",
-      "file": "scene-03-five-against-the-skyline.png",
-      "pending": true
+      "file": "scene-03-five-against-the-skyline.png"
     },
     {
       "id": "courtyard-reveal",
@@ -338,8 +360,7 @@
       "act": "Act II",
       "image": "scenes/scene-04-under-the-courtyard.png",
       "caption": "The tree comes up. What is beneath it has been waiting longer than any of them.",
-      "file": "scene-04-under-the-courtyard.png",
-      "pending": true
+      "file": "scene-04-under-the-courtyard.png"
     },
     {
       "id": "boulevard-night",
@@ -347,8 +368,7 @@
       "act": "Act III",
       "image": "scenes/scene-05-the-river-keeps-it.png",
       "caption": "They give the map back to the water, and the water gives something back.",
-      "file": "scene-05-the-river-keeps-it.png",
-      "pending": true
+      "file": "scene-05-the-river-keeps-it.png"
     }
   ],
   "styles": [
@@ -416,17 +436,15 @@
   "conceptArt": [
     {
       "id": "early-skyline",
-      "title": "Skyline Study — First Pass",
-      "image": "concept-art/skyline-study-first-pass.png",
-      "note": "Before the art direction locked, the series was going to sit on top of the skyline. It read as a travel poster, not a story.",
-      "pending": true
+      "title": "Skyline Silhouette Study",
+      "image": "concept-art/early-skyline.png",
+      "note": "An early, deliberately unfinished pass: the skyline reduced to flat silhouettes against a glowing gradient. It proved the composition read instantly — and that it said nothing about the characters, so the season moved down to the rooftops."
     },
     {
       "id": "palette-lock",
       "title": "Palette Lock",
-      "image": "concept-art/palette-lock-study.png",
-      "note": "Teal shadow, amber key, one saturated accent per character. The rule that keeps five very different kids in one frame.",
-      "pending": true
+      "image": "concept-art/palette-lock.png",
+      "note": "The colour key board that fixed the season. Five painted strips, one per character — amber for Zosia, olive for Kuba, red for Mila, navy for Antek, ochre for Nina — over one shared lighting rule: teal in shadow, amber in the light."
     }
   ],
   "behindTheScenes": [
@@ -450,6 +468,35 @@
       "title": "Drone Plate — Śródmieście",
       "image": "reference/warsaw-city-centre-drone-plate.png",
       "note": "The photographic plate the whole visual development package is built on: Palace of Culture, Varso Tower, the station hall, the roundabout and the tram tracks."
+    }
+  ],
+  "poster": {
+    "id": "poster-warsaw-five",
+    "title": "Season 01 Poster",
+    "file": "poster/poster-warsaw-five-vertical.png",
+    "note": "The one-sheet. Five kids on a rooftop, the city behind them, the wind doing the rest. Cropped from the same rooftop rig as the key art so the characters and the skyline stay consistent."
+  },
+  "props": [
+    {
+      "id": "prop-zosia-sketchbook",
+      "title": "Zosia's Sketchbook",
+      "file": "props/prop-zosia-sketchbook.png",
+      "owner": "zosia",
+      "note": "Ring-bound, paint-stained, and the only place the map exists in full. Every page in it is drawn in the series' pencil-and-ink style."
+    },
+    {
+      "id": "prop-antenna-key",
+      "title": "The Antenna Key",
+      "file": "props/prop-antenna-key.png",
+      "owner": null,
+      "note": "Brass, one piece, with a bow shaped like a radio aerial. The object the whole first season is walking toward — it opens something under the courtyard."
+    },
+    {
+      "id": "prop-nina-cassette-recorder",
+      "title": "Nina's Cassette Recorder",
+      "file": "props/prop-nina-cassette-recorder.png",
+      "owner": "nina",
+      "note": "Her archive. She records what the city sounds like so the version that gets erased still has a copy."
     }
   ]
 }
