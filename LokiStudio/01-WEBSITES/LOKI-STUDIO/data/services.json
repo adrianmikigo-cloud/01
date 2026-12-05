@@ -1,0 +1,146 @@
+[
+  {
+    "id": "projektowanie-wnetrz",
+    "num": "01",
+    "title": "Projektowanie wnętrz",
+    "short": "Od pierwszej koncepcji do szczegółowego projektu. Tworzymy spójną wizję przestrzeni, uwzględniając potrzeby, styl życia i indywidualne preferencje.",
+    "image": "assets/images/services/svc-interior.jpg",
+    "alt": "Projektowanie wnętrz — jasny salon otwarty na jadalnię i drewnianą wyspę kuchenną",
+    "lead": "Kompleksowa opieka projektowa od czystego rzutu architektonicznego po spójną dokumentację techniczną i zestawienia wyposażenia.",
+    "details": "Każdy projekt wnętrza budujemy warstwowo: zaczynamy od ergonomicznego układu ścian i funkcji, następnie projektujemy światło dzienne i sztuczne, aż po precyzyjne zestawienie okładzin, zabudów meblowych na wymiar oraz detali wykończeniowych.",
+    "includes": [
+      "Analiza potrzeb, inwentaryzacja lub praca na rzucie deweloperskim",
+      "2–3 warianty układu funkcjonalnego 2D z ergonomią ciągów komunikacyjnych",
+      "Kierunek stylistyczny, paleta barw i tablice materiałowe (moodboardy)",
+      "Fotorealistyczne wizualizacje 3D wszystkich projektowanych pomieszczeń",
+      "Dokumentacja techniczna: elektryka, oświetlenie, hydraulika, sufity i posadzki",
+      "Rysunki mebli na wymiar oraz specyfikacja materiałowo-zakupowa"
+    ],
+    "idealFor": "Inwestorów budujących dom, odbierających mieszkanie ze stanu deweloperskiego lub planujących generalny remont.",
+    "gallery": [
+      { "src": "assets/images/portfolio/living-warm-sand.jpg", "caption": "Strefa dzienna w palecie Sand & Dąb" },
+      { "src": "assets/images/portfolio/living-ivory-oak.jpg", "caption": "Otwarty salon z kominkiem i wyspą" },
+      { "src": "assets/images/portfolio/living-walnut-olive.jpg", "caption": "Kontrast ciemnego orzecha i oliwki" },
+      { "src": "assets/images/details/det-table-organic.jpg", "caption": "Detal rzeźbiarskiego stolika z trawertynu" }
+    ]
+  },
+  {
+    "id": "aranzacja-mieszkan-i-domow",
+    "num": "02",
+    "title": "Aranżacja mieszkań i domów",
+    "short": "Kompleksowo opracowujemy charakter wnętrza. Dobieramy kolory, materiały, meble, oświetlenie i dodatki.",
+    "image": "assets/images/services/svc-apartments.jpg",
+    "alt": "Aranżacja apartamentu — jadalnia z dębowym stołem, łukowym przejściem i lnianą lampą",
+    "lead": "Spójna tożsamość dla całego domu lub apartamentu — bez przypadkowych zakupów i stylistycznego chaosu między pomieszczeniami.",
+    "details": "Łączymy istniejącą architekturę z nową jakością wyposażenia. Opracowujemy harmonijne przejścia kolorystyczne między salonem, jadalnią, sypialnią i strefą wejściową, dbając o proporcje mebli, miękkość tkanin, obrazy oraz sceny oświetleniowe.",
+    "includes": [
+      "Spójna koncepcja estetyczna i kolorystyczna wszystkich stref",
+      "Dobór mebli wolnostojących, dywanów, zasłon i tapicerek",
+      "Projekt warstwowego oświetlenia dziennego i wieczornego",
+      "Wskazówki stylizacji: ceramika, zieleń architektoniczna, sztuka",
+      "Kompletna lista produktów z wariantami cenowymi"
+    ],
+    "idealFor": "Właścicieli gotowych lokali i domów, którzy chcą nadać przestrzeni luksusowy, redakcyjny charakter bez dużej ingerencji budowlanej.",
+    "gallery": [
+      { "src": "assets/images/portfolio/apartment-dining.jpg", "caption": "Jadalnia z łukiem w tynku wapiennym" },
+      { "src": "assets/images/portfolio/house-terrace.jpg", "caption": "Połączenie salonu z dziedzińcem" },
+      { "src": "assets/images/portfolio/bedroom-suite.jpg", "caption": "Prywatny apartament sypialniany" },
+      { "src": "assets/images/details/det-dining-arch.jpg", "caption": "Oś widokowa i proporcje przejść" }
+    ]
+  },
+  {
+    "id": "projektowanie-kuchni",
+    "num": "03",
+    "title": "Projektowanie kuchni",
+    "short": "Ergonomiczne układy, przemyślane przechowywanie, odpowiednie materiały i estetyczne wykończenie.",
+    "image": "assets/images/services/svc-kitchen.jpg",
+    "alt": "Minimalistyczna kuchnia z wyspą z trawertynu i matowymi frontami taupe",
+    "lead": "Kuchnia traktowana jak element architektury salonu — cicha wizualnie, intuicyjna w codziennym gotowaniu i niezwykle trwała.",
+    "details": "Projektujemy ergonomiczny trójkąt roboczy, wysokie zabudowy z ukrytym AGD, spiżarnie kieszeniowe i monolityczne wyspy z kamienia lub forniru. Każdy detal stolarski — od frezowanych uchwytów po ukryte oświetlenie blatu — jest rozrysowany dla wykonawcy.",
+    "includes": [
+      "Optymalizacja układu ergonomicznego i stref przechowywania",
+      "Koncepcja wyspy kuchennej, strefy śniadaniowej i jadalni",
+      "Dobór trwałych blatów (kwarcyt, spiek, trawertyn, kamień) i frontów",
+      "Rysunki branżowe podłączeń AGD, wody, wentylacji i LED",
+      "Szczegółowe widoki zabudów dla pracowni stolarskiej"
+    ],
+    "idealFor": "Osób planujących kuchnię otwartą na salon lub modernizację istniejącej zabudowy na wymiar.",
+    "gallery": [
+      { "src": "assets/images/portfolio/kitchen-travertine.jpg", "caption": "Wyspa z trawertynu z pionowym ryflowaniem" },
+      { "src": "assets/images/portfolio/kitchen-walnut.jpg", "caption": "Orzech wędzony i kwarcyt Taj Mahal" },
+      { "src": "assets/images/details/det-island-brass.jpg", "caption": "Drewniana wyspa i mosiężne lampy" },
+      { "src": "assets/images/details/det-island-travertine.jpg", "caption": "Zbliżenie na detal kamiennej wyspy" }
+    ]
+  },
+  {
+    "id": "projektowanie-lazienek",
+    "num": "04",
+    "title": "Projektowanie łazienek",
+    "short": "Nowoczesne łazienki, naturalne materiały, elegancka armatura i odpowiednio dobrane oświetlenie.",
+    "image": "assets/images/services/svc-bathroom.jpg",
+    "alt": "Minimalistyczna łazienka spa z wolnostojącą wanną i ścianami z trawertynu",
+    "lead": "Prywatna strefa spa — kojące płaszczyzny kamienia, ciepłe światło rozproszone i bezbłędna funkcjonalność na każdym metrażu.",
+    "details": "Zarówno w przestronnym pokoju kąpielowym, jak i w kompaktowej łazience kluczowa jest geometria podziałów płyt, ukryte przechowywanie oraz przemyślana armatura podtynkowa. Projektujemy łazienki odporne na czas i łatwe w utrzymaniu.",
+    "includes": [
+      "Funkcjonalne rozplanowanie strefy mokrej, umywalkowej i przechowywania",
+      "Rozrysy układania płytek, spieków, kamienia lub mikrocementu",
+      "Dobór armatury podtynkowej, ceramiki, wanien i odpływów",
+      "Sceny oświetlenia funkcjonalnego przy lustrze i relaksacyjnego",
+      "Projekt zabudów stolarskich odpornych na wilgoć"
+    ],
+    "idealFor": "Salonów kąpielowych, łazienek gościnnych oraz kompaktowych łazienek w apartamentach.",
+    "gallery": [
+      { "src": "assets/images/portfolio/bathroom-spa.jpg", "caption": "Pokój kąpielowy z trawertynem i zielenią" },
+      { "src": "assets/images/portfolio/bathroom-vanity.jpg", "caption": "Podwójna umywalka i łukowe lustra LED" },
+      { "src": "assets/images/details/det-bath-tub.jpg", "caption": "Wanna wolnostojąca i szczotkowany brąz" },
+      { "src": "assets/images/details/det-bath-mirror.jpg", "caption": "Detal lustra z ciepłą poświatą" }
+    ]
+  },
+  {
+    "id": "dobor-materialow",
+    "num": "05",
+    "title": "Dobór materiałów",
+    "short": "Pomagamy dobrać podłogi, płytki, kamień, drewno, kolory ścian, tkaniny i elementy wyposażenia.",
+    "image": "assets/images/services/svc-materials.jpg",
+    "alt": "Próbki naturalnego kamienia — trawertyn, wapień i piaskowiec w pracowni",
+    "lead": "Spójna paleta faktur sprawdzona w naturalnym i sztucznym świetle — fundament wnętrza klasy premium.",
+    "details": "Zestawiamy ze sobą materiały tak, aby tworzyły harmonijną całość w dotyku, temperaturze barwowej i stopniu matowości. Wskazujemy sprawdzone alternatywy dopasowane do intensywności użytkowania oraz zakładanego budżetu.",
+    "includes": [
+      "Autorska tablica materiałowa (Material Board) dopasowana do wnętrza",
+      "Dobór desek podłogowych, kamienia, gresu i tynków mineralnych",
+      "Paleta farb ściennych (NCS / RAL / tynki wapienne) do światła w lokalu",
+      "Zestawienie tkanin obiciowych, zasłonowych, dywanów i metali",
+      "Weryfikacja trwałości, nasiąkliwości i pielęgnacji okładzin"
+    ],
+    "idealFor": "Inwestorów posiadających już układ ścian, którzy chcą mieć pewność idealnego dopasowania wszystkich wykończeń.",
+    "gallery": [
+      { "src": "assets/images/materials/mat-wood.jpg", "caption": "Szczotkowany dąb i ryflowany orzech" },
+      { "src": "assets/images/materials/mat-stone.jpg", "caption": "Trawertyn, wapień i piaskowiec" },
+      { "src": "assets/images/materials/mat-marble.jpg", "caption": "Kwarcyt naturalny i użylenie" },
+      { "src": "assets/images/materials/mat-textiles.jpg", "caption": "Naturalny len, wełna i juta" }
+    ]
+  },
+  {
+    "id": "konsultacje-projektowe",
+    "num": "06",
+    "title": "Konsultacje projektowe",
+    "short": "Pomoc w wyborze stylistyki, rozwiązaniach przestrzennych i kierunku aranżacji.",
+    "image": "assets/images/services/svc-consult.jpg",
+    "alt": "Konsultacje projektowe — jasne studio na poddaszu z drewnianym biurkiem i widokiem na zachód słońca",
+    "lead": "Konkretne wsparcie architekta wnętrz dokładnie wtedy, gdy stoisz przed ważną decyzją projektową lub zakupową.",
+    "details": "Podczas spotkania stacjonarnego lub online analizujemy rzuty, zdjęcia lub konkretne dylematy aranżacyjne. Otrzymujesz jasne rekomendacje dotyczące zmian ścian, ustawienia mebli, oświetlenia, kolorystyki i kolejności działań.",
+    "includes": [
+      "Indywidualne spotkanie (online lub w przestrzeni — do ustalenia)",
+      "Analiza układu mieszkania lub domu przed zakupem / odbiorem",
+      "Rozwiązanie konkretnych problemów (np. mała łazienka, poddasze, światło)",
+      "Krótkie podsumowanie ustaleń i rekomendacji po spotkaniu"
+    ],
+    "idealFor": "Osób szukających eksperckiej weryfikacji własnych pomysłów lub szybkiego określenia kierunku zmian.",
+    "gallery": [
+      { "src": "assets/images/portfolio/attic-study-builtin.jpg", "caption": "Optymalizacja trudnych skosów poddasza" },
+      { "src": "assets/images/portfolio/attic-study-minimal.jpg", "caption": "Wariant z wolnostojącym biurkiem" },
+      { "src": "assets/images/portfolio/living-petal-gallery.jpg", "caption": "Wariant kolorystyczny z akcentem sztuki" },
+      { "src": "assets/images/portfolio/living-slate-ochre.jpg", "caption": "Porównanie dwóch palet tej samej przestrzeni" }
+    ]
+  }
+]

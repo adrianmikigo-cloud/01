@@ -1,0 +1,157 @@
+/* ==========================================================================
+   LOKI STUDIO — Subtle Editorial Animations & Motion System
+   Hardware-accelerated transforms & opacity; respects prefers-reduced-motion.
+   ========================================================================== */
+
+/* Ken Burns Slow Zoom for Active Hero Slide */
+@keyframes kenBurnsZoom {
+  0% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+  100% {
+    transform: scale(1.085) translate3d(-1.2%, -0.8%, 0);
+  }
+}
+
+@keyframes kenBurnsZoomAlt {
+  0% {
+    transform: scale(1.08) translate3d(1%, -0.6%, 0);
+  }
+  100% {
+    transform: scale(1) translate3d(0, 0, 0);
+  }
+}
+
+.hero__slide.is-active img {
+  animation: kenBurnsZoom 9.5s ease-out forwards;
+}
+
+.hero__slide.is-active:nth-child(even) img {
+  animation: kenBurnsZoomAlt 9.5s ease-out forwards;
+}
+
+.hero.is-paused .hero__slide.is-active img {
+  animation-play-state: paused;
+}
+
+/* Progress Bar Fill on Active Hero Indicator */
+@keyframes slideProgress {
+  from {
+    width: 0%;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+.hero__dot.is-active .hero__dot-fill {
+  animation: slideProgress var(--slide-duration, 7000ms) linear forwards;
+}
+
+.hero.is-paused .hero__dot.is-active .hero__dot-fill {
+  animation-play-state: paused;
+}
+
+/* Hero Text Entrance on Slide Switch */
+@keyframes heroTextIn {
+  0% {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.hero__copy.is-animating .eyebrow {
+  animation: heroTextIn 0.7s var(--ease-editorial) 0.04s both;
+}
+.hero__copy.is-animating .hero__title {
+  animation: heroTextIn 0.85s var(--ease-editorial) 0.14s both;
+}
+.hero__copy.is-animating .hero__desc {
+  animation: heroTextIn 0.85s var(--ease-editorial) 0.24s both;
+}
+.hero__copy.is-animating .hero__actions {
+  animation: heroTextIn 0.85s var(--ease-editorial) 0.34s both;
+}
+
+/* Scroll Reveal (Progressive Enhancement: visible without JS) */
+.js-enabled [data-reveal] {
+  opacity: 0;
+  transform: translateY(26px);
+  transition:
+    opacity 0.8s var(--ease-editorial),
+    transform 0.9s var(--ease-editorial);
+  transition-delay: var(--reveal-delay, 0ms);
+  will-change: opacity, transform;
+}
+
+.js-enabled [data-reveal="fade"] {
+  transform: none;
+}
+
+.js-enabled [data-reveal="scale"] {
+  transform: scale(0.97);
+}
+
+.js-enabled [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+}
+
+/* Filter Card Re-entry Animation */
+@keyframes tileAppear {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.is-filtering-in {
+  animation: tileAppear 0.55s var(--ease-editorial) both;
+}
+
+/* Modal / Lightbox Fade In */
+@keyframes modalFade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+.lightbox.is-open,
+.article-modal.is-open {
+  animation: modalFade 0.28s ease both;
+}
+
+/* Respect Reduced Motion Preference */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .js-enabled [data-reveal] {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+
+  .hero__slide.is-active img {
+    transform: none !important;
+  }
+}
