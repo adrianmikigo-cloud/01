@@ -12,6 +12,25 @@ import { sfx } from '../systems/Audio';
 import { showTitle } from './TitleScreen';
 import gsap from 'gsap';
 
+/** Painted NPC sheets that really exist in assets/animations/. */
+const NPC_SHEETS = new Set(['granny', 'oskar', 'klara', 'gardener', 'child']);
+
+/**
+ * Dialogue portrait. Falls back to a painted initial badge instead of a broken
+ * <img> when a villager has no sprite sheet (e.g. Grandpa, who is drawn only as
+ * far as his bench and clocks go).
+ */
+function portraitNode(sheet: string, name: string): HTMLElement {
+  if (NPC_SHEETS.has(sheet)) {
+    const box = el('div', { class: 'dlg-portrait' });
+    box.append(el('img', { attrs: { src: `assets/animations/${sheet}_sheet.png`, alt: '', style: 'object-fit:none;object-position:-8px -160px;height:128px;width:auto' } }));
+    return box;
+  }
+  const box = el('div', { class: 'dlg-portrait lettered' });
+  box.append(el('span', { text: (name || '?').trim().charAt(0).toUpperCase() }));
+  return box;
+}
+
 type PanelKind = 'reading' | 'text' | 'dialogue' | 'puzzle' | 'inventory' | 'journal' | 'map' | 'achievements' | 'pause' | 'settings' | 'about' | 'victory' | null;
 
 export class UI {
@@ -238,10 +257,27 @@ export class UI {
   /* ------------------------------------------------------------- panels --- */
   private openScrim(panel: HTMLElement, kind: PanelKind): void {
     this.closePanel(true);
-    const scrim = el('div', { class: 'panel-scrim', on: {
-      click: (e) => { if (e.target === scrim) this.closePanel(); },
-    } });
+    const scrim = el('div', { class: 'panel-scrim', attrs: { 'data-panel-scrim': String(kind) } });
     scrim.append(panel);
+
+    /**
+     * Deliberate dismissal only.
+     * A plain `click` listener is not safe here: when focus moves (for example
+     * because the panel content is rebuilt) the browser dispatches a click on
+     * the nearest common ancestor — the scrim — which used to close the panel
+     * by itself a moment after it opened. Requiring pointerdown AND pointerup on
+     * the scrim itself makes an accidental close impossible, while a real
+     * "click the dimmed background" still closes it.
+     */
+    let downOnScrim = false;
+    scrim.addEventListener('pointerdown', (e) => { downOnScrim = e.target === scrim; });
+    scrim.addEventListener('pointerup', (e) => {
+      if (!downOnScrim) return;
+      downOnScrim = false;
+      if (e.target === scrim) this.closePanel();
+    });
+    scrim.addEventListener('pointercancel', () => { downOnScrim = false; });
+
     document.getElementById('ui-layer')!.append(scrim);
     if (!state.data.settings.reducedMotion) {
       gsap.from(scrim, { backgroundColor: 'rgba(18,28,26,0)', duration: 0.18, ease: 'power1.out' });
@@ -250,8 +286,10 @@ export class UI {
     this.scrim = scrim;
     this.currentPanel = kind;
     this.invStrip.classList.add('hidden');
-    const focusable = panel.querySelector<HTMLElement>('button, [tabindex]');
-    focusable?.focus?.();
+    // Keep keyboard focus inside the modal, but never move it to a control on
+    // the scrim: focusing a button on open is what used to cause a stray click.
+    panel.setAttribute('role', 'dialog');
+    panel.setAttribute('aria-modal', 'true');
   }
 
   closePanel(silent = false): void {
@@ -340,8 +378,7 @@ export class UI {
       cls: 'dialogue',
     });
     const wrap = el('div', { class: 'dlg-body' });
-    const portrait = el('div', { class: 'dlg-portrait' });
-    portrait.append(el('img', { attrs: { src: `assets/animations/${def.sheet}_sheet.png`, alt: '', style: 'object-fit:none;object-position:-8px -160px;height:128px;width:auto' } }));
+    const portrait = portraitNode(def.sheet, def.speaker);
     const right = el('div', {});
     right.append(
       el('p', { class: 'dlg-speaker', text: def.speaker }),
@@ -379,8 +416,7 @@ export class UI {
       const node = def.nodes[this.dialogueState?.node ?? 'root'] ?? def.nodes.root;
       const { panel, body, foot } = this.panelShell({ title: def.speaker, icon: '💬', cls: 'dialogue' });
       const wrap = el('div', { class: 'dlg-body' });
-      const portrait = el('div', { class: 'dlg-portrait' });
-      portrait.append(el('img', { attrs: { src: `assets/animations/${def.sheet}_sheet.png`, alt: '', style: 'object-fit:none;object-position:-8px -160px;height:128px;width:auto' } }));
+      const portrait = portraitNode(def.sheet, def.speaker);
       const right = el('div', {});
       right.append(el('p', { class: 'dlg-speaker', text: def.speaker }));
       right.append(el('p', { class: 'dlg-text', text: c.reply ?? node.text(state) }));
@@ -831,9 +867,10 @@ export class UI {
       `;
       if (isVisited) {
         g.style.cursor = 'pointer';
-        g.addEventListener('click', () => {
-          if (loc.id === state.location) { this.closePanel(); return; }
-          this.closePanel(true);
+        g.addEventListener('click', (e) => {
+          e.stopPropagation();                        // a node click is a deliberate action
+          if (loc.id === state.location) return;      // already here: nothing to do
+          this.closePanel(true);                      // travelling is the one thing that dismisses the map
           state.moveTo(loc.id, loc.spawn);
           bus.emit(EV.SFX, 'door');
         });
@@ -1036,7 +1073,13 @@ export class UI {
   }
 
   /* ------------------------------------------------------------- keyboard --- */
-  handleKey(key: string): boolean {
+  /** true when the keystroke is an auto-repeat (holding the key down) */
+  private isRepeat(ev?: KeyboardEvent): boolean {
+    return !!ev && (ev.repeat || ((ev as any).repeatCount ?? 0) > 0);
+  }
+
+  handleKey(key: string, ev?: KeyboardEvent): boolean {
+    if (this.isRepeat(ev)) return false;
     const k = key.toLowerCase();
     if (this.currentPanel) {
       if (k === 'escape') { this.closePanel(); return true; }

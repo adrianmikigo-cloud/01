@@ -27,7 +27,16 @@ interface Walker {
 
 const BG_W = 1280;
 const BG_H = 720;
-const PLAYER_SCALE = 0.62;
+/**
+ * Mia is drawn at 1.0 so she fills ~25% of the stage height (the painted
+ * character is 120 px tall inside a 160 px cell), which is the intended
+ * adventurer scale. Rooms are zoomed into the playable area instead of
+ * cropping the world, so her proportions stay identical everywhere.
+ */
+/** 128×160 cells, ~120px of painted body → ~1.3 makes the hero fill ~25 % of the zoomed room view */
+const PLAYER_SCALE = 1.3;
+/** half of the hero's foot footprint, used for bounds + furniture clearance */
+const FOOT_HALF = 24;
 
 export class WorldScene extends Phaser.Scene {
   private bg!: Phaser.GameObjects.Image;
@@ -49,6 +58,8 @@ export class WorldScene extends Phaser.Scene {
   private leaving = false;
   private ready = false;
   private pendingLocation: string | null = null;
+  /** how background pixels map onto the 1280x720 stage for the current room */
+  private plot = { x: 0, y: 0, w: BG_W, h: BG_H };
 
   constructor() { super('World'); }
 
@@ -57,8 +68,8 @@ export class WorldScene extends Phaser.Scene {
     this.bg = this.add.image(BG_W / 2, BG_H / 2, 'bg-keyart').setDisplaySize(BG_W, BG_H).setDepth(0);
     this.dim = this.add.rectangle(BG_W / 2, BG_H / 2, BG_W, BG_H, 0x101c1a, 0).setDepth(50);
 
-    // player
-    this.playerShadow = this.add.ellipse(640, 600, 54, 16, 0x1b1410, 0.32).setDepth(8);
+    // player — origin (0.5, 1) => sprite x/y is the character's feet
+    this.playerShadow = this.add.ellipse(640, 600, 64 * PLAYER_SCALE, 18 * PLAYER_SCALE, 0x1b1410, 0.3).setDepth(8);
     this.player = this.add.sprite(640, 600, 'sheet-hero', 6).setOrigin(0.5, 1).setDepth(10).setScale(PLAYER_SCALE);
     this.player.play('hero-idle-down');
 
@@ -109,7 +120,7 @@ export class WorldScene extends Phaser.Scene {
     kb.on('keydown', (e: KeyboardEvent) => {
       const ui = getUI();
       if (!ui) return;
-      if (ui.handleKey(e.key)) { e.preventDefault(); }
+      if (ui.handleKey(e.key, e)) { e.preventDefault(); }
     });
 
     this.input.on('pointerdown', (p: Phaser.Input.Pointer, over: Phaser.GameObjects.GameObject[]) => {
@@ -121,7 +132,8 @@ export class WorldScene extends Phaser.Scene {
         const hit = over.find((o) => (o as any).getData?.('hotspot'));
         if (hit) return;
       }
-      this.walkTo(p.worldX, p.worldY, false);
+      const pt = this.toWorld(p);
+      this.walkTo(pt.x, pt.y, false);
     });
 
     bus.on('controls:joystick', (v: { x: number; y: number }) => { this.joystick = v; });
@@ -146,7 +158,7 @@ export class WorldScene extends Phaser.Scene {
       this.bg.setDisplaySize(BG_W, BG_H);
       this.applyRoomFocus(loc);
 
-      const pos = spawn ?? loc.spawn;
+      const pos = this.safeSpawn(spawn ?? loc.spawn, loc);
       this.setPlayer(pos.x, pos.y);
       this.buildHotspots(loc);
       this.buildNpcs(loc);
@@ -175,19 +187,39 @@ export class WorldScene extends Phaser.Scene {
   }
 
   /**
-   * Painted rooms are wider than the 1280x720 stage: zoom gently into the
-   * interactive part so furniture stays big and readable on a phone.
+   * Painted rooms are wider than the 1280x720 stage. Instead of cropping the
+   * texture (which would leave every hotspot, wall and door authored in
+   * background pixels pointing at the wrong place) we zoom the camera into the
+   * playable part. World coordinates then equal background coordinates, so the
+   * character, the collision area and every interaction stay aligned.
    */
   private applyRoomFocus(loc: LocationDef): void {
-    if (loc.kind !== 'room') { this.bg.setCrop(); return; }
-    const f = (loc as any).focus ?? { x: 0.5, y: 0.5, zoom: 1.18 };
-    const zoom = f.zoom ?? 1.18;
-    const w = BG_W / zoom;
-    const h = BG_H / zoom;
-    const x = Phaser.Math.Clamp(f.x * BG_W - w / 2, 0, BG_W - w);
-    const y = Phaser.Math.Clamp(f.y * BG_H - h / 2, 0, BG_H - h);
-    this.bg.setCrop(x, y, w, h);
+    const cam = this.cameras.main;
+    const f = (loc as any).focus as { x: number; y: number; zoom?: number } | undefined;
+    if (loc.kind !== 'room' || !f) {
+      cam.setZoom(1);
+      cam.centerOn(BG_W / 2, BG_H / 2);
+    } else {
+      const zoom = f.zoom ?? 1.16;
+      cam.setZoom(zoom);
+      cam.centerOn(
+        Phaser.Math.Clamp(f.x * BG_W, (BG_W / zoom) / 2, BG_W - (BG_W / zoom) / 2),
+        Phaser.Math.Clamp(f.y * BG_H, (BG_H / zoom) / 2, BG_H - (BG_H / zoom) / 2),
+      );
+    }
+    // background now covers exactly the stage, so world == background pixels
+    this.plot = { x: 0, y: 0, w: BG_W, h: BG_H };
     this.bg.setDisplaySize(BG_W, BG_H);
+    this.bg.setPosition(BG_W / 2, BG_H / 2);
+  }
+
+  /** Screen (unsmoothed stage) point -> world point, robust to any camera zoom. */
+  private toWorld(p: Phaser.Input.Pointer): { x: number; y: number } {
+    const cam = this.cameras.main;
+    return {
+      x: (p.x - cam.x) / cam.zoom + cam.scrollX,
+      y: (p.y - cam.y) / cam.zoom + cam.scrollY,
+    };
   }
 
   private showLocationToast(loc: LocationDef): void {
@@ -236,6 +268,9 @@ export class WorldScene extends Phaser.Scene {
         event?.stopPropagation?.();
         this.approachAndUse(obj);
       });
+      // keep the marker usable while the camera is zoomed into a room
+      zone.on('pointerover', () => { zone.setScale(1.02); });
+      zone.on('pointerout', () => { zone.setScale(1); });
       this.hotspots.push({ obj, kind: 'object', ring, marker });
     });
 
@@ -263,9 +298,13 @@ export class WorldScene extends Phaser.Scene {
       zone.on('pointerout', () => { label.setAlpha(0); arrow.setAlpha(1); this.hideHint(); });
       zone.on('pointerdown', (_p: any, _x: any, _y: any, event: Phaser.Types.Input.EventData) => {
         event?.stopPropagation?.();
-        this.walkTo(exit.x, Math.min(exit.y + 40, BG_H - 20), true, () => {
-          interactions.exitTo(exit, this.loc);
-        });
+        // stop just inside the walkable area in front of the doorway, then travel
+        const [bx, by, bw, bh] = this.loc.bounds;
+        const dest = {
+          x: Phaser.Math.Clamp(exit.x, bx + 30, bx + bw - 30),
+          y: Phaser.Math.Clamp(exit.y, by + 12, by + bh - 6),
+        };
+        this.walkTo(dest.x, dest.y, true, () => interactions.exitTo(exit, this.loc));
       });
       this.hotspots.push({ obj: exit, kind: 'exit', ring, marker });
       // keep a gentle idle pulse on exits
@@ -309,7 +348,7 @@ export class WorldScene extends Phaser.Scene {
     (loc.npcs ?? []).forEach((n) => {
       const sheet = this.textures.exists(`sheet-${n.sheet}`) ? n.sheet : 'granny';
       const sprite = this.add.sprite(n.x, n.y, `sheet-${sheet}`, 6)
-        .setOrigin(0.5, 1).setDepth(9).setScale(PLAYER_SCALE);
+        .setOrigin(0.5, 1).setDepth(9).setScale(PLAYER_SCALE * 0.92);
       sprite.play(`${sheet}-idle-${n.dir ?? 'down'}`);
       sprite.setInteractive({ useHandCursor: true });
       const talk = () => {
@@ -336,6 +375,34 @@ export class WorldScene extends Phaser.Scene {
     });
   }
 
+  /**
+   * Spawn points are authored by hand; if one lands on furniture or just
+   * outside the walkable strip, nudge it to the nearest free floor instead of
+   * dropping the character inside a bed or a wall.
+   */
+  private safeSpawn(pos: { x: number; y: number }, loc: LocationDef): { x: number; y: number } {
+    const [bx, by, bw, bh] = loc.bounds;
+    const halfW = FOOT_HALF;
+    const clamp = (x: number, y: number) => ({
+      x: Phaser.Math.Clamp(x, bx + halfW + 6, bx + bw - halfW - 6),
+      y: Phaser.Math.Clamp(y, by + 12, by + bh - 6),
+    });
+    const inside = (x: number, y: number) =>
+      (loc.objects ?? []).some((o) => {
+        if (!o.solid) return false;
+        const [sx, sy, sw, sh] = o.solid;
+        return x > sx - halfW && x < sx + sw + halfW && y > sy && y < sy + sh + 6;
+      });
+    let p = clamp(pos.x, pos.y);
+    if (!inside(p.x, p.y)) return p;
+    // walk forward (down the room) until the floor is clear
+    for (let step = 10; step <= bh; step += 10) {
+      const candidate = clamp(p.x, by + step);
+      if (!inside(candidate.x, candidate.y)) return candidate;
+    }
+    return clamp(pos.x, by + bh - 10);
+  }
+
   /* -------------------------------------------------------------- player - */
   private setPlayer(x: number, y: number): void {
     this.player.setPosition(x, y);
@@ -349,8 +416,10 @@ export class WorldScene extends Phaser.Scene {
 
   private walkTo(x: number, y: number, precise: boolean, onArrive?: () => void): void {
     const [bx, by, bw, bh] = this.loc.bounds;
-    const tx = Phaser.Math.Clamp(x, bx + 10, bx + bw - 10);
-    const ty = Phaser.Math.Clamp(y, by + 10, by + bh - 6);
+    // clamp into the same rectangle movePlayer enforces, otherwise the walk
+    // goal is unreachable and the hero would stop just short of it
+    const tx = Phaser.Math.Clamp(x, bx + FOOT_HALF + 2, bx + bw - FOOT_HALF - 2);
+    const ty = Phaser.Math.Clamp(y, by + 12, by + bh - 4);
     this.target = new Phaser.Math.Vector2(tx, ty);
     (this.target as any).onArrive = onArrive;
     if (!precise && onArrive) (this.target as any).onArrive = onArrive;
@@ -359,16 +428,22 @@ export class WorldScene extends Phaser.Scene {
   private approachAndUse(obj: ObjectDef): void {
     const ui = getUI();
     if (ui?.panelOpen) return;
-    const near = obj.radius ? Math.min(obj.radius, 120) : 80;
     const [bx, by, bw, bh] = this.loc.bounds;
-    const tx = Phaser.Math.Clamp(obj.x, bx + 10, bx + bw - 10);
-    const ty = Phaser.Math.Clamp(Math.min(obj.y + 60, by + bh - 8), by + 10, by + bh - 8);
-    this.walkTo(tx, ty, true, () => {
+    // a comfortable standing spot: below the object when there is floor there,
+    // otherwise straight in front of it, always inside the walkable area
+    const standY = obj.solid
+      ? obj.solid[1] + obj.solid[3] + 12
+      : obj.y + 52;
+    const tx = Phaser.Math.Clamp(obj.x, bx + FOOT_HALF + 4, bx + bw - FOOT_HALF - 4);
+    const ty = Phaser.Math.Clamp(standY, by + 12, by + bh - 4);
+    const alreadyThere = Phaser.Math.Distance.Between(this.player.x, this.player.y, tx, ty) < 46;
+    const use = () => {
       this.showHint('');
       interactions.inspect(obj, this.loc);
       this.refreshHotspots();
-    });
-    void near;
+    };
+    if (alreadyThere) { use(); return; }
+    this.walkTo(tx, ty, true, use);
   }
 
   private refreshHotspots(): void {
@@ -396,7 +471,7 @@ export class WorldScene extends Phaser.Scene {
         best = {
           dist: d,
           action: () => {
-            if (h.kind === 'exit') this.walkTo(o.x, Math.min(o.y + 40, BG_H - 20), true, () => interactions.exitTo(h.obj as ExitDef, this.loc));
+            if (h.kind === 'exit') this.walkTo(o.x, o.y + 40, true, () => interactions.exitTo(h.obj as ExitDef, this.loc));
             else if (o.kind === 'npc') {
               const n = this.npcs.find((x) => x.name === o.label || x.id === o.id);
               n ? n.onClick() : interactions.inspect(o, this.loc);
@@ -409,7 +484,8 @@ export class WorldScene extends Phaser.Scene {
       const d = Phaser.Math.Distance.Between(px, py, n.sprite.x, n.sprite.y);
       if (!best || d < (best as any).dist) best = { dist: d, action: () => n.onClick() };
     });
-    if (best && (best as any).dist < 420) (best as any).action();
+    // only interact with what is actually in arm's reach; otherwise repeat the quest hint
+    if (best && (best as any).dist < 150) (best as any).action();
     else {
       const cur = state.currentObjective();
       ui?.setHint(cur ? `Hint: ${cur.text}` : 'Look around — anything with a ring can be examined.');
@@ -428,6 +504,12 @@ export class WorldScene extends Phaser.Scene {
     const dt = delta / 1000;
     const ui = getUI();
     const blocked = !!ui?.panelOpen;
+    // a panel opening cancels a pending click-to-walk, so closing it never
+    // makes the hero suddenly set off towards an old destination
+    if (blocked && this.target) {
+      this.target = null;
+      this.player.play(`hero-idle-${this.faceDir()}`, true);
+    }
 
     // keyboard movement
     let ix = 0;
@@ -518,20 +600,53 @@ export class WorldScene extends Phaser.Scene {
     return d && ['down', 'up', 'left', 'right'].includes(d) ? d : 'down';
   }
 
+  /** Axis-by-axis move that respects the walkable area and furniture blockers. */
   private movePlayer(x: number, y: number, dx: number, dy: number, time: number): void {
     const [bx, by, bw, bh] = this.loc.bounds;
-    const cx = Phaser.Math.Clamp(x, bx + 18, bx + bw - 18);
-    const cy = Phaser.Math.Clamp(y, by + 14, by + bh - 4);
-    const moving = Math.abs(this.player.x - cx) > 0.1 || Math.abs(this.player.y - cy) > 0.1;
-    this.player.x = cx;
-    this.player.y = cy;
-    if (moving) {
+    const halfW = FOOT_HALF;                // half of the character's footprint
+    const minX = bx + halfW;
+    const maxX = bx + bw - halfW;
+    const minY = by + 10;
+    const maxY = by + bh - 4;
+
+    let nx = Phaser.Math.Clamp(x, minX, maxX);
+    let ny = Phaser.Math.Clamp(y, minY, maxY);
+
+    // walls / furniture: test each axis separately so the player slides along
+    // an obstacle instead of sticking to it
+    const blocked = (px: number, py: number) =>
+      (this.loc.objects ?? []).some((o) => {
+        if (!o.solid) return false;
+        const [sx, sy, sw, sh] = o.solid;
+        return px > sx - halfW && px < sx + sw + halfW && py > sy && py < sy + sh + 6;
+      });
+
+    if (blocked(nx, this.player.y)) nx = this.player.x;
+    if (blocked(nx, ny)) ny = this.player.y;
+    if (blocked(nx, ny)) nx = this.player.x;
+
+    const moved = Math.abs(this.player.x - nx) > 0.1 || Math.abs(this.player.y - ny) > 0.1;
+    this.player.x = nx;
+    this.player.y = ny;
+
+    if (moved) {
       const dir = this.dirFromDelta(dx, dy);
       this.player.play(`hero-walk-${dir}`, true);
       this.walkTime += 1;
       if (this.walkTime % 16 === 0) bus.emit(EV.SFX, 'step');
       if (this.walkTime % 4 === 0) state.setPlayerPos(this.player.x, this.player.y, dir as any);
     }
+    // did a click-to-walk path get stuck against furniture? give up cleanly
+    if (this.target && !moved && (Math.abs(dx) > 0.1 || Math.abs(dy) > 0.1)) {
+      const d = Phaser.Math.Distance.Between(this.player.x, this.player.y, this.target.x, this.target.y);
+      if (d > 10) {
+        const cb = (this.target as any).onArrive as (() => void) | undefined;
+        this.target = null;
+        this.player.play(`hero-idle-${this.faceDir()}`, true);
+        void cb; // blocked short of the target: stay put, do not fire the action
+      }
+    }
     void time;
   }
+
 }

@@ -4,7 +4,14 @@ import { ITEMS } from '../data/items';
 import { bus, EV } from '../EventBus';
 import { sfx } from '../../systems/Audio';
 
-const SHEETS = ['hero', 'granny', 'oskar', 'klara', 'gardener', 'child'];
+/**
+ * Playable character + NPCs. `hero` is the canonical main-character asset from
+ * the characters library (public/assets/characters/hero.png); the rest are NPC
+ * sheets in the same 8x4 format.
+ */
+const PLAYER_SHEET = { key: 'hero', url: 'assets/characters/hero.png' };
+const NPC_SHEETS = ['granny', 'oskar', 'klara', 'gardener', 'child'];
+const SHEETS = ['hero', ...NPC_SHEETS];
 
 /**
  * Loads every painted asset, then hands control to the title screen.
@@ -26,8 +33,14 @@ export class BootScene extends Phaser.Scene {
     });
     this.load.image('bg-keyart', 'assets/backgrounds/keyart-title.webp');
 
-    // character sprite sheets (8 frames across, 4 directions down)
-    SHEETS.forEach((id) => {
+    // main character — original asset from the characters library
+    if (!this.textures.exists(`sheet-${PLAYER_SHEET.key}`)) {
+      this.load.spritesheet(`sheet-${PLAYER_SHEET.key}`, PLAYER_SHEET.url, {
+        frameWidth: 128, frameHeight: 160,
+      });
+    }
+    // NPC sprite sheets (8 frames across, 4 directions down)
+    NPC_SHEETS.forEach((id) => {
       if (!this.textures.exists(`sheet-${id}`)) {
         this.load.spritesheet(`sheet-${id}`, `assets/animations/${id}_sheet.png`, {
           frameWidth: 128, frameHeight: 160,
