@@ -120,27 +120,37 @@ check('every model sheet image loads a distinct file',
 check('every character has an expression study', document.querySelectorAll('#profiles .expression-block').length === 5);
 check('expression studies have their own art', [...document.querySelectorAll('.expression-media img')].every((i) => !!i.getAttribute('src')));
 const propCards = document.querySelectorAll('#propGrid .prop-card');
-check('6 prop cards', propCards.length === 6, String(propCards.length));
+check('7 prop cards', propCards.length === 7, String(propCards.length));
 check('props are credited to owners', [...propCards].every((c) => c.querySelector('.prop-owner')?.textContent.trim()));
 check('poster rendered in hero', !!document.querySelector('#posterFrame img'));
 const vehCards = document.querySelectorAll('#vehicleGrid .vehicle-card');
-check('2 vehicle designs', vehCards.length === 2, String(vehCards.length));
+check('3 vehicle designs', vehCards.length === 3, String(vehCards.length));
 check('vehicles have their own art', [...document.querySelectorAll('.vehicle-media img')].every((i) => !!i.getAttribute('src')));
+
+/* -------------------- supplied photographic reference -------------------- */
+const refCards = [...document.querySelectorAll('#referenceBlock .reference-card')];
+check('3 reference plates', refCards.length === 3, String(refCards.length));
+const refSrcs = refCards.map((c) => c.querySelector('img')?.getAttribute('src') || '');
+check('the supplied stadium photograph is on the page', refSrcs.some((s) => s.includes('reference-national-stadium-aerial.jpg'
+)), refSrcs.join(' '));
+check('reference cards are labelled with their source',
+  refCards.every((c) => (c.querySelector('.reference-tag')?.textContent || '').length > 3));
+check('the stadium photograph also appears in the gallery', !!document.querySelector('.tile img[src*="reference-national-stadium-aerial.jpg"]'));
 
 /* ------------------------------- locations ------------------------------- */
 const locs = document.querySelectorAll('#locationGrid .location-card');
-check('17 location cards', locs.length === 17, String(locs.length));
+check('20 location cards', locs.length === 20, String(locs.length));
 check('every location has a name + role', [...locs].every((l) => l.querySelector('.location-name')?.textContent && l.querySelector('.location-role')?.textContent));
 
 /* --------------------------------- scenes -------------------------------- */
 const scenes = document.querySelectorAll('#sceneList .scene');
 const scenesReady = [...scenes].filter((s) => s.querySelector('img'));
 const scenesPending = [...scenes].filter((s) => s.querySelector('.is-pending'));
-check('9 scene illustrations', scenes.length === 9, String(scenes.length));
+check('12 scene illustrations', scenes.length === 12, String(scenes.length));
 check('no scene is left in production', scenesPending.length === 0, String(scenesPending.length) + ' pending');
 check(
   'every scene is its own separate file',
-  new Set(scenesReady.map((s) => s.querySelector('img').getAttribute('src'))).size === 9
+  new Set(scenesReady.map((s) => s.querySelector('img').getAttribute('src'))).size === 12
 );
 
 /* ----------------------------- development ------------------------------- */
@@ -151,10 +161,10 @@ check(
   'each style study is a separate image',
   new Set([...styleCards].map((s) => s.querySelector('img').getAttribute('src'))).size === 10
 );
-check('2 concept art studies', document.querySelectorAll('#conceptGrid .duo-card').length === 2);
+check('3 concept art studies', document.querySelectorAll('#conceptGrid .duo-card').length === 3);
 check('concept art is all painted', document.querySelectorAll('#conceptGrid .is-pending').length === 0);
 check('no broken concept art images', [...document.querySelectorAll('#conceptGrid img')].every((i) => !!i.getAttribute('src')));
-check('reference plate present', document.querySelectorAll('#referenceBlock .reference-card').length === 1);
+check('reference plates present', document.querySelectorAll('#referenceBlock .reference-card').length === 3);
 check('2 behind-the-scenes entries', document.querySelectorAll('#processLayout .process-layout').length === 2);
 check('process steps rendered', document.querySelectorAll('#processLayout .process-steps li').length === 9);
 

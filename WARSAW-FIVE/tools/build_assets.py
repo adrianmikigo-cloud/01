@@ -83,7 +83,8 @@ def main() -> int:
         print("assets/img missing", file=sys.stderr)
         return 1
     manifest: dict[str, dict] = {}
-    files = sorted(p for p in IMG.rglob("*.png"))
+    patterns = ("*.png", "*.jpg", "*.jpeg")
+    files = sorted(p for pat in patterns for p in IMG.rglob(pat))
     for src in files:
         key = str(rel(src))
         ratio = (4, 5) if key.startswith(("characters/portraits/", "characters/full-body/")) else None
