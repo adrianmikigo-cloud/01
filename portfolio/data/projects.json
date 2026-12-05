@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T14:50:00.754Z",
+  "generatedAt": "2026-12-05T13:54:19.875Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 39,
+    "totalDetected": 38,
     "publishedCount": 37,
-    "unpublishedCount": 2,
-    "thumbnailsCount": 39,
+    "unpublishedCount": 1,
+    "thumbnailsCount": 38,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -59,6 +59,28 @@
     ]
   },
   "projects": [
+    {
+      "id": "flow-motywacja-wewnetrzna",
+      "title": "W strefie przepływu (flow) — Projekt Edukacyjny (3 wersje)",
+      "category": "education",
+      "folder": "FLOW-MOTYWACJA-WEWNETRZNA",
+      "url": "https://adrianmikigo-cloud.github.io/01/FLOW-MOTYWACJA-WEWNETRZNA/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/FLOW-MOTYWACJA-WEWNETRZNA",
+      "thumbnail": "portfolio/thumbnails/flow-motywacja.jpg",
+      "thumbnailFallback": "portfolio/thumbnails/flow-motywacja.jpg",
+      "description": "Kompletny projekt edukacyjny (3 warianty prezentacji po ~9 min: Naukowa, Warsztatowa, Nowoczesna), cele SMART, ćwiczenie praktyczne i materiały PDF."
+    },
+    {
+      "id": "cinematic-animations-10-shots",
+      "title": "Warsaw City Centre — 10 Cinematic Animations",
+      "category": "video",
+      "folder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "url": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/CINEMATIC_ANIMATIONS_10_SHOTS",
+      "thumbnail": "portfolio/thumbnails/cinematic-animations-10-shots.jpg",
+      "thumbnailFallback": "portfolio/thumbnails/cinematic-animations-10-shots.jpg",
+      "description": "10 separate Full HD (1920x1080, 16:9, 24fps) cinematic camera movement clips rendered from the Warsaw City Centre aerial photograph."
+    },
     {
       "folder": "anna-mikulewicz-website",
       "displayCode": "ANNA-MIKULEWICZ-WEBSITE",
@@ -218,156 +240,6 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-02T17:57:50Z"
-    },
-    {
-      "folder": "CINEMATIC_ANIMATIONS_10_SHOTS",
-      "displayCode": "CINEMATIC_ANIMATIONS_10_SHOTS",
-      "title": "Warsaw City Centre — Kompletna Strona Projektu (10 Animacji + Style 4K)",
-      "description": "10 separate Full HD (1920 × 1080, 16:9, 24 fps, 7.0 s) cinematic camera movement clips generated from the repository's Warsaw City Centre aerial photograph (WARSAW_4K_STYLES/00_SOURCE_original.jpg and its 4K 16:9 master…",
-      "url": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/",
-      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/CINEMATIC_ANIMATIONS_10_SHOTS",
-      "thumbnail": "portfolio/thumbnails/CINEMATIC_ANIMATIONS_10_SHOTS.webp",
-      "thumbnailFallback": "portfolio/thumbnails/CINEMATIC_ANIMATIONS_10_SHOTS.jpg",
-      "hasThumbnail": true,
-      "entryFile": "index.html",
-      "redirectTarget": null,
-      "technologies": [
-        "HTML5",
-        "CSS3",
-        "JavaScript",
-        "JSON Data"
-      ],
-      "features": [
-        "Responsywny design",
-        "Odtwarzacz multimediów i sesji"
-      ],
-      "featureDetails": [
-        {
-          "name": "Responsywny design",
-          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
-        },
-        {
-          "name": "Odtwarzacz multimediów i sesji",
-          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
-        }
-      ],
-      "structure": [
-        {
-          "name": "frames/",
-          "type": "dir",
-          "fileCount": 20,
-          "sizeKB": 9673,
-          "children": [
-            "01_SLOW_CINEMATIC_ZOOM_IN_end.jpg",
-            "01_SLOW_CINEMATIC_ZOOM_IN_start.jpg",
-            "02_EXTREME_DETAIL_ZOOM_end.jpg",
-            "02_EXTREME_DETAIL_ZOOM_start.jpg",
-            "03_CINEMATIC_CROP_IN_end.jpg",
-            "03_CINEMATIC_CROP_IN_start.jpg",
-            "04_DOLLY_IN_CAMERA_end.jpg",
-            "04_DOLLY_IN_CAMERA_start.jpg"
-          ]
-        },
-        {
-          "name": "00_SOURCE_original.jpg",
-          "type": "file",
-          "sizeKB": 443
-        },
-        {
-          "name": "01_SLOW_CINEMATIC_ZOOM_IN.mp4",
-          "type": "file",
-          "sizeKB": 4418
-        },
-        {
-          "name": "02_EXTREME_DETAIL_ZOOM.mp4",
-          "type": "file",
-          "sizeKB": 2880
-        },
-        {
-          "name": "03_CINEMATIC_CROP_IN.mp4",
-          "type": "file",
-          "sizeKB": 4328
-        },
-        {
-          "name": "04_DOLLY_IN_CAMERA.mp4",
-          "type": "file",
-          "sizeKB": 4194
-        },
-        {
-          "name": "05_CINEMATIC_PAN.mp4",
-          "type": "file",
-          "sizeKB": 2667
-        },
-        {
-          "name": "06_TILT_UP.mp4",
-          "type": "file",
-          "sizeKB": 2874
-        },
-        {
-          "name": "07_WINDOW_FOCUS.mp4",
-          "type": "file",
-          "sizeKB": 3976
-        },
-        {
-          "name": "08_2_5D_PARALLAX.mp4",
-          "type": "file",
-          "sizeKB": 5081
-        },
-        {
-          "name": "09_CINEMATIC_REVEAL.mp4",
-          "type": "file",
-          "sizeKB": 3174
-        },
-        {
-          "name": "10_FINAL_HERO_SHOT.mp4",
-          "type": "file",
-          "sizeKB": 4548
-        },
-        {
-          "name": "CONTACT_SHEET.jpg",
-          "type": "file",
-          "sizeKB": 903
-        },
-        {
-          "name": "index.html",
-          "type": "file",
-          "sizeKB": 9
-        },
-        {
-          "name": "prompts.json",
-          "type": "file",
-          "sizeKB": 2
-        },
-        {
-          "name": "README.md",
-          "type": "file",
-          "sizeKB": 2
-        },
-        {
-          "name": "render_10_shots.py",
-          "type": "file",
-          "sizeKB": 12
-        },
-        {
-          "name": "settings.json",
-          "type": "file",
-          "sizeKB": 1
-        }
-      ],
-      "stats": {
-        "htmlFiles": 1,
-        "cssFiles": 0,
-        "jsFiles": 0,
-        "jsonFiles": 2,
-        "totalFiles": 37,
-        "totalSizeKB": 49185,
-        "subpages": 1
-      },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
-      "lastUpdated": "2026-12-05T14:37:44Z"
     },
     {
       "folder": "g001",
@@ -1130,7 +1002,7 @@
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T15:47:49+01:00"
+      "lastUpdated": "2026-12-05T14:14:31+01:00"
     },
     {
       "folder": "LokiStudio",

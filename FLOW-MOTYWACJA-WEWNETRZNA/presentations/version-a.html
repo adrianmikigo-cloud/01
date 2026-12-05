@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wersja A (Naukowa) — W strefie przepływu (flow)</title>
+  <style>
+    :root {
+      --bg: #f6f8fc;
+      --surface: #ffffff;
+      --ink: #14213d;
+      --muted: #4a5568;
+      --accent: #1a56a0;
+      --accent-soft: #e6effa;
+      --border: #d8e1ee;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: var(--bg); color: var(--ink); height: 100dvh; display: flex; flex-direction: column;
+    }
+    header.topbar {
+      display: flex; justify-content: space-between; align-items: center; padding: 10px 20px;
+      background: var(--surface); border-bottom: 1px solid var(--border); font-size: 0.9rem;
+    }
+    .topbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .stage {
+      flex: 1; display: flex; align-items: center; justify-content: center; padding: 20px; overflow: hidden;
+    }
+    .slide {
+      display: none; width: 100%; max-width: 1040px; min-height: 520px; background: var(--surface);
+      border: 1px solid var(--border); border-left: 8px solid var(--accent); border-radius: 10px;
+      padding: 44px 52px; box-shadow: 0 12px 32px rgba(20,33,61,0.06); flex-direction: column; justify-content: center;
+    }
+    .slide.active { display: flex; }
+    .tag { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    h1, h2 { font-family: Georgia, 'Times New Roman', serif; margin: 0 0 18px; line-height: 1.2; }
+    h1 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); }
+    h2 { font-size: clamp(1.5rem, 2.8vw, 2.2rem); }
+    p, li { font-size: 1.08rem; line-height: 1.55; color: var(--muted); }
+    ul { padding-left: 22px; margin: 8px 0; }
+    li { margin-bottom: 8px; }
+    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; align-items: center; }
+    .box { background: var(--accent-soft); padding: 16px 20px; border-radius: 8px; border-left: 4px solid var(--accent); }
+    .controls {
+      display: flex; justify-content: space-between; align-items: center; padding: 12px 20px;
+      background: var(--surface); border-top: 1px solid var(--border); gap: 12px; flex-wrap: wrap;
+    }
+    button {
+      background: var(--accent); color: #fff; border: 0; padding: 8px 16px; border-radius: 6px;
+      cursor: pointer; font-weight: 600; font-size: 0.92rem;
+    }
+    button.secondary { background: var(--accent-soft); color: var(--accent); }
+    .script-panel {
+      background: #0f172a; color: #e2e8f0; padding: 14px 20px; font-size: 0.95rem; line-height: 1.5;
+      display: none; border-top: 2px solid var(--accent);
+    }
+    .script-panel.open { display: block; }
+    @media (max-width: 760px) {
+      .slide { padding: 24px 20px; min-height: auto; }
+      .grid2 { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div><strong>Wersja A · Naukowa i Profesjonalna</strong> · Czas: 9:00 min</div>
+    <div style="display:flex;gap:14px;align-items:center;">
+      <a href="../pdf/Prezentacja_Flow_Wersja_A.pdf" target="_blank">PDF ↗</a>
+      <a href="../index.html">← Powrót</a>
+    </div>
+  </header>
+
+  <main class="stage" id="stage">
+    <section class="slide active" data-time="0:40" data-script="Dzień dobry. Dziś przedstawię projekt edukacyjny poświęcony stanowi przepływu, czyli flow, oraz temu, jak świadomie projektować warunki dla głębokiej motywacji wewnętrznej. Opieram się na badaniach Mihálya Csíkszentmihályiego oraz Samiego Abuhamdeha z 2012 roku.">
+      <div class="tag">Slajd 01 / 11 · 0:40</div>
+      <h1>W strefie przepływu (flow)</h1>
+      <p style="font-size:1.25rem;color:var(--ink);">Jak projektować warunki dla głębokiej motywacji wewnętrznej?</p>
+      <div class="box" style="margin-top:20px;">Podstawa: Abuhamdeh, S., &amp; Csikszentmihalyi, M. (2012). <em>Personality and Social Psychology Bulletin</em>.</div>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Zacznijmy od prostego pytania: dlaczego jednego dnia potrafimy pracować w pełnym skupieniu przez dwie godziny, a innego rozpraszamy się po pięciu minutach? Kluczem nie jest sama silna wola, lecz relacja między trudnością zadania, naszymi umiejętnościami i strukturą środowiska.">
+      <div class="tag">Slajd 02 / 11 · 0:45</div>
+      <h2>Problem badawczy i codzienny</h2>
+      <p>Dlaczego czasami potrafimy przez długi czas pracować z pełnym zaangażowaniem, a innym razem trudno nam skupić się nawet przez kilka minut?</p>
+      <ul>
+        <li>Brak jasnego celu i informacji zwrotnej obniża zaangażowanie.</li>
+        <li>Niedopasowanie trudności zadania wywołuje nudę lub niepokój.</li>
+      </ul>
+    </section>
+
+    <section class="slide" data-time="0:50" data-script="Mihály Csíkszentmihályi zdefiniował flow jako stan optymalnego doświadczenia. Osoba w stanie flow doświadcza głębokiej koncentracji, poczucia kontroli nad działaniem, zatracenia poczucia upływu czasu oraz wewnętrznej satysfakcji z samego procesu.">
+      <div class="tag">Slajd 03 / 11 · 0:50</div>
+      <h2>Czym jest stan flow?</h2>
+      <ul>
+        <li><strong>Głęboka koncentracja</strong> na jednym, aktualnym zadaniu.</li>
+        <li><strong>Poczucie kontroli</strong> nad przebiegiem działania.</li>
+        <li><strong>Zmienione poczucie czasu</strong> — godziny mijają jak minuty.</li>
+        <li><strong>Autoteliczność</strong> — czynność staje się nagrodą sama w sobie.</li>
+      </ul>
+    </section>
+
+    <section class="slide" data-time="0:50" data-script="W psychologii odróżniamy motywację zewnętrzną — działanie dla oceny, pieniędzy czy uniknięcia kary — od motywacji wewnętrznej, gdy działamy z ciekawości i przyjemności. Badania Abuhamdeha i Csíkszentmihályiego pokazują, że w czynnościach motywowanych wewnętrznie to właśnie odpowiednie wyzwanie najsilniej podnosi przyjemność.">
+      <div class="tag">Slajd 04 / 11 · 0:50</div>
+      <h2>Motywacja wewnętrzna vs zewnętrzna</h2>
+      <div class="grid2">
+        <div class="box"><strong>Motywacja wewnętrzna</strong><br/>Działamy, ponieważ samo zadanie jest interesujące, rozwijające i daje satysfakcję.</div>
+        <div class="box" style="background:#f1f5f9;border-color:#64748b;"><strong>Motywacja zewnętrzna</strong><br/>Działamy dla nagrody, oceny lub uniknięcia konsekwencji.</div>
+      </div>
+    </section>
+
+    <section class="slide" data-time="1:00" data-script="Ten wykres pokazuje zależność między umiejętnościami a wyzwaniem. Gdy zadanie jest zbyt łatwe wobec naszych kompetencji, pojawia się nuda. Gdy jest zbyt trudne — lęk i frustracja. Strefa flow znajduje się w kanale równowagi, gdzie wyzwanie jest nieco powyżej obecnych umiejętności.">
+      <div class="tag">Slajd 05 / 11 · 1:00</div>
+      <h2>Wyzwanie a umiejętności (Kanał Flow)</h2>
+      <div class="grid2">
+        <svg viewBox="0 0 360 240" style="width:100%;max-width:360px;background:#f8fafc;border:1px solid var(--border);border-radius:8px;">
+          <line x1="40" y1="200" x2="330" y2="200" stroke="#334155" stroke-width="2"/>
+          <line x1="40" y1="200" x2="40" y2="20" stroke="#334155" stroke-width="2"/>
+          <polygon points="40,200 280,20 330,20 330,70 90,200" fill="#dbeafe" stroke="#1a56a0" stroke-width="2"/>
+          <text x="185" y="225" font-size="12" fill="#334155" text-anchor="middle">Umiejętności →</text>
+          <text x="16" y="110" font-size="12" fill="#334155" transform="rotate(-90 16,110)" text-anchor="middle">Wyzwanie →</text>
+          <text x="115" y="70" font-size="13" font-weight="bold" fill="#b91c1c">Niepokój / Stres</text>
+          <text x="185" y="120" font-size="14" font-weight="bold" fill="#1a56a0" transform="rotate(-35 185,120)">STREFA FLOW</text>
+          <text x="235" y="175" font-size="13" font-weight="bold" fill="#64748b">Nuda</text>
+        </svg>
+        <ul>
+          <li><strong>Zbyt łatwe zadanie</strong> → nuda i spadek uwagi.</li>
+          <li><strong>Zbyt trudne zadanie</strong> → frustracja i niepokój.</li>
+          <li><strong>Dopasowane wyzwanie</strong> → szansa na wejście w flow.</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:50" data-script="Aby wejść w flow, potrzebujemy sześciu warunków: jasno określonego celu, dopasowanej trudności, szybkiej informacji zwrotnej, koncentracji na jednym zadaniu, ograniczenia rozpraszaczy oraz poczucia kontroli nad działaniem.">
+      <div class="tag">Slajd 06 / 11 · 0:50</div>
+      <h2>Warunki sprzyjające flow</h2>
+      <ul>
+        <li>Jasno określony cel na daną sesję pracy.</li>
+        <li>Odpowiednio dobrany poziom trudności.</li>
+        <li>Szybka informacja zwrotna (wiesz, czy robisz postęp).</li>
+        <li>Koncentracja na jednym zadaniu i ograniczenie rozpraszaczy.</li>
+        <li>Poczucie kontroli nad sposobem wykonania zadania.</li>
+      </ul>
+    </section>
+
+    <section class="slide" data-time="0:55" data-script="Jasny cel najłatwiej zaprojektować metodą SMART: konkretny, mierzalny, osiągalny, istotny i określony w czasie. Zamiast ogólnego 'chcę się lepiej uczyć', formułujemy cel: przez najbliższe 14 dni codziennie 30 minut biologii i minimum 10 zadań, z tygodniowym testem postępów.">
+      <div class="tag">Slajd 07 / 11 · 0:55</div>
+      <h2>Cele SMART w praktyce</h2>
+      <p><strong>S</strong>pecific · <strong>M</strong>easurable · <strong>A</strong>chievable · <strong>R</strong>elevant · <strong>T</strong>ime-bound</p>
+      <div class="box" style="margin-top:10px;">
+        <strong>Zły cel:</strong> „Chcę się lepiej uczyć.”<br/>
+        <strong>Cel SMART:</strong> „Przez najbliższe 14 dni będę codziennie uczyć się biologii przez 30 minut, rozwiązując minimum 10 zadań, a postępy sprawdzę po każdym tygodniu.”
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:50" data-script="Teorię przekładamy na 8-krokowy protokół wejścia w flow: wybieramy jedno zadanie, ustalamy cel, kalibrujemy trudność, dzielimy pracę na etapy, usuwamy rozpraszacze, ustawiamy czas skupienia, monitorujemy feedback i na końcu oceniamy zaangażowanie.">
+      <div class="tag">Slajd 08 / 11 · 0:50</div>
+      <h2>Protokół wejścia w flow (8 kroków)</h2>
+      <div class="grid2">
+        <ol style="margin:0;">
+          <li>Wybierz jedno konkretne zadanie.</li>
+          <li>Określ mierzalny cel.</li>
+          <li>Dopasuj trudność do umiejętności.</li>
+          <li>Podziel zadanie na etapy.</li>
+        </ol>
+        <ol start="5" style="margin:0;">
+          <li>Usuń rozpraszacze z otoczenia.</li>
+          <li>Ustal stały czas skupienia.</li>
+          <li>Monitoruj szybką informację zwrotną.</li>
+          <li>Oceń zaangażowanie po zakończeniu.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:50" data-script="Proponuję krótkie ćwiczenie: wybierzcie jedno zadanie na dziś, oceńcie swoje umiejętności w skali 1–10 i dopasujcie trudność tak, by nie było ani za łatwe, ani przytłaczające. Następnie zapiszcie jeden cel SMART i usuńcie jeden główny rozpraszacz.">
+      <div class="tag">Slajd 09 / 11 · 0:50</div>
+      <h2>Ćwiczenie praktyczne (3 minuty)</h2>
+      <ol>
+        <li>Wybierz jedno konkretne zadanie do wykonania dziś.</li>
+        <li>Oceń swoje umiejętności (1–10) i trudność zadania (1–10).</li>
+        <li>Skalibruj wyzwanie (podnieś poprzeczkę lub podziel na mniejsze kroki).</li>
+        <li>Zapisz jeden cel SMART i wskaż 1 rozpraszacz do usunięcia.</li>
+      </ol>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Podsumowując: flow nie jest dziełem przypadku. Możemy projektować warunki, które mu sprzyjają — dopasowując wyzwanie do umiejętności, stawiając jasne cele i dbając o informację zwrotną. Dziękuję za uwagę.">
+      <div class="tag">Slajd 10 / 11 · 0:45</div>
+      <h2>Podsumowanie</h2>
+      <ul>
+        <li>Flow nie jest przypadkowe — można projektować warunki, które mu sprzyjają.</li>
+        <li>Wyzwanie powinno być dopasowane do umiejętności.</li>
+        <li>Jasny cel i informacja zwrotna utrzymują zaangażowanie.</li>
+      </ul>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Na zakończenie przedstawiam bibliografię naukową, na której oparto prezentację, w tym kluczową pracę Abuhamdeha i Csíkszentmihályiego z 2012 roku. Zapraszam do pytań.">
+      <div class="tag">Slajd 11 / 11 · 0:45</div>
+      <h2>Źródła i bibliografia</h2>
+      <ul>
+        <li>Abuhamdeh, S., &amp; Csikszentmihalyi, M. (2012). The importance of challenge for the enjoyment of intrinsically motivated, goal-directed activities. <em>Personality and Social Psychology Bulletin</em>, 38(3), 317–330.</li>
+        <li>Csikszentmihalyi, M. (1990). <em>Flow: The Psychology of Optimal Experience</em>. Harper &amp; Row.</li>
+        <li>Ryan, R. M., &amp; Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation. <em>American Psychologist</em>, 55(1), 68–78.</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="script-panel" id="scriptPanel"></div>
+
+  <footer class="controls">
+    <div style="display:flex;gap:8px;">
+      <button onclick="prev()">← Poprzedni</button>
+      <button onclick="next()">Następny →</button>
+    </div>
+    <div id="counter" style="font-weight:600;">Slajd 1 / 11 · 0:40</div>
+    <div style="display:flex;gap:8px;">
+      <button class="secondary" onclick="toggleScript()">Scenariusz mówiony</button>
+      <button class="secondary" onclick="toggleFS()">Pełny ekran</button>
+    </div>
+  </footer>
+
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    let idx = 0;
+    const counter = document.getElementById('counter');
+    const scriptPanel = document.getElementById('scriptPanel');
+    function show(n) {
+      idx = Math.max(0, Math.min(slides.length - 1, n));
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      const cur = slides[idx];
+      counter.textContent = `Slajd ${idx + 1} / ${slides.length} · ${cur.dataset.time}`;
+      scriptPanel.textContent = cur.dataset.script;
+    }
+    function next() { show(idx + 1); }
+    function prev() { show(idx - 1); }
+    function toggleScript() { scriptPanel.classList.toggle('open'); }
+    function toggleFS() {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+      else document.exitFullscreen();
+    }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === ' ') next();
+      if (e.key === 'ArrowLeft') prev();
+    });
+    show(0);
+  </script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wersja B (Warsztatowa) — W strefie przepływu (flow)</title>
+  <style>
+    :root {
+      --bg: #1c1a17;
+      --surface: #26231e;
+      --ink: #f5f0e6;
+      --muted: #c2b9a7;
+      --accent: #e8a838;
+      --border: #3b352c;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif;
+      background: var(--bg); color: var(--ink); height: 100dvh; display: flex; flex-direction: column;
+    }
+    header.topbar {
+      display: flex; justify-content: space-between; align-items: center; padding: 10px 20px;
+      background: var(--surface); border-bottom: 1px solid var(--border); font-size: 0.9rem;
+    }
+    .topbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
+    .stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 20px; overflow: hidden; }
+    .slide {
+      display: none; width: 100%; max-width: 1040px; min-height: 520px; background: var(--surface);
+      border: 1px solid var(--border); border-top: 6px solid var(--accent); border-radius: 14px;
+      padding: 40px 48px; flex-direction: column; justify-content: center;
+    }
+    .slide.active { display: flex; }
+    .tag { font-size: 0.82rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+    h1, h2 { margin: 0 0 16px; line-height: 1.2; }
+    h1 { font-size: clamp(1.8rem, 3.6vw, 2.7rem); }
+    h2 { font-size: clamp(1.45rem, 2.8vw, 2.15rem); }
+    p, li { font-size: 1.06rem; line-height: 1.55; color: var(--muted); }
+    .pill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; margin-top: 12px; }
+    .pill { background: #1c1a17; border: 1px solid var(--border); border-radius: 10px; padding: 14px 16px; }
+    .pill strong { color: var(--accent); display: block; margin-bottom: 4px; }
+    .controls {
+      display: flex; justify-content: space-between; align-items: center; padding: 12px 20px;
+      background: var(--surface); border-top: 1px solid var(--border); gap: 12px; flex-wrap: wrap;
+    }
+    button {
+      background: var(--accent); color: #1c1a17; border: 0; padding: 8px 16px; border-radius: 6px;
+      cursor: pointer; font-weight: 700; font-size: 0.92rem;
+    }
+    button.secondary { background: #332e26; color: var(--ink); }
+    .script-panel {
+      background: #11100e; color: #f5f0e6; padding: 14px 20px; font-size: 0.95rem; line-height: 1.5;
+      display: none; border-top: 2px solid var(--accent);
+    }
+    .script-panel.open { display: block; }
+    @media (max-width: 760px) { .slide { padding: 24px 20px; min-height: auto; } }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div><strong>Wersja B · Warsztatowa i Praktyczna</strong> · Czas: 9:00 min</div>
+    <div style="display:flex;gap:14px;align-items:center;">
+      <a href="../pdf/Prezentacja_Flow_Wersja_B.pdf" target="_blank">PDF ↗</a>
+      <a href="../index.html">← Powrót</a>
+    </div>
+  </header>
+
+  <main class="stage">
+    <section class="slide active" data-time="0:35" data-script="Cześć! Dziś nie będzie suchej teorii — zrobimy krótki, praktyczny warsztat o tym, jak świadomie wchodzić w stan głębokiego skupienia, czyli flow, i jak projektować swoje zadania, żeby chciało się je robić.">
+      <div class="tag">Slajd 01 / 11 · 0:35</div>
+      <h1>W strefie przepływu (flow)</h1>
+      <p style="font-size:1.25rem;color:var(--ink);">Praktyczny warsztat projektowania głębokiej motywacji wewnętrznej</p>
+      <div class="pill" style="margin-top:18px;"><strong>Cel na dziś:</strong>Wyjdziesz z własnym celem SMART i gotowym protokołem wejścia w flow.</div>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Pomyślcie o ostatnim tygodniu. Kiedy czas zleciał Wam błyskawicznie podczas pracy lub nauki, a kiedy patrzyliście na zegarek co trzy minuty? To nie kwestia charakteru — to kwestia warunków, w jakich działacie.">
+      <div class="tag">Slajd 02 / 11 · 0:45</div>
+      <h2>Codzienny problem</h2>
+      <p>Dlaczego czasem pracujemy z pełnym zaangażowaniem przez 2 godziny, a innym razem nie możemy wysiedzieć 5 minut?</p>
+      <div class="pill-grid">
+        <div class="pill"><strong>Pułapka 1</strong>Zadanie jest zbyt ogólne („pouczę się”).</div>
+        <div class="pill"><strong>Pułapka 2</strong>Poziom trudności nie pasuje do naszych umiejętności.</div>
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Stan flow to moment, w którym jesteś w 100% w tym, co robisz. Nie sprawdzasz telefonu, nie myślisz o obiedzie, masz poczucie kontroli i autentyczną frajdę z postępu.">
+      <div class="tag">Slajd 03 / 11 · 0:45</div>
+      <h2>Czym jest flow w praktyce?</h2>
+      <div class="pill-grid">
+        <div class="pill"><strong>Pełne skupienie</strong>Uwaga jest na jednym zadaniu.</div>
+        <div class="pill"><strong>Poczucie kontroli</strong>Wiesz, co i jak robisz.</div>
+        <div class="pill"><strong>Satysfakcja</strong>Sam proces daje energię.</div>
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Kiedy robimy coś tylko dla oceny albo świętego spokoju, motywacja szybko spada. Kiedy robimy coś, bo widzimy w tym sens i wyzwanie — włącza się motywacja wewnętrzna.">
+      <div class="tag">Slajd 04 / 11 · 0:45</div>
+      <h2>Dlaczego to działa? Motywacja wewnętrzna</h2>
+      <p>Motywacja zewnętrzna („muszę, bo termin”) działa krótko. Motywacja wewnętrzna („chcę sprawdzić, czy dam radę”) napędza się sama, gdy zadanie jest dobrze zaprojektowane.</p>
+    </section>
+
+    <section class="slide" data-time="0:55" data-script="Złota zasada z badań Abuhamdeha i Csíkszentmihályiego: zadanie musi być trochę trudniejsze niż to, co już umiesz bez wysiłku. Jeśli jest za łatwe — nudzisz się. Jeśli za trudne — stresujesz się i odkładasz je na później.">
+      <div class="tag">Slajd 05 / 11 · 0:55</div>
+      <h2>Kalibracja: Wyzwanie vs Umiejętności</h2>
+      <div class="pill-grid">
+        <div class="pill"><strong>Za łatwe → Nuda</strong>Rozwiązanie: dodaj limit czasu lub trudniejszy wariant.</div>
+        <div class="pill" style="border-color:var(--accent);"><strong>Dopasowane → FLOW</strong>Rozwiązanie: utrzymuj wyzwanie ok. +4% ponad obecny poziom.</div>
+        <div class="pill"><strong>Za trudne → Frustracja</strong>Rozwiązanie: podziel na mniejsze etapy i zacznij od pierwszego.</div>
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:50" data-script="Oto 6 warunków, które musisz spełnić przed startem sesji: jasny cel, dobrana trudność, szybki feedback, jedno zadanie na raz, brak rozpraszaczy i poczucie kontroli.">
+      <div class="tag">Slajd 06 / 11 · 0:50</div>
+      <h2>6 warunków wejścia w flow</h2>
+      <div class="pill-grid">
+        <div class="pill"><strong>1. Jasny cel</strong></div>
+        <div class="pill"><strong>2. Dobra trudność</strong></div>
+        <div class="pill"><strong>3. Szybki feedback</strong></div>
+        <div class="pill"><strong>4. Jedno zadanie</strong></div>
+        <div class="pill"><strong>5. Zero rozpraszaczy</strong></div>
+        <div class="pill"><strong>6. Poczucie kontroli</strong></div>
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:55" data-script="Jak zapisać jasny cel? Użyj metody SMART. Zamiast mówić 'popracuję nad projektem', powiedz: 'W ciągu 45 minut napiszę 3 slajdy i sprawdzę 2 źródła'.">
+      <div class="tag">Slajd 07 / 11 · 0:55</div>
+      <h2>Cele SMART — przykład warsztatowy</h2>
+      <div class="pill" style="margin-bottom:12px;"><strong>Zamiast:</strong> „Chcę się lepiej uczyć.”</div>
+      <div class="pill" style="border-color:var(--accent);"><strong>Cel SMART (nauka):</strong> „Przez najbliższe 14 dni będę codziennie uczyć się biologii przez 30 minut, rozwiązując minimum 10 zadań, a postępy sprawdzę po każdym tygodniu.”</div>
+    </section>
+
+    <section class="slide" data-time="0:55" data-script="Oto nasz 8-krokowy protokół wejścia w flow. Możecie go używać codziennie przed nauką lub pracą głęboką.">
+      <div class="tag">Slajd 08 / 11 · 0:55</div>
+      <h2>Protokół wejścia w flow (8 kroków)</h2>
+      <ol style="columns:2;gap:32px;color:var(--ink);">
+        <li>Wybierz jedno konkretne zadanie.</li>
+        <li>Określ cel SMART.</li>
+        <li>Dopasuj trudność do umiejętności.</li>
+        <li>Podziel zadanie na etapy.</li>
+        <li>Usuń rozpraszacze (telefon w innym pokoju).</li>
+        <li>Ustal czas skupienia (np. 35 min).</li>
+        <li>Monitoruj postępy i feedback.</li>
+        <li>Po zakończeniu oceń zaangażowanie.</li>
+      </ol>
+    </section>
+
+    <section class="slide" data-time="1:15" data-script="Teraz Wasza kolej — 60 sekund ćwiczenia. Pomyślcie o jednym zadaniu na dziś, oceńcie swoje umiejętności od 1 do 10, dopasujcie trudność i zapiszcie jeden konkretny cel SMART.">
+      <div class="tag">Slajd 09 / 11 · 1:15</div>
+      <h2>Ćwiczenie na żywo (dla uczestników)</h2>
+      <div class="pill-grid">
+        <div class="pill"><strong>Krok 1</strong>Wybierz 1 zadanie na dziś.</div>
+        <div class="pill"><strong>Krok 2</strong>Oceń umiejętności (1–10) i trudność (1–10).</div>
+        <div class="pill"><strong>Krok 3</strong>Zapisz 1 cel SMART.</div>
+        <div class="pill"><strong>Krok 4</strong>Wskaż 1 rozpraszacz, który wyłączysz.</div>
+      </div>
+    </section>
+
+    <section class="slide" data-time="0:45" data-script="Pamiętajcie: flow nie przychodzi samo. Projektujecie je przez jasny cel, dobrą trudność i czyste środowisko pracy. Powodzenia w Waszej pierwszej sesji!">
+      <div class="tag">Slajd 10 / 11 · 0:45</div>
+      <h2>Podsumowanie warsztatu</h2>
+      <ul>
+        <li>Flow można zaprojektować w 3 minuty przed startem pracy.</li>
+        <li>Dopasuj wyzwanie do umiejętności, by uniknąć nudy i stresu.</li>
+        <li>Używaj protokołu 8 kroków i celów SMART.</li>
+      </ul>
+    </section>
+
+    <section class="slide" data-time="0:35" data-script="Cały warsztat opiera się na badaniach naukowych Abuhamdeha i Csíkszentmihályiego (2012) oraz teorii autodeterminacji Deciego i Ryana. Dziękuję!">
+      <div class="tag">Slajd 11 / 11 · 0:35</div>
+      <h2>Źródła</h2>
+      <ul>
+        <li>Abuhamdeh, S., &amp; Csikszentmihalyi, M. (2012). <em>Personality and Social Psychology Bulletin</em>, 38(3), 317–330.</li>
+        <li>Csikszentmihalyi, M. (1990). <em>Flow: The Psychology of Optimal Experience</em>.</li>
+        <li>Ryan, R. M., &amp; Deci, E. L. (2000). <em>American Psychologist</em>, 55(1), 68–78.</li>
+      </ul>
+    </section>
+  </main>
+
+  <div class="script-panel" id="scriptPanel"></div>
+
+  <footer class="controls">
+    <div style="display:flex;gap:8px;">
+      <button onclick="prev()">← Poprzedni</button>
+      <button onclick="next()">Następny →</button>
+    </div>
+    <div id="counter" style="font-weight:700;">Slajd 1 / 11 · 0:35</div>
+    <div style="display:flex;gap:8px;">
+      <button class="secondary" onclick="toggleScript()">Scenariusz</button>
+      <button class="secondary" onclick="toggleFS()">Pełny ekran</button>
+    </div>
+  </footer>
+
+  <script>
+    const slides = [...document.querySelectorAll('.slide')];
+    let idx = 0;
+    const counter = document.getElementById('counter');
+    const scriptPanel = document.getElementById('scriptPanel');
+    function show(n) {
+      idx = Math.max(0, Math.min(slides.length - 1, n));
+      slides.forEach((s, i) => s.classList.toggle('active', i === idx));
+      const cur = slides[idx];
+      counter.textContent = `Slajd ${idx + 1} / ${slides.length} · ${cur.dataset.time}`;
+      scriptPanel.textContent = cur.dataset.script;
+    }
+    function next() { show(idx + 1); }
+    function prev() { show(idx - 1); }
+    function toggleScript() { scriptPanel.classList.toggle('open'); }
+    function toggleFS() {
+      if (!document.fullscreenElement) document.documentElement.requestFullscreen();
+      else document.exitFullscreen();
+    }
+    document.addEventListener('keydown', e => {
+      if (e.key === 'ArrowRight' || e.key === ' ') next();
+      if (e.key === 'ArrowLeft') prev();
+    });
+    show(0);
+  </script>
+</body>
+</html>
