@@ -78,5 +78,93 @@
     "webp": "assets/img-webp/cover/key-art-warsaw-dusk.webp",
     "width": 1600,
     "height": 672
+  },
+  "reference/drone-srodmiescie.png": {
+    "src": "assets/img/reference/drone-srodmiescie.png",
+    "thumb": "assets/thumbs/reference/drone-srodmiescie.webp",
+    "thumb2x": "assets/thumbs/reference/drone-srodmiescie@2x.webp",
+    "webp": "assets/img-webp/reference/drone-srodmiescie.webp",
+    "width": 1780,
+    "height": 1186
+  },
+  "styles/style-01-japanese-anime.png": {
+    "src": "assets/img/styles/style-01-japanese-anime.png",
+    "thumb": "assets/thumbs/styles/style-01-japanese-anime.webp",
+    "thumb2x": "assets/thumbs/styles/style-01-japanese-anime@2x.webp",
+    "webp": "assets/img-webp/styles/style-01-japanese-anime.webp",
+    "width": 1376,
+    "height": 768
+  },
+  "styles/style-02-hand-drawn-pencil-ink.png": {
+    "src": "assets/img/styles/style-02-hand-drawn-pencil-ink.png",
+    "thumb": "assets/thumbs/styles/style-02-hand-drawn-pencil-ink.webp",
+    "thumb2x": "assets/thumbs/styles/style-02-hand-drawn-pencil-ink@2x.webp",
+    "webp": "assets/img-webp/styles/style-02-hand-drawn-pencil-ink.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-03-stylized-3d-animation.png": {
+    "src": "assets/img/styles/style-03-stylized-3d-animation.png",
+    "thumb": "assets/thumbs/styles/style-03-stylized-3d-animation.webp",
+    "thumb2x": "assets/thumbs/styles/style-03-stylized-3d-animation@2x.webp",
+    "webp": "assets/img-webp/styles/style-03-stylized-3d-animation.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-04-realistic-digital-painting.png": {
+    "src": "assets/img/styles/style-04-realistic-digital-painting.png",
+    "thumb": "assets/thumbs/styles/style-04-realistic-digital-painting.webp",
+    "thumb2x": "assets/thumbs/styles/style-04-realistic-digital-painting@2x.webp",
+    "webp": "assets/img-webp/styles/style-04-realistic-digital-painting.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-05-comic-book-graphic-novel.png": {
+    "src": "assets/img/styles/style-05-comic-book-graphic-novel.png",
+    "thumb": "assets/thumbs/styles/style-05-comic-book-graphic-novel.webp",
+    "thumb2x": "assets/thumbs/styles/style-05-comic-book-graphic-novel@2x.webp",
+    "webp": "assets/img-webp/styles/style-05-comic-book-graphic-novel.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-06-watercolour-architectural.png": {
+    "src": "assets/img/styles/style-06-watercolour-architectural.png",
+    "thumb": "assets/thumbs/styles/style-06-watercolour-architectural.webp",
+    "thumb2x": "assets/thumbs/styles/style-06-watercolour-architectural@2x.webp",
+    "webp": "assets/img-webp/styles/style-06-watercolour-architectural.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-07-unreal-engine-5-environment.png": {
+    "src": "assets/img/styles/style-07-unreal-engine-5-environment.png",
+    "thumb": "assets/thumbs/styles/style-07-unreal-engine-5-environment.webp",
+    "thumb2x": "assets/thumbs/styles/style-07-unreal-engine-5-environment@2x.webp",
+    "webp": "assets/img-webp/styles/style-07-unreal-engine-5-environment.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-08-semi-realistic-animated-movie.png": {
+    "src": "assets/img/styles/style-08-semi-realistic-animated-movie.png",
+    "thumb": "assets/thumbs/styles/style-08-semi-realistic-animated-movie.webp",
+    "thumb2x": "assets/thumbs/styles/style-08-semi-realistic-animated-movie@2x.webp",
+    "webp": "assets/img-webp/styles/style-08-semi-realistic-animated-movie.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-09-architectural-concept-art.png": {
+    "src": "assets/img/styles/style-09-architectural-concept-art.png",
+    "thumb": "assets/thumbs/styles/style-09-architectural-concept-art.webp",
+    "thumb2x": "assets/thumbs/styles/style-09-architectural-concept-art@2x.webp",
+    "webp": "assets/img-webp/styles/style-09-architectural-concept-art.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-10-photorealistic-original.png": {
+    "src": "assets/img/styles/style-10-photorealistic-original.png",
+    "thumb": "assets/thumbs/styles/style-10-photorealistic-original.webp",
+    "thumb2x": "assets/thumbs/styles/style-10-photorealistic-original@2x.webp",
+    "webp": "assets/img-webp/styles/style-10-photorealistic-original.webp",
+    "width": 1264,
+    "height": 842
   }
 }

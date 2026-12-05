@@ -36,10 +36,10 @@ WARSAW-FIVE/
 │   │   ├── characters/
 │   │   │   ├── portraits/        # head-and-shoulders portraits, one per character
 │   │   │   └── full-body/        # full-figure character designs, one per character
-│   │   ├── locations/            # environment plates (Warsaw locations)
-│   │   ├── backgrounds/          # sky / city backdrop plates
+│   │   ├── locations/            # environment plates (Warsaw locations), 2.39:1
+│   │   ├── backgrounds/          # reusable interior / backdrop plates
 │   │   ├── scenes/               # finished scene illustrations, one file per scene
-│   │   ├── illustrations/        # style explorations
+│   │   ├── styles/               # ten rendering styles of the same Śródmieście frame
 │   │   ├── concept-art/          # visual development studies
 │   │   ├── behind-the-scenes/    # process documentation
 │   │   └── reference/            # photographic reference plates
@@ -47,8 +47,7 @@ WARSAW-FIVE/
 │   └── thumbs/                   # generated: 720 px + 1400 px WebP previews
 ├── tools/
 │   ├── build_assets.py           # regenerates WebP derivatives + image-manifest.json
-│   ├── check_assets.mjs          # verifies every image referenced by the data exists
-│   └── fetch_canvas_art.py       # copies selected pieces from ../IMAGE-STUDIO
+│   └── check_assets.mjs          # verifies every image referenced by the data exists
 └── tests/
     └── e2e.mjs                   # jsdom end-to-end test of the published page
 ```
@@ -58,12 +57,13 @@ WARSAW-FIVE/
 Descriptive English, lower-case kebab-case, subject first, type last:
 
 ```
-character-<first>-<last>-portrait.png
+character-<first>-<last>-portrait.png             e.g. character-zosia-wisniewska-portrait.png
 character-<first>-<last>-full-body.png
-location-<place>-<district>-<time-of-day>.png     e.g. location-palace-of-culture-dusk.png
-scene-<number>-<slug>.png                         e.g. scene-01-night-tram.png
-study-<style>.png                                 e.g. study-watercolour-srodmiescie.png
-ref-<subject>.png
+location-<place>-<time-of-day>.png                e.g. location-palace-of-culture-dusk.png
+background-<space>-plate.png                      e.g. background-workshop-interior-plate.png
+scene-<number>-<slug>.png                         e.g. scene-01-the-night-tram.png
+style-<number>-<style-name>.png                   e.g. style-01-japanese-anime.png
+concept-<subject>.png / process-<subject>.png / reference-<subject>.png
 ```
 
 No spaces, no Polish diacritics in filenames (diacritics are kept in the visible names).

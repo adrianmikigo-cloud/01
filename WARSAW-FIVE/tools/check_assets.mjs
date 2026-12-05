@@ -30,9 +30,10 @@ data.characters.forEach((c) => {
   expected.push([`characters/portraits/${slug(c)}-portrait.png`, `${c.name} portrait`]);
   expected.push([`characters/full-body/${slug(c)}-full-body.png`, `${c.name} full body`]);
 });
-data.locations.forEach((l) => expected.push([`locations/${l.id}.png`, `location: ${l.name}`]));
-data.scenes.forEach((s) => expected.push([`scenes/${s.id}.png`, `scene: ${s.title}`]));
-data.illustrations.forEach((i) => expected.push([`illustrations/${i.id}.png`, `illustration: ${i.title}`]));
+data.locations.forEach((l) => expected.push([`locations/${l.file}`, `location: ${l.name}`]));
+data.scenes.forEach((s) => expected.push([`scenes/${s.file}`, `scene: ${s.title}`]));
+(data.backgrounds || []).forEach((b) => expected.push([`backgrounds/${b.file}`, `background: ${b.title}`]));
+(data.styles || []).forEach((st) => expected.push([`styles/${st.id}.png`, `style: ${st.title}`]));
 data.conceptArt.forEach((i) => expected.push([`concept-art/${i.id}.png`, `concept: ${i.title}`]));
 data.behindTheScenes.forEach((i) => expected.push([`behind-the-scenes/${i.id}.png`, `process: ${i.title}`]));
 data.reference.forEach((i) => expected.push([`reference/${i.id}.png`, `reference: ${i.title}`]));

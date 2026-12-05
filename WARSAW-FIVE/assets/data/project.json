@@ -237,63 +237,71 @@
       "id": "palace-of-culture",
       "name": "Palace of Culture and Science",
       "district": "Śródmieście",
-      "image": "locations/palace-of-culture-dusk.png",
+      "image": "locations/location-palace-of-culture-dusk.png",
       "role": "The landmark that never moves — the anchor for every map",
-      "text": "The group's fixed point. Clocks on the tower face four different directions and, on one page of Zosia's sketchbook, five."
+      "text": "The group's fixed point. Clocks on the tower face four different directions and, on one page of Zosia's sketchbook, five.",
+      "file": "location-palace-of-culture-dusk.png"
     },
     {
       "id": "praga-rooftops",
       "name": "Praga Rooftops",
       "district": "Praga",
-      "image": "locations/praga-rooftops-night.png",
+      "image": "locations/location-praga-rooftops-night.png",
       "role": "Kuba's workshop, and the way across the river without a bridge",
-      "text": "Cobblestones, cables, chimney pots and neon. The part of Warsaw the postcards skip, where the boys' grandparents still keep their own maps."
+      "text": "Cobblestones, cables, chimney pots and neon. The part of Warsaw the postcards skip, where the boys' grandparents still keep their own maps.",
+      "file": "location-praga-rooftops-night.png"
     },
     {
       "id": "vistula-boulevards",
       "name": "Vistula Boulevards",
       "district": "Powiśle",
-      "image": "locations/vistula-boulevards-golden-hour.png",
+      "image": "locations/location-vistula-boulevards-golden-hour.png",
       "role": "Where the five of them actually talk",
-      "text": "Concrete steps down to the water, a low sun behind the bridges, the river carrying the reflection of a skyline that keeps adding floors."
+      "text": "Concrete steps down to the water, a low sun behind the bridges, the river carrying the reflection of a skyline that keeps adding floors.",
+      "file": "location-vistula-boulevards-golden-hour.png"
     },
     {
       "id": "metro-station",
       "name": "Centrum Metro Station",
       "district": "Śródmieście",
-      "image": "locations/centrum-metro-station.png",
+      "image": "locations/location-centrum-metro-station-night.png",
       "role": "The threshold — every episode starts or ends underground",
-      "text": "Fluorescent light, wet stairs, a map on the wall with one station the ticket machines do not recognise."
+      "text": "Fluorescent light, wet stairs, a map on the wall with one station the ticket machines do not recognise.",
+      "file": "location-centrum-metro-station-night.png"
     },
     {
       "id": "ochota-track",
       "name": "Ochota Athletics Track",
       "district": "Ochota",
-      "image": "locations/ochota-athletics-track-dawn.png",
+      "image": "locations/location-ochota-athletics-track-dawn.png",
       "role": "Mila's territory, and the season's emotional barometer",
-      "text": "Fog on the lanes at 6 a.m., one floodlight that never switches off, the whole city still asleep behind the fence."
+      "text": "Fog on the lanes at 6 a.m., one floodlight that never switches off, the whole city still asleep behind the fence.",
+      "file": "location-ochota-athletics-track-dawn.png"
     },
     {
       "id": "courtyard",
       "name": "Śródmieście Courtyard",
       "district": "Śródmieście",
-      "image": "locations/srodmiescie-courtyard-rain.png",
+      "image": "locations/location-srodmiescie-courtyard-rain.png",
       "role": "The buried centre of the mystery",
-      "text": "Four walls, one tree, forty windows. Every building in Warsaw has a courtyard like it — which is exactly why nobody looks twice."
+      "text": "Four walls, one tree, forty windows. Every building in Warsaw has a courtyard like it — which is exactly why nobody looks twice.",
+      "file": "location-srodmiescie-courtyard-rain.png"
     }
   ],
   "backgrounds": [
     {
-      "id": "dusk-skyline",
-      "title": "Dusk Skyline Plate",
-      "image": "backgrounds/dusk-skyline-plate.png",
-      "note": "Clean sky-and-skyline plate with the Palace and the towers, no foreground action. Backgrounds like this are painted once and reused across episodes."
+      "id": "workshop-interior",
+      "title": "Workshop Interior",
+      "note": "Kuba's garage on the Praga side, painted as a reusable interior plate: workbench, hanging tools, a wall of salvaged radios, one caged bulb. Every episode that returns here uses this plate and only changes the lighting.",
+      "file": "background-workshop-interior-plate.png",
+      "image": "backgrounds/background-workshop-interior-plate.png"
     },
     {
-      "id": "night-city",
-      "title": "Night City Plate",
-      "image": "backgrounds/night-city-plate.png",
-      "note": "The same skyline after dark — warm windows, cold sky, tram light trails. Used for rooftop and tram-interior night work."
+      "id": "rooftop-parapet",
+      "title": "Rooftop Parapet",
+      "note": "The parapet the five keep ending up on. Painted without characters so any dialogue scene can be staged on it — the skyline is the only thing that changes between takes.",
+      "file": "background-rooftop-parapet-plate.png",
+      "image": "backgrounds/background-rooftop-parapet-plate.png"
     }
   ],
   "scenes": [
@@ -301,36 +309,41 @@
       "id": "tram-chase",
       "title": "The Night Tram",
       "act": "Act I",
-      "image": "scenes/scene-01-night-tram-chase.png",
-      "caption": "A number 4 tram that should not be running at 1 a.m. leads them across the river."
+      "image": "scenes/scene-01-the-night-tram.png",
+      "caption": "A number 4 tram that should not be running at 1 a.m. leads them across the river.",
+      "file": "scene-01-the-night-tram.png"
     },
     {
       "id": "workshop-discovery",
       "title": "The Ledger",
       "act": "Act I",
-      "image": "scenes/scene-02-workshop-ledger.png",
-      "caption": "Kuba opens his grandfather's workbench drawer and finds seventy years of maps in one notebook."
+      "image": "scenes/scene-02-the-ledger.png",
+      "caption": "Kuba opens his grandfather's workbench drawer and finds seventy years of maps in one notebook.",
+      "file": "scene-02-the-ledger.png"
     },
     {
       "id": "rooftop-argument",
       "title": "Five Against the Skyline",
       "act": "Act II",
-      "image": "scenes/scene-03-rooftop-argument.png",
-      "caption": "The first real fight, on a roof, with the whole city pretending not to listen."
+      "image": "scenes/scene-03-five-against-the-skyline.png",
+      "caption": "The first real fight, on a roof, with the whole city pretending not to listen.",
+      "file": "scene-03-five-against-the-skyline.png"
     },
     {
       "id": "courtyard-reveal",
       "title": "Under the Courtyard",
       "act": "Act II",
-      "image": "scenes/scene-04-courtyard-reveal.png",
-      "caption": "The tree comes up. What is beneath it has been waiting longer than any of them."
+      "image": "scenes/scene-04-under-the-courtyard.png",
+      "caption": "The tree comes up. What is beneath it has been waiting longer than any of them.",
+      "file": "scene-04-under-the-courtyard.png"
     },
     {
       "id": "boulevard-night",
       "title": "The River Keeps It",
       "act": "Act III",
-      "image": "scenes/scene-05-boulevard-night.png",
-      "caption": "They give the map back to the water, and the water gives something back."
+      "image": "scenes/scene-05-the-river-keeps-it.png",
+      "caption": "They give the map back to the water, and the water gives something back.",
+      "file": "scene-05-the-river-keeps-it.png"
     }
   ],
   "styles": [

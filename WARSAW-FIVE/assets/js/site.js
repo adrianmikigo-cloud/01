@@ -190,7 +190,7 @@ function renderLocations() {
       return `<article class="location-card reveal">
         <div class="location-media" data-art="location:${esc(l.id)}" tabindex="0" role="button"
           aria-label="View ${esc(l.name)} full size">
-          ${fill('locations/' + l.id + '.png', {
+          ${fill('locations/' + l.file, {
             alt: l.name + ', ' + l.district + ', Warsaw',
             sizes: '(max-width: 720px) 92vw, (max-width: 1080px) 46vw, 32vw',
           })}
@@ -216,7 +216,7 @@ function renderScenes() {
       return `<article class="scene reveal">
         <div class="scene-media" data-art="scene:${esc(s.id)}" tabindex="0" role="button"
           aria-label="View the illustration ${esc(s.title)} full size">
-          ${fill('scenes/' + s.id + '.png', {
+          ${fill('scenes/' + s.file, {
             alt: s.title + ' — ' + s.caption,
             sizes: '(max-width: 900px) 92vw, 55vw',
           })}
@@ -265,7 +265,7 @@ function renderBackgrounds() {
       return `<article class="plate-card reveal">
         <div class="plate-media" data-art="background:${esc(b.id)}" tabindex="0" role="button"
           aria-label="View ${esc(b.title)} full size">
-          ${fill('backgrounds/' + b.id + '-plate.png', {
+          ${fill('backgrounds/' + b.file, {
             alt: b.title,
             sizes: '(max-width: 900px) 92vw, 48vw',
           })}
@@ -365,9 +365,9 @@ function buildIndex() {
     push('characters/portraits/' + (c.slug || c.id) + '-portrait.png', c.name + ' — Portrait', c.role + ' · ' + c.epithet, 'Characters');
     push('characters/full-body/' + (c.slug || c.id) + '-full-body.png', c.name + ' — Full Body', 'Character design, full figure', 'Characters');
   });
-  DATA.locations.forEach((l) => push('locations/' + l.id + '.png', l.name, l.district + ' · ' + l.role, 'Locations'));
-  DATA.scenes.forEach((s) => push('scenes/' + s.id + '.png', s.title, s.act + ' · ' + s.caption, 'Scenes'));
-  (DATA.backgrounds || []).forEach((i) => push('backgrounds/' + i.id + '-plate.png', i.title, i.note, 'Backgrounds'));
+  DATA.locations.forEach((l) => push('locations/' + l.file, l.name, l.district + ' · ' + l.role, 'Locations'));
+  DATA.scenes.forEach((s) => push('scenes/' + s.file, s.title, s.act + ' · ' + s.caption, 'Scenes'));
+  (DATA.backgrounds || []).forEach((i) => push('backgrounds/' + i.file, i.title, i.note, 'Backgrounds'));
   (DATA.styles || []).forEach((i) => push('styles/' + i.id + '.png', i.title, i.note, 'Styles'));
   DATA.conceptArt.forEach((i) => push('concept-art/' + i.id + '.png', i.title, i.note, 'Concept art'));
   DATA.behindTheScenes.forEach((i) => push('behind-the-scenes/' + i.id + '.png', i.title, i.note, 'Process'));
@@ -518,13 +518,13 @@ function collectionFor(token) {
       index: 1,
     };
   }
-  if (kind === 'location' && loc) return { items: [entry('locations/' + loc.id + '.png', loc.name, loc.district + ' · ' + loc.role, 'Locations')], index: 0 };
-  if (kind === 'scene' && sc) return { items: [entry('scenes/' + sc.id + '.png', sc.title, sc.act + ' · ' + sc.caption, 'Scenes')], index: 0 };
+  if (kind === 'location' && loc) return { items: [entry('locations/' + loc.file, loc.name, loc.district + ' · ' + loc.role, 'Locations')], index: 0 };
+  if (kind === 'scene' && sc) return { items: [entry('scenes/' + sc.file, sc.title, sc.act + ' · ' + sc.caption, 'Scenes')], index: 0 };
   if (kind === 'concept' && ca) return { items: [entry('concept-art/' + ca.id + '.png', ca.title, ca.note, 'Concept art')], index: 0 };
   if (kind === 'bts' && bt) return { items: [entry('behind-the-scenes/' + bt.id + '.png', bt.title, bt.note, 'Process')], index: 0 };
   const bg = (DATA.backgrounds || []).find((x) => x.id === id);
   const st = (DATA.styles || []).find((x) => x.id === id);
-  if (kind === 'background' && bg) return { items: [entry('backgrounds/' + bg.id + '-plate.png', bg.title, 'Background plate', 'Backgrounds')], index: 0 };
+  if (kind === 'background' && bg) return { items: [entry('backgrounds/' + bg.file, bg.title, 'Background plate', 'Backgrounds')], index: 0 };
   if (kind === 'style' && st) {
     const items = DATA.styles.map((x) =>
       entry('styles/' + x.id + '.png', x.title, 'Style study · Śródmieście', 'Styles')
