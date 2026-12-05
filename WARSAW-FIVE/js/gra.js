@@ -10,6 +10,7 @@ const PROJEKT = 'assets/data/project.json';
 const KLUCZ = 'wf-gra-v1';
 const SLOTY = 6;
 const AKT_NAZWA = { 'akt-1': 'Akt I', 'akt-2': 'Akt II', 'akt-3': 'Akt III', 'akt-4': 'Akt IV' };
+const RZYM = { 'akt-1': 'I', 'akt-2': 'II', 'akt-3': 'III', 'akt-4': 'IV' };
 const KAT_NAZWA = { sceny: 'Sceny', lokacje: 'Lokacje', postaci: 'Postaci' };
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -209,24 +210,50 @@ function renderujGalerie() {
   const bar = $('#galleryFilter');
   const empty = $('#galleryEmpty');
   if (!grid) return;
-  const pozycje = wszystkiePozycje();
+
+  // Ta sama grafika leży w kilku aktach (segregacja kopiuje plik do każdego aktu,
+  // w którym występuje). W galerii pokazujemy ją raz, a w podpisie listujemy akty.
+  const grupy = new Map();
+  for (const p of wszystkiePozycje()) {
+    const klucz = p.plik; // nazwa grafiki, np. location-praga-rooftops-night
+    if (!grupy.has(klucz)) grupy.set(klucz, { ...p, akty: [p.akt], dzielnice: [p.dzielnica] });
+    else {
+      const g = grupy.get(klucz);
+      if (!g.akty.includes(p.akt)) g.akty.push(p.akt);
+      if (!g.dzielnice.includes(p.dzielnica)) g.dzielnice.push(p.dzielnica);
+    }
+  }
+  const pozycje = [...grupy.values()].sort(
+    (a, b) => a.akty[0] - b.akty[0] || a.tytul.localeCompare(b.tytul, 'pl')
+  );
 
   const kategorie = ['wszystko', ...new Set(pozycje.map((p) => p.kategoria))];
+  const licznik = (k) => (k === 'wszystko' ? pozycje.length : pozycje.filter((p) => p.kategoria === k).length);
   bar.innerHTML = kategorie
-    .map((k) => `<button class="chip" type="button" aria-pressed="${k === 'wszystko'}" data-kat="${k}">${KAT_NAZWA[k] || 'Wszystko'}${k === 'wszystko' ? ` (${pozycje.length})` : ''}</button>`)
+    .map(
+      (k) =>
+        `<button class="chip" type="button" aria-pressed="${k === 'wszystko'}" data-kat="${k}">${
+          KAT_NAZWA[k] || 'Wszystko'
+        } (${licznik(k)})</button>`
+    )
     .join('');
 
+  const aktyTekst = (g) =>
+    g.akty.length === 1 ? AKT_NAZWA[g.akty[0]] : `Akty ${g.akty.map((a) => RZYM[a] || a).join(', ')}`;
+
   const rysuj = (kat = 'wszystko') => {
-    const lista = pozycje
-      .filter((p) => kat === 'wszystko' || p.kategoria === kat)
-      // unikamy powtórek tej samej grafiki w różnych aktach i dzielnicach
-      .filter((p, i, all) => all.findIndex((o) => o.webp === p.webp) === i);
+    const lista = pozycje.filter((p) => kat === 'wszystko' || p.kategoria === kat);
     empty.hidden = lista.length > 0;
     grid.innerHTML = lista
       .map(
-        (p) => `<figure tabindex="0" data-zoom="${esc(p.webp)}" data-tytul="${esc(p.tytul)}" data-opis="${esc(p.opis || '')}">
+        (p) => `<figure tabindex="0" data-zoom="${esc(p.webp)}" data-tytul="${esc(p.tytul)}" data-opis="${esc(
+          p.opis || ''
+        )}" data-akty="${esc(p.akty.join(','))}" data-dzielnica="${esc(p.dzielnice.join(','))}">
         <img src="${esc(p.webp)}" alt="${esc(p.tytul)}" loading="lazy" width="900" height="380">
-        <figcaption>${esc(p.tytul)} · ${AKT_NAZWA[p.akt]} · ${esc(p.dzielnica.replace(/-/g, ' '))}</figcaption>
+        <figcaption>
+          <strong>${esc(p.tytul)}</strong>
+          <span>${esc(aktyTekst(p))} · ${esc(p.dzielnice.map((d) => d.replace(/-/g, ' ')).join(', '))}</span>
+        </figcaption>
       </figure>`
       )
       .join('');

@@ -309,8 +309,13 @@ p { margin: 0 0 1rem; }
   background: linear-gradient(180deg, transparent, rgba(10, 12, 15, 0.92));
   opacity: 0; transform: translateY(6px); transition: opacity 0.2s, transform 0.2s;
 }
-.masonry figure:hover figcaption, .masonry figure:focus-within figcaption { opacity: 1; transform: none; }
+.masonry figcaption strong { display: block; color: var(--ink); font-weight: 600; font-size: 0.78rem; }
+.masonry figcaption span { display: block; color: var(--ink-mute); font-family: var(--font-mono); font-size: 0.66rem; letter-spacing: 0.02em; margin-top: 0.15rem; }
+.masonry figure:hover figcaption, .masonry figure:focus-within figcaption, .masonry figure:focus figcaption { opacity: 1; transform: none; }
+/* na telefonie podpisy są widoczne od razu — nie ma hovera */
+@media (hover: none) { .masonry figcaption { opacity: 1; transform: none; } }
 .gallery-empty { color: var(--ink-mute); font-size: 0.9rem; }
+.gallery-empty[hidden] { display: none; }
 
 /* ───────────────────────── AKTY / SCENY */
 .acts { display: grid; gap: 1rem; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); }
