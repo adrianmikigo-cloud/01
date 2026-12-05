@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T10:32:52.335Z",
+  "generatedAt": "2026-12-05T10:40:50.873Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 36,
-    "publishedCount": 34,
-    "unpublishedCount": 2,
+    "publishedCount": 35,
+    "unpublishedCount": 1,
     "thumbnailsCount": 36,
     "skippedDirectories": [
       {
@@ -458,7 +458,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 1,
-          "sizeKB": 21,
+          "sizeKB": 22,
           "children": [
             "main.css"
           ]
@@ -497,7 +497,7 @@
           "name": "js/",
           "type": "dir",
           "fileCount": 5,
-          "sizeKB": 31,
+          "sizeKB": 36,
           "children": [
             "chr.js",
             "itm.js",
@@ -542,7 +542,7 @@
           "name": "tools/",
           "type": "dir",
           "fileCount": 2,
-          "sizeKB": 51,
+          "sizeKB": 54,
           "children": [
             "gen.py",
             "smoke.mjs"
@@ -611,14 +611,14 @@
         "jsFiles": 6,
         "jsonFiles": 1,
         "totalFiles": 91,
-        "totalSizeKB": 411,
+        "totalSizeKB": 420,
         "subpages": 2
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
-      "lastUpdated": "2026-12-05T10:32:05Z"
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T10:39:50Z"
     },
     {
       "folder": "LokiStudio",
