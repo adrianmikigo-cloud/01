@@ -25,6 +25,12 @@ export default defineConfig(({ mode }) => ({
       },
     },
   },
-  server: { host: '0.0.0.0', port: 5173, strictPort: false },
-  preview: { host: '0.0.0.0', port: 4173 },
+  server: {
+    host: '0.0.0.0',
+    port: 5173,
+    strictPort: false,
+    // allow the Arena sandbox preview host (and any *.e2b.app domain)
+    allowedHosts: ['.e2b.app', '.arena.ai', 'localhost', '127.0.0.1'],
+  },
+  preview: { host: '0.0.0.0', port: 4173, allowedHosts: ['.e2b.app', '.arena.ai', 'localhost', '127.0.0.1'] },
 }));
