@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T18:39:58.559Z",
+  "generatedAt": "2026-12-05T18:53:43.533Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1169,
-    "totalProjects": 169,
-    "totalBytes": 935002162,
-    "totalSizeFormatted": "892 MB",
+    "totalFiles": 1209,
+    "totalProjects": 175,
+    "totalBytes": 954281429,
+    "totalSizeFormatted": "910 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -1074,7 +1074,7 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 215,
-      "GRAPHIC DESIGN": 628,
+      "GRAPHIC DESIGN": 668,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
@@ -1089,10 +1089,10 @@
       "PDF": 17,
       "JPG": 230,
       "MD": 31,
-      "PNG": 284,
+      "PNG": 294,
       "MP4": 77,
       "TXT": 58,
-      "WEBP": 301,
+      "WEBP": 331,
       "SVG": 129,
       "PSD": 4,
       "WAV": 26,
@@ -1100,7 +1100,7 @@
     },
     "mediaTypeCounts": {
       "document": 106,
-      "image": 944,
+      "image": 984,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -2796,7 +2796,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T18:39:15.807Z",
+      "lastModified": "2026-12-05T18:53:03.588Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -5493,7 +5493,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T18:39:16.372Z",
+      "lastModified": "2026-12-05T18:53:04.191Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -6070,6 +6070,43 @@
       ]
     },
     {
+      "id": "proj_1ce6ffb029",
+      "title": "WARSAW-FIVE — assets · img webp · characters · expressions sheets",
+      "sourceDir": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/characters/expressions-sheets — 5 plików (WEBP) o łącznym rozmiarze 394 KB.",
+      "fileCount": 5,
+      "totalBytes": 403354,
+      "totalSizeFormatted": "394 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP"
+      ],
+      "lastModified": "2026-12-05T18:52:21Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_33e246f482ba.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_33e246f482ba",
+      "assetIds": [
+        "m_33e246f482ba",
+        "m_7b04d3896fc9",
+        "m_863d9143f02b",
+        "m_4b0a7ec05b2d",
+        "m_0b4c2dff1000"
+      ]
+    },
+    {
       "id": "proj_36d3c3a2db",
       "title": "WARSAW-FIVE — assets · img webp · characters · full body",
       "sourceDir": "WARSAW-FIVE/assets/img-webp/characters/full-body",
@@ -6143,6 +6180,43 @@
         "m_8a08a6fdb97c",
         "m_34f6a3bd5f2e",
         "m_0450c94b324f"
+      ]
+    },
+    {
+      "id": "proj_6bdf434f22",
+      "title": "WARSAW-FIVE — assets · img webp · characters · poses",
+      "sourceDir": "WARSAW-FIVE/assets/img-webp/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/characters/poses",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/characters/poses — 5 plików (WEBP) o łącznym rozmiarze 460 KB.",
+      "fileCount": 5,
+      "totalBytes": 470810,
+      "totalSizeFormatted": "460 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP"
+      ],
+      "lastModified": "2026-12-05T18:52:21Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_e1022646480c.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_e1022646480c",
+      "assetIds": [
+        "m_e1022646480c",
+        "m_eff69793569b",
+        "m_ab81292d3b77",
+        "m_60ed2ffeb96f",
+        "m_6677d664cb39"
       ]
     },
     {
@@ -6627,6 +6701,43 @@
       ]
     },
     {
+      "id": "proj_66f563944b",
+      "title": "WARSAW-FIVE — assets · img · characters · expressions sheets",
+      "sourceDir": "WARSAW-FIVE/assets/img/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/characters/expressions-sheets",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/characters/expressions-sheets — 5 plików (PNG) o łącznym rozmiarze 9.0 MB.",
+      "fileCount": 5,
+      "totalBytes": 9401716,
+      "totalSizeFormatted": "9.0 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T18:52:21Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_23e0eb57b3ff.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_23e0eb57b3ff",
+      "assetIds": [
+        "m_23e0eb57b3ff",
+        "m_3b7c84cbb832",
+        "m_97aaf81076cd",
+        "m_7434d8011c12",
+        "m_a9b30bbd8d3d"
+      ]
+    },
+    {
       "id": "proj_bccbc747c3",
       "title": "WARSAW-FIVE — assets · img · characters · full body",
       "sourceDir": "WARSAW-FIVE/assets/img/characters/full-body",
@@ -6700,6 +6811,43 @@
         "m_40a7c2a7bce9",
         "m_140c95bdf7d3",
         "m_346acc13195a"
+      ]
+    },
+    {
+      "id": "proj_f2524dc1ea",
+      "title": "WARSAW-FIVE — assets · img · characters · poses",
+      "sourceDir": "WARSAW-FIVE/assets/img/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/characters/poses",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/characters/poses — 5 plików (PNG) o łącznym rozmiarze 7.7 MB.",
+      "fileCount": 5,
+      "totalBytes": 8117567,
+      "totalSizeFormatted": "7.7 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T18:52:21Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_35fd17ef13bb.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_35fd17ef13bb",
+      "assetIds": [
+        "m_35fd17ef13bb",
+        "m_2aa3fc53a641",
+        "m_a73c154adfe5",
+        "m_ad057b05ca87",
+        "m_ec86f84378de"
       ]
     },
     {
@@ -7151,6 +7299,48 @@
       ]
     },
     {
+      "id": "proj_f4529324ae",
+      "title": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets",
+      "sourceDir": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/characters/expressions-sheets — 10 plików (WEBP) o łącznym rozmiarze 389 KB.",
+      "fileCount": 10,
+      "totalBytes": 398440,
+      "totalSizeFormatted": "389 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP"
+      ],
+      "lastModified": "2026-12-05T18:52:21Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_4c8781c35ee8.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_4c8781c35ee8",
+      "assetIds": [
+        "m_4c8781c35ee8",
+        "m_c68ef51f7a42",
+        "m_58200bc8336e",
+        "m_08c7013bb28e",
+        "m_dd9806fce159",
+        "m_ce9dbfb3b941",
+        "m_160a7e77ec36",
+        "m_96a32e3b4828",
+        "m_27effe3f5344",
+        "m_d0f1eadeaca2"
+      ]
+    },
+    {
       "id": "proj_b35fcfc9ae",
       "title": "WARSAW-FIVE — assets · thumbs · characters · full body",
       "sourceDir": "WARSAW-FIVE/assets/thumbs/characters/full-body",
@@ -7231,6 +7421,48 @@
         "m_19afab26e0c8",
         "m_3ed330ad553f",
         "m_c6ea211e8d66"
+      ]
+    },
+    {
+      "id": "proj_361685238d",
+      "title": "WARSAW-FIVE — assets · thumbs · characters · poses",
+      "sourceDir": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/characters/poses",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/characters/poses — 10 plików (WEBP) o łącznym rozmiarze 476 KB.",
+      "fileCount": 10,
+      "totalBytes": 487380,
+      "totalSizeFormatted": "476 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP"
+      ],
+      "lastModified": "2026-12-05T18:52:21Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_93e83390a56b.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_93e83390a56b",
+      "assetIds": [
+        "m_93e83390a56b",
+        "m_259a1a2e89e0",
+        "m_25204f30aab2",
+        "m_90a86b9d609e",
+        "m_6fc1379f4b7c",
+        "m_4abba212b7a4",
+        "m_204b39c1bea6",
+        "m_991f1662da7c",
+        "m_000b2e799f05",
+        "m_7e88a6a87dd1"
       ]
     },
     {
@@ -17813,7 +18045,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T18:39:15.806Z",
+      "lastModified": "2026-12-05T18:53:03.587Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -17973,7 +18205,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T18:39:15.807Z",
+      "lastModified": "2026-12-05T18:53:03.588Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -32777,7 +33009,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T18:39:16.372Z",
+      "lastModified": "2026-12-05T18:53:04.191Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -37444,6 +37676,166 @@
       "projectTitle": "WARSAW-FIVE — assets · img · characters · expressions"
     },
     {
+      "id": "m_23e0eb57b3ff",
+      "title": "antek zielinski expressions",
+      "fileName": "antek-zielinski-expressions.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/expressions-sheets/antek-zielinski-expressions.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/expressions-sheets/antek-zielinski-expressions.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/expressions-sheets/antek-zielinski-expressions.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/expressions-sheets/antek-zielinski-expressions.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1873027,
+      "sizeFormatted": "1.8 MB",
+      "sha1": "a8641abd96a4",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_23e0eb57b3ff.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_23e0eb57b3ff.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_66f563944b",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · expressions sheets"
+    },
+    {
+      "id": "m_3b7c84cbb832",
+      "title": "kuba nowak expressions",
+      "fileName": "kuba-nowak-expressions.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/expressions-sheets/kuba-nowak-expressions.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/expressions-sheets/kuba-nowak-expressions.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/expressions-sheets/kuba-nowak-expressions.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/expressions-sheets/kuba-nowak-expressions.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1893529,
+      "sizeFormatted": "1.8 MB",
+      "sha1": "d933b12a9e75",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_3b7c84cbb832.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3b7c84cbb832.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_66f563944b",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · expressions sheets"
+    },
+    {
+      "id": "m_97aaf81076cd",
+      "title": "mila kowalczyk expressions",
+      "fileName": "mila-kowalczyk-expressions.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/expressions-sheets/mila-kowalczyk-expressions.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/expressions-sheets/mila-kowalczyk-expressions.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/expressions-sheets/mila-kowalczyk-expressions.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/expressions-sheets/mila-kowalczyk-expressions.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1813793,
+      "sizeFormatted": "1.7 MB",
+      "sha1": "7a335b1fcad6",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_97aaf81076cd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_97aaf81076cd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_66f563944b",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · expressions sheets"
+    },
+    {
+      "id": "m_7434d8011c12",
+      "title": "nina sokolowska expressions",
+      "fileName": "nina-sokolowska-expressions.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/expressions-sheets/nina-sokolowska-expressions.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/expressions-sheets/nina-sokolowska-expressions.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/expressions-sheets/nina-sokolowska-expressions.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/expressions-sheets/nina-sokolowska-expressions.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1720072,
+      "sizeFormatted": "1.6 MB",
+      "sha1": "beaa0b88492b",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_7434d8011c12.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7434d8011c12.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_66f563944b",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · expressions sheets"
+    },
+    {
+      "id": "m_a9b30bbd8d3d",
+      "title": "zosia wisniewska expressions",
+      "fileName": "zosia-wisniewska-expressions.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/expressions-sheets/zosia-wisniewska-expressions.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/expressions-sheets/zosia-wisniewska-expressions.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/expressions-sheets/zosia-wisniewska-expressions.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/expressions-sheets/zosia-wisniewska-expressions.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2101295,
+      "sizeFormatted": "2.0 MB",
+      "sha1": "bf8114657192",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_a9b30bbd8d3d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a9b30bbd8d3d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_66f563944b",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · expressions sheets"
+    },
+    {
       "id": "m_bc4d075c30cd",
       "title": "antek zielinski full body",
       "fileName": "antek-zielinski-full-body.png",
@@ -37850,6 +38242,166 @@
       ],
       "projectId": "proj_32a8c7c974",
       "projectTitle": "WARSAW-FIVE — assets · img · characters · portraits"
+    },
+    {
+      "id": "m_35fd17ef13bb",
+      "title": "antek zielinski poses",
+      "fileName": "antek-zielinski-poses.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/poses/antek-zielinski-poses.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/poses/antek-zielinski-poses.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/poses/antek-zielinski-poses.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/poses/antek-zielinski-poses.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1710148,
+      "sizeFormatted": "1.6 MB",
+      "sha1": "9b03b865a815",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_35fd17ef13bb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_35fd17ef13bb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f2524dc1ea",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · poses"
+    },
+    {
+      "id": "m_2aa3fc53a641",
+      "title": "kuba nowak poses",
+      "fileName": "kuba-nowak-poses.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/poses/kuba-nowak-poses.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/poses/kuba-nowak-poses.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/poses/kuba-nowak-poses.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/poses/kuba-nowak-poses.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1570536,
+      "sizeFormatted": "1.5 MB",
+      "sha1": "1bd0e53e5982",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_2aa3fc53a641.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2aa3fc53a641.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f2524dc1ea",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · poses"
+    },
+    {
+      "id": "m_a73c154adfe5",
+      "title": "mila kowalczyk poses",
+      "fileName": "mila-kowalczyk-poses.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/poses/mila-kowalczyk-poses.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/poses/mila-kowalczyk-poses.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/poses/mila-kowalczyk-poses.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/poses/mila-kowalczyk-poses.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1493672,
+      "sizeFormatted": "1.4 MB",
+      "sha1": "42df0d5d63ff",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_a73c154adfe5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a73c154adfe5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f2524dc1ea",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · poses"
+    },
+    {
+      "id": "m_ad057b05ca87",
+      "title": "nina sokolowska poses",
+      "fileName": "nina-sokolowska-poses.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/poses/nina-sokolowska-poses.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/poses/nina-sokolowska-poses.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/poses/nina-sokolowska-poses.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/poses/nina-sokolowska-poses.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1769135,
+      "sizeFormatted": "1.7 MB",
+      "sha1": "9d128608f3be",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_ad057b05ca87.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ad057b05ca87.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f2524dc1ea",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · poses"
+    },
+    {
+      "id": "m_ec86f84378de",
+      "title": "zosia wisniewska poses",
+      "fileName": "zosia-wisniewska-poses.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/poses/zosia-wisniewska-poses.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/poses/zosia-wisniewska-poses.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/poses/zosia-wisniewska-poses.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/poses/zosia-wisniewska-poses.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1574076,
+      "sizeFormatted": "1.5 MB",
+      "sha1": "aee0d1642ae4",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_ec86f84378de.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ec86f84378de.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f2524dc1ea",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · poses"
     },
     {
       "id": "m_e01d60db0c40",
@@ -39580,6 +40132,166 @@
       "projectTitle": "WARSAW-FIVE — assets · img webp · characters · expressions"
     },
     {
+      "id": "m_33e246f482ba",
+      "title": "antek zielinski expressions",
+      "fileName": "antek-zielinski-expressions.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/antek-zielinski-expressions.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/antek-zielinski-expressions.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/antek-zielinski-expressions.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/antek-zielinski-expressions.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 81260,
+      "sizeFormatted": "79 KB",
+      "sha1": "734fe777baa9",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_33e246f482ba.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_33e246f482ba.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_1ce6ffb029",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · expressions sheets"
+    },
+    {
+      "id": "m_7b04d3896fc9",
+      "title": "kuba nowak expressions",
+      "fileName": "kuba-nowak-expressions.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/kuba-nowak-expressions.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/kuba-nowak-expressions.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/kuba-nowak-expressions.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/kuba-nowak-expressions.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 66836,
+      "sizeFormatted": "65 KB",
+      "sha1": "42cbed5dc9e8",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_7b04d3896fc9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7b04d3896fc9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_1ce6ffb029",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · expressions sheets"
+    },
+    {
+      "id": "m_863d9143f02b",
+      "title": "mila kowalczyk expressions",
+      "fileName": "mila-kowalczyk-expressions.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/mila-kowalczyk-expressions.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/mila-kowalczyk-expressions.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/mila-kowalczyk-expressions.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/mila-kowalczyk-expressions.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 68886,
+      "sizeFormatted": "67 KB",
+      "sha1": "9b407ba7c852",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_863d9143f02b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_863d9143f02b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_1ce6ffb029",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · expressions sheets"
+    },
+    {
+      "id": "m_4b0a7ec05b2d",
+      "title": "nina sokolowska expressions",
+      "fileName": "nina-sokolowska-expressions.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/nina-sokolowska-expressions.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/nina-sokolowska-expressions.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/nina-sokolowska-expressions.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/nina-sokolowska-expressions.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 76838,
+      "sizeFormatted": "75 KB",
+      "sha1": "b5dc7558e835",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_4b0a7ec05b2d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4b0a7ec05b2d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_1ce6ffb029",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · expressions sheets"
+    },
+    {
+      "id": "m_0b4c2dff1000",
+      "title": "zosia wisniewska expressions",
+      "fileName": "zosia-wisniewska-expressions.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/zosia-wisniewska-expressions.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/zosia-wisniewska-expressions.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/zosia-wisniewska-expressions.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/expressions-sheets/zosia-wisniewska-expressions.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 109534,
+      "sizeFormatted": "107 KB",
+      "sha1": "56b271b4acf3",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_0b4c2dff1000.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0b4c2dff1000.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_1ce6ffb029",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · expressions sheets"
+    },
+    {
       "id": "m_f691bb0ddbb6",
       "title": "antek zielinski full body",
       "fileName": "antek-zielinski-full-body.webp",
@@ -39986,6 +40698,166 @@
       ],
       "projectId": "proj_a4e8babb72",
       "projectTitle": "WARSAW-FIVE — assets · img webp · characters · portraits"
+    },
+    {
+      "id": "m_e1022646480c",
+      "title": "antek zielinski poses",
+      "fileName": "antek-zielinski-poses.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/poses/antek-zielinski-poses.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/poses/antek-zielinski-poses.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/poses/antek-zielinski-poses.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/poses/antek-zielinski-poses.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 99456,
+      "sizeFormatted": "97 KB",
+      "sha1": "8ebcf3f99002",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_e1022646480c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e1022646480c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6bdf434f22",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · poses"
+    },
+    {
+      "id": "m_eff69793569b",
+      "title": "kuba nowak poses",
+      "fileName": "kuba-nowak-poses.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/poses/kuba-nowak-poses.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/poses/kuba-nowak-poses.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/poses/kuba-nowak-poses.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/poses/kuba-nowak-poses.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 78494,
+      "sizeFormatted": "77 KB",
+      "sha1": "8b2f1f0a888f",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_eff69793569b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_eff69793569b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6bdf434f22",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · poses"
+    },
+    {
+      "id": "m_ab81292d3b77",
+      "title": "mila kowalczyk poses",
+      "fileName": "mila-kowalczyk-poses.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/poses/mila-kowalczyk-poses.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/poses/mila-kowalczyk-poses.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/poses/mila-kowalczyk-poses.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/poses/mila-kowalczyk-poses.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 92812,
+      "sizeFormatted": "91 KB",
+      "sha1": "1c1a62a77e19",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_ab81292d3b77.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ab81292d3b77.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6bdf434f22",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · poses"
+    },
+    {
+      "id": "m_60ed2ffeb96f",
+      "title": "nina sokolowska poses",
+      "fileName": "nina-sokolowska-poses.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/poses/nina-sokolowska-poses.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/poses/nina-sokolowska-poses.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/poses/nina-sokolowska-poses.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/poses/nina-sokolowska-poses.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 121264,
+      "sizeFormatted": "118 KB",
+      "sha1": "e3890ef0632e",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_60ed2ffeb96f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_60ed2ffeb96f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6bdf434f22",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · poses"
+    },
+    {
+      "id": "m_6677d664cb39",
+      "title": "zosia wisniewska poses",
+      "fileName": "zosia-wisniewska-poses.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/poses/zosia-wisniewska-poses.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/poses/zosia-wisniewska-poses.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/poses/zosia-wisniewska-poses.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/poses/zosia-wisniewska-poses.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 78784,
+      "sizeFormatted": "77 KB",
+      "sha1": "72d40b2ed22a",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_6677d664cb39.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6677d664cb39.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6bdf434f22",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · poses"
     },
     {
       "id": "m_284d6b17bbbb",
@@ -42355,6 +43227,326 @@
       "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions"
     },
     {
+      "id": "m_4c8781c35ee8",
+      "title": "antek zielinski expressions",
+      "fileName": "antek-zielinski-expressions.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/antek-zielinski-expressions.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/antek-zielinski-expressions.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/antek-zielinski-expressions.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/antek-zielinski-expressions.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 24196,
+      "sizeFormatted": "24 KB",
+      "sha1": "5d3797fe611c",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_4c8781c35ee8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4c8781c35ee8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f4529324ae",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets"
+    },
+    {
+      "id": "m_c68ef51f7a42",
+      "title": "antek zielinski expressions@2x",
+      "fileName": "antek-zielinski-expressions@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/antek-zielinski-expressions@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/antek-zielinski-expressions%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/antek-zielinski-expressions%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/antek-zielinski-expressions%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 58468,
+      "sizeFormatted": "57 KB",
+      "sha1": "a19714c51c89",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_c68ef51f7a42.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c68ef51f7a42.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f4529324ae",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets"
+    },
+    {
+      "id": "m_58200bc8336e",
+      "title": "kuba nowak expressions",
+      "fileName": "kuba-nowak-expressions.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/kuba-nowak-expressions.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/kuba-nowak-expressions.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/kuba-nowak-expressions.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/kuba-nowak-expressions.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 20232,
+      "sizeFormatted": "20 KB",
+      "sha1": "d54499dca1aa",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_58200bc8336e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_58200bc8336e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f4529324ae",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets"
+    },
+    {
+      "id": "m_08c7013bb28e",
+      "title": "kuba nowak expressions@2x",
+      "fileName": "kuba-nowak-expressions@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/kuba-nowak-expressions@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/kuba-nowak-expressions%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/kuba-nowak-expressions%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/kuba-nowak-expressions%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 47736,
+      "sizeFormatted": "47 KB",
+      "sha1": "9bb6d1bb0e1e",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_08c7013bb28e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_08c7013bb28e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f4529324ae",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets"
+    },
+    {
+      "id": "m_dd9806fce159",
+      "title": "mila kowalczyk expressions",
+      "fileName": "mila-kowalczyk-expressions.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/mila-kowalczyk-expressions.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/mila-kowalczyk-expressions.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/mila-kowalczyk-expressions.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/mila-kowalczyk-expressions.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 21828,
+      "sizeFormatted": "21 KB",
+      "sha1": "4158ec18ce0f",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_dd9806fce159.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_dd9806fce159.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f4529324ae",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets"
+    },
+    {
+      "id": "m_ce9dbfb3b941",
+      "title": "mila kowalczyk expressions@2x",
+      "fileName": "mila-kowalczyk-expressions@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/mila-kowalczyk-expressions@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/mila-kowalczyk-expressions%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/mila-kowalczyk-expressions%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/mila-kowalczyk-expressions%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 52122,
+      "sizeFormatted": "51 KB",
+      "sha1": "ba47f1fd37a1",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_ce9dbfb3b941.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ce9dbfb3b941.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f4529324ae",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets"
+    },
+    {
+      "id": "m_160a7e77ec36",
+      "title": "nina sokolowska expressions",
+      "fileName": "nina-sokolowska-expressions.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/nina-sokolowska-expressions.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/nina-sokolowska-expressions.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/nina-sokolowska-expressions.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/nina-sokolowska-expressions.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 17610,
+      "sizeFormatted": "17 KB",
+      "sha1": "d10489add8da",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_160a7e77ec36.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_160a7e77ec36.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f4529324ae",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets"
+    },
+    {
+      "id": "m_96a32e3b4828",
+      "title": "nina sokolowska expressions@2x",
+      "fileName": "nina-sokolowska-expressions@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/nina-sokolowska-expressions@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/nina-sokolowska-expressions%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/nina-sokolowska-expressions%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/nina-sokolowska-expressions%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 49600,
+      "sizeFormatted": "48 KB",
+      "sha1": "5a1f5150d3af",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_96a32e3b4828.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_96a32e3b4828.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f4529324ae",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets"
+    },
+    {
+      "id": "m_27effe3f5344",
+      "title": "zosia wisniewska expressions",
+      "fileName": "zosia-wisniewska-expressions.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/zosia-wisniewska-expressions.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/zosia-wisniewska-expressions.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/zosia-wisniewska-expressions.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/zosia-wisniewska-expressions.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 30130,
+      "sizeFormatted": "29 KB",
+      "sha1": "706c13565376",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_27effe3f5344.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_27effe3f5344.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f4529324ae",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets"
+    },
+    {
+      "id": "m_d0f1eadeaca2",
+      "title": "zosia wisniewska expressions@2x",
+      "fileName": "zosia-wisniewska-expressions@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/zosia-wisniewska-expressions@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/zosia-wisniewska-expressions%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/zosia-wisniewska-expressions%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/expressions-sheets/zosia-wisniewska-expressions%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/expressions-sheets",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 76518,
+      "sizeFormatted": "75 KB",
+      "sha1": "4bbb190c9faa",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_d0f1eadeaca2.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d0f1eadeaca2.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f4529324ae",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · expressions sheets"
+    },
+    {
       "id": "m_6f35f88b54b7",
       "title": "antek zielinski full body",
       "fileName": "antek-zielinski-full-body.webp",
@@ -42981,6 +44173,326 @@
       ],
       "projectId": "proj_f91c297da6",
       "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · portraits"
+    },
+    {
+      "id": "m_93e83390a56b",
+      "title": "antek zielinski poses",
+      "fileName": "antek-zielinski-poses.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/poses/antek-zielinski-poses.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/poses/antek-zielinski-poses.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/poses/antek-zielinski-poses.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/poses/antek-zielinski-poses.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 27724,
+      "sizeFormatted": "27 KB",
+      "sha1": "73b3732a8e88",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_93e83390a56b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_93e83390a56b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_361685238d",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · poses"
+    },
+    {
+      "id": "m_259a1a2e89e0",
+      "title": "antek zielinski poses@2x",
+      "fileName": "antek-zielinski-poses@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/poses/antek-zielinski-poses@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/poses/antek-zielinski-poses%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/poses/antek-zielinski-poses%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/poses/antek-zielinski-poses%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 75332,
+      "sizeFormatted": "74 KB",
+      "sha1": "eed1c919b588",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_259a1a2e89e0.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_259a1a2e89e0.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_361685238d",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · poses"
+    },
+    {
+      "id": "m_25204f30aab2",
+      "title": "kuba nowak poses",
+      "fileName": "kuba-nowak-poses.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/poses/kuba-nowak-poses.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/poses/kuba-nowak-poses.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/poses/kuba-nowak-poses.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/poses/kuba-nowak-poses.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 22662,
+      "sizeFormatted": "22 KB",
+      "sha1": "34b0ea2724df",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_25204f30aab2.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_25204f30aab2.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_361685238d",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · poses"
+    },
+    {
+      "id": "m_90a86b9d609e",
+      "title": "kuba nowak poses@2x",
+      "fileName": "kuba-nowak-poses@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/poses/kuba-nowak-poses@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/poses/kuba-nowak-poses%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/poses/kuba-nowak-poses%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/poses/kuba-nowak-poses%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 58262,
+      "sizeFormatted": "57 KB",
+      "sha1": "25f3c839a876",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_90a86b9d609e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_90a86b9d609e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_361685238d",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · poses"
+    },
+    {
+      "id": "m_6fc1379f4b7c",
+      "title": "mila kowalczyk poses",
+      "fileName": "mila-kowalczyk-poses.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/poses/mila-kowalczyk-poses.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/poses/mila-kowalczyk-poses.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/poses/mila-kowalczyk-poses.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/poses/mila-kowalczyk-poses.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 27686,
+      "sizeFormatted": "27 KB",
+      "sha1": "72495a93755f",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_6fc1379f4b7c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6fc1379f4b7c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_361685238d",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · poses"
+    },
+    {
+      "id": "m_4abba212b7a4",
+      "title": "mila kowalczyk poses@2x",
+      "fileName": "mila-kowalczyk-poses@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/poses/mila-kowalczyk-poses@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/poses/mila-kowalczyk-poses%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/poses/mila-kowalczyk-poses%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/poses/mila-kowalczyk-poses%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 72452,
+      "sizeFormatted": "71 KB",
+      "sha1": "81716f8b9def",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_4abba212b7a4.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4abba212b7a4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_361685238d",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · poses"
+    },
+    {
+      "id": "m_204b39c1bea6",
+      "title": "nina sokolowska poses",
+      "fileName": "nina-sokolowska-poses.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/poses/nina-sokolowska-poses.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/poses/nina-sokolowska-poses.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/poses/nina-sokolowska-poses.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/poses/nina-sokolowska-poses.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 33358,
+      "sizeFormatted": "33 KB",
+      "sha1": "954ad9f1e910",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_204b39c1bea6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_204b39c1bea6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_361685238d",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · poses"
+    },
+    {
+      "id": "m_991f1662da7c",
+      "title": "nina sokolowska poses@2x",
+      "fileName": "nina-sokolowska-poses@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/poses/nina-sokolowska-poses@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/poses/nina-sokolowska-poses%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/poses/nina-sokolowska-poses%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/poses/nina-sokolowska-poses%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 90494,
+      "sizeFormatted": "88 KB",
+      "sha1": "3f25b3f65c8c",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_991f1662da7c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_991f1662da7c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_361685238d",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · poses"
+    },
+    {
+      "id": "m_000b2e799f05",
+      "title": "zosia wisniewska poses",
+      "fileName": "zosia-wisniewska-poses.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/poses/zosia-wisniewska-poses.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/poses/zosia-wisniewska-poses.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/poses/zosia-wisniewska-poses.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/poses/zosia-wisniewska-poses.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 22158,
+      "sizeFormatted": "22 KB",
+      "sha1": "b6862421ee60",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_000b2e799f05.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_000b2e799f05.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_361685238d",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · poses"
+    },
+    {
+      "id": "m_7e88a6a87dd1",
+      "title": "zosia wisniewska poses@2x",
+      "fileName": "zosia-wisniewska-poses@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/poses/zosia-wisniewska-poses@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/poses/zosia-wisniewska-poses%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/poses/zosia-wisniewska-poses%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/poses/zosia-wisniewska-poses%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/poses",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 57252,
+      "sizeFormatted": "56 KB",
+      "sha1": "94a4042e5789",
+      "lastModified": "2026-12-05T18:52:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_7e88a6a87dd1.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7e88a6a87dd1.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_361685238d",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · poses"
     },
     {
       "id": "m_261cba72e44e",
