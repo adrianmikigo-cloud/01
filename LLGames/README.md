@@ -8,6 +8,7 @@ dotykasz hotspotów, zbierasz przedmioty do plecaka i używasz ich na innych obi
 - **Bez instalacji** — wystarczy otworzyć `index.html` (lub wejść na GitHub Pages).
 - **Zapis stanu** w `localStorage` (postać, ostatni pokój, plecak, ustawienie dźwięku).
 - **16 pomieszczeń**, **4 postacie × 4 emocje**, **20 przedmiotów**, **8 dźwięków**.
+- **Prowadzenie postaci**: przeciąganie palcem/myszką, dotknięcie podłogi, strzałki `←` `→`; pozycja zapisywana osobno dla każdego pokoju.
 
 Podgląd online: `https://adrianmikigo-cloud.github.io/01/LLGames/`
 
@@ -21,7 +22,7 @@ LLGames/
 ├── 404.html
 ├── css/main.css            # wszystkie style (zmienne CSS, duże przyciski, RWD, reduced-motion)
 ├── js/
-│   ├── main.js             # start, router widoków, plecak, toast, iskry, localStorage
+│   ├── main.js             # start, router widoków, sterowanie postacią, plecak, toast, localStorage
 │   ├── chr.js              # postacie: wygląd, ubrania, emocje, kwestie
 │   ├── itm.js              # przedmioty: nazwa, akcje, dźwięk, zdanie
 │   ├── rms.js              # pomieszczenia: tło, hotspoty, otoczenie + graf WYJSCIA
@@ -61,7 +62,7 @@ npm install          # tylko jsdom (dev)
 npm test             # node tools/smoke.mjs
 ```
 
-Test sprawdza m.in.:
+Test sprawdza m.in. sterowanie (dotknięcie podłogi, strzałki, przeciąganie) oraz:
 - czy każda postać ma 4 pliki emocji, każde pomieszczenie tło, każdy hotspot i przedmiot ikonę,
 - czy każdy przedmiot użyty w hotspocie istnieje w `itm.js`,
 - czy każde wyjście jest dwukierunkowe,

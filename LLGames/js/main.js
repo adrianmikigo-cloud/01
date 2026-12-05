@@ -20,12 +20,18 @@ const domyslny = () => ({
   wybrany: null,
   dzwiek: true,
   odwiedzone: [],
+  poz: {},
 });
 
 function wczytaj() {
   try {
     const s = JSON.parse(localStorage.getItem(KLUCZ) || '{}');
-    return { ...domyslny(), ...s, plecak: Array.isArray(s.plecak) ? s.plecak.slice(0, SLOTY) : [] };
+    return {
+      ...domyslny(),
+      ...s,
+      plecak: Array.isArray(s.plecak) ? s.plecak.slice(0, SLOTY) : [],
+      poz: s.poz && typeof s.poz === 'object' ? s.poz : {},
+    };
   } catch {
     return domyslny();
   }
@@ -170,6 +176,146 @@ function renderujGalerie() {
   });
 }
 
+/* ───────────────────────────── sterowanie postacią */
+const POZ_MIN = 8;
+const POZ_MAX = 92;
+
+function pozPostaci(id = stan.pokoj) {
+  const x = id ? stan.poz?.[id] : null;
+  return typeof x === 'number' && Number.isFinite(x) ? x : 18;
+}
+
+function ustawPoz(id, x, { anim = true } = {}) {
+  const wartosc = Math.max(POZ_MIN, Math.min(POZ_MAX, x));
+  if (!stan.poz) stan.poz = {};
+  stan.poz[id] = wartosc;
+  const box = $('#roomChar');
+  if (!box) return wartosc;
+  if (!anim) box.classList.add('room__char--drag');
+  box.style.left = `${wartosc}%`;
+  if (!anim) {
+    const off = window.requestAnimationFrame || ((fn) => setTimeout(fn, 16));
+    off(() => box.classList.remove('room__char--drag'));
+  }
+  zapisz();
+  return wartosc;
+}
+
+function krokDzwiek() {
+  grajDzwiek('step');
+}
+
+function idzDo(x, { mow = false } = {}) {
+  if (!stan.pokoj) return;
+  const box = $('#roomChar');
+  const cel = Math.max(POZ_MIN, Math.min(POZ_MAX, x));
+  const roznica = Math.abs(cel - pozPostaci(stan.pokoj));
+  ustawPoz(stan.pokoj, cel);
+  box.classList.remove('room__char--walk');
+  void box.offsetWidth; // restart animacji
+  box.classList.add('room__char--walk');
+  setTimeout(() => box.classList.remove('room__char--walk'), 620);
+  if (roznica > 4) krokDzwiek();
+  if (mow && stan.postac) {
+    const k = KWESTIE[stan.postac];
+    if (k) powiedz(k[Math.floor(Math.random() * k.length)]);
+  }
+}
+
+function przesunPostac(kierunek) {
+  if (!stan.pokoj) return;
+  idzDo(pozPostaci(stan.pokoj) + kierunek * 9);
+}
+
+// przeciąganie postaci palcem / myszką
+function wlaczPrzeciaganie() {
+  const box = $('#roomChar');
+  const stage = document.querySelector('.room__stage');
+  if (!box || !stage) return;
+
+  let ciagnie = false;
+  let startX = 0;
+  let startPoz = 0;
+  let ruch = 0;
+  let szerokosc = 1;
+
+  const punkt = (ev) => (ev.touches && ev.touches[0] ? ev.touches[0] : ev);
+
+  const down = (ev) => {
+    if (ev.button !== undefined && ev.button !== 0) return;
+    ciagnie = true;
+    ruch = 0;
+    startX = punkt(ev).clientX;
+    startPoz = pozPostaci(stan.pokoj);
+    szerokosc = stage.getBoundingClientRect().width || 1;
+    box.classList.add('room__char--drag');
+    box.setPointerCapture?.(ev.pointerId);
+    ev.preventDefault();
+  };
+
+  const move = (ev) => {
+    if (!ciagnie) return;
+    const dx = punkt(ev).clientX - startX;
+    ruch = Math.max(ruch, Math.abs(dx));
+    const procent = startPoz + (dx / szerokosc) * 100;
+    ustawPoz(stan.pokoj, procent, { anim: false });
+    ev.preventDefault();
+  };
+
+  const up = (ev) => {
+    if (!ciagnie) return;
+    ciagnie = false;
+    box.classList.remove('room__char--drag');
+    box.releasePointerCapture?.(ev.pointerId);
+    if (ruch < 6) {
+      // to było dotknięcie, nie przeciąganie
+      idzDo(pozPostaci(stan.pokoj), { mow: true });
+      dzwiekPostaci();
+    } else {
+      krokDzwiek();
+      const r = box.getBoundingClientRect();
+      iskry(r.left + r.width / 2, r.bottom - 10, 8);
+    }
+    // zapisz pozycję w momencie puszczenia
+    ustawPoz(stan.pokoj, pozPostaci(stan.pokoj));
+  };
+
+  box.addEventListener('pointerdown', down);
+  box.addEventListener('pointermove', move);
+  box.addEventListener('pointerup', up);
+  box.addEventListener('pointercancel', up);
+  box.addEventListener('touchstart', (ev) => { if (!window.PointerEvent) down(ev); }, { passive: false });
+  box.addEventListener('touchmove', (ev) => { if (!window.PointerEvent) move(ev); }, { passive: false });
+  box.addEventListener('touchend', (ev) => { if (!window.PointerEvent) up(ev); }, { passive: false });
+
+  // dotknięcie podłogi = podejdź tam
+  const floor = $('#roomFloor');
+  floor?.addEventListener('pointerdown', (ev) => {
+    const rect = stage.getBoundingClientRect();
+    const x = ((ev.clientX - rect.left) / (rect.width || 1)) * 100;
+    idzDo(x, { mow: Math.random() > 0.7 });
+    iskry(ev.clientX, ev.clientY, 6);
+  });
+
+  // klawiatura: strzałki prowadzą postać
+  document.addEventListener('keydown', (ev) => {
+    if ($('#room').hidden) return;
+    if (ev.key === 'ArrowLeft' || ev.key === 'ArrowRight') {
+      ev.preventDefault();
+      przesunPostac(ev.key === 'ArrowLeft' ? -1 : 1);
+    }
+  });
+
+  // dotknięcie samej postaci (klawiatura / klawisz Enter)
+  box.addEventListener('keydown', (ev) => {
+    if (ev.key === 'Enter' || ev.key === ' ') {
+      ev.preventDefault();
+      idzDo(pozPostaci(stan.pokoj), { mow: true });
+      dzwiekPostaci();
+    }
+  });
+}
+
 /* ───────────────────────────── widok pomieszczenia */
 let poprzedniFocus = null;
 
@@ -191,6 +337,7 @@ function otworzPokoj(id) {
   renderujWyjscia(id);
   renderujPlecak();
   renderujPostacWPokoju();
+  ustawPoz(id, pozPostaci(id), { anim: false });
 
   const box = $('#room');
   box.hidden = false;
@@ -221,10 +368,18 @@ function renderujHotspoty(r) {
     b.style.left = `${h.x + h.w / 2}%`;
     b.style.top = `${h.y + h.w / 2}%`;
     b.style.setProperty('--w', `${h.w}%`);
+    b.dataset.hotspot = h.id;
     b.setAttribute('aria-label', h.etykieta);
     b.title = h.etykieta;
     b.innerHTML = `<img src="${itmIkona(ITM[h.ikona] ? h.ikona : 'talerz')}" alt="" width="128" height="128" />`;
-    b.addEventListener('click', (ev) => uzyjHotspotu(h, ev.currentTarget));
+    b.addEventListener('click', () => {
+      idzDo(h.x + h.w / 2 - 4);
+      // reakcja dopiero po krótkim kroku — element bierzemy z DOM, nie z eventu (bezpieczne po przejściu do innego pokoju)
+      setTimeout(() => {
+        const el = document.querySelector(`#roomHotspots [data-hotspot="${h.id}"]`);
+        if (el) uzyjHotspotu(h, el);
+      }, 140);
+    });
     box.append(b);
   });
 }
@@ -275,9 +430,11 @@ function renderujPostacWPokoju() {
 }
 
 function powiedz(tekst) {
-  if (!stan.postac) return;
   const say = $('#roomSay');
-  if (!tekst) return;
+  if (!say || !tekst) return;
+  // dymek ląduje nad aktualną pozycją postaci
+  const box = $('#roomChar');
+  if (box) say.style.left = `${box.style.left || '18%'}`;
   say.textContent = tekst;
   say.hidden = false;
   clearTimeout(powiedz._t);
@@ -285,8 +442,8 @@ function powiedz(tekst) {
 }
 
 function uzyjHotspotu(h, el) {
-  const rect = el.getBoundingClientRect();
-  iskry(rect.left + rect.width / 2, rect.top + rect.height / 2);
+  const rect = el ? el.getBoundingClientRect() : null;
+  if (rect) iskry(rect.left + rect.width / 2, rect.top + rect.height / 2);
 
   // 1) użycie wybranego przedmiotu z plecaka
   if (stan.wybrany) {
@@ -310,7 +467,7 @@ function uzyjHotspotu(h, el) {
       stan.wybrany = h.przedmiot;
       zapisz();
       renderujPlecak();
-      el.classList.add('hotspot--used');
+      el?.classList.add('hotspot--used');
       grajDzwiek(h.dzwiek || 'take');
       toast(`Do plecaka trafia: ${ITM[h.przedmiot].nazwa}`);
       powiedz(ITM[h.przedmiot].zdanie);
@@ -401,11 +558,11 @@ function start() {
 
   $('#btnStart').addEventListener('click', () => {
     if (!stan.postac) {
-      document.getElementById('postacie').scrollIntoView({ behavior: 'smooth', block: 'center' });
-      toast('Najpierw dotknij jednej z postaci.');
+      $('#postacie').scrollIntoView({ behavior: 'smooth', block: 'center' });
+      toast('Najpierw dotknij jednej z postaci — wtedy ruszysz w drogę.');
       return;
     }
-    otworzPokoj(CHR[stan.postac].start || stan.pokoj || 'kuchnia');
+    otworzPokoj(stan.pokoj || CHR[stan.postac].start || 'kuchnia');
   });
 
   document.addEventListener('keydown', (ev) => {
@@ -414,6 +571,8 @@ function start() {
       else if (stan.wybrany) { stan.wybrany = null; zapisz(); renderujPlecak(); }
     }
   });
+
+  wlaczPrzeciaganie();
 
   // klik w tło zamyka pokój
   $('#room').addEventListener('click', (ev) => {
