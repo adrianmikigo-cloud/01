@@ -181,6 +181,8 @@ function renderCharacters() {
                  </div>`
               : ''
           }
+          ${sheetBlock(c, 'poses', 'Pose study · five figures')}
+          ${sheetBlock(c, 'expressions', 'Expression study · eight faces')}
         </div>
         <div class="profile-body">
           <p class="profile-index">${String(i + 1).padStart(2, '0')} — ${esc(c.district)}</p>
@@ -217,6 +219,23 @@ function renderCharacters() {
 }
 
 /* ---------- render: locations ------------------------------------------- */
+
+/** One wide sheet (poses / expression grid) as a clickable block. */
+function sheetBlock(c, kind, label) {
+  const sheet = c.sheets && c.sheets[kind];
+  if (!sheet) return '';
+  return `<div class="sheet-block">
+      <p class="sheet-label">${esc(label)}</p>
+      <div class="sheet-media" data-art="sheet:${esc(c.id)}:${kind}" tabindex="0" role="button"
+        aria-label="View the ${esc(c.name)} ${esc(kind)} sheet full size">
+        ${fill(sheet.file, {
+          alt: c.name + ' — ' + label.toLowerCase(),
+          sizes: '(max-width: 900px) 92vw, 40vw',
+        })}
+      </div>
+      <p class="sheet-note">${esc(sheet.note)}</p>
+    </div>`;
+}
 
 function renderSupport() {
   const grid = $('#supportGrid');
@@ -492,6 +511,8 @@ function buildIndex() {
     push('characters/full-body/' + (c.slug || c.id) + '-full-body.png', c.name + ' — Full Body', 'Character design, full figure', 'Characters');
     if (c.expression) push(c.expression.file, c.name + ' — ' + c.expression.title, 'Expression study · ' + c.expression.note, 'Characters');
     if (c.turnaround) push(c.turnaround.file, c.name + ' — Model Sheet', 'Four-view turnaround: front, three-quarter, profile, back', 'Characters');
+    if (c.sheets && c.sheets.poses) push(c.sheets.poses.file, c.name + ' — Pose Sheet', 'Five full-body poses · ' + c.sheets.poses.note, 'Characters');
+    if (c.sheets && c.sheets.expressions) push(c.sheets.expressions.file, c.name + ' — Expression Sheet', 'Eight head studies · ' + c.sheets.expressions.note, 'Characters');
   });
   DATA.locations.forEach((l) => push('locations/' + l.file, l.name, l.district + ' · ' + l.role, 'Locations'));
   DATA.scenes.filter((s) => !s.pending).forEach((s) => push('scenes/' + s.file, s.title, s.act + ' · ' + s.caption, 'Scenes'));
@@ -700,6 +721,22 @@ function collectionFor(token) {
     if (c.expression) items.push(entry(c.expression.file, c.name + ' — ' + c.expression.title, 'Expression study', 'Characters'));
     items.push(entry(c.turnaround.file, c.name + ' — Model Sheet', 'Front, three-quarter, profile and back', 'Characters'));
     return { items, index: items.length - 1 };
+  }
+  const sheetMatch = token.match(/^sheet:([^:]+):(poses|expressions)$/);
+  if (sheetMatch) {
+    const sc2 = DATA.characters.find((x) => x.id === sheetMatch[1]);
+    if (sc2 && sc2.sheets) {
+      const slug = sc2.slug || sc2.id;
+      const items = [
+        entry('characters/portraits/' + slug + '-portrait.png', sc2.name + ' — Portrait', sc2.role, 'Characters'),
+        entry('characters/full-body/' + slug + '-full-body.png', sc2.name + ' — Full Body', 'Character design, full figure', 'Characters'),
+      ];
+      if (sc2.expression) items.push(entry(sc2.expression.file, sc2.name + ' — ' + sc2.expression.title, 'Expression study', 'Characters'));
+      if (sc2.turnaround) items.push(entry(sc2.turnaround.file, sc2.name + ' — Model Sheet', 'Front, three-quarter, profile and back', 'Characters'));
+      const wanted = sc2.sheets[sheetMatch[2]];
+      items.push(entry(wanted.file, sc2.name + ' — ' + wanted.title, wanted.note, 'Characters'));
+      return { items, index: items.length - 1 };
+    }
   }
   const sp = (DATA.supporting || []).find((x) => x.id === id);
   const bg = (DATA.backgrounds || []).find((x) => x.id === id);

@@ -110,6 +110,9 @@ const supportCards = document.querySelectorAll('#supportGrid .support-card');
 check('3 supporting cast cards', supportCards.length === 3, String(supportCards.length));
 check('supporting cast have bios', [...supportCards].every((c) => (c.querySelector('.support-bio')?.textContent || '').length > 80));
 check('5 four-view model sheets', document.querySelectorAll('.turnaround-block').length === 5);
+check('10 pose + expression sheets (2 per character)', document.querySelectorAll('.sheet-block').length === 10);
+check('every pose sheet is a distinct file',
+  new Set([...document.querySelectorAll('.sheet-media img')].map((i) => i.getAttribute('src'))).size === 10);
 check('every model sheet image loads a distinct file',
   new Set([...document.querySelectorAll('.turnaround-media img')].map((i) => i.getAttribute('src'))).size === 5);
 
@@ -166,7 +169,7 @@ check('All filter active by default', filters[0].getAttribute('aria-pressed') ==
 const characterFilter = [...filters].find((f) => f.dataset.cat === 'Characters');
 characterFilter.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 const visibleTiles = [...tiles].filter((t) => !t.hidden);
-check('character filter shows 20 tiles', visibleTiles.length === 20, String(visibleTiles.length));
+check('character filter shows 30 tiles', visibleTiles.length === 30, String(visibleTiles.length));
 filters[0].dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 check('All restores every tile', [...tiles].every((t) => !t.hidden));
 

@@ -40,6 +40,10 @@ data.conceptArt.filter((i) => !i.pending).forEach((i) => expected.push([`concept
 data.characters.filter((c) => c.turnaround).forEach((c) =>
   expected.push([c.turnaround.file, `turnaround: ${c.name}`])
 );
+data.characters.filter((c) => c.sheets).forEach((c) => {
+  if (c.sheets.poses) expected.push([c.sheets.poses.file, `poses: ${c.name}`]);
+  if (c.sheets.expressions) expected.push([c.sheets.expressions.file, `expressions: ${c.name}`]);
+});
 (data.vehicles || []).forEach((i) => expected.push([i.file, `vehicle: ${i.title}`]));
 data.characters.filter((c) => c.expression).forEach((c) =>
   expected.push([c.expression.file, `expression: ${c.name}`])

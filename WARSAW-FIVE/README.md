@@ -38,7 +38,10 @@ WARSAW-FIVE/
 │   │   │   ├── portraits/        # head-and-shoulders portraits, one per character
 │   │   │   ├── full-body/        # full-figure character designs, one per character
 │   │   │   ├── expressions/      # one expression study per character
-│   │   │   └── turnarounds/      # four-view model sheets
+│   │   │   ├── expressions-sheets/ # eight-face expression grids
+│   │   │   ├── poses/            # five-figure pose sheets
+│   │   │   ├── turnarounds/      # four-view model sheets
+│   │   │   └── portraits/        # main cast + supporting cast
 │   │   ├── props/                # hero objects and personal props
 │   │   ├── vehicles/             # vehicle design sheets (trams, vans)
 │   │   ├── locations/            # environment plates (Warsaw locations), 2.39:1
@@ -102,7 +105,19 @@ palette live in `assets/data/project.json` and are rendered by the site.
 **All five friends** now have full four-view turnarounds — **front, three-quarter, profile and back** — on one line
 at one height on the same neutral ground, which is what the modelling and 2D teams work from. Each sheet was checked
 against its own character: Mila's braids and whistle, Antek's permanently oversized backpack, Nina's coat flare and
-cassette strap. Each sheet sits inside the character's profile and
+cassette strap.
+
+## Pose and expression sheets
+
+Every character also carries two wider sheets, the way a studio hands a character to animation:
+
+| Sheet | What is on it |
+|---|---|
+| **Pose sheet** | Five full-body poses on one neutral ground at one scale — relaxed, moving, low, leaning, and a signature action. Zosia's pointing finger, Kuba hauling a crate, Mila's sprint stride, Antek scrambling with the pack in front, Nina's coat flare. |
+| **Expression sheet** | Eight head studies in a 4×2 grid at identical head size and angle — neutral, surprise, anger, laughter, worry, resolve, grief, concentration. Same face in every cell, only the muscle doing the work changes. |
+
+Both sit inside the character's profile, between the model sheet and the bio, and open in the viewer as part of that
+character's set. Each sheet sits inside the character's profile and
 opens in the viewer alongside their portrait, expression study and full-body design.
 
 ## Locations
@@ -174,7 +189,19 @@ be dropped into any shot.
 **All five friends** now have full four-view turnarounds — **front, three-quarter, profile and back** — on one line
 at one height on the same neutral ground, which is what the modelling and 2D teams work from. Each sheet was checked
 against its own character: Mila's braids and whistle, Antek's permanently oversized backpack, Nina's coat flare and
-cassette strap. Each sheet sits inside the character's profile and
+cassette strap.
+
+## Pose and expression sheets
+
+Every character also carries two wider sheets, the way a studio hands a character to animation:
+
+| Sheet | What is on it |
+|---|---|
+| **Pose sheet** | Five full-body poses on one neutral ground at one scale — relaxed, moving, low, leaning, and a signature action. Zosia's pointing finger, Kuba hauling a crate, Mila's sprint stride, Antek scrambling with the pack in front, Nina's coat flare. |
+| **Expression sheet** | Eight head studies in a 4×2 grid at identical head size and angle — neutral, surprise, anger, laughter, worry, resolve, grief, concentration. Same face in every cell, only the muscle doing the work changes. |
+
+Both sit inside the character's profile, between the model sheet and the bio, and open in the viewer as part of that
+character's set. Each sheet sits inside the character's profile and
 opens in the viewer alongside their portrait, expression study and full-body design.
 
 ## Locations added after the first pass
@@ -238,6 +265,8 @@ A single static page with hash navigation — no routing server needed, works on
 | Poster | 1 | `poster/` |
 | Characters (portrait + full body + expression) | 5 + 5 + 5 | `characters/portraits/`, `characters/full-body/`, `characters/expressions/` |
 | Four-view model sheets | 5 | `characters/turnarounds/` |
+| Pose sheets (5 figures each) | 5 | `characters/poses/` |
+| Expression sheets (8 faces each) | 5 | `characters/expressions-sheets/` |
 | Supporting cast | 3 | `characters/portraits/` |
 | Props & hero objects | 4 | `props/` |
 | Vehicle designs | 2 | `vehicles/` |
@@ -249,7 +278,7 @@ A single static page with hash navigation — no routing server needed, works on
 | Behind the scenes | 2 | `behind-the-scenes/` |
 | Reference plate | 1 | `reference/` |
 | Key art | 1 | `cover/` |
-| **Total** | **77** | |
+| **Total** | **87** | |
 
 **Design** — near-black surface (`#0a0c0f`), warm amber accent (`#e5a340`), teal secondary
 (`#4e9d95`), condensed display type over a neutral body face. Motion is limited to short, purposeful
