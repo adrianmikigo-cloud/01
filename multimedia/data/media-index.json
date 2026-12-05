@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T18:53:43.533Z",
+  "generatedAt": "2026-12-05T19:05:48.114Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1209,
+    "totalFiles": 1253,
     "totalProjects": 175,
-    "totalBytes": 954281429,
-    "totalSizeFormatted": "910 MB",
+    "totalBytes": 981446476,
+    "totalSizeFormatted": "936 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -1073,8 +1073,8 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 215,
-      "GRAPHIC DESIGN": 668,
+      "PHOTOGRAPHY": 216,
+      "GRAPHIC DESIGN": 711,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
@@ -1087,12 +1087,12 @@
     },
     "formatCounts": {
       "PDF": 17,
-      "JPG": 230,
+      "JPG": 231,
       "MD": 31,
-      "PNG": 294,
+      "PNG": 304,
       "MP4": 77,
       "TXT": 58,
-      "WEBP": 331,
+      "WEBP": 364,
       "SVG": 129,
       "PSD": 4,
       "WAV": 26,
@@ -1100,7 +1100,7 @@
     },
     "mediaTypeCounts": {
       "document": 106,
-      "image": 984,
+      "image": 1028,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -2796,7 +2796,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T18:53:03.588Z",
+      "lastModified": "2026-12-05T19:05:19.171Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -5493,7 +5493,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T18:53:04.191Z",
+      "lastModified": "2026-12-05T19:05:19.555Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -6262,10 +6262,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img-webp/concept-art",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/concept-art",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/concept-art — 2 pliki (WEBP) o łącznym rozmiarze 163 KB.",
-      "fileCount": 2,
-      "totalBytes": 166904,
-      "totalSizeFormatted": "163 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/concept-art — 3 pliki (WEBP) o łącznym rozmiarze 292 KB.",
+      "fileCount": 3,
+      "totalBytes": 298548,
+      "totalSizeFormatted": "292 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6280,12 +6280,13 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T17:25:01Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_b5041a3b59ef.webp",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_1866c84be741.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
-      "coverAssetId": "m_b5041a3b59ef",
+      "coverAssetId": "m_1866c84be741",
       "assetIds": [
+        "m_1866c84be741",
         "m_b5041a3b59ef",
         "m_d75b6d6e4ad8"
       ]
@@ -6329,10 +6330,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img-webp/locations",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/locations",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/locations — 17 plików (WEBP) o łącznym rozmiarze 2.3 MB.",
-      "fileCount": 17,
-      "totalBytes": 2421454,
-      "totalSizeFormatted": "2.3 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/locations — 20 plików (WEBP) o łącznym rozmiarze 2.7 MB.",
+      "fileCount": 20,
+      "totalBytes": 2813834,
+      "totalSizeFormatted": "2.7 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6347,7 +6348,7 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T18:18:40Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_33eca8e1dbb3.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -6358,6 +6359,7 @@
         "m_86d4f17caad9",
         "m_7b4c37ac1f21",
         "m_6288e35dc9b2",
+        "m_7e352a30260d",
         "m_7c5cc48ebac2",
         "m_1548c1a474fe",
         "m_50eb9790bf8b",
@@ -6367,6 +6369,8 @@
         "m_24ded2a2d96b",
         "m_f289ac3a6d08",
         "m_d5f4a68205c3",
+        "m_8438844ccde5",
+        "m_59fd475184fa",
         "m_cfeed291d0c9",
         "m_6e34f2d498fe",
         "m_7441b49171bc"
@@ -6411,10 +6415,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img-webp/props",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/props",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/props — 6 plików (WEBP) o łącznym rozmiarze 468 KB.",
-      "fileCount": 6,
-      "totalBytes": 479682,
-      "totalSizeFormatted": "468 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/props — 7 plików (WEBP) o łącznym rozmiarze 573 KB.",
+      "fileCount": 7,
+      "totalBytes": 586822,
+      "totalSizeFormatted": "573 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6429,7 +6433,7 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T18:18:40Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_c1b05be6d724.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -6439,6 +6443,7 @@
         "m_1d060ef8c678",
         "m_605d077e15cf",
         "m_421a7098fc85",
+        "m_3bcd811d9780",
         "m_a23037f643cb",
         "m_2c678f5e8fa9"
       ]
@@ -6449,10 +6454,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img-webp/reference",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/reference",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/reference — 1 plik (WEBP) o łącznym rozmiarze 315 KB.",
-      "fileCount": 1,
-      "totalBytes": 322136,
-      "totalSizeFormatted": "315 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/reference — 3 pliki (WEBP) o łącznym rozmiarze 1.1 MB.",
+      "fileCount": 3,
+      "totalBytes": 1104128,
+      "totalSizeFormatted": "1.1 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6467,13 +6472,15 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T14:41:06Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_2fbfdab7036f.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
       "coverAssetId": "m_2fbfdab7036f",
       "assetIds": [
-        "m_2fbfdab7036f"
+        "m_2fbfdab7036f",
+        "m_2e7f248509a3",
+        "m_cd16f44f826d"
       ]
     },
     {
@@ -6482,10 +6489,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img-webp/scenes",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/scenes",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/scenes — 9 plików (WEBP) o łącznym rozmiarze 903 KB.",
-      "fileCount": 9,
-      "totalBytes": 924466,
-      "totalSizeFormatted": "903 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/scenes — 12 plików (WEBP) o łącznym rozmiarze 1.1 MB.",
+      "fileCount": 12,
+      "totalBytes": 1182026,
+      "totalSizeFormatted": "1.1 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6500,7 +6507,7 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T18:18:40Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_777828f3b1d7.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -6514,7 +6521,10 @@
         "m_7d220c1a83a3",
         "m_9d7911f974f0",
         "m_18eae38acb9b",
-        "m_93f2f1c577a8"
+        "m_93f2f1c577a8",
+        "m_1bdee661d009",
+        "m_6c07d1ed3550",
+        "m_bdce1138709b"
       ]
     },
     {
@@ -6566,10 +6576,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img-webp/vehicles",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/vehicles",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/vehicles — 2 pliki (WEBP) o łącznym rozmiarze 158 KB.",
-      "fileCount": 2,
-      "totalBytes": 161524,
-      "totalSizeFormatted": "158 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/vehicles — 3 pliki (WEBP) o łącznym rozmiarze 249 KB.",
+      "fileCount": 3,
+      "totalBytes": 254616,
+      "totalSizeFormatted": "249 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6584,13 +6594,14 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T17:59:07Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_0b7a4164f3be.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
       "coverAssetId": "m_0b7a4164f3be",
       "assetIds": [
         "m_0b7a4164f3be",
+        "m_753a586afb78",
         "m_b1b4b895fae9"
       ]
     },
@@ -6893,10 +6904,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img/concept-art",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/concept-art",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/concept-art — 2 pliki (PNG) o łącznym rozmiarze 4.2 MB.",
-      "fileCount": 2,
-      "totalBytes": 4451240,
-      "totalSizeFormatted": "4.2 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/concept-art — 3 pliki (PNG) o łącznym rozmiarze 6.5 MB.",
+      "fileCount": 3,
+      "totalBytes": 6809534,
+      "totalSizeFormatted": "6.5 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6911,12 +6922,13 @@
       "extensions": [
         "PNG"
       ],
-      "lastModified": "2026-12-05T17:25:01Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_8415ab139acd.webp",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_46dbee441bac.webp",
       "coverMediaType": "image",
       "coverExt": "png",
-      "coverAssetId": "m_8415ab139acd",
+      "coverAssetId": "m_46dbee441bac",
       "assetIds": [
+        "m_46dbee441bac",
         "m_8415ab139acd",
         "m_0499ea1abed3"
       ]
@@ -6960,10 +6972,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img/locations",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/locations",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/locations — 17 plików (PNG) o łącznym rozmiarze 42 MB.",
-      "fileCount": 17,
-      "totalBytes": 44093120,
-      "totalSizeFormatted": "42 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/locations — 20 plików (PNG) o łącznym rozmiarze 49 MB.",
+      "fileCount": 20,
+      "totalBytes": 51311955,
+      "totalSizeFormatted": "49 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6978,7 +6990,7 @@
       "extensions": [
         "PNG"
       ],
-      "lastModified": "2026-12-05T18:18:40Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_7d6757214efa.webp",
       "coverMediaType": "image",
       "coverExt": "png",
@@ -6989,6 +7001,7 @@
         "m_09537a86dd74",
         "m_f29d78c10928",
         "m_6bcbce457bb5",
+        "m_7b2efc7cd298",
         "m_a62b4051245c",
         "m_e5a73ad8016c",
         "m_f784cb47a8bc",
@@ -6998,6 +7011,8 @@
         "m_110525fc6061",
         "m_0ead290adca4",
         "m_c708661bc090",
+        "m_3439952a83af",
+        "m_753cf706da29",
         "m_0408e63e179f",
         "m_f35c1b0dfe84",
         "m_a47ef5a78cd6"
@@ -7042,10 +7057,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img/props",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/props",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/props — 6 plików (PNG) o łącznym rozmiarze 12 MB.",
-      "fileCount": 6,
-      "totalBytes": 12100668,
-      "totalSizeFormatted": "12 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/props — 7 plików (PNG) o łącznym rozmiarze 14 MB.",
+      "fileCount": 7,
+      "totalBytes": 14360012,
+      "totalSizeFormatted": "14 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7060,7 +7075,7 @@
       "extensions": [
         "PNG"
       ],
-      "lastModified": "2026-12-05T18:18:40Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_aa0271645a54.webp",
       "coverMediaType": "image",
       "coverExt": "png",
@@ -7070,6 +7085,7 @@
         "m_ddedb7e455c6",
         "m_a0597183ae3f",
         "m_7ac811c05c6c",
+        "m_6d1749634ed9",
         "m_a5aa619a6937",
         "m_81b5e721729a"
       ]
@@ -7080,12 +7096,13 @@
       "sourceDir": "WARSAW-FIVE/assets/img/reference",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/reference",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/reference — 1 plik (PNG) o łącznym rozmiarze 2.8 MB.",
-      "fileCount": 1,
-      "totalBytes": 2962534,
-      "totalSizeFormatted": "2.8 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/reference — 3 pliki (PNG, JPG) o łącznym rozmiarze 5.9 MB.",
+      "fileCount": 3,
+      "totalBytes": 6220183,
+      "totalSizeFormatted": "5.9 MB",
       "categories": [
-        "GRAPHIC DESIGN"
+        "GRAPHIC DESIGN",
+        "PHOTOGRAPHY"
       ],
       "primaryCategory": "GRAPHIC DESIGN",
       "mediaTypes": [
@@ -7096,15 +7113,18 @@
         "graphics"
       ],
       "extensions": [
-        "PNG"
+        "PNG",
+        "JPG"
       ],
-      "lastModified": "2026-12-05T14:41:06Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_e94fbb0d5fe9.webp",
       "coverMediaType": "image",
       "coverExt": "png",
       "coverAssetId": "m_e94fbb0d5fe9",
       "assetIds": [
-        "m_e94fbb0d5fe9"
+        "m_e94fbb0d5fe9",
+        "m_088affc7d1e9",
+        "m_eca838e2234f"
       ]
     },
     {
@@ -7113,10 +7133,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img/scenes",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/scenes",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/scenes — 9 plików (PNG) o łącznym rozmiarze 21 MB.",
-      "fileCount": 9,
-      "totalBytes": 22449803,
-      "totalSizeFormatted": "21 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/scenes — 12 plików (PNG) o łącznym rozmiarze 28 MB.",
+      "fileCount": 12,
+      "totalBytes": 29389495,
+      "totalSizeFormatted": "28 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7131,7 +7151,7 @@
       "extensions": [
         "PNG"
       ],
-      "lastModified": "2026-12-05T18:18:40Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_39a38e5102f0.webp",
       "coverMediaType": "image",
       "coverExt": "png",
@@ -7145,7 +7165,10 @@
         "m_716c323e63ea",
         "m_ce8e36ffc486",
         "m_452ccf29fd7c",
-        "m_bdac0ecda875"
+        "m_bdac0ecda875",
+        "m_993ddcbe7006",
+        "m_668ab4722ef6",
+        "m_869fd6a50ae6"
       ]
     },
     {
@@ -7154,10 +7177,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img/vehicles",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/vehicles",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/vehicles — 2 pliki (PNG) o łącznym rozmiarze 4.2 MB.",
-      "fileCount": 2,
-      "totalBytes": 4397819,
-      "totalSizeFormatted": "4.2 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/vehicles — 3 pliki (PNG) o łącznym rozmiarze 6.1 MB.",
+      "fileCount": 3,
+      "totalBytes": 6401132,
+      "totalSizeFormatted": "6.1 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7172,13 +7195,14 @@
       "extensions": [
         "PNG"
       ],
-      "lastModified": "2026-12-05T17:59:07Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_f39341c994f3.webp",
       "coverMediaType": "image",
       "coverExt": "png",
       "coverAssetId": "m_f39341c994f3",
       "assetIds": [
         "m_f39341c994f3",
+        "m_574add51cbfd",
         "m_8c53c663992d"
       ]
     },
@@ -7513,10 +7537,10 @@
       "sourceDir": "WARSAW-FIVE/assets/thumbs/concept-art",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/concept-art",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/concept-art — 4 pliki (WEBP) o łącznym rozmiarze 128 KB.",
-      "fileCount": 4,
-      "totalBytes": 130970,
-      "totalSizeFormatted": "128 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/concept-art — 6 plików (WEBP) o łącznym rozmiarze 239 KB.",
+      "fileCount": 6,
+      "totalBytes": 244298,
+      "totalSizeFormatted": "239 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7531,12 +7555,14 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T17:25:01Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_8a899015c688.webp",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_74977326f7a6.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
-      "coverAssetId": "m_8a899015c688",
+      "coverAssetId": "m_74977326f7a6",
       "assetIds": [
+        "m_74977326f7a6",
+        "m_a2be8bdf936d",
         "m_8a899015c688",
         "m_641851c71e6d",
         "m_58674d9e6391",
@@ -7583,10 +7609,10 @@
       "sourceDir": "WARSAW-FIVE/assets/thumbs/locations",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/locations",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/locations — 34 plików (WEBP) o łącznym rozmiarze 1.9 MB.",
-      "fileCount": 34,
-      "totalBytes": 1969830,
-      "totalSizeFormatted": "1.9 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/locations — 40 plików (WEBP) o łącznym rozmiarze 2.2 MB.",
+      "fileCount": 40,
+      "totalBytes": 2285302,
+      "totalSizeFormatted": "2.2 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7601,7 +7627,7 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T18:18:40Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_7a9953da7703.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -7617,6 +7643,8 @@
         "m_21e2925f445f",
         "m_006c51959a92",
         "m_b414acca02e6",
+        "m_9089e117526a",
+        "m_da944a858bd6",
         "m_dc65ae14f986",
         "m_640e7fc59a2e",
         "m_823dc1f4312c",
@@ -7635,6 +7663,10 @@
         "m_28722bf3ebc1",
         "m_8d8206e1dd0e",
         "m_992d8e6a5abb",
+        "m_f21084e3e675",
+        "m_0e995759b1a1",
+        "m_b7896ecab40b",
+        "m_144a90986767",
         "m_1639560dfde4",
         "m_07bb380b8212",
         "m_27103f55ee6f",
@@ -7683,10 +7715,10 @@
       "sourceDir": "WARSAW-FIVE/assets/thumbs/props",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/props",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/props — 12 plików (WEBP) o łącznym rozmiarze 447 KB.",
-      "fileCount": 12,
-      "totalBytes": 457250,
-      "totalSizeFormatted": "447 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/props — 14 plików (WEBP) o łącznym rozmiarze 550 KB.",
+      "fileCount": 14,
+      "totalBytes": 563308,
+      "totalSizeFormatted": "550 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7701,7 +7733,7 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T18:18:40Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6506a77d85b4.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -7715,6 +7747,8 @@
         "m_fd0a07b51592",
         "m_7a33d24954f3",
         "m_11efbdb3292d",
+        "m_e88c3d89f714",
+        "m_276fd379c3bd",
         "m_d8e7c8cc66b6",
         "m_4ccec7c61456",
         "m_b104eb55b412",
@@ -7727,10 +7761,10 @@
       "sourceDir": "WARSAW-FIVE/assets/thumbs/reference",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/reference",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/reference — 2 pliki (WEBP) o łącznym rozmiarze 218 KB.",
-      "fileCount": 2,
-      "totalBytes": 223104,
-      "totalSizeFormatted": "218 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/reference — 6 plików (WEBP) o łącznym rozmiarze 733 KB.",
+      "fileCount": 6,
+      "totalBytes": 750712,
+      "totalSizeFormatted": "733 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7745,14 +7779,18 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T14:41:06Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_e7c8fdfa1550.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
       "coverAssetId": "m_e7c8fdfa1550",
       "assetIds": [
         "m_e7c8fdfa1550",
-        "m_186db6910664"
+        "m_186db6910664",
+        "m_cf09b3574b4f",
+        "m_531a44147679",
+        "m_63f0d9c9f6a5",
+        "m_c144a0356144"
       ]
     },
     {
@@ -7761,10 +7799,10 @@
       "sourceDir": "WARSAW-FIVE/assets/thumbs/scenes",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/scenes",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/scenes — 18 plików (WEBP) o łącznym rozmiarze 758 KB.",
-      "fileCount": 18,
-      "totalBytes": 776378,
-      "totalSizeFormatted": "758 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/scenes — 24 plików (WEBP) o łącznym rozmiarze 965 KB.",
+      "fileCount": 24,
+      "totalBytes": 987862,
+      "totalSizeFormatted": "965 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7779,7 +7817,7 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T18:18:40Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_574e42f73503.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -7802,7 +7840,13 @@
         "m_a9ca64b27cbb",
         "m_f979049cfc2e",
         "m_b447e2163bbb",
-        "m_45e91e386673"
+        "m_45e91e386673",
+        "m_a1666383def4",
+        "m_7afce2305227",
+        "m_88afdd587100",
+        "m_6d80e938392a",
+        "m_bce1e034cb44",
+        "m_e30b849c2ee0"
       ]
     },
     {
@@ -7864,10 +7908,10 @@
       "sourceDir": "WARSAW-FIVE/assets/thumbs/vehicles",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/vehicles",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/vehicles — 4 pliki (WEBP) o łącznym rozmiarze 151 KB.",
-      "fileCount": 4,
-      "totalBytes": 154988,
-      "totalSizeFormatted": "151 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/vehicles — 6 plików (WEBP) o łącznym rozmiarze 239 KB.",
+      "fileCount": 6,
+      "totalBytes": 245150,
+      "totalSizeFormatted": "239 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7882,7 +7926,7 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T17:59:07Z",
+      "lastModified": "2026-12-05T19:04:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_cebbb4cd4a97.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -7890,6 +7934,8 @@
       "assetIds": [
         "m_cebbb4cd4a97",
         "m_e68212a0209f",
+        "m_17df063f5b1e",
+        "m_c29065561c86",
         "m_cfce13f4be11",
         "m_37c7c0f29a9b"
       ]
@@ -18045,7 +18091,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T18:53:03.587Z",
+      "lastModified": "2026-12-05T19:05:19.170Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -18205,7 +18251,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T18:53:03.588Z",
+      "lastModified": "2026-12-05T19:05:19.171Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -33009,7 +33055,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T18:53:04.191Z",
+      "lastModified": "2026-12-05T19:05:19.555Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -38564,6 +38610,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img · characters · turnarounds"
     },
     {
+      "id": "m_46dbee441bac",
+      "title": "concept stadium skyline dusk",
+      "fileName": "concept-stadium-skyline-dusk.png",
+      "relPath": "WARSAW-FIVE/assets/img/concept-art/concept-stadium-skyline-dusk.png",
+      "url": "../WARSAW-FIVE/assets/img/concept-art/concept-stadium-skyline-dusk.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/concept-art/concept-stadium-skyline-dusk.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/concept-art/concept-stadium-skyline-dusk.png",
+      "dirPath": "WARSAW-FIVE/assets/img/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2358294,
+      "sizeFormatted": "2.2 MB",
+      "sha1": "fc9628a45bee",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_46dbee441bac.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_46dbee441bac.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_1eda94e369",
+      "projectTitle": "WARSAW-FIVE — assets · img · concept art"
+    },
+    {
       "id": "m_8415ab139acd",
       "title": "early skyline",
       "fileName": "early-skyline.png",
@@ -38805,6 +38883,38 @@
       "lastModified": "2026-12-05T18:06:38Z",
       "thumbnail": "../multimedia/thumbnails/m_6bcbce457bb5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6bcbce457bb5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f3300f3e0b",
+      "projectTitle": "WARSAW-FIVE — assets · img · locations"
+    },
+    {
+      "id": "m_7b2efc7cd298",
+      "title": "location national stadium night",
+      "fileName": "location-national-stadium-night.png",
+      "relPath": "WARSAW-FIVE/assets/img/locations/location-national-stadium-night.png",
+      "url": "../WARSAW-FIVE/assets/img/locations/location-national-stadium-night.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/locations/location-national-stadium-night.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/locations/location-national-stadium-night.png",
+      "dirPath": "WARSAW-FIVE/assets/img/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2392451,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "c5c939ecb137",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_7b2efc7cd298.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7b2efc7cd298.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1600,
@@ -39108,6 +39218,70 @@
       "projectTitle": "WARSAW-FIVE — assets · img · locations"
     },
     {
+      "id": "m_3439952a83af",
+      "title": "location stadium concourse night",
+      "fileName": "location-stadium-concourse-night.png",
+      "relPath": "WARSAW-FIVE/assets/img/locations/location-stadium-concourse-night.png",
+      "url": "../WARSAW-FIVE/assets/img/locations/location-stadium-concourse-night.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/locations/location-stadium-concourse-night.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/locations/location-stadium-concourse-night.png",
+      "dirPath": "WARSAW-FIVE/assets/img/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2442380,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "fbccff1b9de7",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_3439952a83af.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3439952a83af.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f3300f3e0b",
+      "projectTitle": "WARSAW-FIVE — assets · img · locations"
+    },
+    {
+      "id": "m_753cf706da29",
+      "title": "location stadium roof catwalk",
+      "fileName": "location-stadium-roof-catwalk.png",
+      "relPath": "WARSAW-FIVE/assets/img/locations/location-stadium-roof-catwalk.png",
+      "url": "../WARSAW-FIVE/assets/img/locations/location-stadium-roof-catwalk.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/locations/location-stadium-roof-catwalk.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/locations/location-stadium-roof-catwalk.png",
+      "dirPath": "WARSAW-FIVE/assets/img/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2384004,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "0f5136fb48b7",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_753cf706da29.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_753cf706da29.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f3300f3e0b",
+      "projectTitle": "WARSAW-FIVE — assets · img · locations"
+    },
+    {
       "id": "m_0408e63e179f",
       "title": "location tram depot night",
       "fileName": "location-tram-depot-night.png",
@@ -39364,6 +39538,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img · props"
     },
     {
+      "id": "m_6d1749634ed9",
+      "title": "prop stadium ticket stub",
+      "fileName": "prop-stadium-ticket-stub.png",
+      "relPath": "WARSAW-FIVE/assets/img/props/prop-stadium-ticket-stub.png",
+      "url": "../WARSAW-FIVE/assets/img/props/prop-stadium-ticket-stub.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/props/prop-stadium-ticket-stub.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/props/prop-stadium-ticket-stub.png",
+      "dirPath": "WARSAW-FIVE/assets/img/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2259344,
+      "sizeFormatted": "2.2 MB",
+      "sha1": "4c4ea681f903",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_6d1749634ed9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6d1749634ed9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_81359175d5",
+      "projectTitle": "WARSAW-FIVE — assets · img · props"
+    },
+    {
       "id": "m_a5aa619a6937",
       "title": "prop wiktor document case",
       "fileName": "prop-wiktor-document-case.png",
@@ -39449,6 +39655,69 @@
       "metadata": {
         "width": 1780,
         "height": 1186,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_663aad9ee6",
+      "projectTitle": "WARSAW-FIVE — assets · img · reference"
+    },
+    {
+      "id": "m_088affc7d1e9",
+      "title": "reference national stadium aerial",
+      "fileName": "reference-national-stadium-aerial.jpg",
+      "relPath": "WARSAW-FIVE/assets/img/reference/reference-national-stadium-aerial.jpg",
+      "url": "../WARSAW-FIVE/assets/img/reference/reference-national-stadium-aerial.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/reference/reference-national-stadium-aerial.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/reference/reference-national-stadium-aerial.jpg",
+      "dirPath": "WARSAW-FIVE/assets/img/reference",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 802707,
+      "sizeFormatted": "784 KB",
+      "sha1": "e197c17d1945",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_088affc7d1e9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_088affc7d1e9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 803,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_663aad9ee6",
+      "projectTitle": "WARSAW-FIVE — assets · img · reference"
+    },
+    {
+      "id": "m_eca838e2234f",
+      "title": "reference stadium facade study",
+      "fileName": "reference-stadium-facade-study.png",
+      "relPath": "WARSAW-FIVE/assets/img/reference/reference-stadium-facade-study.png",
+      "url": "../WARSAW-FIVE/assets/img/reference/reference-stadium-facade-study.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/reference/reference-stadium-facade-study.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/reference/reference-stadium-facade-study.png",
+      "dirPath": "WARSAW-FIVE/assets/img/reference",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2454942,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "a21aa0c559d5",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_eca838e2234f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_eca838e2234f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
         "colorMode": "RGB"
       },
       "category": "GRAPHIC DESIGN",
@@ -39748,6 +40017,102 @@
       "projectTitle": "WARSAW-FIVE — assets · img · scenes"
     },
     {
+      "id": "m_993ddcbe7006",
+      "title": "scene 10 under the stadium",
+      "fileName": "scene-10-under-the-stadium.png",
+      "relPath": "WARSAW-FIVE/assets/img/scenes/scene-10-under-the-stadium.png",
+      "url": "../WARSAW-FIVE/assets/img/scenes/scene-10-under-the-stadium.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/scenes/scene-10-under-the-stadium.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/scenes/scene-10-under-the-stadium.png",
+      "dirPath": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2121707,
+      "sizeFormatted": "2.0 MB",
+      "sha1": "a00c328a0bdc",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_993ddcbe7006.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_993ddcbe7006.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e0c85e8a35",
+      "projectTitle": "WARSAW-FIVE — assets · img · scenes"
+    },
+    {
+      "id": "m_668ab4722ef6",
+      "title": "scene 11 the empty seats",
+      "fileName": "scene-11-the-empty-seats.png",
+      "relPath": "WARSAW-FIVE/assets/img/scenes/scene-11-the-empty-seats.png",
+      "url": "../WARSAW-FIVE/assets/img/scenes/scene-11-the-empty-seats.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/scenes/scene-11-the-empty-seats.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/scenes/scene-11-the-empty-seats.png",
+      "dirPath": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2422175,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "2eb64664c19d",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_668ab4722ef6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_668ab4722ef6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e0c85e8a35",
+      "projectTitle": "WARSAW-FIVE — assets · img · scenes"
+    },
+    {
+      "id": "m_869fd6a50ae6",
+      "title": "scene 12 the second map",
+      "fileName": "scene-12-the-second-map.png",
+      "relPath": "WARSAW-FIVE/assets/img/scenes/scene-12-the-second-map.png",
+      "url": "../WARSAW-FIVE/assets/img/scenes/scene-12-the-second-map.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/scenes/scene-12-the-second-map.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/scenes/scene-12-the-second-map.png",
+      "dirPath": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2395810,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "d2d0454b88e1",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_869fd6a50ae6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_869fd6a50ae6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e0c85e8a35",
+      "projectTitle": "WARSAW-FIVE — assets · img · scenes"
+    },
+    {
       "id": "m_f39341c994f3",
       "title": "vehicle kuba repair van",
       "fileName": "vehicle-kuba-repair-van.png",
@@ -39765,6 +40130,38 @@
       "lastModified": "2026-12-05T17:59:07Z",
       "thumbnail": "../multimedia/thumbnails/m_f39341c994f3.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_f39341c994f3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_37f37fd36d",
+      "projectTitle": "WARSAW-FIVE — assets · img · vehicles"
+    },
+    {
+      "id": "m_574add51cbfd",
+      "title": "vehicle stadium floodlight rig",
+      "fileName": "vehicle-stadium-floodlight-rig.png",
+      "relPath": "WARSAW-FIVE/assets/img/vehicles/vehicle-stadium-floodlight-rig.png",
+      "url": "../WARSAW-FIVE/assets/img/vehicles/vehicle-stadium-floodlight-rig.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/vehicles/vehicle-stadium-floodlight-rig.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/vehicles/vehicle-stadium-floodlight-rig.png",
+      "dirPath": "WARSAW-FIVE/assets/img/vehicles",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2003313,
+      "sizeFormatted": "1.9 MB",
+      "sha1": "d4650be1aff9",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_574add51cbfd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_574add51cbfd.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1408,
@@ -41020,6 +41417,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img webp · characters · turnarounds"
     },
     {
+      "id": "m_1866c84be741",
+      "title": "concept stadium skyline dusk",
+      "fileName": "concept-stadium-skyline-dusk.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/concept-art/concept-stadium-skyline-dusk.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/concept-art/concept-stadium-skyline-dusk.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/concept-art/concept-stadium-skyline-dusk.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/concept-art/concept-stadium-skyline-dusk.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 131644,
+      "sizeFormatted": "129 KB",
+      "sha1": "7bd49de4dd7a",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_1866c84be741.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1866c84be741.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6185515679",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · concept art"
+    },
+    {
       "id": "m_b5041a3b59ef",
       "title": "early skyline",
       "fileName": "early-skyline.webp",
@@ -41261,6 +41690,38 @@
       "lastModified": "2026-12-05T18:06:38Z",
       "thumbnail": "../multimedia/thumbnails/m_6288e35dc9b2.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6288e35dc9b2.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_bea47207e3",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · locations"
+    },
+    {
+      "id": "m_7e352a30260d",
+      "title": "location national stadium night",
+      "fileName": "location-national-stadium-night.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/locations/location-national-stadium-night.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/locations/location-national-stadium-night.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/locations/location-national-stadium-night.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/locations/location-national-stadium-night.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 177628,
+      "sizeFormatted": "173 KB",
+      "sha1": "406cb15a52af",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_7e352a30260d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7e352a30260d.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1600,
@@ -41564,6 +42025,70 @@
       "projectTitle": "WARSAW-FIVE — assets · img webp · locations"
     },
     {
+      "id": "m_8438844ccde5",
+      "title": "location stadium concourse night",
+      "fileName": "location-stadium-concourse-night.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/locations/location-stadium-concourse-night.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/locations/location-stadium-concourse-night.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/locations/location-stadium-concourse-night.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/locations/location-stadium-concourse-night.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 95214,
+      "sizeFormatted": "93 KB",
+      "sha1": "6a18a42aa518",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_8438844ccde5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8438844ccde5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_bea47207e3",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · locations"
+    },
+    {
+      "id": "m_59fd475184fa",
+      "title": "location stadium roof catwalk",
+      "fileName": "location-stadium-roof-catwalk.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/locations/location-stadium-roof-catwalk.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/locations/location-stadium-roof-catwalk.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/locations/location-stadium-roof-catwalk.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/locations/location-stadium-roof-catwalk.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 119538,
+      "sizeFormatted": "117 KB",
+      "sha1": "508a2f2450c4",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_59fd475184fa.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_59fd475184fa.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_bea47207e3",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · locations"
+    },
+    {
       "id": "m_cfeed291d0c9",
       "title": "location tram depot night",
       "fileName": "location-tram-depot-night.webp",
@@ -41820,6 +42345,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img webp · props"
     },
     {
+      "id": "m_3bcd811d9780",
+      "title": "prop stadium ticket stub",
+      "fileName": "prop-stadium-ticket-stub.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/props/prop-stadium-ticket-stub.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/props/prop-stadium-ticket-stub.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/props/prop-stadium-ticket-stub.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/props/prop-stadium-ticket-stub.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 107140,
+      "sizeFormatted": "105 KB",
+      "sha1": "3cf00439843d",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_3bcd811d9780.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3bcd811d9780.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6c1d7b2517",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · props"
+    },
+    {
       "id": "m_a23037f643cb",
       "title": "prop wiktor document case",
       "fileName": "prop-wiktor-document-case.webp",
@@ -41905,6 +42462,70 @@
       "metadata": {
         "width": 1780,
         "height": 1186,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_26a2f31f56",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · reference"
+    },
+    {
+      "id": "m_2e7f248509a3",
+      "title": "reference national stadium aerial",
+      "fileName": "reference-national-stadium-aerial.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/reference/reference-national-stadium-aerial.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/reference/reference-national-stadium-aerial.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/reference/reference-national-stadium-aerial.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/reference/reference-national-stadium-aerial.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/reference",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 571562,
+      "sizeFormatted": "558 KB",
+      "sha1": "af0ca88ddc51",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_2e7f248509a3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2e7f248509a3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 803,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_26a2f31f56",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · reference"
+    },
+    {
+      "id": "m_cd16f44f826d",
+      "title": "reference stadium facade study",
+      "fileName": "reference-stadium-facade-study.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/reference/reference-stadium-facade-study.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/reference/reference-stadium-facade-study.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/reference/reference-stadium-facade-study.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/reference/reference-stadium-facade-study.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/reference",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 210430,
+      "sizeFormatted": "205 KB",
+      "sha1": "c3a4de8846c5",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_cd16f44f826d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_cd16f44f826d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
         "colorMode": "RGB"
       },
       "category": "GRAPHIC DESIGN",
@@ -42189,6 +42810,102 @@
       "lastModified": "2026-12-05T18:18:40Z",
       "thumbnail": "../multimedia/thumbnails/m_93f2f1c577a8.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_93f2f1c577a8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_0554c235e7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · scenes"
+    },
+    {
+      "id": "m_1bdee661d009",
+      "title": "scene 10 under the stadium",
+      "fileName": "scene-10-under-the-stadium.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/scenes/scene-10-under-the-stadium.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/scenes/scene-10-under-the-stadium.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/scenes/scene-10-under-the-stadium.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/scenes/scene-10-under-the-stadium.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 80870,
+      "sizeFormatted": "79 KB",
+      "sha1": "932b4ec37cde",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_1bdee661d009.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1bdee661d009.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_0554c235e7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · scenes"
+    },
+    {
+      "id": "m_6c07d1ed3550",
+      "title": "scene 11 the empty seats",
+      "fileName": "scene-11-the-empty-seats.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/scenes/scene-11-the-empty-seats.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/scenes/scene-11-the-empty-seats.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/scenes/scene-11-the-empty-seats.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/scenes/scene-11-the-empty-seats.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 80122,
+      "sizeFormatted": "78 KB",
+      "sha1": "c44ad46581bf",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_6c07d1ed3550.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6c07d1ed3550.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_0554c235e7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · scenes"
+    },
+    {
+      "id": "m_bdce1138709b",
+      "title": "scene 12 the second map",
+      "fileName": "scene-12-the-second-map.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/scenes/scene-12-the-second-map.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/scenes/scene-12-the-second-map.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/scenes/scene-12-the-second-map.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/scenes/scene-12-the-second-map.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 96568,
+      "sizeFormatted": "94 KB",
+      "sha1": "59d342effe3d",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_bdce1138709b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_bdce1138709b.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1600,
@@ -42540,6 +43257,38 @@
       "lastModified": "2026-12-05T17:59:07Z",
       "thumbnail": "../multimedia/thumbnails/m_0b7a4164f3be.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_0b7a4164f3be.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_48a0e441c7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · vehicles"
+    },
+    {
+      "id": "m_753a586afb78",
+      "title": "vehicle stadium floodlight rig",
+      "fileName": "vehicle-stadium-floodlight-rig.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/vehicles/vehicle-stadium-floodlight-rig.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/vehicles/vehicle-stadium-floodlight-rig.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/vehicles/vehicle-stadium-floodlight-rig.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/vehicles/vehicle-stadium-floodlight-rig.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/vehicles",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 93092,
+      "sizeFormatted": "91 KB",
+      "sha1": "6d462c5dc222",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_753a586afb78.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_753a586afb78.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1408,
@@ -44815,6 +45564,70 @@
       "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · turnarounds"
     },
     {
+      "id": "m_74977326f7a6",
+      "title": "concept stadium skyline dusk",
+      "fileName": "concept-stadium-skyline-dusk.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/concept-art/concept-stadium-skyline-dusk.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/concept-art/concept-stadium-skyline-dusk.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/concept-art/concept-stadium-skyline-dusk.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/concept-art/concept-stadium-skyline-dusk.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 30588,
+      "sizeFormatted": "30 KB",
+      "sha1": "16a7d5b31381",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_74977326f7a6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_74977326f7a6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fbad34438b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · concept art"
+    },
+    {
+      "id": "m_a2be8bdf936d",
+      "title": "concept stadium skyline dusk@2x",
+      "fileName": "concept-stadium-skyline-dusk@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/concept-art/concept-stadium-skyline-dusk@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/concept-art/concept-stadium-skyline-dusk%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/concept-art/concept-stadium-skyline-dusk%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/concept-art/concept-stadium-skyline-dusk%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 82740,
+      "sizeFormatted": "81 KB",
+      "sha1": "48530230ac1a",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_a2be8bdf936d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a2be8bdf936d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fbad34438b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · concept art"
+    },
+    {
       "id": "m_8a899015c688",
       "title": "early skyline",
       "fileName": "early-skyline.webp",
@@ -45312,6 +46125,70 @@
       "lastModified": "2026-12-05T18:06:38Z",
       "thumbnail": "../multimedia/thumbnails/m_b414acca02e6.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b414acca02e6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
+      "id": "m_9089e117526a",
+      "title": "location national stadium night",
+      "fileName": "location-national-stadium-night.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-national-stadium-night.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-national-stadium-night.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-national-stadium-night.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-national-stadium-night.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 38888,
+      "sizeFormatted": "38 KB",
+      "sha1": "1de37dd25bb3",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_9089e117526a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_9089e117526a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
+      "id": "m_da944a858bd6",
+      "title": "location national stadium night@2x",
+      "fileName": "location-national-stadium-night@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-national-stadium-night@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-national-stadium-night%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-national-stadium-night%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-national-stadium-night%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 109996,
+      "sizeFormatted": "107 KB",
+      "sha1": "61e3ce1ed042",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_da944a858bd6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_da944a858bd6.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1400,
@@ -45903,6 +46780,134 @@
       "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
     },
     {
+      "id": "m_f21084e3e675",
+      "title": "location stadium concourse night",
+      "fileName": "location-stadium-concourse-night.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-stadium-concourse-night.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-stadium-concourse-night.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-stadium-concourse-night.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-stadium-concourse-night.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 18798,
+      "sizeFormatted": "18 KB",
+      "sha1": "3ea490f9f0a9",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_f21084e3e675.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f21084e3e675.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
+      "id": "m_0e995759b1a1",
+      "title": "location stadium concourse night@2x",
+      "fileName": "location-stadium-concourse-night@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-stadium-concourse-night@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-stadium-concourse-night%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-stadium-concourse-night%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-stadium-concourse-night%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 53900,
+      "sizeFormatted": "53 KB",
+      "sha1": "61234716e4b2",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_0e995759b1a1.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0e995759b1a1.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
+      "id": "m_b7896ecab40b",
+      "title": "location stadium roof catwalk",
+      "fileName": "location-stadium-roof-catwalk.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-stadium-roof-catwalk.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-stadium-roof-catwalk.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-stadium-roof-catwalk.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-stadium-roof-catwalk.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 23814,
+      "sizeFormatted": "23 KB",
+      "sha1": "723bded2f28c",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_b7896ecab40b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b7896ecab40b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
+      "id": "m_144a90986767",
+      "title": "location stadium roof catwalk@2x",
+      "fileName": "location-stadium-roof-catwalk@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-stadium-roof-catwalk@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-stadium-roof-catwalk%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-stadium-roof-catwalk%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-stadium-roof-catwalk%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 70076,
+      "sizeFormatted": "68 KB",
+      "sha1": "ad5d3a9de707",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_144a90986767.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_144a90986767.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
       "id": "m_1639560dfde4",
       "title": "location tram depot night",
       "fileName": "location-tram-depot-night.webp",
@@ -46415,6 +47420,70 @@
       "projectTitle": "WARSAW-FIVE — assets · thumbs · props"
     },
     {
+      "id": "m_e88c3d89f714",
+      "title": "prop stadium ticket stub",
+      "fileName": "prop-stadium-ticket-stub.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/props/prop-stadium-ticket-stub.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/props/prop-stadium-ticket-stub.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/props/prop-stadium-ticket-stub.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/props/prop-stadium-ticket-stub.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 28220,
+      "sizeFormatted": "28 KB",
+      "sha1": "7ecec4d27fcf",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_e88c3d89f714.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e88c3d89f714.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_177b568020",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · props"
+    },
+    {
+      "id": "m_276fd379c3bd",
+      "title": "prop stadium ticket stub@2x",
+      "fileName": "prop-stadium-ticket-stub@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/props/prop-stadium-ticket-stub@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/props/prop-stadium-ticket-stub%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/props/prop-stadium-ticket-stub%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/props/prop-stadium-ticket-stub%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 77838,
+      "sizeFormatted": "76 KB",
+      "sha1": "97cccf7ea76c",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_276fd379c3bd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_276fd379c3bd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_177b568020",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · props"
+    },
+    {
       "id": "m_d8e7c8cc66b6",
       "title": "prop wiktor document case",
       "fileName": "prop-wiktor-document-case.webp",
@@ -46596,6 +47665,134 @@
       "metadata": {
         "width": 1400,
         "height": 933,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e3179cd8b2",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · reference"
+    },
+    {
+      "id": "m_cf09b3574b4f",
+      "title": "reference national stadium aerial",
+      "fileName": "reference-national-stadium-aerial.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/reference/reference-national-stadium-aerial.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/reference/reference-national-stadium-aerial.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/reference/reference-national-stadium-aerial.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/reference/reference-national-stadium-aerial.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/reference",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 66718,
+      "sizeFormatted": "65 KB",
+      "sha1": "ae30a09f3ca5",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_cf09b3574b4f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_cf09b3574b4f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 301,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e3179cd8b2",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · reference"
+    },
+    {
+      "id": "m_531a44147679",
+      "title": "reference national stadium aerial@2x",
+      "fileName": "reference-national-stadium-aerial@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/reference/reference-national-stadium-aerial@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/reference/reference-national-stadium-aerial%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/reference/reference-national-stadium-aerial%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/reference/reference-national-stadium-aerial%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/reference",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 245170,
+      "sizeFormatted": "239 KB",
+      "sha1": "eb4a92bfb41e",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_531a44147679.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_531a44147679.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 586,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e3179cd8b2",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · reference"
+    },
+    {
+      "id": "m_63f0d9c9f6a5",
+      "title": "reference stadium facade study",
+      "fileName": "reference-stadium-facade-study.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/reference/reference-stadium-facade-study.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/reference/reference-stadium-facade-study.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/reference/reference-stadium-facade-study.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/reference/reference-stadium-facade-study.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/reference",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 54060,
+      "sizeFormatted": "53 KB",
+      "sha1": "4cd7d5d603c0",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_63f0d9c9f6a5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_63f0d9c9f6a5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e3179cd8b2",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · reference"
+    },
+    {
+      "id": "m_c144a0356144",
+      "title": "reference stadium facade study@2x",
+      "fileName": "reference-stadium-facade-study@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/reference/reference-stadium-facade-study@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/reference/reference-stadium-facade-study%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/reference/reference-stadium-facade-study%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/reference/reference-stadium-facade-study%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/reference",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 161660,
+      "sizeFormatted": "158 KB",
+      "sha1": "62bfa22aeaa7",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_c144a0356144.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c144a0356144.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
         "colorMode": "RGB"
       },
       "category": "GRAPHIC DESIGN",
@@ -47168,6 +48365,198 @@
       "lastModified": "2026-12-05T18:18:40Z",
       "thumbnail": "../multimedia/thumbnails/m_45e91e386673.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_45e91e386673.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_a1666383def4",
+      "title": "scene 10 under the stadium",
+      "fileName": "scene-10-under-the-stadium.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-10-under-the-stadium.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-10-under-the-stadium.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-10-under-the-stadium.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-10-under-the-stadium.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 15844,
+      "sizeFormatted": "15 KB",
+      "sha1": "01f7bb612743",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_a1666383def4.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a1666383def4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_7afce2305227",
+      "title": "scene 10 under the stadium@2x",
+      "fileName": "scene-10-under-the-stadium@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-10-under-the-stadium@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-10-under-the-stadium%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-10-under-the-stadium%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-10-under-the-stadium%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 44598,
+      "sizeFormatted": "44 KB",
+      "sha1": "b4b1e6ed2b36",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_7afce2305227.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7afce2305227.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_88afdd587100",
+      "title": "scene 11 the empty seats",
+      "fileName": "scene-11-the-empty-seats.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-11-the-empty-seats.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-11-the-empty-seats.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-11-the-empty-seats.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-11-the-empty-seats.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 19174,
+      "sizeFormatted": "19 KB",
+      "sha1": "918eb3747f68",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_88afdd587100.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_88afdd587100.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_6d80e938392a",
+      "title": "scene 11 the empty seats@2x",
+      "fileName": "scene-11-the-empty-seats@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-11-the-empty-seats@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-11-the-empty-seats%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-11-the-empty-seats%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-11-the-empty-seats%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 48548,
+      "sizeFormatted": "47 KB",
+      "sha1": "173f3767488e",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_6d80e938392a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6d80e938392a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_bce1e034cb44",
+      "title": "scene 12 the second map",
+      "fileName": "scene-12-the-second-map.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-12-the-second-map.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-12-the-second-map.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-12-the-second-map.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-12-the-second-map.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 23294,
+      "sizeFormatted": "23 KB",
+      "sha1": "70c1d45b6aef",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_bce1e034cb44.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_bce1e034cb44.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_e30b849c2ee0",
+      "title": "scene 12 the second map@2x",
+      "fileName": "scene-12-the-second-map@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-12-the-second-map@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-12-the-second-map%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-12-the-second-map%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-12-the-second-map%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 60026,
+      "sizeFormatted": "59 KB",
+      "sha1": "884510bf5afa",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_e30b849c2ee0.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e30b849c2ee0.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1400,
@@ -47870,6 +49259,70 @@
       "lastModified": "2026-12-05T17:59:07Z",
       "thumbnail": "../multimedia/thumbnails/m_e68212a0209f.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_e68212a0209f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fc56bfdb8f",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · vehicles"
+    },
+    {
+      "id": "m_17df063f5b1e",
+      "title": "vehicle stadium floodlight rig",
+      "fileName": "vehicle-stadium-floodlight-rig.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/vehicles/vehicle-stadium-floodlight-rig.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/vehicles/vehicle-stadium-floodlight-rig.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/vehicles/vehicle-stadium-floodlight-rig.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/vehicles/vehicle-stadium-floodlight-rig.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/vehicles",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 23824,
+      "sizeFormatted": "23 KB",
+      "sha1": "fdf142f60c4e",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_17df063f5b1e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_17df063f5b1e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fc56bfdb8f",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · vehicles"
+    },
+    {
+      "id": "m_c29065561c86",
+      "title": "vehicle stadium floodlight rig@2x",
+      "fileName": "vehicle-stadium-floodlight-rig@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/vehicles/vehicle-stadium-floodlight-rig@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/vehicles/vehicle-stadium-floodlight-rig%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/vehicles/vehicle-stadium-floodlight-rig%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/vehicles/vehicle-stadium-floodlight-rig%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/vehicles",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 66338,
+      "sizeFormatted": "65 KB",
+      "sha1": "b4c3eb63a34c",
+      "lastModified": "2026-12-05T19:04:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_c29065561c86.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c29065561c86.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1400,
