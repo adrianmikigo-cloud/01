@@ -176,6 +176,11 @@
         "title": "Exhaustion",
         "file": "characters/expressions/mila-kowalczyk-exhaustion.png",
         "note": "Caught after the last lap, when nobody is watching and the grin has to come off."
+      },
+      "turnaround": {
+        "title": "Turnaround · Mila",
+        "file": "characters/turnarounds/mila-kowalczyk-turnaround.png",
+        "note": "Boxer braids read clean in profile and back; the whistle sits exactly on the sternum line in all four."
       }
     },
     {
@@ -220,6 +225,11 @@
         "title": "Fear",
         "file": "characters/expressions/antek-zielinski-fear.png",
         "note": "Not of the dark. Of being right and nobody believing him."
+      },
+      "turnaround": {
+        "title": "Turnaround · Antek",
+        "file": "characters/turnarounds/antek-zielinski-turnaround.png",
+        "note": "The backpack is the silhouette - it only works if it stays too big in front, three-quarter and back."
       }
     },
     {
@@ -264,6 +274,11 @@
         "title": "Resolve",
         "file": "characters/expressions/nina-sokolowska-resolve.png",
         "note": "The moment she stops asking questions and starts making a decision."
+      },
+      "turnaround": {
+        "title": "Turnaround · Nina",
+        "file": "characters/turnarounds/nina-sokolowska-turnaround.png",
+        "note": "Coat flare and the cassette strap are the two shapes that must survive every angle."
       }
     }
   ],
@@ -393,6 +408,36 @@
       "image": "locations/location-neon-courtyard-praga.png",
       "role": "Nina's territory — salvaged signs, salvaged history",
       "text": "Old signs wired back to life on a brick wall. Everything here was thrown out by someone else first."
+    },
+    {
+      "id": "lazienki-park",
+      "name": "Łazienki Park",
+      "time": "winter · late afternoon",
+      "file": "location-lazienki-park-winter.png",
+      "district": "Śródmieście",
+      "role": "The one place that has not changed — the reference the map is checked against",
+      "text": "A frozen canal with a palace at the end of it and nobody in the frame. If a street is going to be erased somewhere else in the city, this is the shot that proves what the city is supposed to look like.",
+      "image": "locations/location-lazienki-park-winter.png"
+    },
+    {
+      "id": "rooftop-observation-deck",
+      "name": "Rooftop Observation Deck",
+      "time": "night",
+      "file": "location-rooftop-observation-deck-night.png",
+      "district": "Śródmieście",
+      "role": "Thirty floors of glass rail, and the erased streets are visible from up here",
+      "text": "Every light in Warsaw laid out below in one grid. From the deck the missing blocks read as gaps — but only if you already know where they were.",
+      "image": "locations/location-rooftop-observation-deck-night.png"
+    },
+    {
+      "id": "bakery-dawn",
+      "name": "The Bakery",
+      "time": "dawn · before opening",
+      "file": "location-bakery-interior-dawn.png",
+      "district": "Praga",
+      "role": "Jadwiga's shop, warm while the street outside is still blue",
+      "text": "Bread on the shelves, a brass scale, a bare bulb, and a back room where every conversation in this series eventually ends up. The safest room in the film.",
+      "image": "locations/location-bakery-interior-dawn.png"
     }
   ],
   "backgrounds": [
@@ -474,6 +519,22 @@
       "file": "scene-07-the-rooftop-goodbye.png",
       "image": "scenes/scene-07-the-rooftop-goodbye.png",
       "caption": "The last frame of the season. Nobody says anything. Nobody has to."
+    },
+    {
+      "id": "scene-08",
+      "number": "08",
+      "title": "The Archive",
+      "file": "scene-08-the-archive.png",
+      "logline": "Halina pulls a drawer that should not be unlocked and finds Kuba’s family address on a street that no longer exists.",
+      "note": "Lamp key from screen-right, fluorescent fill from above. Every box in the frame is the same box."
+    },
+    {
+      "id": "scene-09",
+      "number": "09",
+      "title": "The First Drawing",
+      "file": "scene-09-the-first-drawing.png",
+      "logline": "Zosia draws a street that is not on the map, and it stays drawn. The moment the series turns.",
+      "note": "The wall of pinned drawings is the same city nine times over. Warm lamp, cold window, no score."
     }
   ],
   "styles": [
@@ -566,6 +627,20 @@
       "file": "props/prop-mila-stopwatch.png",
       "owner": "mila",
       "note": "Her grandfather's, chrome worn down to brass in places. She times everything with it, including things that are not races."
+    },
+    {
+      "id": "antek-map-tube",
+      "owner": "Antek",
+      "title": "The Map Tube",
+      "file": "props/prop-antek-map-tube.png",
+      "note": "Cardboard, brass cap, one strap. Holds the only printed copy of the old street plan."
+    },
+    {
+      "id": "wiktor-document-case",
+      "owner": "Wiktor",
+      "title": "The Document Case",
+      "file": "props/prop-wiktor-document-case.png",
+      "note": "Black leather, brass clasp, blank monogram. Money that expects to be obeyed."
     }
   ],
   "vehicles": [

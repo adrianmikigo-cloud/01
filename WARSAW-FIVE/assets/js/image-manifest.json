@@ -183,11 +183,35 @@
     "width": 768,
     "height": 960
   },
+  "characters/turnarounds/antek-zielinski-turnaround.png": {
+    "src": "assets/img/characters/turnarounds/antek-zielinski-turnaround.png",
+    "thumb": "assets/thumbs/characters/turnarounds/antek-zielinski-turnaround.webp",
+    "thumb2x": "assets/thumbs/characters/turnarounds/antek-zielinski-turnaround@2x.webp",
+    "webp": "assets/img-webp/characters/turnarounds/antek-zielinski-turnaround.webp",
+    "width": 1408,
+    "height": 768
+  },
   "characters/turnarounds/kuba-nowak-turnaround.png": {
     "src": "assets/img/characters/turnarounds/kuba-nowak-turnaround.png",
     "thumb": "assets/thumbs/characters/turnarounds/kuba-nowak-turnaround.webp",
     "thumb2x": "assets/thumbs/characters/turnarounds/kuba-nowak-turnaround@2x.webp",
     "webp": "assets/img-webp/characters/turnarounds/kuba-nowak-turnaround.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/turnarounds/mila-kowalczyk-turnaround.png": {
+    "src": "assets/img/characters/turnarounds/mila-kowalczyk-turnaround.png",
+    "thumb": "assets/thumbs/characters/turnarounds/mila-kowalczyk-turnaround.webp",
+    "thumb2x": "assets/thumbs/characters/turnarounds/mila-kowalczyk-turnaround@2x.webp",
+    "webp": "assets/img-webp/characters/turnarounds/mila-kowalczyk-turnaround.webp",
+    "width": 1376,
+    "height": 768
+  },
+  "characters/turnarounds/nina-sokolowska-turnaround.png": {
+    "src": "assets/img/characters/turnarounds/nina-sokolowska-turnaround.png",
+    "thumb": "assets/thumbs/characters/turnarounds/nina-sokolowska-turnaround.webp",
+    "thumb2x": "assets/thumbs/characters/turnarounds/nina-sokolowska-turnaround@2x.webp",
+    "webp": "assets/img-webp/characters/turnarounds/nina-sokolowska-turnaround.webp",
     "width": 1408,
     "height": 768
   },
@@ -223,6 +247,14 @@
     "width": 1600,
     "height": 672
   },
+  "locations/location-bakery-interior-dawn.png": {
+    "src": "assets/img/locations/location-bakery-interior-dawn.png",
+    "thumb": "assets/thumbs/locations/location-bakery-interior-dawn.webp",
+    "thumb2x": "assets/thumbs/locations/location-bakery-interior-dawn@2x.webp",
+    "webp": "assets/img-webp/locations/location-bakery-interior-dawn.webp",
+    "width": 1600,
+    "height": 672
+  },
   "locations/location-centrum-metro-station-night.png": {
     "src": "assets/img/locations/location-centrum-metro-station-night.png",
     "thumb": "assets/thumbs/locations/location-centrum-metro-station-night.webp",
@@ -236,6 +268,14 @@
     "thumb": "assets/thumbs/locations/location-kuba-workshop-praga-night.webp",
     "thumb2x": "assets/thumbs/locations/location-kuba-workshop-praga-night@2x.webp",
     "webp": "assets/img-webp/locations/location-kuba-workshop-praga-night.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-lazienki-park-winter.png": {
+    "src": "assets/img/locations/location-lazienki-park-winter.png",
+    "thumb": "assets/thumbs/locations/location-lazienki-park-winter.webp",
+    "thumb2x": "assets/thumbs/locations/location-lazienki-park-winter@2x.webp",
+    "webp": "assets/img-webp/locations/location-lazienki-park-winter.webp",
     "width": 1600,
     "height": 672
   },
@@ -295,6 +335,14 @@
     "width": 1600,
     "height": 672
   },
+  "locations/location-rooftop-observation-deck-night.png": {
+    "src": "assets/img/locations/location-rooftop-observation-deck-night.png",
+    "thumb": "assets/thumbs/locations/location-rooftop-observation-deck-night.webp",
+    "thumb2x": "assets/thumbs/locations/location-rooftop-observation-deck-night@2x.webp",
+    "webp": "assets/img-webp/locations/location-rooftop-observation-deck-night.webp",
+    "width": 1600,
+    "height": 672
+  },
   "locations/location-sklad-ze-slizgawka.png": {
     "src": "assets/img/locations/location-sklad-ze-slizgawka.png",
     "thumb": "assets/thumbs/locations/location-sklad-ze-slizgawka.webp",
@@ -343,6 +391,14 @@
     "width": 848,
     "height": 1264
   },
+  "props/prop-antek-map-tube.png": {
+    "src": "assets/img/props/prop-antek-map-tube.png",
+    "thumb": "assets/thumbs/props/prop-antek-map-tube.webp",
+    "thumb2x": "assets/thumbs/props/prop-antek-map-tube@2x.webp",
+    "webp": "assets/img-webp/props/prop-antek-map-tube.webp",
+    "width": 1408,
+    "height": 768
+  },
   "props/prop-antenna-key.png": {
     "src": "assets/img/props/prop-antenna-key.png",
     "thumb": "assets/thumbs/props/prop-antenna-key.webp",
@@ -364,6 +420,14 @@
     "thumb": "assets/thumbs/props/prop-nina-cassette-recorder.webp",
     "thumb2x": "assets/thumbs/props/prop-nina-cassette-recorder@2x.webp",
     "webp": "assets/img-webp/props/prop-nina-cassette-recorder.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "props/prop-wiktor-document-case.png": {
+    "src": "assets/img/props/prop-wiktor-document-case.png",
+    "thumb": "assets/thumbs/props/prop-wiktor-document-case.webp",
+    "thumb2x": "assets/thumbs/props/prop-wiktor-document-case@2x.webp",
+    "webp": "assets/img-webp/props/prop-wiktor-document-case.webp",
     "width": 1408,
     "height": 768
   },
@@ -436,6 +500,22 @@
     "thumb": "assets/thumbs/scenes/scene-07-the-rooftop-goodbye.webp",
     "thumb2x": "assets/thumbs/scenes/scene-07-the-rooftop-goodbye@2x.webp",
     "webp": "assets/img-webp/scenes/scene-07-the-rooftop-goodbye.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "scenes/scene-08-the-archive.png": {
+    "src": "assets/img/scenes/scene-08-the-archive.png",
+    "thumb": "assets/thumbs/scenes/scene-08-the-archive.webp",
+    "thumb2x": "assets/thumbs/scenes/scene-08-the-archive@2x.webp",
+    "webp": "assets/img-webp/scenes/scene-08-the-archive.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "scenes/scene-09-the-first-drawing.png": {
+    "src": "assets/img/scenes/scene-09-the-first-drawing.png",
+    "thumb": "assets/thumbs/scenes/scene-09-the-first-drawing.webp",
+    "thumb2x": "assets/thumbs/scenes/scene-09-the-first-drawing@2x.webp",
+    "webp": "assets/img-webp/scenes/scene-09-the-first-drawing.webp",
     "width": 1600,
     "height": 672
   },
