@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T15:59:16.184Z",
+  "generatedAt": "2026-12-05T16:05:18.778Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 41,
-    "publishedCount": 39,
+    "totalDetected": 42,
+    "publishedCount": 40,
     "unpublishedCount": 2,
-    "thumbnailsCount": 41,
+    "thumbnailsCount": 42,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -472,10 +472,10 @@
         "totalSizeKB": 21061,
         "subpages": 4
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
       "lastUpdated": "2026-12-05T15:58:00Z"
     },
     {
@@ -2313,6 +2313,125 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-04T19:37:43Z"
+    },
+    {
+      "folder": "WARSAW-FIVE",
+      "displayCode": "WARSAW-FIVE",
+      "title": "WARSAW FIVE — Animated Series · Visual Development",
+      "description": "WARSAW FIVE — an original animated series set in Warsaw. Character designs, location and environment art, scene illustrations and the full visual development package.",
+      "url": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE",
+      "thumbnail": "portfolio/thumbnails/WARSAW-FIVE.webp",
+      "thumbnailFallback": "portfolio/thumbnails/WARSAW-FIVE.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 9 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 129,
+          "sizeKB": 83083,
+          "children": [
+            "css",
+            "data",
+            "favicon.svg",
+            "img",
+            "img-webp",
+            "js",
+            "thumbs"
+          ]
+        },
+        {
+          "name": "tests/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 11,
+          "children": [
+            "e2e.mjs"
+          ]
+        },
+        {
+          "name": "tools/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 7,
+          "children": [
+            "build_assets.py",
+            "check_assets.mjs"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 14
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 9
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 3,
+        "jsonFiles": 2,
+        "totalFiles": 134,
+        "totalSizeKB": 83124,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-05T16:03:44Z"
     },
     {
       "folder": "www01",
