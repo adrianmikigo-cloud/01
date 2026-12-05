@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T19:15:24.224Z",
+  "generatedAt": "2026-12-05T19:35:10.065Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1259,
-    "totalProjects": 175,
-    "totalBytes": 982121644,
+    "totalFiles": 1260,
+    "totalProjects": 176,
+    "totalBytes": 982125801,
     "totalSizeFormatted": "937 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
@@ -1045,14 +1045,14 @@
       "ANIMATION": 2,
       "LOGOS & BRANDING": 86,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 89,
+      "DOCUMENTS": 90,
       "PRESENTATIONS": 7,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
       "PDF": 17,
       "JPG": 231,
-      "MD": 31,
+      "MD": 32,
       "PNG": 304,
       "MP4": 77,
       "TXT": 58,
@@ -1063,7 +1063,7 @@
       "MP3": 12
     },
     "mediaTypeCounts": {
-      "document": 106,
+      "document": 107,
       "image": 1034,
       "video": 77,
       "design": 4,
@@ -2760,7 +2760,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T19:14:47.222Z",
+      "lastModified": "2026-12-05T19:34:32.048Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -5457,7 +5457,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T19:14:47.846Z",
+      "lastModified": "2026-12-05T19:34:32.541Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -7908,6 +7908,38 @@
         "m_c29065561c86",
         "m_cfce13f4be11",
         "m_37c7c0f29a9b"
+      ]
+    },
+    {
+      "id": "proj_661e78c511",
+      "title": "WARSAW-FIVE — export",
+      "sourceDir": "WARSAW-FIVE/export",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/export",
+      "description": "Katalog źródłowy WARSAW-FIVE/export — 1 plik (MD) o łącznym rozmiarze 4.1 KB.",
+      "fileCount": 1,
+      "totalBytes": 4157,
+      "totalSizeFormatted": "4.1 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-05T19:33:42Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_31cc88169bac",
+      "assetIds": [
+        "m_31cc88169bac"
       ]
     },
     {
@@ -18061,7 +18093,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T19:14:47.221Z",
+      "lastModified": "2026-12-05T19:34:32.048Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -18221,7 +18253,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T19:14:47.222Z",
+      "lastModified": "2026-12-05T19:34:32.048Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -33025,7 +33057,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T19:14:47.846Z",
+      "lastModified": "2026-12-05T19:34:32.541Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -49558,6 +49590,38 @@
       ],
       "projectId": "proj_fc56bfdb8f",
       "projectTitle": "WARSAW-FIVE — assets · thumbs · vehicles"
+    },
+    {
+      "id": "m_31cc88169bac",
+      "title": "README EXPORT",
+      "fileName": "README-EXPORT.md",
+      "relPath": "WARSAW-FIVE/export/README-EXPORT.md",
+      "url": "../WARSAW-FIVE/export/README-EXPORT.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/export/README-EXPORT.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/export/README-EXPORT.md",
+      "dirPath": "WARSAW-FIVE/export",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 4157,
+      "sizeFormatted": "4.1 KB",
+      "sha1": "21536a4b39f4",
+      "lastModified": "2026-12-05T19:33:42Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 108,
+        "wordCount": 560,
+        "documentHeading": "Warsaw Five — samodzielna paczka do nowego repo",
+        "excerpt": "Ten folder zawiera kompletny projekt w oryginalnej jakości, gotowy do wrzucenia"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_661e78c511",
+      "projectTitle": "WARSAW-FIVE — export"
     },
     {
       "id": "m_2b066f172c14",
