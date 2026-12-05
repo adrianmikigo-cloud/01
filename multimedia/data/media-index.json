@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T16:47:30.286Z",
+  "generatedAt": "2026-12-05T17:26:19.962Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 975,
-    "totalProjects": 143,
-    "totalBytes": 819620812,
-    "totalSizeFormatted": "782 MB",
+    "totalFiles": 1003,
+    "totalProjects": 149,
+    "totalBytes": 837856102,
+    "totalSizeFormatted": "799 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -1062,7 +1062,7 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 205,
-      "GRAPHIC DESIGN": 453,
+      "GRAPHIC DESIGN": 481,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
@@ -1077,10 +1077,10 @@
       "PDF": 17,
       "JPG": 230,
       "MD": 24,
-      "PNG": 236,
+      "PNG": 243,
       "MP4": 77,
       "TXT": 57,
-      "WEBP": 165,
+      "WEBP": 186,
       "SVG": 127,
       "PSD": 4,
       "WAV": 26,
@@ -1088,7 +1088,7 @@
     },
     "mediaTypeCounts": {
       "document": 98,
-      "image": 758,
+      "image": 786,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -2784,7 +2784,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T16:46:45.965Z",
+      "lastModified": "2026-12-05T17:25:43.264Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -5311,7 +5311,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T16:46:46.507Z",
+      "lastModified": "2026-12-05T17:25:43.806Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -5922,6 +5922,40 @@
       ]
     },
     {
+      "id": "proj_6185515679",
+      "title": "WARSAW-FIVE — assets · img webp · concept art",
+      "sourceDir": "WARSAW-FIVE/assets/img-webp/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/concept-art",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/concept-art — 2 pliki (WEBP) o łącznym rozmiarze 163 KB.",
+      "fileCount": 2,
+      "totalBytes": 166904,
+      "totalSizeFormatted": "163 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP"
+      ],
+      "lastModified": "2026-12-05T17:25:01Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_b5041a3b59ef.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_b5041a3b59ef",
+      "assetIds": [
+        "m_b5041a3b59ef",
+        "m_d75b6d6e4ad8"
+      ]
+    },
+    {
       "id": "proj_eb58de6fb6",
       "title": "WARSAW-FIVE — assets · img webp · cover",
       "sourceDir": "WARSAW-FIVE/assets/img-webp/cover",
@@ -6023,6 +6057,43 @@
       "coverAssetId": "m_2fbfdab7036f",
       "assetIds": [
         "m_2fbfdab7036f"
+      ]
+    },
+    {
+      "id": "proj_0554c235e7",
+      "title": "WARSAW-FIVE — assets · img webp · scenes",
+      "sourceDir": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/scenes",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/scenes — 5 plików (WEBP) o łącznym rozmiarze 536 KB.",
+      "fileCount": 5,
+      "totalBytes": 548358,
+      "totalSizeFormatted": "536 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP"
+      ],
+      "lastModified": "2026-12-05T17:25:01Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_777828f3b1d7.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_777828f3b1d7",
+      "assetIds": [
+        "m_777828f3b1d7",
+        "m_2702d07346cd",
+        "m_d775d5b29f29",
+        "m_900cf470b39b",
+        "m_25e5a2344ab1"
       ]
     },
     {
@@ -6209,6 +6280,40 @@
       ]
     },
     {
+      "id": "proj_1eda94e369",
+      "title": "WARSAW-FIVE — assets · img · concept art",
+      "sourceDir": "WARSAW-FIVE/assets/img/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/concept-art",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/concept-art — 2 pliki (PNG) o łącznym rozmiarze 4.2 MB.",
+      "fileCount": 2,
+      "totalBytes": 4451240,
+      "totalSizeFormatted": "4.2 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T17:25:01Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_8415ab139acd.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_8415ab139acd",
+      "assetIds": [
+        "m_8415ab139acd",
+        "m_0499ea1abed3"
+      ]
+    },
+    {
       "id": "proj_97537befd2",
       "title": "WARSAW-FIVE — assets · img · cover",
       "sourceDir": "WARSAW-FIVE/assets/img/cover",
@@ -6310,6 +6415,43 @@
       "coverAssetId": "m_e94fbb0d5fe9",
       "assetIds": [
         "m_e94fbb0d5fe9"
+      ]
+    },
+    {
+      "id": "proj_e0c85e8a35",
+      "title": "WARSAW-FIVE — assets · img · scenes",
+      "sourceDir": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/scenes",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/scenes — 5 plików (PNG) o łącznym rozmiarze 12 MB.",
+      "fileCount": 5,
+      "totalBytes": 12471154,
+      "totalSizeFormatted": "12 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T17:25:01Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_39a38e5102f0.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_39a38e5102f0",
+      "assetIds": [
+        "m_39a38e5102f0",
+        "m_a15b386a1544",
+        "m_373a2c39348e",
+        "m_d81c4c99e197",
+        "m_9db1f07ccc52"
       ]
     },
     {
@@ -6462,6 +6604,42 @@
       ]
     },
     {
+      "id": "proj_fbad34438b",
+      "title": "WARSAW-FIVE — assets · thumbs · concept art",
+      "sourceDir": "WARSAW-FIVE/assets/thumbs/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/concept-art",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/concept-art — 4 pliki (WEBP) o łącznym rozmiarze 128 KB.",
+      "fileCount": 4,
+      "totalBytes": 130970,
+      "totalSizeFormatted": "128 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP"
+      ],
+      "lastModified": "2026-12-05T17:25:01Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_8a899015c688.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_8a899015c688",
+      "assetIds": [
+        "m_8a899015c688",
+        "m_641851c71e6d",
+        "m_58674d9e6391",
+        "m_4deabef20049"
+      ]
+    },
+    {
       "id": "proj_8724488acb",
       "title": "WARSAW-FIVE — assets · thumbs · cover",
       "sourceDir": "WARSAW-FIVE/assets/thumbs/cover",
@@ -6571,6 +6749,48 @@
       "assetIds": [
         "m_e7c8fdfa1550",
         "m_186db6910664"
+      ]
+    },
+    {
+      "id": "proj_c061618f3b",
+      "title": "WARSAW-FIVE — assets · thumbs · scenes",
+      "sourceDir": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/scenes",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/scenes — 10 plików (WEBP) o łącznym rozmiarze 456 KB.",
+      "fileCount": 10,
+      "totalBytes": 466664,
+      "totalSizeFormatted": "456 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP"
+      ],
+      "lastModified": "2026-12-05T17:25:01Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_574e42f73503.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_574e42f73503",
+      "assetIds": [
+        "m_574e42f73503",
+        "m_7b6472f4abdf",
+        "m_a4d51efabfd3",
+        "m_b572a0c3aaf8",
+        "m_6cad01aa3c17",
+        "m_0353757fbd29",
+        "m_487b8c9f7db3",
+        "m_a856b1586d00",
+        "m_17c7328b2275",
+        "m_29647c48bd1e"
       ]
     },
     {
@@ -16777,7 +16997,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T16:46:45.964Z",
+      "lastModified": "2026-12-05T17:25:43.263Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -16937,7 +17157,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T16:46:45.965Z",
+      "lastModified": "2026-12-05T17:25:43.264Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -31358,7 +31578,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T16:46:46.507Z",
+      "lastModified": "2026-12-05T17:25:43.806Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -36116,6 +36336,70 @@
       "projectTitle": "WARSAW-FIVE — assets · img · characters · portraits"
     },
     {
+      "id": "m_8415ab139acd",
+      "title": "early skyline",
+      "fileName": "early-skyline.png",
+      "relPath": "WARSAW-FIVE/assets/img/concept-art/early-skyline.png",
+      "url": "../WARSAW-FIVE/assets/img/concept-art/early-skyline.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/concept-art/early-skyline.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/concept-art/early-skyline.png",
+      "dirPath": "WARSAW-FIVE/assets/img/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1943249,
+      "sizeFormatted": "1.9 MB",
+      "sha1": "f86c8289dced",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_8415ab139acd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8415ab139acd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_1eda94e369",
+      "projectTitle": "WARSAW-FIVE — assets · img · concept art"
+    },
+    {
+      "id": "m_0499ea1abed3",
+      "title": "palette lock",
+      "fileName": "palette-lock.png",
+      "relPath": "WARSAW-FIVE/assets/img/concept-art/palette-lock.png",
+      "url": "../WARSAW-FIVE/assets/img/concept-art/palette-lock.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/concept-art/palette-lock.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/concept-art/palette-lock.png",
+      "dirPath": "WARSAW-FIVE/assets/img/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2507991,
+      "sizeFormatted": "2.4 MB",
+      "sha1": "824148c2e695",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_0499ea1abed3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0499ea1abed3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_1eda94e369",
+      "projectTitle": "WARSAW-FIVE — assets · img · concept art"
+    },
+    {
       "id": "m_6d1d961d2623",
       "title": "key art warsaw dusk",
       "fileName": "key-art-warsaw-dusk.png",
@@ -36370,6 +36654,166 @@
       ],
       "projectId": "proj_663aad9ee6",
       "projectTitle": "WARSAW-FIVE — assets · img · reference"
+    },
+    {
+      "id": "m_39a38e5102f0",
+      "title": "scene 01 the night tram",
+      "fileName": "scene-01-the-night-tram.png",
+      "relPath": "WARSAW-FIVE/assets/img/scenes/scene-01-the-night-tram.png",
+      "url": "../WARSAW-FIVE/assets/img/scenes/scene-01-the-night-tram.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/scenes/scene-01-the-night-tram.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/scenes/scene-01-the-night-tram.png",
+      "dirPath": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2257953,
+      "sizeFormatted": "2.2 MB",
+      "sha1": "338c47a8b379",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_39a38e5102f0.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_39a38e5102f0.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e0c85e8a35",
+      "projectTitle": "WARSAW-FIVE — assets · img · scenes"
+    },
+    {
+      "id": "m_a15b386a1544",
+      "title": "scene 02 the ledger",
+      "fileName": "scene-02-the-ledger.png",
+      "relPath": "WARSAW-FIVE/assets/img/scenes/scene-02-the-ledger.png",
+      "url": "../WARSAW-FIVE/assets/img/scenes/scene-02-the-ledger.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/scenes/scene-02-the-ledger.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/scenes/scene-02-the-ledger.png",
+      "dirPath": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2153366,
+      "sizeFormatted": "2.1 MB",
+      "sha1": "59033285edc0",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_a15b386a1544.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a15b386a1544.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e0c85e8a35",
+      "projectTitle": "WARSAW-FIVE — assets · img · scenes"
+    },
+    {
+      "id": "m_373a2c39348e",
+      "title": "scene 03 five against the skyline",
+      "fileName": "scene-03-five-against-the-skyline.png",
+      "relPath": "WARSAW-FIVE/assets/img/scenes/scene-03-five-against-the-skyline.png",
+      "url": "../WARSAW-FIVE/assets/img/scenes/scene-03-five-against-the-skyline.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/scenes/scene-03-five-against-the-skyline.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/scenes/scene-03-five-against-the-skyline.png",
+      "dirPath": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2862394,
+      "sizeFormatted": "2.7 MB",
+      "sha1": "bfa18f97e132",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_373a2c39348e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_373a2c39348e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e0c85e8a35",
+      "projectTitle": "WARSAW-FIVE — assets · img · scenes"
+    },
+    {
+      "id": "m_d81c4c99e197",
+      "title": "scene 04 under the courtyard",
+      "fileName": "scene-04-under-the-courtyard.png",
+      "relPath": "WARSAW-FIVE/assets/img/scenes/scene-04-under-the-courtyard.png",
+      "url": "../WARSAW-FIVE/assets/img/scenes/scene-04-under-the-courtyard.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/scenes/scene-04-under-the-courtyard.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/scenes/scene-04-under-the-courtyard.png",
+      "dirPath": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2475674,
+      "sizeFormatted": "2.4 MB",
+      "sha1": "89a9a667634e",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_d81c4c99e197.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d81c4c99e197.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e0c85e8a35",
+      "projectTitle": "WARSAW-FIVE — assets · img · scenes"
+    },
+    {
+      "id": "m_9db1f07ccc52",
+      "title": "scene 05 the river keeps it",
+      "fileName": "scene-05-the-river-keeps-it.png",
+      "relPath": "WARSAW-FIVE/assets/img/scenes/scene-05-the-river-keeps-it.png",
+      "url": "../WARSAW-FIVE/assets/img/scenes/scene-05-the-river-keeps-it.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/scenes/scene-05-the-river-keeps-it.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/scenes/scene-05-the-river-keeps-it.png",
+      "dirPath": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2721767,
+      "sizeFormatted": "2.6 MB",
+      "sha1": "2a7a7d472b9e",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_9db1f07ccc52.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_9db1f07ccc52.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e0c85e8a35",
+      "projectTitle": "WARSAW-FIVE — assets · img · scenes"
     },
     {
       "id": "m_0c996bf261d1",
@@ -36783,6 +37227,70 @@
       "projectTitle": "WARSAW-FIVE — assets · img webp · characters · portraits"
     },
     {
+      "id": "m_b5041a3b59ef",
+      "title": "early skyline",
+      "fileName": "early-skyline.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/concept-art/early-skyline.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/concept-art/early-skyline.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/concept-art/early-skyline.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/concept-art/early-skyline.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 41456,
+      "sizeFormatted": "40 KB",
+      "sha1": "baecb6da6dc7",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_b5041a3b59ef.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b5041a3b59ef.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6185515679",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · concept art"
+    },
+    {
+      "id": "m_d75b6d6e4ad8",
+      "title": "palette lock",
+      "fileName": "palette-lock.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/concept-art/palette-lock.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/concept-art/palette-lock.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/concept-art/palette-lock.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/concept-art/palette-lock.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 125448,
+      "sizeFormatted": "123 KB",
+      "sha1": "0438c26556e9",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_d75b6d6e4ad8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d75b6d6e4ad8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6185515679",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · concept art"
+    },
+    {
       "id": "m_046a6596bf12",
       "title": "key art warsaw dusk",
       "fileName": "key-art-warsaw-dusk.webp",
@@ -37037,6 +37545,166 @@
       ],
       "projectId": "proj_26a2f31f56",
       "projectTitle": "WARSAW-FIVE — assets · img webp · reference"
+    },
+    {
+      "id": "m_777828f3b1d7",
+      "title": "scene 01 the night tram",
+      "fileName": "scene-01-the-night-tram.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/scenes/scene-01-the-night-tram.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/scenes/scene-01-the-night-tram.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/scenes/scene-01-the-night-tram.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/scenes/scene-01-the-night-tram.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 78306,
+      "sizeFormatted": "76 KB",
+      "sha1": "934b8faead50",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_777828f3b1d7.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_777828f3b1d7.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_0554c235e7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · scenes"
+    },
+    {
+      "id": "m_2702d07346cd",
+      "title": "scene 02 the ledger",
+      "fileName": "scene-02-the-ledger.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/scenes/scene-02-the-ledger.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/scenes/scene-02-the-ledger.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/scenes/scene-02-the-ledger.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/scenes/scene-02-the-ledger.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 75558,
+      "sizeFormatted": "74 KB",
+      "sha1": "6aaec14d4431",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_2702d07346cd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2702d07346cd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_0554c235e7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · scenes"
+    },
+    {
+      "id": "m_d775d5b29f29",
+      "title": "scene 03 five against the skyline",
+      "fileName": "scene-03-five-against-the-skyline.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/scenes/scene-03-five-against-the-skyline.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/scenes/scene-03-five-against-the-skyline.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/scenes/scene-03-five-against-the-skyline.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/scenes/scene-03-five-against-the-skyline.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 152390,
+      "sizeFormatted": "149 KB",
+      "sha1": "e844c0e7aa78",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_d775d5b29f29.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d775d5b29f29.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_0554c235e7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · scenes"
+    },
+    {
+      "id": "m_900cf470b39b",
+      "title": "scene 04 under the courtyard",
+      "fileName": "scene-04-under-the-courtyard.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/scenes/scene-04-under-the-courtyard.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/scenes/scene-04-under-the-courtyard.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/scenes/scene-04-under-the-courtyard.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/scenes/scene-04-under-the-courtyard.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 122972,
+      "sizeFormatted": "120 KB",
+      "sha1": "569d7b0403e3",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_900cf470b39b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_900cf470b39b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_0554c235e7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · scenes"
+    },
+    {
+      "id": "m_25e5a2344ab1",
+      "title": "scene 05 the river keeps it",
+      "fileName": "scene-05-the-river-keeps-it.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/scenes/scene-05-the-river-keeps-it.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/scenes/scene-05-the-river-keeps-it.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/scenes/scene-05-the-river-keeps-it.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/scenes/scene-05-the-river-keeps-it.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 119132,
+      "sizeFormatted": "116 KB",
+      "sha1": "8565cfad5458",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_25e5a2344ab1.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_25e5a2344ab1.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_0554c235e7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · scenes"
     },
     {
       "id": "m_7d1da52d13af",
@@ -38054,6 +38722,134 @@
       "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · portraits"
     },
     {
+      "id": "m_8a899015c688",
+      "title": "early skyline",
+      "fileName": "early-skyline.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/concept-art/early-skyline.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/concept-art/early-skyline.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/concept-art/early-skyline.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/concept-art/early-skyline.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 9492,
+      "sizeFormatted": "9.3 KB",
+      "sha1": "647490411ccb",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_8a899015c688.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8a899015c688.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fbad34438b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · concept art"
+    },
+    {
+      "id": "m_641851c71e6d",
+      "title": "early skyline@2x",
+      "fileName": "early-skyline@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/concept-art/early-skyline@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/concept-art/early-skyline%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/concept-art/early-skyline%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/concept-art/early-skyline%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 23258,
+      "sizeFormatted": "23 KB",
+      "sha1": "ac3ff4892351",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_641851c71e6d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_641851c71e6d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fbad34438b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · concept art"
+    },
+    {
+      "id": "m_58674d9e6391",
+      "title": "palette lock",
+      "fileName": "palette-lock.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/concept-art/palette-lock.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/concept-art/palette-lock.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/concept-art/palette-lock.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/concept-art/palette-lock.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 25872,
+      "sizeFormatted": "25 KB",
+      "sha1": "2c1b1d6b3f5b",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_58674d9e6391.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_58674d9e6391.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fbad34438b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · concept art"
+    },
+    {
+      "id": "m_4deabef20049",
+      "title": "palette lock@2x",
+      "fileName": "palette-lock@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/concept-art/palette-lock@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/concept-art/palette-lock%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/concept-art/palette-lock%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/concept-art/palette-lock%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/concept-art",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 72348,
+      "sizeFormatted": "71 KB",
+      "sha1": "c0913720c1a0",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_4deabef20049.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4deabef20049.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fbad34438b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · concept art"
+    },
+    {
       "id": "m_2cf1e4ab6767",
       "title": "key art warsaw dusk",
       "fileName": "key-art-warsaw-dusk.webp",
@@ -38564,6 +39360,326 @@
       ],
       "projectId": "proj_e3179cd8b2",
       "projectTitle": "WARSAW-FIVE — assets · thumbs · reference"
+    },
+    {
+      "id": "m_574e42f73503",
+      "title": "scene 01 the night tram",
+      "fileName": "scene-01-the-night-tram.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-01-the-night-tram.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-01-the-night-tram.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-01-the-night-tram.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-01-the-night-tram.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 19616,
+      "sizeFormatted": "19 KB",
+      "sha1": "15224563a6ea",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_574e42f73503.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_574e42f73503.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_7b6472f4abdf",
+      "title": "scene 01 the night tram@2x",
+      "fileName": "scene-01-the-night-tram@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-01-the-night-tram@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-01-the-night-tram%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-01-the-night-tram%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-01-the-night-tram%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 48302,
+      "sizeFormatted": "47 KB",
+      "sha1": "7ce83ffa8cde",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_7b6472f4abdf.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7b6472f4abdf.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_a4d51efabfd3",
+      "title": "scene 02 the ledger",
+      "fileName": "scene-02-the-ledger.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-02-the-ledger.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-02-the-ledger.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-02-the-ledger.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-02-the-ledger.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 17758,
+      "sizeFormatted": "17 KB",
+      "sha1": "7fe4da82ffb9",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_a4d51efabfd3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a4d51efabfd3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_b572a0c3aaf8",
+      "title": "scene 02 the ledger@2x",
+      "fileName": "scene-02-the-ledger@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-02-the-ledger@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-02-the-ledger%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-02-the-ledger%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-02-the-ledger%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 45946,
+      "sizeFormatted": "45 KB",
+      "sha1": "8a24e4a3995b",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_b572a0c3aaf8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b572a0c3aaf8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_6cad01aa3c17",
+      "title": "scene 03 five against the skyline",
+      "fileName": "scene-03-five-against-the-skyline.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-03-five-against-the-skyline.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-03-five-against-the-skyline.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-03-five-against-the-skyline.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-03-five-against-the-skyline.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 36060,
+      "sizeFormatted": "35 KB",
+      "sha1": "1765e75009c0",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_6cad01aa3c17.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6cad01aa3c17.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_0353757fbd29",
+      "title": "scene 03 five against the skyline@2x",
+      "fileName": "scene-03-five-against-the-skyline@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-03-five-against-the-skyline@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-03-five-against-the-skyline%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-03-five-against-the-skyline%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-03-five-against-the-skyline%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 94426,
+      "sizeFormatted": "92 KB",
+      "sha1": "f408b5ef6679",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_0353757fbd29.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0353757fbd29.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_487b8c9f7db3",
+      "title": "scene 04 under the courtyard",
+      "fileName": "scene-04-under-the-courtyard.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-04-under-the-courtyard.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-04-under-the-courtyard.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-04-under-the-courtyard.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-04-under-the-courtyard.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 25542,
+      "sizeFormatted": "25 KB",
+      "sha1": "ed4a2b0ebe3a",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_487b8c9f7db3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_487b8c9f7db3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_a856b1586d00",
+      "title": "scene 04 under the courtyard@2x",
+      "fileName": "scene-04-under-the-courtyard@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-04-under-the-courtyard@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-04-under-the-courtyard%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-04-under-the-courtyard%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-04-under-the-courtyard%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 71742,
+      "sizeFormatted": "70 KB",
+      "sha1": "881c7d7ff6ac",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_a856b1586d00.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a856b1586d00.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_17c7328b2275",
+      "title": "scene 05 the river keeps it",
+      "fileName": "scene-05-the-river-keeps-it.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-05-the-river-keeps-it.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-05-the-river-keeps-it.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-05-the-river-keeps-it.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-05-the-river-keeps-it.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 30530,
+      "sizeFormatted": "30 KB",
+      "sha1": "0c99ddafffeb",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_17c7328b2275.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_17c7328b2275.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_29647c48bd1e",
+      "title": "scene 05 the river keeps it@2x",
+      "fileName": "scene-05-the-river-keeps-it@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-05-the-river-keeps-it@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-05-the-river-keeps-it%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-05-the-river-keeps-it%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-05-the-river-keeps-it%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 76742,
+      "sizeFormatted": "75 KB",
+      "sha1": "84b2d16d6fe5",
+      "lastModified": "2026-12-05T17:25:01Z",
+      "thumbnail": "../multimedia/thumbnails/m_29647c48bd1e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_29647c48bd1e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
     },
     {
       "id": "m_38ed679a6d8b",
