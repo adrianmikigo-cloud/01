@@ -25,6 +25,7 @@ export const LOCATIONS: LocationDef[] = [
         gives: 'note',
         lines: ['You have already stripped this bed. It will not give up any more secrets.'],
         once: false,
+        solid: [172, 470, 236, 40],
       },
       {
         id: 'drawer', x: 730, y: 450, radius: 95, label: 'Chest of Drawers', kind: 'container', icon: '🗄️',
@@ -34,6 +35,7 @@ export const LOCATIONS: LocationDef[] = [
         setsFlag: 'drawer_open',
         image: 'assets/items/tin.png',
         lines: ['The drawers are empty now, apart from socks that are definitely not mine.'],
+        solid: [660, 470, 140, 30],
       },
       {
         id: 'wardrobe', x: 545, y: 430, radius: 90, label: 'Wardrobe', kind: 'container', icon: '🚪',
@@ -42,6 +44,7 @@ export const LOCATIONS: LocationDef[] = [
         gives: 'tin',
         setsFlag: 'wardrobe_open',
         lines: ['Only coats and one suspiciously large spider. You leave it alone.'],
+        solid: [455, 470, 180, 34],
       },
       {
         id: 'photo-frame', x: 905, y: 300, radius: 80, label: 'Framed Photo', kind: 'prop', icon: '🖼️',
@@ -54,6 +57,7 @@ export const LOCATIONS: LocationDef[] = [
         description: 'A painted chest overflowing with bears and building blocks.',
         text: 'Two teddy bears, one wooden train and a collection of bottle caps.\n\nNothing useful. But you tuck the smaller bear in properly.',
         lines: ['The bears are asleep. Do not disturb.'],
+        solid: [1090, 470, 175, 42],
       },
       {
         id: 'window', x: 960, y: 250, radius: 90, label: 'Window', kind: 'prop', icon: '🪟',
@@ -72,6 +76,7 @@ export const LOCATIONS: LocationDef[] = [
         description: 'Pencils, a model boat and a paperclip chain.',
         text: 'A half-finished drawing of a map, three pencils that have been sharpened at both ends, and a paperclip bent into a duck.',
         gives: 'paperclip',
+        solid: [840, 470, 180, 26],
       },
       {
         id: 'lamp', x: 730, y: 430, radius: 60, label: 'Lamp', kind: 'prop', icon: '💡',
@@ -119,6 +124,7 @@ export const LOCATIONS: LocationDef[] = [
         text: 'The bowl is empty, apart from three acorns and a note that says "KEY — DO NOT LOSE".\n\nSomeone lost it.',
         lines: ['The empty bowl looks at you accusingly.'],
         setsFlag: 'seen_empty_bowl',
+        solid: [640, 520, 130, 24],
       },
       {
         id: 'family-photo', x: 760, y: 300, radius: 70, label: 'Family Photos', kind: 'prop', icon: '🖼️',
@@ -135,6 +141,7 @@ export const LOCATIONS: LocationDef[] = [
         id: 'boots', x: 620, y: 520, radius: 70, label: 'Boots', kind: 'prop', icon: '🥾',
         description: 'Muddy wellington boots.',
         text: 'Muddy, loved, and today completely empty.',
+        solid: [580, 520, 90, 18],
       },
       {
         id: 'bowl-letter', x: 700, y: 470, radius: 0, label: 'Letter', kind: 'prop', icon: '✉️',
@@ -170,6 +177,7 @@ export const LOCATIONS: LocationDef[] = [
         text: 'The fridge is a museum of lists: MILK. BREAD. DO NOT TOUCH THE CAKE.\n\nA horseshoe magnet falls off and lands at your feet. You pocket it.',
         gives: 'magnet',
         lines: ['You already took the best magnet. The cake is still off limits.'],
+        solid: [185, 500, 140, 34],
       },
       {
         id: 'drawer-junk', x: 470, y: 470, radius: 90, label: 'Kitchen Drawer', kind: 'container', icon: '🍴',
@@ -182,11 +190,13 @@ export const LOCATIONS: LocationDef[] = [
         id: 'sink', x: 600, y: 340, radius: 90, label: 'Sink', kind: 'prop', icon: '🚰',
         description: 'A farmhouse sink with a view of the herb pots.',
         text: 'You turn the tap. The tap makes a glugging noise and gives you exactly one drop.',
+        solid: [520, 500, 160, 28],
       },
       {
         id: 'stove', x: 430, y: 330, radius: 85, label: 'Stove', kind: 'prop', icon: '🫖',
         description: 'A copper kettle, gently steaming.',
         text: 'The kettle is warm. Someone was here very recently. You sniff: chamomile and biscuits.',
+        solid: [360, 500, 150, 30],
       },
       {
         id: 'table', x: 900, y: 470, radius: 110, label: 'Kitchen Table', kind: 'container', icon: '🍽️',
@@ -194,6 +204,7 @@ export const LOCATIONS: LocationDef[] = [
         text: 'Two places set. A note on the plate in Grandma’s writing: "Gone to open the shop. Lock the door!"\n\nUnder the plate: an old coin with a sunflower on it.',
         gives: 'coin',
         lines: ['The plates are still set. Somebody is expected home for lunch.'],
+        solid: [800, 500, 210, 46],
       },
       {
         id: 'pantry', x: 1180, y: 340, radius: 100, label: 'Pantry Shelf', kind: 'container', icon: '🫙',
@@ -201,6 +212,7 @@ export const LOCATIONS: LocationDef[] = [
         text: 'Jam, beans, pickles, and a jar labelled "MYSTERY". You respectfully leave MYSTERY alone.\n\nBehind the flour you find a candle.',
         gives: 'candle',
         lines: ['You do not touch the MYSTERY jar.'],
+        solid: [1120, 500, 145, 32],
       },
       {
         id: 'cat-basket', x: 640, y: 520, radius: 70, label: 'Cat Basket', kind: 'prop', icon: '🐈',
@@ -233,6 +245,7 @@ export const LOCATIONS: LocationDef[] = [
         text: 'You dig between the cushions. A coin, a raisin, and a magnifying glass with a cracked handle.',
         gives: 'lens',
         lines: ['You have already found the good stuff in this sofa.'],
+        solid: [200, 510, 260, 40],
       },
       {
         id: 'fireplace', x: 640, y: 360, radius: 100, label: 'Fireplace', kind: 'prop', icon: '🔥',
@@ -252,12 +265,14 @@ export const LOCATIONS: LocationDef[] = [
         id: 'tv', x: 990, y: 420, radius: 85, label: 'Television', kind: 'prop', icon: '📺',
         description: 'An old television with rabbit-ear antennae.',
         text: 'You press the button. A fuzzy picture appears: a man in a hat, extremely excited about potatoes.',
+        solid: [930, 510, 130, 28],
       },
       {
         id: 'coffee-table', x: 640, y: 500, radius: 90, label: 'Coffee Table', kind: 'prop', icon: '☕',
         description: 'A book, a mug and a suspicious ring-shaped stain.',
         text: 'The book is open on a crossword. Seven across: "Shiny object thief (6)". Someone has written MAGPIE in pencil.',
         setsFlag: 'crossword_magpie',
+        solid: [560, 510, 165, 34],
       },
       {
         id: 'plant', x: 120, y: 430, radius: 80, label: 'Houseplant', kind: 'container', icon: '🪴',
@@ -296,6 +311,7 @@ export const LOCATIONS: LocationDef[] = [
         text: 'The duck squeaks. Under the bath mat you find a shiny red ribbon from the sewing box.',
         gives: 'ribbon',
         lines: ['The duck squeaks again. It has nothing more to say.'],
+        solid: [300, 520, 240, 38],
       },
       {
         id: 'sink-bath', x: 720, y: 400, radius: 90, label: 'Sink & Mirror', kind: 'prop', icon: '🪞',
@@ -347,6 +363,7 @@ export const LOCATIONS: LocationDef[] = [
         text: 'A neat row of tools. In the little drawer under the bench: a heavy brass gear with a tag that says "CLOCK".',
         gives: 'gear',
         lines: ['The bench is tidy. Grandpa is particular about his bench.'],
+        solid: [320, 510, 220, 34],
       },
       {
         id: 'pegboard', x: 700, y: 300, radius: 95, label: 'Pegboard', kind: 'container', icon: '🧰',
@@ -361,6 +378,7 @@ export const LOCATIONS: LocationDef[] = [
         gives: 'crowbar',
         setsFlag: 'crates_searched',
         lines: ['You have already liberated the crowbar.'],
+        solid: [940, 510, 170, 38],
       },
       {
         id: 'bike', x: 1180, y: 440, radius: 90, label: 'Bicycle', kind: 'prop', icon: '🚲',
@@ -383,6 +401,7 @@ export const LOCATIONS: LocationDef[] = [
         text: 'Inside: screws, washers, and a tiny pewter key that does not fit anything you own. Yet.',
         gives: 'tin_key',
         lines: ['Empty but for washers.'],
+        solid: [200, 510, 100, 22],
       },
     ],
     exits: [
@@ -543,6 +562,7 @@ export const LOCATIONS: LocationDef[] = [
         description: 'A wooden counter with a brass bell.',
         text: 'You ring the bell. Klara appears from behind a mountain of flour sacks, wiping her hands.',
         lines: ['Ding! You ring the bell again, just because.'],
+        solid: [640, 540, 250, 34],
       },
       {
         id: 'bread-rack', x: 380, y: 470, radius: 100, label: 'Bread Rack', kind: 'container', icon: '🥖',
@@ -570,6 +590,7 @@ export const LOCATIONS: LocationDef[] = [
         text: 'You pick up the shiniest apple you have ever seen. Klara says it is on the house.',
         gives: 'apple',
         lines: ['The barrel is still full. Klara’s apples are legendary.'],
+        solid: [1150, 540, 130, 30],
       },
       {
         id: 'cheese-counter', x: 940, y: 480, radius: 80, label: 'Cheese', kind: 'container', icon: '🧀',
@@ -684,6 +705,7 @@ export const LOCATIONS: LocationDef[] = [
         id: 'swings', x: 300, y: 460, radius: 90, label: 'Swings', kind: 'prop', icon: '🎠',
         description: 'Two swings, one of them gently moving.',
         text: 'You give the swing a push. It swings alone for a while, then stops, politely.',
+        solid: [240, 440, 130, 26],
       },
       {
         id: 'sandbox-toy', x: 1000, y: 520, radius: 70, label: 'Toy Spade', kind: 'prop', icon: '🪣',
@@ -727,6 +749,7 @@ export const LOCATIONS: LocationDef[] = [
         text: 'A magnifying glass is lying next to a note: "For the little detective who keeps borrowing my books. — G."',
         gives: 'lens',
         lines: ['The same note, and a very comfortable chair.'],
+        solid: [790, 540, 220, 36],
       },
       {
         id: 'globe', x: 1200, y: 440, radius: 90, label: 'Globe', kind: 'prop', icon: '🌍',
@@ -745,6 +768,7 @@ export const LOCATIONS: LocationDef[] = [
         id: 'armchair', x: 180, y: 500, radius: 80, label: 'Armchair', kind: 'prop', icon: '💺',
         description: 'A deep armchair that smells of old paper.',
         text: 'You sink into it for a minute. It is very hard to get out of. You manage, eventually.',
+        solid: [110, 540, 150, 32],
       },
     ],
     exits: [
@@ -770,6 +794,7 @@ export const LOCATIONS: LocationDef[] = [
         description: 'A bench covered in gears and tiny brass screws.',
         text: 'The clockmaker’s bench. Half a hundred clocks tick out of time with each other, which is oddly comforting.',
         lines: ['Everything ticks. Nothing explodes. A good day.'],
+        solid: [580, 540, 240, 34],
       },
       {
         id: 'clock-puzzle', x: 950, y: 330, radius: 100, label: 'Grandfather Clock', kind: 'puzzle', icon: '🕰️',

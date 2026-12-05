@@ -44,13 +44,18 @@ class Game {
         isActive: () => true, isSleeping: () => false, isPaused: () => false,
       };
       // minimal graphics/input surface used by WorldScene.create()
-      const makeObj = () => {
-        const target = { _d: 1, x: 640, y: 600, width: 100, height: 100, alpha: 1, visible: true, scale: 1, depth: 1, anims: { currentAnim: { key: 'hero-idle-down' } } };
+      const makeObj = (extra = {}) => {
+        const target = { _d: 1, x: 640, y: 600, width: 100, height: 100, alpha: 1, visible: true,
+          scale: 1, scaleX: 1, scaleY: 1, depth: 1, originX: 0.5, originY: 0.5,
+          texture: { key: 'sheet-hero' }, anims: { currentAnim: { key: 'hero-idle-down' } }, ...extra };
         const proxy = new Proxy(target, {
           get(t, k) {
             if (k in t) return t[k];
             if (k === 'then') return undefined;
             if (typeof k === 'symbol') return undefined;
+            if (k === 'setScale') return (v) => { t.scale = v; t.scaleX = v; t.scaleY = v; return proxy; };
+            if (k === 'setOrigin') return (x, y) => { t.originX = x; t.originY = y ?? x; return proxy; };
+            if (k === 'setTexture') return (key) => { t.texture = { key }; return proxy; };
             return () => proxy; // every method returns the object so chaining works
           },
           set(t, k, v) { t[k] = v; return true; },
@@ -88,8 +93,15 @@ class Game {
   }
   get scene() { return { getScene: (k) => globalThis.__PHASER_SCENES__.find((s) => s.sys.settings.key === k) }; }
 }
+class Vector2 { constructor(x = 0, y = 0) { this.x = x; this.y = y; }
+  set(x, y) { this.x = x; this.y = y; return this; }
+  clone() { return new Vector2(this.x, this.y); } }
 export default { Game, Scene: class { constructor(cfg) { Object.assign(this, cfg || {}); } }, AUTO: 0,
-  Scale: { FIT: 1, CENTER_BOTH: 2 }, Math: { Clamp: (v,a,b)=>Math.min(b,Math.max(a,v)) } };
+  Scale: { FIT: 1, CENTER_BOTH: 2 },
+  Math: { Clamp: (v,a,b)=>Math.min(b,Math.max(a,v)), Vector2,
+    Distance: { Between: (x1,y1,x2,y2) => Math.hypot(x2-x1, y2-y1) },
+    Angle: { Between: (x1,y1,x2,y2) => Math.atan2(y2-y1, x2-x1) },
+    Between: (a,b,c) => a + (b-a) * c } };
 export { Game };
 export class Scene { constructor(cfg) { Object.assign(this, cfg || {}); } }
 `);
@@ -213,6 +225,71 @@ check('world scene exists', !!worldScene);
 check('world scene built its background and player after NEW GAME', (() => { const w = worldScene; return !!(w && w.bg && w.player); })(), (g.__PHASER_ERRORS__ ?? []).slice(0, 1).join(''));
 check('world scene shows hotspots for the bedroom', !!(worldScene && worldScene.hotspots && worldScene.hotspots.length >= 5), String(worldScene?.hotspots?.length));
 check('world scene camera follows the player', !!(worldScene && worldScene.cameras && worldScene.cameras.main));
+console.log('▶ Player character');
+const worldForChar = (g.__PHASER_SCENES__ ?? []).find((s) => s.sys?.settings?.key === 'WorldScene');
+check('player uses the characters-library texture', !!worldForChar && worldForChar.player?.texture?.key === 'sheet-hero');
+check('player is noticeably bigger than before (scale >= 0.8)', !!(worldForChar && worldForChar.player?.scaleX >= 0.8), String(worldForChar?.player?.scaleX));
+check('player keeps square proportions', !!(worldForChar && worldForChar.player.scaleX === worldForChar.player.scaleY));
+check('player is anchored at the feet (originY = 1)', !!(worldForChar && worldForChar.player.originY === 1));
+check('player height is ~20-30% of the room view', (() => {
+  const sc = worldForChar?.player?.scaleY ?? 0;
+  const visible = 120 * sc;            // painted body inside the 160px cell
+  const pct = visible / 720;           // room view = the 1280×720 stage
+  const zoomed = (visible * 1.16) / 720;
+  return pct >= 0.2 && pct <= 0.3 && zoomed <= 0.3;
+})(), String(Math.round(((120 * (worldForChar?.player?.scaleY ?? 0)) / 720) * 100)) + '%');
+
+console.log('▶ Movement & collisions');
+if (worldForChar) {
+  const key = (down) => ({ isDown: down });
+  const press = (map) => { worldForChar.keys = Object.fromEntries(Object.entries(map).map(([k, v]) => [k, key(v)])); };
+  worldForChar.player.x = 640; worldForChar.player.y = 600;
+  const startX = worldForChar.player.x;
+  press({ D: true });
+  for (let i = 0; i < 10; i++) worldForChar.update(i * 16, 16);
+  check('D walks right', worldForChar.player.x > startX + 10, String(worldForChar.player.x - startX));
+  const rightX = worldForChar.player.x;
+  press({ A: true });
+  for (let i = 0; i < 6; i++) worldForChar.update(i * 16, 16);
+  check('A walks back left', worldForChar.player.x < rightX - 5);
+  press({});
+  const idleY = worldForChar.player.y;
+  worldForChar.update(200, 16);
+  check('releasing the keys stops the character', Math.abs(worldForChar.player.y - idleY) < 0.01);
+
+  // bounds: hammer right — never leave the walkable strip
+  press({ D: true, S: true });
+  for (let i = 0; i < 400; i++) worldForChar.update(i * 16, 16);
+  const [bx, by, bw, bh] = worldForChar.loc.bounds;
+  check('cannot walk out of the room', worldForChar.player.x <= bx + bw && worldForChar.player.y <= by + bh,
+    `${Math.round(worldForChar.player.x)},${Math.round(worldForChar.player.y)} in ${bx},${by},${bw},${bh}`);
+
+  // furniture: the hero must never stand inside a solid footprint
+  let insideSolid = null;
+  for (const o of worldForChar.loc.objects ?? []) {
+    if (!o.solid) continue;
+    const [sx, sy, sw, sh] = o.solid;
+    if (worldForChar.player.x > sx - 20 && worldForChar.player.x < sx + sw + 20 && worldForChar.player.y > sy && worldForChar.player.y < sy + sh) insideSolid = o.id;
+  }
+  check('never ends up inside furniture', !insideSolid, String(insideSolid));
+
+  // no movement while a panel is open
+  press({ D: true });
+  (window.__LWA__ ?? g.__LWA__).getUI().openMap();
+  const beforeX = worldForChar.player.x;
+  for (let i = 0; i < 8; i++) worldForChar.update(i * 16, 16);
+  check('character is frozen while a panel is open', worldForChar.player.x === beforeX);
+  (window.__LWA__ ?? g.__LWA__).getUI().closePanel();
+  press({});
+
+  // click-to-walk stops on arrival
+  worldForChar.player.x = 700; worldForChar.player.y = worldForChar.loc.spawn.y;
+  worldForChar.walkTo(760, worldForChar.loc.spawn.y, true);
+  for (let i = 0; i < 60; i++) worldForChar.update(i * 16, 16);
+  check('click-to-walk reaches its destination and stops', Math.abs(worldForChar.player.x - 760) < 14, String(Math.round(worldForChar.player.x)));
+  check('walk target is cleared on arrival', !worldForChar.target);
+}
+
 const phaserCfg = g.__PHASER__;
 check('Phaser game created at 1280x720', !!phaserCfg && phaserCfg.width === 1280 && phaserCfg.height === 720);
 check('Phaser uses FIT scaling', !!phaserCfg && phaserCfg.scale?.mode === 1);
@@ -265,6 +342,39 @@ ui.openAbout();
 check('about panel renders text', /Phaser 3/.test(document.querySelector('.panel-body')?.textContent ?? ''));
 closePanel();
 
+console.log('▶ Panels must stay open (regression)');
+ui.openMap();
+check('map opens', openCount() === 1 && /Sunny Hill/.test(panelTitle()));
+// a focus move inside the panel re-dispatches a click on the common ancestor
+// (the scrim) in real browsers — this used to close the panel by itself
+document.querySelector('.map-node')?.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+await wait(30);
+check('clicking the empty map background keeps the map open', (() => {
+  document.querySelector('.map-svg')?.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  document.querySelector('.map-wrap')?.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  return openCount() === 1;
+})(), String(openCount()));
+check('clicking a place you are standing in does not close the map', (() => {
+  const here = [...document.querySelectorAll('.map-node')].find((n) => /You are here/.test(n.innerHTML));
+  here?.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+  return openCount() === 1;
+})(), String(openCount()));
+const scrimEl = document.querySelector('.panel-scrim');
+scrimEl.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
+await wait(20);
+check('a bare click event on the scrim does not close the panel', openCount() === 1);
+scrimEl.dispatchEvent(new window.MouseEvent('pointerdown', { bubbles: true }));
+scrimEl.dispatchEvent(new window.MouseEvent('pointerup', { bubbles: true }));
+check('panel closes only on a deliberate click on the backdrop', openCount() === 0);
+await wait(1200);
+ui.openMap();
+ui.openJournal();
+ui.openAchievements();
+check('opening another panel replaces the previous one', openCount() === 1);
+await wait(2500);
+check('panels do not auto-close after a delay', openCount() === 1 && /Achievements/.test(panelTitle()));
+closePanel();
+
 console.log('▶ Dialogue');
 ui.openDialogue('klara');
 check('dialogue shows speaker', /Klara/.test(panelTitle()));
@@ -274,6 +384,20 @@ choice.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 await wait(30);
 check('dialogue advances to a reply', (document.querySelector('.dlg-text')?.textContent ?? '').length > 10);
 closePanel();
+
+console.log('▶ Dialogue portraits');
+{
+  const noBroken = (id) => {
+    const node = document.querySelector('.dlg-portrait');
+    return !!(node && !node.querySelector('img[src*="undefined"]'));
+  };
+  ui.openDialogue('gramps');
+  check('grandpa dialogue opens with a valid portrait', noBroken('gramps') && document.querySelectorAll('.dlg-portrait').length === 1);
+  ui.closePanel();
+  ui.openDialogue('oskar');
+  check('painted npc uses the sprite sheet portrait', !!document.querySelector('.dlg-portrait img[src*="oskar_sheet"]'));
+  ui.closePanel();
+}
 
 console.log('▶ Puzzles');
 // give the player the items the puzzles ask for
@@ -333,6 +457,18 @@ check('item detail opens', /Crumpled Note/.test(panelTitle()), panelTitle());
 closePanel();
 
 console.log('▶ Keyboard & touch');
+if (worldForChar) {
+  const bus = (window.__LWA__ ?? g.__LWA__).bus;
+  worldForChar.keys = {};
+  const jx0 = worldForChar.player.x;
+  bus.emit('controls:joystick', { x: 1, y: 0 });
+  for (let i = 0; i < 8; i++) worldForChar.update(i * 16, 16);
+  check('joystick pushes the character', worldForChar.player.x > jx0 + 5);
+  bus.emit('controls:joystick', { x: 0, y: 0 });
+  const jx1 = worldForChar.player.x;
+  for (let i = 0; i < 8; i++) worldForChar.update(i * 16, 16);
+  check('releasing the joystick stops the character', Math.abs(worldForChar.player.x - jx1) < 0.01);
+}
 check('I opens inventory', ui.handleKey('i') === true && openCount() === 1);
 check('Esc closes it', ui.handleKey('Escape') === true && openCount() === 0);
 check('J opens journal', ui.handleKey('j') && openCount() === 1);
@@ -340,6 +476,7 @@ ui.handleKey('Escape');
 check('M opens map', ui.handleKey('m') && openCount() === 1);
 ui.handleKey('Escape');
 check('Esc opens pause', ui.handleKey('Escape') && /Paused/.test(panelTitle()));
+check('holding Esc (key repeat) does not re-trigger', ui.handleKey('Escape', { repeat: true }) === false && /Paused/.test(panelTitle()));
 ui.handleKey('Escape');
 
 console.log('▶ Victory');

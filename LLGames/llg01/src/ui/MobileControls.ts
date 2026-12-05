@@ -22,9 +22,16 @@ export function initTouchControls(): void {
 
   let activeId: number | null = null;
   const radius = 46;
+  const DEAD = 0.16;                       // ignore thumb jitter around the centre
   const setStick = (dx: number, dy: number) => {
     knob.style.transform = `translate(${dx}px, ${dy}px)`;
-    bus.emit('controls:joystick', { x: dx / radius, y: dy / radius });
+    const nx = dx / radius;
+    const ny = dy / radius;
+    const mag = Math.hypot(nx, ny);
+    if (mag < DEAD) { bus.emit('controls:joystick', { x: 0, y: 0 }); return; }
+    // re-scale past the dead zone so the walk starts softly and reaches full speed
+    const scaled = Math.min(1, (mag - DEAD) / (1 - DEAD));
+    bus.emit('controls:joystick', { x: (nx / mag) * scaled, y: (ny / mag) * scaled });
   };
   const reset = () => {
     activeId = null;
@@ -40,6 +47,7 @@ export function initTouchControls(): void {
   zone.addEventListener('pointermove', (e) => { if (e.pointerId === activeId) move(e); });
   zone.addEventListener('pointerup', reset);
   zone.addEventListener('pointercancel', reset);
+  zone.addEventListener('lostpointercapture', reset);
 
   function move(e: PointerEvent): void {
     const r = zone.getBoundingClientRect();
@@ -65,6 +73,7 @@ export function initTouchControls(): void {
   // hide the on-screen stick when a modal panel is open
   bus.on(EV.STATE_CHANGED, () => {
     const open = !!getUI()?.panelOpen;
+    if (open) reset();
     host.style.opacity = open ? '0' : '1';
     host.style.pointerEvents = open ? 'none' : 'auto';
   });
