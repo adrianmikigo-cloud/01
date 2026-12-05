@@ -31,10 +31,10 @@ data.characters.forEach((c) => {
   expected.push([`characters/full-body/${slug(c)}-full-body.png`, `${c.name} full body`]);
 });
 data.locations.forEach((l) => expected.push([`locations/${l.file}`, `location: ${l.name}`]));
-data.scenes.forEach((s) => expected.push([`scenes/${s.file}`, `scene: ${s.title}`]));
+data.scenes.filter((s) => !s.pending).forEach((s) => expected.push([`scenes/${s.file}`, `scene: ${s.title}`]));
 (data.backgrounds || []).forEach((b) => expected.push([`backgrounds/${b.file}`, `background: ${b.title}`]));
 (data.styles || []).forEach((st) => expected.push([`styles/${st.id}.png`, `style: ${st.title}`]));
-data.conceptArt.forEach((i) => expected.push([`concept-art/${i.id}.png`, `concept: ${i.title}`]));
+data.conceptArt.filter((i) => !i.pending).forEach((i) => expected.push([`concept-art/${i.id}.png`, `concept: ${i.title}`]));
 data.behindTheScenes.forEach((i) => expected.push([`behind-the-scenes/${i.id}.png`, `process: ${i.title}`]));
 data.reference.forEach((i) => expected.push([`reference/${i.id}.png`, `reference: ${i.title}`]));
 expected.push(['cover/key-art-warsaw-dusk.png', 'key art']);
@@ -65,8 +65,8 @@ for (const [key, label] of expected) {
   else console.log(`  ✗ ${label}`);
 }
 
-// No orphan derivatives: every thumbnail should belong to a declared image
-if (Object.keys(manifest).length > expected.length) {
+// No orphan derivatives: every file in the manifest must belong to a declared image
+{
   const declared = new Set(expected.map(([k]) => k));
   for (const key of Object.keys(manifest)) {
     if (!declared.has(key)) problems.push(`image-manifest.json has an undeclared image: ${key}`);

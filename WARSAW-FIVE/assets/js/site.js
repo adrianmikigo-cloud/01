@@ -93,10 +93,10 @@ function renderOverview() {
     ['Character designs', DATA.characters.length],
     ['Portraits', DATA.characters.length],
     ['Locations & environments', DATA.locations.length],
-    ['Scene illustrations', DATA.scenes.length],
+    ['Scene illustrations', DATA.scenes.filter((s) => !s.pending).length],
     ['Background plates', DATA.backgrounds.length],
     ['Style studies', DATA.styles.length],
-    ['Concept art studies', DATA.conceptArt.length],
+    ['Concept art studies', DATA.conceptArt.filter((i) => !i.pending).length],
   ];
   const list = $('#insideList');
   if (list) {
@@ -214,13 +214,23 @@ function renderScenes() {
   list.innerHTML = DATA.scenes
     .map((s, i) => {
       return `<article class="scene reveal">
-        <div class="scene-media" data-art="scene:${esc(s.id)}" tabindex="0" role="button"
-          aria-label="View the illustration ${esc(s.title)} full size">
-          ${fill('scenes/' + s.file, {
-            alt: s.title + ' — ' + s.caption,
-            sizes: '(max-width: 900px) 92vw, 55vw',
-          })}
-        </div>
+        ${
+          s.pending
+            ? `<div class="scene-media is-pending" aria-label="${esc(s.title)} — illustration in production">
+                 <div class="pending-slot">
+                   <span class="pending-tag">In production</span>
+                   <p class="pending-text">${esc(s.title)}</p>
+                   <p class="pending-note">This frame is still in the paint queue.</p>
+                 </div>
+               </div>`
+            : `<div class="scene-media" data-art="scene:${esc(s.id)}" tabindex="0" role="button"
+                 aria-label="View the illustration ${esc(s.title)} full size">
+                 ${fill('scenes/' + s.file, {
+                   alt: s.title + ' — ' + s.caption,
+                   sizes: '(max-width: 900px) 92vw, 55vw',
+                 })}
+               </div>`
+        }
         <div class="scene-body">
           <span class="scene-num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
           <p class="scene-act">${esc(s.act)} · Scene ${i + 1}</p>
@@ -239,14 +249,22 @@ function renderDuo(target, items, folder, category, tag) {
   if (!grid) return;
   grid.innerHTML = items
     .map((item) => {
+      const media = item.pending
+        ? `<div class="duo-media is-pending" aria-label="${esc(item.title)} — in production">
+             <div class="pending-slot">
+               <span class="pending-tag">In production</span>
+               <p class="pending-text">${esc(item.title)}</p>
+             </div>
+           </div>`
+        : `<div class="duo-media" data-art="${esc(category)}:${esc(item.id)}" tabindex="0" role="button"
+             aria-label="View ${esc(item.title)} full size">
+             ${fill(folder + item.id + '.png', {
+               alt: item.title,
+               sizes: '(max-width: 720px) 92vw, 46vw',
+             })}
+           </div>`;
       return `<article class="duo-card reveal">
-        <div class="duo-media" data-art="${esc(category)}:${esc(item.id)}" tabindex="0" role="button"
-          aria-label="View ${esc(item.title)} full size">
-          ${fill(folder + item.id + '.png', {
-            alt: item.title,
-            sizes: '(max-width: 720px) 92vw, 46vw',
-          })}
-        </div>
+        ${media}
         <div class="duo-body">
           <p class="eyebrow" style="margin-bottom:.35rem">${esc(tag)}</p>
           <h3 class="duo-title">${esc(item.title)}</h3>
@@ -366,10 +384,10 @@ function buildIndex() {
     push('characters/full-body/' + (c.slug || c.id) + '-full-body.png', c.name + ' — Full Body', 'Character design, full figure', 'Characters');
   });
   DATA.locations.forEach((l) => push('locations/' + l.file, l.name, l.district + ' · ' + l.role, 'Locations'));
-  DATA.scenes.forEach((s) => push('scenes/' + s.file, s.title, s.act + ' · ' + s.caption, 'Scenes'));
+  DATA.scenes.filter((s) => !s.pending).forEach((s) => push('scenes/' + s.file, s.title, s.act + ' · ' + s.caption, 'Scenes'));
   (DATA.backgrounds || []).forEach((i) => push('backgrounds/' + i.file, i.title, i.note, 'Backgrounds'));
   (DATA.styles || []).forEach((i) => push('styles/' + i.id + '.png', i.title, i.note, 'Styles'));
-  DATA.conceptArt.forEach((i) => push('concept-art/' + i.id + '.png', i.title, i.note, 'Concept art'));
+  DATA.conceptArt.filter((i) => !i.pending).forEach((i) => push('concept-art/' + i.id + '.png', i.title, i.note, 'Concept art'));
   DATA.behindTheScenes.forEach((i) => push('behind-the-scenes/' + i.id + '.png', i.title, i.note, 'Process'));
   DATA.reference.forEach((i) => push('reference/' + i.id + '.png', i.title, i.note, 'Reference'));
   push('cover/key-art-warsaw-dusk.png', 'Key Art — Warsaw at Dusk', 'Main series key art', 'Cover');

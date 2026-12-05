@@ -1,4 +1,28 @@
 {
+  "backgrounds/background-rooftop-parapet-plate.png": {
+    "src": "assets/img/backgrounds/background-rooftop-parapet-plate.png",
+    "thumb": "assets/thumbs/backgrounds/background-rooftop-parapet-plate.webp",
+    "thumb2x": "assets/thumbs/backgrounds/background-rooftop-parapet-plate@2x.webp",
+    "webp": "assets/img-webp/backgrounds/background-rooftop-parapet-plate.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "backgrounds/background-workshop-interior-plate.png": {
+    "src": "assets/img/backgrounds/background-workshop-interior-plate.png",
+    "thumb": "assets/thumbs/backgrounds/background-workshop-interior-plate.webp",
+    "thumb2x": "assets/thumbs/backgrounds/background-workshop-interior-plate@2x.webp",
+    "webp": "assets/img-webp/backgrounds/background-workshop-interior-plate.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "behind-the-scenes/process-board.png": {
+    "src": "assets/img/behind-the-scenes/process-board.png",
+    "thumb": "assets/thumbs/behind-the-scenes/process-board.webp",
+    "thumb2x": "assets/thumbs/behind-the-scenes/process-board@2x.webp",
+    "webp": "assets/img-webp/behind-the-scenes/process-board.webp",
+    "width": 1408,
+    "height": 768
+  },
   "characters/full-body/antek-zielinski-full-body.png": {
     "src": "assets/img/characters/full-body/antek-zielinski-full-body.png",
     "thumb": "assets/thumbs/characters/full-body/antek-zielinski-full-body.webp",
@@ -20,6 +44,14 @@
     "thumb": "assets/thumbs/characters/full-body/mila-kowalczyk-full-body.webp",
     "thumb2x": "assets/thumbs/characters/full-body/mila-kowalczyk-full-body@2x.webp",
     "webp": "assets/img-webp/characters/full-body/mila-kowalczyk-full-body.webp",
+    "width": 768,
+    "height": 960
+  },
+  "characters/full-body/nina-sokolowska-full-body.png": {
+    "src": "assets/img/characters/full-body/nina-sokolowska-full-body.png",
+    "thumb": "assets/thumbs/characters/full-body/nina-sokolowska-full-body.webp",
+    "thumb2x": "assets/thumbs/characters/full-body/nina-sokolowska-full-body@2x.webp",
+    "webp": "assets/img-webp/characters/full-body/nina-sokolowska-full-body.webp",
     "width": 768,
     "height": 960
   },
@@ -76,6 +108,54 @@
     "thumb": "assets/thumbs/cover/key-art-warsaw-dusk.webp",
     "thumb2x": "assets/thumbs/cover/key-art-warsaw-dusk@2x.webp",
     "webp": "assets/img-webp/cover/key-art-warsaw-dusk.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-centrum-metro-station-night.png": {
+    "src": "assets/img/locations/location-centrum-metro-station-night.png",
+    "thumb": "assets/thumbs/locations/location-centrum-metro-station-night.webp",
+    "thumb2x": "assets/thumbs/locations/location-centrum-metro-station-night@2x.webp",
+    "webp": "assets/img-webp/locations/location-centrum-metro-station-night.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-ochota-athletics-track-dawn.png": {
+    "src": "assets/img/locations/location-ochota-athletics-track-dawn.png",
+    "thumb": "assets/thumbs/locations/location-ochota-athletics-track-dawn.webp",
+    "thumb2x": "assets/thumbs/locations/location-ochota-athletics-track-dawn@2x.webp",
+    "webp": "assets/img-webp/locations/location-ochota-athletics-track-dawn.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-palace-of-culture-dusk.png": {
+    "src": "assets/img/locations/location-palace-of-culture-dusk.png",
+    "thumb": "assets/thumbs/locations/location-palace-of-culture-dusk.webp",
+    "thumb2x": "assets/thumbs/locations/location-palace-of-culture-dusk@2x.webp",
+    "webp": "assets/img-webp/locations/location-palace-of-culture-dusk.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-praga-rooftops-night.png": {
+    "src": "assets/img/locations/location-praga-rooftops-night.png",
+    "thumb": "assets/thumbs/locations/location-praga-rooftops-night.webp",
+    "thumb2x": "assets/thumbs/locations/location-praga-rooftops-night@2x.webp",
+    "webp": "assets/img-webp/locations/location-praga-rooftops-night.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-srodmiescie-courtyard-rain.png": {
+    "src": "assets/img/locations/location-srodmiescie-courtyard-rain.png",
+    "thumb": "assets/thumbs/locations/location-srodmiescie-courtyard-rain.webp",
+    "thumb2x": "assets/thumbs/locations/location-srodmiescie-courtyard-rain@2x.webp",
+    "webp": "assets/img-webp/locations/location-srodmiescie-courtyard-rain.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-vistula-boulevards-golden-hour.png": {
+    "src": "assets/img/locations/location-vistula-boulevards-golden-hour.png",
+    "thumb": "assets/thumbs/locations/location-vistula-boulevards-golden-hour.webp",
+    "thumb2x": "assets/thumbs/locations/location-vistula-boulevards-golden-hour@2x.webp",
+    "webp": "assets/img-webp/locations/location-vistula-boulevards-golden-hour.webp",
     "width": 1600,
     "height": 672
   },

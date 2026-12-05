@@ -311,7 +311,8 @@
       "act": "Act I",
       "image": "scenes/scene-01-the-night-tram.png",
       "caption": "A number 4 tram that should not be running at 1 a.m. leads them across the river.",
-      "file": "scene-01-the-night-tram.png"
+      "file": "scene-01-the-night-tram.png",
+      "pending": true
     },
     {
       "id": "workshop-discovery",
@@ -319,7 +320,8 @@
       "act": "Act I",
       "image": "scenes/scene-02-the-ledger.png",
       "caption": "Kuba opens his grandfather's workbench drawer and finds seventy years of maps in one notebook.",
-      "file": "scene-02-the-ledger.png"
+      "file": "scene-02-the-ledger.png",
+      "pending": true
     },
     {
       "id": "rooftop-argument",
@@ -327,7 +329,8 @@
       "act": "Act II",
       "image": "scenes/scene-03-five-against-the-skyline.png",
       "caption": "The first real fight, on a roof, with the whole city pretending not to listen.",
-      "file": "scene-03-five-against-the-skyline.png"
+      "file": "scene-03-five-against-the-skyline.png",
+      "pending": true
     },
     {
       "id": "courtyard-reveal",
@@ -335,7 +338,8 @@
       "act": "Act II",
       "image": "scenes/scene-04-under-the-courtyard.png",
       "caption": "The tree comes up. What is beneath it has been waiting longer than any of them.",
-      "file": "scene-04-under-the-courtyard.png"
+      "file": "scene-04-under-the-courtyard.png",
+      "pending": true
     },
     {
       "id": "boulevard-night",
@@ -343,7 +347,8 @@
       "act": "Act III",
       "image": "scenes/scene-05-the-river-keeps-it.png",
       "caption": "They give the map back to the water, and the water gives something back.",
-      "file": "scene-05-the-river-keeps-it.png"
+      "file": "scene-05-the-river-keeps-it.png",
+      "pending": true
     }
   ],
   "styles": [
@@ -413,13 +418,15 @@
       "id": "early-skyline",
       "title": "Skyline Study — First Pass",
       "image": "concept-art/skyline-study-first-pass.png",
-      "note": "Before the art direction locked, the series was going to sit on top of the skyline. It read as a travel poster, not a story."
+      "note": "Before the art direction locked, the series was going to sit on top of the skyline. It read as a travel poster, not a story.",
+      "pending": true
     },
     {
       "id": "palette-lock",
       "title": "Palette Lock",
       "image": "concept-art/palette-lock-study.png",
-      "note": "Teal shadow, amber key, one saturated accent per character. The rule that keeps five very different kids in one frame."
+      "note": "Teal shadow, amber key, one saturated accent per character. The rule that keeps five very different kids in one frame.",
+      "pending": true
     }
   ],
   "behindTheScenes": [
