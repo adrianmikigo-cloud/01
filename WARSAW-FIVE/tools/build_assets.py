@@ -66,6 +66,8 @@ def build(src: pathlib.Path, crop_ratio: tuple[int, int] | None = None) -> dict:
         thumb = im.copy()
         if thumb.width > width:
             thumb = thumb.resize((width, round(thumb.height * width / thumb.width)), Image.LANCZOS)
+        # Never crop: the derivative keeps the source aspect ratio exactly, so a
+        # preview and the full image show the same frame.
         thumb.save(out, "WEBP", quality=q, method=6)
 
     return {
@@ -87,8 +89,10 @@ def main() -> int:
     files = sorted(p for pat in patterns for p in IMG.rglob(pat))
     for src in files:
         key = str(rel(src))
-        ratio = (4, 5) if key.startswith(("characters/portraits/", "characters/full-body/")) else None
-        entry = build(src, ratio)
+        # Nothing is cropped for the web. Character portraits used to be forced
+        # into a 4:5 frame, which cut the background out of wide compositions;
+        # every derivative now keeps the source aspect ratio exactly.
+        entry = build(src, None)
         manifest[key] = entry
         print(f"{key:62s} {entry['width']}x{entry['height']}")
 

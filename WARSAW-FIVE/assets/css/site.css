@@ -665,14 +665,16 @@ p:last-child {
   overflow: hidden;
   background: var(--surface);
   border: 1px solid var(--line);
-  aspect-ratio: 4 / 5;
+  aspect-ratio: auto;
   transition: transform 0.4s var(--ease-out), border-color 0.3s var(--ease-soft);
 }
 
 .strip-card img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.7s var(--ease-out), filter 0.4s var(--ease-soft);
   filter: saturate(0.92);
 }
@@ -760,8 +762,10 @@ p:last-child {
 
 .media-frame img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.6s var(--ease-out);
 }
 
@@ -801,7 +805,7 @@ p:last-child {
 }
 
 .profile-pair .media-frame {
-  aspect-ratio: 4 / 5;
+  aspect-ratio: auto;
 }
 
 .profile-body {
@@ -951,20 +955,22 @@ p:last-child {
 
 .location-media {
   position: relative;
-  aspect-ratio: 16 / 10;
+  aspect-ratio: auto;
   overflow: hidden;
   cursor: zoom-in;
 }
 
 .location-card:first-child .location-media {
-  aspect-ratio: 16 / 11;
+  aspect-ratio: auto;
   flex: 1;
 }
 
 .location-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.8s var(--ease-out);
 }
 
@@ -1059,15 +1065,17 @@ p:last-child {
   border-radius: var(--radius-lg);
   overflow: hidden;
   border: 1px solid var(--line);
-  aspect-ratio: 16 / 9;
+  aspect-ratio: auto;
   cursor: zoom-in;
   background: var(--surface-2);
 }
 
 .scene-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.8s var(--ease-out);
 }
 
@@ -1142,7 +1150,7 @@ p:last-child {
 }
 
 .duo-media {
-  aspect-ratio: 16 / 9;
+  aspect-ratio: auto;
   overflow: hidden;
   cursor: zoom-in;
   background: var(--surface-2);
@@ -1150,8 +1158,10 @@ p:last-child {
 
 .duo-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.7s var(--ease-out);
 }
 
@@ -1197,14 +1207,16 @@ p:last-child {
   border-radius: var(--radius);
   overflow: hidden;
   cursor: zoom-in;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: auto;
   background: var(--surface-2);
 }
 
 .reference-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
 }
 
 .reference-body {
@@ -1246,14 +1258,16 @@ p:last-child {
   overflow: hidden;
   border: 1px solid var(--line);
   cursor: zoom-in;
-  aspect-ratio: 4 / 3;
+  aspect-ratio: auto;
   background: var(--surface-2);
 }
 
 .process-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
 }
 
 .process-steps {
@@ -1859,7 +1873,7 @@ body.is-locked {
 }
 
 .plate-media {
-  aspect-ratio: 21 / 9;
+  aspect-ratio: auto;
   overflow: hidden;
   cursor: zoom-in;
   background: var(--surface-2);
@@ -1868,8 +1882,10 @@ body.is-locked {
 
 .plate-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.8s var(--ease-out);
 }
 
@@ -1938,7 +1954,7 @@ body.is-locked {
   position: relative;
   display: block;
   width: 100%;
-  aspect-ratio: 3 / 2;
+  aspect-ratio: auto;
   overflow: hidden;
   padding: 0;
   background: var(--surface-2);
@@ -1947,8 +1963,10 @@ body.is-locked {
 
 .style-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.7s var(--ease-out);
 }
 
@@ -2057,10 +2075,18 @@ picture {
 .plate-media img.fill,
 .style-media img.fill,
 .process-media img.fill,
-.reference-media img.fill {
+.reference-media img.fill,
+.expression-media img.fill,
+.prop-media img.fill,
+.vehicle-media img.fill,
+.turnaround-media img.fill,
+.sheet-media img.fill,
+.support-media img.fill {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
 }
 
 /* gallery tiles keep their natural aspect ratio */
@@ -2072,14 +2098,16 @@ picture {
 
 .strip-card img.fill {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
 }
 
 .strip-card picture {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 
 .media-frame picture,
@@ -2092,7 +2120,7 @@ picture {
 .reference-media picture {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 
 /* Layout wrappers that carry no styling of their own but keep the grid honest */
@@ -2255,13 +2283,15 @@ picture {
   overflow: hidden;
   cursor: zoom-in;
   background: var(--surface-2);
-  aspect-ratio: 16 / 10;
+  aspect-ratio: auto;
 }
 
 .expression-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.6s var(--ease-out);
 }
 
@@ -2272,7 +2302,7 @@ picture {
 .expression-media picture {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 
 .expression-label {
@@ -2320,7 +2350,7 @@ picture {
 }
 
 .prop-media {
-  aspect-ratio: 16 / 10;
+  aspect-ratio: auto;
   overflow: hidden;
   cursor: zoom-in;
   background: var(--surface-2);
@@ -2328,8 +2358,10 @@ picture {
 
 .prop-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.7s var(--ease-out);
 }
 
@@ -2340,7 +2372,7 @@ picture {
 .prop-media picture {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 
 .prop-body {
@@ -2419,7 +2451,7 @@ picture {
 }
 
 .vehicle-media {
-  aspect-ratio: 16 / 9;
+  aspect-ratio: auto;
   overflow: hidden;
   cursor: zoom-in;
   background: var(--surface-2);
@@ -2427,8 +2459,10 @@ picture {
 
 .vehicle-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.75s var(--ease-out);
 }
 
@@ -2439,7 +2473,7 @@ picture {
 .vehicle-media picture {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 
 .vehicle-body {
@@ -2506,13 +2540,15 @@ picture {
   overflow: hidden;
   cursor: zoom-in;
   background: var(--surface-2);
-  aspect-ratio: 16 / 9;
+  aspect-ratio: auto;
 }
 
 .turnaround-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   transition: transform 0.6s var(--ease-out);
 }
 
@@ -2523,7 +2559,7 @@ picture {
 .turnaround-media picture {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 
 /* --- supporting cast ----------------------------------------------------- */
@@ -2549,8 +2585,7 @@ picture {
 }
 
 .support-media {
-  aspect-ratio: 4 / 5;
-  max-height: 300px;
+  aspect-ratio: auto;
   overflow: hidden;
   cursor: zoom-in;
   background: var(--surface-2);
@@ -2559,8 +2594,10 @@ picture {
 
 .support-media img {
   width: 100%;
-  height: 100%;
-  object-fit: cover;
+  height: auto;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   object-position: 50% 28%;
   transition: transform 0.7s var(--ease-out);
 }
@@ -2572,7 +2609,7 @@ picture {
 .support-media picture {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 
 .support-body {
@@ -2632,8 +2669,7 @@ picture {
   }
 
   .support-media {
-    max-height: none;
-    aspect-ratio: 4 / 5;
+    aspect-ratio: auto;
   }
 }
 
@@ -2660,18 +2696,20 @@ picture {
   overflow: hidden;
   cursor: zoom-in;
   background: #5c5f63;
-  aspect-ratio: 16 / 9;
+  aspect-ratio: auto;
 }
 
 .sheet-media picture,
 .sheet-media img {
   display: block;
   width: 100%;
-  height: 100%;
+  height: auto;
 }
 
 .sheet-media img {
-  object-fit: cover;
+  /* never crop: show the whole frame, letterbox if the ratio differs */
+  object-fit: contain;
+  background: #111417;
   object-position: 50% 40%;
   transition: transform 0.6s var(--ease-out);
 }
@@ -2689,6 +2727,168 @@ picture {
 
 @media (max-width: 720px) {
   .sheet-media {
-    aspect-ratio: 3 / 2;
+    aspect-ratio: auto;
   }
+}
+
+/* --- viewer: never crop, never show an empty stage ----------------------- */
+.lightbox-stage {
+  position: relative;
+}
+
+.lightbox-stage img {
+  /* The viewer is the one place an image must be whole. */
+  object-fit: contain;
+  max-height: calc(100vh - 12rem);
+}
+
+.lightbox-stage img[src=""] {
+  opacity: 0;
+}
+
+.lightbox-stage.is-loading img {
+  opacity: 0.25;
+  transition: opacity 0.15s linear;
+}
+
+.lightbox-stage.is-loading::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 26px;
+  height: 26px;
+  margin: -13px 0 0 -13px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.18);
+  border-top-color: var(--amber);
+  animation: lbSpin 0.7s linear infinite;
+  pointer-events: none;
+}
+
+@keyframes lbSpin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lightbox-stage.is-loading::after {
+    animation-duration: 2.4s;
+  }
+}
+
+/* ==========================================================================
+   No cropping, anywhere — enforced last so nothing above can reintroduce it.
+   The only intentional crop left is the full-bleed hero backdrop, which is a
+   background by design; every piece of artwork is shown whole.
+   ========================================================================== */
+
+.poster-frame img {
+  /* The poster is portrait. It sits in the hero, small; it is never scaled or
+     cropped there, and the viewer shows it at full height. */
+  width: 100%;
+  height: auto;
+  max-height: min(46vh, 420px);
+  object-fit: contain;
+}
+
+.poster-frame {
+  max-height: min(46vh, 420px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111417;
+}
+
+@media (max-width: 1080px) {
+  .poster-frame,
+  .poster-frame img {
+    max-height: none;
+  }
+}
+
+/* Every artwork frame: let the image set its own height. */
+.location-media img,
+.scene-media img,
+.duo-media img,
+.reference-media img,
+.process-media img,
+.plate-media img,
+.style-media img,
+.expression-media img,
+.prop-media img,
+.vehicle-media img,
+.turnaround-media img,
+.sheet-media img,
+.support-media img,
+.media-frame img,
+.strip-card img {
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+  background: #111417;
+}
+
+/* Hover zoom must not clip a letterboxed image. */
+.location-media,
+.scene-media,
+.duo-media,
+.reference-media,
+.process-media,
+.plate-media,
+.style-media,
+.expression-media,
+.prop-media,
+.vehicle-media,
+.turnaround-media,
+.sheet-media,
+.support-media,
+.media-frame,
+.strip-card {
+  overflow: hidden;
+}
+
+/* The gallery tile is the one place a thumbnail is a *thumbnail*; it still
+   shows the whole frame rather than a crop of it. */
+.tile img {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Sheet + expression frames were the last two forcing a full-height image. */
+.sheet-media img,
+.sheet-media picture,
+.expression-media img,
+.expression-media picture,
+.prop-media img,
+.prop-media picture,
+.vehicle-media img,
+.vehicle-media picture,
+.turnaround-media img,
+.turnaround-media picture,
+.support-media img,
+.support-media picture,
+.strip-card img,
+.strip-card picture,
+.reference-media img,
+.reference-media picture,
+.location-media img,
+.location-media picture,
+.scene-media img,
+.scene-media picture,
+.duo-media img,
+.duo-media picture,
+.plate-media img,
+.plate-media picture,
+.style-media img,
+.style-media picture,
+.process-media img,
+.process-media picture,
+.media-frame img,
+.media-frame picture {
+  height: auto;
+  max-height: none;
+  object-fit: contain;
 }

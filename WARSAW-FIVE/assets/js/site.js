@@ -614,14 +614,17 @@ function lbShow(i) {
       const sib = LB.items[(n + LB.items.length) % LB.items.length];
       if (sib && sib !== item) {
         const pre = new window.Image();
-        pre.src = sib.thumb2x || sib.webp;
+        pre.src = sib.src || sib.webp;
       }
     });
   }
 
-  img.src = item.webp;
-  img.srcset = `${item.thumb} 720w, ${item.thumb2x} 1400w`;
-  img.sizes = '92vw';
+  // Always load the full-resolution file in the viewer. The thumbs are cropped
+  // derivatives (4:5 for character art), so using them here would silently cut
+  // the image inside the lightbox — the one place it must never be cropped.
+  img.src = item.src;
+  img.removeAttribute('srcset');
+  img.sizes = '100vw';
   img.width = item.width;
   img.height = item.height;
   img.alt = item.title + (item.caption ? ' — ' + item.caption : '');
@@ -630,6 +633,19 @@ function lbShow(i) {
   if (foot) foot.textContent = many
     ? `${LB.index + 1} / ${LB.items.length} · ${item.category}`
     : item.category;
+  const stage = img.closest('.lightbox-stage');
+  if (stage) {
+    stage.classList.add('is-loading');
+    const clear = () => stage.classList.remove('is-loading');
+    if (typeof img.decode === 'function') {
+      img.decode().then(clear).catch(clear);
+    } else if (img.complete) {
+      clear();
+    } else {
+      img.addEventListener('load', clear, { once: true });
+      img.addEventListener('error', clear, { once: true });
+    }
+  }
   if (download) {
     download.href = item.webp;
     download.download = item.webp.split('/').pop() || 'image.webp';

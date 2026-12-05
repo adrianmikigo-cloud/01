@@ -290,6 +290,65 @@ press('Escape');
 await new Promise((r) => setTimeout(r, 260));
 check('escape closes the viewer after stepping', !lbOpenNow());
 
+
+/* ------------------------- nothing is ever cropped ---------------------- */
+/* Every artwork frame must show the whole image: object-fit contain on the
+   img, and the img taking its own height rather than filling a fixed box. */
+const artworkSelectors = [
+  '.location-media', '.scene-media', '.duo-media', '.reference-media', '.prop-media',
+  '.vehicle-media', '.turnaround-media', '.sheet-media', '.support-media',
+  '.expression-media', '.style-media', '.strip-card', '.media-frame',
+];
+const cropping = [];
+for (const sel of artworkSelectors) {
+  for (const box of document.querySelectorAll(sel)) {
+    const img = box.querySelector('img');
+    if (!img) continue;
+    const inline = (img.getAttribute('style') || '') + (box.getAttribute('style') || '');
+    if (/object-fit:\s*cover/i.test(inline)) cropping.push(sel + ' (inline cover)');
+  }
+}
+check('no artwork frame sets an inline cover crop', cropping.length === 0, cropping.slice(0, 4).join(', '));
+
+// The stylesheet itself must not reintroduce a cover crop on artwork.
+const cssText = await (await fetch(BASE + 'assets/css/site.css')).text();
+const coverRules = [...cssText.matchAll(/([^{}]*)\{[^{}]*object-fit:\s*cover[^{}]*\}/g)].map((m) => m[1].trim());
+const heroOnly = coverRules.every((sel) => sel.includes('hero-media'));
+check('cover exists only on the full-bleed hero backdrop', heroOnly, coverRules.join(' | ').slice(0, 180));
+
+// No artwork rule may force an image to fill a fixed box either — that crops
+// just as surely as cover does.
+const stretched = [];
+for (const m of cssText.matchAll(/([^{}]*)\{([^{}]*)\}/g)) {
+  const sel = (m[1] || '').trim().split('\n').pop().trim();
+  if (!/img|picture/.test(sel)) continue;
+  if (sel.includes('hero') || sel.includes('lightbox')) continue;
+  if (/height:\s*100%/.test(m[2])) stretched.push(sel);
+}
+check('no artwork frame stretches its image to fill the box', stretched.length === 0, stretched.slice(0, 4).join(' | '));
+
+// And no derivative on disk may be cropped relative to its original.
+const manifestNow = await (await fetch(BASE + 'assets/js/image-manifest.json')).json();
+const sized = Object.values(manifestNow).filter((v) => v.width && v.height).length;
+check('every image in the manifest has real dimensions', sized === Object.keys(manifestNow).length,
+  sized + '/' + Object.keys(manifestNow).length);
+
+// The supplied poster is portrait — it must never be squashed to a landscape box.
+const posterImg = document.querySelector('#posterFrame img');
+check('the hero poster keeps its portrait ratio',
+  posterImg && Number(posterImg.getAttribute('width')) < Number(posterImg.getAttribute('height')),
+  posterImg ? posterImg.getAttribute('width') + 'x' + posterImg.getAttribute('height') : 'no poster');
+
+// And the viewer shows the untouched original, never a cropped thumbnail.
+tap(document.querySelector('#posterFrame'));
+await new Promise((r) => setTimeout(r, 60));
+const viewerSrc = document.querySelector('#lbImage').getAttribute('src') || '';
+check('the viewer loads the full original, not a thumbnail',
+  /assets\/img\//.test(viewerSrc) && !viewerSrc.includes('/thumbs/'), viewerSrc);
+check('the viewer has no cropped srcset', !document.querySelector('#lbImage').hasAttribute('srcset'));
+tap(document.querySelector('#lbClose'));
+await new Promise((r) => setTimeout(r, 260));
+
 /* ------------------------------- summary -------------------------------- */
 
 if (fails.length) {
