@@ -60,6 +60,17 @@
   },
   "projects": [
     {
+      "id": "flow-joga-motywacja",
+      "title": "FLOW – Joga, Uważność i Motywacja Wewnętrzna (3 wersje)",
+      "category": "education",
+      "folder": "FLOW-JOGA-MOTYWACJA",
+      "url": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/FLOW-JOGA-MOTYWACJA",
+      "thumbnail": "portfolio/thumbnails/flow-joga-motywacja.jpg",
+      "thumbnailFallback": "portfolio/thumbnails/flow-joga-motywacja.jpg",
+      "description": "Projekt edukacyjny w stylu wellness łączący psychologię flow z jogą, oddechem i uważnością (3 wersje prezentacji, 8 własnych grafik, 4 PDF-y)."
+    },
+    {
       "id": "flow-motywacja-wewnetrzna",
       "title": "W strefie przepływu (flow) — Projekt Edukacyjny (3 wersje)",
       "category": "education",
