@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T10:40:50.873Z",
+  "generatedAt": "2026-12-05T11:19:45.638Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 36,
+    "totalDetected": 37,
     "publishedCount": 35,
-    "unpublishedCount": 1,
-    "thumbnailsCount": 36,
+    "unpublishedCount": 2,
+    "thumbnailsCount": 37,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -375,6 +375,136 @@
       "lastUpdated": "2026-12-02T00:14:53Z"
     },
     {
+      "folder": "GRAFIKA INTERFEJSU 01",
+      "displayCode": "GRAFIKA INTERFEJSU 01",
+      "title": "Little World Adventure — Biblioteka Assetów 2D & Strona Promocyjna",
+      "description": "Oryginalna, ręcznie malowana biblioteka assetów 2D oraz strona promocyjna gry przygodowej. Spójna perspektywa, ciepłe oświetlenie, wyraźne kontury i pełna gotowość do użycia w silniku gry.",
+      "url": "https://adrianmikigo-cloud.github.io/01/GRAFIKA INTERFEJSU 01/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/GRAFIKA INTERFEJSU 01",
+      "thumbnail": "portfolio/thumbnails/GRAFIKA INTERFEJSU 01.webp",
+      "thumbnailFallback": "portfolio/thumbnails/GRAFIKA INTERFEJSU 01.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        }
+      ],
+      "structure": [
+        {
+          "name": "A_POSTACIE/",
+          "type": "dir",
+          "fileCount": 7,
+          "sizeKB": 9398,
+          "children": [
+            "hero_alt_poses_sheet.png",
+            "hero_main_sheet.png",
+            "npc_gardener_sheet.png",
+            "npc_neighbor_sheet.png",
+            "npc_quest_characters_sheet.png",
+            "npc_shopkeeper_sheet.png",
+            "npc_townsfolk_kids_sheet.png"
+          ]
+        },
+        {
+          "name": "B_LOKACJE/",
+          "type": "dir",
+          "fileCount": 14,
+          "sizeKB": 40037,
+          "children": [
+            "01_hero_house_exterior.png",
+            "02_bedroom.png",
+            "03_living_room.png",
+            "04_kitchen.png",
+            "05_bathroom.png",
+            "06_hallway.png",
+            "07_garage.png",
+            "08_garden.png"
+          ]
+        },
+        {
+          "name": "C_MEBLE/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 4213,
+          "children": [
+            "furniture_bedroom_living_pack.png",
+            "furniture_decor_storage_pack.png",
+            "furniture_kitchen_electronics_pack.png"
+          ]
+        },
+        {
+          "name": "D_PRZEDMIOTY/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 3183,
+          "children": [
+            "collectibles_clues_pack.png",
+            "collectibles_tools_puzzles_pack.png"
+          ]
+        },
+        {
+          "name": "E_SWIAT/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 2799,
+          "children": [
+            "world_nature_pack.png",
+            "world_town_props_pack.png"
+          ]
+        },
+        {
+          "name": "F_UI/",
+          "type": "dir",
+          "fileCount": 10,
+          "sizeKB": 25260,
+          "children": [
+            "logo_little_world_adventure.png",
+            "ui_buttons_and_inventory_icons.png",
+            "ui_dialogue_panel.png",
+            "ui_notifications_achievements.png",
+            "ui_pause_screen.png",
+            "ui_puzzle_window.png",
+            "ui_quest_panel_and_journal.png",
+            "ui_start_screen.png"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 19
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 0,
+        "jsFiles": 0,
+        "jsonFiles": 0,
+        "totalFiles": 39,
+        "totalSizeKB": 84908,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-05T11:17:21Z"
+    },
+    {
       "folder": "LLGames",
       "displayCode": "LLGAMES",
       "title": "LLGames — Słoneczne Wzgórze · zabawa w przeglądarce",
@@ -391,7 +521,11 @@
         "CSS3",
         "CSS Variables",
         "JavaScript",
-        "PWA"
+        "TypeScript",
+        "Vite",
+        "GSAP",
+        "PWA",
+        "JSON Data"
       ],
       "features": [
         "Responsywny design",
@@ -406,7 +540,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 9 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -434,7 +568,7 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "4 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -504,6 +638,22 @@
             "main.js",
             "rms.js",
             "wld.js"
+          ]
+        },
+        {
+          "name": "llg01/",
+          "type": "dir",
+          "fileCount": 194,
+          "sizeKB": 11941,
+          "children": [
+            "README.md",
+            "app",
+            "index.html",
+            "package.json",
+            "public",
+            "src",
+            "tests",
+            "tools"
           ]
         },
         {
@@ -606,19 +756,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 2,
-        "cssFiles": 1,
-        "jsFiles": 6,
-        "jsonFiles": 1,
-        "totalFiles": 91,
-        "totalSizeKB": 420,
-        "subpages": 2
+        "htmlFiles": 4,
+        "cssFiles": 2,
+        "jsFiles": 29,
+        "jsonFiles": 17,
+        "totalFiles": 285,
+        "totalSizeKB": 12361,
+        "subpages": 4
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T10:39:50Z"
+      "lastUpdated": "2026-12-05T11:18:50Z"
     },
     {
       "folder": "LokiStudio",
