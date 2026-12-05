@@ -4,12 +4,34 @@
  * Uruchomienie: node tools/smoke.mjs   (wymaga `npm i jsdom` — tylko do testów)
  */
 import fs from 'node:fs';
+import os from 'node:os';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
-import { JSDOM } from 'jsdom';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.dirname(__dirname);
+
+// jsdom szukamy lokalnie, a jeśli go brak — w katalogu zależności poza repo
+const jsdomPaths = [
+  'jsdom',
+  pathToFileURL(path.join(ROOT, 'node_modules', 'jsdom', 'lib', 'api.js')).href,
+  pathToFileURL(path.join(os.tmpdir(), 'node_modules', 'jsdom', 'lib', 'api.js')).href,
+  'file:///tmp/node_modules/jsdom/lib/api.js',
+];
+let JSDOM = null;
+for (const p of jsdomPaths) {
+  try {
+    ({ JSDOM } = await import(p));
+    break;
+  } catch {
+    /* próbujemy następną ścieżkę */
+  }
+}
+if (!JSDOM) {
+  console.error('Brak modułu jsdom. Zainstaluj go: npm install (w katalogu LLGames).');
+  process.exit(2);
+}
+
 const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
 
 const bledy = [];
