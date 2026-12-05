@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:49:14.104Z",
+  "generatedAt": "2026-12-05T23:56:15.416Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -2768,8 +2768,8 @@
         {
           "name": "seg/",
           "type": "dir",
-          "fileCount": 134,
-          "sizeKB": 14828,
+          "fileCount": 139,
+          "sizeKB": 15430,
           "children": [
             "SCENY.md",
             "akt-1",
@@ -2783,7 +2783,7 @@
           "name": "tests/",
           "type": "dir",
           "fileCount": 2,
-          "sizeKB": 30,
+          "sizeKB": 31,
           "children": [
             "e2e.mjs",
             "gra-e2e.mjs"
@@ -2793,7 +2793,7 @@
           "name": "tools/",
           "type": "dir",
           "fileCount": 4,
-          "sizeKB": 21,
+          "sizeKB": 22,
           "children": [
             "build_assets.py",
             "check_assets.mjs",
@@ -2819,7 +2819,7 @@
         {
           "name": "README.md",
           "type": "file",
-          "sizeKB": 27
+          "sizeKB": 28
         }
       ],
       "stats": {
@@ -2827,15 +2827,15 @@
         "cssFiles": 2,
         "jsFiles": 7,
         "jsonFiles": 4,
-        "totalFiles": 668,
-        "totalSizeKB": 506731,
+        "totalFiles": 673,
+        "totalSizeKB": 507334,
         "subpages": 2
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T23:48:09Z"
+      "lastUpdated": "2026-12-05T23:54:48Z"
     },
     {
       "folder": "www01",
