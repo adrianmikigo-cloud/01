@@ -16,12 +16,7 @@ export default defineConfig({
       output: {
         entryFileNames: 'assets/game.js',
         chunkFileNames: 'assets/chunk-[name].js',
-        assetFileNames: 'assets/[name][extname]',
-        manualChunks(id) {
-          if (id.includes('/node_modules/phaser/')) return 'phaser';
-          if (id.includes('/node_modules/gsap/')) return 'gsap';
-          if (id.includes('/node_modules/howler/')) return 'howler';
-        }
+        assetFileNames: 'assets/[name][extname]'
       }
     }
   },
