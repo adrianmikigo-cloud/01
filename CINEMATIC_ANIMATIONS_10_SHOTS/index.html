@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Warsaw City Centre — 10 Cinematic Animations</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0b0d12;
+      --card: #141821;
+      --border: #242b38;
+      --text: #eef1f6;
+      --muted: #9aa4b5;
+      --accent: #e8b86d;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.5;
+    }
+    header {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 32px 20px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    h1 { margin: 0 0 8px; font-size: clamp(1.5rem, 3vw, 2.25rem); }
+    p.lead { margin: 0; color: var(--muted); max-width: 78ch; }
+    .meta {
+      display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; font-size: 0.9rem; color: var(--accent);
+    }
+    .grid {
+      max-width: 1280px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(360px, 1fr));
+      gap: 20px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+    }
+    video {
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      background: #000;
+      display: block;
+    }
+    .body { padding: 14px 16px 18px; }
+    .title { font-weight: 600; margin: 0 0 6px; font-size: 1.05rem; }
+    .desc { margin: 0; color: var(--muted); font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Warsaw City Centre — 10 Cinematic Animations</h1>
+    <p class="lead">10 separate Full HD (1920 × 1080, 16:9, 24 fps, 7.0 s) cinematic camera movements rendered from the original Warsaw City Centre aerial photograph.</p>
+    <div class="meta">
+      <span>10 MP4 Clips</span>
+      <span>•</span>
+      <span>1920 × 1080 (16:9)</span>
+      <span>•</span>
+      <span>24 fps / H.264</span>
+      <span>•</span>
+      <a href="./CONTACT_SHEET.jpg" style="color:inherit">Contact Sheet ↗</a>
+      <span>•</span>
+      <a href="../portfolio/" style="color:inherit">Portfolio ↗</a>
+    </div>
+  </header>
+  <main class="grid" id="grid"></main>
+  <script>
+    fetch('./prompts.json')
+      .then(r => r.json())
+      .then(items => {
+        const grid = document.getElementById('grid');
+        for (const item of items) {
+          const card = document.createElement('article');
+          card.className = 'card';
+          card.innerHTML = `
+            <video controls preload="metadata" playsinline poster="./frames/${item.file.replace('.mp4', '_start.jpg')}">
+              <source src="./${item.file}" type="video/mp4" />
+            </video>
+            <div class="body">
+              <h2 class="title">${item.id} — ${item.title}</h2>
+              <p class="desc">${item.prompt}</p>
+            </div>
+          `;
+          grid.appendChild(card);
+        }
+      });
+  </script>
+</body>
+</html>
