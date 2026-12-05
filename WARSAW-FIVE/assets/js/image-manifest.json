@@ -124,7 +124,7 @@
     "thumb": "assets/thumbs/characters/full-body/antek-zielinski-full-body.webp",
     "thumb2x": "assets/thumbs/characters/full-body/antek-zielinski-full-body@2x.webp",
     "webp": "assets/img-webp/characters/full-body/antek-zielinski-full-body.webp",
-    "width": 614,
+    "width": 1376,
     "height": 768
   },
   "characters/full-body/kuba-nowak-full-body.png": {
@@ -132,7 +132,7 @@
     "thumb": "assets/thumbs/characters/full-body/kuba-nowak-full-body.webp",
     "thumb2x": "assets/thumbs/characters/full-body/kuba-nowak-full-body@2x.webp",
     "webp": "assets/img-webp/characters/full-body/kuba-nowak-full-body.webp",
-    "width": 614,
+    "width": 1376,
     "height": 768
   },
   "characters/full-body/mila-kowalczyk-full-body.png": {
@@ -141,7 +141,7 @@
     "thumb2x": "assets/thumbs/characters/full-body/mila-kowalczyk-full-body@2x.webp",
     "webp": "assets/img-webp/characters/full-body/mila-kowalczyk-full-body.webp",
     "width": 768,
-    "height": 960
+    "height": 1376
   },
   "characters/full-body/nina-sokolowska-full-body.png": {
     "src": "assets/img/characters/full-body/nina-sokolowska-full-body.png",
@@ -149,7 +149,7 @@
     "thumb2x": "assets/thumbs/characters/full-body/nina-sokolowska-full-body@2x.webp",
     "webp": "assets/img-webp/characters/full-body/nina-sokolowska-full-body.webp",
     "width": 768,
-    "height": 960
+    "height": 1376
   },
   "characters/full-body/zosia-wisniewska-full-body.png": {
     "src": "assets/img/characters/full-body/zosia-wisniewska-full-body.png",
@@ -157,14 +157,14 @@
     "thumb2x": "assets/thumbs/characters/full-body/zosia-wisniewska-full-body@2x.webp",
     "webp": "assets/img-webp/characters/full-body/zosia-wisniewska-full-body.webp",
     "width": 768,
-    "height": 960
+    "height": 1376
   },
   "characters/portraits/antek-zielinski-portrait.png": {
     "src": "assets/img/characters/portraits/antek-zielinski-portrait.png",
     "thumb": "assets/thumbs/characters/portraits/antek-zielinski-portrait.webp",
     "thumb2x": "assets/thumbs/characters/portraits/antek-zielinski-portrait@2x.webp",
     "webp": "assets/img-webp/characters/portraits/antek-zielinski-portrait.webp",
-    "width": 614,
+    "width": 1376,
     "height": 768
   },
   "characters/portraits/halina-wroblewska-portrait.png": {
@@ -172,7 +172,7 @@
     "thumb": "assets/thumbs/characters/portraits/halina-wroblewska-portrait.webp",
     "thumb2x": "assets/thumbs/characters/portraits/halina-wroblewska-portrait@2x.webp",
     "webp": "assets/img-webp/characters/portraits/halina-wroblewska-portrait.webp",
-    "width": 614,
+    "width": 1408,
     "height": 768
   },
   "characters/portraits/jadwiga-nowak-portrait.png": {
@@ -181,14 +181,14 @@
     "thumb2x": "assets/thumbs/characters/portraits/jadwiga-nowak-portrait@2x.webp",
     "webp": "assets/img-webp/characters/portraits/jadwiga-nowak-portrait.webp",
     "width": 768,
-    "height": 960
+    "height": 1376
   },
   "characters/portraits/kuba-nowak-portrait.png": {
     "src": "assets/img/characters/portraits/kuba-nowak-portrait.png",
     "thumb": "assets/thumbs/characters/portraits/kuba-nowak-portrait.webp",
     "thumb2x": "assets/thumbs/characters/portraits/kuba-nowak-portrait@2x.webp",
     "webp": "assets/img-webp/characters/portraits/kuba-nowak-portrait.webp",
-    "width": 614,
+    "width": 1376,
     "height": 768
   },
   "characters/portraits/mila-kowalczyk-portrait.png": {
@@ -197,7 +197,7 @@
     "thumb2x": "assets/thumbs/characters/portraits/mila-kowalczyk-portrait@2x.webp",
     "webp": "assets/img-webp/characters/portraits/mila-kowalczyk-portrait.webp",
     "width": 768,
-    "height": 960
+    "height": 1376
   },
   "characters/portraits/nina-sokolowska-portrait.png": {
     "src": "assets/img/characters/portraits/nina-sokolowska-portrait.png",
@@ -205,14 +205,14 @@
     "thumb2x": "assets/thumbs/characters/portraits/nina-sokolowska-portrait@2x.webp",
     "webp": "assets/img-webp/characters/portraits/nina-sokolowska-portrait.webp",
     "width": 768,
-    "height": 960
+    "height": 1376
   },
   "characters/portraits/wiktor-baran-portrait.png": {
     "src": "assets/img/characters/portraits/wiktor-baran-portrait.png",
     "thumb": "assets/thumbs/characters/portraits/wiktor-baran-portrait.webp",
     "thumb2x": "assets/thumbs/characters/portraits/wiktor-baran-portrait@2x.webp",
     "webp": "assets/img-webp/characters/portraits/wiktor-baran-portrait.webp",
-    "width": 614,
+    "width": 1376,
     "height": 768
   },
   "characters/portraits/zosia-wisniewska-portrait.png": {
@@ -221,7 +221,7 @@
     "thumb2x": "assets/thumbs/characters/portraits/zosia-wisniewska-portrait@2x.webp",
     "webp": "assets/img-webp/characters/portraits/zosia-wisniewska-portrait.webp",
     "width": 768,
-    "height": 960
+    "height": 1376
   },
   "characters/poses/antek-zielinski-poses.png": {
     "src": "assets/img/characters/poses/antek-zielinski-poses.png",

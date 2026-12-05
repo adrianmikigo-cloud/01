@@ -345,8 +345,9 @@ python3 tools/build_assets.py
 ```
 
 It writes `assets/thumbs/**` (720 px + 1400 px WebP), `assets/img-webp/**` (full-size WebP) and
-refreshes `assets/js/image-manifest.json`. Character images are centre-cropped to a consistent 4:5
-frame in the *derivatives only* — the originals stay untouched.
+refreshes `assets/js/image-manifest.json`. Every derivative keeps the source aspect ratio exactly — the
+build crops nothing. (Character art used to be forced into a 4:5 frame, which cut the background out of wide
+compositions; that is gone, and the check suite now rejects it.)
 
 ### Tests
 
@@ -368,6 +369,14 @@ The lightbox is a *collection* viewer, not a single-image viewer. Clicking a por
 design, an expression study or a model sheet opens that character's whole set and lands on the frame you
 clicked; clicking a prop, a vehicle, a location, a scene or a piece of concept art opens that whole
 category. So the arrows always have somewhere to go.
+
+**Nothing is ever cropped.** Every artwork frame — portraits, full bodies, model sheets, pose sheets,
+locations, scenes, props, vehicles, posters — shows the whole image, with the frame taking the image's own
+aspect ratio. Where a layout slot cannot match an image's ratio, the image is letterboxed on a dark ground
+rather than cut. The viewer loads the **full original file**, not a cropped thumbnail, so what you click is
+exactly what you get at full screen. The only intentional `cover` left in the stylesheet is the full-bleed
+hero backdrop, which is a background by design — and \`tests/e2e.mjs\` fails if any other rule reintroduces a
+crop, or if any artwork image is stretched to fill a fixed box.
 
 Navigation: **← →** keys, the two round buttons, and a horizontal **swipe** on touch. Neighbouring frames
 are preloaded so a tap switches immediately instead of appearing to stall. `Tab` is trapped inside the
