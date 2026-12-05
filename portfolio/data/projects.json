@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:34:45.868Z",
+  "generatedAt": "2026-12-05T22:43:20.231Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -1144,8 +1144,8 @@
         {
           "name": "chr/",
           "type": "dir",
-          "fileCount": 16,
-          "sizeKB": 42,
+          "fileCount": 24,
+          "sizeKB": 63,
           "children": [
             "bobo-radosc.svg",
             "bobo-smiech.svg",
@@ -1164,6 +1164,18 @@
           "sizeKB": 22,
           "children": [
             "main.css"
+          ]
+        },
+        {
+          "name": "foto/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 11,
+          "children": [
+            "README.md",
+            "mapowanie.json",
+            "praga",
+            "srodmiescie"
           ]
         },
         {
@@ -1253,17 +1265,17 @@
         {
           "name": "rms/",
           "type": "dir",
-          "fileCount": 16,
-          "sizeKB": 112,
+          "fileCount": 18,
+          "sizeKB": 139,
           "children": [
             "basen.svg",
             "hustawka.svg",
             "kuchnia.svg",
             "lazienka.svg",
             "lody.svg",
-            "muszle.svg",
-            "park.svg",
-            "piasek.svg"
+            "loft-praga.svg",
+            "loft-srodmiescie.svg",
+            "muszle.svg"
           ]
         },
         {
@@ -1285,9 +1297,10 @@
         {
           "name": "tools/",
           "type": "dir",
-          "fileCount": 2,
-          "sizeKB": 54,
+          "fileCount": 3,
+          "sizeKB": 66,
           "children": [
+            "foto.mjs",
             "gen.py",
             "smoke.mjs"
           ]
@@ -1329,6 +1342,11 @@
           "sizeKB": 1
         },
         {
+          "name": "PLAN-NOWA-GRA.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
           "name": "PROMPT.md",
           "type": "file",
           "sizeKB": 5
@@ -1336,7 +1354,7 @@
         {
           "name": "README.md",
           "type": "file",
-          "sizeKB": 4
+          "sizeKB": 5
         },
         {
           "name": "robots.txt",
@@ -1352,17 +1370,17 @@
       "stats": {
         "htmlFiles": 7,
         "cssFiles": 3,
-        "jsFiles": 41,
-        "jsonFiles": 22,
-        "totalFiles": 373,
-        "totalSizeKB": 61603,
+        "jsFiles": 42,
+        "jsonFiles": 25,
+        "totalFiles": 389,
+        "totalSizeKB": 61681,
         "subpages": 7
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T15:47:49+01:00"
+      "lastUpdated": "2026-12-05T23:42:28+01:00"
     },
     {
       "folder": "LokiStudio",
