@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T12:30:02.659Z",
+  "generatedAt": "2026-12-05T12:32:14.697Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 769,
-    "totalProjects": 102,
-    "totalBytes": 599609109,
-    "totalSizeFormatted": "572 MB",
+    "totalFiles": 775,
+    "totalProjects": 108,
+    "totalBytes": 610599989,
+    "totalSizeFormatted": "582 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -36,7 +36,7 @@
       "www32",
       "www33"
     ],
-    "duplicatesSkippedCount": 139,
+    "duplicatesSkippedCount": 145,
     "duplicatesSkipped": [
       {
         "skippedPath": "BielonIMG/1.jpg",
@@ -151,6 +151,42 @@
         "originalPath": "g001/SOCIAL_MEDIA/FACEBOOK/01_fb_avatar_profilowy_1080x1080.jpg",
         "sha1": "a0fde60f2678",
         "sizeBytes": 53478
+      },
+      {
+        "skippedPath": "IMAGE-STUDIO/public/projects/warsaw-city-centre/3d-animation/04_STYLIZED_3D_ANIMATION_4K.png",
+        "originalPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation/04_STYLIZED_3D_ANIMATION_4K.png",
+        "sha1": "f99a8837a34e",
+        "sizeBytes": 2641178
+      },
+      {
+        "skippedPath": "IMAGE-STUDIO/public/projects/warsaw-city-centre/anime/02_JAPANESE_ANIME_4K.png",
+        "originalPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/anime/02_JAPANESE_ANIME_4K.png",
+        "sha1": "2f9b3bef9306",
+        "sizeBytes": 2639912
+      },
+      {
+        "skippedPath": "IMAGE-STUDIO/public/projects/warsaw-city-centre/drawn/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+        "originalPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+        "sha1": "bf1456069fd4",
+        "sizeBytes": 2554763
+      },
+      {
+        "skippedPath": "IMAGE-STUDIO/public/projects/warsaw-city-centre/metadata/README.txt",
+        "originalPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/metadata/README.txt",
+        "sha1": "75291d0b2cc0",
+        "sizeBytes": 1402
+      },
+      {
+        "skippedPath": "IMAGE-STUDIO/public/projects/warsaw-city-centre/realistic/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+        "originalPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/realistic/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+        "sha1": "070753481549",
+        "sizeBytes": 2699530
+      },
+      {
+        "skippedPath": "IMAGE-STUDIO/public/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+        "originalPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+        "sha1": "5b7f9448e280",
+        "sizeBytes": 454095
       },
       {
         "skippedPath": "LLGames/llg01/app/assets/characters/hero.png",
@@ -887,25 +923,25 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 153,
-      "GRAPHIC DESIGN": 321,
+      "PHOTOGRAPHY": 155,
+      "GRAPHIC DESIGN": 324,
       "DIGITAL ART": 29,
       "VIDEO": 65,
       "MUSIC & AUDIO": 38,
       "ANIMATION": 2,
       "LOGOS & BRANDING": 84,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 76,
+      "DOCUMENTS": 77,
       "PRESENTATIONS": 1,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
       "PDF": 8,
-      "JPG": 201,
+      "JPG": 202,
       "MD": 23,
-      "PNG": 193,
+      "PNG": 197,
       "MP4": 67,
-      "TXT": 56,
+      "TXT": 57,
       "SVG": 126,
       "PSD": 4,
       "WEBP": 53,
@@ -913,8 +949,8 @@
       "MP3": 12
     },
     "mediaTypeCounts": {
-      "document": 87,
-      "image": 573,
+      "document": 88,
+      "image": 578,
       "video": 67,
       "design": 4,
       "audio": 38
@@ -2249,7 +2285,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T12:28:58.839Z",
+      "lastModified": "2026-12-05T12:31:44.033Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -2645,6 +2681,201 @@
         "m_9a17ae8d4edd",
         "m_0b19275245ca",
         "m_4f76d66427ba"
+      ]
+    },
+    {
+      "id": "proj_4e819d5a6a",
+      "title": "IMAGE-STUDIO — app · projects · warsaw city centre · 3d animation",
+      "sourceDir": "IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation",
+      "rootFolder": "IMAGE-STUDIO",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation",
+      "description": "Katalog źródłowy IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation — 1 plik (PNG) o łącznym rozmiarze 2.5 MB.",
+      "fileCount": 1,
+      "totalBytes": 2641178,
+      "totalSizeFormatted": "2.5 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T12:31:09Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_630c01725061.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_630c01725061",
+      "assetIds": [
+        "m_630c01725061"
+      ]
+    },
+    {
+      "id": "proj_75c9955b8c",
+      "title": "IMAGE-STUDIO — app · projects · warsaw city centre · anime",
+      "sourceDir": "IMAGE-STUDIO/app/projects/warsaw-city-centre/anime",
+      "rootFolder": "IMAGE-STUDIO",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/anime",
+      "description": "Katalog źródłowy IMAGE-STUDIO/app/projects/warsaw-city-centre/anime — 1 plik (PNG) o łącznym rozmiarze 2.5 MB.",
+      "fileCount": 1,
+      "totalBytes": 2639912,
+      "totalSizeFormatted": "2.5 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T12:31:09Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_58d2dcca14cf.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_58d2dcca14cf",
+      "assetIds": [
+        "m_58d2dcca14cf"
+      ]
+    },
+    {
+      "id": "proj_6fd107ac8a",
+      "title": "IMAGE-STUDIO — app · projects · warsaw city centre · drawn",
+      "sourceDir": "IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn",
+      "rootFolder": "IMAGE-STUDIO",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn",
+      "description": "Katalog źródłowy IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn — 1 plik (PNG) o łącznym rozmiarze 2.4 MB.",
+      "fileCount": 1,
+      "totalBytes": 2554763,
+      "totalSizeFormatted": "2.4 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T12:31:09Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_8bbaab20a6d9.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_8bbaab20a6d9",
+      "assetIds": [
+        "m_8bbaab20a6d9"
+      ]
+    },
+    {
+      "id": "proj_8330c9eca0",
+      "title": "IMAGE-STUDIO — app · projects · warsaw city centre · metadata",
+      "sourceDir": "IMAGE-STUDIO/app/projects/warsaw-city-centre/metadata",
+      "rootFolder": "IMAGE-STUDIO",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/metadata",
+      "description": "Katalog źródłowy IMAGE-STUDIO/app/projects/warsaw-city-centre/metadata — 1 plik (TXT) o łącznym rozmiarze 1.4 KB.",
+      "fileCount": 1,
+      "totalBytes": 1402,
+      "totalSizeFormatted": "1.4 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "TXT"
+      ],
+      "lastModified": "2026-12-05T12:31:09Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "txt",
+      "coverAssetId": "m_14146ad6da9d",
+      "assetIds": [
+        "m_14146ad6da9d"
+      ]
+    },
+    {
+      "id": "proj_be2971fb66",
+      "title": "IMAGE-STUDIO — app · projects · warsaw city centre · realistic",
+      "sourceDir": "IMAGE-STUDIO/app/projects/warsaw-city-centre/realistic",
+      "rootFolder": "IMAGE-STUDIO",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/realistic",
+      "description": "Katalog źródłowy IMAGE-STUDIO/app/projects/warsaw-city-centre/realistic — 1 plik (PNG) o łącznym rozmiarze 2.6 MB.",
+      "fileCount": 1,
+      "totalBytes": 2699530,
+      "totalSizeFormatted": "2.6 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T12:31:09Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_c50c92d5c9cd.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_c50c92d5c9cd",
+      "assetIds": [
+        "m_c50c92d5c9cd"
+      ]
+    },
+    {
+      "id": "proj_8863306b84",
+      "title": "IMAGE-STUDIO — app · projects · warsaw city centre · source",
+      "sourceDir": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source",
+      "rootFolder": "IMAGE-STUDIO",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/source",
+      "description": "Katalog źródłowy IMAGE-STUDIO/app/projects/warsaw-city-centre/source — 1 plik (JPG) o łącznym rozmiarze 443 KB.",
+      "fileCount": 1,
+      "totalBytes": 454095,
+      "totalSizeFormatted": "443 KB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-05T12:31:09Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_5d4f20b6ee35.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_5d4f20b6ee35",
+      "assetIds": [
+        "m_5d4f20b6ee35"
       ]
     },
     {
@@ -4607,7 +4838,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T12:28:59.189Z",
+      "lastModified": "2026-12-05T12:31:44.555Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -12794,7 +13025,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T12:28:58.839Z",
+      "lastModified": "2026-12-05T12:31:44.033Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -12954,7 +13185,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T12:28:58.839Z",
+      "lastModified": "2026-12-05T12:31:44.033Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -14601,6 +14832,195 @@
       ],
       "projectId": "proj_3aac50f0c2",
       "projectTitle": "GRAFIKA INTERFEJSU 01"
+    },
+    {
+      "id": "m_630c01725061",
+      "title": "STYLIZED 3D ANIMATION 4K",
+      "fileName": "04_STYLIZED_3D_ANIMATION_4K.png",
+      "relPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation/04_STYLIZED_3D_ANIMATION_4K.png",
+      "url": "../IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation/04_STYLIZED_3D_ANIMATION_4K.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation/04_STYLIZED_3D_ANIMATION_4K.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation/04_STYLIZED_3D_ANIMATION_4K.png",
+      "dirPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/3d-animation",
+      "rootFolder": "IMAGE-STUDIO",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2641178,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "f99a8837a34e",
+      "lastModified": "2026-12-05T12:31:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_630c01725061.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_630c01725061.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4e819d5a6a",
+      "projectTitle": "IMAGE-STUDIO — app · projects · warsaw city centre · 3d animation"
+    },
+    {
+      "id": "m_58d2dcca14cf",
+      "title": "JAPANESE ANIME 4K",
+      "fileName": "02_JAPANESE_ANIME_4K.png",
+      "relPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/anime/02_JAPANESE_ANIME_4K.png",
+      "url": "../IMAGE-STUDIO/app/projects/warsaw-city-centre/anime/02_JAPANESE_ANIME_4K.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/app/projects/warsaw-city-centre/anime/02_JAPANESE_ANIME_4K.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/anime/02_JAPANESE_ANIME_4K.png",
+      "dirPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/anime",
+      "rootFolder": "IMAGE-STUDIO",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2639912,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "2f9b3bef9306",
+      "lastModified": "2026-12-05T12:31:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_58d2dcca14cf.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_58d2dcca14cf.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_75c9955b8c",
+      "projectTitle": "IMAGE-STUDIO — app · projects · warsaw city centre · anime"
+    },
+    {
+      "id": "m_8bbaab20a6d9",
+      "title": "HAND DRAWN ILLUSTRATION 4K",
+      "fileName": "03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "relPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "url": "../IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "dirPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/drawn",
+      "rootFolder": "IMAGE-STUDIO",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2554763,
+      "sizeFormatted": "2.4 MB",
+      "sha1": "bf1456069fd4",
+      "lastModified": "2026-12-05T12:31:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_8bbaab20a6d9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8bbaab20a6d9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6fd107ac8a",
+      "projectTitle": "IMAGE-STUDIO — app · projects · warsaw city centre · drawn"
+    },
+    {
+      "id": "m_14146ad6da9d",
+      "title": "README",
+      "fileName": "README.txt",
+      "relPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/metadata/README.txt",
+      "url": "../IMAGE-STUDIO/app/projects/warsaw-city-centre/metadata/README.txt",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/app/projects/warsaw-city-centre/metadata/README.txt",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/metadata/README.txt",
+      "dirPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/metadata",
+      "rootFolder": "IMAGE-STUDIO",
+      "ext": "txt",
+      "mediaType": "document",
+      "sizeBytes": 1402,
+      "sizeFormatted": "1.4 KB",
+      "sha1": "75291d0b2cc0",
+      "lastModified": "2026-12-05T12:31:09Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 29,
+        "wordCount": 183,
+        "excerpt": "Warsaw · City Centre — bundled example project"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_8330c9eca0",
+      "projectTitle": "IMAGE-STUDIO — app · projects · warsaw city centre · metadata"
+    },
+    {
+      "id": "m_c50c92d5c9cd",
+      "title": "ORIGINAL PHOTOREALISTIC 4K",
+      "fileName": "01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "relPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/realistic/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "url": "../IMAGE-STUDIO/app/projects/warsaw-city-centre/realistic/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/app/projects/warsaw-city-centre/realistic/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/realistic/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "dirPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/realistic",
+      "rootFolder": "IMAGE-STUDIO",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2699530,
+      "sizeFormatted": "2.6 MB",
+      "sha1": "070753481549",
+      "lastModified": "2026-12-05T12:31:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_c50c92d5c9cd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c50c92d5c9cd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_be2971fb66",
+      "projectTitle": "IMAGE-STUDIO — app · projects · warsaw city centre · realistic"
+    },
+    {
+      "id": "m_5d4f20b6ee35",
+      "title": "warsaw city centre drone in warsaw 2",
+      "fileName": "warsaw-city-centre_drone-in-warsaw-2.jpg",
+      "relPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+      "url": "../IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+      "dirPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source",
+      "rootFolder": "IMAGE-STUDIO",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 454095,
+      "sizeFormatted": "443 KB",
+      "sha1": "5b7f9448e280",
+      "lastModified": "2026-12-05T12:31:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_5d4f20b6ee35.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_5d4f20b6ee35.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1780,
+        "height": 1186,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_8863306b84",
+      "projectTitle": "IMAGE-STUDIO — app · projects · warsaw city centre · source"
     },
     {
       "id": "m_86a950b9c3b7",
@@ -27025,7 +27445,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T12:28:59.189Z",
+      "lastModified": "2026-12-05T12:31:44.555Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
