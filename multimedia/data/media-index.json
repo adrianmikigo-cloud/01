@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T18:07:51.186Z",
+  "generatedAt": "2026-12-05T18:19:51.994Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1129,
+    "totalFiles": 1169,
     "totalProjects": 169,
-    "totalBytes": 912054698,
-    "totalSizeFormatted": "870 MB",
+    "totalBytes": 935002162,
+    "totalSizeFormatted": "892 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -1074,7 +1074,7 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 215,
-      "GRAPHIC DESIGN": 588,
+      "GRAPHIC DESIGN": 628,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
@@ -1089,10 +1089,10 @@
       "PDF": 17,
       "JPG": 230,
       "MD": 31,
-      "PNG": 274,
+      "PNG": 284,
       "MP4": 77,
       "TXT": 58,
-      "WEBP": 271,
+      "WEBP": 301,
       "SVG": 129,
       "PSD": 4,
       "WAV": 26,
@@ -1100,7 +1100,7 @@
     },
     "mediaTypeCounts": {
       "document": 106,
-      "image": 904,
+      "image": 944,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -2796,7 +2796,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T18:07:17.661Z",
+      "lastModified": "2026-12-05T18:19:18.882Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -5493,7 +5493,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T18:07:18.211Z",
+      "lastModified": "2026-12-05T18:19:19.357Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -6151,10 +6151,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img-webp/characters/turnarounds",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/characters/turnarounds",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/characters/turnarounds — 2 pliki (WEBP) o łącznym rozmiarze 141 KB.",
-      "fileCount": 2,
-      "totalBytes": 144218,
-      "totalSizeFormatted": "141 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/characters/turnarounds — 5 plików (WEBP) o łącznym rozmiarze 356 KB.",
+      "fileCount": 5,
+      "totalBytes": 364072,
+      "totalSizeFormatted": "356 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6169,13 +6169,16 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T18:06:38Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_eb44063f5168.webp",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_284d6b17bbbb.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
-      "coverAssetId": "m_eb44063f5168",
+      "coverAssetId": "m_284d6b17bbbb",
       "assetIds": [
+        "m_284d6b17bbbb",
         "m_eb44063f5168",
+        "m_0807d147a6e5",
+        "m_87ccfd1783c7",
         "m_04dd271dd4fa"
       ]
     },
@@ -6252,10 +6255,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img-webp/locations",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/locations",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/locations — 14 plików (WEBP) o łącznym rozmiarze 1.9 MB.",
-      "fileCount": 14,
-      "totalBytes": 1997316,
-      "totalSizeFormatted": "1.9 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/locations — 17 plików (WEBP) o łącznym rozmiarze 2.3 MB.",
+      "fileCount": 17,
+      "totalBytes": 2421454,
+      "totalSizeFormatted": "2.3 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6270,14 +6273,16 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T18:06:38Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_2773e070a400.webp",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_33eca8e1dbb3.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
-      "coverAssetId": "m_2773e070a400",
+      "coverAssetId": "m_33eca8e1dbb3",
       "assetIds": [
+        "m_33eca8e1dbb3",
         "m_2773e070a400",
         "m_86d4f17caad9",
+        "m_7b4c37ac1f21",
         "m_6288e35dc9b2",
         "m_7c5cc48ebac2",
         "m_1548c1a474fe",
@@ -6285,6 +6290,7 @@
         "m_87935745405d",
         "m_8ab623459fb0",
         "m_6564c2f605da",
+        "m_24ded2a2d96b",
         "m_f289ac3a6d08",
         "m_d5f4a68205c3",
         "m_cfeed291d0c9",
@@ -6331,10 +6337,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img-webp/props",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/props",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/props — 4 pliki (WEBP) o łącznym rozmiarze 354 KB.",
-      "fileCount": 4,
-      "totalBytes": 362894,
-      "totalSizeFormatted": "354 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/props — 6 plików (WEBP) o łącznym rozmiarze 468 KB.",
+      "fileCount": 6,
+      "totalBytes": 479682,
+      "totalSizeFormatted": "468 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6349,15 +6355,17 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T17:59:07Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_1d060ef8c678.webp",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_c1b05be6d724.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
-      "coverAssetId": "m_1d060ef8c678",
+      "coverAssetId": "m_c1b05be6d724",
       "assetIds": [
+        "m_c1b05be6d724",
         "m_1d060ef8c678",
         "m_605d077e15cf",
         "m_421a7098fc85",
+        "m_a23037f643cb",
         "m_2c678f5e8fa9"
       ]
     },
@@ -6400,10 +6408,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img-webp/scenes",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img-webp/scenes",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/scenes — 7 plików (WEBP) o łącznym rozmiarze 734 KB.",
-      "fileCount": 7,
-      "totalBytes": 751680,
-      "totalSizeFormatted": "734 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img-webp/scenes — 9 plików (WEBP) o łącznym rozmiarze 903 KB.",
+      "fileCount": 9,
+      "totalBytes": 924466,
+      "totalSizeFormatted": "903 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6418,7 +6426,7 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T17:59:07Z",
+      "lastModified": "2026-12-05T18:18:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_777828f3b1d7.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -6430,7 +6438,9 @@
         "m_900cf470b39b",
         "m_25e5a2344ab1",
         "m_7d220c1a83a3",
-        "m_9d7911f974f0"
+        "m_9d7911f974f0",
+        "m_18eae38acb9b",
+        "m_93f2f1c577a8"
       ]
     },
     {
@@ -6698,10 +6708,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img/characters/turnarounds",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/characters/turnarounds",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/characters/turnarounds — 2 pliki (PNG) o łącznym rozmiarze 3.3 MB.",
-      "fileCount": 2,
-      "totalBytes": 3448579,
-      "totalSizeFormatted": "3.3 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/characters/turnarounds — 5 plików (PNG) o łącznym rozmiarze 7.6 MB.",
+      "fileCount": 5,
+      "totalBytes": 7966262,
+      "totalSizeFormatted": "7.6 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6716,13 +6726,16 @@
       "extensions": [
         "PNG"
       ],
-      "lastModified": "2026-12-05T18:06:38Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_eea4fdc107c4.webp",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_e01d60db0c40.webp",
       "coverMediaType": "image",
       "coverExt": "png",
-      "coverAssetId": "m_eea4fdc107c4",
+      "coverAssetId": "m_e01d60db0c40",
       "assetIds": [
+        "m_e01d60db0c40",
         "m_eea4fdc107c4",
+        "m_d056976186f5",
+        "m_44d494b3f489",
         "m_3bf5cb886d2e"
       ]
     },
@@ -6799,10 +6812,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img/locations",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/locations",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/locations — 14 plików (PNG) o łącznym rozmiarze 35 MB.",
-      "fileCount": 14,
-      "totalBytes": 36432351,
-      "totalSizeFormatted": "35 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/locations — 17 plików (PNG) o łącznym rozmiarze 42 MB.",
+      "fileCount": 17,
+      "totalBytes": 44093120,
+      "totalSizeFormatted": "42 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6817,14 +6830,16 @@
       "extensions": [
         "PNG"
       ],
-      "lastModified": "2026-12-05T18:06:38Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_e4c7b0c4add7.webp",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_7d6757214efa.webp",
       "coverMediaType": "image",
       "coverExt": "png",
-      "coverAssetId": "m_e4c7b0c4add7",
+      "coverAssetId": "m_7d6757214efa",
       "assetIds": [
+        "m_7d6757214efa",
         "m_e4c7b0c4add7",
         "m_09537a86dd74",
+        "m_f29d78c10928",
         "m_6bcbce457bb5",
         "m_a62b4051245c",
         "m_e5a73ad8016c",
@@ -6832,6 +6847,7 @@
         "m_4454198e0631",
         "m_66f2770294d4",
         "m_f3bbbbe53faa",
+        "m_110525fc6061",
         "m_0ead290adca4",
         "m_c708661bc090",
         "m_0408e63e179f",
@@ -6878,10 +6894,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img/props",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/props",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/props — 4 pliki (PNG) o łącznym rozmiarze 7.7 MB.",
-      "fileCount": 4,
-      "totalBytes": 8119731,
-      "totalSizeFormatted": "7.7 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/props — 6 plików (PNG) o łącznym rozmiarze 12 MB.",
+      "fileCount": 6,
+      "totalBytes": 12100668,
+      "totalSizeFormatted": "12 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6896,15 +6912,17 @@
       "extensions": [
         "PNG"
       ],
-      "lastModified": "2026-12-05T17:59:07Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_ddedb7e455c6.webp",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_aa0271645a54.webp",
       "coverMediaType": "image",
       "coverExt": "png",
-      "coverAssetId": "m_ddedb7e455c6",
+      "coverAssetId": "m_aa0271645a54",
       "assetIds": [
+        "m_aa0271645a54",
         "m_ddedb7e455c6",
         "m_a0597183ae3f",
         "m_7ac811c05c6c",
+        "m_a5aa619a6937",
         "m_81b5e721729a"
       ]
     },
@@ -6947,10 +6965,10 @@
       "sourceDir": "WARSAW-FIVE/assets/img/scenes",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/img/scenes",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/scenes — 7 plików (PNG) o łącznym rozmiarze 17 MB.",
-      "fileCount": 7,
-      "totalBytes": 17425652,
-      "totalSizeFormatted": "17 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/img/scenes — 9 plików (PNG) o łącznym rozmiarze 21 MB.",
+      "fileCount": 9,
+      "totalBytes": 22449803,
+      "totalSizeFormatted": "21 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -6965,7 +6983,7 @@
       "extensions": [
         "PNG"
       ],
-      "lastModified": "2026-12-05T17:59:07Z",
+      "lastModified": "2026-12-05T18:18:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_39a38e5102f0.webp",
       "coverMediaType": "image",
       "coverExt": "png",
@@ -6977,7 +6995,9 @@
         "m_d81c4c99e197",
         "m_9db1f07ccc52",
         "m_716c323e63ea",
-        "m_ce8e36ffc486"
+        "m_ce8e36ffc486",
+        "m_452ccf29fd7c",
+        "m_bdac0ecda875"
       ]
     },
     {
@@ -7219,10 +7239,10 @@
       "sourceDir": "WARSAW-FIVE/assets/thumbs/characters/turnarounds",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/characters/turnarounds",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/characters/turnarounds — 4 pliki (WEBP) o łącznym rozmiarze 141 KB.",
-      "fileCount": 4,
-      "totalBytes": 144702,
-      "totalSizeFormatted": "141 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/characters/turnarounds — 10 plików (WEBP) o łącznym rozmiarze 365 KB.",
+      "fileCount": 10,
+      "totalBytes": 373528,
+      "totalSizeFormatted": "365 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7237,14 +7257,20 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T18:06:38Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_0013da487964.webp",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_261cba72e44e.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
-      "coverAssetId": "m_0013da487964",
+      "coverAssetId": "m_261cba72e44e",
       "assetIds": [
+        "m_261cba72e44e",
+        "m_34da177404a1",
         "m_0013da487964",
         "m_2663fe0a2de3",
+        "m_13d0fd60cc92",
+        "m_e597592dadfb",
+        "m_8f6377d59416",
+        "m_afb16ff10f53",
         "m_5d8b0486a964",
         "m_d70637cb8a6e"
       ]
@@ -7325,10 +7351,10 @@
       "sourceDir": "WARSAW-FIVE/assets/thumbs/locations",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/locations",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/locations — 28 plików (WEBP) o łącznym rozmiarze 1.5 MB.",
-      "fileCount": 28,
-      "totalBytes": 1615852,
-      "totalSizeFormatted": "1.5 MB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/locations — 34 plików (WEBP) o łącznym rozmiarze 1.9 MB.",
+      "fileCount": 34,
+      "totalBytes": 1969830,
+      "totalSizeFormatted": "1.9 MB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7343,16 +7369,20 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T18:06:38Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_ccb9291f60a4.webp",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_7a9953da7703.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
-      "coverAssetId": "m_ccb9291f60a4",
+      "coverAssetId": "m_7a9953da7703",
       "assetIds": [
+        "m_7a9953da7703",
+        "m_a1bf83656318",
         "m_ccb9291f60a4",
         "m_27ea523a8436",
         "m_7a7133d5224c",
         "m_4f1e5a1f7b44",
+        "m_ace6e937b2e8",
+        "m_21e2925f445f",
         "m_006c51959a92",
         "m_b414acca02e6",
         "m_dc65ae14f986",
@@ -7367,6 +7397,8 @@
         "m_4f9b353e54e5",
         "m_cd78f0dab898",
         "m_967759d4b348",
+        "m_df7f34401fcf",
+        "m_68298e6f9cac",
         "m_3594bcbf2068",
         "m_28722bf3ebc1",
         "m_8d8206e1dd0e",
@@ -7419,10 +7451,10 @@
       "sourceDir": "WARSAW-FIVE/assets/thumbs/props",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/props",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/props — 8 plików (WEBP) o łącznym rozmiarze 347 KB.",
-      "fileCount": 8,
-      "totalBytes": 355480,
-      "totalSizeFormatted": "347 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/props — 12 plików (WEBP) o łącznym rozmiarze 447 KB.",
+      "fileCount": 12,
+      "totalBytes": 457250,
+      "totalSizeFormatted": "447 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7437,18 +7469,22 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T17:59:07Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_d8890d0cf372.webp",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_6506a77d85b4.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
-      "coverAssetId": "m_d8890d0cf372",
+      "coverAssetId": "m_6506a77d85b4",
       "assetIds": [
+        "m_6506a77d85b4",
+        "m_407bb4b0aedb",
         "m_d8890d0cf372",
         "m_666533e263d4",
         "m_249327324a1a",
         "m_fd0a07b51592",
         "m_7a33d24954f3",
         "m_11efbdb3292d",
+        "m_d8e7c8cc66b6",
+        "m_4ccec7c61456",
         "m_b104eb55b412",
         "m_127a38518705"
       ]
@@ -7493,10 +7529,10 @@
       "sourceDir": "WARSAW-FIVE/assets/thumbs/scenes",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/assets/thumbs/scenes",
-      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/scenes — 14 plików (WEBP) o łącznym rozmiarze 616 KB.",
-      "fileCount": 14,
-      "totalBytes": 630594,
-      "totalSizeFormatted": "616 KB",
+      "description": "Katalog źródłowy WARSAW-FIVE/assets/thumbs/scenes — 18 plików (WEBP) o łącznym rozmiarze 758 KB.",
+      "fileCount": 18,
+      "totalBytes": 776378,
+      "totalSizeFormatted": "758 KB",
       "categories": [
         "GRAPHIC DESIGN"
       ],
@@ -7511,7 +7547,7 @@
       "extensions": [
         "WEBP"
       ],
-      "lastModified": "2026-12-05T17:59:07Z",
+      "lastModified": "2026-12-05T18:18:40Z",
       "coverThumbnail": "../multimedia/thumbnails/m_574e42f73503.webp",
       "coverMediaType": "image",
       "coverExt": "webp",
@@ -7530,7 +7566,11 @@
         "m_9ffc8f3ebf1a",
         "m_5f088d74d05f",
         "m_2f1dfc3be339",
-        "m_a5270238c62b"
+        "m_a5270238c62b",
+        "m_a9ca64b27cbb",
+        "m_f979049cfc2e",
+        "m_b447e2163bbb",
+        "m_45e91e386673"
       ]
     },
     {
@@ -17773,7 +17813,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T18:07:17.660Z",
+      "lastModified": "2026-12-05T18:19:18.882Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -17933,7 +17973,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T18:07:17.661Z",
+      "lastModified": "2026-12-05T18:19:18.882Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -32737,7 +32777,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T18:07:18.211Z",
+      "lastModified": "2026-12-05T18:19:19.357Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -37812,6 +37852,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img · characters · portraits"
     },
     {
+      "id": "m_e01d60db0c40",
+      "title": "antek zielinski turnaround",
+      "fileName": "antek-zielinski-turnaround.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/turnarounds/antek-zielinski-turnaround.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/turnarounds/antek-zielinski-turnaround.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/turnarounds/antek-zielinski-turnaround.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/turnarounds/antek-zielinski-turnaround.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1551234,
+      "sizeFormatted": "1.5 MB",
+      "sha1": "652133c5588f",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_e01d60db0c40.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e01d60db0c40.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f1220ecb52",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · turnarounds"
+    },
+    {
       "id": "m_eea4fdc107c4",
       "title": "kuba nowak turnaround",
       "fileName": "kuba-nowak-turnaround.png",
@@ -37829,6 +37901,70 @@
       "lastModified": "2026-12-05T18:06:38Z",
       "thumbnail": "../multimedia/thumbnails/m_eea4fdc107c4.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_eea4fdc107c4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f1220ecb52",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · turnarounds"
+    },
+    {
+      "id": "m_d056976186f5",
+      "title": "mila kowalczyk turnaround",
+      "fileName": "mila-kowalczyk-turnaround.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/turnarounds/mila-kowalczyk-turnaround.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/turnarounds/mila-kowalczyk-turnaround.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/turnarounds/mila-kowalczyk-turnaround.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/turnarounds/mila-kowalczyk-turnaround.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1370218,
+      "sizeFormatted": "1.3 MB",
+      "sha1": "12964d36ba78",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_d056976186f5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d056976186f5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f1220ecb52",
+      "projectTitle": "WARSAW-FIVE — assets · img · characters · turnarounds"
+    },
+    {
+      "id": "m_44d494b3f489",
+      "title": "nina sokolowska turnaround",
+      "fileName": "nina-sokolowska-turnaround.png",
+      "relPath": "WARSAW-FIVE/assets/img/characters/turnarounds/nina-sokolowska-turnaround.png",
+      "url": "../WARSAW-FIVE/assets/img/characters/turnarounds/nina-sokolowska-turnaround.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/characters/turnarounds/nina-sokolowska-turnaround.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/characters/turnarounds/nina-sokolowska-turnaround.png",
+      "dirPath": "WARSAW-FIVE/assets/img/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1596231,
+      "sizeFormatted": "1.5 MB",
+      "sha1": "c6da8d01f653",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_44d494b3f489.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_44d494b3f489.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1408,
@@ -37972,6 +38108,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img · cover"
     },
     {
+      "id": "m_7d6757214efa",
+      "title": "location bakery interior dawn",
+      "fileName": "location-bakery-interior-dawn.png",
+      "relPath": "WARSAW-FIVE/assets/img/locations/location-bakery-interior-dawn.png",
+      "url": "../WARSAW-FIVE/assets/img/locations/location-bakery-interior-dawn.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/locations/location-bakery-interior-dawn.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/locations/location-bakery-interior-dawn.png",
+      "dirPath": "WARSAW-FIVE/assets/img/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2664670,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "cbf89f57b001",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_7d6757214efa.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7d6757214efa.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f3300f3e0b",
+      "projectTitle": "WARSAW-FIVE — assets · img · locations"
+    },
+    {
       "id": "m_e4c7b0c4add7",
       "title": "location centrum metro station night",
       "fileName": "location-centrum-metro-station-night.png",
@@ -38021,6 +38189,38 @@
       "lastModified": "2026-12-05T17:59:07Z",
       "thumbnail": "../multimedia/thumbnails/m_09537a86dd74.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_09537a86dd74.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f3300f3e0b",
+      "projectTitle": "WARSAW-FIVE — assets · img · locations"
+    },
+    {
+      "id": "m_f29d78c10928",
+      "title": "location lazienki park winter",
+      "fileName": "location-lazienki-park-winter.png",
+      "relPath": "WARSAW-FIVE/assets/img/locations/location-lazienki-park-winter.png",
+      "url": "../WARSAW-FIVE/assets/img/locations/location-lazienki-park-winter.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/locations/location-lazienki-park-winter.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/locations/location-lazienki-park-winter.png",
+      "dirPath": "WARSAW-FIVE/assets/img/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2604219,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "2716111054dc",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_f29d78c10928.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f29d78c10928.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1600,
@@ -38260,6 +38460,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img · locations"
     },
     {
+      "id": "m_110525fc6061",
+      "title": "location rooftop observation deck night",
+      "fileName": "location-rooftop-observation-deck-night.png",
+      "relPath": "WARSAW-FIVE/assets/img/locations/location-rooftop-observation-deck-night.png",
+      "url": "../WARSAW-FIVE/assets/img/locations/location-rooftop-observation-deck-night.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/locations/location-rooftop-observation-deck-night.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/locations/location-rooftop-observation-deck-night.png",
+      "dirPath": "WARSAW-FIVE/assets/img/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2391880,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "6886228e46fb",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_110525fc6061.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_110525fc6061.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f3300f3e0b",
+      "projectTitle": "WARSAW-FIVE — assets · img · locations"
+    },
+    {
       "id": "m_0ead290adca4",
       "title": "location sklad ze slizgawka",
       "fileName": "location-sklad-ze-slizgawka.png",
@@ -38452,6 +38684,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img · poster"
     },
     {
+      "id": "m_aa0271645a54",
+      "title": "prop antek map tube",
+      "fileName": "prop-antek-map-tube.png",
+      "relPath": "WARSAW-FIVE/assets/img/props/prop-antek-map-tube.png",
+      "url": "../WARSAW-FIVE/assets/img/props/prop-antek-map-tube.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/props/prop-antek-map-tube.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/props/prop-antek-map-tube.png",
+      "dirPath": "WARSAW-FIVE/assets/img/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2028714,
+      "sizeFormatted": "1.9 MB",
+      "sha1": "f3a33f923958",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_aa0271645a54.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_aa0271645a54.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_81359175d5",
+      "projectTitle": "WARSAW-FIVE — assets · img · props"
+    },
+    {
       "id": "m_ddedb7e455c6",
       "title": "prop antenna key",
       "fileName": "prop-antenna-key.png",
@@ -38533,6 +38797,38 @@
       "lastModified": "2026-12-05T17:38:47Z",
       "thumbnail": "../multimedia/thumbnails/m_7ac811c05c6c.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_7ac811c05c6c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_81359175d5",
+      "projectTitle": "WARSAW-FIVE — assets · img · props"
+    },
+    {
+      "id": "m_a5aa619a6937",
+      "title": "prop wiktor document case",
+      "fileName": "prop-wiktor-document-case.png",
+      "relPath": "WARSAW-FIVE/assets/img/props/prop-wiktor-document-case.png",
+      "url": "../WARSAW-FIVE/assets/img/props/prop-wiktor-document-case.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/props/prop-wiktor-document-case.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/props/prop-wiktor-document-case.png",
+      "dirPath": "WARSAW-FIVE/assets/img/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1952223,
+      "sizeFormatted": "1.9 MB",
+      "sha1": "47cfaeb075b8",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_a5aa619a6937.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a5aa619a6937.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1408,
@@ -38821,6 +39117,70 @@
       "lastModified": "2026-12-05T17:59:07Z",
       "thumbnail": "../multimedia/thumbnails/m_ce8e36ffc486.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_ce8e36ffc486.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e0c85e8a35",
+      "projectTitle": "WARSAW-FIVE — assets · img · scenes"
+    },
+    {
+      "id": "m_452ccf29fd7c",
+      "title": "scene 08 the archive",
+      "fileName": "scene-08-the-archive.png",
+      "relPath": "WARSAW-FIVE/assets/img/scenes/scene-08-the-archive.png",
+      "url": "../WARSAW-FIVE/assets/img/scenes/scene-08-the-archive.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/scenes/scene-08-the-archive.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/scenes/scene-08-the-archive.png",
+      "dirPath": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2303768,
+      "sizeFormatted": "2.2 MB",
+      "sha1": "862dbbde9eef",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_452ccf29fd7c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_452ccf29fd7c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e0c85e8a35",
+      "projectTitle": "WARSAW-FIVE — assets · img · scenes"
+    },
+    {
+      "id": "m_bdac0ecda875",
+      "title": "scene 09 the first drawing",
+      "fileName": "scene-09-the-first-drawing.png",
+      "relPath": "WARSAW-FIVE/assets/img/scenes/scene-09-the-first-drawing.png",
+      "url": "../WARSAW-FIVE/assets/img/scenes/scene-09-the-first-drawing.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img/scenes/scene-09-the-first-drawing.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img/scenes/scene-09-the-first-drawing.png",
+      "dirPath": "WARSAW-FIVE/assets/img/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2720383,
+      "sizeFormatted": "2.6 MB",
+      "sha1": "be35e3730c8f",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_bdac0ecda875.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_bdac0ecda875.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1600,
@@ -39628,6 +39988,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img webp · characters · portraits"
     },
     {
+      "id": "m_284d6b17bbbb",
+      "title": "antek zielinski turnaround",
+      "fileName": "antek-zielinski-turnaround.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/turnarounds/antek-zielinski-turnaround.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/turnarounds/antek-zielinski-turnaround.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/turnarounds/antek-zielinski-turnaround.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/turnarounds/antek-zielinski-turnaround.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 73420,
+      "sizeFormatted": "72 KB",
+      "sha1": "9b26508df6ae",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_284d6b17bbbb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_284d6b17bbbb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_913be6cf61",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · turnarounds"
+    },
+    {
       "id": "m_eb44063f5168",
       "title": "kuba nowak turnaround",
       "fileName": "kuba-nowak-turnaround.webp",
@@ -39645,6 +40037,70 @@
       "lastModified": "2026-12-05T18:06:38Z",
       "thumbnail": "../multimedia/thumbnails/m_eb44063f5168.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_eb44063f5168.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_913be6cf61",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · turnarounds"
+    },
+    {
+      "id": "m_0807d147a6e5",
+      "title": "mila kowalczyk turnaround",
+      "fileName": "mila-kowalczyk-turnaround.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/turnarounds/mila-kowalczyk-turnaround.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/turnarounds/mila-kowalczyk-turnaround.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/turnarounds/mila-kowalczyk-turnaround.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/turnarounds/mila-kowalczyk-turnaround.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 58952,
+      "sizeFormatted": "58 KB",
+      "sha1": "10f20c6b209e",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_0807d147a6e5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0807d147a6e5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_913be6cf61",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · characters · turnarounds"
+    },
+    {
+      "id": "m_87ccfd1783c7",
+      "title": "nina sokolowska turnaround",
+      "fileName": "nina-sokolowska-turnaround.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/characters/turnarounds/nina-sokolowska-turnaround.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/characters/turnarounds/nina-sokolowska-turnaround.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/characters/turnarounds/nina-sokolowska-turnaround.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/characters/turnarounds/nina-sokolowska-turnaround.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 87482,
+      "sizeFormatted": "85 KB",
+      "sha1": "3447426d199f",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_87ccfd1783c7.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_87ccfd1783c7.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1408,
@@ -39788,6 +40244,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img webp · cover"
     },
     {
+      "id": "m_33eca8e1dbb3",
+      "title": "location bakery interior dawn",
+      "fileName": "location-bakery-interior-dawn.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/locations/location-bakery-interior-dawn.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/locations/location-bakery-interior-dawn.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/locations/location-bakery-interior-dawn.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/locations/location-bakery-interior-dawn.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 137130,
+      "sizeFormatted": "134 KB",
+      "sha1": "39cf31ca43b4",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_33eca8e1dbb3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_33eca8e1dbb3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_bea47207e3",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · locations"
+    },
+    {
       "id": "m_2773e070a400",
       "title": "location centrum metro station night",
       "fileName": "location-centrum-metro-station-night.webp",
@@ -39837,6 +40325,38 @@
       "lastModified": "2026-12-05T17:59:07Z",
       "thumbnail": "../multimedia/thumbnails/m_86d4f17caad9.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_86d4f17caad9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_bea47207e3",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · locations"
+    },
+    {
+      "id": "m_7b4c37ac1f21",
+      "title": "location lazienki park winter",
+      "fileName": "location-lazienki-park-winter.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/locations/location-lazienki-park-winter.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/locations/location-lazienki-park-winter.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/locations/location-lazienki-park-winter.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/locations/location-lazienki-park-winter.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 145274,
+      "sizeFormatted": "142 KB",
+      "sha1": "fc46989e5837",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_7b4c37ac1f21.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7b4c37ac1f21.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1600,
@@ -40076,6 +40596,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img webp · locations"
     },
     {
+      "id": "m_24ded2a2d96b",
+      "title": "location rooftop observation deck night",
+      "fileName": "location-rooftop-observation-deck-night.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/locations/location-rooftop-observation-deck-night.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/locations/location-rooftop-observation-deck-night.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/locations/location-rooftop-observation-deck-night.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/locations/location-rooftop-observation-deck-night.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 141734,
+      "sizeFormatted": "138 KB",
+      "sha1": "bf5c574ac53c",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_24ded2a2d96b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_24ded2a2d96b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_bea47207e3",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · locations"
+    },
+    {
       "id": "m_f289ac3a6d08",
       "title": "location sklad ze slizgawka",
       "fileName": "location-sklad-ze-slizgawka.webp",
@@ -40268,6 +40820,38 @@
       "projectTitle": "WARSAW-FIVE — assets · img webp · poster"
     },
     {
+      "id": "m_c1b05be6d724",
+      "title": "prop antek map tube",
+      "fileName": "prop-antek-map-tube.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/props/prop-antek-map-tube.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/props/prop-antek-map-tube.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/props/prop-antek-map-tube.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/props/prop-antek-map-tube.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 57670,
+      "sizeFormatted": "56 KB",
+      "sha1": "ab71fa457b46",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_c1b05be6d724.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c1b05be6d724.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6c1d7b2517",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · props"
+    },
+    {
       "id": "m_1d060ef8c678",
       "title": "prop antenna key",
       "fileName": "prop-antenna-key.webp",
@@ -40349,6 +40933,38 @@
       "lastModified": "2026-12-05T17:38:47Z",
       "thumbnail": "../multimedia/thumbnails/m_421a7098fc85.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_421a7098fc85.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6c1d7b2517",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · props"
+    },
+    {
+      "id": "m_a23037f643cb",
+      "title": "prop wiktor document case",
+      "fileName": "prop-wiktor-document-case.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/props/prop-wiktor-document-case.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/props/prop-wiktor-document-case.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/props/prop-wiktor-document-case.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/props/prop-wiktor-document-case.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 59118,
+      "sizeFormatted": "58 KB",
+      "sha1": "5f112f55e6c3",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_a23037f643cb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a23037f643cb.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1408,
@@ -40637,6 +41253,70 @@
       "lastModified": "2026-12-05T17:59:07Z",
       "thumbnail": "../multimedia/thumbnails/m_9d7911f974f0.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_9d7911f974f0.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_0554c235e7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · scenes"
+    },
+    {
+      "id": "m_18eae38acb9b",
+      "title": "scene 08 the archive",
+      "fileName": "scene-08-the-archive.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/scenes/scene-08-the-archive.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/scenes/scene-08-the-archive.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/scenes/scene-08-the-archive.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/scenes/scene-08-the-archive.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 65288,
+      "sizeFormatted": "64 KB",
+      "sha1": "b52681c3107d",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_18eae38acb9b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_18eae38acb9b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1600,
+        "height": 672,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_0554c235e7",
+      "projectTitle": "WARSAW-FIVE — assets · img webp · scenes"
+    },
+    {
+      "id": "m_93f2f1c577a8",
+      "title": "scene 09 the first drawing",
+      "fileName": "scene-09-the-first-drawing.webp",
+      "relPath": "WARSAW-FIVE/assets/img-webp/scenes/scene-09-the-first-drawing.webp",
+      "url": "../WARSAW-FIVE/assets/img-webp/scenes/scene-09-the-first-drawing.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/img-webp/scenes/scene-09-the-first-drawing.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/img-webp/scenes/scene-09-the-first-drawing.webp",
+      "dirPath": "WARSAW-FIVE/assets/img-webp/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 107498,
+      "sizeFormatted": "105 KB",
+      "sha1": "5e2101e3e976",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_93f2f1c577a8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_93f2f1c577a8.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1600,
@@ -42303,6 +42983,70 @@
       "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · portraits"
     },
     {
+      "id": "m_261cba72e44e",
+      "title": "antek zielinski turnaround",
+      "fileName": "antek-zielinski-turnaround.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds/antek-zielinski-turnaround.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/turnarounds/antek-zielinski-turnaround.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/turnarounds/antek-zielinski-turnaround.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/turnarounds/antek-zielinski-turnaround.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 21074,
+      "sizeFormatted": "21 KB",
+      "sha1": "acd1702949c4",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_261cba72e44e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_261cba72e44e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7026782c92",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · turnarounds"
+    },
+    {
+      "id": "m_34da177404a1",
+      "title": "antek zielinski turnaround@2x",
+      "fileName": "antek-zielinski-turnaround@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds/antek-zielinski-turnaround@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/turnarounds/antek-zielinski-turnaround%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/turnarounds/antek-zielinski-turnaround%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/turnarounds/antek-zielinski-turnaround%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 54614,
+      "sizeFormatted": "53 KB",
+      "sha1": "b4b175196666",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_34da177404a1.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_34da177404a1.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7026782c92",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · turnarounds"
+    },
+    {
       "id": "m_0013da487964",
       "title": "kuba nowak turnaround",
       "fileName": "kuba-nowak-turnaround.webp",
@@ -42352,6 +43096,134 @@
       "lastModified": "2026-12-05T18:06:38Z",
       "thumbnail": "../multimedia/thumbnails/m_2663fe0a2de3.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_2663fe0a2de3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7026782c92",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · turnarounds"
+    },
+    {
+      "id": "m_13d0fd60cc92",
+      "title": "mila kowalczyk turnaround",
+      "fileName": "mila-kowalczyk-turnaround.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds/mila-kowalczyk-turnaround.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/turnarounds/mila-kowalczyk-turnaround.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/turnarounds/mila-kowalczyk-turnaround.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/turnarounds/mila-kowalczyk-turnaround.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 18692,
+      "sizeFormatted": "18 KB",
+      "sha1": "3197bda448cf",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_13d0fd60cc92.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_13d0fd60cc92.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 402,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7026782c92",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · turnarounds"
+    },
+    {
+      "id": "m_e597592dadfb",
+      "title": "mila kowalczyk turnaround@2x",
+      "fileName": "mila-kowalczyk-turnaround@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds/mila-kowalczyk-turnaround@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/turnarounds/mila-kowalczyk-turnaround%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/turnarounds/mila-kowalczyk-turnaround%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/turnarounds/mila-kowalczyk-turnaround%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 46260,
+      "sizeFormatted": "45 KB",
+      "sha1": "e3ad72ffb9a1",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_e597592dadfb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e597592dadfb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1376,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7026782c92",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · turnarounds"
+    },
+    {
+      "id": "m_8f6377d59416",
+      "title": "nina sokolowska turnaround",
+      "fileName": "nina-sokolowska-turnaround.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds/nina-sokolowska-turnaround.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/turnarounds/nina-sokolowska-turnaround.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/turnarounds/nina-sokolowska-turnaround.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/turnarounds/nina-sokolowska-turnaround.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 24920,
+      "sizeFormatted": "24 KB",
+      "sha1": "5e1da46bc190",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_8f6377d59416.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8f6377d59416.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_7026782c92",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · characters · turnarounds"
+    },
+    {
+      "id": "m_afb16ff10f53",
+      "title": "nina sokolowska turnaround@2x",
+      "fileName": "nina-sokolowska-turnaround@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds/nina-sokolowska-turnaround@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/characters/turnarounds/nina-sokolowska-turnaround%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/characters/turnarounds/nina-sokolowska-turnaround%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/characters/turnarounds/nina-sokolowska-turnaround%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/characters/turnarounds",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 63266,
+      "sizeFormatted": "62 KB",
+      "sha1": "a2946837f4f8",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_afb16ff10f53.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_afb16ff10f53.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1400,
@@ -42623,6 +43495,70 @@
       "projectTitle": "WARSAW-FIVE — assets · thumbs · cover"
     },
     {
+      "id": "m_7a9953da7703",
+      "title": "location bakery interior dawn",
+      "fileName": "location-bakery-interior-dawn.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-bakery-interior-dawn.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-bakery-interior-dawn.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-bakery-interior-dawn.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-bakery-interior-dawn.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 32092,
+      "sizeFormatted": "31 KB",
+      "sha1": "90d502eca840",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_7a9953da7703.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7a9953da7703.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
+      "id": "m_a1bf83656318",
+      "title": "location bakery interior dawn@2x",
+      "fileName": "location-bakery-interior-dawn@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-bakery-interior-dawn@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-bakery-interior-dawn%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-bakery-interior-dawn%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-bakery-interior-dawn%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 84416,
+      "sizeFormatted": "82 KB",
+      "sha1": "6c8329dee10d",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_a1bf83656318.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a1bf83656318.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
       "id": "m_ccb9291f60a4",
       "title": "location centrum metro station night",
       "fileName": "location-centrum-metro-station-night.webp",
@@ -42736,6 +43672,70 @@
       "lastModified": "2026-12-05T17:59:07Z",
       "thumbnail": "../multimedia/thumbnails/m_4f1e5a1f7b44.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_4f1e5a1f7b44.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
+      "id": "m_ace6e937b2e8",
+      "title": "location lazienki park winter",
+      "fileName": "location-lazienki-park-winter.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-lazienki-park-winter.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-lazienki-park-winter.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-lazienki-park-winter.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-lazienki-park-winter.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 31012,
+      "sizeFormatted": "30 KB",
+      "sha1": "231fe205fa20",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_ace6e937b2e8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ace6e937b2e8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
+      "id": "m_21e2925f445f",
+      "title": "location lazienki park winter@2x",
+      "fileName": "location-lazienki-park-winter@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-lazienki-park-winter@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-lazienki-park-winter%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-lazienki-park-winter%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-lazienki-park-winter%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 86442,
+      "sizeFormatted": "84 KB",
+      "sha1": "a79614606950",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_21e2925f445f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_21e2925f445f.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1400,
@@ -43199,6 +44199,70 @@
       "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
     },
     {
+      "id": "m_df7f34401fcf",
+      "title": "location rooftop observation deck night",
+      "fileName": "location-rooftop-observation-deck-night.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-rooftop-observation-deck-night.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-rooftop-observation-deck-night.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-rooftop-observation-deck-night.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-rooftop-observation-deck-night.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 31560,
+      "sizeFormatted": "31 KB",
+      "sha1": "f9b627de49e6",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_df7f34401fcf.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_df7f34401fcf.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
+      "id": "m_68298e6f9cac",
+      "title": "location rooftop observation deck night@2x",
+      "fileName": "location-rooftop-observation-deck-night@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/locations/location-rooftop-observation-deck-night@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/locations/location-rooftop-observation-deck-night%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/locations/location-rooftop-observation-deck-night%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/locations/location-rooftop-observation-deck-night%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/locations",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 88456,
+      "sizeFormatted": "86 KB",
+      "sha1": "12a326e343c8",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_68298e6f9cac.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_68298e6f9cac.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4558bbfefb",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · locations"
+    },
+    {
       "id": "m_3594bcbf2068",
       "title": "location sklad ze slizgawka",
       "fileName": "location-sklad-ze-slizgawka.webp",
@@ -43583,6 +44647,70 @@
       "projectTitle": "WARSAW-FIVE — assets · thumbs · poster"
     },
     {
+      "id": "m_6506a77d85b4",
+      "title": "prop antek map tube",
+      "fileName": "prop-antek-map-tube.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/props/prop-antek-map-tube.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/props/prop-antek-map-tube.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/props/prop-antek-map-tube.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/props/prop-antek-map-tube.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 14558,
+      "sizeFormatted": "14 KB",
+      "sha1": "9a0077bbb625",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_6506a77d85b4.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6506a77d85b4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_177b568020",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · props"
+    },
+    {
+      "id": "m_407bb4b0aedb",
+      "title": "prop antek map tube@2x",
+      "fileName": "prop-antek-map-tube@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/props/prop-antek-map-tube@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/props/prop-antek-map-tube%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/props/prop-antek-map-tube%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/props/prop-antek-map-tube%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 39450,
+      "sizeFormatted": "39 KB",
+      "sha1": "63a7c67974ec",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_407bb4b0aedb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_407bb4b0aedb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_177b568020",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · props"
+    },
+    {
       "id": "m_d8890d0cf372",
       "title": "prop antenna key",
       "fileName": "prop-antenna-key.webp",
@@ -43760,6 +44888,70 @@
       "lastModified": "2026-12-05T17:38:47Z",
       "thumbnail": "../multimedia/thumbnails/m_11efbdb3292d.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_11efbdb3292d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 764,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_177b568020",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · props"
+    },
+    {
+      "id": "m_d8e7c8cc66b6",
+      "title": "prop wiktor document case",
+      "fileName": "prop-wiktor-document-case.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/props/prop-wiktor-document-case.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/props/prop-wiktor-document-case.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/props/prop-wiktor-document-case.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/props/prop-wiktor-document-case.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 11570,
+      "sizeFormatted": "11 KB",
+      "sha1": "0ee3fd037ee6",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_d8e7c8cc66b6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d8e7c8cc66b6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 393,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_177b568020",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · props"
+    },
+    {
+      "id": "m_4ccec7c61456",
+      "title": "prop wiktor document case@2x",
+      "fileName": "prop-wiktor-document-case@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/props/prop-wiktor-document-case@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/props/prop-wiktor-document-case%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/props/prop-wiktor-document-case%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/props/prop-wiktor-document-case%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/props",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 36192,
+      "sizeFormatted": "35 KB",
+      "sha1": "96ba9a36b86d",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_4ccec7c61456.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4ccec7c61456.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1400,
@@ -44336,6 +45528,134 @@
       "lastModified": "2026-12-05T17:59:07Z",
       "thumbnail": "../multimedia/thumbnails/m_a5270238c62b.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_a5270238c62b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_a9ca64b27cbb",
+      "title": "scene 08 the archive",
+      "fileName": "scene-08-the-archive.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-08-the-archive.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-08-the-archive.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-08-the-archive.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-08-the-archive.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 17418,
+      "sizeFormatted": "17 KB",
+      "sha1": "094b1078cac3",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_a9ca64b27cbb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a9ca64b27cbb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_f979049cfc2e",
+      "title": "scene 08 the archive@2x",
+      "fileName": "scene-08-the-archive@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-08-the-archive@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-08-the-archive%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-08-the-archive%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-08-the-archive%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 41074,
+      "sizeFormatted": "40 KB",
+      "sha1": "202d5efc1926",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_f979049cfc2e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f979049cfc2e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 588,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_b447e2163bbb",
+      "title": "scene 09 the first drawing",
+      "fileName": "scene-09-the-first-drawing.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-09-the-first-drawing.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-09-the-first-drawing.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-09-the-first-drawing.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-09-the-first-drawing.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 23726,
+      "sizeFormatted": "23 KB",
+      "sha1": "b4ef5bb5c567",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_b447e2163bbb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b447e2163bbb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 302,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_c061618f3b",
+      "projectTitle": "WARSAW-FIVE — assets · thumbs · scenes"
+    },
+    {
+      "id": "m_45e91e386673",
+      "title": "scene 09 the first drawing@2x",
+      "fileName": "scene-09-the-first-drawing@2x.webp",
+      "relPath": "WARSAW-FIVE/assets/thumbs/scenes/scene-09-the-first-drawing@2x.webp",
+      "url": "../WARSAW-FIVE/assets/thumbs/scenes/scene-09-the-first-drawing%402x.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/assets/thumbs/scenes/scene-09-the-first-drawing%402x.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW-FIVE/assets/thumbs/scenes/scene-09-the-first-drawing%402x.webp",
+      "dirPath": "WARSAW-FIVE/assets/thumbs/scenes",
+      "rootFolder": "WARSAW-FIVE",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 63566,
+      "sizeFormatted": "62 KB",
+      "sha1": "2e54fa728e86",
+      "lastModified": "2026-12-05T18:18:40Z",
+      "thumbnail": "../multimedia/thumbnails/m_45e91e386673.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_45e91e386673.webp",
       "previewSupported": true,
       "metadata": {
         "width": 1400,
