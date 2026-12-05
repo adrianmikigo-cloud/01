@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T16:05:18.778Z",
+  "generatedAt": "2026-12-05T16:20:04.662Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 42,
-    "publishedCount": 40,
-    "unpublishedCount": 2,
+    "publishedCount": 41,
+    "unpublishedCount": 1,
     "thumbnailsCount": 42,
     "skippedDirectories": [
       {
@@ -390,6 +390,7 @@
         "Responsywny design",
         "Nawigacja",
         "Galerie zdjęć",
+        "Interaktywne elementy",
         "Podstrony i SEO Open Graph"
       ],
       "featureDetails": [
@@ -406,18 +407,23 @@
           "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
         },
         {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "4 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "5 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 8,
-          "sizeKB": 18896,
+          "fileCount": 10,
+          "sizeKB": 18918,
           "children": [
-            "images"
+            "images",
+            "js"
           ]
         },
         {
@@ -436,11 +442,20 @@
           "name": "presentations/",
           "type": "dir",
           "fileCount": 3,
-          "sizeKB": 33,
+          "sizeKB": 13,
           "children": [
             "version-a.html",
             "version-b.html",
             "version-c.html"
+          ]
+        },
+        {
+          "name": "presenter-guide/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 3,
+          "children": [
+            "index.html"
           ]
         },
         {
@@ -464,19 +479,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 4,
+        "htmlFiles": 5,
         "cssFiles": 0,
-        "jsFiles": 0,
+        "jsFiles": 2,
         "jsonFiles": 0,
-        "totalFiles": 18,
-        "totalSizeKB": 21061,
-        "subpages": 4
+        "totalFiles": 21,
+        "totalSizeKB": 21067,
+        "subpages": 5
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T15:58:00Z"
+      "lastUpdated": "2026-12-05T16:19:08Z"
     },
     {
       "folder": "FLOW-MOTYWACJA-WEWNETRZNA",
@@ -2427,10 +2442,10 @@
         "totalSizeKB": 83124,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
       "lastUpdated": "2026-12-05T16:03:44Z"
     },
     {
