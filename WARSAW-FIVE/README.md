@@ -39,6 +39,7 @@ WARSAW-FIVE/
 │   │   │   ├── full-body/        # full-figure character designs, one per character
 │   │   │   └── expressions/      # one expression study per character
 │   │   ├── props/                # hero objects and personal props
+│   │   ├── vehicles/             # vehicle design sheets (trams, vans)
 │   │   ├── locations/            # environment plates (Warsaw locations), 2.39:1
 │   │   ├── backgrounds/          # reusable interior / backdrop plates
 │   │   ├── scenes/               # finished scene illustrations, one file per scene
@@ -107,6 +108,8 @@ Five finished frames, each a separate illustration (never a sheet or collage):
 3. **Five Against the Skyline** (Act II) — `scene-03-five-against-the-skyline.png` — the first real fight, on a roof
 4. **Under the Courtyard** (Act II) — `scene-04-under-the-courtyard.png` — the tree comes up, steps go down
 5. **The River Keeps It** (Act III) — `scene-05-the-river-keeps-it.png` — they give the map back to the water
+6. **The Map Room** (Act II) — `scene-06-the-map-room.png` — under the courtyard, every version of Warsaw ever drawn
+7. **The Rooftop, at Dawn** (Act III) — `scene-07-the-rooftop-goodbye.png` — the last frame; nobody says anything
 
 ## Expression studies
 
@@ -127,9 +130,25 @@ Each character has exactly one pushed expression — the moment their default ma
 | `props/prop-zosia-sketchbook.png` | Zosia's Sketchbook | The only place the map exists in full |
 | `props/prop-antenna-key.png` | The Antenna Key | Brass, one piece; what the whole first season is walking toward |
 | `props/prop-nina-cassette-recorder.png` | Nina's Cassette Recorder | Her archive of the city's sound |
+| `props/prop-mila-stopwatch.png` | Mila's Stopwatch | Her grandfather's; she times everything, including things that are not races |
 
 All props are painted on the same neutral studio ground as the characters, with the same key light, so they can
 be dropped into any shot.
+
+## Vehicles
+
+| File | Design | Note |
+|---|---|---|
+| `vehicles/vehicle-warsaw-tram-1948.png` | Warsaw Tram, 1948 | Cream over deep red, wooden window frames, one round headlight — the tram that should not be running |
+| `vehicles/vehicle-kuba-repair-van.png` | Kuba's Repair Van | 1970s box van repainted mustard over pale blue; starts on the third try, every time |
+
+## Locations added after the first pass
+
+| File | Location | Role |
+|---|---|---|
+| `locations/location-kuba-workshop-praga-night.png` | Kuba's Workshop, Praga | Where the past is stored and the first clue turns up |
+| `locations/location-old-town-square-winter.png` | Old Town Market Square | The one square rebuilt from paintings — which is why the map is accurate here |
+| `locations/location-sklad-ze-slizgawka.png` | The Slide Lot, Wola | An abandoned lot with a rusted slide; the five go here to not be found |
 
 ## Concept art
 
@@ -161,7 +180,8 @@ A single static page with hash navigation — no routing server needed, works on
 | Locations | `#locations` | Editorial grid of six Warsaw plates, first one featured |
 | Backgrounds | `#backgrounds` | Two reusable interior/backdrop plates |
 | Scenes | `#scenes` | Five alternating large-frame scene illustrations with act labels |
-| Props | `#props` | Three hero objects on the neutral studio ground |
+| Props | `#props` | Four hero objects on the neutral studio ground |
+| Vehicles | `#vehicles` | Two vehicle design sheets |
 | Style studies | `#styles` | The ten rendering styles of the same frame, in one contact grid |
 | Development | `#development` | Concept art + the photographic reference plate |
 | Process | `#process` | Behind-the-scenes board and the five-step pipeline |
@@ -173,16 +193,17 @@ A single static page with hash navigation — no routing server needed, works on
 |---|---|---|
 | Poster | 1 | `poster/` |
 | Characters (portrait + full body + expression) | 5 + 5 + 5 | `characters/portraits/`, `characters/full-body/`, `characters/expressions/` |
-| Props & hero objects | 3 | `props/` |
-| Locations | 6 | `locations/` |
-| Background plates | 2 | `backgrounds/` |
-| Scene illustrations | 5 | `scenes/` |
+| Props & hero objects | 4 | `props/` |
+| Vehicle designs | 2 | `vehicles/` |
+| Locations | 9 | `locations/` |
+| Background plates | 3 | `backgrounds/` |
+| Scene illustrations | 7 | `scenes/` |
 | Style studies | 10 | `styles/` |
 | Concept art | 2 | `concept-art/` |
-| Behind the scenes | 1 | `behind-the-scenes/` |
+| Behind the scenes | 2 | `behind-the-scenes/` |
 | Reference plate | 1 | `reference/` |
 | Key art | 1 | `cover/` |
-| **Total** | **47** | |
+| **Total** | **57** | |
 
 **Design** — near-black surface (`#0a0c0f`), warm amber accent (`#e5a340`), teal secondary
 (`#4e9d95`), condensed display type over a neutral body face. Motion is limited to short, purposeful

@@ -311,6 +311,33 @@
       "role": "The buried centre of the mystery",
       "text": "Four walls, one tree, forty windows. Every building in Warsaw has a courtyard like it — which is exactly why nobody looks twice.",
       "file": "location-srodmiescie-courtyard-rain.png"
+    },
+    {
+      "id": "old-town",
+      "name": "Old Town Market Square",
+      "district": "Stare Miasto",
+      "file": "location-old-town-square-winter.png",
+      "image": "locations/location-old-town-square-winter.png",
+      "role": "Where the map stops being a theory",
+      "text": "Snow on the cobbles, every window lit. The one square in Warsaw that was rebuilt from paintings — which is exactly why the map is accurate here."
+    },
+    {
+      "id": "kuba-workshop",
+      "name": "Kuba's Workshop",
+      "district": "Praga",
+      "file": "location-kuba-workshop-praga-night.png",
+      "image": "locations/location-kuba-workshop-praga-night.png",
+      "role": "The garage where the past is stored, and where the first clue turns up",
+      "text": "Roller shutter, one swinging bulb, and shelves of dead radios. Every object in this room is a thing someone threw away and Kuba decided was worth keeping."
+    },
+    {
+      "id": "sklad-ze-slizgawka",
+      "name": "The Slide Lot",
+      "district": "Wola",
+      "file": "location-sklad-ze-slizgawka.png",
+      "image": "locations/location-sklad-ze-slizgawka.png",
+      "role": "Where the five go when they need to not be found",
+      "text": "An abandoned industrial lot with a rusted slide nobody remembers being built. Kids find these places before adults do, and this one is theirs."
     }
   ],
   "backgrounds": [
@@ -327,6 +354,13 @@
       "note": "The parapet the five keep ending up on. Painted without characters so any dialogue scene can be staged on it — the skyline is the only thing that changes between takes.",
       "file": "background-rooftop-parapet-plate.png",
       "image": "backgrounds/background-rooftop-parapet-plate.png"
+    },
+    {
+      "id": "rooftop-rain",
+      "title": "Rooftop in Rain",
+      "file": "background-rooftop-rain-night.png",
+      "image": "backgrounds/background-rooftop-rain-night.png",
+      "note": "The rooftop at night in heavy rain, painted deliberately empty so any dialogue scene can be staged on it. Puddles carry the skyline, which means the plate can be re-graded without a repaint."
     }
   ],
   "scenes": [
@@ -369,6 +403,22 @@
       "image": "scenes/scene-05-the-river-keeps-it.png",
       "caption": "They give the map back to the water, and the water gives something back.",
       "file": "scene-05-the-river-keeps-it.png"
+    },
+    {
+      "id": "map-room",
+      "title": "The Map Room",
+      "act": "Act II",
+      "file": "scene-06-the-map-room.png",
+      "image": "scenes/scene-06-the-map-room.png",
+      "caption": "Under the courtyard: every version of Warsaw anyone ever drew, pinned over each other."
+    },
+    {
+      "id": "rooftop-goodbye",
+      "title": "The Rooftop, at Dawn",
+      "act": "Act III",
+      "file": "scene-07-the-rooftop-goodbye.png",
+      "image": "scenes/scene-07-the-rooftop-goodbye.png",
+      "caption": "The last frame of the season. Nobody says anything. Nobody has to."
     }
   ],
   "styles": [
@@ -433,49 +483,6 @@
       "note": "The photographic plate itself, kept in the package as the ground truth every style is measured against."
     }
   ],
-  "conceptArt": [
-    {
-      "id": "early-skyline",
-      "title": "Skyline Silhouette Study",
-      "image": "concept-art/early-skyline.png",
-      "note": "An early, deliberately unfinished pass: the skyline reduced to flat silhouettes against a glowing gradient. It proved the composition read instantly — and that it said nothing about the characters, so the season moved down to the rooftops."
-    },
-    {
-      "id": "palette-lock",
-      "title": "Palette Lock",
-      "image": "concept-art/palette-lock.png",
-      "note": "The colour key board that fixed the season. Five painted strips, one per character — amber for Zosia, olive for Kuba, red for Mila, navy for Antek, ochre for Nina — over one shared lighting rule: teal in shadow, amber in the light."
-    }
-  ],
-  "behindTheScenes": [
-    {
-      "id": "process-board",
-      "title": "Board to Frame",
-      "image": "behind-the-scenes/process-board-to-frame.png",
-      "note": "Rough board, colour keys, then the finished frame — the same pipeline for every scene in this package.",
-      "steps": [
-        "Write the beat in one sentence",
-        "Rough board: silhouette only, no faces",
-        "Colour key: two values, one accent",
-        "Style pass and paint over",
-        "Continuity check against the landmark list"
-      ]
-    }
-  ],
-  "reference": [
-    {
-      "id": "drone-srodmiescie",
-      "title": "Drone Plate — Śródmieście",
-      "image": "reference/warsaw-city-centre-drone-plate.png",
-      "note": "The photographic plate the whole visual development package is built on: Palace of Culture, Varso Tower, the station hall, the roundabout and the tram tracks."
-    }
-  ],
-  "poster": {
-    "id": "poster-warsaw-five",
-    "title": "Season 01 Poster",
-    "file": "poster/poster-warsaw-five-vertical.png",
-    "note": "The one-sheet. Five kids on a rooftop, the city behind them, the wind doing the rest. Cropped from the same rooftop rig as the key art so the characters and the skyline stay consistent."
-  },
   "props": [
     {
       "id": "prop-zosia-sketchbook",
@@ -497,6 +504,86 @@
       "file": "props/prop-nina-cassette-recorder.png",
       "owner": "nina",
       "note": "Her archive. She records what the city sounds like so the version that gets erased still has a copy."
+    },
+    {
+      "id": "prop-mila-stopwatch",
+      "title": "Mila's Stopwatch",
+      "file": "props/prop-mila-stopwatch.png",
+      "owner": "mila",
+      "note": "Her grandfather's, chrome worn down to brass in places. She times everything with it, including things that are not races."
     }
-  ]
+  ],
+  "vehicles": [
+    {
+      "id": "vehicle-warsaw-tram-1948",
+      "title": "Warsaw Tram, 1948",
+      "file": "vehicles/vehicle-warsaw-tram-1948.png",
+      "role": "The tram that should not be running",
+      "note": "Cream over deep red, wooden window frames, one round headlight. The episode-one tram is this one — which is the first thing that is wrong about the night, before anything else happens."
+    },
+    {
+      "id": "vehicle-kuba-repair-van",
+      "title": "Kuba's Repair Van",
+      "file": "vehicles/vehicle-kuba-repair-van.png",
+      "role": "The group's only real means of transport",
+      "note": "A 1970s box van repainted mustard over pale blue, both colours showing through. Roof rack, ladder, cable roll, one mismatched door. It starts on the third try, every time."
+    }
+  ],
+  "conceptArt": [
+    {
+      "id": "early-skyline",
+      "title": "Skyline Silhouette Study",
+      "image": "concept-art/early-skyline.png",
+      "note": "An early, deliberately unfinished pass: the skyline reduced to flat silhouettes against a glowing gradient. It proved the composition read instantly — and that it said nothing about the characters, so the season moved down to the rooftops."
+    },
+    {
+      "id": "palette-lock",
+      "title": "Palette Lock",
+      "image": "concept-art/palette-lock.png",
+      "note": "The colour key board that fixed the season. Five painted strips, one per character — amber for Zosia, olive for Kuba, red for Mila, navy for Antek, ochre for Nina — over one shared lighting rule: teal in shadow, amber in the light."
+    }
+  ],
+  "behindTheScenes": [
+    {
+      "id": "board-to-frame",
+      "title": "Board to Frame",
+      "image": "behind-the-scenes/process-board.png",
+      "note": "Rough board, colour keys, then the finished frame — the same pipeline for every scene in this package.",
+      "steps": [
+        "Write the beat in one sentence",
+        "Rough board: silhouette only, no faces",
+        "Colour key: two values, one accent",
+        "Style pass and paint over",
+        "Continuity check against the landmark list"
+      ],
+      "file": "behind-the-scenes/process-board.png"
+    },
+    {
+      "id": "lighting-study",
+      "title": "Lighting Study — One Rooftop, Three Lights",
+      "file": "behind-the-scenes/lighting-study.png",
+      "note": "The same composition lit three ways before a single frame was painted. Overcast for the quiet scenes, hard sunset for the confrontations, night practicals for the finale.",
+      "steps": [
+        "Block the geometry once",
+        "Light it three times, not repaint it three times",
+        "Pick the pass that serves the scene",
+        "Hand the chosen lighting rig to the background team"
+      ],
+      "image": "behind-the-scenes/lighting-study.png"
+    }
+  ],
+  "reference": [
+    {
+      "id": "drone-srodmiescie",
+      "title": "Drone Plate — Śródmieście",
+      "image": "reference/warsaw-city-centre-drone-plate.png",
+      "note": "The photographic plate the whole visual development package is built on: Palace of Culture, Varso Tower, the station hall, the roundabout and the tram tracks."
+    }
+  ],
+  "poster": {
+    "id": "poster-warsaw-five",
+    "title": "Season 01 Poster",
+    "file": "poster/poster-warsaw-five-vertical.png",
+    "note": "The one-sheet. Five kids on a rooftop, the city behind them, the wind doing the rest. Cropped from the same rooftop rig as the key art so the characters and the skyline stay consistent."
+  }
 }

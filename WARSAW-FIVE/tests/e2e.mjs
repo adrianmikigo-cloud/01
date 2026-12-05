@@ -109,28 +109,31 @@ check('names match data', JSON.stringify(names) === JSON.stringify(data.characte
 check('every character has an expression study', document.querySelectorAll('#profiles .expression-block').length === 5);
 check('expression studies have their own art', [...document.querySelectorAll('.expression-media img')].every((i) => !!i.getAttribute('src')));
 const propCards = document.querySelectorAll('#propGrid .prop-card');
-check('3 prop cards', propCards.length === 3, String(propCards.length));
+check('4 prop cards', propCards.length === 4, String(propCards.length));
 check('props are credited to owners', [...propCards].every((c) => c.querySelector('.prop-owner')?.textContent.trim()));
 check('poster rendered in hero', !!document.querySelector('#posterFrame img'));
+const vehCards = document.querySelectorAll('#vehicleGrid .vehicle-card');
+check('2 vehicle designs', vehCards.length === 2, String(vehCards.length));
+check('vehicles have their own art', [...document.querySelectorAll('.vehicle-media img')].every((i) => !!i.getAttribute('src')));
 
 /* ------------------------------- locations ------------------------------- */
 const locs = document.querySelectorAll('#locationGrid .location-card');
-check('6 location cards', locs.length === 6, String(locs.length));
+check('9 location cards', locs.length === 9, String(locs.length));
 check('every location has a name + role', [...locs].every((l) => l.querySelector('.location-name')?.textContent && l.querySelector('.location-role')?.textContent));
 
 /* --------------------------------- scenes -------------------------------- */
 const scenes = document.querySelectorAll('#sceneList .scene');
 const scenesReady = [...scenes].filter((s) => s.querySelector('img'));
 const scenesPending = [...scenes].filter((s) => s.querySelector('.is-pending'));
-check('5 scene illustrations', scenes.length === 5, String(scenes.length));
+check('7 scene illustrations', scenes.length === 7, String(scenes.length));
 check('no scene is left in production', scenesPending.length === 0, String(scenesPending.length) + ' pending');
 check(
   'every scene is its own separate file',
-  new Set(scenesReady.map((s) => s.querySelector('img').getAttribute('src'))).size === 5
+  new Set(scenesReady.map((s) => s.querySelector('img').getAttribute('src'))).size === 7
 );
 
 /* ----------------------------- development ------------------------------- */
-check('2 background plates', document.querySelectorAll('#backgroundGrid .plate-card').length === 2);
+check('3 background plates', document.querySelectorAll('#backgroundGrid .plate-card').length === 3);
 const styleCards = document.querySelectorAll('#styleGrid .style-card');
 check('10 style studies', styleCards.length === 10, String(styleCards.length));
 check(
@@ -141,7 +144,8 @@ check('2 concept art studies', document.querySelectorAll('#conceptGrid .duo-card
 check('concept art is all painted', document.querySelectorAll('#conceptGrid .is-pending').length === 0);
 check('no broken concept art images', [...document.querySelectorAll('#conceptGrid img')].every((i) => !!i.getAttribute('src')));
 check('reference plate present', document.querySelectorAll('#referenceBlock .reference-card').length === 1);
-check('process steps rendered', document.querySelectorAll('#processLayout .process-steps li').length === 5);
+check('2 behind-the-scenes entries', document.querySelectorAll('#processLayout .process-layout').length === 2);
+check('process steps rendered', document.querySelectorAll('#processLayout .process-steps li').length === 9);
 
 /* -------------------------------- gallery ------------------------------- */
 const tiles = document.querySelectorAll('#galleryGrid .tile');
@@ -182,7 +186,7 @@ document.querySelector('#lbClose').dispatchEvent(new window.MouseEvent('click', 
 await new Promise((r) => setTimeout(r, 320));
 
 /* --------------------------------- nav ---------------------------------- */
-check('7 nav links', document.querySelectorAll('#siteNav a').length === 7, String(document.querySelectorAll('#siteNav a').length));
+check('8 nav links', document.querySelectorAll('#siteNav a').length === 8, String(document.querySelectorAll('#siteNav a').length));
 check('nav toggle exists', !!document.querySelector('#navToggle'));
 document.querySelector('#navToggle').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 check('nav opens on mobile toggle', document.querySelector('#siteNav').classList.contains('is-open'));
