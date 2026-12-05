@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T00:17:07.471Z",
+  "generatedAt": "2026-12-05T10:32:52.335Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 35,
+    "totalDetected": 36,
     "publishedCount": 34,
-    "unpublishedCount": 1,
-    "thumbnailsCount": 35,
+    "unpublishedCount": 2,
+    "thumbnailsCount": 36,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -373,6 +373,252 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-02T00:14:53Z"
+    },
+    {
+      "folder": "LLGames",
+      "displayCode": "LLGAMES",
+      "title": "LLGames — Słoneczne Wzgórze · zabawa w przeglądarce",
+      "description": "LLGames to mała gra do zabawy dla dzieci w stylu Toca Boca: wybierz postać, zwiedzaj dom, ogród, miasteczko i plażę, dotykaj przedmiotów i zbieraj je do plecaka. Bez przegrywania i bez reklam.",
+      "url": "https://adrianmikigo-cloud.github.io/01/LLGames/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LLGames",
+      "thumbnail": "portfolio/thumbnails/LLGames.webp",
+      "thumbnailFallback": "portfolio/thumbnails/LLGames.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "PWA"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Zapisywanie danych",
+        "Odtwarzacz multimediów i sesji",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "chr/",
+          "type": "dir",
+          "fileCount": 16,
+          "sizeKB": 42,
+          "children": [
+            "bobo-radosc.svg",
+            "bobo-smiech.svg",
+            "bobo-smutek.svg",
+            "bobo-zdziwienie.svg",
+            "kiki-radosc.svg",
+            "kiki-smiech.svg",
+            "kiki-smutek.svg",
+            "kiki-zdziwienie.svg"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 21,
+          "children": [
+            "main.css"
+          ]
+        },
+        {
+          "name": "img/",
+          "type": "dir",
+          "fileCount": 6,
+          "sizeKB": 62,
+          "children": [
+            "apple-touch-icon.png",
+            "favicon.svg",
+            "icon-512.png",
+            "mapa.svg",
+            "og-image.jpg",
+            "og-image.svg"
+          ]
+        },
+        {
+          "name": "itm/",
+          "type": "dir",
+          "fileCount": 20,
+          "sizeKB": 8,
+          "children": [
+            "buty.svg",
+            "ciasto.svg",
+            "czapeczka.svg",
+            "garnek.svg",
+            "jablko.svg",
+            "konewka.svg",
+            "ksiazka.svg",
+            "kwiat.svg"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 31,
+          "children": [
+            "chr.js",
+            "itm.js",
+            "main.js",
+            "rms.js",
+            "wld.js"
+          ]
+        },
+        {
+          "name": "rms/",
+          "type": "dir",
+          "fileCount": 16,
+          "sizeKB": 112,
+          "children": [
+            "basen.svg",
+            "hustawka.svg",
+            "kuchnia.svg",
+            "lazienka.svg",
+            "lody.svg",
+            "muszle.svg",
+            "park.svg",
+            "piasek.svg"
+          ]
+        },
+        {
+          "name": "snd/",
+          "type": "dir",
+          "fileCount": 8,
+          "sizeKB": 61,
+          "children": [
+            "door.wav",
+            "drop.wav",
+            "happy.wav",
+            "pop.wav",
+            "splash.wav",
+            "step.wav",
+            "take.wav",
+            "tap.wav"
+          ]
+        },
+        {
+          "name": "tools/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 51,
+          "children": [
+            "gen.py",
+            "smoke.mjs"
+          ]
+        },
+        {
+          "name": "ui/",
+          "type": "dir",
+          "fileCount": 9,
+          "sizeKB": 3,
+          "children": [
+            "back.svg",
+            "bag.svg",
+            "close.svg",
+            "full.svg",
+            "home.svg",
+            "mute.svg",
+            "play.svg",
+            "sound.svg"
+          ]
+        },
+        {
+          "name": "404.html",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 9
+        },
+        {
+          "name": "manifest.webmanifest",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "package.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "PROMPT.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "robots.txt",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "sitemap.xml",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 1,
+        "jsFiles": 6,
+        "jsonFiles": 1,
+        "totalFiles": 91,
+        "totalSizeKB": 411,
+        "subpages": 2
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-05T10:32:05Z"
     },
     {
       "folder": "LokiStudio",
