@@ -1,0 +1,741 @@
+/* ==========================================================================
+   WARSAW FIVE — portfolio runtime
+   Vanilla ES module. Renders every section from assets/data/project.json and
+   drives the navigation, filters and lightbox. No dependencies.
+   ========================================================================== */
+
+const IMG = 'assets/img/';
+const THUMBS = 'assets/thumbs/';
+
+/** @type {any} */
+let DATA = null;
+/** @type {Record<string, {thumb:string,thumb2x:string,webp:string,width:number,height:number}>} */
+let MANIFEST = {};
+
+const $ = (sel, root = document) => /** @type {HTMLElement|null} */ (root.querySelector(sel));
+const $$ = (sel, root = document) => Array.from(root.querySelectorAll(sel));
+
+/* ---------- helpers ------------------------------------------------------ */
+
+const esc = (value) =>
+  String(value ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+
+/** Resolve an image key (e.g. "scenes/foo.png") to its derivatives. */
+function art(key) {
+  const clean = String(key).replace(/^assets\/img\//, '');
+  const m = MANIFEST[clean];
+  const base = clean.replace(/\.png$/i, '');
+  const fallback = {
+    src: IMG + clean,
+    thumb: THUMBS + base + '.webp',
+    thumb2x: THUMBS + base + '@2x.webp',
+    webp: 'assets/img-webp/' + base + '.webp',
+    width: 1600,
+    height: 900,
+  };
+  return { ...fallback, ...(m || {}) };
+}
+
+/**
+ * Responsive <picture> markup: WebP srcset for modern browsers, PNG as the
+ * fallback, explicit width/height so nothing shifts while loading.
+ *
+ * @param {string} key manifest key, e.g. "scenes/scene-01-night-tram-chase.png"
+ * @param {object} opts
+ */
+function picture(key, { alt = '', sizes = '100vw', loading = 'lazy', cls = '', priority = false } = {}) {
+  const a = art(key);
+  const w = a.width || 1600;
+  const h = a.height || 900;
+  const srcset = `${a.thumb} 720w, ${a.thumb2x} 1400w`;
+  return `<picture>
+      <source type="image/webp" srcset="${srcset}" sizes="${sizes}">
+      <img src="${a.src}" width="${w}" height="${h}" alt="${esc(alt)}"
+        loading="${priority ? 'eager' : loading}" decoding="async"
+        ${cls ? `class="${cls}"` : ''} data-full="${a.webp}">
+    </picture>`;
+}
+
+/**
+ * Inside <picture> the layout rules must target the img, and the wrapper must
+ * fill its frame.
+ */
+function fill(key, opts) {
+  return picture(key, { ...opts, cls: ((opts && opts.cls) || '') + ' fill' });
+}
+
+/** Build one gallery entry used by the lightbox. */
+function entry(key, title, caption, category) {
+  const a = art(key);
+  return {
+    key,
+    title,
+    caption,
+    category,
+    thumb: a.thumb,
+    thumb2x: a.thumb2x,
+    webp: a.webp,
+    src: a.src,
+    width: a.width,
+    height: a.height,
+  };
+}
+
+/* ---------- render: overview -------------------------------------------- */
+
+function renderOverview() {
+  $$('[data-bind]').forEach((el) => {
+    const key = el.dataset.bind;
+    if (key && DATA.project[key]) el.textContent = DATA.project[key];
+  });
+
+  const counts = [
+    ['Character designs', DATA.characters.length],
+    ['Portraits', DATA.characters.length],
+    ['Locations & environments', DATA.locations.length],
+    ['Scene illustrations', DATA.scenes.filter((s) => !s.pending).length],
+    ['Background plates', DATA.backgrounds.length],
+    ['Style studies', DATA.styles.length],
+    ['Concept art studies', DATA.conceptArt.filter((i) => !i.pending).length],
+  ];
+  const list = $('#insideList');
+  if (list) {
+    list.innerHTML = counts
+      .map(([label, n]) => `<li><span>${esc(label)}</span><b>${n}</b></li>`)
+      .join('');
+  }
+
+  const total = counts.reduce((sum, [, n]) => sum + n, 0) + DATA.reference.length;
+  const artCount = $('#artCount');
+  if (artCount) artCount.textContent = String(total);
+}
+
+/* ---------- render: characters ------------------------------------------ */
+
+function renderCharacters() {
+  const strip = $('#characterStrip');
+  const profiles = $('#profiles');
+  if (!strip || !profiles || !DATA) return;
+
+  strip.innerHTML = DATA.characters
+    .map((c, i) => {
+      return `<a class="strip-card reveal" href="#character-${esc(c.id)}" data-character="${esc(c.id)}"
+          aria-label="${esc(c.name)} — ${esc(c.role)}">
+          ${fill('characters/portraits/' + (c.slug || c.id) + '-portrait.png', {
+            alt: 'Portrait of ' + c.name,
+            sizes: '(max-width: 720px) 45vw, 20vw',
+          })}
+          <figcaption>
+            <span class="strip-name">${esc(c.shortName)}</span>
+            <span class="strip-role">${esc(c.role)}</span>
+          </figcaption>
+        </a>`;
+    })
+    .join('');
+
+  profiles.innerHTML = DATA.characters
+    .map((c, i) => {
+      const portrait = art('characters/portraits/' + (c.slug || c.id) + '-portrait.png');
+      const full = art('characters/full-body/' + (c.slug || c.id) + '-full-body.png');
+      const traits = (c.traits || [])
+        .map((t) => `<div><dt>${esc(t.label)}</dt><dd>${esc(t.value)}</dd></div>`)
+        .join('');
+      const palette = (c.palette || []).map((p) => `<i style="background:${esc(p)}" title="${esc(p)}"></i>`).join('');
+
+      return `<article class="profile reveal" id="character-${esc(c.id)}">
+        <div class="profile-media">
+          <div class="profile-pair">
+            <figure class="media-frame" data-art="portrait:${esc(c.id)}" tabindex="0" role="button"
+              aria-label="View ${esc(c.name)} portrait full size">
+              ${fill('characters/portraits/' + (c.slug || c.id) + '-portrait.png', {
+                alt: 'Character portrait of ' + c.name + ', ' + c.role,
+                sizes: '(max-width: 900px) 45vw, 22vw',
+              })}
+              <span class="media-tag">Portrait</span>
+            </figure>
+            <figure class="media-frame" data-art="body:${esc(c.id)}" tabindex="0" role="button"
+              aria-label="View ${esc(c.name)} full-body design full size">
+              ${fill('characters/full-body/' + (c.slug || c.id) + '-full-body.png', {
+                alt: 'Full-body character design of ' + c.name,
+                sizes: '(max-width: 900px) 45vw, 22vw',
+              })}
+              <span class="media-tag">Full body</span>
+            </figure>
+          </div>
+        </div>
+        <div class="profile-body">
+          <p class="profile-index">${String(i + 1).padStart(2, '0')} — ${esc(c.district)}</p>
+          <h3 class="profile-name">${esc(c.name)}</h3>
+          <p class="profile-role">${esc(c.role)} · ${esc(c.age)} years old</p>
+          <p class="profile-epithet">${esc(c.epithet)}</p>
+          <p class="profile-bio">${esc(c.bio)}</p>
+          <dl class="trait-grid">${traits}</dl>
+          <div class="profile-foot">
+            <div class="palette" aria-label="Character colour palette">${palette}</div>
+            <span class="profile-tier">${esc(c.voice)}</span>
+          </div>
+        </div>
+      </article>`;
+    })
+    .join('');
+}
+
+/* ---------- render: locations ------------------------------------------- */
+
+function renderLocations() {
+  const grid = $('#locationGrid');
+  if (!grid) return;
+  grid.innerHTML = DATA.locations
+    .map((l) => {
+      return `<article class="location-card reveal">
+        <div class="location-media" data-art="location:${esc(l.id)}" tabindex="0" role="button"
+          aria-label="View ${esc(l.name)} full size">
+          ${fill('locations/' + l.file, {
+            alt: l.name + ', ' + l.district + ', Warsaw',
+            sizes: '(max-width: 720px) 92vw, (max-width: 1080px) 46vw, 32vw',
+          })}
+        </div>
+        <div class="location-body">
+          <p class="location-district">${esc(l.district)}</p>
+          <h3 class="location-name">${esc(l.name)}</h3>
+          <p class="location-role">${esc(l.role)}</p>
+          <p class="location-text">${esc(l.text)}</p>
+        </div>
+      </article>`;
+    })
+    .join('');
+}
+
+/* ---------- render: scenes ---------------------------------------------- */
+
+function renderScenes() {
+  const list = $('#sceneList');
+  if (!list) return;
+  list.innerHTML = DATA.scenes
+    .map((s, i) => {
+      return `<article class="scene reveal">
+        ${
+          s.pending
+            ? `<div class="scene-media is-pending" aria-label="${esc(s.title)} — illustration in production">
+                 <div class="pending-slot">
+                   <span class="pending-tag">In production</span>
+                   <p class="pending-text">${esc(s.title)}</p>
+                   <p class="pending-note">This frame is still in the paint queue.</p>
+                 </div>
+               </div>`
+            : `<div class="scene-media" data-art="scene:${esc(s.id)}" tabindex="0" role="button"
+                 aria-label="View the illustration ${esc(s.title)} full size">
+                 ${fill('scenes/' + s.file, {
+                   alt: s.title + ' — ' + s.caption,
+                   sizes: '(max-width: 900px) 92vw, 55vw',
+                 })}
+               </div>`
+        }
+        <div class="scene-body">
+          <span class="scene-num" aria-hidden="true">${String(i + 1).padStart(2, '0')}</span>
+          <p class="scene-act">${esc(s.act)} · Scene ${i + 1}</p>
+          <h3 class="scene-title">${esc(s.title)}</h3>
+          <p class="scene-caption">${esc(s.caption)}</p>
+        </div>
+      </article>`;
+    })
+    .join('');
+}
+
+/* ---------- render: illustrations & concept art ------------------------- */
+
+function renderDuo(target, items, folder, category, tag) {
+  const grid = $(target);
+  if (!grid) return;
+  grid.innerHTML = items
+    .map((item) => {
+      const media = item.pending
+        ? `<div class="duo-media is-pending" aria-label="${esc(item.title)} — in production">
+             <div class="pending-slot">
+               <span class="pending-tag">In production</span>
+               <p class="pending-text">${esc(item.title)}</p>
+             </div>
+           </div>`
+        : `<div class="duo-media" data-art="${esc(category)}:${esc(item.id)}" tabindex="0" role="button"
+             aria-label="View ${esc(item.title)} full size">
+             ${fill(folder + item.id + '.png', {
+               alt: item.title,
+               sizes: '(max-width: 720px) 92vw, 46vw',
+             })}
+           </div>`;
+      return `<article class="duo-card reveal">
+        ${media}
+        <div class="duo-body">
+          <p class="eyebrow" style="margin-bottom:.35rem">${esc(tag)}</p>
+          <h3 class="duo-title">${esc(item.title)}</h3>
+          <p class="duo-note">${esc(item.note)}</p>
+        </div>
+      </article>`;
+    })
+    .join('');
+}
+
+function renderBackgrounds() {
+  const grid = $('#backgroundGrid');
+  if (!grid) return;
+  grid.innerHTML = DATA.backgrounds
+    .map((b) => {
+      return `<article class="plate-card reveal">
+        <div class="plate-media" data-art="background:${esc(b.id)}" tabindex="0" role="button"
+          aria-label="View ${esc(b.title)} full size">
+          ${fill('backgrounds/' + b.file, {
+            alt: b.title,
+            sizes: '(max-width: 900px) 92vw, 48vw',
+          })}
+        </div>
+        <div class="plate-body">
+          <div class="plate-head">
+            <h3 class="plate-title">${esc(b.title)}</h3>
+            <span class="plate-mode">Seamless reuse</span>
+          </div>
+          <p class="plate-note">${esc(b.note)}</p>
+        </div>
+      </article>`;
+    })
+    .join('');
+}
+
+function renderStyles() {
+  const grid = $('#styleGrid');
+  if (!grid) return;
+  grid.innerHTML = DATA.styles
+    .map((s, i) => {
+      return `<figure class="style-card reveal">
+        <button class="style-media" type="button" data-art="style:${esc(s.id)}"
+          aria-label="Open style study ${esc(s.title)} full size">
+          ${fill('styles/' + s.id + '.png', {
+            alt: s.title + ' rendering of Śródmieście, Warsaw',
+            sizes: '(max-width: 720px) 92vw, (max-width: 1080px) 46vw, 31vw',
+          })}
+          <span class="style-badge">${String(i + 1).padStart(2, '0')}</span>
+        </button>
+        <figcaption class="style-body">
+          <h3 class="style-title">${esc(s.title)}</h3>
+          <p class="style-note">${esc(s.note)}</p>
+        </figcaption>
+      </figure>`;
+    })
+    .join('');
+}
+
+function renderReference() {
+  const block = $('#referenceBlock');
+  if (!block) return;
+  block.innerHTML = DATA.reference
+    .map((r) => {
+      return `<div class="reference-card reveal">
+        <div class="reference-media" data-art="reference:${esc(r.id)}" tabindex="0" role="button"
+          aria-label="View ${esc(r.title)} full size">
+          ${fill('reference/' + r.id + '.png', {
+            alt: r.title,
+            sizes: '(max-width: 900px) 92vw, 55vw',
+          })}
+        </div>
+        <div class="reference-body">
+          <p class="reference-tag">Reference plate</p>
+          <h3 class="reference-title">${esc(r.title)}</h3>
+          <p class="reference-note">${esc(r.note)}</p>
+        </div>
+      </div>`;
+    })
+    .join('');
+}
+
+function renderProcess() {
+  const layout = $('#processLayout');
+  if (!layout) return;
+  const item = DATA.behindTheScenes[0];
+  if (!item) return;
+  layout.innerHTML = `
+    <div class="process-media" data-art="bts:${esc(item.id)}" tabindex="0" role="button"
+      aria-label="View ${esc(item.title)} full size">
+      ${fill('behind-the-scenes/' + item.id + '.png', {
+        alt: item.title,
+        sizes: '(max-width: 900px) 92vw, 58vw',
+      })}
+    </div>
+    <div class="process-body">
+      <h3 class="duo-title">${esc(item.title)}</h3>
+      <p class="duo-note" style="margin-top:.6rem">${esc(item.note)}</p>
+      <ol class="process-steps" style="margin-top:1.25rem">
+        ${item.steps.map((s) => `<li><span>${esc(s)}</span></li>`).join('')}
+      </ol>
+      <p class="process-note">
+        Each finished image in this package went through the same five-step pass, and every one is a single
+        standalone illustration — never a sheet or a collage.
+      </p>
+    </div>`;
+}
+
+/* ---------- render: gallery --------------------------------------------- */
+
+/** Every piece in the package, in one flat list for the gallery + lightbox. */
+function buildIndex() {
+  const out = [];
+  const push = (key, title, caption, category) => out.push(entry(key, title, caption, category));
+
+  DATA.characters.forEach((c) => {
+    push('characters/portraits/' + (c.slug || c.id) + '-portrait.png', c.name + ' — Portrait', c.role + ' · ' + c.epithet, 'Characters');
+    push('characters/full-body/' + (c.slug || c.id) + '-full-body.png', c.name + ' — Full Body', 'Character design, full figure', 'Characters');
+  });
+  DATA.locations.forEach((l) => push('locations/' + l.file, l.name, l.district + ' · ' + l.role, 'Locations'));
+  DATA.scenes.filter((s) => !s.pending).forEach((s) => push('scenes/' + s.file, s.title, s.act + ' · ' + s.caption, 'Scenes'));
+  (DATA.backgrounds || []).forEach((i) => push('backgrounds/' + i.file, i.title, i.note, 'Backgrounds'));
+  (DATA.styles || []).forEach((i) => push('styles/' + i.id + '.png', i.title, i.note, 'Styles'));
+  DATA.conceptArt.filter((i) => !i.pending).forEach((i) => push('concept-art/' + i.id + '.png', i.title, i.note, 'Concept art'));
+  DATA.behindTheScenes.forEach((i) => push('behind-the-scenes/' + i.id + '.png', i.title, i.note, 'Process'));
+  DATA.reference.forEach((i) => push('reference/' + i.id + '.png', i.title, i.note, 'Reference'));
+  push('cover/key-art-warsaw-dusk.png', 'Key Art — Warsaw at Dusk', 'Main series key art', 'Cover');
+  return out;
+}
+
+/** @type {ReturnType<typeof buildIndex>} */
+let INDEX = [];
+
+function renderGallery() {
+  INDEX = buildIndex();
+  const grid = $('#galleryGrid');
+  const bar = $('#filterBar');
+  if (!grid || !bar) return;
+
+  const cats = ['All', ...Array.from(new Set(INDEX.map((i) => i.category)))];
+  bar.innerHTML = cats
+    .map(
+      (c) =>
+        `<button class="filter-btn" type="button" data-cat="${esc(c)}" aria-pressed="${c === 'All'}">${esc(c)}</button>`
+    )
+    .join('');
+
+  grid.innerHTML = INDEX.map((item, i) => {
+    const alt = item.title + (item.caption ? ' — ' + item.caption : '');
+    return `<button class="tile" type="button" data-index="${i}" data-cat="${esc(item.category)}"
+        aria-label="Open ${esc(item.title)} full size">
+        ${picture(item.key, { alt, sizes: '(max-width: 720px) 92vw, 24vw' })}
+        <span class="tile-cap">${esc(item.title)}</span>
+      </button>`;
+  }).join('');
+
+  bar.addEventListener('click', (e) => {
+    const btn = /** @type {HTMLElement} */ (e.target).closest('.filter-btn');
+    if (!btn) return;
+    const cat = btn.dataset.cat;
+    $$('.filter-btn', bar).forEach((b) => b.setAttribute('aria-pressed', String(b === btn)));
+    let shown = 0;
+    $$('.tile', grid).forEach((tile) => {
+      const match = cat === 'All' || tile.dataset.cat === cat;
+      tile.hidden = !match;
+      if (match) shown++;
+    });
+    const empty = $('#galleryEmpty');
+    if (empty) empty.hidden = shown > 0;
+  });
+}
+
+/* ---------- lightbox ---------------------------------------------------- */
+
+const LB = {
+  open: false,
+  index: 0,
+  items: /** @type {any[]} */ ([]),
+  lastFocus: /** @type {HTMLElement|null} */ (null),
+};
+
+function lbEls() {
+  return {
+    box: $('#lightbox'),
+    img: /** @type {HTMLImageElement|null} */ ($('#lbImage')),
+    title: $('#lbTitle'),
+    caption: $('#lbCaption'),
+    foot: $('#lbFoot'),
+    download: /** @type {HTMLAnchorElement|null} */ ($('#lbDownload')),
+  };
+}
+
+function lbShow(i) {
+  const { img, title, caption, foot, download } = lbEls();
+  if (!img || !LB.items.length) return;
+  LB.index = (i + LB.items.length) % LB.items.length;
+  const item = LB.items[LB.index];
+  img.src = item.webp;
+  img.srcset = `${item.thumb} 720w, ${item.thumb2x} 1400w`;
+  img.sizes = '92vw';
+  img.width = item.width;
+  img.height = item.height;
+  img.alt = item.title + (item.caption ? ' — ' + item.caption : '');
+  if (title) title.textContent = item.title;
+  if (caption) caption.textContent = item.caption || '';
+  if (foot) foot.textContent = `${LB.index + 1} / ${LB.items.length} · ${item.category}`;
+  if (download) {
+    download.href = item.webp;
+    download.download = item.webp.split('/').pop() || 'image.webp';
+  }
+}
+
+function lbOpen(items, index) {
+  const { box } = lbEls();
+  if (!box) return;
+  LB.items = items;
+  LB.lastFocus = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+  box.hidden = false;
+  document.body.classList.add('is-locked');
+  lbShow(index);
+  requestAnimationFrame(() => box.classList.add('is-open'));
+  LB.open = true;
+  $('#lbClose')?.focus();
+}
+
+function lbClose() {
+  const { box } = lbEls();
+  if (!box || !LB.open) return;
+  LB.open = false;
+  box.classList.remove('is-open');
+  document.body.classList.remove('is-locked');
+  const done = () => {
+    box.hidden = true;
+    LB.lastFocus?.focus();
+  };
+  const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (reduced) done();
+  else setTimeout(done, 220);
+}
+
+function lbStep(dir) {
+  lbShow(LB.index + dir);
+}
+
+/** Resolve a data-art token ("portrait:zosia") to { items, index, title }. */
+function collectionFor(token) {
+  const [kind, id] = token.split(':');
+  const c = DATA.characters.find((x) => x.id === id);
+  const loc = DATA.locations.find((x) => x.id === id);
+  const sc = DATA.scenes.find((x) => x.id === id);
+  const ca = DATA.conceptArt.find((x) => x.id === id);
+  const bt = DATA.behindTheScenes.find((x) => x.id === id);
+  const rf = DATA.reference.find((x) => x.id === id);
+
+  if (kind === 'portrait' && c) {
+    return {
+      items: [
+        entry('characters/portraits/' + (c.slug || c.id) + '-portrait.png', c.name + ' — Portrait', c.role, 'Characters'),
+        entry('characters/full-body/' + (c.slug || c.id) + '-full-body.png', c.name + ' — Full Body', 'Character design, full figure', 'Characters'),
+      ],
+      index: 0,
+    };
+  }
+  if (kind === 'body' && c) {
+    return {
+      items: [
+        entry('characters/portraits/' + (c.slug || c.id) + '-portrait.png', c.name + ' — Portrait', c.role, 'Characters'),
+        entry('characters/full-body/' + (c.slug || c.id) + '-full-body.png', c.name + ' — Full Body', 'Character design, full figure', 'Characters'),
+      ],
+      index: 1,
+    };
+  }
+  if (kind === 'location' && loc) return { items: [entry('locations/' + loc.file, loc.name, loc.district + ' · ' + loc.role, 'Locations')], index: 0 };
+  if (kind === 'scene' && sc) return { items: [entry('scenes/' + sc.file, sc.title, sc.act + ' · ' + sc.caption, 'Scenes')], index: 0 };
+  if (kind === 'concept' && ca) return { items: [entry('concept-art/' + ca.id + '.png', ca.title, ca.note, 'Concept art')], index: 0 };
+  if (kind === 'bts' && bt) return { items: [entry('behind-the-scenes/' + bt.id + '.png', bt.title, bt.note, 'Process')], index: 0 };
+  const bg = (DATA.backgrounds || []).find((x) => x.id === id);
+  const st = (DATA.styles || []).find((x) => x.id === id);
+  if (kind === 'background' && bg) return { items: [entry('backgrounds/' + bg.file, bg.title, 'Background plate', 'Backgrounds')], index: 0 };
+  if (kind === 'style' && st) {
+    const items = DATA.styles.map((x) =>
+      entry('styles/' + x.id + '.png', x.title, 'Style study · Śródmieście', 'Styles')
+    );
+    return { items, index: DATA.styles.findIndex((x) => x.id === id) };
+  }
+  if (kind === 'reference' && rf) return { items: [entry('reference/' + rf.id + '.png', rf.title, rf.note, 'Reference')], index: 0 };
+  return { items: [], index: 0 };
+}
+
+function wireLightbox() {
+  document.addEventListener('click', (e) => {
+    const target = /** @type {HTMLElement} */ (e.target);
+
+    const tile = target.closest('.tile');
+    if (tile) {
+      e.preventDefault();
+      const i = Number(tile.dataset.index);
+      const visible = INDEX.filter((item) => {
+        const cat = tile.getAttribute('data-cat');
+        const pressed = $('.filter-btn[aria-pressed="true"]');
+        const active = pressed?.dataset.cat || 'All';
+        return active === 'All' || item.category === active || cat === active;
+      });
+      const idx = visible.findIndex((item) => item === INDEX[i]);
+      lbOpen(visible.length ? visible : INDEX, idx >= 0 ? idx : 0);
+      return;
+    }
+
+    const artEl = target.closest('[data-art]');
+    if (artEl) {
+      e.preventDefault();
+      const { items, index } = collectionFor(artEl.dataset.art || '');
+      if (items.length) lbOpen(items, index);
+      return;
+    }
+
+    if (target.closest('#lbClose') || target.id === 'lightbox') {
+      lbClose();
+      return;
+    }
+    if (target.closest('#lbPrev')) {
+      lbStep(-1);
+      return;
+    }
+    if (target.closest('#lbNext')) {
+      lbStep(1);
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (!LB.open) return;
+    if (e.key === 'Escape') {
+      e.preventDefault();
+      lbClose();
+    } else if (e.key === 'ArrowLeft') {
+      e.preventDefault();
+      lbStep(-1);
+    } else if (e.key === 'ArrowRight') {
+      e.preventDefault();
+      lbStep(1);
+    }
+  });
+
+  // Keyboard activation for the figure-style triggers
+  document.addEventListener('keydown', (e) => {
+    if (e.key !== 'Enter' && e.key !== ' ') return;
+    const el = document.activeElement;
+    if (el && el.matches('[data-art]')) {
+      e.preventDefault();
+      const { items, index } = collectionFor(/** @type {HTMLElement} */ (el).dataset.art || '');
+      if (items.length) lbOpen(items, index);
+    }
+  });
+}
+
+/* ---------- nav, sticky header, reveals --------------------------------- */
+
+function wireNav() {
+  const header = $('#siteHeader');
+  const nav = $('#siteNav');
+  const toggle = $('#navToggle');
+
+  const onScroll = () => {
+    if (header) header.classList.toggle('is-stuck', window.scrollY > 24);
+  };
+  onScroll();
+  window.addEventListener('scroll', onScroll, { passive: true });
+
+  toggle?.addEventListener('click', () => {
+    const open = toggle.getAttribute('aria-expanded') === 'true';
+    toggle.setAttribute('aria-expanded', String(!open));
+    nav?.classList.toggle('is-open', !open);
+  });
+
+  nav?.addEventListener('click', (e) => {
+    if (!(e.target instanceof HTMLElement) || !e.target.closest('a')) return;
+    nav.classList.remove('is-open');
+    toggle?.setAttribute('aria-expanded', 'false');
+  });
+
+  // Character strip → profile anchors (with offset handled by CSS scroll-margin)
+  $$('[data-character]').forEach((link) => {
+    link.addEventListener('click', () => {
+      nav?.classList.remove('is-open');
+      toggle?.setAttribute('aria-expanded', 'false');
+    });
+  });
+
+  // Active section in the nav
+  const links = $$('#siteNav a');
+  const sections = links
+    .map((a) => document.querySelector(a.getAttribute('href') || ''))
+    .filter(Boolean);
+  if ('IntersectionObserver' in window && sections.length) {
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((en) => {
+          if (!en.isIntersecting) return;
+          links.forEach((a) => a.classList.toggle('is-active', a.getAttribute('href') === '#' + en.target.id));
+        });
+      },
+      { rootMargin: '-45% 0px -50% 0px', threshold: 0 }
+    );
+    sections.forEach((s) => io.observe(s));
+  }
+}
+
+function wireReveals() {
+  const els = $$('.reveal');
+  if (!('IntersectionObserver' in window)) {
+    els.forEach((el) => el.classList.add('is-visible'));
+    return;
+  }
+  const io = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((en) => {
+        if (en.isIntersecting) {
+          en.target.classList.add('is-visible');
+          io.unobserve(en.target);
+        }
+      });
+    },
+    { rootMargin: '0px 0px -8% 0px', threshold: 0.05 }
+  );
+  els.forEach((el) => io.observe(el));
+}
+
+/* ---------- boot -------------------------------------------------------- */
+
+async function boot() {
+  const year = new Date().getFullYear();
+  const y1 = $('#year');
+  const y2 = $('#year2');
+  if (y1) y1.textContent = String(year);
+  if (y2) y2.textContent = String(year);
+
+  try {
+    const [dataRes, manifestRes] = await Promise.all([
+      fetch('assets/data/project.json', { cache: 'no-cache' }),
+      fetch('assets/js/image-manifest.json', { cache: 'no-cache' }),
+    ]);
+    if (!dataRes.ok) throw new Error('project.json ' + dataRes.status);
+    DATA = await dataRes.json();
+    MANIFEST = manifestRes.ok ? await manifestRes.json() : {};
+  } catch (err) {
+    console.error('[warsaw-five] failed to load data', err);
+    const main = $('#main');
+    if (main) {
+      const note = document.createElement('p');
+      note.className = 'wrap';
+      note.style.color = 'var(--ink-mute)';
+      note.textContent = 'Project data could not be loaded. If you opened this file directly, serve it over HTTP instead.';
+      main.prepend(note);
+    }
+    return;
+  }
+
+  renderOverview();
+  renderCharacters();
+  renderLocations();
+  renderScenes();
+  renderBackgrounds();
+  renderStyles();
+  renderDuo('#conceptGrid', DATA.conceptArt, 'concept-art/', 'concept', 'Concept');
+  renderReference();
+  renderProcess();
+  renderGallery();
+
+  wireNav();
+  wireLightbox();
+  wireReveals();
+  document.body.dataset.ready = 'true';
+}
+
+boot();

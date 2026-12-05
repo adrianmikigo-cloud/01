@@ -1,0 +1,250 @@
+{
+  "backgrounds/background-rooftop-parapet-plate.png": {
+    "src": "assets/img/backgrounds/background-rooftop-parapet-plate.png",
+    "thumb": "assets/thumbs/backgrounds/background-rooftop-parapet-plate.webp",
+    "thumb2x": "assets/thumbs/backgrounds/background-rooftop-parapet-plate@2x.webp",
+    "webp": "assets/img-webp/backgrounds/background-rooftop-parapet-plate.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "backgrounds/background-workshop-interior-plate.png": {
+    "src": "assets/img/backgrounds/background-workshop-interior-plate.png",
+    "thumb": "assets/thumbs/backgrounds/background-workshop-interior-plate.webp",
+    "thumb2x": "assets/thumbs/backgrounds/background-workshop-interior-plate@2x.webp",
+    "webp": "assets/img-webp/backgrounds/background-workshop-interior-plate.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "behind-the-scenes/process-board.png": {
+    "src": "assets/img/behind-the-scenes/process-board.png",
+    "thumb": "assets/thumbs/behind-the-scenes/process-board.webp",
+    "thumb2x": "assets/thumbs/behind-the-scenes/process-board@2x.webp",
+    "webp": "assets/img-webp/behind-the-scenes/process-board.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/full-body/antek-zielinski-full-body.png": {
+    "src": "assets/img/characters/full-body/antek-zielinski-full-body.png",
+    "thumb": "assets/thumbs/characters/full-body/antek-zielinski-full-body.webp",
+    "thumb2x": "assets/thumbs/characters/full-body/antek-zielinski-full-body@2x.webp",
+    "webp": "assets/img-webp/characters/full-body/antek-zielinski-full-body.webp",
+    "width": 614,
+    "height": 768
+  },
+  "characters/full-body/kuba-nowak-full-body.png": {
+    "src": "assets/img/characters/full-body/kuba-nowak-full-body.png",
+    "thumb": "assets/thumbs/characters/full-body/kuba-nowak-full-body.webp",
+    "thumb2x": "assets/thumbs/characters/full-body/kuba-nowak-full-body@2x.webp",
+    "webp": "assets/img-webp/characters/full-body/kuba-nowak-full-body.webp",
+    "width": 614,
+    "height": 768
+  },
+  "characters/full-body/mila-kowalczyk-full-body.png": {
+    "src": "assets/img/characters/full-body/mila-kowalczyk-full-body.png",
+    "thumb": "assets/thumbs/characters/full-body/mila-kowalczyk-full-body.webp",
+    "thumb2x": "assets/thumbs/characters/full-body/mila-kowalczyk-full-body@2x.webp",
+    "webp": "assets/img-webp/characters/full-body/mila-kowalczyk-full-body.webp",
+    "width": 768,
+    "height": 960
+  },
+  "characters/full-body/nina-sokolowska-full-body.png": {
+    "src": "assets/img/characters/full-body/nina-sokolowska-full-body.png",
+    "thumb": "assets/thumbs/characters/full-body/nina-sokolowska-full-body.webp",
+    "thumb2x": "assets/thumbs/characters/full-body/nina-sokolowska-full-body@2x.webp",
+    "webp": "assets/img-webp/characters/full-body/nina-sokolowska-full-body.webp",
+    "width": 768,
+    "height": 960
+  },
+  "characters/full-body/zosia-wisniewska-full-body.png": {
+    "src": "assets/img/characters/full-body/zosia-wisniewska-full-body.png",
+    "thumb": "assets/thumbs/characters/full-body/zosia-wisniewska-full-body.webp",
+    "thumb2x": "assets/thumbs/characters/full-body/zosia-wisniewska-full-body@2x.webp",
+    "webp": "assets/img-webp/characters/full-body/zosia-wisniewska-full-body.webp",
+    "width": 768,
+    "height": 960
+  },
+  "characters/portraits/antek-zielinski-portrait.png": {
+    "src": "assets/img/characters/portraits/antek-zielinski-portrait.png",
+    "thumb": "assets/thumbs/characters/portraits/antek-zielinski-portrait.webp",
+    "thumb2x": "assets/thumbs/characters/portraits/antek-zielinski-portrait@2x.webp",
+    "webp": "assets/img-webp/characters/portraits/antek-zielinski-portrait.webp",
+    "width": 614,
+    "height": 768
+  },
+  "characters/portraits/kuba-nowak-portrait.png": {
+    "src": "assets/img/characters/portraits/kuba-nowak-portrait.png",
+    "thumb": "assets/thumbs/characters/portraits/kuba-nowak-portrait.webp",
+    "thumb2x": "assets/thumbs/characters/portraits/kuba-nowak-portrait@2x.webp",
+    "webp": "assets/img-webp/characters/portraits/kuba-nowak-portrait.webp",
+    "width": 614,
+    "height": 768
+  },
+  "characters/portraits/mila-kowalczyk-portrait.png": {
+    "src": "assets/img/characters/portraits/mila-kowalczyk-portrait.png",
+    "thumb": "assets/thumbs/characters/portraits/mila-kowalczyk-portrait.webp",
+    "thumb2x": "assets/thumbs/characters/portraits/mila-kowalczyk-portrait@2x.webp",
+    "webp": "assets/img-webp/characters/portraits/mila-kowalczyk-portrait.webp",
+    "width": 768,
+    "height": 960
+  },
+  "characters/portraits/nina-sokolowska-portrait.png": {
+    "src": "assets/img/characters/portraits/nina-sokolowska-portrait.png",
+    "thumb": "assets/thumbs/characters/portraits/nina-sokolowska-portrait.webp",
+    "thumb2x": "assets/thumbs/characters/portraits/nina-sokolowska-portrait@2x.webp",
+    "webp": "assets/img-webp/characters/portraits/nina-sokolowska-portrait.webp",
+    "width": 768,
+    "height": 960
+  },
+  "characters/portraits/zosia-wisniewska-portrait.png": {
+    "src": "assets/img/characters/portraits/zosia-wisniewska-portrait.png",
+    "thumb": "assets/thumbs/characters/portraits/zosia-wisniewska-portrait.webp",
+    "thumb2x": "assets/thumbs/characters/portraits/zosia-wisniewska-portrait@2x.webp",
+    "webp": "assets/img-webp/characters/portraits/zosia-wisniewska-portrait.webp",
+    "width": 768,
+    "height": 960
+  },
+  "cover/key-art-warsaw-dusk.png": {
+    "src": "assets/img/cover/key-art-warsaw-dusk.png",
+    "thumb": "assets/thumbs/cover/key-art-warsaw-dusk.webp",
+    "thumb2x": "assets/thumbs/cover/key-art-warsaw-dusk@2x.webp",
+    "webp": "assets/img-webp/cover/key-art-warsaw-dusk.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-centrum-metro-station-night.png": {
+    "src": "assets/img/locations/location-centrum-metro-station-night.png",
+    "thumb": "assets/thumbs/locations/location-centrum-metro-station-night.webp",
+    "thumb2x": "assets/thumbs/locations/location-centrum-metro-station-night@2x.webp",
+    "webp": "assets/img-webp/locations/location-centrum-metro-station-night.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-ochota-athletics-track-dawn.png": {
+    "src": "assets/img/locations/location-ochota-athletics-track-dawn.png",
+    "thumb": "assets/thumbs/locations/location-ochota-athletics-track-dawn.webp",
+    "thumb2x": "assets/thumbs/locations/location-ochota-athletics-track-dawn@2x.webp",
+    "webp": "assets/img-webp/locations/location-ochota-athletics-track-dawn.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-palace-of-culture-dusk.png": {
+    "src": "assets/img/locations/location-palace-of-culture-dusk.png",
+    "thumb": "assets/thumbs/locations/location-palace-of-culture-dusk.webp",
+    "thumb2x": "assets/thumbs/locations/location-palace-of-culture-dusk@2x.webp",
+    "webp": "assets/img-webp/locations/location-palace-of-culture-dusk.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-praga-rooftops-night.png": {
+    "src": "assets/img/locations/location-praga-rooftops-night.png",
+    "thumb": "assets/thumbs/locations/location-praga-rooftops-night.webp",
+    "thumb2x": "assets/thumbs/locations/location-praga-rooftops-night@2x.webp",
+    "webp": "assets/img-webp/locations/location-praga-rooftops-night.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-srodmiescie-courtyard-rain.png": {
+    "src": "assets/img/locations/location-srodmiescie-courtyard-rain.png",
+    "thumb": "assets/thumbs/locations/location-srodmiescie-courtyard-rain.webp",
+    "thumb2x": "assets/thumbs/locations/location-srodmiescie-courtyard-rain@2x.webp",
+    "webp": "assets/img-webp/locations/location-srodmiescie-courtyard-rain.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-vistula-boulevards-golden-hour.png": {
+    "src": "assets/img/locations/location-vistula-boulevards-golden-hour.png",
+    "thumb": "assets/thumbs/locations/location-vistula-boulevards-golden-hour.webp",
+    "thumb2x": "assets/thumbs/locations/location-vistula-boulevards-golden-hour@2x.webp",
+    "webp": "assets/img-webp/locations/location-vistula-boulevards-golden-hour.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "reference/drone-srodmiescie.png": {
+    "src": "assets/img/reference/drone-srodmiescie.png",
+    "thumb": "assets/thumbs/reference/drone-srodmiescie.webp",
+    "thumb2x": "assets/thumbs/reference/drone-srodmiescie@2x.webp",
+    "webp": "assets/img-webp/reference/drone-srodmiescie.webp",
+    "width": 1780,
+    "height": 1186
+  },
+  "styles/style-01-japanese-anime.png": {
+    "src": "assets/img/styles/style-01-japanese-anime.png",
+    "thumb": "assets/thumbs/styles/style-01-japanese-anime.webp",
+    "thumb2x": "assets/thumbs/styles/style-01-japanese-anime@2x.webp",
+    "webp": "assets/img-webp/styles/style-01-japanese-anime.webp",
+    "width": 1376,
+    "height": 768
+  },
+  "styles/style-02-hand-drawn-pencil-ink.png": {
+    "src": "assets/img/styles/style-02-hand-drawn-pencil-ink.png",
+    "thumb": "assets/thumbs/styles/style-02-hand-drawn-pencil-ink.webp",
+    "thumb2x": "assets/thumbs/styles/style-02-hand-drawn-pencil-ink@2x.webp",
+    "webp": "assets/img-webp/styles/style-02-hand-drawn-pencil-ink.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-03-stylized-3d-animation.png": {
+    "src": "assets/img/styles/style-03-stylized-3d-animation.png",
+    "thumb": "assets/thumbs/styles/style-03-stylized-3d-animation.webp",
+    "thumb2x": "assets/thumbs/styles/style-03-stylized-3d-animation@2x.webp",
+    "webp": "assets/img-webp/styles/style-03-stylized-3d-animation.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-04-realistic-digital-painting.png": {
+    "src": "assets/img/styles/style-04-realistic-digital-painting.png",
+    "thumb": "assets/thumbs/styles/style-04-realistic-digital-painting.webp",
+    "thumb2x": "assets/thumbs/styles/style-04-realistic-digital-painting@2x.webp",
+    "webp": "assets/img-webp/styles/style-04-realistic-digital-painting.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-05-comic-book-graphic-novel.png": {
+    "src": "assets/img/styles/style-05-comic-book-graphic-novel.png",
+    "thumb": "assets/thumbs/styles/style-05-comic-book-graphic-novel.webp",
+    "thumb2x": "assets/thumbs/styles/style-05-comic-book-graphic-novel@2x.webp",
+    "webp": "assets/img-webp/styles/style-05-comic-book-graphic-novel.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-06-watercolour-architectural.png": {
+    "src": "assets/img/styles/style-06-watercolour-architectural.png",
+    "thumb": "assets/thumbs/styles/style-06-watercolour-architectural.webp",
+    "thumb2x": "assets/thumbs/styles/style-06-watercolour-architectural@2x.webp",
+    "webp": "assets/img-webp/styles/style-06-watercolour-architectural.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-07-unreal-engine-5-environment.png": {
+    "src": "assets/img/styles/style-07-unreal-engine-5-environment.png",
+    "thumb": "assets/thumbs/styles/style-07-unreal-engine-5-environment.webp",
+    "thumb2x": "assets/thumbs/styles/style-07-unreal-engine-5-environment@2x.webp",
+    "webp": "assets/img-webp/styles/style-07-unreal-engine-5-environment.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-08-semi-realistic-animated-movie.png": {
+    "src": "assets/img/styles/style-08-semi-realistic-animated-movie.png",
+    "thumb": "assets/thumbs/styles/style-08-semi-realistic-animated-movie.webp",
+    "thumb2x": "assets/thumbs/styles/style-08-semi-realistic-animated-movie@2x.webp",
+    "webp": "assets/img-webp/styles/style-08-semi-realistic-animated-movie.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-09-architectural-concept-art.png": {
+    "src": "assets/img/styles/style-09-architectural-concept-art.png",
+    "thumb": "assets/thumbs/styles/style-09-architectural-concept-art.webp",
+    "thumb2x": "assets/thumbs/styles/style-09-architectural-concept-art@2x.webp",
+    "webp": "assets/img-webp/styles/style-09-architectural-concept-art.webp",
+    "width": 1264,
+    "height": 842
+  },
+  "styles/style-10-photorealistic-original.png": {
+    "src": "assets/img/styles/style-10-photorealistic-original.png",
+    "thumb": "assets/thumbs/styles/style-10-photorealistic-original.webp",
+    "thumb2x": "assets/thumbs/styles/style-10-photorealistic-original@2x.webp",
+    "webp": "assets/img-webp/styles/style-10-photorealistic-original.webp",
+    "width": 1264,
+    "height": 842
+  }
+}
