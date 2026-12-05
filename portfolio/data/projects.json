@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T00:17:07.471Z",
+  "generatedAt": "2026-12-05T22:43:20.231Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 35,
-    "publishedCount": 34,
+    "totalDetected": 43,
+    "publishedCount": 42,
     "unpublishedCount": 1,
-    "thumbnailsCount": 35,
+    "thumbnailsCount": 43,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -46,6 +46,10 @@
       },
       {
         "folder": "w10",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "WARSAW_4K_STYLES",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       },
       {
@@ -216,6 +220,388 @@
       "lastUpdated": "2026-12-02T17:57:50Z"
     },
     {
+      "folder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "displayCode": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "title": "Warsaw City Centre — Kompletna Strona Projektu (10 Animacji + Style 4K)",
+      "description": "10 separate Full HD (1920 × 1080, 16:9, 24 fps, 7.0 s) cinematic camera movement clips generated from the repository's Warsaw City Centre aerial photograph (WARSAW_4K_STYLES/00_SOURCE_original.jpg and its 4K 16:9 master…",
+      "url": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/CINEMATIC_ANIMATIONS_10_SHOTS",
+      "thumbnail": "portfolio/thumbnails/CINEMATIC_ANIMATIONS_10_SHOTS.webp",
+      "thumbnailFallback": "portfolio/thumbnails/CINEMATIC_ANIMATIONS_10_SHOTS.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Odtwarzacz multimediów i sesji"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        }
+      ],
+      "structure": [
+        {
+          "name": "frames/",
+          "type": "dir",
+          "fileCount": 20,
+          "sizeKB": 9673,
+          "children": [
+            "01_SLOW_CINEMATIC_ZOOM_IN_end.jpg",
+            "01_SLOW_CINEMATIC_ZOOM_IN_start.jpg",
+            "02_EXTREME_DETAIL_ZOOM_end.jpg",
+            "02_EXTREME_DETAIL_ZOOM_start.jpg",
+            "03_CINEMATIC_CROP_IN_end.jpg",
+            "03_CINEMATIC_CROP_IN_start.jpg",
+            "04_DOLLY_IN_CAMERA_end.jpg",
+            "04_DOLLY_IN_CAMERA_start.jpg"
+          ]
+        },
+        {
+          "name": "00_SOURCE_original.jpg",
+          "type": "file",
+          "sizeKB": 443
+        },
+        {
+          "name": "01_SLOW_CINEMATIC_ZOOM_IN.mp4",
+          "type": "file",
+          "sizeKB": 4418
+        },
+        {
+          "name": "02_EXTREME_DETAIL_ZOOM.mp4",
+          "type": "file",
+          "sizeKB": 2880
+        },
+        {
+          "name": "03_CINEMATIC_CROP_IN.mp4",
+          "type": "file",
+          "sizeKB": 4328
+        },
+        {
+          "name": "04_DOLLY_IN_CAMERA.mp4",
+          "type": "file",
+          "sizeKB": 4194
+        },
+        {
+          "name": "05_CINEMATIC_PAN.mp4",
+          "type": "file",
+          "sizeKB": 2667
+        },
+        {
+          "name": "06_TILT_UP.mp4",
+          "type": "file",
+          "sizeKB": 2874
+        },
+        {
+          "name": "07_WINDOW_FOCUS.mp4",
+          "type": "file",
+          "sizeKB": 3976
+        },
+        {
+          "name": "08_2_5D_PARALLAX.mp4",
+          "type": "file",
+          "sizeKB": 5081
+        },
+        {
+          "name": "09_CINEMATIC_REVEAL.mp4",
+          "type": "file",
+          "sizeKB": 3174
+        },
+        {
+          "name": "10_FINAL_HERO_SHOT.mp4",
+          "type": "file",
+          "sizeKB": 4548
+        },
+        {
+          "name": "CONTACT_SHEET.jpg",
+          "type": "file",
+          "sizeKB": 903
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 9
+        },
+        {
+          "name": "prompts.json",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
+          "name": "render_10_shots.py",
+          "type": "file",
+          "sizeKB": 12
+        },
+        {
+          "name": "settings.json",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 0,
+        "jsFiles": 0,
+        "jsonFiles": 2,
+        "totalFiles": 37,
+        "totalSizeKB": 49185,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T14:37:44Z"
+    },
+    {
+      "folder": "FLOW-JOGA-MOTYWACJA",
+      "displayCode": "FLOW-JOGA-MOTYWACJA",
+      "title": "FLOW – JOGA, UWAŻNOŚĆ I MOTYWACJA WEWNĘTRZNA",
+      "description": "Kompletny projekt edukacyjny w języku polskim łączący psychologię stanu flow (Abuhamdeh & Csikszentmihalyi, 2012) z praktyką jogi, oddechu i uważności.",
+      "url": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/FLOW-JOGA-MOTYWACJA",
+      "thumbnail": "portfolio/thumbnails/FLOW-JOGA-MOTYWACJA.webp",
+      "thumbnailFallback": "portfolio/thumbnails/FLOW-JOGA-MOTYWACJA.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "5 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 34,
+          "sizeKB": 19344,
+          "children": [
+            "images",
+            "js"
+          ]
+        },
+        {
+          "name": "pdf/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 2513,
+          "children": [
+            "CZYTELNIA_FLOW_CYTATY_I_INSPIRACJE.pdf",
+            "Materialy_Uczestnika_Flow_Joga.pdf",
+            "Prezentacja_Flow_Joga_Wersja_A.pdf",
+            "Prezentacja_Flow_Joga_Wersja_B.pdf",
+            "Prezentacja_Flow_Joga_Wersja_C.pdf"
+          ]
+        },
+        {
+          "name": "presentations/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 13,
+          "children": [
+            "version-a.html",
+            "version-b.html",
+            "version-c.html"
+          ]
+        },
+        {
+          "name": "presenter-guide/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 3,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "scripts/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 18,
+          "children": [
+            "build_illustration_library.py",
+            "generate_assets_and_pdfs.py",
+            "generate_czytelnia_pdf.py"
+          ]
+        },
+        {
+          "name": "IMAGE-CATALOG.md",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 14
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 5,
+        "cssFiles": 0,
+        "jsFiles": 3,
+        "jsonFiles": 0,
+        "totalFiles": 49,
+        "totalSizeKB": 21907,
+        "subpages": 5
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T16:46:06Z"
+    },
+    {
+      "folder": "FLOW-MOTYWACJA-WEWNETRZNA",
+      "displayCode": "FLOW-MOTYWACJA-WEWNETRZNA",
+      "title": "W strefie przepływu (flow) — Kompletny Projekt Edukacyjny",
+      "description": "Kompletny projekt edukacyjny: „W strefie przepływu (flow) – jak projektować warunki dla głębokiej motywacji wewnętrznej?”",
+      "url": "https://adrianmikigo-cloud.github.io/01/FLOW-MOTYWACJA-WEWNETRZNA/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/FLOW-MOTYWACJA-WEWNETRZNA",
+      "thumbnail": "portfolio/thumbnails/FLOW-MOTYWACJA-WEWNETRZNA.webp",
+      "thumbnailFallback": "portfolio/thumbnails/FLOW-MOTYWACJA-WEWNETRZNA.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "4 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "pdf/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 2391,
+          "children": [
+            "Materialy_Uczestnika_Flow.pdf",
+            "Prezentacja_Flow_Wersja_A.pdf",
+            "Prezentacja_Flow_Wersja_B.pdf",
+            "Prezentacja_Flow_Wersja_C.pdf"
+          ]
+        },
+        {
+          "name": "presentations/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 39,
+          "children": [
+            "version-a.html",
+            "version-b.html",
+            "version-c.html"
+          ]
+        },
+        {
+          "name": "scripts/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 8,
+          "children": [
+            "generate_materials.py"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 7
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 4,
+        "cssFiles": 0,
+        "jsFiles": 0,
+        "jsonFiles": 0,
+        "totalFiles": 10,
+        "totalSizeKB": 2445,
+        "subpages": 4
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T15:10:51Z"
+    },
+    {
       "folder": "g001",
       "displayCode": "G001",
       "title": "PRECIZION music — Kompletny System Identyfikacji, Kolekcja & Kampania 360° (g001)",
@@ -375,6 +761,628 @@
       "lastUpdated": "2026-12-02T00:14:53Z"
     },
     {
+      "folder": "GRAFIKA INTERFEJSU 01",
+      "displayCode": "GRAFIKA INTERFEJSU 01",
+      "title": "Little World Adventure — Biblioteka Assetów 2D & Strona Promocyjna",
+      "description": "Oryginalna, ręcznie malowana biblioteka assetów 2D oraz strona promocyjna gry przygodowej. Spójna perspektywa, ciepłe oświetlenie, wyraźne kontury i pełna gotowość do użycia w silniku gry.",
+      "url": "https://adrianmikigo-cloud.github.io/01/GRAFIKA INTERFEJSU 01/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/GRAFIKA INTERFEJSU 01",
+      "thumbnail": "portfolio/thumbnails/GRAFIKA INTERFEJSU 01.webp",
+      "thumbnailFallback": "portfolio/thumbnails/GRAFIKA INTERFEJSU 01.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 0 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        }
+      ],
+      "structure": [
+        {
+          "name": "A_POSTACIE/",
+          "type": "dir",
+          "fileCount": 7,
+          "sizeKB": 9398,
+          "children": [
+            "hero_alt_poses_sheet.png",
+            "hero_main_sheet.png",
+            "npc_gardener_sheet.png",
+            "npc_neighbor_sheet.png",
+            "npc_quest_characters_sheet.png",
+            "npc_shopkeeper_sheet.png",
+            "npc_townsfolk_kids_sheet.png"
+          ]
+        },
+        {
+          "name": "B_LOKACJE/",
+          "type": "dir",
+          "fileCount": 14,
+          "sizeKB": 40037,
+          "children": [
+            "01_hero_house_exterior.png",
+            "02_bedroom.png",
+            "03_living_room.png",
+            "04_kitchen.png",
+            "05_bathroom.png",
+            "06_hallway.png",
+            "07_garage.png",
+            "08_garden.png"
+          ]
+        },
+        {
+          "name": "C_MEBLE/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 4213,
+          "children": [
+            "furniture_bedroom_living_pack.png",
+            "furniture_decor_storage_pack.png",
+            "furniture_kitchen_electronics_pack.png"
+          ]
+        },
+        {
+          "name": "D_PRZEDMIOTY/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 3183,
+          "children": [
+            "collectibles_clues_pack.png",
+            "collectibles_tools_puzzles_pack.png"
+          ]
+        },
+        {
+          "name": "E_SWIAT/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 2799,
+          "children": [
+            "world_nature_pack.png",
+            "world_town_props_pack.png"
+          ]
+        },
+        {
+          "name": "F_UI/",
+          "type": "dir",
+          "fileCount": 10,
+          "sizeKB": 25260,
+          "children": [
+            "logo_little_world_adventure.png",
+            "ui_buttons_and_inventory_icons.png",
+            "ui_dialogue_panel.png",
+            "ui_notifications_achievements.png",
+            "ui_pause_screen.png",
+            "ui_puzzle_window.png",
+            "ui_quest_panel_and_journal.png",
+            "ui_start_screen.png"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 21
+        },
+        {
+          "name": "SCENARIUSZ_I_MISJE.md",
+          "type": "file",
+          "sizeKB": 10
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 0,
+        "jsFiles": 0,
+        "jsonFiles": 0,
+        "totalFiles": 40,
+        "totalSizeKB": 84921,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T12:28:27Z"
+    },
+    {
+      "folder": "IMAGE-STUDIO",
+      "displayCode": "IMAGE-STUDIO",
+      "title": "Image Studio — one photo, four styles, ten camera shots",
+      "description": "Local-first studio: one source photograph into four styled variants and ten cinematic camera shots, with Google Flow prompts and PNG frame export. Projects, prompts and images stay in your browser.",
+      "url": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/IMAGE-STUDIO",
+      "thumbnail": "portfolio/thumbnails/IMAGE-STUDIO.webp",
+      "thumbnailFallback": "portfolio/thumbnails/IMAGE-STUDIO.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": "app/index.html",
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "TypeScript",
+        "React",
+        "Vite",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Animacje",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 14 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "3 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "app/",
+          "type": "dir",
+          "fileCount": 17,
+          "sizeKB": 26775,
+          "children": [
+            "assets",
+            "index.html",
+            "projects"
+          ]
+        },
+        {
+          "name": "public/",
+          "type": "dir",
+          "fileCount": 14,
+          "sizeKB": 26386,
+          "children": [
+            "projects"
+          ]
+        },
+        {
+          "name": "scripts/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 1,
+          "children": [
+            "postbuild.mjs"
+          ]
+        },
+        {
+          "name": "src/",
+          "type": "dir",
+          "fileCount": 41,
+          "sizeKB": 286,
+          "children": [
+            "App.tsx",
+            "components",
+            "data",
+            "lib",
+            "main.tsx",
+            "pages",
+            "store",
+            "styles"
+          ]
+        },
+        {
+          "name": "tests/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 33,
+          "children": [
+            "dom.mjs",
+            "run.mjs"
+          ]
+        },
+        {
+          "name": "app.html",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "package-lock.json",
+          "type": "file",
+          "sizeKB": 73
+        },
+        {
+          "name": "package.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 10
+        },
+        {
+          "name": "tsconfig.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "vite.config.ts",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 3,
+        "cssFiles": 3,
+        "jsFiles": 44,
+        "jsonFiles": 6,
+        "totalFiles": 82,
+        "totalSizeKB": 53571,
+        "subpages": 3
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T13:53:17Z"
+    },
+    {
+      "folder": "LLGames",
+      "displayCode": "LLGAMES",
+      "title": "LLGames — Słoneczne Wzgórze · zabawa w przeglądarce",
+      "description": "LLGames to mała gra do zabawy dla dzieci w stylu Toca Boca: wybierz postać, zwiedzaj dom, ogród, miasteczko i plażę, dotykaj przedmiotów i zbieraj je do plecaka. Bez przegrywania i bez reklam.",
+      "url": "https://adrianmikigo-cloud.github.io/01/LLGames/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/LLGames",
+      "thumbnail": "portfolio/thumbnails/LLGames.webp",
+      "thumbnailFallback": "portfolio/thumbnails/LLGames.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "TypeScript",
+        "Vite",
+        "GSAP",
+        "PWA",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Zapisywanie danych",
+        "Odtwarzacz multimediów i sesji",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 13 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "7 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "chr/",
+          "type": "dir",
+          "fileCount": 24,
+          "sizeKB": 63,
+          "children": [
+            "bobo-radosc.svg",
+            "bobo-smiech.svg",
+            "bobo-smutek.svg",
+            "bobo-zdziwienie.svg",
+            "kiki-radosc.svg",
+            "kiki-smiech.svg",
+            "kiki-smutek.svg",
+            "kiki-zdziwienie.svg"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 22,
+          "children": [
+            "main.css"
+          ]
+        },
+        {
+          "name": "foto/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 11,
+          "children": [
+            "README.md",
+            "mapowanie.json",
+            "praga",
+            "srodmiescie"
+          ]
+        },
+        {
+          "name": "img/",
+          "type": "dir",
+          "fileCount": 6,
+          "sizeKB": 62,
+          "children": [
+            "apple-touch-icon.png",
+            "favicon.svg",
+            "icon-512.png",
+            "mapa.svg",
+            "og-image.jpg",
+            "og-image.svg"
+          ]
+        },
+        {
+          "name": "itm/",
+          "type": "dir",
+          "fileCount": 20,
+          "sizeKB": 8,
+          "children": [
+            "buty.svg",
+            "ciasto.svg",
+            "czapeczka.svg",
+            "garnek.svg",
+            "jablko.svg",
+            "konewka.svg",
+            "ksiazka.svg",
+            "kwiat.svg"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 36,
+          "children": [
+            "chr.js",
+            "itm.js",
+            "main.js",
+            "rms.js",
+            "wld.js"
+          ]
+        },
+        {
+          "name": "llg01/",
+          "type": "dir",
+          "fileCount": 200,
+          "sizeKB": 12242,
+          "children": [
+            "README.md",
+            "app",
+            "index.html",
+            "package.json",
+            "public",
+            "src",
+            "tests",
+            "tools"
+          ]
+        },
+        {
+          "name": "llg02/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 11,
+          "children": [
+            "index.html"
+          ]
+        },
+        {
+          "name": "llg04/",
+          "type": "dir",
+          "fileCount": 81,
+          "sizeKB": 48930,
+          "children": [
+            "ASSET-SOURCES.md",
+            "GAME-SCENARIO.md",
+            "README.md",
+            "game.css",
+            "index.html",
+            "package-lock.json",
+            "package.json",
+            "public"
+          ]
+        },
+        {
+          "name": "rms/",
+          "type": "dir",
+          "fileCount": 18,
+          "sizeKB": 139,
+          "children": [
+            "basen.svg",
+            "hustawka.svg",
+            "kuchnia.svg",
+            "lazienka.svg",
+            "lody.svg",
+            "loft-praga.svg",
+            "loft-srodmiescie.svg",
+            "muszle.svg"
+          ]
+        },
+        {
+          "name": "snd/",
+          "type": "dir",
+          "fileCount": 8,
+          "sizeKB": 61,
+          "children": [
+            "door.wav",
+            "drop.wav",
+            "happy.wav",
+            "pop.wav",
+            "splash.wav",
+            "step.wav",
+            "take.wav",
+            "tap.wav"
+          ]
+        },
+        {
+          "name": "tools/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 66,
+          "children": [
+            "foto.mjs",
+            "gen.py",
+            "smoke.mjs"
+          ]
+        },
+        {
+          "name": "ui/",
+          "type": "dir",
+          "fileCount": 9,
+          "sizeKB": 3,
+          "children": [
+            "back.svg",
+            "bag.svg",
+            "close.svg",
+            "full.svg",
+            "home.svg",
+            "mute.svg",
+            "play.svg",
+            "sound.svg"
+          ]
+        },
+        {
+          "name": "404.html",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 9
+        },
+        {
+          "name": "manifest.webmanifest",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "package.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "PLAN-NOWA-GRA.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "PROMPT.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "robots.txt",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "sitemap.xml",
+          "type": "file",
+          "sizeKB": 1
+        }
+      ],
+      "stats": {
+        "htmlFiles": 7,
+        "cssFiles": 3,
+        "jsFiles": 42,
+        "jsonFiles": 25,
+        "totalFiles": 389,
+        "totalSizeKB": 61681,
+        "subpages": 7
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T23:42:28+01:00"
+    },
+    {
       "folder": "LokiStudio",
       "displayCode": "LOKISTUDIO",
       "title": "LokiStudio — Kreatywna przestrzeń robocza",
@@ -418,7 +1426,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -757,7 +1765,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Interaktywne elementy",
@@ -886,6 +1894,220 @@
       "verifiedOnline": false,
       "verificationMethod": "http-404",
       "lastUpdated": "2026-12-04T20:10:17Z"
+    },
+    {
+      "folder": "open-knowledge-hub",
+      "displayCode": "OPEN-KNOWLEDGE-HUB",
+      "title": "Open Knowledge Hub · Dashboard",
+      "description": "Open Knowledge & Digital Asset Hub — centralny katalog otwartej wiedzy, API, multimediów, bibliotek i modeli AI dla projektów.",
+      "url": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/open-knowledge-hub",
+      "thumbnail": "portfolio/thumbnails/open-knowledge-hub.webp",
+      "thumbnailFallback": "portfolio/thumbnails/open-knowledge-hub.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Odtwarzacz multimediów i sesji"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 2,
+          "children": [
+            "favicon.svg",
+            "og-cover.svg"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 48,
+          "children": [
+            "styles.css"
+          ]
+        },
+        {
+          "name": "docs/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 25,
+          "children": [
+            "API.md",
+            "ARCHITECTURE.md",
+            "LICENSES.md",
+            "SECURITY.md",
+            "SOURCES.md"
+          ]
+        },
+        {
+          "name": "examples/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 2,
+          "children": [
+            "README.md",
+            "resources.csv",
+            "resources.json"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 27,
+          "sizeKB": 265,
+          "children": [
+            "adapters.js",
+            "app.js",
+            "data",
+            "db.js",
+            "search.js",
+            "state.js",
+            "ui.js",
+            "utils.js"
+          ]
+        },
+        {
+          "name": "screenshots/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 663,
+          "children": [
+            "dashboard-desktop.png",
+            "dashboard-mobile.png"
+          ]
+        },
+        {
+          "name": "scripts/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 14,
+          "children": [
+            "browser-test.mjs",
+            "check-catalog.mjs"
+          ]
+        },
+        {
+          "name": "tests/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 6,
+          "children": [
+            "core.test.mjs",
+            "fixtures"
+          ]
+        },
+        {
+          "name": ".nojekyll",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "AUDYT-SRODOWISKA.md",
+          "type": "file",
+          "sizeKB": 9
+        },
+        {
+          "name": "browser-test-report.json",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 3
+        },
+        {
+          "name": "package.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 12
+        },
+        {
+          "name": "TEST-REPORT.md",
+          "type": "file",
+          "sizeKB": 8
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 30,
+        "jsonFiles": 4,
+        "totalFiles": 52,
+        "totalSizeKB": 1062,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T17:53:42Z"
     },
     {
       "folder": "PRIME_MMA_LUKASZ_BIELON",
@@ -1353,6 +2575,145 @@
       "lastUpdated": "2026-12-04T19:37:43Z"
     },
     {
+      "folder": "WARSAW-FIVE",
+      "displayCode": "WARSAW-FIVE",
+      "title": "WARSAW FIVE — Animated Series · Visual Development",
+      "description": "WARSAW FIVE — an original animated series set in Warsaw. Character designs, location and environment art, scene illustrations and the full visual development package.",
+      "url": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE",
+      "thumbnail": "portfolio/thumbnails/WARSAW-FIVE.webp",
+      "thumbnailFallback": "portfolio/thumbnails/WARSAW-FIVE.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 20 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 397,
+          "sizeKB": 241020,
+          "children": [
+            "css",
+            "data",
+            "favicon.svg",
+            "img",
+            "img-webp",
+            "js",
+            "thumbs"
+          ]
+        },
+        {
+          "name": "export/",
+          "type": "dir",
+          "fileCount": 7,
+          "sizeKB": 240953,
+          "children": [
+            "README-EXPORT.md",
+            "warsaw-five-standalone.tar.gz.part-aa",
+            "warsaw-five-standalone.tar.gz.part-ab",
+            "warsaw-five-standalone.tar.gz.part-ac",
+            "warsaw-five-standalone.tar.gz.part-ad",
+            "warsaw-five-standalone.tar.gz.part-ae",
+            "warsaw-five-standalone.tar.gz.part-af"
+          ]
+        },
+        {
+          "name": "tests/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 20,
+          "children": [
+            "e2e.mjs"
+          ]
+        },
+        {
+          "name": "tools/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 8,
+          "children": [
+            "build_assets.py",
+            "check_assets.mjs"
+          ]
+        },
+        {
+          "name": ".nojekyll",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 17
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 23
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 3,
+        "jsonFiles": 2,
+        "totalFiles": 410,
+        "totalSizeKB": 482041,
+        "subpages": 1
+      },
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-05T19:33:42Z"
+    },
+    {
       "folder": "www01",
       "displayCode": "WWW01",
       "title": "Reksio Team – Siła, charakter, determinacja | Klub sportowy trenera Rekowskiego",
@@ -1391,7 +2752,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Filtrowanie",
@@ -1485,7 +2846,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Filtrowanie",
@@ -1579,7 +2940,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Filtrowanie",
@@ -1691,7 +3052,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Filtrowanie",
@@ -1820,7 +3181,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -1953,7 +3314,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -2086,7 +3447,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -2452,7 +3813,6 @@
       "features": [
         "Responsywny design",
         "Nawigacja",
-        "Formularze kontaktowe",
         "Wyszukiwarka",
         "Filtrowanie",
         "Animacje",
@@ -2472,10 +3832,6 @@
         {
           "name": "Nawigacja",
           "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
-        },
-        {
-          "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -2597,8 +3953,7 @@
         "HTML5",
         "CSS3",
         "CSS Variables",
-        "JavaScript",
-        "Leaflet Maps"
+        "JavaScript"
       ],
       "features": [
         "Responsywny design",
@@ -2622,7 +3977,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Animacje",
@@ -2734,7 +4089,6 @@
       "features": [
         "Responsywny design",
         "Nawigacja",
-        "Formularze kontaktowe",
         "Wyszukiwarka",
         "Filtrowanie",
         "Animacje",
@@ -2754,10 +4108,6 @@
         {
           "name": "Nawigacja",
           "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
-        },
-        {
-          "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -2907,7 +4257,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -3211,7 +4561,6 @@
         "Motion & Lenis",
         "PostgreSQL & Prisma",
         "Chart.js / Recharts",
-        "Leaflet Maps",
         "JSON Data"
       ],
       "features": [
@@ -3879,8 +5228,7 @@
         "HTML5",
         "CSS3",
         "CSS Variables",
-        "JavaScript",
-        "Leaflet Maps"
+        "JavaScript"
       ],
       "features": [
         "Responsywny design",
@@ -4464,7 +5812,6 @@
         "CSS3",
         "CSS Variables",
         "JavaScript",
-        "Leaflet Maps",
         "PWA",
         "JSON Data"
       ],
@@ -4490,7 +5837,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Animacje",

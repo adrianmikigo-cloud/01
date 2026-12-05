@@ -1,0 +1,6 @@
+export type GameSave={version:number;started:boolean;room:string;x:number;y:number;steps:Record<string,number>;done:string[];sideDone:string[];inventory:string[];coins:number;puzzles:string[];achievements:string[];visited:string[];npcTalks:string[];sound:boolean;hints:number};
+const KEY='lwadventure_llg04_v1';
+export const freshSave=():GameSave=>({version:1,started:false,room:'02_bedroom',x:640,y:620,steps:{},done:[],sideDone:[],inventory:[],coins:0,puzzles:[],achievements:[],visited:['02_bedroom'],npcTalks:[],sound:true,hints:0});
+export function loadSave():GameSave{try{const raw=localStorage.getItem(KEY);if(!raw)return freshSave();const old=JSON.parse(raw) as Partial<GameSave>;return {...freshSave(),...old,steps:old.steps||{},done:old.done||[],sideDone:old.sideDone||[],inventory:old.inventory||[],puzzles:old.puzzles||[],achievements:old.achievements||[],visited:old.visited||['02_bedroom'],npcTalks:old.npcTalks||[]};}catch{return freshSave();}}
+export function saveGame(state:GameSave):void{try{localStorage.setItem(KEY,JSON.stringify({...state,version:1}));}catch{console.warn('Local storage unavailable; progress will only last this session.');}}
+export function clearSave():void{localStorage.removeItem(KEY);}

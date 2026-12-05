@@ -1,0 +1,22 @@
+[
+  {
+    "name": "Przykładowe otwarte dane",
+    "url": "https://example.com/open-data",
+    "description": "Przykładowy dataset do testu importu.",
+    "author": "Example Organization",
+    "license": "CC0",
+    "categories": ["data", "geo"],
+    "tags": ["test", "dane publiczne"],
+    "notes": "Licencja przykładowa — zastąp rzeczywistym źródłem przed użyciem."
+  },
+  {
+    "name": "Przykładowa biblioteka",
+    "url": "https://example.com/library",
+    "description": "Biblioteka JavaScript do testu importu.",
+    "author": "Example Author",
+    "license": "MIT",
+    "categories": ["programming"],
+    "tags": ["test", "javascript"],
+    "notes": "Sprawdź oryginalną licencję repozytorium."
+  }
+]

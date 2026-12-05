@@ -1,0 +1,12 @@
+{
+  "id": "the-missing-key-episode-01",
+  "title": "Little World Adventure: The Missing Key",
+  "storySource": "GRAFIKA INTERFEJSU 01/SCENARIUSZ_I_MISJE.md", 
+  "canonStory": "A young explorer finds a brass key and a compass-marked letter in a new home. With local residents, the explorer follows clues through the house, garden, shop, park, library and workshop to uncover the founder's hidden Golden Pocket Watch and restore it as a shared town keepsake.",
+  "mainMissions": 12,
+  "sideMissions": 20,
+  "rooms": 14,
+  "characters": ["young explorer", "gardener", "neighbor", "shopkeeper", "girl in red coat", "Elara the librarian", "Jax the mechanic"],
+  "missingAssetNotes": ["No standalone animal sprite is present; the pet-tracks side quest uses only tracks and explicitly does not invent a pet image.", "Food and clothing are only embedded in existing scene or character images; no separate item sprites are claimed."],
+  "controls": {"move": ["WASD", "Arrow keys", "touch joystick"], "interact": ["E", "Space", "click hotspot", "touch interact"], "inventory": "I", "map": "M", "journal": "J", "pause": "Escape"}
+}

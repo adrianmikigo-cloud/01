@@ -1,0 +1,143 @@
+# Little World Adventure — The Missing Key
+### Episode 01 · a hand-painted point & click adventure
+
+Grandma has gone to open the shop and locked the front door behind her. The key
+is nowhere in the bowl where it lives, and a magpie on the apple tree is looking
+extremely pleased with itself.
+
+Explore thirteen places, talk to the neighbours, combine what you find, crack
+four puzzles and get the key back — all in a sunny little village called
+Sunny Hill.
+
+**Play online:** https://adrianmikigo-cloud.github.io/01/LLGames/llg01/app/
+
+---
+
+## What is in the game
+
+| | |
+|---|---|
+| **Locations** | 13 — bedroom, hallway, kitchen, living room, bathroom, garage, garden, street, shop, park, playground, library, clockmaker's workshop |
+| **Characters** | Mia (playable, 4 directions × walk/idle/cheer), Klara, Mr Oskar, Ben the gardener, Pip, Grandpa — 5 with full branching dialogue |
+| **Items** | 29 collectable/usable, with item-on-item combining (flashlight + battery, magnet + paperclip → magnet fishing tool, tin + tiny key) |
+| **Puzzles** | 4 — a 3-wheel code lock with discoverable clues, a magpie trade (hidden-object/sequence), a clockmaker quiz, and a flashlight hidden-object hunt |
+| **Quests** | 6 (1 main, 2 side, 2 hidden, 1 optional) with a live objective tracker |
+| **Achievements** | 8, incl. First Discovery, Curious Explorer, Master Detective, Puzzle Solver, Key Finder, Episode Completed |
+| **Interactions** | 70+ examinable objects, doors with key requirements, containers, readable notes, NPCs |
+| **Save** | automatic + manual, LocalStorage, continue / new game / reset |
+| **Audio** | 18 original generated sounds and 3 looping themes (Howler.js) |
+| **Input** | mouse, keyboard (WASD / arrows / E / Space / I / J / M / Esc) and a virtual joystick + action buttons on touch devices |
+| **Languages** | English UI and story |
+
+## Controls
+
+| Action | Desktop | Touch |
+|---|---|---|
+| Walk | click the floor, or WASD / ← → ↑ ↓ | drag the on-screen joystick |
+| Look / interact | click a golden eye marker | tap a marker, or the 👀 button |
+| Nearest interaction | `E` or `Space` | 👀 button |
+| Inventory | `I` | 🎒 button |
+| Journal | `J` | ☰ → Journal |
+| Map | `M` | 🗺️ button |
+| Menu / pause | `Esc` | ☰ button |
+| Use an item | pick it in the bag, then click an object | tap item, then tap object |
+| Combine items | pick item A, then click item B in the bag | same |
+
+Hints never run out: every puzzle panel has a 💡 Hint button, and `E` with
+nothing nearby repeats the current quest objective.
+
+## Tech
+
+- **Phaser 3.90.0** — scene graph, sprite animation, input, tweens (world layer)
+- **TypeScript** (strict) — game data, state, interactions, puzzles
+- **Vite 8** — dev server and production build
+- **Howler.js** — audio, with gesture unlock and per-channel volume
+- **GSAP** — UI panel/toast choreography and the victory flourish
+- **plain DOM/CSS** — HUD, dialogs, puzzles, map, journal, achievements
+- **LocalStorage** — save data + settings
+- No backend, no cookies, no trackers.
+
+### Architecture
+
+```
+src/
+  main.ts                  boot: styles, UI layer, Phaser, title screen
+  game/
+    GameConfig.ts          Phaser config (1280×720, FIT scaling)
+    EventBus.ts            the only coupling between logic, scenes and UI
+    scenes/BootScene.ts    asset loading, progress bar, animation definitions
+    scenes/WorldScene.ts   backgrounds, hotspots, player, NPC wander, input
+    data/                  locations, items, dialogues, quests, achievements, types
+  systems/
+    GameState.ts           progress, inventory, flags, saves (no Phaser, no DOM)
+    Interactions.ts        every "what happens when you click that" rule
+    Puzzles.ts             puzzle definitions + answer checking
+    Audio.ts               Howler wrapper, music crossfade, settings
+  ui/
+    UI.ts                  HUD, inventory, dialogue, puzzles, map, journal, menus
+    TitleScreen.ts         title/menu screen
+    MobileControls.ts      virtual joystick + touch buttons
+    dom.ts                 tiny element helper
+  styles/main.css          the whole visual design system
+tools/                     reproducible asset generators (Python + Pillow)
+tests/                     headless logic + full-playthrough suite
+public/assets/             painted backgrounds, sprite sheets, icons, audio
+```
+
+The logic layer (`systems/`) deliberately imports neither Phaser nor the DOM,
+so the complete story can be solved in Node in the test suite.
+
+## Development
+
+```bash
+npm install
+npm run dev        # http://localhost:5173
+npm run build      # type-check + production build into dist/
+npm run preview    # serve the production build
+npm test           # headless logic, content and full-playthrough tests
+npm run assets     # regenerate sprite sheets, icons, logo and audio
+```
+
+The dev server is the source of truth for local play. The **published build
+lives in `app/`** and is regenerated by the GitHub Actions workflow
+(`.github/workflows/deploy.yml`) — it is committed so the game is playable the
+moment the branch is merged, without waiting for a runner.
+
+### Regenerating art and audio
+
+`tools/gen_sprites.py` draws the six character sprite sheets (8 × 4 frames),
+29 item icons and their JSON metadata; `tools/gen_brand.py` draws the logo;
+`tools/gen_audio.py` synthesises all 18 sounds and 3 themes. Everything is
+deterministic — running the tools again produces identical files.
+
+Painted backgrounds are AI illustrations (see `public/assets/ASSET-MANIFEST.md`
+for the full list, including which four are currently staged from other
+paintings).
+
+## Deployment
+
+GitHub Pages for `adrianmikigo-cloud/01` serves the **root of `main`**
+(legacy branch build). This project therefore:
+
+1. builds with `base = /01/LLGames/llg01/app/` (`vite.config.ts`, production
+   default; override with `VITE_BASE` for other hosts),
+2. publishes the bundle into `LLGames/llg01/app/`,
+3. never touches `LLGames/` (the existing sandbox game) or any other project.
+
+Workflow: on a push that changes `LLGames/llg01/**`, it runs `npm ci`,
+`tsc --noEmit`, the test suite, the production build, copies `dist/` to `app/`
+and commits that folder. One-time setup: **Settings → Actions → General →
+Workflow permissions → Read and write permissions**.
+
+Legacy `main`-branch Pages needs no build step, so the game is reachable at
+`https://adrianmikigo-cloud.github.io/01/LLGames/llg01/app/` as soon as the
+folder is on `main`.
+
+## Credits
+
+Design, code, data, audio and generated art: made for this project with
+Arena Agent Mode. Palette: honey amber, sage green, terracotta, cream and deep
+teal. No third-party characters, trademarks or samples are used.
+
+*Episode 02 is already being planned — the magpie has been seen eyeing the
+clockmaker's workshop.*

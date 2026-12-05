@@ -272,7 +272,7 @@ function detectTechAndFeatures(files, primaryHtml, pkgJson) {
   if (deps.tailwindcss || /@tailwindcss|tailwindcss/i.test(depKeys + allCss)) {
     technologies.push('Tailwind CSS');
   }
-  if (deps.gsap || /gsap|ScrollTrigger|MorphSVG|SplitText/i.test(allCode + allHtml)) {
+  if (deps.gsap || /(?:from\s*|require\s*\(\s*)['"]gsap(?:\/|['"])|<script[^>]+gsap(?:\.min)?\.js/i.test(allCode + allHtml)) {
     technologies.push('GSAP');
   }
   if (deps.motion || deps['framer-motion'] || deps.lenis || /motion-lenis|Lenis/i.test(allCode + allHtml)) {
@@ -281,10 +281,10 @@ function detectTechAndFeatures(files, primaryHtml, pkgJson) {
   if (deps.prisma || deps['@prisma/client'] || files.some((f) => f.rel.includes('prisma/schema.prisma'))) {
     technologies.push('PostgreSQL & Prisma');
   }
-  if (deps['chart.js'] || deps.recharts || /chart\.js|new Chart\(|Recharts/i.test(allCode + allHtml)) {
+  if (deps['chart.js'] || deps.recharts || /new\s+Chart\s*\(|(?:from\s*|require\s*\(\s*)['"](?:chart\.js|recharts)['"]|<script[^>]+chart(?:\.umd|\.min)?\.js/i.test(allCode + allHtml)) {
     technologies.push('Chart.js / Recharts');
   }
-  if (deps.leaflet || /leaflet|L\.map\(|tile\.openstreetmap/i.test(allCode + allHtml)) {
+  if (deps.leaflet || /(?:from\s*|require\s*\(\s*)['"]leaflet['"]|<script[^>]+leaflet(?:\.min)?\.js|\bL\.map\s*\(/i.test(allCode + allHtml)) {
     technologies.push('Leaflet Maps');
   }
   if (files.some((f) => f.name === 'manifest.webmanifest' || f.name === 'sw.js')) {
@@ -314,8 +314,8 @@ function detectTechAndFeatures(files, primaryHtml, pkgJson) {
     addFeature('Nawigacja', 'Semantyczna nawigacja z obsługą sekcji i widoków mobilnych');
   }
 
-  if (/<form[\s>]/i.test(allHtml) && /submit|checkValidity|validate|formularz/i.test(allCode + allHtml)) {
-    addFeature('Formularze kontaktowe', 'Formularz HTML z obsługą zdarzeń i walidacją pól w JS');
+  if (/<form[\s>]/i.test(allHtml) && /submit|checkValidity|validate/i.test(allCode + allHtml) && /name=["'](?:email|message|wiadomosc)["']|type=["']email["']/i.test(allHtml + allCode)) {
+    addFeature('Formularze kontaktowe', 'Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS');
   }
 
   if (

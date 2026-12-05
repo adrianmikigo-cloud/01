@@ -1,0 +1,24 @@
+name: Validate Open Knowledge Catalog
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Validate catalog
+        working-directory: open-knowledge-hub
+        run: npm run check
+      - name: Run tests
+        working-directory: open-knowledge-hub
+        run: npm test

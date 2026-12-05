@@ -1,0 +1,3 @@
+name,url,description,author,license,categories,tags,notes
+Przykładowe otwarte dane,https://example.com/open-data,Przykładowy dataset do testu importu.,Example Organization,CC0,data; geo,test; dane publiczne,Licencja przykładowa — zastąp rzeczywistym źródłem przed użyciem.
+Przykładowa biblioteka,https://example.com/library,Biblioteka JavaScript do testu importu.,Example Author,MIT,programming,test; javascript,Sprawdź oryginalną licencję repozytorium.

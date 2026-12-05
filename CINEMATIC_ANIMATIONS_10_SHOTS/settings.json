@@ -1,0 +1,14 @@
+{
+  "source_original": "WARSAW_4K_STYLES/00_SOURCE_original.jpg",
+  "source_4k_master": "WARSAW_4K_STYLES/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+  "resolution": "1920x1080",
+  "aspect_ratio": "16:9",
+  "fps": 24,
+  "duration_seconds": 7.0,
+  "frames_per_clip": 168,
+  "codec": "libx264",
+  "pixel_format": "yuv420p",
+  "crf": 18,
+  "easing": "cubic_ease_in_out",
+  "total_clips": 10
+}

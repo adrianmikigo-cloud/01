@@ -1,0 +1,31 @@
+{
+  "image": "hero_sheet.png",
+  "frameWidth": 128,
+  "frameHeight": 160,
+  "directions": [
+    "down",
+    "up",
+    "left",
+    "right"
+  ],
+  "frames": [
+    "walk0",
+    "walk1",
+    "walk2",
+    "walk3",
+    "walk4",
+    "walk5",
+    "idle",
+    "cheer"
+  ],
+  "walk": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "idle": 6,
+  "cheer": 7
+}

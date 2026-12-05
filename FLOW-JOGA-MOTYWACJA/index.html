@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>FLOW – JOGA, UWAŻNOŚĆ I MOTYWACJA WEWNĘTRZNA</title>
+  <style>
+    :root {
+      --bg: #faf6ef; --card: #ffffff; --ink: #2f362f; --muted: #5c665c;
+      --accent: #5c725c; --sand: #efe7da; --rose: #f3e4e2; --border: #e2ddd2;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: var(--bg); color: var(--ink); line-height: 1.6; }
+    .nav { position: sticky; top: 0; z-index: 20; background: rgba(250,246,239,0.95); backdrop-filter: blur(8px); border-bottom: 1px solid var(--border); }
+    .nav-inner { max-width: 1180px; margin: 0 auto; padding: 10px 20px; display: flex; flex-wrap: wrap; gap: 14px; align-items: center; justify-content: space-between; }
+    .nav-links { display: flex; flex-wrap: wrap; gap: 12px; font-size: 0.88rem; }
+    .nav-links a { color: var(--ink); text-decoration: none; font-weight: 600; }
+    .nav-links a:hover { color: var(--accent); }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 0 20px; }
+    header { padding: 36px 0 28px; border-bottom: 1px solid var(--border); display: grid; grid-template-columns: 1.2fr 0.8fr; gap: 28px; align-items: center; }
+    header img { width: 100%; border-radius: 16px; border: 1px solid var(--border); object-fit: cover; max-height: 320px; }
+    h1 { font-family: Georgia, 'Times New Roman', serif; margin: 0 0 10px; font-size: clamp(1.7rem, 3.2vw, 2.5rem); line-height: 1.2; }
+    h2 { font-family: Georgia, 'Times New Roman', serif; margin: 48px 0 16px; font-size: 1.5rem; border-left: 4px solid var(--accent); padding-left: 12px; }
+    p.lead { margin: 0 0 14px; color: var(--muted); }
+    .grid3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 18px; }
+    .grid4 { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 20px; display: flex; flex-direction: column; justify-content: space-between; }
+    .card h3 { margin: 0 0 8px; font-size: 1.12rem; }
+    .card p { margin: 0 0 14px; color: var(--muted); font-size: 0.93rem; }
+    .btns { display: flex; flex-wrap: wrap; gap: 8px; }
+    a.btn, button.btn { display: inline-block; padding: 8px 14px; border-radius: 8px; text-decoration: none; font-weight: 600; font-size: 0.86rem; background: var(--accent); color: #fff; border: 0; cursor: pointer; }
+    a.btn.sec, button.btn.sec { background: var(--sand); color: var(--ink); }
+    .gal-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
+    .gal-card img { width: 100%; aspect-ratio: 16/10; object-fit: cover; display: block; }
+    .gal-card div { padding: 10px 12px; font-size: 0.88rem; font-weight: 600; color: var(--muted); }
+    .daily { background: linear-gradient(135deg, #fff, var(--rose)); border: 1px solid var(--border); border-radius: 16px; padding: 24px 28px; }
+    .controls-bar { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; align-items: center; }
+    .controls-bar input { padding: 9px 14px; border-radius: 8px; border: 1px solid var(--border); min-width: 240px; font-size: 0.92rem; }
+    .quote-box { border-left: 4px solid var(--accent); background: #f6f8f4; padding: 12px 16px; border-radius: 8px; margin: 10px 0; font-style: italic; color: var(--ink); }
+    .hidden { display: none; }
+    footer { margin: 56px 0 40px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 0.88rem; }
+    @media (max-width: 780px) { header { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <strong>FLOW · Joga i Motywacja</strong>
+      <div class="nav-links">
+        <a href="#prezentacje">Prezentacje</a>
+        <a href="./presenter-guide/">Nauka prezentera</a>
+        <a href="#mysl">Myśl na dziś</a>
+        <a href="#czytelnia">Czytelnia FLOW</a>
+        <a href="#artykuly">Artykuły</a>
+        <a href="#pdf">Materiały PDF</a>
+        <a href="#bibliografia">Bibliografia</a>
+      </div>
+    </div>
+  </nav>
+
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>FLOW – JOGA, UWAŻNOŚĆ I MOTYWACJA WEWNĘTRZNA</h1>
+        <p class="lead">„W strefie przepływu (flow) – jak projektować warunki dla głębokiej motywacji wewnętrznej?” — kompletny projekt edukacyjny łączący psychologię stanu flow z jogą, oddechem i świadomym ruchem.</p>
+        <div class="btns">
+          <a class="btn" href="#prezentacje">3 Wersje Prezentacji</a>
+          <a class="btn sec" href="./presenter-guide/">Poradnik Prezentera ↗</a>
+          <a class="btn sec" href="#czytelnia">Czytelnia FLOW ↓</a>
+          <a class="btn sec" href="../portfolio/">← Portfolio</a>
+        </div>
+      </div>
+      <img src="./assets/images/01_joga_harmonia.png" alt="Joga i harmonia" />
+    </header>
+
+    <section id="prezentacje">
+      <h2>3 Warianty Prezentacji (11 slajdów · ~9:00 min)</h2>
+      <div class="grid3">
+        <article class="card">
+          <div><h3>Wersja A — Naukowa i Profesjonalna</h3><p>Elegancka prezentacja akademicka z elementami wellness, wykresem Kanału Flow i bibliografią.</p></div>
+          <div class="btns"><a class="btn" href="./presentations/version-a.html">Otwórz ↗</a><a class="btn sec" href="./pdf/Prezentacja_Flow_Joga_Wersja_A.pdf" target="_blank">PDF</a></div>
+        </article>
+        <article class="card">
+          <div><h3>Wersja B — Warsztatowa i Praktyczna</h3><p>Jasny miniwarsztat z przykładami jogi, pozycją drzewa, celami SMART i ćwiczeniem „5 minut świadomego skupienia”.</p></div>
+          <div class="btns"><a class="btn" href="./presentations/version-b.html">Otwórz ↗</a><a class="btn sec" href="./pdf/Prezentacja_Flow_Joga_Wersja_B.pdf" target="_blank">PDF</a></div>
+        </article>
+        <article class="card">
+          <div><h3>Wersja C — Nowoczesna i Multimedialna</h3><p>Estetyczny wellness storytelling z dużymi fotografiami, krótkimi hasłami i płynnymi przejściami.</p></div>
+          <div class="btns"><a class="btn" href="./presentations/version-c.html">Otwórz ↗</a><a class="btn sec" href="./pdf/Prezentacja_Flow_Joga_Wersja_C.pdf" target="_blank">PDF</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="mysl">
+      <h2>Myśl na dziś</h2>
+      <div class="daily" id="dailyBox"></div>
+    </section>
+
+    <section id="czytelnia">
+      <h2>Czytelnia FLOW — Cytaty, Myśli i Inspiracje (16 źródeł)</h2>
+      <div class="controls-bar">
+        <input type="search" id="searchInput" placeholder="Szukaj cytatu, autora lub tematu..." />
+        <div class="btns" id="topicFilters"></div>
+      </div>
+      <div class="grid3" id="quotesGrid"></div>
+    </section>
+
+    <section id="artykuly">
+      <h2>Artykuły Edukacyjne (6 pogłębionych tekstów)</h2>
+      <div class="grid3" id="articlesGrid"></div>
+    </section>
+
+    <section id="pdf">
+      <h2>Materiały PDF do pobrania</h2>
+      <div class="card">
+        <p>Pobierz pełne materiały do nauki, warsztatów i czytania:</p>
+        <div class="btns">
+          <a class="btn" href="./pdf/CZYTELNIA_FLOW_CYTATY_I_INSPIRACJE.pdf" target="_blank">Czytelnia FLOW (PDF) ↗</a>
+          <a class="btn sec" href="./pdf/Materialy_Uczestnika_Flow_Joga.pdf" target="_blank">Materiały Uczestnika (PDF) ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>Galeria Wygenerowanych Grafik (8 ilustracji i infografik)</h2>
+      <div class="grid4">
+        <div class="gal-card"><img src="./assets/images/01_joga_harmonia.png" alt="Joga i harmonia" /><div>01 · Joga i harmonia</div></div>
+        <div class="gal-card"><img src="./assets/images/02_koncentracja_oddech.png" alt="Koncentracja i oddech" /><div>02 · Koncentracja i oddech</div></div>
+        <div class="gal-card"><img src="./assets/images/03_flow_podczas_jogi.png" alt="Flow podczas jogi" /><div>03 · Flow podczas jogi</div></div>
+        <div class="gal-card"><img src="./assets/images/04_rownowaga_wyzwanie.png" alt="Równowaga i wyzwanie" /><div>04 · Równowaga i wyzwanie</div></div>
+        <div class="gal-card"><img src="./assets/images/05_oddech_natura.png" alt="Oddech i natura" /><div>05 · Oddech i natura</div></div>
+        <div class="gal-card"><img src="./assets/images/06_motywacja_wewnetrzna.png" alt="Motywacja wewnętrzna" /><div>06 · Motywacja wewnętrzna</div></div>
+        <div class="gal-card"><img src="./assets/images/07_schemat_flow.png" alt="Schemat Flow" /><div>07 · Schemat Flow</div></div>
+        <div class="gal-card"><img src="./assets/images/08_protokol_flow.png" alt="Protokół wejścia w Flow" /><div>08 · Protokół wejścia w Flow</div></div>
+      </div>
+    </section>
+
+    <section id="bibliografia">
+      <h2>Bibliografia naukowa</h2>
+      <ul>
+        <li>Abuhamdeh, S., &amp; Csikszentmihalyi, M. (2012). The importance of challenge for the enjoyment of intrinsically motivated, goal-directed activities. <em>Personality and Social Psychology Bulletin</em>, 38(3), 317–330.</li>
+        <li>Csikszentmihalyi, M. (1990). <em>Flow: The Psychology of Optimal Experience</em>. Harper &amp; Row.</li>
+        <li>Ryan, R. M., &amp; Deci, E. L. (2000). Self-determination theory and the facilitation of intrinsic motivation. <em>American Psychologist</em>, 55(1), 68–78.</li>
+      </ul>
+    </section>
+
+    <footer>FLOW – Joga, Uważność i Motywacja Wewnętrzna · GitHub Pages</footer>
+  </div>
+
+  <script src="./assets/js/czytelnia-data.js"></script>
+  <script>
+    const D = window.CZYTELNIA_DATA;
+    document.getElementById("dailyBox").innerHTML = `
+      <div style="display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;">
+        <img src="./assets/images/inspirations/daily-thought.webp" alt="Myśl na dziś — ilustracja wellness" style="width:120px;height:120px;object-fit:cover;border-radius:12px;border:1px solid var(--border);" />
+        <div>
+          <p><strong>MYŚL:</strong> ${D.dailyThought.thought}</p>
+          <p><strong>REFLEKSJA:</strong> ${D.dailyThought.reflection}</p>
+          <p style="margin:0;"><strong>MAŁE WYZWANIE:</strong> ${D.dailyThought.challenge}</p>
+        </div>
+      </div>
+    `;
+
+    const topics = ["Wszystkie", ...new Set(D.quotes.map(q => q.topic))];
+    let activeTopic = "Wszystkie";
+    const filterBox = document.getElementById("topicFilters");
+    const qGrid = document.getElementById("quotesGrid");
+    const searchInput = document.getElementById("searchInput");
+
+    function renderFilters() {
+      filterBox.innerHTML = topics.map(t => `<button class="btn ${t === activeTopic ? '' : 'sec'}" onclick="setTopic('${t}')">${t}</button>`).join("");
+    }
+    window.setTopic = (t) => { activeTopic = t; renderFilters(); renderQuotes(); };
+
+    function renderQuotes() {
+      const term = searchInput.value.trim().toLowerCase();
+      const list = D.quotes.filter(q =>
+        (activeTopic === "Wszystkie" || q.topic === activeTopic) &&
+        (!term || (q.quote + q.author + q.intro + q.interpretation + q.topic).toLowerCase().includes(term))
+      );
+      qGrid.innerHTML = list.map(q => {
+        const num = String(q.id).padStart(2, "0");
+        return `
+        <article class="card">
+          <div>
+            <img src="./assets/images/quotes/quote-${num}.webp" alt="Ilustracja do cytatu: ${q.topic} — ${q.author}" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:12px;border:1px solid var(--border);" loading="lazy" />
+            <div style="font-size:0.78rem;font-weight:700;color:var(--accent);text-transform:uppercase;">${q.topic}</div>
+            <p style="margin-top:6px;">${q.intro}</p>
+            <div class="quote-box">„${q.quote}”<br/><small style="font-style:normal;color:var(--muted);">— ${q.author}, <em>${q.work}</em> (${q.year})</small></div>
+            <p class="hidden" id="interp-${q.id}">${q.interpretation}</p>
+          </div>
+          <div class="btns">
+            <button class="btn" onclick="toggleInterp(${q.id})">Czytaj więcej</button>
+            <button class="btn sec" onclick="navigator.clipboard.writeText('${q.quote.replace(/'/g, "\\'")}')">Kopiuj cytat</button>
+            <a class="btn sec" href="${q.sourceUrl}" target="_blank" rel="noopener">Źródło ↗</a>
+          </div>
+        </article>
+      `}).join("");
+    }
+    window.toggleInterp = (id) => { document.getElementById("interp-" + id).classList.toggle("hidden"); };
+    searchInput.addEventListener("input", renderQuotes);
+    renderFilters();
+    renderQuotes();
+
+    document.getElementById("articlesGrid").innerHTML = D.articles.map((a, i) => {
+      const num = String(i + 1).padStart(2, "0");
+      return `
+      <article class="card">
+        <div>
+          <img src="./assets/images/articles/article-${num}.webp" alt="Ilustracja do artykułu: ${a.title}" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:12px;border:1px solid var(--border);" loading="lazy" />
+          <div style="font-size:0.78rem;font-weight:700;color:var(--accent);">${a.slideRef}</div>
+          <h3>${a.title}</h3>
+          <p>${a.intro}</p>
+          <div class="hidden" id="${a.id}">
+            <p>${a.body}</p>
+            <p><strong>Przykład z jogi:</strong> ${a.yogaExample}</p>
+            <p><strong>Wniosek:</strong> ${a.takeaway}</p>
+          </div>
+        </div>
+        <div class="btns">
+          <button class="btn" onclick="document.getElementById('${a.id}').classList.toggle('hidden')">Rozwiń artykuł</button>
+          <a class="btn sec" href="./presentations/version-a.html">Zobacz w prezentacji ↗</a>
+        </div>
+      </article>
+    `}).join("");
+  </script>
+</body>
+</html>

@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Little World Adventure — Kampania &amp; Misje (llg02)</title>
+  <style>
+    :root {
+      --bg: #0f141e;
+      --panel: #171f2e;
+      --panel-2: #1f293d;
+      --accent: #f59e0b;
+      --teal: #2dd4bf;
+      --ok: #22c55e;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: rgba(255,255,255,0.1);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 1rem;
+      padding: 0.9rem 1.5rem;
+      background: var(--panel);
+      border-bottom: 1px solid var(--border);
+    }
+    .brand { display: flex; align-items: center; gap: 0.75rem; }
+    .brand img { height: 42px; border-radius: 8px; }
+    .brand h1 { font-size: 1.15rem; color: var(--accent); }
+    .stats { display: flex; gap: 1rem; font-size: 0.9rem; color: var(--muted); }
+    .stats strong { color: var(--text); }
+    .layout {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 320px 1fr;
+      gap: 1rem;
+      padding: 1rem;
+      max-width: 1400px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    @media (max-width: 900px) { .layout { grid-template-columns: 1fr; } }
+    .sidebar, .stage {
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 1rem;
+    }
+    .tabs { display: flex; gap: 0.5rem; margin-bottom: 0.75rem; }
+    .tab-btn {
+      flex: 1;
+      padding: 0.5rem;
+      border-radius: 8px;
+      border: 1px solid var(--border);
+      background: var(--panel-2);
+      color: var(--text);
+      cursor: pointer;
+      font-weight: 600;
+    }
+    .tab-btn.active { background: var(--accent); color: #111; border-color: var(--accent); }
+    .mission-list { display: flex; flex-direction: column; gap: 0.5rem; max-height: 70vh; overflow-y: auto; }
+    .mission-item {
+      padding: 0.65rem 0.75rem;
+      border-radius: 10px;
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.88rem;
+    }
+    .mission-item.active { border-color: var(--accent); }
+    .mission-item.done { opacity: 0.75; border-color: rgba(34,197,94,0.45); }
+    .scene-img {
+      width: 100%;
+      max-height: 340px;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid var(--border);
+      margin-bottom: 1rem;
+    }
+    .dialogue-box {
+      background: var(--panel-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+    .dialogue-speaker { color: var(--accent); font-weight: 700; margin-bottom: 0.25rem; }
+    .actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.75rem; }
+    .btn {
+      padding: 0.6rem 1.1rem;
+      border-radius: 8px;
+      border: none;
+      cursor: pointer;
+      font-weight: 700;
+      background: var(--accent);
+      color: #111;
+    }
+    .btn.secondary { background: var(--panel-2); color: var(--text); border: 1px solid var(--border); }
+    .btn.ok { background: var(--ok); color: #052e16; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="../../GRAFIKA%20INTERFEJSU%2001/F_UI/logo_little_world_adventure.png" alt="Logo" />
+      <h1>Little World Adventure — Kampania</h1>
+    </div>
+    <div class="stats">
+      <span>Misje główne: <strong id="mainCount">0/12</strong></span>
+      <span>Poboczne: <strong id="sideCount">0/20</strong></span>
+      <span>Monety: <strong id="coins">0</strong></span>
+      <button class="btn secondary" onclick="resetSave()">Reset zapisu</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <aside class="sidebar">
+      <div class="tabs">
+        <button class="tab-btn active" id="tabMain" onclick="switchTab('main')">Główne (12)</button>
+        <button class="tab-btn" id="tabSide" onclick="switchTab('side')">Poboczne (20)</button>
+      </div>
+      <div class="mission-list" id="missionList"></div>
+    </aside>
+
+    <main class="stage" id="stage"></main>
+  </div>
+
+  <script>
+    const BASE = '../../GRAFIKA%20INTERFEJSU%2001/';
+    const mainMissions = [
+      { id: 'M01', title: 'Tajemnica Nowego Domu', loc: 'B_LOKACJE/02_bedroom.png', npc: 'Bohater', line: 'Pod deską w sypialni błyszczy mosiężny klucz i stary list z symbolem kompasu!', goal: 'Zbadaj sypialnię i podnieś mosiężny klucz.', reward: 20 },
+      { id: 'M02', title: 'Sekret Salonu', loc: 'B_LOKACJE/03_living_room.png', npc: 'Bohater', line: 'Na komodzie leży stare zdjęcie przedstawiające zegar miasteczka.', goal: 'Przeszukaj komodę i zabierz zdjęcie.', reward: 25 },
+      { id: 'M03', title: 'Zagadka Kuchennej Szafki', loc: 'B_LOKACJE/04_kitchen.png', npc: 'Bohater', line: 'Przy lodówce ukryto kartkę z kodem do skrzyni.', goal: 'Odczytaj kartkę z kodem w kuchni.', reward: 25 },
+      { id: 'M04', title: 'Ślad w Łazience', loc: 'B_LOKACJE/05_bathroom.png', npc: 'Bohater', line: 'Po zaświeceniu latarką na lustrze pojawia się świecący symbol!', goal: 'Użyj latarki i zapisz symbol.', reward: 30 },
+      { id: 'M05', title: 'Zamknięty Korytarz', loc: 'B_LOKACJE/06_hallway.png', npc: 'Bohater', line: 'Mosiężny klucz pasuje idealnie do starej skrzyni w korytarzu.', goal: 'Otwórz skrzynię w korytarzu.', reward: 30 },
+      { id: 'M06', title: 'Narzędzia z Garażu', loc: 'B_LOKACJE/07_garage.png', npc: 'Bohater', line: 'W garażu leżą baterie, magnes i śrubokręt. Przydadzą się w warsztacie.', goal: 'Zbierz zestaw narzędzi z garażu.', reward: 35 },
+      { id: 'M07', title: 'Tajemnica Ogrodu', loc: 'B_LOKACJE/08_garden.png', npc: 'Ogrodnik', line: 'Witaj młody! Pod tym krzewem wykopałem dziwny fragment układanki.', goal: 'Porozmawiaj z ogrodnikiem i odbierz fragment.', reward: 40 },
+      { id: 'M08', title: 'List ze Skrzynki', loc: 'B_LOKACJE/09_street.png', npc: 'Sąsiadka', line: 'Dzień dobry! W skrzynce pocztowej czekał na ciebie ten list.', goal: 'Odbierz list od sąsiadki na ulicy.', reward: 40 },
+      { id: 'M09', title: 'Zakupy u Sklepikarza', loc: 'B_LOKACJE/10_shop.png', npc: 'Sprzedawca', line: 'Za kilka złotych monet mogę ci odstąpić starą mapę miasteczka!', goal: 'Kup mapę miasteczka w sklepie.', reward: 45 },
+      { id: 'M10', title: 'Poszukiwania w Parku', loc: 'B_LOKACJE/11_park.png', npc: 'Dziewczynka', line: 'Hej! Znalazłam przy fontannie tę błyszczącą kartę dostępu!', goal: 'Odbierz kartę dostępu w parku.', reward: 50 },
+      { id: 'M11', title: 'Archiwum Biblioteki', loc: 'B_LOKACJE/13_library.png', npc: 'Bibliotekarka', line: 'W starej księdze ukryto schemat mechanizmu z warsztatu.', goal: 'Rozwiąż zagadkę ksiąg z bibliotekarką.', reward: 60 },
+      { id: 'M12', title: 'Finał w Warsztacie', loc: 'B_LOKACJE/14_workshop.png', npc: 'Mechanik', line: 'Mamy wszystkie części! Złóżmy mechanizm i otwórzmy Złoty Zegarek!', goal: 'Uruchom mechanizm i ukończ przygodę.', reward: 100 }
+    ];
+
+    const sideMissions = Array.from({ length: 20 }, (_, i) => ({
+      id: `S${String(i + 1).padStart(2, '0')}`,
+      title: `Zadanie poboczne #${i + 1}`,
+      loc: ['B_LOKACJE/09_street.png','B_LOKACJE/07_garage.png','B_LOKACJE/04_kitchen.png','B_LOKACJE/03_living_room.png','B_LOKACJE/01_hero_house_exterior.png','B_LOKACJE/08_garden.png','B_LOKACJE/12_playground.png','B_LOKACJE/10_shop.png','B_LOKACJE/13_library.png','B_LOKACJE/11_park.png'][i % 10],
+      npc: 'Mieszkaniec',
+      line: `Potrzebuję twojej pomocy w zadaniu #${i + 1}! Pomożesz mi?`,
+      goal: `Wykonaj zadanie poboczne #${i + 1} i odbierz nagrodę.`,
+      reward: 15
+    }));
+
+    let state = JSON.parse(localStorage.getItem('llg02_save') || '{"done":[],"coins":0,"tab":"main","selected":"M01"}');
+
+    function save() { localStorage.setItem('llg02_save', JSON.stringify(state)); }
+    function resetSave() { localStorage.removeItem('llg02_save'); state = { done: [], coins: 0, tab: 'main', selected: 'M01' }; render(); }
+    function switchTab(t) { state.tab = t; state.selected = t === 'main' ? 'M01' : 'S01'; save(); render(); }
+    function selectMission(id) { state.selected = id; save(); render(); }
+
+    function completeMission(id, reward) {
+      if (!state.done.includes(id)) {
+        state.done.push(id);
+        state.coins += reward;
+      }
+      save();
+      render();
+    }
+
+    function render() {
+      document.getElementById('tabMain').classList.toggle('active', state.tab === 'main');
+      document.getElementById('tabSide').classList.toggle('active', state.tab === 'side');
+
+      const list = state.tab === 'main' ? mainMissions : sideMissions;
+      const listEl = document.getElementById('missionList');
+      listEl.innerHTML = list.map(m => {
+        const isDone = state.done.includes(m.id);
+        const isActive = state.selected === m.id;
+        return `<div class="mission-item ${isDone ? 'done' : ''} ${isActive ? 'active' : ''}" onclick="selectMission('${m.id}')">
+          <span><strong>${m.id}</strong> ${m.title}</span>
+          <span>${isDone ? '✅' : '⏳'}</span>
+        </div>`;
+      }).join('');
+
+      const all = [...mainMissions, ...sideMissions];
+      const current = all.find(m => m.id === state.selected) || mainMissions[0];
+      const isDone = state.done.includes(current.id);
+
+      document.getElementById('mainCount').textContent = `${mainMissions.filter(m => state.done.includes(m.id)).length}/12`;
+      document.getElementById('sideCount').textContent = `${sideMissions.filter(m => state.done.includes(m.id)).length}/20`;
+      document.getElementById('coins').textContent = state.coins;
+
+      document.getElementById('stage').innerHTML = `
+        <img class="scene-img" src="${BASE + current.loc}" alt="${current.title}" />
+        <h2>${current.id} — ${current.title}</h2>
+        <p style="color:var(--muted); margin:0.35rem 0 0.9rem;">Cel: ${current.goal}</p>
+        <div class="dialogue-box">
+          <div class="dialogue-speaker">${current.npc}:</div>
+          <div>„${current.line}”</div>
+        </div>
+        <div class="actions">
+          <button class="btn ${isDone ? 'ok' : ''}" onclick="completeMission('${current.id}', ${current.reward})">
+            ${isDone ? 'Misja ukończona ✅' : `Wykonaj misję (+${current.reward} monet)`}
+          </button>
+        </div>
+      `;
+    }
+    render();
+  </script>
+</body>
+</html>

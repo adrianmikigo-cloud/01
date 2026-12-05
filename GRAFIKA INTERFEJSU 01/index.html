@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Little World Adventure — Biblioteka Assetów 2D &amp; Strona Promocyjna</title>
+  <style>
+    :root {
+      --bg: #0f141e;
+      --bg-card: #171f2e;
+      --bg-card-hover: #1e293b;
+      --accent: #f59e0b;
+      --accent-soft: rgba(245, 158, 11, 0.14);
+      --teal: #2dd4bf;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --border: rgba(255, 255, 255, 0.08);
+      --radius: 16px;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: radial-gradient(circle at top, #1b2436 0%, var(--bg) 60%);
+      color: var(--text);
+      line-height: 1.6;
+      min-height: 100vh;
+    }
+    header {
+      padding: 3.5rem 1.5rem 2.5rem;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      background: linear-gradient(180deg, rgba(245,158,11,0.08) 0%, transparent 100%);
+    }
+    .logo-wrap {
+      max-width: 440px;
+      margin: 0 auto 1.5rem;
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.5);
+      border: 1px solid var(--border);
+    }
+    .logo-wrap img { width: 100%; display: block; }
+    h1 {
+      font-size: clamp(2rem, 4vw, 3rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 0.5rem;
+    }
+    .subtitle {
+      color: var(--muted);
+      max-width: 720px;
+      margin: 0 auto 1.5rem;
+      font-size: 1.05rem;
+    }
+    .nav-pills {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.6rem;
+      margin-top: 1.25rem;
+    }
+    .nav-pills a {
+      text-decoration: none;
+      color: var(--text);
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      padding: 0.5rem 1rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      transition: all 0.2s ease;
+    }
+    .nav-pills a:hover {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    main {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 2.5rem 1.5rem 4rem;
+    }
+    section {
+      margin-bottom: 3.5rem;
+    }
+    .section-head {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 0.75rem;
+      margin-bottom: 1.25rem;
+      padding-bottom: 0.6rem;
+      border-bottom: 1px solid var(--border);
+    }
+    .section-head h2 {
+      font-size: 1.5rem;
+      color: var(--accent);
+    }
+    .section-head span {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 1.25rem;
+    }
+    .card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      overflow: hidden;
+      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(245, 158, 11, 0.45);
+      background: var(--bg-card-hover);
+    }
+    .card img {
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      object-fit: cover;
+      display: block;
+      background: #0b0f17;
+    }
+    .card-body {
+      padding: 1rem 1.1rem;
+    }
+    .card-title {
+      font-weight: 700;
+      font-size: 1rem;
+      margin-bottom: 0.25rem;
+    }
+    .card-desc {
+      color: var(--muted);
+      font-size: 0.88rem;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 0.72rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      padding: 0.2rem 0.55rem;
+      border-radius: 6px;
+      background: var(--accent-soft);
+      color: var(--accent);
+      margin-bottom: 0.45rem;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo-wrap">
+      <img src="F_UI/logo_little_world_adventure.png" alt="Little World Adventure Logo" />
+    </div>
+    <h1>Little World Adventure</h1>
+    <p class="subtitle">
+      Oryginalna, ręcznie malowana biblioteka assetów 2D oraz strona promocyjna gry przygodowej.
+      Spójna perspektywa, ciepłe oświetlenie, wyraźne kontury i pełna gotowość do użycia w silniku gry.
+    </p>
+    <nav class="nav-pills">
+      <a href="#postacie">A. Postacie</a>
+      <a href="#lokacje">B. Lokacje (14)</a>
+      <a href="#meble">C. Meble i Przedmioty</a>
+      <a href="#przedmioty">D. Przedmioty do Zbierania</a>
+      <a href="#swiat">E. Elementy Świata</a>
+      <a href="#ui">F. Interfejs UI</a>
+      <a href="#scenariusz">G. Scenariusz &amp; Misje</a>
+      <a href="../LLGames/llg04/" style="border-color: var(--teal); color: var(--teal);">▶ Zagraj: The Missing Key</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="postacie">
+      <div class="section-head">
+        <h2>A. Postacie &amp; Sprite Sheety</h2>
+        <span>Widoki przód / tył / bok + animacje (chodzenie, bezczynność, interakcja, radość, zdziwienie)</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="A_POSTACIE/hero_main_sheet.png" alt="Główny bohater — sprite sheet" />
+          <div class="card-body">
+            <span class="badge">Bohater</span>
+            <div class="card-title">Główny Bohater (Sprite Sheet)</div>
+            <div class="card-desc">Kompletny arkusz: przód, tył, bok, chodzenie, bezczynność, interakcja, radość i zdziwienie.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="A_POSTACIE/hero_alt_poses_sheet.png" alt="Alternatywne pozy bohatera" />
+          <div class="card-body">
+            <span class="badge">Bohater</span>
+            <div class="card-title">Alternatywne Pozy Bohatera</div>
+            <div class="card-desc">Badanie śladów z lupą, noszenie skrzyni, czytanie mapy, siedzenie, machanie, skok radości.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="A_POSTACIE/npc_shopkeeper_sheet.png" alt="Sprzedawca — sprite sheet" />
+          <div class="card-body">
+            <span class="badge">NPC</span>
+            <div class="card-title">Sprzedawca</div>
+            <div class="card-desc">Przyjazny sklepikarz w fartuchu i okularach — pełen zestaw widoków i animacji.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="A_POSTACIE/npc_gardener_sheet.png" alt="Ogrodnik — sprite sheet" />
+          <div class="card-body">
+            <span class="badge">NPC</span>
+            <div class="card-title">Ogrodnik</div>
+            <div class="card-desc">Starszy ogrodnik w słomkowym kapeluszu i ogrodniczkach z zestawem animacji.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="A_POSTACIE/npc_neighbor_sheet.png" alt="Sąsiadka — sprite sheet" />
+          <div class="card-body">
+            <span class="badge">NPC</span>
+            <div class="card-title">Sąsiad / Sąsiadka</div>
+            <div class="card-desc">Życzliwa sąsiadka w ciepłym swetrze — widoki i animacje dialogowe.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="A_POSTACIE/npc_townsfolk_kids_sheet.png" alt="Dzieci i dorośli mieszkańcy" />
+          <div class="card-body">
+            <span class="badge">Mieszkańcy</span>
+            <div class="card-title">Dzieci i Dorośli Mieszkańcy</div>
+            <div class="card-desc">Dziewczynka w czerwonym płaszczyku oraz dorosły mieszkaniec miasteczka.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="A_POSTACIE/npc_quest_characters_sheet.png" alt="Postacie związane z misjami" />
+          <div class="card-body">
+            <span class="badge">Misje</span>
+            <div class="card-title">Postacie Związane z Misjami</div>
+            <div class="card-desc">Bibliotekarka oraz mechanik z warsztatu — kluczowe postacie fabularne.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="lokacje">
+      <div class="section-head">
+        <h2>B. Lokacje i Pomieszczenia (14/14)</h2>
+        <span>Spójne środowiska 2D zaprojektowane pod interaktywne obiekty</span>
+      </div>
+      <div class="grid">
+        <article class="card"><img src="B_LOKACJE/01_hero_house_exterior.png" alt="Dom głównego bohatera" /><div class="card-body"><span class="badge">Lokacja 01</span><div class="card-title">Dom Głównego Bohatera</div></div></article>
+        <article class="card"><img src="B_LOKACJE/02_bedroom.png" alt="Sypialnia" /><div class="card-body"><span class="badge">Lokacja 02</span><div class="card-title">Sypialnia</div></div></article>
+        <article class="card"><img src="B_LOKACJE/03_living_room.png" alt="Salon" /><div class="card-body"><span class="badge">Lokacja 03</span><div class="card-title">Salon</div></div></article>
+        <article class="card"><img src="B_LOKACJE/04_kitchen.png" alt="Kuchnia" /><div class="card-body"><span class="badge">Lokacja 04</span><div class="card-title">Kuchnia</div></div></article>
+        <article class="card"><img src="B_LOKACJE/05_bathroom.png" alt="Łazienka" /><div class="card-body"><span class="badge">Lokacja 05</span><div class="card-title">Łazienka</div></div></article>
+        <article class="card"><img src="B_LOKACJE/06_hallway.png" alt="Korytarz" /><div class="card-body"><span class="badge">Lokacja 06</span><div class="card-title">Korytarz</div></div></article>
+        <article class="card"><img src="B_LOKACJE/07_garage.png" alt="Garaż" /><div class="card-body"><span class="badge">Lokacja 07</span><div class="card-title">Garaż</div></div></article>
+        <article class="card"><img src="B_LOKACJE/08_garden.png" alt="Ogród" /><div class="card-body"><span class="badge">Lokacja 08</span><div class="card-title">Ogród</div></div></article>
+        <article class="card"><img src="B_LOKACJE/09_street.png" alt="Ulica" /><div class="card-body"><span class="badge">Lokacja 09</span><div class="card-title">Ulica</div></div></article>
+        <article class="card"><img src="B_LOKACJE/10_shop.png" alt="Sklep" /><div class="card-body"><span class="badge">Lokacja 10</span><div class="card-title">Sklep</div></div></article>
+        <article class="card"><img src="B_LOKACJE/11_park.png" alt="Park" /><div class="card-body"><span class="badge">Lokacja 11</span><div class="card-title">Park</div></div></article>
+        <article class="card"><img src="B_LOKACJE/12_playground.png" alt="Plac zabaw" /><div class="card-body"><span class="badge">Lokacja 12</span><div class="card-title">Plac Zabaw</div></div></article>
+        <article class="card"><img src="B_LOKACJE/13_library.png" alt="Mała biblioteka" /><div class="card-body"><span class="badge">Lokacja 13</span><div class="card-title">Mała Biblioteka</div></div></article>
+        <article class="card"><img src="B_LOKACJE/14_workshop.png" alt="Warsztat" /><div class="card-body"><span class="badge">Lokacja 14</span><div class="card-title">Warsztat</div></div></article>
+      </div>
+    </section>
+
+    <section id="meble">
+      <div class="section-head">
+        <h2>C. Meble i Przedmioty</h2>
+        <span>Łóżka, szafy, komody, stoły, krzesła, kanapy, lampy, AGD, elektronika, dekoracje</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="C_MEBLE/furniture_bedroom_living_pack.png" alt="Meble sypialnia i salon" />
+          <div class="card-body">
+            <span class="badge">Meble</span>
+            <div class="card-title">Sypialnia i Salon</div>
+            <div class="card-desc">Łóżko, szafa, komoda, szuflada, stół, krzesło, kanapa, lampa.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="C_MEBLE/furniture_kitchen_electronics_pack.png" alt="Kuchnia i elektronika" />
+          <div class="card-body">
+            <span class="badge">AGD &amp; Tech</span>
+            <div class="card-title">Kuchnia i Elektronika</div>
+            <div class="card-desc">Lodówka, piekarnik, zlew, półki, regał, telewizor, komputer.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="C_MEBLE/furniture_decor_storage_pack.png" alt="Dekoracje i schowki" />
+          <div class="card-body">
+            <span class="badge">Rekwizyty</span>
+            <div class="card-title">Dekoracje i Przechowywanie</div>
+            <div class="card-desc">Obrazy, rośliny, skrzynia, pudełka, drzwi, okno.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="przedmioty">
+      <div class="section-head">
+        <h2>D. Przedmioty do Zbierania</h2>
+        <span>Biblioteka ikon ekwipunku i zagadek</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="D_PRZEDMIOTY/collectibles_clues_pack.png" alt="Poszlaki i skarby" />
+          <div class="card-body">
+            <span class="badge">Ekwipunek</span>
+            <div class="card-title">Klucze, Dokumenty i Skarby</div>
+            <div class="card-desc">Klucze, kartki, listy, zdjęcia, monety, mapy, książki.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="D_PRZEDMIOTY/collectibles_tools_puzzles_pack.png" alt="Narzędzia i zagadki" />
+          <div class="card-body">
+            <span class="badge">Zagadki</span>
+            <div class="card-title">Narzędzia i Elementy Zagadek</div>
+            <div class="card-desc">Narzędzia, baterie, latarka, magnes, karty, symbole, fragmenty układanek, ukryte przedmioty.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="swiat">
+      <div class="section-head">
+        <h2>E. Elementy Świata</h2>
+        <span>Natura oraz infrastruktura miasteczka</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="E_SWIAT/world_nature_pack.png" alt="Natura" />
+          <div class="card-body">
+            <span class="badge">Natura</span>
+            <div class="card-title">Roślinność i Teren</div>
+            <div class="card-desc">Drzewa, krzewy, kwiaty, trawa, kamienie, płoty.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="E_SWIAT/world_town_props_pack.png" alt="Miasto" />
+          <div class="card-body">
+            <span class="badge">Miasto</span>
+            <div class="card-title">Elementy Ulicy i Dekoracje</div>
+            <div class="card-desc">Latarnie, samochody, rowery, skrzynki pocztowe, chodniki, drogi, znaki, fontanna.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="ui">
+      <div class="section-head">
+        <h2>F. UI i Grafika Interfejsu</h2>
+        <span>Nowoczesny, czytelny interfejs gry przygodowej</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <img src="F_UI/logo_little_world_adventure.png" alt="Logo Little World Adventure" />
+          <div class="card-body">
+            <span class="badge">Branding</span>
+            <div class="card-title">Logo LITTLE WORLD ADVENTURE</div>
+            <div class="card-desc">Główne logo gry z motywami kompasu, liści i klucza.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="F_UI/ui_start_screen.png" alt="Ekran startowy" />
+          <div class="card-body">
+            <span class="badge">Ekran</span>
+            <div class="card-title">Ekran Startowy</div>
+            <div class="card-desc">Kompletny projekt ekranu tytułowego z przyciskami menu.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="F_UI/ui_buttons_and_inventory_icons.png" alt="Przyciski i ikony ekwipunku" />
+          <div class="card-body">
+            <span class="badge">UI Kit</span>
+            <div class="card-title">Przyciski i Ikony Ekwipunku</div>
+            <div class="card-desc">Drewniano-mosiężne przyciski menu oraz ikony slotów ekwipunku.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="F_UI/ui_quest_panel_and_journal.png" alt="Panel misji i dziennik" />
+          <div class="card-body">
+            <span class="badge">Panel</span>
+            <div class="card-title">Panel Misji i Dziennik</div>
+            <div class="card-desc">Ilustrowany dziennik przygód z zadaniami i zakładkami.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="F_UI/ui_world_map.png" alt="Mapa świata" />
+          <div class="card-body">
+            <span class="badge">Mapa</span>
+            <div class="card-title">Mapa Miasteczka</div>
+            <div class="card-desc">Interaktywna mapa łącząca wszystkie lokacje gry.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="F_UI/ui_dialogue_panel.png" alt="Panel dialogów" />
+          <div class="card-body">
+            <span class="badge">Dialogi</span>
+            <div class="card-title">Panel Dialogów</div>
+            <div class="card-desc">Okno rozmów z ramką portretu postaci i wyborami odpowiedzi.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="F_UI/ui_puzzle_window.png" alt="Okno zagadki" />
+          <div class="card-body">
+            <span class="badge">Zagadki</span>
+            <div class="card-title">Okno Zagadki</div>
+            <div class="card-desc">Interfejs zagadki mechanicznej z podpowiedzią i resetem.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="F_UI/ui_notifications_achievements.png" alt="Komunikaty i osiągnięcia" />
+          <div class="card-body">
+            <span class="badge">Powiadomienia</span>
+            <div class="card-title">Komunikaty i Osiągnięcia</div>
+            <div class="card-desc">Banery powiadomień oraz złote odznaki osiągnięć.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="F_UI/ui_pause_screen.png" alt="Ekran pauzy" />
+          <div class="card-body">
+            <span class="badge">Ekran</span>
+            <div class="card-title">Ekran Pauzy</div>
+            <div class="card-desc">Nakładka menu pauzy z opcjami wznowienia i zapisu gry.</div>
+          </div>
+        </article>
+        <article class="card">
+          <img src="F_UI/ui_victory_screen.png" alt="Ekran zwycięstwa" />
+          <div class="card-body">
+            <span class="badge">Ekran</span>
+            <div class="card-title">Ekran Zwycięstwa</div>
+            <div class="card-desc">Ekran ukończenia przygody z trofeum i podsumowaniem.</div>
+          </div>
+        </article>
+      </div>
+    </section>
+    <section id="scenariusz">
+      <div class="section-head">
+        <h2>G. Scenariusz i Misje — „Sekret Starego Zegara Miasteczka”</h2>
+        <span>12 misji głównych + 20 zadań pobocznych opartych na rzeczywistych grafikach</span>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">Fabuła</span>
+            <div class="card-title">Historia Główna</div>
+            <div class="card-desc">Młody odkrywca znajduje w nowym domu mosiężny klucz i list z symbolem kompasu. Razem z mieszkańcami miasteczka (Ogrodnikiem, Sąsiadką, Sklepikarzem, Bibliotekarką i Mechanikiem) rozwiązuje zagadkę Złotego Zegarka Kieszonkowego.</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">12 Misji Głównych</span>
+            <div class="card-title">Kampania od Sypialni do Warsztatu</div>
+            <div class="card-desc">M01 Tajemnica Nowego Domu &bull; M02 Sekret Salonu &bull; M03 Zagadka Kuchennej Szafki &bull; M04 Ślad w Łazience &bull; M05 Zamknięty Korytarz &bull; M06 Narzędzia z Garażu &bull; M07 Tajemnica Ogrodu &bull; M08 List ze Skrzynki &bull; M09 Zakupy u Sklepikarza &bull; M10 Poszukiwania w Parku &bull; M11 Archiwum Biblioteki &bull; M12 Finał w Warsztacie.</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">20 Misji Pobocznych</span>
+            <div class="card-title">Zadania Mieszkańców</div>
+            <div class="card-desc">Poszukiwanie zagubionych kluczy, monet, zdjęć i kart, naprawa roweru i latarni, podlewanie kwiatów ogrodnika, odczytywanie starych map oraz pełna dokumentacja w <a href="SCENARIUSZ_I_MISJE.md" style="color:var(--accent);">SCENARIUSZ_I_MISJE.md</a>.</div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="badge">Grywalna Wersja</span>
+            <div class="card-title">Zagraj w The Missing Key</div>
+            <div class="card-desc" style="margin-bottom:0.75rem;">Eksploruj 14 lokacji, rozmawiaj z mieszkańcami, rozwiązuj zagadki i poprowadź kampanię do finału. Postęp zapisuje się automatycznie.</div>
+            <a href="../LLGames/llg04/" style="display:inline-block;padding:0.5rem 1rem;border-radius:8px;background:var(--accent);color:#111;font-weight:700;text-decoration:none;">▶ Zagraj w Episode 01</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Little World Adventure &bull; Biblioteka Assetów 2D &bull; GRAFIKA INTERFEJSU 01
+  </footer>
+</body>
+</html>

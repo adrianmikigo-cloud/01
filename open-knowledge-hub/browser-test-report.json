@@ -1,0 +1,221 @@
+{
+  "startedAt": "2026-12-05T17:53:29.096Z",
+  "base": "http://127.0.0.1:8080/open-knowledge-hub/",
+  "checks": [
+    {
+      "name": "Dashboard renders",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Catalog count is real",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route overview",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route catalog/encyclopedias",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route catalog/images",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route catalog/books",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route catalog/archives",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route catalog/science",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route catalog/data",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route catalog/geo",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route catalog/programming",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route catalog/design",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route catalog/ai",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route apis",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route discover",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route licenses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route collections",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route projects",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route assets",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route assistant",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route settings",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route search",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Route resource/wikipedia",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Local search returns results",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Wikipedia live API or honest network error",
+      "ok": true,
+      "detail": "external network blocked; error shown honestly"
+    },
+    {
+      "name": "Favorite persists in UI",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Favorite appears in collection manager",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Create collection",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Add custom resource",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON import",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "JSON export downloads a real file",
+      "ok": true,
+      "detail": "open-knowledge-resources.json"
+    },
+    {
+      "name": "Local file upload",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Text file preview",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "API tester executes or reports network failure",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Assistant recommends game resources",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mobile has no horizontal overflow",
+      "ok": true,
+      "detail": "overflow=0px"
+    },
+    {
+      "name": "Mobile menu opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No page errors",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No application console errors",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "consoleErrors": [
+    "Failed to load resource: net::ERR_CONNECTION_CLOSED",
+    "Failed to load resource: net::ERR_CONNECTION_CLOSED"
+  ],
+  "pageErrors": [],
+  "requestFailures": [
+    {
+      "url": "https://en.wikipedia.org/w/api.php?action=query&generator=search&gsrsearch=Open+knowledge&gsrlimit=8&prop=extracts%7Cpageimages&exintro=1&explaintext=1&exsentences=3&piprop=thumbnail&pithumbsize=480&format=json&origin=*&formatversion=2",
+      "error": "net::ERR_CONNECTION_CLOSED"
+    },
+    {
+      "url": "https://en.wikipedia.org/w/api.php?gsrsearch=open+knowledge&action=query&generator=search&gsrlimit=3&prop=extracts%7Cpageimages&exintro=1&explaintext=1&exsentences=2&piprop=thumbnail&pithumbsize=400&format=json&origin=*&formatversion=2",
+      "error": "net::ERR_CONNECTION_CLOSED"
+    }
+  ],
+  "finishedAt": "2026-12-05T17:53:36.779Z",
+  "summary": {
+    "passed": 39,
+    "failed": 0
+  }
+}
