@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T22:43:20.231Z",
+  "generatedAt": "2026-12-05T23:42:47.444Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -2600,12 +2600,14 @@
         "Animacje",
         "Galerie zdjęć",
         "Interaktywne elementy",
-        "Integracje z API i danymi"
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Podstrony i SEO Open Graph"
       ],
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 20 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 23 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -2628,24 +2630,67 @@
           "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
         },
         {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
           "name": "Integracje z API i danymi",
           "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 397,
-          "sizeKB": 241020,
+          "fileCount": 401,
+          "sizeKB": 241090,
           "children": [
             "css",
             "data",
             "favicon.svg",
+            "fonts",
             "img",
             "img-webp",
             "js",
             "thumbs"
+          ]
+        },
+        {
+          "name": "chars/",
+          "type": "dir",
+          "fileCount": 23,
+          "sizeKB": 1297,
+          "children": [
+            "antek-zielinski-full-body.webp",
+            "antek-zielinski-portrait-320.webp",
+            "antek-zielinski-portrait.webp",
+            "kuba-nowak-expressions.webp",
+            "kuba-nowak-full-body.webp",
+            "kuba-nowak-laughter.webp",
+            "kuba-nowak-portrait-320.webp",
+            "kuba-nowak-portrait.webp"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 24,
+          "children": [
+            "gra.css"
+          ]
+        },
+        {
+          "name": "data/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 26,
+          "children": [
+            "gra-manifest.json"
           ]
         },
         {
@@ -2664,28 +2709,107 @@
           ]
         },
         {
-          "name": "tests/",
+          "name": "gal/",
+          "type": "dir",
+          "fileCount": 20,
+          "sizeKB": 2205,
+          "children": [
+            "prop-antek-map-tube.webp",
+            "prop-antenna-key.webp",
+            "prop-mila-stopwatch.webp",
+            "prop-nina-cassette-recorder.webp",
+            "prop-stadium-ticket-stub.webp",
+            "prop-wiktor-document-case.webp",
+            "prop-zosia-sketchbook.webp",
+            "style-01-japanese-anime.webp"
+          ]
+        },
+        {
+          "name": "js/",
           "type": "dir",
           "fileCount": 1,
-          "sizeKB": 20,
+          "sizeKB": 25,
           "children": [
-            "e2e.mjs"
+            "gra.js"
+          ]
+        },
+        {
+          "name": "loc/",
+          "type": "dir",
+          "fileCount": 40,
+          "sizeKB": 3969,
+          "children": [
+            "location-bakery-interior-dawn-900.webp",
+            "location-bakery-interior-dawn.webp",
+            "location-centrum-metro-station-night-900.webp",
+            "location-centrum-metro-station-night.webp",
+            "location-kuba-workshop-praga-night-900.webp",
+            "location-kuba-workshop-praga-night.webp",
+            "location-lazienki-park-winter-900.webp",
+            "location-lazienki-park-winter.webp"
+          ]
+        },
+        {
+          "name": "scene/",
+          "type": "dir",
+          "fileCount": 30,
+          "sizeKB": 2203,
+          "children": [
+            "background-rooftop-parapet-plate-900.webp",
+            "background-rooftop-parapet-plate.webp",
+            "background-rooftop-rain-night-900.webp",
+            "background-rooftop-rain-night.webp",
+            "background-workshop-interior-plate-900.webp",
+            "background-workshop-interior-plate.webp",
+            "scene-01-the-night-tram-900.webp",
+            "scene-01-the-night-tram.webp"
+          ]
+        },
+        {
+          "name": "seg/",
+          "type": "dir",
+          "fileCount": 134,
+          "sizeKB": 14828,
+          "children": [
+            "SCENY.md",
+            "akt-1",
+            "akt-2",
+            "akt-3",
+            "akt-4",
+            "index.json"
+          ]
+        },
+        {
+          "name": "tests/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 30,
+          "children": [
+            "e2e.mjs",
+            "gra-e2e.mjs"
           ]
         },
         {
           "name": "tools/",
           "type": "dir",
-          "fileCount": 2,
-          "sizeKB": 8,
+          "fileCount": 4,
+          "sizeKB": 21,
           "children": [
             "build_assets.py",
-            "check_assets.mjs"
+            "check_assets.mjs",
+            "gra-assets.mjs",
+            "segreguj.mjs"
           ]
         },
         {
           "name": ".nojekyll",
           "type": "file",
           "sizeKB": 1
+        },
+        {
+          "name": "gra.html",
+          "type": "file",
+          "sizeKB": 12
         },
         {
           "name": "index.html",
@@ -2695,23 +2819,23 @@
         {
           "name": "README.md",
           "type": "file",
-          "sizeKB": 23
+          "sizeKB": 27
         }
       ],
       "stats": {
-        "htmlFiles": 1,
-        "cssFiles": 1,
-        "jsFiles": 3,
-        "jsonFiles": 2,
-        "totalFiles": 410,
-        "totalSizeKB": 482041,
-        "subpages": 1
+        "htmlFiles": 2,
+        "cssFiles": 2,
+        "jsFiles": 7,
+        "jsonFiles": 4,
+        "totalFiles": 668,
+        "totalSizeKB": 506729,
+        "subpages": 2
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T19:33:42Z"
+      "lastUpdated": "2026-12-05T23:40:59Z"
     },
     {
       "folder": "www01",
