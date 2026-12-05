@@ -271,6 +271,25 @@ python3 -m http.server 8080
 
 **Wdrożenie:** GitHub Pages (`main` + `/(root)`) — portfolio zbiorcze pod `/` oraz projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`–`/www22/`, `/www28/`–`/www32/` oraz gra `/LLGames/`.
 
+## 1a. Skille growе (nowość)
+
+Do katalogu `.agents/skills/` dołożone zostały skille do tworzenia gier z repozytorium
+[`gamedev-skills/awesome-gamedev-agent-skills`](https://github.com/gamedev-skills/awesome-gamedev-agent-skills)
+(commit `523eb36`, Apache-2.0), wpisane do `skills-lock.json` z sumami SHA-256:
+
+| Skill | Zakres |
+| --- | --- |
+| `game-feel` | „juice”: screen shake, hit-stop, squash & stretch, knockback |
+| `game-ui-ux` | HUD, menu, safe-area, fokus, czytelność w grze |
+| `input-systems` | warstwa akcji i przypisań (klawiatura, dotyk, gamepad, rebinding) |
+| `level-design` | blockout poziomu, metryki gracza, pacing |
+| `save-systems` | zapis/odczyt stanu gry (wersjonowanie, migracje) |
+| `create-game-assets` | budżety i pipeline assetów (webp/avif, nazewnictwo) |
+| `platformer`, `puzzle` | szablony gatunkowe |
+| `prototype-fast`, `game-jam` | szybki prototyp i domknięcie zakresu |
+
+Linki w `.claude/skills/` działają jak dotychczas (symlinki do `.agents/skills/`).
+
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 
 W katalogu głównym (`.agents/skills/` oraz `.claude/skills/`) zainstalowane są dwa zestawy skilli działające we wszystkich podprojektach:

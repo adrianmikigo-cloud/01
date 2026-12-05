@@ -1,0 +1,192 @@
+{
+  "aktualizacja": "2026-12-05",
+  "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images",
+  "lokalizacje": [
+    "praga",
+    "srodmiescie"
+  ],
+  "pomieszczenia": [
+    "salon",
+    "kuchnia",
+    "sypialnia",
+    "lazienka",
+    "przedpokoj"
+  ],
+  "zdjecia": [
+    {
+      "plik": "portfolio/living-ivory-oak.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/living-ivory-oak.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "salon",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/living-charcoal-stone.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/living-charcoal-stone.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "salon",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/living-terracotta-pebble.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/living-terracotta-pebble.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "salon",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/attic-lounge.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/attic-lounge.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "salon",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/living-walnut-olive.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/living-walnut-olive.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": "salon",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/living-warm-sand.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/living-warm-sand.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": "salon",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/living-slate-ochre.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/living-slate-ochre.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": "salon",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/living-petal-gallery.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/living-petal-gallery.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": "salon",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/kitchen-walnut.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/kitchen-walnut.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": "kuchnia",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/kitchen-travertine.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/kitchen-travertine.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "kuchnia",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/apartment-dining.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/apartment-dining.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "kuchnia",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/bedroom-ivory.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/bedroom-ivory.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": "sypialnia",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/bedroom-suite.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/bedroom-suite.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "sypialnia",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/attic-study-builtin.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/attic-study-builtin.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "sypialnia",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/attic-study-minimal.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/attic-study-minimal.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": "sypialnia",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/bathroom-spa.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/bathroom-spa.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "lazienka",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/bathroom-vanity.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/bathroom-vanity.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": "lazienka",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/house-terrace.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/house-terrace.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "przedpokoj",
+      "cena": 0
+    },
+    {
+      "plik": "portfolio/living-ivory-oak.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/portfolio/living-ivory-oak.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "salon",
+      "cena": 0
+    },
+    {
+      "plik": "details/det-dining-arch.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-dining-arch.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": "przedpokoj",
+      "cena": 0
+    },
+    {
+      "plik": "details/det-walnut-dining.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/details/det-walnut-dining.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": "przedpokoj",
+      "cena": 0
+    },
+    {
+      "plik": "hero/hero-01.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-01.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": null,
+      "cena": 0
+    },
+    {
+      "plik": "hero/hero-02.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-02.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": null,
+      "cena": 0
+    },
+    {
+      "plik": "services/svc-apartments.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-apartments.jpg",
+      "lokalizacja": "praga",
+      "pomieszczenie": null,
+      "cena": 0
+    },
+    {
+      "plik": "services/svc-interior.jpg",
+      "zrodlo": "LokiStudio/01-WEBSITES/LOKI-STUDIO/assets/images/services/svc-interior.jpg",
+      "lokalizacja": "srodmiescie",
+      "pomieszczenie": null,
+      "cena": 0
+    }
+  ]
+}
