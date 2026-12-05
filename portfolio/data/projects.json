@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:34:42.130Z",
+  "generatedAt": "2026-12-05T16:47:15.964Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -424,8 +424,8 @@
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 11,
-          "sizeKB": 18937,
+          "fileCount": 34,
+          "sizeKB": 19344,
           "children": [
             "images",
             "js"
@@ -467,17 +467,23 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 2,
-          "sizeKB": 15,
+          "fileCount": 3,
+          "sizeKB": 18,
           "children": [
+            "build_illustration_library.py",
             "generate_assets_and_pdfs.py",
             "generate_czytelnia_pdf.py"
           ]
         },
         {
+          "name": "IMAGE-CATALOG.md",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
           "name": "index.html",
           "type": "file",
-          "sizeKB": 13
+          "sizeKB": 14
         },
         {
           "name": "README.md",
@@ -490,15 +496,15 @@
         "cssFiles": 0,
         "jsFiles": 3,
         "jsonFiles": 0,
-        "totalFiles": 24,
-        "totalSizeKB": 21495,
+        "totalFiles": 49,
+        "totalSizeKB": 21907,
         "subpages": 5
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T16:33:49Z"
+      "lastUpdated": "2026-12-05T16:46:06Z"
     },
     {
       "folder": "FLOW-MOTYWACJA-WEWNETRZNA",
