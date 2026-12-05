@@ -103,6 +103,22 @@
     "width": 768,
     "height": 960
   },
+  "concept-art/early-skyline.png": {
+    "src": "assets/img/concept-art/early-skyline.png",
+    "thumb": "assets/thumbs/concept-art/early-skyline.webp",
+    "thumb2x": "assets/thumbs/concept-art/early-skyline@2x.webp",
+    "webp": "assets/img-webp/concept-art/early-skyline.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "concept-art/palette-lock.png": {
+    "src": "assets/img/concept-art/palette-lock.png",
+    "thumb": "assets/thumbs/concept-art/palette-lock.webp",
+    "thumb2x": "assets/thumbs/concept-art/palette-lock@2x.webp",
+    "webp": "assets/img-webp/concept-art/palette-lock.webp",
+    "width": 1600,
+    "height": 672
+  },
   "cover/key-art-warsaw-dusk.png": {
     "src": "assets/img/cover/key-art-warsaw-dusk.png",
     "thumb": "assets/thumbs/cover/key-art-warsaw-dusk.webp",
@@ -166,6 +182,46 @@
     "webp": "assets/img-webp/reference/drone-srodmiescie.webp",
     "width": 1780,
     "height": 1186
+  },
+  "scenes/scene-01-the-night-tram.png": {
+    "src": "assets/img/scenes/scene-01-the-night-tram.png",
+    "thumb": "assets/thumbs/scenes/scene-01-the-night-tram.webp",
+    "thumb2x": "assets/thumbs/scenes/scene-01-the-night-tram@2x.webp",
+    "webp": "assets/img-webp/scenes/scene-01-the-night-tram.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "scenes/scene-02-the-ledger.png": {
+    "src": "assets/img/scenes/scene-02-the-ledger.png",
+    "thumb": "assets/thumbs/scenes/scene-02-the-ledger.webp",
+    "thumb2x": "assets/thumbs/scenes/scene-02-the-ledger@2x.webp",
+    "webp": "assets/img-webp/scenes/scene-02-the-ledger.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "scenes/scene-03-five-against-the-skyline.png": {
+    "src": "assets/img/scenes/scene-03-five-against-the-skyline.png",
+    "thumb": "assets/thumbs/scenes/scene-03-five-against-the-skyline.webp",
+    "thumb2x": "assets/thumbs/scenes/scene-03-five-against-the-skyline@2x.webp",
+    "webp": "assets/img-webp/scenes/scene-03-five-against-the-skyline.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "scenes/scene-04-under-the-courtyard.png": {
+    "src": "assets/img/scenes/scene-04-under-the-courtyard.png",
+    "thumb": "assets/thumbs/scenes/scene-04-under-the-courtyard.webp",
+    "thumb2x": "assets/thumbs/scenes/scene-04-under-the-courtyard@2x.webp",
+    "webp": "assets/img-webp/scenes/scene-04-under-the-courtyard.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "scenes/scene-05-the-river-keeps-it.png": {
+    "src": "assets/img/scenes/scene-05-the-river-keeps-it.png",
+    "thumb": "assets/thumbs/scenes/scene-05-the-river-keeps-it.webp",
+    "thumb2x": "assets/thumbs/scenes/scene-05-the-river-keeps-it@2x.webp",
+    "webp": "assets/img-webp/scenes/scene-05-the-river-keeps-it.webp",
+    "width": 1600,
+    "height": 672
   },
   "styles/style-01-japanese-anime.png": {
     "src": "assets/img/styles/style-01-japanese-anime.png",
