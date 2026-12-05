@@ -137,7 +137,7 @@ console.log('▶ Sample project seeded');
 await wait(300);
 check('sample project present', /Warsaw/.test(text()));
 check('stat cards rendered', $$('.stat').length === 4);
-check('four sample images in the gallery', /4/.test($$('.stat')[2]?.textContent ?? ''));
+check('ten sample images in the gallery', /10/.test($$('.stat')[2]?.textContent ?? ''));
 
 const nav = (label) => click($$('.nav-item').find((b) => b.textContent.includes(label)));
 
@@ -186,7 +186,7 @@ check('no model connected is stated honestly', /No model connected in this build
 console.log('▶ Gallery');
 nav('Gallery');
 await wait(150);
-check('gallery shows images', $$('.thumb').length >= 4, String($$('.thumb').length));
+check('gallery shows images', $$('.thumb').length >= 10, String($$('.thumb').length));
 const search = $('input[placeholder*="Search"]');
 const setInputValue = (el, value) => {
   const setter = Object.getOwnPropertyDescriptor(window.HTMLInputElement.prototype, 'value')?.set;
@@ -202,7 +202,7 @@ const styleFilter = $$('select').find((s) => s.getAttribute('aria-label') === 'F
 styleFilter.value = 'drawn';
 styleFilter.dispatchEvent(new window.Event('change', { bubbles: true }));
 await wait(80);
-check('style filter works', $$('.thumb').length === 1, String($$('.thumb').length));
+check('style filter works', $$('.thumb').length === 5, String($$('.thumb').length));
 click($$('.thumb')[0]);
 await wait(120);
 check('image opens in a modal with metadata', !!$('.modal') && /Prompt/.test($('.modal')?.textContent ?? ''));
