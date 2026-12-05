@@ -97,6 +97,7 @@ function renderOverview() {
     ['Background plates', DATA.backgrounds.length],
     ['Expression studies', DATA.characters.filter((c) => c.expression).length],
     ['Props & hero objects', (DATA.props || []).length],
+    ['Vehicle designs', (DATA.vehicles || []).length],
     ['Style studies', DATA.styles.length],
     ['Concept art studies', DATA.conceptArt.filter((i) => !i.pending).length],
   ];
@@ -345,6 +346,27 @@ function renderProps() {
     .join('');
 }
 
+function renderVehicles() {
+  const grid = $('#vehicleGrid');
+  if (!grid || !DATA.vehicles) return;
+  grid.innerHTML = DATA.vehicles
+    .map((v) => `<article class="vehicle-card reveal">
+        <div class="vehicle-media" data-art="vehicle:${esc(v.id)}" tabindex="0" role="button"
+          aria-label="View ${esc(v.title)} full size">
+          ${fill(v.file, {
+            alt: v.title + ' — ' + v.role,
+            sizes: '(max-width: 720px) 92vw, (max-width: 1080px) 46vw, 46vw',
+          })}
+        </div>
+        <div class="vehicle-body">
+          <p class="eyebrow" style="margin-bottom:.3rem">${esc(v.role)}</p>
+          <h3 class="vehicle-title">${esc(v.title)}</h3>
+          <p class="vehicle-note">${esc(v.note)}</p>
+        </div>
+      </article>`)
+    .join('');
+}
+
 function renderStyles() {
   const grid = $('#styleGrid');
   if (!grid) return;
@@ -394,27 +416,29 @@ function renderReference() {
 function renderProcess() {
   const layout = $('#processLayout');
   if (!layout) return;
-  const item = DATA.behindTheScenes[0];
-  if (!item) return;
-  layout.innerHTML = `
-    <div class="process-media" data-art="bts:${esc(item.id)}" tabindex="0" role="button"
-      aria-label="View ${esc(item.title)} full size">
-      ${fill('behind-the-scenes/' + item.id + '.png', {
-        alt: item.title,
-        sizes: '(max-width: 900px) 92vw, 58vw',
-      })}
-    </div>
-    <div class="process-body">
-      <h3 class="duo-title">${esc(item.title)}</h3>
-      <p class="duo-note" style="margin-top:.6rem">${esc(item.note)}</p>
-      <ol class="process-steps" style="margin-top:1.25rem">
-        ${item.steps.map((s) => `<li><span>${esc(s)}</span></li>`).join('')}
-      </ol>
-      <p class="process-note">
-        Each finished image in this package went through the same five-step pass, and every one is a single
-        standalone illustration — never a sheet or a collage.
-      </p>
-    </div>`;
+  const items = DATA.behindTheScenes || [];
+  layout.innerHTML = items
+    .map((item, i) => {
+      const a = `behind-the-scenes/${item.id}.png`;
+      return `<article class="process-layout reveal ${i > 0 ? 'process-layout--reverse' : ''}">
+        <div class="process-media" data-art="bts:${esc(item.id)}" tabindex="0" role="button"
+          aria-label="View ${esc(item.title)} full size">
+          ${fill(item.file || a, {
+            alt: item.title,
+            sizes: '(max-width: 900px) 92vw, 58vw',
+          })}
+        </div>
+        <div class="process-body">
+          <p class="eyebrow" style="margin-bottom:.4rem">Behind the scenes · ${String(i + 1).padStart(2, '0')}</p>
+          <h3 class="duo-title">${esc(item.title)}</h3>
+          <p class="duo-note" style="margin-top:.6rem">${esc(item.note)}</p>
+          <ol class="process-steps" style="margin-top:1.25rem">
+            ${item.steps.map((st) => `<li><span>${esc(st)}</span></li>`).join('')}
+          </ol>
+        </div>
+      </article>`;
+    })
+    .join('');
 }
 
 /* ---------- render: gallery --------------------------------------------- */
@@ -434,9 +458,10 @@ function buildIndex() {
   (DATA.backgrounds || []).forEach((i) => push('backgrounds/' + i.file, i.title, i.note, 'Backgrounds'));
   (DATA.styles || []).forEach((i) => push('styles/' + i.id + '.png', i.title, i.note, 'Styles'));
   DATA.conceptArt.filter((i) => !i.pending).forEach((i) => push('concept-art/' + i.id + '.png', i.title, i.note, 'Concept art'));
-  DATA.behindTheScenes.forEach((i) => push('behind-the-scenes/' + i.id + '.png', i.title, i.note, 'Process'));
+  DATA.behindTheScenes.forEach((i) => push(i.file || 'behind-the-scenes/' + i.id + '.png', i.title, i.note, 'Process'));
   DATA.reference.forEach((i) => push('reference/' + i.id + '.png', i.title, i.note, 'Reference'));
   (DATA.props || []).forEach((i) => push(i.file, i.title, i.note, 'Props'));
+  (DATA.vehicles || []).forEach((i) => push(i.file, i.title, i.role, 'Vehicles'));
   if (DATA.poster) push(DATA.poster.file, DATA.poster.title, DATA.poster.note, 'Cover');
   push('cover/key-art-warsaw-dusk.png', 'Key Art — Warsaw at Dusk', 'Main series key art', 'Cover');
   return out;
@@ -593,11 +618,13 @@ function collectionFor(token) {
     return { items, index: 1 };
   }
   const pr = (DATA.props || []).find((x) => x.id === id);
+  const vh = (DATA.vehicles || []).find((x) => x.id === id);
+  if (kind === 'vehicle' && vh) return { items: [entry(vh.file, vh.title, vh.role + ' · ' + vh.note, 'Vehicles')], index: 0 };
   if (kind === 'prop' && pr) return { items: [entry(pr.file, pr.title, pr.note, 'Props')], index: 0 };
   if (kind === 'location' && loc) return { items: [entry('locations/' + loc.file, loc.name, loc.district + ' · ' + loc.role, 'Locations')], index: 0 };
   if (kind === 'scene' && sc) return { items: [entry('scenes/' + sc.file, sc.title, sc.act + ' · ' + sc.caption, 'Scenes')], index: 0 };
   if (kind === 'concept' && ca) return { items: [entry('concept-art/' + ca.id + '.png', ca.title, ca.note, 'Concept art')], index: 0 };
-  if (kind === 'bts' && bt) return { items: [entry('behind-the-scenes/' + bt.id + '.png', bt.title, bt.note, 'Process')], index: 0 };
+  if (kind === 'bts' && bt) return { items: [entry(bt.file || 'behind-the-scenes/' + bt.id + '.png', bt.title, bt.note, 'Process')], index: 0 };
   const bg = (DATA.backgrounds || []).find((x) => x.id === id);
   const st = (DATA.styles || []).find((x) => x.id === id);
   if (kind === 'background' && bg) return { items: [entry('backgrounds/' + bg.file, bg.title, 'Background plate', 'Backgrounds')], index: 0 };
@@ -791,6 +818,7 @@ async function boot() {
   renderScenes();
   renderBackgrounds();
   renderProps();
+  renderVehicles();
   renderStyles();
   renderDuo('#conceptGrid', DATA.conceptArt, 'concept-art/', 'concept', 'Concept');
   renderReference();

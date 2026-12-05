@@ -36,11 +36,12 @@ data.scenes.filter((s) => !s.pending).forEach((s) => expected.push([`scenes/${s.
 (data.styles || []).forEach((st) => expected.push([`styles/${st.id}.png`, `style: ${st.title}`]));
 data.conceptArt.filter((i) => !i.pending).forEach((i) => expected.push([`concept-art/${i.id}.png`, `concept: ${i.title}`]));
 (data.props || []).forEach((i) => expected.push([i.file, `prop: ${i.title}`]));
+(data.vehicles || []).forEach((i) => expected.push([i.file, `vehicle: ${i.title}`]));
 data.characters.filter((c) => c.expression).forEach((c) =>
   expected.push([c.expression.file, `expression: ${c.name}`])
 );
 if (data.poster) expected.push([data.poster.file, 'poster']);
-data.behindTheScenes.forEach((i) => expected.push([`behind-the-scenes/${i.id}.png`, `process: ${i.title}`]));
+data.behindTheScenes.forEach((i) => expected.push([i.file || `behind-the-scenes/${i.id}.png`, `process: ${i.title}`]));
 data.reference.forEach((i) => expected.push([`reference/${i.id}.png`, `reference: ${i.title}`]));
 expected.push(['cover/key-art-warsaw-dusk.png', 'key art']);
 
