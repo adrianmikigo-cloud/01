@@ -377,6 +377,9 @@ node tools/segreguj.mjs           # przebuduj drzewo (kopiuje webp + jpg)
 node tools/segreguj.mjs --check   # tylko sprawdź, czy wszystkie pochodne istnieją
 ```
 
+Akt sceny bierze się z pola `act` w `project.json` (Act I → `akt-1` itd.), a gdy go brakuje — z numeru sceny
+(01–03 → Akt I, 04–06 → Akt II, 07–09 → Akt III, 10–12 → Akt IV). Lokacje i postacie powtarzają się w każdym
+akcie, bo mogą wystąpić w dowolnej scenie; galeria pokazuje je raz i dopisuje wszystkie akty w podpisie.
 Indeks wskazuje wyłącznie pliki, które naprawdę leżą w `seg/`; `--check` zgłasza brak, jeśli którykolwiek
 wpis nie ma pliku. Portret postaci występuje w dwóch wariantach — duży (`…-portrait.webp`) i awatar
 (`…-portrait-320.webp`); gra i kafle obsady używają awatara, plansza i podglądy — dużego.
@@ -397,7 +400,7 @@ node tests/gra-e2e.mjs
 ```
 
 Test stawia własny serwer statyczny, ładuje `gra.html` w jsdom, uruchamia prawdziwy `js/gra.js`
-i sprawdza 45 warunków: renderowanie sekcji, istnienie każdego pliku z `seg/index.json`, kafle segregacji,
+i sprawdza 47 warunków: renderowanie sekcji, istnienie każdego pliku z `seg/index.json`, kafle segregacji,
 start gry, ruch postaci, zbieranie przedmiotów, zapis w `localStorage` i lightbox.
 
 ---

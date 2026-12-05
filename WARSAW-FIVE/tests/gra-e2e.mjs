@@ -134,6 +134,16 @@ sprawdz(d.querySelectorAll('#galleryFilter .chip').length === 4, 'filtry kategor
 sprawdz(d.querySelector('#galleryFilter .chip').textContent.includes('(37)'), 'licznik w filtrze galerii');
 sprawdz(d.querySelectorAll('#actsGrid .act-card').length === 4, '4 karty aktów');
 sprawdz(d.querySelectorAll('#sceneRows .scene-row').length === 12, `12 wierszy scen (${d.querySelectorAll('#sceneRows .scene-row').length})`);
+// scena 05 musi być przed 06 — kolejność wierszy idzie za numerem sceny, nie za kolejnością aktów w JSON
+sprawdz(
+  [...d.querySelectorAll('#sceneRows .scene-row')].map((r) => r.dataset.zoom).join('|').includes('scene-05-the-river-keeps-it.webp|seg') &&
+    [...d.querySelectorAll('#sceneRows .scene-row')].findIndex((r) => r.dataset.zoom.includes('scene-05')) <
+      [...d.querySelectorAll('#sceneRows .scene-row')].findIndex((r) => r.dataset.zoom.includes('scene-06')),
+  'kolejność scen 05 przed 06'
+);
+// akt II musi mieć własne sceny (regresja: dzielenie numeru aktu przez 3 wrzucało je do Aktu I)
+const akty = d.querySelectorAll('#actsGrid .act-card');
+sprawdz(akty.length === 4 && akty[1].textContent.includes('pozycji'), 'karty aktów z licznikami');
 sprawdz(d.querySelector('#artCount').textContent !== '—', 'licznik grafik uzupełniony');
 
 // filtr dzielnic

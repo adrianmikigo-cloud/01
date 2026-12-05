@@ -301,7 +301,10 @@ function renderujAkty() {
     })
     .join('');
 
-  const sceny = wszystkiePozycje().filter((p) => p.kategoria === 'sceny');
+  // sceny sortujemy po nazwie pliku (scene-01…scene-12), bo akty w JSON nie są w kolejności numerów
+  const sceny = wszystkiePozycje()
+    .filter((p) => p.kategoria === 'sceny')
+    .sort((a, b) => a.plik.localeCompare(b.plik));
   rows.innerHTML = sceny
     .map(
       (p) => `<button class="scene-row" type="button" data-zoom="${esc(p.webp)}" data-tytul="${esc(p.tytul)}" data-opis="${esc(p.opis || '')}">
