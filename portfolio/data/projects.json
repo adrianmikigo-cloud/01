@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:25:05.464Z",
+  "generatedAt": "2026-12-05T16:34:42.130Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -389,6 +389,7 @@
       "features": [
         "Responsywny design",
         "Nawigacja",
+        "Wyszukiwarka",
         "Galerie zdjęć",
         "Interaktywne elementy",
         "Podstrony i SEO Open Graph"
@@ -401,6 +402,10 @@
         {
           "name": "Nawigacja",
           "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
         },
         {
           "name": "Galerie zdjęć",
@@ -419,8 +424,8 @@
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 10,
-          "sizeKB": 18921,
+          "fileCount": 11,
+          "sizeKB": 18937,
           "children": [
             "images",
             "js"
@@ -429,9 +434,10 @@
         {
           "name": "pdf/",
           "type": "dir",
-          "fileCount": 4,
-          "sizeKB": 2115,
+          "fileCount": 5,
+          "sizeKB": 2513,
           "children": [
+            "CZYTELNIA_FLOW_CYTATY_I_INSPIRACJE.pdf",
             "Materialy_Uczestnika_Flow_Joga.pdf",
             "Prezentacja_Flow_Joga_Wersja_A.pdf",
             "Prezentacja_Flow_Joga_Wersja_B.pdf",
@@ -461,16 +467,17 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 1,
-          "sizeKB": 10,
+          "fileCount": 2,
+          "sizeKB": 15,
           "children": [
-            "generate_assets_and_pdfs.py"
+            "generate_assets_and_pdfs.py",
+            "generate_czytelnia_pdf.py"
           ]
         },
         {
           "name": "index.html",
           "type": "file",
-          "sizeKB": 7
+          "sizeKB": 13
         },
         {
           "name": "README.md",
@@ -481,17 +488,17 @@
       "stats": {
         "htmlFiles": 5,
         "cssFiles": 0,
-        "jsFiles": 2,
+        "jsFiles": 3,
         "jsonFiles": 0,
-        "totalFiles": 21,
-        "totalSizeKB": 21069,
+        "totalFiles": 24,
+        "totalSizeKB": 21495,
         "subpages": 5
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T16:24:14Z"
+      "lastUpdated": "2026-12-05T16:33:49Z"
     },
     {
       "folder": "FLOW-MOTYWACJA-WEWNETRZNA",
