@@ -9,12 +9,26 @@
  *
  * Exit code 0 = all checks passed.
  */
-import { JSDOM } from '/home/user/01/IMAGE-STUDIO/node_modules/jsdom/lib/api.js';
 import { readFileSync, existsSync, statSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+// jsdom: najpierw lokalny node_modules (npm i jsdom), potem typowe miejsca w repo
+const wymagaj = createRequire(import.meta.url);
+let JSDOM;
+for (const kandydat of ['jsdom', '/home/user/01/IMAGE-STUDIO/node_modules/jsdom/lib/api.js']) {
+  try {
+    ({ JSDOM } = wymagaj(kandydat));
+    break;
+  } catch {}
+}
+if (!JSDOM) {
+  console.error('Brak jsdom. Zainstaluj: cd WARSAW-FIVE && npm i jsdom');
+  process.exit(2);
+}
 const BASE = (process.argv[2] || 'http://127.0.0.1:5300/').replace(/\/?$/, '/');
 
 let pass = 0;
@@ -207,7 +221,8 @@ document.querySelector('#lbClose').dispatchEvent(new window.MouseEvent('click', 
 await new Promise((r) => setTimeout(r, 320));
 
 /* --------------------------------- nav ---------------------------------- */
-check('10 nav links', document.querySelectorAll('#siteNav a').length === 10, String(document.querySelectorAll('#siteNav a').length));
+check('11 nav links (10 sekcji + gra)', document.querySelectorAll('#siteNav a').length === 11, String(document.querySelectorAll('#siteNav a').length));
+check('nav prowadzi do gry', !!document.querySelector('#siteNav a[href="gra.html"]'));
 check('nav toggle exists', !!document.querySelector('#navToggle'));
 document.querySelector('#navToggle').dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 check('nav opens on mobile toggle', document.querySelector('#siteNav').classList.contains('is-open'));

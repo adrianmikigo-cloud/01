@@ -12,6 +12,7 @@ history — and that someone has been erasing parts of it for seventy years.
 | What | URL |
 |---|---|
 | Portfolio (GitHub Pages) | https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/ |
+| Gra / gra (GitHub Pages) | https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/gra.html |
 
 The site is fully static — no build step, no framework, no external requests. It runs straight from the
 repository.
@@ -23,6 +24,12 @@ repository.
 ```
 WARSAW-FIVE/
 ├── index.html                    # the whole portfolio (single page, hash navigation)
+├── gra.html                      # gra: bohaterowie, lokalizacje, plansza, akty i sceny, segregacja
+├── css/gra.css                   # styles for gra.html (dark cinematic, borrowed from LOKI-STUDIO)
+├── js/gra.js                     # gra logic: sections, game engine, localStorage, lightbox
+├── seg/                          # segregated photos: akt-N/dzielnica/{sceny,lokacje,postaci}
+├── chars/ loc/ scene/ gal/       # generated WebP derivatives used by gra.html
+├── data/gra-manifest.json        # generated: every derivative of the game art
 ├── README.md                     # this file
 ├── assets/
 │   ├── css/site.css              # dark cinematic design system, responsive
@@ -55,9 +62,12 @@ WARSAW-FIVE/
 │   └── thumbs/                   # generated: 720 px + 1400 px WebP previews
 ├── tools/
 │   ├── build_assets.py           # regenerates WebP derivatives + image-manifest.json
+│   ├── gra-assets.mjs            # generates chars/ loc/ scene/ gal/ for the game
+│   ├── segreguj.mjs              # sorts art into seg/<akt>/<dzielnica>/{sceny,lokacje,postaci}
 │   └── check_assets.mjs          # verifies every image referenced by the data exists
 └── tests/
-    └── e2e.mjs                   # jsdom end-to-end test of the published page
+    ├── e2e.mjs                   # jsdom end-to-end test of the published page
+    └── gra-e2e.mjs               # jsdom end-to-end test of gra.html + the game engine
 ```
 
 ### Naming convention
@@ -323,6 +333,72 @@ transitions and disabled entirely under `prefers-reduced-motion`.
 - Mobile drawer navigation below 900 px.
 - Every image is lazy-loaded with explicit `width`/`height` (no layout shift) and served through
   `srcset` (720 px / 1400 px WebP).
+
+---
+
+## Gra — `gra.html`
+
+Druga strona projektu: grywalny prototyp w świecie Warsaw Five, zrobiony **z materiału, który już jest w
+repozytorium** — żadnych nowych rysunków. Postacie to Zosia Wiśniewska i Kuba Nowak z katalogu
+`assets/img/characters/`, a plansze to lokacje Pragi i Śródmieścia z `assets/img/locations/`.
+
+Layout zapożyczony z biblioteki w tym samym repo (`LokiStudio/01-WEBSITES/LOKI-STUDIO/`): hero-slider,
+karty, pasek filtrów, lightbox, toast. Styl ciemny, kinowy, na zmiennych z `assets/css/site.css`.
+
+| Sekcja | Anchor | Co pokazuje |
+|---|---|---|
+| Hero | `#top` | Cztery slajdy z lokacji, licznik grafik i lokacji, CTA start |
+| Bohaterowie | `#bohaterowie` | Kafle obsady: Zosia, Kuba, Mila, Antek, Nina |
+| Lokalizacje | `#lokalizacje` | Filtr dzielnic (Praga, Śródmieście, …) + karty miejsc |
+| Gra | `#gra` | Plansza, HUD, teczka na 6 przedmiotów, wyjścia, wybór aktu |
+| Akty i sceny | `#akty` | Cztery akty i dwanaście scen z opisami |
+| Segregacja zdjęć | `#galeria` | Masonry wszystkich pochodnych z filtrami kategorii i lightboxem |
+
+Zasady są celowo łagodne: brak przegranej, brak limitu czasu, cel to zebranie sześciu przedmiotów do
+teczki i wydanie budżetu 12 000 zł na drogę. Stan gry trzymany jest w `localStorage` pod kluczem
+`wf-gra-v1` (postać, akt, dzielnica, teczka, budżet, pozycja), więc odświeżenie strony nic nie gubi.
+Ruch: strzałki, WASD, przeciągnięcie postaci albo dotknięcie podłogi.
+
+### Segregacja zdjęć → `seg/`
+
+`tools/segreguj.mjs` układa pochodne w drzewo **akt → dzielnica → kategoria**:
+
+```
+seg/
+├── index.json                 # akty → dzielnice → { sceny, lokacje, postaci }
+├── SCENY.md                   # lista dwunastu scen z aktami i dzielnicami
+└── akt-1…akt-4/
+    └── praga | srodmiescie | …/
+        ├── sceny/   lokacje/   postaci/
+```
+
+```bash
+node tools/segreguj.mjs           # przebuduj drzewo (kopiuje webp + jpg)
+node tools/segreguj.mjs --check   # tylko sprawdź, czy wszystkie pochodne istnieją
+```
+
+Indeks wskazuje wyłącznie pliki, które naprawdę leżą w `seg/`; `--check` zgłasza brak, jeśli którykolwiek
+wpis nie ma pliku. Portret postaci występuje w dwóch wariantach — duży (`…-portrait.webp`) i awatar
+(`…-portrait-320.webp`); gra i kafle obsady używają awatara, plansza i podglądy — dużego.
+
+### Pochodne dla gry
+
+```bash
+node tools/gra-assets.mjs           # generuje chars/, loc/, scene/, gal/ + data/gra-manifest.json
+node tools/gra-assets.mjs --check   # tylko weryfikacja
+```
+
+Oryginalne PNG w `assets/img/**` są nietknięte — narzędzie czyta je i zapisuje wyłącznie nowe pliki WebP/JPG.
+
+### Test gry
+
+```bash
+node tests/gra-e2e.mjs
+```
+
+Test stawia własny serwer statyczny, ładuje `gra.html` w jsdom, uruchamia prawdziwy `js/gra.js`
+i sprawdza 43 warunki: renderowanie sekcji, istnienie każdego pliku z `seg/index.json`, kafle segregacji,
+start gry, ruch postaci, zbieranie przedmiotów, zapis w `localStorage` i lightbox.
 
 ---
 

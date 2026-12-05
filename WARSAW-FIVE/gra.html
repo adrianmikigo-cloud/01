@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="pl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>WARSAW FIVE — GRA · Zosia i Kuba w Pradze i Śródmieściu</title>
+    <meta
+      name="description"
+      content="Przeglądarkowa gra o Warszawie: wybierz Zosię albo Kubę, zwiedzaj Pragę i Śródmieście, zbieraj sceny i kafle do teczki, licz budżet projektu. Bez instalacji, działa na telefonie."
+    />
+    <meta name="theme-color" content="#0a0c0f" />
+    <link rel="canonical" href="https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/gra.html" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:site_name" content="WARSAW FIVE" />
+    <meta property="og:title" content="WARSAW FIVE — GRA" />
+    <meta property="og:description" content="Zosia i Kuba, Praga i Śródmieście. Zbieraj sceny do teczki i licz budżet projektu." />
+    <meta property="og:image" content="https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/loc/location-praga-rooftops-night-900.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="assets/fonts/bebas-neue-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="loc/location-praga-rooftops-night.webp" as="image" fetchpriority="high" />
+    <link rel="stylesheet" href="css/gra.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#gra">Przejdź do gry</a>
+
+    <header class="g-head">
+      <div class="wrap g-head__inner">
+        <a class="g-brand" href="index.html" aria-label="WARSAW FIVE — portfolio">
+          <span class="g-brand__mark" aria-hidden="true"></span>
+          <span>
+            <span class="g-brand__text">Warsaw<span>Five</span></span>
+            <small>Gra · Praga &amp; Śródmieście</small>
+          </span>
+        </a>
+        <nav class="g-nav" aria-label="Sekcje">
+          <a href="#bohaterowie">Bohaterowie</a>
+          <a href="#lokalizacje">Lokalizacje</a>
+          <a href="#gra">Gra</a>
+          <a href="#akty">Akty i sceny</a>
+          <a href="#galeria">Segregacja zdjęć</a>
+          <a href="index.html">Portfolio ↗</a>
+        </nav>
+        <div class="g-tools">
+          <button class="icon-btn" id="btnDzwiek" type="button" aria-pressed="true" aria-label="Dźwięk włączony">♪</button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <!-- ============ HERO (układ hero-slider z LOKI STUDIO) ============ -->
+      <section class="hero" id="top">
+        <div class="hero__slides" aria-hidden="true">
+          <div class="hero__slide is-active">
+            <img src="loc/location-praga-rooftops-night.webp" alt="" width="1800" height="756" fetchpriority="high" />
+          </div>
+          <div class="hero__slide">
+            <img src="loc/location-srodmiescie-courtyard-rain.webp" alt="" width="1800" height="756" loading="lazy" />
+          </div>
+          <div class="hero__slide">
+            <img src="scene/scene-01-the-night-tram.webp" alt="" width="1800" height="756" loading="lazy" />
+          </div>
+          <div class="hero__slide">
+            <img src="loc/location-palace-of-culture-dusk.webp" alt="" width="1800" height="756" loading="lazy" />
+          </div>
+        </div>
+
+        <div class="wrap hero__inner">
+          <div class="hero__copy">
+            <p class="eyebrow">Gra przeglądarkowa · bez instalacji</p>
+            <h1>Zosia i Kuba<br />na tropie <em>miasta</em></h1>
+            <p class="hero__lead">
+              Dwoje bohaterów, dwie dzielnice i mapa, której nikt nie powinien rysować.
+              Wybierz postać, przejdź przez Pragę i Śródmieście, zbieraj sceny do teczki
+              i pilnuj budżetu projektu.
+            </p>
+            <div class="hero__meta">
+              <span class="pill">Praga</span>
+              <span class="pill">Śródmieście</span>
+              <span class="pill">2 bohaterów</span>
+              <span class="pill"><span id="graLiczba">—</span> lokacji</span>
+              <span class="pill"><span id="artCount">—</span> grafik</span>
+            </div>
+            <div class="hero__cta">
+              <button class="btn btn--primary" id="graStartBtn" type="button">▶ Zagraj teraz</button>
+              <a class="btn btn--ghost" href="#bohaterowie">Wybierz bohatera</a>
+              <a class="btn btn--ghost" href="#galeria">Zobacz segregację</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero__nav">
+          <button id="heroPrev" type="button" aria-label="Poprzedni slajd">‹</button>
+          <button id="heroNext" type="button" aria-label="Następny slajd">›</button>
+        </div>
+        <div class="hero__dots" id="heroDots" aria-label="Slajdy"></div>
+      </section>
+
+      <!-- ============ BOHATEROWIE ============ -->
+      <section class="section" id="bohaterowie">
+        <div class="wrap">
+          <div class="section__head">
+            <h2>Bohaterowie</h2>
+            <p>
+              Zosia rysuje miasto, Kuba je naprawia. Oboje znają Pragę i Śródmieście na pamięć —
+              wybierz jednego i prowadź go przez lokacje.
+            </p>
+            <span class="count-badge head-side">2 główne · 3 poboczne</span>
+          </div>
+          <div class="cast" id="castGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ LOKALIZACJE ============ -->
+      <section class="section section--soft" id="lokalizacje">
+        <div class="wrap">
+          <div class="section__head">
+            <h2>Praga i Śródmieście</h2>
+            <p>
+              Dwie dzielnice zbudowane z planów zdjęciowych. Kliknij kafel, żeby wejść tam w grze —
+              Praga to dachy, warsztat i neonowe podwórka, Śródmieście to pałac, metro i deszczowe dziedzińce.
+            </p>
+          </div>
+          <div class="districts" id="locFilter"></div>
+          <div class="loc-grid" id="locGrid"></div>
+        </div>
+      </section>
+
+      <!-- ============ GRA ============ -->
+      <section class="section" id="gra">
+        <div class="wrap">
+          <div class="section__head">
+            <h2>Gra</h2>
+            <p>
+              Przeciągnij postać palcem lub myszką, dotknij podłogi albo użyj strzałek ← →.
+              Klikaj pulsujące punkty, żeby zbierać sceny do teczki. Każdy przedmiot ma cenę — budżet liczy się sam.
+            </p>
+            <div class="head-side" style="display:flex;gap:.5rem;align-items:center;">
+              <label class="count-badge" for="graAkt">Akt</label>
+              <select id="graAkt" class="chip" style="padding:.45rem .7rem;">
+                <option value="akt-1">Akt I</option>
+                <option value="akt-2">Akt II</option>
+                <option value="akt-3">Akt III</option>
+                <option value="akt-4">Akt IV</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="game" id="gameBox">
+            <div class="game__stage" id="graStage">
+              <img class="game__bg" id="graBg" src="loc/location-praga-rooftops-night.webp" alt="" width="1800" height="756" />
+              <div class="game__shade" aria-hidden="true"></div>
+              <div class="game__floor" id="graFloor" aria-label="Podłoga — dotknij, żeby podejść"></div>
+
+              <div class="game__hud">
+                <span class="hud-chip hud-chip--title" id="graTytul">Praga Rooftops</span>
+                <span class="hud-chip" id="graDzielnica">Praga</span>
+                <span class="hud-spacer"></span>
+                <span class="hud-chip wallet" title="Budżet projektu">
+                  <strong id="graBudzet">0 zł</strong>
+                  <span class="wallet__bar"><span class="wallet__fill" id="graBudzetBar"></span></span>
+                </span>
+                <span class="hud-chip" title="Zebrane przedmioty"><strong id="graPostep">0 / 6</strong></span>
+              </div>
+
+              <div class="player" id="graPlayer" role="button" tabindex="0" aria-label="Twoja postać — przeciągnij lub użyj strzałek">
+                <img id="graPostac" src="chars/zosia-wisniewska-portrait-320.webp" alt="Postać w grze" draggable="false" />
+              </div>
+              <p class="bubble" id="graDymek" hidden></p>
+
+              <div id="graSpots"></div>
+
+              <div class="game__dock">
+                <div class="bag" aria-label="Teczka projektu">
+                  <span class="bag__label">Teczka</span>
+                  <div class="bag__slots" id="graBag"></div>
+                </div>
+                <div class="exits" id="graExits"></div>
+              </div>
+
+              <div class="sheet" id="graStart">
+                <div class="sheet__card">
+                  <p class="eyebrow">Gotowi?</p>
+                  <h3>Zacznij od Pragi</h3>
+                  <p>
+                    Wybierz bohatera, a potem klikaj pulsujące punkty na planie. Możesz wrócić do
+                    miejsca, w którym byłeś — gra pamięta Twoją pozycję.
+                  </p>
+                  <div class="hero__cta">
+                    <button class="btn btn--primary" id="graStartInline" type="button">▶ Start</button>
+                    <button class="btn btn--ghost" id="graReset" type="button">Nowa teczka</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <p style="color:var(--ink-mute);font-size:.82rem;margin-top:.8rem;">
+            Wskazówka: na telefonie przeciągnij postać w bok; na komputerze możesz też użyć strzałek.
+            Stan gry zapisuje się w tej przeglądarce.
+          </p>
+        </div>
+      </section>
+
+      <!-- ============ AKTY I SCENY ============ -->
+      <section class="section section--soft" id="akty">
+        <div class="wrap">
+          <div class="section__head">
+            <h2>Akty i sceny</h2>
+            <p>Segregacja scen po aktach i dzielnicach — dokładnie tak, jak leżą w <code>seg/</code> na dysku.</p>
+            <a class="count-badge head-side" href="seg/SCENY.md">seg/SCENY.md</a>
+          </div>
+          <div class="acts" id="actsGrid"></div>
+          <div class="scene-rows" id="sceneRows" style="margin-top:1.4rem;"></div>
+        </div>
+      </section>
+
+      <!-- ============ GALERIA / SEGREGACJA ============ -->
+      <section class="section" id="galeria">
+        <div class="wrap">
+          <div class="section__head">
+            <h2>Segregacja zdjęć</h2>
+            <p>
+              Sceny, lokacje i postaci posegregowane po aktach i dzielnicach.
+              Kliknij kafel, żeby zobaczyć kadr w pełnym rozmiarze.
+            </p>
+          </div>
+          <div class="filter-bar" id="galleryFilter" role="group" aria-label="Filtry"></div>
+          <div class="masonry" id="galleryGrid"></div>
+          <p class="gallery-empty" id="galleryEmpty" hidden>Brak zdjęć w tej kategorii.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="g-foot">
+      <div class="wrap g-foot__inner">
+        <div>
+          <span class="g-brand__text">Warsaw<span>Five</span></span>
+          <p>Gra przeglądarkowa na bazie pakietu visual development. Oryginały w <code>assets/img/</code> pozostają nietknięte.</p>
+        </div>
+        <nav class="g-nav" aria-label="Stopka">
+          <a href="index.html">Portfolio</a>
+          <a href="#gra">Gra</a>
+          <a href="#galeria">Segregacja</a>
+          <a href="#top">Góra ↑</a>
+        </nav>
+        <p>© <span id="year">2026</span> Adrian Miki Studio</p>
+      </div>
+    </footer>
+
+    <!-- lightbox (wzór z biblioteki LOKI STUDIO) -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+      <button class="lightbox__close" id="lbClose" type="button" aria-label="Zamknij">✕</button>
+      <figure>
+        <img id="lbImg" src="" alt="" />
+        <figcaption><strong id="lbTitle"></strong><br /><span id="lbCaption"></span></figcaption>
+      </figure>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+    <script type="module" src="js/gra.js"></script>
+  </body>
+</html>

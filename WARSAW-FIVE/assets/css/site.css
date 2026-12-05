@@ -248,6 +248,20 @@ p:last-child {
   color: var(--amber);
 }
 
+/* link do gry — wyróżniony w nawigacji */
+.site-nav a.nav-game {
+  color: var(--bg);
+  background: var(--amber);
+  box-shadow: 0 0 0 1px rgba(229, 163, 64, 0.4), 0 6px 18px rgba(229, 163, 64, 0.18);
+}
+
+.site-nav a.nav-game:hover,
+.site-nav a.nav-game:focus-visible {
+  color: var(--bg);
+  background: #f0b355;
+  transform: translateY(-1px);
+}
+
 .nav-toggle {
   display: none;
   margin-left: auto;

@@ -1,0 +1,799 @@
+{
+  "char/zosia-wisniewska-portrait": {
+    "zrodlo": "assets/img/characters/portraits/zosia-wisniewska-portrait.png",
+    "webp": "chars/zosia-wisniewska-portrait.webp",
+    "width": 768,
+    "height": 1376,
+    "bytesWebp": 142598
+  },
+  "char/zosia-wisniewska-portrait-320": {
+    "zrodlo": "assets/img/characters/portraits/zosia-wisniewska-portrait.png",
+    "webp": "chars/zosia-wisniewska-portrait-320.webp",
+    "width": 320,
+    "height": 573,
+    "bytesWebp": 32300
+  },
+  "char/kuba-nowak-portrait": {
+    "zrodlo": "assets/img/characters/portraits/kuba-nowak-portrait.png",
+    "webp": "chars/kuba-nowak-portrait.webp",
+    "width": 900,
+    "height": 502,
+    "bytesWebp": 44380
+  },
+  "char/kuba-nowak-portrait-320": {
+    "zrodlo": "assets/img/characters/portraits/kuba-nowak-portrait.png",
+    "webp": "chars/kuba-nowak-portrait-320.webp",
+    "width": 320,
+    "height": 179,
+    "bytesWebp": 10538
+  },
+  "char/mila-kowalczyk-portrait": {
+    "zrodlo": "assets/img/characters/portraits/mila-kowalczyk-portrait.png",
+    "webp": "chars/mila-kowalczyk-portrait.webp",
+    "width": 768,
+    "height": 1376,
+    "bytesWebp": 91614
+  },
+  "char/mila-kowalczyk-portrait-320": {
+    "zrodlo": "assets/img/characters/portraits/mila-kowalczyk-portrait.png",
+    "webp": "chars/mila-kowalczyk-portrait-320.webp",
+    "width": 320,
+    "height": 573,
+    "bytesWebp": 22894
+  },
+  "char/antek-zielinski-portrait": {
+    "zrodlo": "assets/img/characters/portraits/antek-zielinski-portrait.png",
+    "webp": "chars/antek-zielinski-portrait.webp",
+    "width": 900,
+    "height": 502,
+    "bytesWebp": 61090
+  },
+  "char/antek-zielinski-portrait-320": {
+    "zrodlo": "assets/img/characters/portraits/antek-zielinski-portrait.png",
+    "webp": "chars/antek-zielinski-portrait-320.webp",
+    "width": 320,
+    "height": 179,
+    "bytesWebp": 13684
+  },
+  "char/nina-sokolowska-portrait": {
+    "zrodlo": "assets/img/characters/portraits/nina-sokolowska-portrait.png",
+    "webp": "chars/nina-sokolowska-portrait.webp",
+    "width": 768,
+    "height": 1376,
+    "bytesWebp": 134386
+  },
+  "char/nina-sokolowska-portrait-320": {
+    "zrodlo": "assets/img/characters/portraits/nina-sokolowska-portrait.png",
+    "webp": "chars/nina-sokolowska-portrait-320.webp",
+    "width": 320,
+    "height": 573,
+    "bytesWebp": 41632
+  },
+  "char/zosia-wisniewska-full-body": {
+    "zrodlo": "assets/img/characters/full-body/zosia-wisniewska-full-body.png",
+    "webp": "chars/zosia-wisniewska-full-body.webp",
+    "width": 768,
+    "height": 1376,
+    "bytesWebp": 63800
+  },
+  "char/kuba-nowak-full-body": {
+    "zrodlo": "assets/img/characters/full-body/kuba-nowak-full-body.png",
+    "webp": "chars/kuba-nowak-full-body.webp",
+    "width": 900,
+    "height": 502,
+    "bytesWebp": 13304
+  },
+  "char/mila-kowalczyk-full-body": {
+    "zrodlo": "assets/img/characters/full-body/mila-kowalczyk-full-body.png",
+    "webp": "chars/mila-kowalczyk-full-body.webp",
+    "width": 768,
+    "height": 1376,
+    "bytesWebp": 39626
+  },
+  "char/antek-zielinski-full-body": {
+    "zrodlo": "assets/img/characters/full-body/antek-zielinski-full-body.png",
+    "webp": "chars/antek-zielinski-full-body.webp",
+    "width": 900,
+    "height": 502,
+    "bytesWebp": 17468
+  },
+  "char/nina-sokolowska-full-body": {
+    "zrodlo": "assets/img/characters/full-body/nina-sokolowska-full-body.png",
+    "webp": "chars/nina-sokolowska-full-body.webp",
+    "width": 768,
+    "height": 1376,
+    "bytesWebp": 76194
+  },
+  "char/zosia-wisniewska-expressions": {
+    "zrodlo": "assets/img/characters/expressions-sheets/zosia-wisniewska-expressions.png",
+    "webp": "chars/zosia-wisniewska-expressions.webp",
+    "width": 1200,
+    "height": 655,
+    "bytesWebp": 88268
+  },
+  "char/kuba-nowak-expressions": {
+    "zrodlo": "assets/img/characters/expressions-sheets/kuba-nowak-expressions.png",
+    "webp": "chars/kuba-nowak-expressions.webp",
+    "width": 1200,
+    "height": 655,
+    "bytesWebp": 54590
+  },
+  "char/zosia-wisniewska-poses": {
+    "zrodlo": "assets/img/characters/poses/zosia-wisniewska-poses.png",
+    "webp": "chars/zosia-wisniewska-poses.webp",
+    "width": 1200,
+    "height": 655,
+    "bytesWebp": 63836
+  },
+  "char/kuba-nowak-poses": {
+    "zrodlo": "assets/img/characters/poses/kuba-nowak-poses.png",
+    "webp": "chars/kuba-nowak-poses.webp",
+    "width": 1200,
+    "height": 655,
+    "bytesWebp": 63322
+  },
+  "char/zosia-wisniewska-turnaround": {
+    "zrodlo": "assets/img/characters/turnarounds/zosia-wisniewska-turnaround.png",
+    "webp": "chars/zosia-wisniewska-turnaround.webp",
+    "width": 1200,
+    "height": 655,
+    "bytesWebp": 73382
+  },
+  "char/kuba-nowak-turnaround": {
+    "zrodlo": "assets/img/characters/turnarounds/kuba-nowak-turnaround.png",
+    "webp": "chars/kuba-nowak-turnaround.webp",
+    "width": 1200,
+    "height": 655,
+    "bytesWebp": 42746
+  },
+  "char/zosia-wisniewska-determination": {
+    "zrodlo": "assets/img/characters/expressions/zosia-wisniewska-determination.png",
+    "webp": "chars/zosia-wisniewska-determination.webp",
+    "width": 700,
+    "height": 1254,
+    "bytesWebp": 105938
+  },
+  "char/kuba-nowak-laughter": {
+    "zrodlo": "assets/img/characters/expressions/kuba-nowak-laughter.png",
+    "webp": "chars/kuba-nowak-laughter.webp",
+    "width": 700,
+    "height": 391,
+    "bytesWebp": 30952
+  },
+  "loc/location-bakery-interior-dawn": {
+    "zrodlo": "assets/img/locations/location-bakery-interior-dawn.png",
+    "webp": "loc/location-bakery-interior-dawn.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 140332
+  },
+  "loc/location-bakery-interior-dawn-900": {
+    "zrodlo": "assets/img/locations/location-bakery-interior-dawn.png",
+    "webp": "loc/location-bakery-interior-dawn-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 61794
+  },
+  "loc/location-centrum-metro-station-night": {
+    "zrodlo": "assets/img/locations/location-centrum-metro-station-night.png",
+    "webp": "loc/location-centrum-metro-station-night.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 104526
+  },
+  "loc/location-centrum-metro-station-night-900": {
+    "zrodlo": "assets/img/locations/location-centrum-metro-station-night.png",
+    "webp": "loc/location-centrum-metro-station-night-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 42598
+  },
+  "loc/location-kuba-workshop-praga-night": {
+    "zrodlo": "assets/img/locations/location-kuba-workshop-praga-night.png",
+    "webp": "loc/location-kuba-workshop-praga-night.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 131794
+  },
+  "loc/location-kuba-workshop-praga-night-900": {
+    "zrodlo": "assets/img/locations/location-kuba-workshop-praga-night.png",
+    "webp": "loc/location-kuba-workshop-praga-night-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 54274
+  },
+  "loc/location-lazienki-park-winter": {
+    "zrodlo": "assets/img/locations/location-lazienki-park-winter.png",
+    "webp": "loc/location-lazienki-park-winter.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 149260
+  },
+  "loc/location-lazienki-park-winter-900": {
+    "zrodlo": "assets/img/locations/location-lazienki-park-winter.png",
+    "webp": "loc/location-lazienki-park-winter-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 61348
+  },
+  "loc/location-library-rooftop-garden": {
+    "zrodlo": "assets/img/locations/location-library-rooftop-garden.png",
+    "webp": "loc/location-library-rooftop-garden.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 233814
+  },
+  "loc/location-library-rooftop-garden-900": {
+    "zrodlo": "assets/img/locations/location-library-rooftop-garden.png",
+    "webp": "loc/location-library-rooftop-garden-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 94964
+  },
+  "loc/location-national-stadium-night": {
+    "zrodlo": "assets/img/locations/location-national-stadium-night.png",
+    "webp": "loc/location-national-stadium-night.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 181552
+  },
+  "loc/location-national-stadium-night-900": {
+    "zrodlo": "assets/img/locations/location-national-stadium-night.png",
+    "webp": "loc/location-national-stadium-night-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 74904
+  },
+  "loc/location-neon-courtyard-praga": {
+    "zrodlo": "assets/img/locations/location-neon-courtyard-praga.png",
+    "webp": "loc/location-neon-courtyard-praga.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 130480
+  },
+  "loc/location-neon-courtyard-praga-900": {
+    "zrodlo": "assets/img/locations/location-neon-courtyard-praga.png",
+    "webp": "loc/location-neon-courtyard-praga-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 53460
+  },
+  "loc/location-ochota-athletics-track-dawn": {
+    "zrodlo": "assets/img/locations/location-ochota-athletics-track-dawn.png",
+    "webp": "loc/location-ochota-athletics-track-dawn.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 114300
+  },
+  "loc/location-ochota-athletics-track-dawn-900": {
+    "zrodlo": "assets/img/locations/location-ochota-athletics-track-dawn.png",
+    "webp": "loc/location-ochota-athletics-track-dawn-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 43342
+  },
+  "loc/location-old-town-square-winter": {
+    "zrodlo": "assets/img/locations/location-old-town-square-winter.png",
+    "webp": "loc/location-old-town-square-winter.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 155484
+  },
+  "loc/location-old-town-square-winter-900": {
+    "zrodlo": "assets/img/locations/location-old-town-square-winter.png",
+    "webp": "loc/location-old-town-square-winter-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 66094
+  },
+  "loc/location-palace-foyer-interior": {
+    "zrodlo": "assets/img/locations/location-palace-foyer-interior.png",
+    "webp": "loc/location-palace-foyer-interior.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 144208
+  },
+  "loc/location-palace-foyer-interior-900": {
+    "zrodlo": "assets/img/locations/location-palace-foyer-interior.png",
+    "webp": "loc/location-palace-foyer-interior-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 54416
+  },
+  "loc/location-palace-of-culture-dusk": {
+    "zrodlo": "assets/img/locations/location-palace-of-culture-dusk.png",
+    "webp": "loc/location-palace-of-culture-dusk.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 163816
+  },
+  "loc/location-palace-of-culture-dusk-900": {
+    "zrodlo": "assets/img/locations/location-palace-of-culture-dusk.png",
+    "webp": "loc/location-palace-of-culture-dusk-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 67914
+  },
+  "loc/location-praga-rooftops-night": {
+    "zrodlo": "assets/img/locations/location-praga-rooftops-night.png",
+    "webp": "loc/location-praga-rooftops-night.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 125736
+  },
+  "loc/location-praga-rooftops-night-900": {
+    "zrodlo": "assets/img/locations/location-praga-rooftops-night.png",
+    "webp": "loc/location-praga-rooftops-night-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 53432
+  },
+  "loc/location-rooftop-observation-deck-night": {
+    "zrodlo": "assets/img/locations/location-rooftop-observation-deck-night.png",
+    "webp": "loc/location-rooftop-observation-deck-night.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 146164
+  },
+  "loc/location-rooftop-observation-deck-night-900": {
+    "zrodlo": "assets/img/locations/location-rooftop-observation-deck-night.png",
+    "webp": "loc/location-rooftop-observation-deck-night-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 61586
+  },
+  "loc/location-sklad-ze-slizgawka": {
+    "zrodlo": "assets/img/locations/location-sklad-ze-slizgawka.png",
+    "webp": "loc/location-sklad-ze-slizgawka.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 190578
+  },
+  "loc/location-sklad-ze-slizgawka-900": {
+    "zrodlo": "assets/img/locations/location-sklad-ze-slizgawka.png",
+    "webp": "loc/location-sklad-ze-slizgawka-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 78690
+  },
+  "loc/location-srodmiescie-courtyard-rain": {
+    "zrodlo": "assets/img/locations/location-srodmiescie-courtyard-rain.png",
+    "webp": "loc/location-srodmiescie-courtyard-rain.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 186242
+  },
+  "loc/location-srodmiescie-courtyard-rain-900": {
+    "zrodlo": "assets/img/locations/location-srodmiescie-courtyard-rain.png",
+    "webp": "loc/location-srodmiescie-courtyard-rain-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 67454
+  },
+  "loc/location-stadium-concourse-night": {
+    "zrodlo": "assets/img/locations/location-stadium-concourse-night.png",
+    "webp": "loc/location-stadium-concourse-night.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 98504
+  },
+  "loc/location-stadium-concourse-night-900": {
+    "zrodlo": "assets/img/locations/location-stadium-concourse-night.png",
+    "webp": "loc/location-stadium-concourse-night-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 38698
+  },
+  "loc/location-stadium-roof-catwalk": {
+    "zrodlo": "assets/img/locations/location-stadium-roof-catwalk.png",
+    "webp": "loc/location-stadium-roof-catwalk.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 122310
+  },
+  "loc/location-stadium-roof-catwalk-900": {
+    "zrodlo": "assets/img/locations/location-stadium-roof-catwalk.png",
+    "webp": "loc/location-stadium-roof-catwalk-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 48530
+  },
+  "loc/location-tram-depot-night": {
+    "zrodlo": "assets/img/locations/location-tram-depot-night.png",
+    "webp": "loc/location-tram-depot-night.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 137546
+  },
+  "loc/location-tram-depot-night-900": {
+    "zrodlo": "assets/img/locations/location-tram-depot-night.png",
+    "webp": "loc/location-tram-depot-night-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 59736
+  },
+  "loc/location-vistula-beach-dusk": {
+    "zrodlo": "assets/img/locations/location-vistula-beach-dusk.png",
+    "webp": "loc/location-vistula-beach-dusk.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 106244
+  },
+  "loc/location-vistula-beach-dusk-900": {
+    "zrodlo": "assets/img/locations/location-vistula-beach-dusk.png",
+    "webp": "loc/location-vistula-beach-dusk-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 46068
+  },
+  "loc/location-vistula-boulevards-golden-hour": {
+    "zrodlo": "assets/img/locations/location-vistula-boulevards-golden-hour.png",
+    "webp": "loc/location-vistula-boulevards-golden-hour.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 122932
+  },
+  "loc/location-vistula-boulevards-golden-hour-900": {
+    "zrodlo": "assets/img/locations/location-vistula-boulevards-golden-hour.png",
+    "webp": "loc/location-vistula-boulevards-golden-hour-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 49394
+  },
+  "scene/scene-01-the-night-tram": {
+    "zrodlo": "assets/img/scenes/scene-01-the-night-tram.png",
+    "webp": "scene/scene-01-the-night-tram.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 80736
+  },
+  "scene/scene-01-the-night-tram-900": {
+    "zrodlo": "assets/img/scenes/scene-01-the-night-tram.png",
+    "webp": "scene/scene-01-the-night-tram-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 37634
+  },
+  "scene/scene-02-the-ledger": {
+    "zrodlo": "assets/img/scenes/scene-02-the-ledger.png",
+    "webp": "scene/scene-02-the-ledger.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 77292
+  },
+  "scene/scene-02-the-ledger-900": {
+    "zrodlo": "assets/img/scenes/scene-02-the-ledger.png",
+    "webp": "scene/scene-02-the-ledger-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 34114
+  },
+  "scene/scene-03-five-against-the-skyline": {
+    "zrodlo": "assets/img/scenes/scene-03-five-against-the-skyline.png",
+    "webp": "scene/scene-03-five-against-the-skyline.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 157124
+  },
+  "scene/scene-03-five-against-the-skyline-900": {
+    "zrodlo": "assets/img/scenes/scene-03-five-against-the-skyline.png",
+    "webp": "scene/scene-03-five-against-the-skyline-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 67850
+  },
+  "scene/scene-04-under-the-courtyard": {
+    "zrodlo": "assets/img/scenes/scene-04-under-the-courtyard.png",
+    "webp": "scene/scene-04-under-the-courtyard.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 126796
+  },
+  "scene/scene-04-under-the-courtyard-900": {
+    "zrodlo": "assets/img/scenes/scene-04-under-the-courtyard.png",
+    "webp": "scene/scene-04-under-the-courtyard-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 52582
+  },
+  "scene/scene-05-the-river-keeps-it": {
+    "zrodlo": "assets/img/scenes/scene-05-the-river-keeps-it.png",
+    "webp": "scene/scene-05-the-river-keeps-it.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 121906
+  },
+  "scene/scene-05-the-river-keeps-it-900": {
+    "zrodlo": "assets/img/scenes/scene-05-the-river-keeps-it.png",
+    "webp": "scene/scene-05-the-river-keeps-it-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 57308
+  },
+  "scene/scene-06-the-map-room": {
+    "zrodlo": "assets/img/scenes/scene-06-the-map-room.png",
+    "webp": "scene/scene-06-the-map-room.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 151946
+  },
+  "scene/scene-06-the-map-room-900": {
+    "zrodlo": "assets/img/scenes/scene-06-the-map-room.png",
+    "webp": "scene/scene-06-the-map-room-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 61354
+  },
+  "scene/scene-07-the-rooftop-goodbye": {
+    "zrodlo": "assets/img/scenes/scene-07-the-rooftop-goodbye.png",
+    "webp": "scene/scene-07-the-rooftop-goodbye.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 57336
+  },
+  "scene/scene-07-the-rooftop-goodbye-900": {
+    "zrodlo": "assets/img/scenes/scene-07-the-rooftop-goodbye.png",
+    "webp": "scene/scene-07-the-rooftop-goodbye-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 25800
+  },
+  "scene/scene-08-the-archive": {
+    "zrodlo": "assets/img/scenes/scene-08-the-archive.png",
+    "webp": "scene/scene-08-the-archive.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 66996
+  },
+  "scene/scene-08-the-archive-900": {
+    "zrodlo": "assets/img/scenes/scene-08-the-archive.png",
+    "webp": "scene/scene-08-the-archive-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 32518
+  },
+  "scene/scene-09-the-first-drawing": {
+    "zrodlo": "assets/img/scenes/scene-09-the-first-drawing.png",
+    "webp": "scene/scene-09-the-first-drawing.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 110184
+  },
+  "scene/scene-09-the-first-drawing-900": {
+    "zrodlo": "assets/img/scenes/scene-09-the-first-drawing.png",
+    "webp": "scene/scene-09-the-first-drawing-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 46710
+  },
+  "scene/scene-10-under-the-stadium": {
+    "zrodlo": "assets/img/scenes/scene-10-under-the-stadium.png",
+    "webp": "scene/scene-10-under-the-stadium.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 83704
+  },
+  "scene/scene-10-under-the-stadium-900": {
+    "zrodlo": "assets/img/scenes/scene-10-under-the-stadium.png",
+    "webp": "scene/scene-10-under-the-stadium-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 33558
+  },
+  "scene/scene-11-the-empty-seats": {
+    "zrodlo": "assets/img/scenes/scene-11-the-empty-seats.png",
+    "webp": "scene/scene-11-the-empty-seats.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 82826
+  },
+  "scene/scene-11-the-empty-seats-900": {
+    "zrodlo": "assets/img/scenes/scene-11-the-empty-seats.png",
+    "webp": "scene/scene-11-the-empty-seats-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 37574
+  },
+  "scene/scene-12-the-second-map": {
+    "zrodlo": "assets/img/scenes/scene-12-the-second-map.png",
+    "webp": "scene/scene-12-the-second-map.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 99344
+  },
+  "scene/scene-12-the-second-map-900": {
+    "zrodlo": "assets/img/scenes/scene-12-the-second-map.png",
+    "webp": "scene/scene-12-the-second-map-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 45012
+  },
+  "scene/background-rooftop-parapet-plate": {
+    "zrodlo": "assets/img/backgrounds/background-rooftop-parapet-plate.png",
+    "webp": "scene/background-rooftop-parapet-plate.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 140092
+  },
+  "scene/background-rooftop-parapet-plate-900": {
+    "zrodlo": "assets/img/backgrounds/background-rooftop-parapet-plate.png",
+    "webp": "scene/background-rooftop-parapet-plate-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 58086
+  },
+  "scene/background-rooftop-rain-night": {
+    "zrodlo": "assets/img/backgrounds/background-rooftop-rain-night.png",
+    "webp": "scene/background-rooftop-rain-night.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 79688
+  },
+  "scene/background-rooftop-rain-night-900": {
+    "zrodlo": "assets/img/backgrounds/background-rooftop-rain-night.png",
+    "webp": "scene/background-rooftop-rain-night-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 34008
+  },
+  "scene/background-workshop-interior-plate": {
+    "zrodlo": "assets/img/backgrounds/background-workshop-interior-plate.png",
+    "webp": "scene/background-workshop-interior-plate.webp",
+    "width": 1600,
+    "height": 672,
+    "bytesWebp": 138888
+  },
+  "scene/background-workshop-interior-plate-900": {
+    "zrodlo": "assets/img/backgrounds/background-workshop-interior-plate.png",
+    "webp": "scene/background-workshop-interior-plate-900.webp",
+    "width": 900,
+    "height": 378,
+    "bytesWebp": 57100
+  },
+  "gal/prop-antek-map-tube": {
+    "zrodlo": "assets/img/props/prop-antek-map-tube.png",
+    "webp": "gal/prop-antek-map-tube.webp",
+    "width": 900,
+    "height": 491,
+    "bytesWebp": 29782
+  },
+  "gal/prop-antenna-key": {
+    "zrodlo": "assets/img/props/prop-antenna-key.png",
+    "webp": "gal/prop-antenna-key.webp",
+    "width": 900,
+    "height": 491,
+    "bytesWebp": 22014
+  },
+  "gal/prop-mila-stopwatch": {
+    "zrodlo": "assets/img/props/prop-mila-stopwatch.png",
+    "webp": "gal/prop-mila-stopwatch.webp",
+    "width": 900,
+    "height": 491,
+    "bytesWebp": 27336
+  },
+  "gal/prop-nina-cassette-recorder": {
+    "zrodlo": "assets/img/props/prop-nina-cassette-recorder.png",
+    "webp": "gal/prop-nina-cassette-recorder.webp",
+    "width": 900,
+    "height": 491,
+    "bytesWebp": 59528
+  },
+  "gal/prop-stadium-ticket-stub": {
+    "zrodlo": "assets/img/props/prop-stadium-ticket-stub.png",
+    "webp": "gal/prop-stadium-ticket-stub.webp",
+    "width": 900,
+    "height": 491,
+    "bytesWebp": 56334
+  },
+  "gal/prop-wiktor-document-case": {
+    "zrodlo": "assets/img/props/prop-wiktor-document-case.png",
+    "webp": "gal/prop-wiktor-document-case.webp",
+    "width": 900,
+    "height": 491,
+    "bytesWebp": 25400
+  },
+  "gal/prop-zosia-sketchbook": {
+    "zrodlo": "assets/img/props/prop-zosia-sketchbook.png",
+    "webp": "gal/prop-zosia-sketchbook.webp",
+    "width": 900,
+    "height": 491,
+    "bytesWebp": 73646
+  },
+  "gal/vehicle-kuba-repair-van": {
+    "zrodlo": "assets/img/vehicles/vehicle-kuba-repair-van.png",
+    "webp": "gal/vehicle-kuba-repair-van.webp",
+    "width": 1200,
+    "height": 655,
+    "bytesWebp": 78892
+  },
+  "gal/vehicle-stadium-floodlight-rig": {
+    "zrodlo": "assets/img/vehicles/vehicle-stadium-floodlight-rig.png",
+    "webp": "gal/vehicle-stadium-floodlight-rig.webp",
+    "width": 1200,
+    "height": 655,
+    "bytesWebp": 73180
+  },
+  "gal/vehicle-warsaw-tram-1948": {
+    "zrodlo": "assets/img/vehicles/vehicle-warsaw-tram-1948.png",
+    "webp": "gal/vehicle-warsaw-tram-1948.webp",
+    "width": 1200,
+    "height": 655,
+    "bytesWebp": 48748
+  },
+  "gal/style-01-japanese-anime": {
+    "zrodlo": "assets/img/styles/style-01-japanese-anime.png",
+    "webp": "gal/style-01-japanese-anime.webp",
+    "width": 1200,
+    "height": 670,
+    "bytesWebp": 148906
+  },
+  "gal/style-02-hand-drawn-pencil-ink": {
+    "zrodlo": "assets/img/styles/style-02-hand-drawn-pencil-ink.png",
+    "webp": "gal/style-02-hand-drawn-pencil-ink.webp",
+    "width": 1200,
+    "height": 799,
+    "bytesWebp": 229594
+  },
+  "gal/style-03-stylized-3d-animation": {
+    "zrodlo": "assets/img/styles/style-03-stylized-3d-animation.png",
+    "webp": "gal/style-03-stylized-3d-animation.webp",
+    "width": 1200,
+    "height": 799,
+    "bytesWebp": 130974
+  },
+  "gal/style-04-realistic-digital-painting": {
+    "zrodlo": "assets/img/styles/style-04-realistic-digital-painting.png",
+    "webp": "gal/style-04-realistic-digital-painting.webp",
+    "width": 1200,
+    "height": 799,
+    "bytesWebp": 161836
+  },
+  "gal/style-05-comic-book-graphic-novel": {
+    "zrodlo": "assets/img/styles/style-05-comic-book-graphic-novel.png",
+    "webp": "gal/style-05-comic-book-graphic-novel.webp",
+    "width": 1200,
+    "height": 799,
+    "bytesWebp": 264414
+  },
+  "gal/style-06-watercolour-architectural": {
+    "zrodlo": "assets/img/styles/style-06-watercolour-architectural.png",
+    "webp": "gal/style-06-watercolour-architectural.webp",
+    "width": 1200,
+    "height": 799,
+    "bytesWebp": 202620
+  },
+  "gal/style-07-unreal-engine-5-environment": {
+    "zrodlo": "assets/img/styles/style-07-unreal-engine-5-environment.png",
+    "webp": "gal/style-07-unreal-engine-5-environment.webp",
+    "width": 1200,
+    "height": 799,
+    "bytesWebp": 158212
+  },
+  "gal/style-08-semi-realistic-animated-movie": {
+    "zrodlo": "assets/img/styles/style-08-semi-realistic-animated-movie.png",
+    "webp": "gal/style-08-semi-realistic-animated-movie.webp",
+    "width": 1200,
+    "height": 799,
+    "bytesWebp": 136088
+  },
+  "gal/style-09-architectural-concept-art": {
+    "zrodlo": "assets/img/styles/style-09-architectural-concept-art.png",
+    "webp": "gal/style-09-architectural-concept-art.webp",
+    "width": 1200,
+    "height": 799,
+    "bytesWebp": 161900
+  },
+  "gal/style-10-photorealistic-original": {
+    "zrodlo": "assets/img/styles/style-10-photorealistic-original.png",
+    "webp": "gal/style-10-photorealistic-original.webp",
+    "width": 1200,
+    "height": 799,
+    "bytesWebp": 168532
+  },
+  "_meta": {
+    "gatunek": "gra",
+    "wersja": 1,
+    "aktualizacja": "2026-12-05",
+    "generator": "tools/gra-assets.mjs"
+  }
+}
