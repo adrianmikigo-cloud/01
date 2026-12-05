@@ -109,13 +109,15 @@ check('names match data', JSON.stringify(names) === JSON.stringify(data.characte
 const supportCards = document.querySelectorAll('#supportGrid .support-card');
 check('3 supporting cast cards', supportCards.length === 3, String(supportCards.length));
 check('supporting cast have bios', [...supportCards].every((c) => (c.querySelector('.support-bio')?.textContent || '').length > 80));
-check('2 four-view model sheets', document.querySelectorAll('.turnaround-block').length === 2);
+check('5 four-view model sheets', document.querySelectorAll('.turnaround-block').length === 5);
+check('every model sheet image loads a distinct file',
+  new Set([...document.querySelectorAll('.turnaround-media img')].map((i) => i.getAttribute('src'))).size === 5);
 
 /* --------------------- expressions, props, poster ------------------------ */
 check('every character has an expression study', document.querySelectorAll('#profiles .expression-block').length === 5);
 check('expression studies have their own art', [...document.querySelectorAll('.expression-media img')].every((i) => !!i.getAttribute('src')));
 const propCards = document.querySelectorAll('#propGrid .prop-card');
-check('4 prop cards', propCards.length === 4, String(propCards.length));
+check('6 prop cards', propCards.length === 6, String(propCards.length));
 check('props are credited to owners', [...propCards].every((c) => c.querySelector('.prop-owner')?.textContent.trim()));
 check('poster rendered in hero', !!document.querySelector('#posterFrame img'));
 const vehCards = document.querySelectorAll('#vehicleGrid .vehicle-card');
@@ -124,18 +126,18 @@ check('vehicles have their own art', [...document.querySelectorAll('.vehicle-med
 
 /* ------------------------------- locations ------------------------------- */
 const locs = document.querySelectorAll('#locationGrid .location-card');
-check('14 location cards', locs.length === 14, String(locs.length));
+check('17 location cards', locs.length === 17, String(locs.length));
 check('every location has a name + role', [...locs].every((l) => l.querySelector('.location-name')?.textContent && l.querySelector('.location-role')?.textContent));
 
 /* --------------------------------- scenes -------------------------------- */
 const scenes = document.querySelectorAll('#sceneList .scene');
 const scenesReady = [...scenes].filter((s) => s.querySelector('img'));
 const scenesPending = [...scenes].filter((s) => s.querySelector('.is-pending'));
-check('7 scene illustrations', scenes.length === 7, String(scenes.length));
+check('9 scene illustrations', scenes.length === 9, String(scenes.length));
 check('no scene is left in production', scenesPending.length === 0, String(scenesPending.length) + ' pending');
 check(
   'every scene is its own separate file',
-  new Set(scenesReady.map((s) => s.querySelector('img').getAttribute('src'))).size === 7
+  new Set(scenesReady.map((s) => s.querySelector('img').getAttribute('src'))).size === 9
 );
 
 /* ----------------------------- development ------------------------------- */
@@ -164,7 +166,7 @@ check('All filter active by default', filters[0].getAttribute('aria-pressed') ==
 const characterFilter = [...filters].find((f) => f.dataset.cat === 'Characters');
 characterFilter.dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 const visibleTiles = [...tiles].filter((t) => !t.hidden);
-check('character filter shows 17 tiles', visibleTiles.length === 17, String(visibleTiles.length));
+check('character filter shows 20 tiles', visibleTiles.length === 20, String(visibleTiles.length));
 filters[0].dispatchEvent(new window.MouseEvent('click', { bubbles: true }));
 check('All restores every tile', [...tiles].every((t) => !t.hidden));
 

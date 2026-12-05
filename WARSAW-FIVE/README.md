@@ -99,8 +99,10 @@ palette live in `assets/data/project.json` and are rendered by the site.
 
 ## Model sheets
 
-Zosia and Kuba have full four-view turnarounds — **front, three-quarter, profile and back** — on one line at one
-height, which is what the modelling and 2D teams work from. Each sheet sits inside the character's profile and
+**All five friends** now have full four-view turnarounds — **front, three-quarter, profile and back** — on one line
+at one height on the same neutral ground, which is what the modelling and 2D teams work from. Each sheet was checked
+against its own character: Mila's braids and whistle, Antek's permanently oversized backpack, Nina's coat flare and
+cassette strap. Each sheet sits inside the character's profile and
 opens in the viewer alongside their portrait, expression study and full-body design.
 
 ## Locations
@@ -146,6 +148,8 @@ Each character has exactly one pushed expression — the moment their default ma
 | `props/prop-antenna-key.png` | The Antenna Key | Brass, one piece; what the whole first season is walking toward |
 | `props/prop-nina-cassette-recorder.png` | Nina's Cassette Recorder | Her archive of the city's sound |
 | `props/prop-mila-stopwatch.png` | Mila's Stopwatch | Her grandfather's; she times everything, including things that are not races |
+| `props/prop-antek-map-tube.png` | The Map Tube | Cardboard and brass; the only printed copy of the old street plan |
+| `props/prop-wiktor-document-case.png` | The Document Case | Black leather, blank monogram. Money that expects to be obeyed |
 
 All props are painted on the same neutral studio ground as the characters, with the same key light, so they can
 be dropped into any shot.
@@ -167,8 +171,10 @@ be dropped into any shot.
 
 ## Model sheets
 
-Zosia and Kuba have full four-view turnarounds — **front, three-quarter, profile and back** — on one line at one
-height, which is what the modelling and 2D teams work from. Each sheet sits inside the character's profile and
+**All five friends** now have full four-view turnarounds — **front, three-quarter, profile and back** — on one line
+at one height on the same neutral ground, which is what the modelling and 2D teams work from. Each sheet was checked
+against its own character: Mila's braids and whistle, Antek's permanently oversized backpack, Nina's coat flare and
+cassette strap. Each sheet sits inside the character's profile and
 opens in the viewer alongside their portrait, expression study and full-body design.
 
 ## Locations added after the first pass
@@ -183,6 +189,9 @@ opens in the viewer alongside their portrait, expression study and full-body des
 | `locations/location-library-rooftop-garden.png` | Library Rooftop Garden | Neutral ground, high enough to see who is coming |
 | `locations/location-palace-foyer-interior.png` | Palace Foyer | The institution that owns the version of the city on record |
 | `locations/location-neon-courtyard-praga.png` | Neon Courtyard, Praga | Nina's territory — salvaged signs, salvaged history |
+| `locations/location-lazienki-park-winter.png` | Łazienki Park, winter | The one place that has not changed — the reference the map is checked against |
+| `locations/location-rooftop-observation-deck-night.png` | Observation Deck, night | Thirty floors of glass rail; the erased streets read as gaps in the grid |
+| `locations/location-bakery-interior-dawn.png` | The Bakery, before dawn | Jadwiga's shop — the safest room in the film |
 
 ## Concept art
 
@@ -228,11 +237,11 @@ A single static page with hash navigation — no routing server needed, works on
 |---|---|---|
 | Poster | 1 | `poster/` |
 | Characters (portrait + full body + expression) | 5 + 5 + 5 | `characters/portraits/`, `characters/full-body/`, `characters/expressions/` |
-| Four-view model sheets | 2 | `characters/turnarounds/` |
+| Four-view model sheets | 5 | `characters/turnarounds/` |
 | Supporting cast | 3 | `characters/portraits/` |
 | Props & hero objects | 4 | `props/` |
 | Vehicle designs | 2 | `vehicles/` |
-| Locations | 14 | `locations/` |
+| Locations | 17 | `locations/` |
 | Background plates | 3 | `backgrounds/` |
 | Scene illustrations | 7 | `scenes/` |
 | Style studies | 10 | `styles/` |
@@ -240,7 +249,7 @@ A single static page with hash navigation — no routing server needed, works on
 | Behind the scenes | 2 | `behind-the-scenes/` |
 | Reference plate | 1 | `reference/` |
 | Key art | 1 | `cover/` |
-| **Total** | **67** | |
+| **Total** | **77** | |
 
 **Design** — near-black surface (`#0a0c0f`), warm amber accent (`#e5a340`), teal secondary
 (`#4e9d95`), condensed display type over a neutral body face. Motion is limited to short, purposeful
