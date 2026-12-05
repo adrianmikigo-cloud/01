@@ -30,11 +30,13 @@ data.characters.forEach((c) => {
   expected.push([`characters/portraits/${slug(c)}-portrait.png`, `${c.name} portrait`]);
   expected.push([`characters/full-body/${slug(c)}-full-body.png`, `${c.name} full body`]);
 });
-data.locations.forEach((l) => expected.push([`locations/${l.file}`, `location: ${l.name}`]));
-data.scenes.filter((s) => !s.pending).forEach((s) => expected.push([`scenes/${s.file}`, `scene: ${s.title}`]));
-(data.backgrounds || []).forEach((b) => expected.push([`backgrounds/${b.file}`, `background: ${b.title}`]));
-(data.styles || []).forEach((st) => expected.push([`styles/${st.id}.png`, `style: ${st.title}`]));
-data.conceptArt.filter((i) => !i.pending).forEach((i) => expected.push([`concept-art/${i.id}.png`, `concept: ${i.title}`]));
+data.locations.forEach((l) => expected.push([l.file, `location: ${l.name}`]));
+data.scenes.filter((s) => !s.pending).forEach((s) => expected.push([s.file, `scene: ${s.title}`]));
+(data.backgrounds || []).forEach((b) => expected.push([b.file, `background: ${b.title}`]));
+(data.styles || []).forEach((st) => expected.push([st.file || `styles/${st.id}.png`, `style: ${st.title}`]));
+data.conceptArt
+  .filter((i) => !i.pending)
+  .forEach((i) => expected.push([i.file ? i.file : `concept-art/${i.id}.png`, `concept: ${i.title}`]));
 (data.props || []).forEach((i) => expected.push([i.file, `prop: ${i.title}`]));
 (data.supporting || []).forEach((i) => expected.push([i.file, `supporting: ${i.name}`]));
 data.characters.filter((c) => c.turnaround).forEach((c) =>
@@ -50,14 +52,14 @@ data.characters.filter((c) => c.expression).forEach((c) =>
 );
 if (data.poster) expected.push([data.poster.file, 'poster']);
 data.behindTheScenes.forEach((i) => expected.push([i.file || `behind-the-scenes/${i.id}.png`, `process: ${i.title}`]));
-data.reference.forEach((i) => expected.push([`reference/${i.id}.png`, `reference: ${i.title}`]));
+data.reference.forEach((i) => expected.push([i.file || `reference/${i.id}.png`, `reference: ${i.title}`]));
 expected.push(['cover/key-art-warsaw-dusk.png', 'key art']);
 
 const problems = [];
 let ok = 0;
 
 for (const [key, label] of expected) {
-  const base = key.replace(/\.png$/, '');
+  const base = key.replace(/\.(png|jpe?g)$/i, '');
   const files = {
     original: `assets/img/${key}`,
     thumb: `assets/thumbs/${base}.webp`,

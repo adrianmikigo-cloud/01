@@ -303,6 +303,14 @@
     "width": 1408,
     "height": 768
   },
+  "concept-art/concept-stadium-skyline-dusk.png": {
+    "src": "assets/img/concept-art/concept-stadium-skyline-dusk.png",
+    "thumb": "assets/thumbs/concept-art/concept-stadium-skyline-dusk.webp",
+    "thumb2x": "assets/thumbs/concept-art/concept-stadium-skyline-dusk@2x.webp",
+    "webp": "assets/img-webp/concept-art/concept-stadium-skyline-dusk.webp",
+    "width": 1600,
+    "height": 672
+  },
   "concept-art/early-skyline.png": {
     "src": "assets/img/concept-art/early-skyline.png",
     "thumb": "assets/thumbs/concept-art/early-skyline.webp",
@@ -364,6 +372,14 @@
     "thumb": "assets/thumbs/locations/location-library-rooftop-garden.webp",
     "thumb2x": "assets/thumbs/locations/location-library-rooftop-garden@2x.webp",
     "webp": "assets/img-webp/locations/location-library-rooftop-garden.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-national-stadium-night.png": {
+    "src": "assets/img/locations/location-national-stadium-night.png",
+    "thumb": "assets/thumbs/locations/location-national-stadium-night.webp",
+    "thumb2x": "assets/thumbs/locations/location-national-stadium-night@2x.webp",
+    "webp": "assets/img-webp/locations/location-national-stadium-night.webp",
     "width": 1600,
     "height": 672
   },
@@ -439,6 +455,22 @@
     "width": 1600,
     "height": 672
   },
+  "locations/location-stadium-concourse-night.png": {
+    "src": "assets/img/locations/location-stadium-concourse-night.png",
+    "thumb": "assets/thumbs/locations/location-stadium-concourse-night.webp",
+    "thumb2x": "assets/thumbs/locations/location-stadium-concourse-night@2x.webp",
+    "webp": "assets/img-webp/locations/location-stadium-concourse-night.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "locations/location-stadium-roof-catwalk.png": {
+    "src": "assets/img/locations/location-stadium-roof-catwalk.png",
+    "thumb": "assets/thumbs/locations/location-stadium-roof-catwalk.webp",
+    "thumb2x": "assets/thumbs/locations/location-stadium-roof-catwalk@2x.webp",
+    "webp": "assets/img-webp/locations/location-stadium-roof-catwalk.webp",
+    "width": 1600,
+    "height": 672
+  },
   "locations/location-tram-depot-night.png": {
     "src": "assets/img/locations/location-tram-depot-night.png",
     "thumb": "assets/thumbs/locations/location-tram-depot-night.webp",
@@ -503,6 +535,14 @@
     "width": 1408,
     "height": 768
   },
+  "props/prop-stadium-ticket-stub.png": {
+    "src": "assets/img/props/prop-stadium-ticket-stub.png",
+    "thumb": "assets/thumbs/props/prop-stadium-ticket-stub.webp",
+    "thumb2x": "assets/thumbs/props/prop-stadium-ticket-stub@2x.webp",
+    "webp": "assets/img-webp/props/prop-stadium-ticket-stub.webp",
+    "width": 1408,
+    "height": 768
+  },
   "props/prop-wiktor-document-case.png": {
     "src": "assets/img/props/prop-wiktor-document-case.png",
     "thumb": "assets/thumbs/props/prop-wiktor-document-case.webp",
@@ -526,6 +566,22 @@
     "webp": "assets/img-webp/reference/drone-srodmiescie.webp",
     "width": 1780,
     "height": 1186
+  },
+  "reference/reference-national-stadium-aerial.jpg": {
+    "src": "assets/img/reference/reference-national-stadium-aerial.jpg",
+    "thumb": "assets/thumbs/reference/reference-national-stadium-aerial.webp",
+    "thumb2x": "assets/thumbs/reference/reference-national-stadium-aerial@2x.webp",
+    "webp": "assets/img-webp/reference/reference-national-stadium-aerial.webp",
+    "width": 1920,
+    "height": 803
+  },
+  "reference/reference-stadium-facade-study.png": {
+    "src": "assets/img/reference/reference-stadium-facade-study.png",
+    "thumb": "assets/thumbs/reference/reference-stadium-facade-study.webp",
+    "thumb2x": "assets/thumbs/reference/reference-stadium-facade-study@2x.webp",
+    "webp": "assets/img-webp/reference/reference-stadium-facade-study.webp",
+    "width": 1408,
+    "height": 768
   },
   "scenes/scene-01-the-night-tram.png": {
     "src": "assets/img/scenes/scene-01-the-night-tram.png",
@@ -596,6 +652,30 @@
     "thumb": "assets/thumbs/scenes/scene-09-the-first-drawing.webp",
     "thumb2x": "assets/thumbs/scenes/scene-09-the-first-drawing@2x.webp",
     "webp": "assets/img-webp/scenes/scene-09-the-first-drawing.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "scenes/scene-10-under-the-stadium.png": {
+    "src": "assets/img/scenes/scene-10-under-the-stadium.png",
+    "thumb": "assets/thumbs/scenes/scene-10-under-the-stadium.webp",
+    "thumb2x": "assets/thumbs/scenes/scene-10-under-the-stadium@2x.webp",
+    "webp": "assets/img-webp/scenes/scene-10-under-the-stadium.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "scenes/scene-11-the-empty-seats.png": {
+    "src": "assets/img/scenes/scene-11-the-empty-seats.png",
+    "thumb": "assets/thumbs/scenes/scene-11-the-empty-seats.webp",
+    "thumb2x": "assets/thumbs/scenes/scene-11-the-empty-seats@2x.webp",
+    "webp": "assets/img-webp/scenes/scene-11-the-empty-seats.webp",
+    "width": 1600,
+    "height": 672
+  },
+  "scenes/scene-12-the-second-map.png": {
+    "src": "assets/img/scenes/scene-12-the-second-map.png",
+    "thumb": "assets/thumbs/scenes/scene-12-the-second-map.webp",
+    "thumb2x": "assets/thumbs/scenes/scene-12-the-second-map@2x.webp",
+    "webp": "assets/img-webp/scenes/scene-12-the-second-map.webp",
     "width": 1600,
     "height": 672
   },
@@ -684,6 +764,14 @@
     "thumb": "assets/thumbs/vehicles/vehicle-kuba-repair-van.webp",
     "thumb2x": "assets/thumbs/vehicles/vehicle-kuba-repair-van@2x.webp",
     "webp": "assets/img-webp/vehicles/vehicle-kuba-repair-van.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "vehicles/vehicle-stadium-floodlight-rig.png": {
+    "src": "assets/img/vehicles/vehicle-stadium-floodlight-rig.png",
+    "thumb": "assets/thumbs/vehicles/vehicle-stadium-floodlight-rig.webp",
+    "thumb2x": "assets/thumbs/vehicles/vehicle-stadium-floodlight-rig@2x.webp",
+    "webp": "assets/img-webp/vehicles/vehicle-stadium-floodlight-rig.webp",
     "width": 1408,
     "height": 768
   },

@@ -268,7 +268,7 @@ function renderLocations() {
       return `<article class="location-card reveal">
         <div class="location-media" data-art="location:${esc(l.id)}" tabindex="0" role="button"
           aria-label="View ${esc(l.name)} full size">
-          ${fill('locations/' + l.file, {
+          ${fill(l.file, {
             alt: l.name + ', ' + l.district + ', Warsaw',
             sizes: '(max-width: 720px) 92vw, (max-width: 1080px) 46vw, 32vw',
           })}
@@ -303,7 +303,7 @@ function renderScenes() {
                </div>`
             : `<div class="scene-media" data-art="scene:${esc(s.id)}" tabindex="0" role="button"
                  aria-label="View the illustration ${esc(s.title)} full size">
-                 ${fill('scenes/' + s.file, {
+                 ${fill(s.file, {
                    alt: s.title + ' — ' + s.caption,
                    sizes: '(max-width: 900px) 92vw, 55vw',
                  })}
@@ -336,7 +336,7 @@ function renderDuo(target, items, folder, category, tag) {
            </div>`
         : `<div class="duo-media" data-art="${esc(category)}:${esc(item.id)}" tabindex="0" role="button"
              aria-label="View ${esc(item.title)} full size">
-             ${fill(folder + item.id + '.png', {
+             ${fill(item.file || folder + item.id + '.png', {
                alt: item.title,
                sizes: '(max-width: 720px) 92vw, 46vw',
              })}
@@ -361,7 +361,7 @@ function renderBackgrounds() {
       return `<article class="plate-card reveal">
         <div class="plate-media" data-art="background:${esc(b.id)}" tabindex="0" role="button"
           aria-label="View ${esc(b.title)} full size">
-          ${fill('backgrounds/' + b.file, {
+          ${fill(b.file, {
             alt: b.title,
             sizes: '(max-width: 900px) 92vw, 48vw',
           })}
@@ -433,7 +433,7 @@ function renderStyles() {
       return `<figure class="style-card reveal">
         <button class="style-media" type="button" data-art="style:${esc(s.id)}"
           aria-label="Open style study ${esc(s.title)} full size">
-          ${fill('styles/' + s.id + '.png', {
+          ${fill(s.file || 'styles/' + s.id + '.png', {
             alt: s.title + ' rendering of Śródmieście, Warsaw',
             sizes: '(max-width: 720px) 92vw, (max-width: 1080px) 46vw, 31vw',
           })}
@@ -456,13 +456,13 @@ function renderReference() {
       return `<div class="reference-card reveal">
         <div class="reference-media" data-art="reference:${esc(r.id)}" tabindex="0" role="button"
           aria-label="View ${esc(r.title)} full size">
-          ${fill('reference/' + r.id + '.png', {
+          ${fill(r.file || 'reference/' + r.id + '.png', {
             alt: r.title,
             sizes: '(max-width: 900px) 92vw, 55vw',
           })}
         </div>
         <div class="reference-body">
-          <p class="reference-tag">Reference plate</p>
+          <p class="reference-tag">${esc(r.source || 'Reference plate')}</p>
           <h3 class="reference-title">${esc(r.title)}</h3>
           <p class="reference-note">${esc(r.note)}</p>
         </div>
@@ -477,7 +477,7 @@ function renderProcess() {
   const items = DATA.behindTheScenes || [];
   layout.innerHTML = items
     .map((item, i) => {
-      const a = `behind-the-scenes/${item.id}.png`;
+      const a = item.file || `behind-the-scenes/${item.id}.png`;
       return `<article class="process-layout reveal ${i > 0 ? 'process-layout--reverse' : ''}">
         <div class="process-media" data-art="bts:${esc(item.id)}" tabindex="0" role="button"
           aria-label="View ${esc(item.title)} full size">
@@ -514,13 +514,15 @@ function buildIndex() {
     if (c.sheets && c.sheets.poses) push(c.sheets.poses.file, c.name + ' — Pose Sheet', 'Five full-body poses · ' + c.sheets.poses.note, 'Characters');
     if (c.sheets && c.sheets.expressions) push(c.sheets.expressions.file, c.name + ' — Expression Sheet', 'Eight head studies · ' + c.sheets.expressions.note, 'Characters');
   });
-  DATA.locations.forEach((l) => push('locations/' + l.file, l.name, l.district + ' · ' + l.role, 'Locations'));
-  DATA.scenes.filter((s) => !s.pending).forEach((s) => push('scenes/' + s.file, s.title, s.act + ' · ' + s.caption, 'Scenes'));
-  (DATA.backgrounds || []).forEach((i) => push('backgrounds/' + i.file, i.title, i.note, 'Backgrounds'));
-  (DATA.styles || []).forEach((i) => push('styles/' + i.id + '.png', i.title, i.note, 'Styles'));
-  DATA.conceptArt.filter((i) => !i.pending).forEach((i) => push('concept-art/' + i.id + '.png', i.title, i.note, 'Concept art'));
+  DATA.locations.forEach((l) => push(l.file, l.name, l.district + ' · ' + l.role, 'Locations'));
+  DATA.scenes.filter((s) => !s.pending).forEach((s) => push(s.file, s.title, s.act + ' · ' + s.caption, 'Scenes'));
+  (DATA.backgrounds || []).forEach((i) => push(i.file, i.title, i.note, 'Backgrounds'));
+  (DATA.styles || []).forEach((i) => push(i.file || 'styles/' + i.id + '.png', i.title, i.note, 'Styles'));
+  DATA.conceptArt
+    .filter((i) => !i.pending)
+    .forEach((i) => push(i.file || 'concept-art/' + i.id + '.png', i.title, i.note, 'Concept art'));
   DATA.behindTheScenes.forEach((i) => push(i.file || 'behind-the-scenes/' + i.id + '.png', i.title, i.note, 'Process'));
-  DATA.reference.forEach((i) => push('reference/' + i.id + '.png', i.title, i.note, 'Reference'));
+  DATA.reference.forEach((i) => push(i.file || 'reference/' + i.id + '.png', i.title, i.source || i.note, 'Reference'));
   (DATA.props || []).forEach((i) => push(i.file, i.title, i.note, 'Props'));
   (DATA.vehicles || []).forEach((i) => push(i.file, i.title, i.role, 'Vehicles'));
   (DATA.supporting || []).forEach((i) => push(i.file, i.name, i.role + ' · ' + i.logline, 'Cast'));
@@ -746,15 +748,15 @@ function collectionFor(token) {
     return { items, index: DATA.supporting.indexOf(sp) };
   }
   if (kind === 'location' && loc) {
-    const items = DATA.locations.map((x) => entry('locations/' + x.file, x.name, x.district + ' · ' + x.role, 'Locations'));
+    const items = DATA.locations.map((x) => entry(x.file, x.name, x.district + ' · ' + x.role, 'Locations'));
     return { items, index: DATA.locations.indexOf(loc) };
   }
   if (kind === 'scene' && sc) {
-    const items = DATA.scenes.filter((x) => !x.pending).map((x) => entry('scenes/' + x.file, x.title, x.act + ' · ' + x.caption, 'Scenes'));
+    const items = DATA.scenes.filter((x) => !x.pending).map((x) => entry(x.file, x.title, x.act + ' · ' + x.caption, 'Scenes'));
     return { items, index: items.findIndex((_, i) => DATA.scenes.filter((x) => !x.pending)[i] === sc) };
   }
   if (kind === 'concept' && ca) {
-    const items = DATA.conceptArt.filter((x) => !x.pending).map((x) => entry('concept-art/' + x.id + '.png', x.title, x.note, 'Concept art'));
+    const items = DATA.conceptArt.filter((x) => !x.pending).map((x) => entry(x.file || 'concept-art/' + x.id + '.png', x.title, x.note, 'Concept art'));
     return { items, index: items.findIndex((_, i) => DATA.conceptArt.filter((x) => !x.pending)[i] === ca) };
   }
   if (kind === 'bts' && bt) {
@@ -762,17 +764,17 @@ function collectionFor(token) {
     return { items, index: DATA.behindTheScenes.indexOf(bt) };
   }
   if (kind === 'background' && bg) {
-    const items = DATA.backgrounds.map((x) => entry('backgrounds/' + x.file, x.title, x.note, 'Backgrounds'));
+    const items = DATA.backgrounds.map((x) => entry(x.file, x.title, x.note, 'Backgrounds'));
     return { items, index: DATA.backgrounds.indexOf(bg) };
   }
   if (kind === 'style' && st) {
     const items = DATA.styles.map((x) =>
-      entry('styles/' + x.id + '.png', x.title, 'Style study · Śródmieście', 'Styles')
+      entry(x.file || 'styles/' + x.id + '.png', x.title, 'Style study · Śródmieście', 'Styles')
     );
     return { items, index: DATA.styles.findIndex((x) => x.id === id) };
   }
   if (kind === 'reference' && rf) {
-    const items = DATA.reference.map((x) => entry('reference/' + x.id + '.png', x.title, x.note, 'Reference'));
+    const items = DATA.reference.map((x) => entry(x.file || 'reference/' + x.id + '.png', x.title, x.source || x.note, 'Reference'));
     return { items, index: DATA.reference.indexOf(rf) };
   }
   return { items: [], index: 0 };
@@ -1000,7 +1002,7 @@ async function boot() {
   renderProps();
   renderVehicles();
   renderStyles();
-  renderDuo('#conceptGrid', DATA.conceptArt, 'concept-art/', 'concept', 'Concept');
+  renderDuo('#conceptGrid', DATA.conceptArt, '', 'concept', 'Concept');
   renderReference();
   renderProcess();
   renderGallery();

@@ -120,6 +120,20 @@ Both sit inside the character's profile, between the model sheet and the bio, an
 character's set. Each sheet sits inside the character's profile and
 opens in the viewer alongside their portrait, expression study and full-body design.
 
+## The reference plates
+
+The visual development package is built on photographic plates, and each one is kept in the site next to the
+paintings made from it — so the translation can be checked:
+
+| Plate | Source | What it decided |
+|---|---|---|
+| `reference/reference-national-stadium-aerial.jpg` | **Photograph supplied by the director** | The real National Stadium from the air: the woven white-and-red basket facade, the crown of masts, the green embankment above the river, the city behind. Kept at 1920 × 803, cropped to the series' 2.39:1, otherwise untouched. |
+| `reference/reference-stadium-facade-study.png` | Painted study from that plate | One bay of the weave in flat light, so panel depth and mast placement read for modelling. |
+| `reference/drone-srodmiescie.png` | Photographic plate | Palace of Culture, Varso Tower, the station hall and the roundabout. |
+
+Everything drawn around the stadium — the night establishing plate, the concourse, the roof catwalk, the concept
+keyframe and all three scenes — is measured against the supplied photograph, not invented from memory.
+
 ## Locations
 
 | Location | District | Function in the season |
@@ -204,6 +218,20 @@ Both sit inside the character's profile, between the model sheet and the bio, an
 character's set. Each sheet sits inside the character's profile and
 opens in the viewer alongside their portrait, expression study and full-body design.
 
+## The reference plates
+
+The visual development package is built on photographic plates, and each one is kept in the site next to the
+paintings made from it — so the translation can be checked:
+
+| Plate | Source | What it decided |
+|---|---|---|
+| `reference/reference-national-stadium-aerial.jpg` | **Photograph supplied by the director** | The real National Stadium from the air: the woven white-and-red basket facade, the crown of masts, the green embankment above the river, the city behind. Kept at 1920 × 803, cropped to the series' 2.39:1, otherwise untouched. |
+| `reference/reference-stadium-facade-study.png` | Painted study from that plate | One bay of the weave in flat light, so panel depth and mast placement read for modelling. |
+| `reference/drone-srodmiescie.png` | Photographic plate | Palace of Culture, Varso Tower, the station hall and the roundabout. |
+
+Everything drawn around the stadium — the night establishing plate, the concourse, the roof catwalk, the concept
+keyframe and all three scenes — is measured against the supplied photograph, not invented from memory.
+
 ## Locations added after the first pass
 
 | File | Location | Role |
@@ -219,6 +247,9 @@ opens in the viewer alongside their portrait, expression study and full-body des
 | `locations/location-lazienki-park-winter.png` | Łazienki Park, winter | The one place that has not changed — the reference the map is checked against |
 | `locations/location-rooftop-observation-deck-night.png` | Observation Deck, night | Thirty floors of glass rail; the erased streets read as gaps in the grid |
 | `locations/location-bakery-interior-dawn.png` | The Bakery, before dawn | Jadwiga's shop — the safest room in the film |
+| `locations/location-national-stadium-night.png` | National Stadium, night | The building nobody has ever mapped from the inside |
+| `locations/location-stadium-concourse-night.png` | Stadium Concourse | Empty concrete ring, one hour after everyone has gone |
+| `locations/location-stadium-roof-catwalk.png` | Roof Catwalk, dusk | Above the masts, where the map is finally read out loud |
 
 ## Concept art
 
@@ -270,15 +301,15 @@ A single static page with hash navigation — no routing server needed, works on
 | Supporting cast | 3 | `characters/portraits/` |
 | Props & hero objects | 4 | `props/` |
 | Vehicle designs | 2 | `vehicles/` |
-| Locations | 17 | `locations/` |
+| Locations | 20 | `locations/` |
 | Background plates | 3 | `backgrounds/` |
 | Scene illustrations | 7 | `scenes/` |
 | Style studies | 10 | `styles/` |
-| Concept art | 2 | `concept-art/` |
+| Concept art | 3 | `concept-art/` |
 | Behind the scenes | 2 | `behind-the-scenes/` |
 | Reference plate | 1 | `reference/` |
 | Key art | 1 | `cover/` |
-| **Total** | **87** | |
+| **Total** | **98** | |
 
 **Design** — near-black surface (`#0a0c0f`), warm amber accent (`#e5a340`), teal secondary
 (`#4e9d95`), condensed display type over a neutral body face. Motion is limited to short, purposeful

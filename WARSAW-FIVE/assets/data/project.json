@@ -350,7 +350,7 @@
       "image": "locations/location-palace-of-culture-dusk.png",
       "role": "The landmark that never moves — the anchor for every map",
       "text": "The group's fixed point. Clocks on the tower face four different directions and, on one page of Zosia's sketchbook, five.",
-      "file": "location-palace-of-culture-dusk.png"
+      "file": "locations/location-palace-of-culture-dusk.png"
     },
     {
       "id": "praga-rooftops",
@@ -359,7 +359,7 @@
       "image": "locations/location-praga-rooftops-night.png",
       "role": "Kuba's workshop, and the way across the river without a bridge",
       "text": "Cobblestones, cables, chimney pots and neon. The part of Warsaw the postcards skip, where the boys' grandparents still keep their own maps.",
-      "file": "location-praga-rooftops-night.png"
+      "file": "locations/location-praga-rooftops-night.png"
     },
     {
       "id": "vistula-boulevards",
@@ -368,7 +368,7 @@
       "image": "locations/location-vistula-boulevards-golden-hour.png",
       "role": "Where the five of them actually talk",
       "text": "Concrete steps down to the water, a low sun behind the bridges, the river carrying the reflection of a skyline that keeps adding floors.",
-      "file": "location-vistula-boulevards-golden-hour.png"
+      "file": "locations/location-vistula-boulevards-golden-hour.png"
     },
     {
       "id": "metro-station",
@@ -377,7 +377,7 @@
       "image": "locations/location-centrum-metro-station-night.png",
       "role": "The threshold — every episode starts or ends underground",
       "text": "Fluorescent light, wet stairs, a map on the wall with one station the ticket machines do not recognise.",
-      "file": "location-centrum-metro-station-night.png"
+      "file": "locations/location-centrum-metro-station-night.png"
     },
     {
       "id": "ochota-track",
@@ -386,7 +386,7 @@
       "image": "locations/location-ochota-athletics-track-dawn.png",
       "role": "Mila's territory, and the season's emotional barometer",
       "text": "Fog on the lanes at 6 a.m., one floodlight that never switches off, the whole city still asleep behind the fence.",
-      "file": "location-ochota-athletics-track-dawn.png"
+      "file": "locations/location-ochota-athletics-track-dawn.png"
     },
     {
       "id": "courtyard",
@@ -395,13 +395,13 @@
       "image": "locations/location-srodmiescie-courtyard-rain.png",
       "role": "The buried centre of the mystery",
       "text": "Four walls, one tree, forty windows. Every building in Warsaw has a courtyard like it — which is exactly why nobody looks twice.",
-      "file": "location-srodmiescie-courtyard-rain.png"
+      "file": "locations/location-srodmiescie-courtyard-rain.png"
     },
     {
       "id": "old-town",
       "name": "Old Town Market Square",
       "district": "Stare Miasto",
-      "file": "location-old-town-square-winter.png",
+      "file": "locations/location-old-town-square-winter.png",
       "image": "locations/location-old-town-square-winter.png",
       "role": "Where the map stops being a theory",
       "text": "Snow on the cobbles, every window lit. The one square in Warsaw that was rebuilt from paintings — which is exactly why the map is accurate here."
@@ -410,7 +410,7 @@
       "id": "kuba-workshop",
       "name": "Kuba's Workshop",
       "district": "Praga",
-      "file": "location-kuba-workshop-praga-night.png",
+      "file": "locations/location-kuba-workshop-praga-night.png",
       "image": "locations/location-kuba-workshop-praga-night.png",
       "role": "The garage where the past is stored, and where the first clue turns up",
       "text": "Roller shutter, one swinging bulb, and shelves of dead radios. Every object in this room is a thing someone threw away and Kuba decided was worth keeping."
@@ -419,7 +419,7 @@
       "id": "sklad-ze-slizgawka",
       "name": "The Slide Lot",
       "district": "Wola",
-      "file": "location-sklad-ze-slizgawka.png",
+      "file": "locations/location-sklad-ze-slizgawka.png",
       "image": "locations/location-sklad-ze-slizgawka.png",
       "role": "Where the five go when they need to not be found",
       "text": "An abandoned industrial lot with a rusted slide nobody remembers being built. Kids find these places before adults do, and this one is theirs."
@@ -428,7 +428,7 @@
       "id": "vistula-beach",
       "name": "Vistula Beach",
       "district": "Powiśle",
-      "file": "location-vistula-beach-dusk.png",
+      "file": "locations/location-vistula-beach-dusk.png",
       "image": "locations/location-vistula-beach-dusk.png",
       "role": "The only place where they can be loud and unheard",
       "text": "Driftwood benches, a cold fire pit, sand that stays warm after the sun is gone. The river does the listening."
@@ -437,7 +437,7 @@
       "id": "tram-depot",
       "name": "The Tram Depot",
       "district": "Wola",
-      "file": "location-tram-depot-night.png",
+      "file": "locations/location-tram-depot-night.png",
       "image": "locations/location-tram-depot-night.png",
       "role": "Where they find out the night tram is real",
       "text": "Three vintage trams under inspection lamps, one of them lit from inside. The depot is supposed to be locked after midnight."
@@ -446,7 +446,7 @@
       "id": "library-garden",
       "name": "Library Rooftop Garden",
       "district": "Powiśle",
-      "file": "location-library-rooftop-garden.png",
+      "file": "locations/location-library-rooftop-garden.png",
       "image": "locations/location-library-rooftop-garden.png",
       "role": "Neutral ground — where they meet people they do not trust",
       "text": "Grasses turning gold above the traffic, glass walkways, a bench nobody else uses. High enough that you can see who is coming."
@@ -455,7 +455,7 @@
       "id": "palace-foyer",
       "name": "Palace Foyer",
       "district": "Śródmieście",
-      "file": "location-palace-foyer-interior.png",
+      "file": "locations/location-palace-foyer-interior.png",
       "image": "locations/location-palace-foyer-interior.png",
       "role": "The institution that owns the version of the city on record",
       "text": "Polished stone, chandeliers, marbled stairs. Empty at night it feels less like a lobby and more like a vault."
@@ -464,7 +464,7 @@
       "id": "neon-courtyard",
       "name": "Neon Courtyard",
       "district": "Praga",
-      "file": "location-neon-courtyard-praga.png",
+      "file": "locations/location-neon-courtyard-praga.png",
       "image": "locations/location-neon-courtyard-praga.png",
       "role": "Nina's territory — salvaged signs, salvaged history",
       "text": "Old signs wired back to life on a brick wall. Everything here was thrown out by someone else first."
@@ -473,7 +473,7 @@
       "id": "lazienki-park",
       "name": "Łazienki Park",
       "time": "winter · late afternoon",
-      "file": "location-lazienki-park-winter.png",
+      "file": "locations/location-lazienki-park-winter.png",
       "district": "Śródmieście",
       "role": "The one place that has not changed — the reference the map is checked against",
       "text": "A frozen canal with a palace at the end of it and nobody in the frame. If a street is going to be erased somewhere else in the city, this is the shot that proves what the city is supposed to look like.",
@@ -483,7 +483,7 @@
       "id": "rooftop-observation-deck",
       "name": "Rooftop Observation Deck",
       "time": "night",
-      "file": "location-rooftop-observation-deck-night.png",
+      "file": "locations/location-rooftop-observation-deck-night.png",
       "district": "Śródmieście",
       "role": "Thirty floors of glass rail, and the erased streets are visible from up here",
       "text": "Every light in Warsaw laid out below in one grid. From the deck the missing blocks read as gaps — but only if you already know where they were.",
@@ -493,11 +493,41 @@
       "id": "bakery-dawn",
       "name": "The Bakery",
       "time": "dawn · before opening",
-      "file": "location-bakery-interior-dawn.png",
+      "file": "locations/location-bakery-interior-dawn.png",
       "district": "Praga",
       "role": "Jadwiga's shop, warm while the street outside is still blue",
       "text": "Bread on the shelves, a brass scale, a bare bulb, and a back room where every conversation in this series eventually ends up. The safest room in the film.",
       "image": "locations/location-bakery-interior-dawn.png"
+    },
+    {
+      "id": "national-stadium",
+      "name": "National Stadium",
+      "district": "Praga",
+      "time": "night",
+      "role": "The building everyone in the city can see, and the one place nobody has ever mapped from the inside",
+      "text": "The woven facade lights up red and white and the masts catch the last of the sky. From the embankment it looks like the city’s own crown — which is why the map has never once drawn it.",
+      "file": "locations/location-national-stadium-night.png",
+      "image": "locations/location-national-stadium-night.png"
+    },
+    {
+      "id": "stadium-concourse",
+      "name": "Stadium Concourse",
+      "district": "Praga",
+      "time": "night · after the match",
+      "role": "Empty concrete ring between the pitch and the street, one hour after everyone has gone",
+      "text": "Ramps, pillars and a parapet over the floodlit pitch. It is loud in here for about four hours a week and completely silent for the other one hundred and sixty-four.",
+      "file": "locations/location-stadium-concourse-night.png",
+      "image": "locations/location-stadium-concourse-night.png"
+    },
+    {
+      "id": "stadium-roof-catwalk",
+      "name": "Roof Catwalk",
+      "district": "Praga",
+      "time": "dusk",
+      "role": "Above the roof, among the masts and cables, where the map is finally read out loud",
+      "text": "A narrow steel walkway on top of the stadium with the whole city in front of it and nothing under it. The highest the five of them ever stand.",
+      "file": "locations/location-stadium-roof-catwalk.png",
+      "image": "locations/location-stadium-roof-catwalk.png"
     }
   ],
   "backgrounds": [
@@ -505,20 +535,20 @@
       "id": "workshop-interior",
       "title": "Workshop Interior",
       "note": "Kuba's garage on the Praga side, painted as a reusable interior plate: workbench, hanging tools, a wall of salvaged radios, one caged bulb. Every episode that returns here uses this plate and only changes the lighting.",
-      "file": "background-workshop-interior-plate.png",
+      "file": "backgrounds/background-workshop-interior-plate.png",
       "image": "backgrounds/background-workshop-interior-plate.png"
     },
     {
       "id": "rooftop-parapet",
       "title": "Rooftop Parapet",
       "note": "The parapet the five keep ending up on. Painted without characters so any dialogue scene can be staged on it — the skyline is the only thing that changes between takes.",
-      "file": "background-rooftop-parapet-plate.png",
+      "file": "backgrounds/background-rooftop-parapet-plate.png",
       "image": "backgrounds/background-rooftop-parapet-plate.png"
     },
     {
       "id": "rooftop-rain",
       "title": "Rooftop in Rain",
-      "file": "background-rooftop-rain-night.png",
+      "file": "backgrounds/background-rooftop-rain-night.png",
       "image": "backgrounds/background-rooftop-rain-night.png",
       "note": "The rooftop at night in heavy rain, painted deliberately empty so any dialogue scene can be staged on it. Puddles carry the skyline, which means the plate can be re-graded without a repaint."
     }
@@ -530,7 +560,7 @@
       "act": "Act I",
       "image": "scenes/scene-01-the-night-tram.png",
       "caption": "A number 4 tram that should not be running at 1 a.m. leads them across the river.",
-      "file": "scene-01-the-night-tram.png"
+      "file": "scenes/scene-01-the-night-tram.png"
     },
     {
       "id": "workshop-discovery",
@@ -538,7 +568,7 @@
       "act": "Act I",
       "image": "scenes/scene-02-the-ledger.png",
       "caption": "Kuba opens his grandfather's workbench drawer and finds seventy years of maps in one notebook.",
-      "file": "scene-02-the-ledger.png"
+      "file": "scenes/scene-02-the-ledger.png"
     },
     {
       "id": "rooftop-argument",
@@ -546,7 +576,7 @@
       "act": "Act II",
       "image": "scenes/scene-03-five-against-the-skyline.png",
       "caption": "The first real fight, on a roof, with the whole city pretending not to listen.",
-      "file": "scene-03-five-against-the-skyline.png"
+      "file": "scenes/scene-03-five-against-the-skyline.png"
     },
     {
       "id": "courtyard-reveal",
@@ -554,7 +584,7 @@
       "act": "Act II",
       "image": "scenes/scene-04-under-the-courtyard.png",
       "caption": "The tree comes up. What is beneath it has been waiting longer than any of them.",
-      "file": "scene-04-under-the-courtyard.png"
+      "file": "scenes/scene-04-under-the-courtyard.png"
     },
     {
       "id": "boulevard-night",
@@ -562,13 +592,13 @@
       "act": "Act III",
       "image": "scenes/scene-05-the-river-keeps-it.png",
       "caption": "They give the map back to the water, and the water gives something back.",
-      "file": "scene-05-the-river-keeps-it.png"
+      "file": "scenes/scene-05-the-river-keeps-it.png"
     },
     {
       "id": "map-room",
       "title": "The Map Room",
       "act": "Act II",
-      "file": "scene-06-the-map-room.png",
+      "file": "scenes/scene-06-the-map-room.png",
       "image": "scenes/scene-06-the-map-room.png",
       "caption": "Under the courtyard: every version of Warsaw anyone ever drew, pinned over each other."
     },
@@ -576,7 +606,7 @@
       "id": "rooftop-goodbye",
       "title": "The Rooftop, at Dawn",
       "act": "Act III",
-      "file": "scene-07-the-rooftop-goodbye.png",
+      "file": "scenes/scene-07-the-rooftop-goodbye.png",
       "image": "scenes/scene-07-the-rooftop-goodbye.png",
       "caption": "The last frame of the season. Nobody says anything. Nobody has to."
     },
@@ -584,7 +614,7 @@
       "id": "scene-08",
       "number": "08",
       "title": "The Archive",
-      "file": "scene-08-the-archive.png",
+      "file": "scenes/scene-08-the-archive.png",
       "logline": "Halina pulls a drawer that should not be unlocked and finds Kuba’s family address on a street that no longer exists.",
       "note": "Lamp key from screen-right, fluorescent fill from above. Every box in the frame is the same box."
     },
@@ -592,9 +622,33 @@
       "id": "scene-09",
       "number": "09",
       "title": "The First Drawing",
-      "file": "scene-09-the-first-drawing.png",
+      "file": "scenes/scene-09-the-first-drawing.png",
       "logline": "Zosia draws a street that is not on the map, and it stays drawn. The moment the series turns.",
       "note": "The wall of pinned drawings is the same city nine times over. Warm lamp, cold window, no score."
+    },
+    {
+      "id": "scene-10",
+      "number": "10",
+      "title": "Under the Stadium",
+      "file": "scenes/scene-10-under-the-stadium.png",
+      "logline": "Five at the parapet, looking down at an empty pitch, deciding whether to go out onto the roof.",
+      "note": "Backs to camera, all five readable by silhouette alone. Cold service light above, warm pitch light below."
+    },
+    {
+      "id": "scene-11",
+      "number": "11",
+      "title": "The Empty Seats",
+      "file": "scenes/scene-11-the-empty-seats.png",
+      "logline": "Nina and Antek sit alone in a whole tier of empty red seats while the others are still arguing somewhere above.",
+      "note": "The quiet scene in the middle of the loudest location. A whole sweep of identical seats doing the acting."
+    },
+    {
+      "id": "scene-12",
+      "number": "12",
+      "title": "The Second Map",
+      "file": "scenes/scene-12-the-second-map.png",
+      "logline": "On a concourse floor, the map draws a street that is not printed on it — and this time Zosia is not the one drawing.",
+      "note": "The torch beam is the only warm source in frame. The new street is a different material from the printed city."
     }
   ],
   "styles": [
@@ -602,61 +656,71 @@
       "id": "style-01-japanese-anime",
       "title": "Japanese Anime",
       "image": "styles/style-01-japanese-anime.png",
-      "note": "Hand-painted anime background — soft skies, clean architectural line, saturated highlights. The reference for how the city should feel in the pilot's dream sequence."
+      "note": "Hand-painted anime background — soft skies, clean architectural line, saturated highlights. The reference for how the city should feel in the pilot's dream sequence.",
+      "file": "styles/style-01-japanese-anime.png"
     },
     {
       "id": "style-02-hand-drawn-pencil-ink",
       "title": "Hand-Drawn Pencil & Ink",
       "image": "styles/style-02-hand-drawn-pencil-ink.png",
-      "note": "Graphite and ink wash. This is Zosia's own sketchbook language, used for the in-story drawings that reveal the map."
+      "note": "Graphite and ink wash. This is Zosia's own sketchbook language, used for the in-story drawings that reveal the map.",
+      "file": "styles/style-02-hand-drawn-pencil-ink.png"
     },
     {
       "id": "style-03-stylized-3d-animation",
       "title": "Stylized 3D Animation",
       "image": "styles/style-03-stylized-3d-animation.png",
-      "note": "Shaped, readable forms with a painted finish — the closest match to the series' intended rendered look."
+      "note": "Shaped, readable forms with a painted finish — the closest match to the series' intended rendered look.",
+      "file": "styles/style-03-stylized-3d-animation.png"
     },
     {
       "id": "style-04-realistic-digital-painting",
       "title": "Realistic Digital Painting",
       "image": "styles/style-04-realistic-digital-painting.png",
-      "note": "Loose matte-painting brushwork with strong atmospheric depth, used for establishing shots and title cards."
+      "note": "Loose matte-painting brushwork with strong atmospheric depth, used for establishing shots and title cards.",
+      "file": "styles/style-04-realistic-digital-painting.png"
     },
     {
       "id": "style-05-comic-book-graphic-novel",
       "title": "Comic Book / Graphic Novel",
       "image": "styles/style-05-comic-book-graphic-novel.png",
-      "note": "Heavy ink line, flat cel shading and a limited palette — reserved for the episode cold opens."
+      "note": "Heavy ink line, flat cel shading and a limited palette — reserved for the episode cold opens.",
+      "file": "styles/style-05-comic-book-graphic-novel.png"
     },
     {
       "id": "style-06-watercolour-architectural",
       "title": "Watercolour Architectural",
       "image": "styles/style-06-watercolour-architectural.png",
-      "note": "Wet-on-wet washes with lifted highlights. The texture reference for the season's end-credit illustrations."
+      "note": "Wet-on-wet washes with lifted highlights. The texture reference for the season's end-credit illustrations.",
+      "file": "styles/style-06-watercolour-architectural.png"
     },
     {
       "id": "style-07-unreal-engine-5-environment",
       "title": "Unreal Engine 5 Environment",
       "image": "styles/style-07-unreal-engine-5-environment.png",
-      "note": "Photoreal real-time lighting study — a benchmark for how far the rendered look can be pushed."
+      "note": "Photoreal real-time lighting study — a benchmark for how far the rendered look can be pushed.",
+      "file": "styles/style-07-unreal-engine-5-environment.png"
     },
     {
       "id": "style-08-semi-realistic-animated-movie",
       "title": "Semi-Realistic Animated Movie",
       "image": "styles/style-08-semi-realistic-animated-movie.png",
-      "note": "The locked target: cinematic light, believable materials, expressive but not cartoony proportions."
+      "note": "The locked target: cinematic light, believable materials, expressive but not cartoony proportions.",
+      "file": "styles/style-08-semi-realistic-animated-movie.png"
     },
     {
       "id": "style-09-architectural-concept-art",
       "title": "Architectural Concept Art",
       "image": "styles/style-09-architectural-concept-art.png",
-      "note": "Graphic, desaturated, structural. Used by the background team to block a location before painting."
+      "note": "Graphic, desaturated, structural. Used by the background team to block a location before painting.",
+      "file": "styles/style-09-architectural-concept-art.png"
     },
     {
       "id": "style-10-photorealistic-original",
       "title": "Photorealistic Original",
       "image": "styles/style-10-photorealistic-original.png",
-      "note": "The photographic plate itself, kept in the package as the ground truth every style is measured against."
+      "note": "The photographic plate itself, kept in the package as the ground truth every style is measured against.",
+      "file": "styles/style-10-photorealistic-original.png"
     }
   ],
   "props": [
@@ -701,6 +765,13 @@
       "title": "The Document Case",
       "file": "props/prop-wiktor-document-case.png",
       "note": "Black leather, brass clasp, blank monogram. Money that expects to be obeyed."
+    },
+    {
+      "id": "stadium-ticket-stub",
+      "owner": "Kuba",
+      "title": "The Ticket Stub",
+      "file": "props/prop-stadium-ticket-stub.png",
+      "note": "A seat that no longer exists, kept anyway. The first physical proof that the map edits the city."
     }
   ],
   "vehicles": [
@@ -717,20 +788,33 @@
       "file": "vehicles/vehicle-kuba-repair-van.png",
       "role": "The group's only real means of transport",
       "note": "A 1970s box van repainted mustard over pale blue, both colours showing through. Roof rack, ladder, cable roll, one mismatched door. It starts on the third try, every time."
+    },
+    {
+      "id": "stadium-floodlight-rig",
+      "title": "Floodlight Rig",
+      "file": "vehicles/vehicle-stadium-floodlight-rig.png",
+      "role": "Stadium lighting head",
+      "note": "Six lamps on a steel gantry. Drawn from the plate so the light direction in every stadium scene is consistent."
     }
   ],
   "conceptArt": [
     {
       "id": "early-skyline",
       "title": "Skyline Silhouette Study",
-      "image": "concept-art/early-skyline.png",
-      "note": "An early, deliberately unfinished pass: the skyline reduced to flat silhouettes against a glowing gradient. It proved the composition read instantly — and that it said nothing about the characters, so the season moved down to the rooftops."
+      "note": "An early, deliberately unfinished pass: the skyline reduced to flat silhouettes against a glowing gradient. It proved the composition read instantly — and that it said nothing about the characters, so the season moved down to the rooftops.",
+      "file": "concept-art/early-skyline.png"
     },
     {
       "id": "palette-lock",
       "title": "Palette Lock",
-      "image": "concept-art/palette-lock.png",
-      "note": "The colour key board that fixed the season. Five painted strips, one per character — amber for Zosia, olive for Kuba, red for Mila, navy for Antek, ochre for Nina — over one shared lighting rule: teal in shadow, amber in the light."
+      "note": "The colour key board that fixed the season. Five painted strips, one per character — amber for Zosia, olive for Kuba, red for Mila, navy for Antek, ochre for Nina — over one shared lighting rule: teal in shadow, amber in the light.",
+      "file": "concept-art/palette-lock.png"
+    },
+    {
+      "id": "stadium-skyline-dusk",
+      "title": "Stadium, Painted from the Plate",
+      "file": "concept-art/concept-stadium-skyline-dusk.png",
+      "note": "The aerial photograph pushed through the series palette: graphic masses, amber sun, teal shadow. How the plate becomes a background."
     }
   ],
   "behindTheScenes": [
@@ -764,10 +848,24 @@
   ],
   "reference": [
     {
+      "id": "national-stadium-aerial",
+      "title": "Reference Plate — National Stadium, aerial",
+      "file": "reference/reference-national-stadium-aerial.jpg",
+      "source": "photograph, supplied by the director",
+      "note": "The real thing, from the air: the woven white-and-red basket facade, the crown of masts, the green embankment above the river, and the city laid out behind. Everything drawn around this location is checked against this plate."
+    },
+    {
       "id": "drone-srodmiescie",
       "title": "Drone Plate — Śródmieście",
-      "image": "reference/warsaw-city-centre-drone-plate.png",
-      "note": "The photographic plate the whole visual development package is built on: Palace of Culture, Varso Tower, the station hall, the roundabout and the tram tracks."
+      "note": "The photographic plate the whole visual development package is built on: Palace of Culture, Varso Tower, the station hall, the roundabout and the tram tracks.",
+      "file": "reference/drone-srodmiescie.png"
+    },
+    {
+      "id": "stadium-facade-study",
+      "title": "Reference Study — Facade weave",
+      "file": "reference/reference-stadium-facade-study.png",
+      "source": "painted study from the plate",
+      "note": "One curved bay of the basket weave, flat light, so the modelling team can read panel depth, joint direction and where the masts land."
     }
   ],
   "poster": {
