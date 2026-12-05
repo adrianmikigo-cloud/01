@@ -1,0 +1,126 @@
+#!/usr/bin/env node
+/**
+ * Test dymny LLGames w jsdom: sprawdza render list, otwarcie pokoju, hotspot, plecak i wyjścia.
+ * Uruchomienie: node tools/smoke.mjs   (wymaga `npm i jsdom` — tylko do testów)
+ */
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath, pathToFileURL } from 'node:url';
+import { JSDOM } from 'jsdom';
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.dirname(__dirname);
+const html = fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8');
+
+const bledy = [];
+const ok = [];
+const dom = new JSDOM(html, { url: 'http://localhost/LLGames/index.html', pretendToBeVisual: true });
+
+// minimalne braki jsdom
+dom.window.HTMLMediaElement.prototype.play = () => Promise.resolve();
+dom.window.matchMedia = () => ({ matches: false, addEventListener() {} });
+dom.window.requestFullscreen = () => {};
+
+const { window } = dom;
+global.window = window;
+global.document = window.document;
+global.localStorage = window.localStorage;
+global.HTMLElement = window.HTMLElement;
+global.Node = window.Node;
+global.Audio = undefined;
+global.AudioContext = undefined;
+
+// import modułów danych bezpośrednio (Node ESM)
+const chr = await import(pathToFileURL(path.join(ROOT, 'js/chr.js')).href);
+const itm = await import(pathToFileURL(path.join(ROOT, 'js/itm.js')).href);
+const rms = await import(pathToFileURL(path.join(ROOT, 'js/rms.js')).href);
+const wld = await import(pathToFileURL(path.join(ROOT, 'js/wld.js')).href);
+
+function sprawdz(warunek, opis) {
+  if (warunek) ok.push(opis);
+  else bledy.push(opis);
+}
+
+// ── 1. dane
+for (const [id, c] of Object.entries(chr.CHR)) {
+  sprawdz(fs.existsSync(path.join(ROOT, 'chr', `${id}-radosc.svg`)), `postać ${c.imi}: plik grafiki istnieje`);
+  for (const e of chr.EMO) {
+    sprawdz(fs.existsSync(path.join(ROOT, 'chr', `${id}-${e}.svg`)), `postać ${c.imi}: emocja ${e}`);
+  }
+}
+for (const [id, r] of Object.entries(rms.RMS)) {
+  sprawdz(fs.existsSync(path.join(ROOT, 'rms', `${id}.svg`)), `pomieszczenie ${r.nazwa}: tło istnieje`);
+  sprawdz(r.hotspoty.length >= 3, `pomieszczenie ${r.nazwa}: min. 3 hotspoty (${r.hotspoty.length})`);
+  sprawdz(r.hotspoty.length <= 6, `pomieszczenie ${r.nazwa}: max. 6 hotspotów (${r.hotspoty.length})`);
+  for (const h of r.hotspoty) {
+    sprawdz(!!itm.ITM[h.ikona], `hotspot ${h.id} w ${id}: ikona ${h.ikona} istnieje w itm.js`);
+    sprawdz(fs.existsSync(path.join(ROOT, 'itm', `${h.ikona}.svg`)), `hotspot ${h.id}: plik ikony itm/${h.ikona}.svg`);
+    if (h.przedmiot) sprawdz(!!itm.ITM[h.przedmiot], `hotspot ${h.id}: przedmiot ${h.przedmiot} w itm.js`);
+  }
+  for (const w of rms.WYJSCIA[id] || []) {
+    sprawdz(!!rms.RMS[w], `wyjście z ${id} → ${w} istnieje`);
+  }
+}
+for (const o of wld.OBSZARY) {
+  sprawdz(o.pomieszczenia.length >= 2, `obszar ${o.nazwa}: min. 2 pomieszczenia`);
+  for (const p of o.pomieszczenia) sprawdz(!!rms.RMS[p], `obszar ${o.nazwa}: pomieszczenie ${p} istnieje`);
+}
+for (const [id, i] of Object.entries(itm.ITM)) {
+  sprawdz(fs.existsSync(path.join(ROOT, 'itm', `${id}.svg`)), `przedmiot ${i.nazwa}: ikona itm/${id}.svg`);
+  sprawdz(typeof i.zdanie === 'string' && i.zdanie.length > 3, `przedmiot ${i.nazwa}: ma zdanie`);
+}
+sprawdz(Object.keys(itm.ITM).length >= 20, `min. 20 przedmiotów (${Object.keys(itm.ITM).length})`);
+// symetria wyjść
+for (const [a, lista] of Object.entries(rms.WYJSCIA)) {
+  for (const b of lista) {
+    sprawdz((rms.WYJSCIA[b] || []).includes(a), `wyjście ${a} ↔ ${b} jest dwukierunkowe`);
+  }
+}
+
+// ── 2. render strony (import main.js po ustawieniu globali)
+window.eval('window.__ll = true');
+await import(pathToFileURL(path.join(ROOT, 'js/main.js')).href).catch((e) => {
+  bledy.push(`import main.js: ${e.message}`);
+});
+// jsdom nie odpala DOMContentLoaded po imporcie modułu — robimy to ręcznie
+window.document.dispatchEvent(new window.Event('DOMContentLoaded'));
+await new Promise((r) => setTimeout(r, 120));
+
+const d = window.document;
+sprawdz(d.querySelectorAll('#charsGrid .char').length === 4, 'renderuje 4 karty postaci');
+sprawdz(d.querySelectorAll('#areasGrid .area').length === 4, 'renderuje 4 obszary świata');
+sprawdz(d.querySelectorAll('#galleryGrid .thumb').length === 16, 'renderuje 16 miniatur pomieszczeń');
+
+// wybór postaci
+d.querySelectorAll('#charsGrid .char')[0].click();
+sprawdz(JSON.parse(window.localStorage.getItem('llgames-stan-v1') || '{}').postac === 'mila', 'klik w postać zapisuje wybór');
+
+// start gry
+d.querySelector('#btnStart').click();
+sprawdz(d.querySelector('#room').hidden === false, 'przycisk „Zaczynamy” otwiera pokój');
+
+// hotspot
+const przedmiotyPrzed = d.querySelectorAll('#roomHotspots .hotspot').length;
+sprawdz(przedmiotyPrzed >= 3, `pokój ma hotspoty (${przedmiotyPrzed})`);
+d.querySelectorAll('#roomHotspots .hotspot')[1].click();
+const stanPoHotspocie = JSON.parse(window.localStorage.getItem('llgames-stan-v1') || '{}');
+sprawdz(Array.isArray(stanPoHotspocie.plecak), 'stan ma plecak');
+sprawdz(d.querySelectorAll('#bagSlots .slot').length === 5, 'plecak ma 5 slotów');
+
+// wyjścia
+sprawdz(d.querySelectorAll('#exits .exit').length >= 1, 'pokój ma przyciski wyjść');
+const celId = rms.WYJSCIA.kuchnia[0];
+d.querySelectorAll('#exits .exit')[0].click();
+sprawdz(d.querySelector('#roomName').textContent === rms.RMS[celId].nazwa, 'przejście do sąsiedniego pokoju działa');
+
+// powrót
+d.querySelector('#btnBack').click();
+sprawdz(d.querySelector('#room').hidden === true, 'przycisk „Wróć” zamyka pokój');
+
+console.log(`\n✓ testy OK: ${ok.length}`);
+if (bledy.length) {
+  console.log(`✗ błędy: ${bledy.length}`);
+  bledy.forEach((b) => console.log('  -', b));
+  process.exit(1);
+}
+console.log('Wszystko działa.\n');
