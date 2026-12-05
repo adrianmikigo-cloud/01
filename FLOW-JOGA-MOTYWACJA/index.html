@@ -151,9 +151,14 @@
   <script>
     const D = window.CZYTELNIA_DATA;
     document.getElementById("dailyBox").innerHTML = `
-      <p><strong>MYŚL:</strong> ${D.dailyThought.thought}</p>
-      <p><strong>REFLEKSJA:</strong> ${D.dailyThought.reflection}</p>
-      <p style="margin:0;"><strong>MAŁE WYZWANIE:</strong> ${D.dailyThought.challenge}</p>
+      <div style="display:grid;grid-template-columns:120px 1fr;gap:20px;align-items:center;">
+        <img src="./assets/images/inspirations/daily-thought.webp" alt="Myśl na dziś — ilustracja wellness" style="width:120px;height:120px;object-fit:cover;border-radius:12px;border:1px solid var(--border);" />
+        <div>
+          <p><strong>MYŚL:</strong> ${D.dailyThought.thought}</p>
+          <p><strong>REFLEKSJA:</strong> ${D.dailyThought.reflection}</p>
+          <p style="margin:0;"><strong>MAŁE WYZWANIE:</strong> ${D.dailyThought.challenge}</p>
+        </div>
+      </div>
     `;
 
     const topics = ["Wszystkie", ...new Set(D.quotes.map(q => q.topic))];
@@ -173,9 +178,12 @@
         (activeTopic === "Wszystkie" || q.topic === activeTopic) &&
         (!term || (q.quote + q.author + q.intro + q.interpretation + q.topic).toLowerCase().includes(term))
       );
-      qGrid.innerHTML = list.map(q => `
+      qGrid.innerHTML = list.map(q => {
+        const num = String(q.id).padStart(2, "0");
+        return `
         <article class="card">
           <div>
+            <img src="./assets/images/quotes/quote-${num}.webp" alt="Ilustracja do cytatu: ${q.topic} — ${q.author}" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:12px;border:1px solid var(--border);" loading="lazy" />
             <div style="font-size:0.78rem;font-weight:700;color:var(--accent);text-transform:uppercase;">${q.topic}</div>
             <p style="margin-top:6px;">${q.intro}</p>
             <div class="quote-box">„${q.quote}”<br/><small style="font-style:normal;color:var(--muted);">— ${q.author}, <em>${q.work}</em> (${q.year})</small></div>
@@ -187,16 +195,19 @@
             <a class="btn sec" href="${q.sourceUrl}" target="_blank" rel="noopener">Źródło ↗</a>
           </div>
         </article>
-      `).join("");
+      `}).join("");
     }
     window.toggleInterp = (id) => { document.getElementById("interp-" + id).classList.toggle("hidden"); };
     searchInput.addEventListener("input", renderQuotes);
     renderFilters();
     renderQuotes();
 
-    document.getElementById("articlesGrid").innerHTML = D.articles.map(a => `
+    document.getElementById("articlesGrid").innerHTML = D.articles.map((a, i) => {
+      const num = String(i + 1).padStart(2, "0");
+      return `
       <article class="card">
         <div>
+          <img src="./assets/images/articles/article-${num}.webp" alt="Ilustracja do artykułu: ${a.title}" style="width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:10px;margin-bottom:12px;border:1px solid var(--border);" loading="lazy" />
           <div style="font-size:0.78rem;font-weight:700;color:var(--accent);">${a.slideRef}</div>
           <h3>${a.title}</h3>
           <p>${a.intro}</p>
@@ -211,7 +222,7 @@
           <a class="btn sec" href="./presentations/version-a.html">Zobacz w prezentacji ↗</a>
         </div>
       </article>
-    `).join("");
+    `}).join("");
   </script>
 </body>
 </html>
