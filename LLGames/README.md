@@ -80,6 +80,29 @@ Test sprawdza m.in. sterowanie (dotknięcie podłogi, strzałki, przeciąganie) 
 
 **Nowa postać** — wpis w `CHR` (`js/chr.js`) + 4 pliki `chr/<id>-<emocja>.svg`.
 
+
+---
+
+## Przygotowanie nowej gry (Lofty Praga · Śródmieście)
+
+W tym samym katalogu przygotowane są zasoby pod nową grę — **LLGames działa bez zmian**:
+
+- `chr/zosia-*.svg` i `chr/kuba-*.svg` — dwie nowe postacie, po 4 emocje;
+- `rms/loft-praga.svg` i `rms/loft-srodmiescie.svg` — dwa wnętrza-lokalizacje (cegła/loft i ściana okien);
+- `foto/` — sortowanie zdjęć po lokalizacjach, pomieszczeniach i cenach: `mapowanie.json` (25 zdjęć),
+  `praga/cennik.json`, `srodmiescie/cennik.json`, instrukcja w `foto/README.md`;
+- `tools/foto.mjs` — skan biblioteki, inicjacja struktury, mapowanie, walidacja i (opcjonalnie) kopiowanie:
+
+```bash
+node tools/foto.mjs --scan    # co jest w bibliotece LOKI STUDIO i co już przypisane
+node tools/foto.mjs --init    # tworzy foto/<lokalizacja>/<pomieszczenie>/
+node tools/foto.mjs --map     # zapisuje mapowanie.json i liczniki w cennikach
+node tools/foto.mjs --check   # walidacja: lokalizacja + pomieszczenie + cena, każde pomieszczenie ma zdjęcia
+node tools/foto.mjs --copy    # kopiuje zdjęcia (jawna decyzja, nic nie dzieje się automatycznie)
+```
+
+- `PLAN-NOWA-GRA.md` — brief, pętla gry, ekrany, etapy i lista decyzji potrzebnych od Ciebie.
+
 ## Dostępność i wydajność
 
 - Duże cele dotyku (min. 48 px), obsługa klawiatury, `Escape` zamyka pokój, `aria-label` na hotspotach.

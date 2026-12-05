@@ -1,0 +1,37 @@
+{
+  "lokalizacja": "Śródmieście",
+  "waluta": "PLN",
+  "aktualizacja": "2026-12-05",
+  "pomieszczenia": [
+    {
+      "id": "salon",
+      "nazwa": "Salon",
+      "cena": 0,
+      "zdjec": 4
+    },
+    {
+      "id": "kuchnia",
+      "nazwa": "Kuchnia",
+      "cena": 0,
+      "zdjec": 1
+    },
+    {
+      "id": "sypialnia",
+      "nazwa": "Sypialnia",
+      "cena": 0,
+      "zdjec": 2
+    },
+    {
+      "id": "lazienka",
+      "nazwa": "Łazienka",
+      "cena": 0,
+      "zdjec": 1
+    },
+    {
+      "id": "przedpokoj",
+      "nazwa": "Przedpokój",
+      "cena": 0,
+      "zdjec": 1
+    }
+  ]
+}

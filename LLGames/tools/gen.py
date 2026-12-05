@@ -42,6 +42,11 @@ INK = '#2C2340'
 
 # ---------------------------------------------------------------- POSTACIE
 CHARS = [
+    # ── Zosia i Kuba: bohaterowie nowej gry (przygotowanie, LLGames bez zmian)
+    dict(id='zosia', name='Zosia', skin='#F7C9A6', hair='#8B5A2B', cloth='#FF6FB5',
+         shoe='#3DD6C4', acc='bow', cheek='#FFB1A0'),
+    dict(id='kuba', name='Kuba', skin='#F3D2B3', hair='#4A3222', cloth='#3DD6C4',
+         shoe='#FFD447', acc='cap', cheek='#E8B79A'),
     dict(id='mila', name='Mila', skin='#FFD3B8', hair='#FF6FB5', cloth='#3DD6C4',
          shoe='#9B6BFF', acc='bow', cheek='#FF9CC7'),
     dict(id='bobo', name='Bobo', skin='#8FD3FF', hair='#2E77D0', cloth='#FFD447',
@@ -579,6 +584,49 @@ def build_rooms():
         C(1060, 570, 32, '#FF6FB5', f'stroke="{INK}" stroke-width="6"'),
         plant(1500, 640, 0.9, '#FF9147'),
     ]), '#BFE9FF', '#FFE1A8', 'sand')
+
+    # ─────── NOWA GRA: LOFTY PRAGA + ŚRÓDMIEŚCIE (przygotowanie layoutu)
+    loft_wall, loft_floor = '#EDE6DC', '#C9A27C'
+    rooms['loft-praga'] = room_svg('nowa-gra', 'Loft Praga', ''.join([
+        R(0, 0, 1600, 660, '#EDE6DC'),
+        R(0, 0, 1600, 300, '#C98B6B'),          # ceglana ściana
+        ''.join([R(x + (0 if (i % 2 == 0) else 45), y, 86, 34, '#DDA07E', 4, 'stroke="rgba(120,70,50,0.35)" stroke-width="3"')
+                 for i, y in enumerate(range(0, 300, 40)) for x in range(-90, 1600, 90)]),
+        R(980, 120, 420, 340, '#BFE9FF', 6, f'stroke="{INK}" stroke-width="10"'),   # wielkie okno fabryczne
+        ''.join([R(980 + i * 105, 120, 10, 340, INK) for i in range(1, 5)]),
+        R(980, 280, 420, 10, INK),
+        C(1240, 200, 40, '#FFD447'),
+        R(160, 250, 560, 40, '#8A5A34', 8, f'stroke="{INK}" stroke-width="7"'),     # drewniana belka
+        R(80, 420, 620, 240, '#9AA5B8', 12, f'stroke="{INK}" stroke-width="8"'),     # aneks kuchenny
+        R(80, 400, 620, 30, '#7A8598', 8),
+        ''.join([R(120 + i * 130, 440, 100, 60, '#CFD6E2', 8) for i in range(4)]),
+        R(1400, 300, 180, 360, '#C9A27C', 10, f'stroke="{INK}" stroke-width="8"'),   # regał
+        ''.join([L(1400, 380 + i * 90, 1580, 380 + i * 90, INK, 6) for i in range(3)]),
+        R(820, 560, 300, 40, '#E8B98A', 10, f'stroke="{INK}" stroke-width="7"'),      # stół
+        R(840, 600, 24, 90, '#C98B57'), R(1080, 600, 24, 90, '#C98B57'),
+        rug(700, 720, 560, 200, '#C24E8A', '#FFE3C7'),
+        plant(700, 660, 1.2, '#9B6BFF'),
+        C(1300, 700, 60, '#FF6FB5', f'stroke="{INK}" stroke-width="7"'),              # worek sako / poducha
+        P('M1180 760 q80 -60 160 0 z', '#FFD447', f'stroke="{INK}" stroke-width="6"'),
+    ]), loft_wall, loft_floor, 'wood')
+
+    rooms['loft-srodmiescie'] = room_svg('nowa-gra', 'Loft Śródmieście', ''.join([
+        R(0, 0, 1600, 660, '#F3EFF6'),
+        R(0, 0, 1600, 660, '#E8E2F0'),
+        ''.join([R(60 + i * 190, 90, 150, 480, '#BFE9FF', 8, f'stroke="{INK}" stroke-width="7"') for i in range(8)]),  # ściana okien
+        ''.join([R(60 + i * 190, 330, 150, 8, INK) for i in range(8)]),
+        ''.join([R(60 + i * 190, 400, 150, 170, '#DCE9F5', 8) for i in range(8)]),
+        R(500, 590, 620, 34, '#E8B98A', 12, f'stroke="{INK}" stroke-width="7"'),      # wyspa kuchenna
+        R(540, 624, 120, 200, '#9AA5B8'), R(960, 624, 120, 200, '#9AA5B8'),
+        ''.join([C(560 + i * 80, 560, 22, ['#FF6FB5', '#3DD6C4', '#FFD447'][i % 3], f'stroke="{INK}" stroke-width="5"') for i in range(6)]),
+        C(1050, 300, 90, '#FFD447', f'stroke="{INK}" stroke-width="7"'),               # lampa
+        L(1050, 210, 1050, 0, INK, 7),
+        R(120, 560, 300, 240, '#FFD447', 30, f'stroke="{INK}" stroke-width="8"'),      # sofa
+        R(120, 500, 300, 90, '#FFE889', 24, f'stroke="{INK}" stroke-width="7"'),
+        R(1000, 640, 460, 200, '#C9D2E0', 20, f'stroke="{INK}" stroke-width="8"'),     # wykładzina
+        rug(420, 700, 420, 180, '#9B6BFF', '#3DD6C4'),
+        plant(1480, 700, 1.3, '#FF9147'),
+    ]), '#F3EFF6', '#E8E2F0', 'tile')
 
     for key, svg in rooms.items():
         out(f'rms/{key}.svg', svg)
