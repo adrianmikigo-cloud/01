@@ -128,7 +128,10 @@ await new Promise((r) => setTimeout(r, 400));
 const d = document;
 sprawdz(d.querySelectorAll('#castGrid .cast-card').length === 5, `karty bohaterów (${d.querySelectorAll('#castGrid .cast-card').length})`);
 sprawdz(d.querySelectorAll('#locGrid .loc-card').length >= 20, `karty lokacji (${d.querySelectorAll('#locGrid .loc-card').length})`);
-sprawdz(d.querySelectorAll('#galleryGrid figure').length > 40, `kafle segregacji (${d.querySelectorAll('#galleryGrid figure').length})`);
+// 37 unikalnych grafik (12 scen + 20 lokacji + 5 portretów); te same pliki leżą w kilku aktach
+sprawdz(d.querySelectorAll('#galleryGrid figure').length === 37, `kafle segregacji (${d.querySelectorAll('#galleryGrid figure').length})`);
+sprawdz(d.querySelectorAll('#galleryFilter .chip').length === 4, 'filtry kategorii (wszystko + 3)');
+sprawdz(d.querySelector('#galleryFilter .chip').textContent.includes('(37)'), 'licznik w filtrze galerii');
 sprawdz(d.querySelectorAll('#actsGrid .act-card').length === 4, '4 karty aktów');
 sprawdz(d.querySelectorAll('#sceneRows .scene-row').length === 12, `12 wierszy scen (${d.querySelectorAll('#sceneRows .scene-row').length})`);
 sprawdz(d.querySelector('#artCount').textContent !== '—', 'licznik grafik uzupełniony');

@@ -352,7 +352,7 @@ karty, pasek filtrów, lightbox, toast. Styl ciemny, kinowy, na zmiennych z `ass
 | Lokalizacje | `#lokalizacje` | Filtr dzielnic (Praga, Śródmieście, …) + karty miejsc |
 | Gra | `#gra` | Plansza, HUD, teczka na 6 przedmiotów, wyjścia, wybór aktu |
 | Akty i sceny | `#akty` | Cztery akty i dwanaście scen z opisami |
-| Segregacja zdjęć | `#galeria` | Masonry wszystkich pochodnych z filtrami kategorii i lightboxem |
+| Segregacja zdjęć | `#galeria` | Masonry 37 unikalnych grafik (12 scen, 20 lokacji, 5 portretów) z filtrami kategorii, licznikami i lightboxem; podpis podaje wszystkie akty, w których grafika występuje |
 
 Zasady są celowo łagodne: brak przegranej, brak limitu czasu, cel to zebranie sześciu przedmiotów do
 teczki i wydanie budżetu 12 000 zł na drogę. Stan gry trzymany jest w `localStorage` pod kluczem
@@ -397,7 +397,7 @@ node tests/gra-e2e.mjs
 ```
 
 Test stawia własny serwer statyczny, ładuje `gra.html` w jsdom, uruchamia prawdziwy `js/gra.js`
-i sprawdza 43 warunki: renderowanie sekcji, istnienie każdego pliku z `seg/index.json`, kafle segregacji,
+i sprawdza 45 warunków: renderowanie sekcji, istnienie każdego pliku z `seg/index.json`, kafle segregacji,
 start gry, ruch postaci, zbieranie przedmiotów, zapis w `localStorage` i lightbox.
 
 ---
