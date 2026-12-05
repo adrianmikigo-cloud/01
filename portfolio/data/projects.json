@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T16:20:04.662Z",
+  "generatedAt": "2026-12-05T16:25:05.464Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -420,7 +420,7 @@
           "name": "assets/",
           "type": "dir",
           "fileCount": 10,
-          "sizeKB": 18918,
+          "sizeKB": 18921,
           "children": [
             "images",
             "js"
@@ -484,14 +484,14 @@
         "jsFiles": 2,
         "jsonFiles": 0,
         "totalFiles": 21,
-        "totalSizeKB": 21067,
+        "totalSizeKB": 21069,
         "subpages": 5
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T16:19:08Z"
+      "lastUpdated": "2026-12-05T16:24:14Z"
     },
     {
       "folder": "FLOW-MOTYWACJA-WEWNETRZNA",
