@@ -5,160 +5,57 @@
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Wersja B (Warsztatowa) — Flow, Joga i Motywacja Wewnętrzna</title>
   <style>
-    :root {
-      --bg: #f7f2ea; --surface: #fffdf9; --ink: #373e37; --muted: #666c63;
-      --accent: #9e7a5c; --sage: #8fa98f; --soft: #efe7da; --border: #e4dacb;
-    }
-    * { box-sizing: border-box; }
-    body { margin: 0; font-family: system-ui, -apple-system, Segoe UI, sans-serif; background: var(--bg); color: var(--ink); height: 100dvh; display: flex; flex-direction: column; }
-    header.topbar { display: flex; justify-content: space-between; align-items: center; padding: 10px 20px; background: var(--surface); border-bottom: 1px solid var(--border); font-size: 0.9rem; }
-    .topbar a { color: var(--accent); text-decoration: none; font-weight: 600; }
-    .stage { flex: 1; display: flex; align-items: center; justify-content: center; padding: 20px; overflow: hidden; }
-    .slide { display: none; width: 100%; max-width: 1060px; min-height: 520px; background: var(--surface); border: 1px solid var(--border); border-top: 6px solid var(--sage); border-radius: 16px; padding: 38px 46px; flex-direction: column; justify-content: center; }
-    .slide.active { display: flex; }
-    .tag { font-size: 0.8rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
-    h1, h2 { margin: 0 0 14px; line-height: 1.2; }
-    h1 { font-size: clamp(1.7rem, 3.3vw, 2.5rem); }
-    h2 { font-size: clamp(1.4rem, 2.6vw, 2rem); }
-    p, li { font-size: 1.03rem; line-height: 1.55; color: var(--muted); }
-    .grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; align-items: center; }
-    .grid2 img { width: 100%; border-radius: 12px; border: 1px solid var(--border); object-fit: cover; max-height: 320px; }
-    .pill { background: var(--soft); padding: 14px 18px; border-radius: 12px; margin-bottom: 10px; }
-    .controls { display: flex; justify-content: space-between; align-items: center; padding: 12px 20px; background: var(--surface); border-top: 1px solid var(--border); gap: 12px; flex-wrap: wrap; }
-    button { background: var(--accent); color: #fff; border: 0; padding: 8px 16px; border-radius: 8px; cursor: pointer; font-weight: 600; font-size: 0.9rem; }
-    button.sec { background: var(--soft); color: var(--ink); }
-    .script-panel { background: #373e37; color: #f7f2ea; padding: 14px 20px; font-size: 0.94rem; line-height: 1.5; display: none; }
-    .script-panel.open { display: block; }
-    @media (max-width: 760px) { .slide { padding: 22px 18px; min-height: auto; } .grid2 { grid-template-columns: 1fr; } }
+    :root { --bg:#f7f2ea; --card:#fffdf9; --ink:#373e37; --muted:#666c63; --accent:#9e7a5c; --soft:#efe7da; --border:#e4dacb; }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);min-height:100dvh;display:flex;flex-direction:column}
+    .topbar{display:flex;justify-content:space-between;align-items:center;padding:10px 20px;background:var(--card);border-bottom:1px solid var(--border);gap:10px;flex-wrap:wrap;font-size:.9rem}
+    .topbar a{color:var(--accent);text-decoration:none;font-weight:600}
+    .modes{display:flex;gap:6px;flex-wrap:wrap}
+    .modes button{background:var(--soft);color:var(--ink);border:1px solid var(--border);padding:6px 12px;border-radius:8px;cursor:pointer;font-weight:600;font-size:.84rem}
+    .modes button.active{background:var(--accent);color:#fff;border-color:var(--accent)}
+    .stage{flex:1;padding:20px;display:grid;gap:20px;max-width:1360px;width:100%;margin:0 auto;align-items:start}
+    .stage[data-view="present"] #studyBox{display:none}
+    .stage[data-view="study"] #slideBox{display:none}
+    .stage[data-view="split"]{grid-template-columns:1.1fr .9fr}
+    .slide-card{background:var(--card);border:1px solid var(--border);border-top:6px solid #8fa98f;border-radius:16px;padding:34px 40px}
+    .tag{font-size:.78rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:8px}
+    h1{margin:0 0 10px;font-size:clamp(1.45rem,2.6vw,2.1rem);line-height:1.2}
+    .subtitle{margin:0 0 14px;color:var(--muted);font-size:1.05rem}
+    .slide-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:22px;align-items:center}
+    .media img{width:100%;border-radius:12px;border:1px solid var(--border);max-height:330px;object-fit:cover;display:block}
+    ul{padding-left:20px;margin:0;color:var(--muted)} li{margin-bottom:8px;line-height:1.5}
+    .study-card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:24px 28px;max-height:74dvh;overflow:auto}
+    .study-head{font-weight:700;color:var(--accent);margin-bottom:14px;font-size:1.05rem;border-bottom:1px solid var(--border);padding-bottom:8px}
+    .study-item{margin-bottom:11px;font-size:.93rem;line-height:1.5;color:var(--muted)}
+    .study-item strong{color:var(--ink)}
+    .study-item.speech{background:var(--soft);padding:10px 14px;border-radius:8px;border-left:4px solid var(--accent)}
+    .study-item.takeaway{background:#eef3ec;padding:10px 14px;border-radius:8px;font-weight:600;color:var(--ink)}
+    .controls{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;background:var(--card);border-top:1px solid var(--border);gap:10px;flex-wrap:wrap}
+    .controls button{background:var(--accent);color:#fff;border:0;padding:8px 16px;border-radius:8px;cursor:pointer;font-weight:600}
+    .controls button.sec{background:var(--soft);color:var(--ink)}
+    @media(max-width:900px){.stage[data-view="split"]{grid-template-columns:1fr}.slide-grid{grid-template-columns:1fr}.slide-card{padding:22px 18px}}
   </style>
 </head>
 <body>
   <header class="topbar">
-    <div><strong>Wersja B · Warsztatowa i Praktyczna</strong> · Czas: 9:00 min</div>
-    <div style="display:flex;gap:14px;"><a href="../pdf/Prezentacja_Flow_Joga_Wersja_B.pdf" target="_blank">PDF ↗</a><a href="../index.html">← Powrót</a></div>
+    <div><strong>Wersja B · Warsztatowa i Praktyczna</strong> · ~9:00 min</div>
+    <div class="modes">
+      <button data-mode="present" onclick="deckMode('present')">Prezentacja</button>
+      <button data-mode="study" onclick="deckMode('study')">Nauka prezentera</button>
+      <button data-mode="split" onclick="deckMode('split')">Obok siebie</button>
+    </div>
+    <div style="display:flex;gap:12px;"><a href="../pdf/Prezentacja_Flow_Joga_Wersja_B.pdf" target="_blank">PDF ↗</a><a href="../index.html">← Powrót</a></div>
   </header>
-  <main class="stage">
-    <section class="slide active" data-time="0:35" data-script="Cześć! Zapraszam na krótki miniwarsztat, podczas którego połączymy psychologię flow z jogą, oddechem i prostym ćwiczeniem uważności.">
-      <div class="tag">Slajd 01 / 11 · 0:35</div>
-      <div class="grid2">
-        <div>
-          <h1>W strefie przepływu (flow) — miniwarsztat praktyczny</h1>
-          <p>Jak joga, oddech i świadomy ruch pomagają budować głęboką motywację wewnętrzną?</p>
-        </div>
-        <img src="../assets/images/05_oddech_natura.png" alt="Oddech i natura" />
-      </div>
-    </section>
-
-    <section class="slide" data-time="0:45" data-script="Każdy z nas zna ten kontrast: raz ćwiczymy lub uczymy się z pełnym zaangażowaniem, a raz po 3 minutach sprawdzamy telefon. Z czego to wynika?">
-      <div class="tag">Slajd 02 / 11 · 0:45</div>
-      <h2>Codzienne rozproszenie vs pełne skupienie</h2>
-      <div class="pill"><strong>Nauka i praca:</strong> brak jasnego celu rozprasza uwagę.</div>
-      <div class="pill"><strong>Praktyka jogi:</strong> uwaga na oddechu kotwiczy nas w chwili obecnej.</div>
-    </section>
-
-    <section class="slide" data-time="0:45" data-script="Flow to stan, w którym uwaga płynie naturalnie. Czujesz kontrolę, wiesz co robisz i czerpiesz z tego spokojną satysfakcję.">
-      <div class="tag">Slajd 03 / 11 · 0:45</div>
-      <h2>Czym jest flow w praktyce?</h2>
-      <div class="grid2">
-        <ul>
-          <li>Pełna koncentracja na jednym ruchu lub zadaniu</li>
-          <li>Poczucie kontroli i spokoju</li>
-          <li>Jasny cel i satysfakcja z samego procesu</li>
-        </ul>
-        <img src="../assets/images/03_flow_podczas_jogi.png" alt="Flow podczas jogi" />
-      </div>
-    </section>
-
-    <section class="slide" data-time="0:45" data-script="Kiedy ćwiczymy jogę nie dla 'zaliczenia' treningu, lecz dla przyjemności z ruchu i oddechu — działa motywacja wewnętrzna.">
-      <div class="tag">Slajd 04 / 11 · 0:45</div>
-      <h2>Motywacja wewnętrzna na macie</h2>
-      <p>Ruch i oddech stają się nagrodą samą w sobie, gdy nie narzucamy sobie presji wyniku, lecz obserwujemy własny postęp.</p>
-    </section>
-
-    <section class="slide" data-time="0:55" data-script="Spójrzmy na pozycję drzewa: jeśli jest za łatwa, myślisz o zakupach. Jeśli za trudna, spinasz ciało. Gdy dobierzesz wariant do swoich możliwości — pojawia się skupienie.">
-      <div class="tag">Slajd 05 / 11 · 0:55</div>
-      <h2>Równowaga i wyzwanie</h2>
-      <div class="grid2">
-        <img src="../assets/images/04_rownowaga_wyzwanie.png" alt="Pozycja drzewa" />
-        <div>
-          <div class="pill"><strong>Za łatwe</strong> → brak zaangażowania.</div>
-          <div class="pill"><strong>Za trudne</strong> → napięcie i frustracja.</div>
-          <div class="pill"><strong>Dopasowane</strong> → skupienie i rozwój.</div>
-        </div>
-      </div>
-    </section>
-
-    <section class="slide" data-time="0:50" data-script="Siedem warunków flow w praktyce: jasny cel, dobrana trudność, koncentracja, szybki feedback z ciała, brak rozpraszaczy, poczucie kontroli i spokojne otoczenie.">
-      <div class="tag">Slajd 06 / 11 · 0:50</div>
-      <h2>7 warunków sprzyjających flow</h2>
-      <ul>
-        <li>Jasny cel + dopasowanie trudności</li>
-        <li>Koncentracja + szybka informacja zwrotna</li>
-        <li>Ograniczenie rozpraszaczy + poczucie kontroli + spokojne środowisko</li>
-      </ul>
-    </section>
-
-    <section class="slide" data-time="0:55" data-script="Ustalmy jeden cel SMART. Zamiast ogólnego 'poćwiczę jogę', zapisujemy konkretny plan na 14 dni: 15 minut, 3 razy w tygodniu, z oceną po dwóch tygodniach.">
-      <div class="tag">Slajd 07 / 11 · 0:55</div>
-      <h2>Cel SMART w praktyce jogi</h2>
-      <div class="pill"><strong>Ogólne postanowienie:</strong> „Chcę częściej ćwiczyć.”</div>
-      <div class="pill" style="border-left:4px solid var(--sage);"><strong>Cel SMART:</strong> „Przez najbliższe 14 dni będę wykonywać 15 minut łagodnej jogi trzy razy w tygodniu, skupiając się na oddechu i poprawie koncentracji. Po dwóch tygodniach ocenię regularność ćwiczeń i swoje odczucia.”</div>
-    </section>
-
-    <section class="slide" data-time="0:50" data-script="Oto nasz 8-krokowy protokół wejścia w flow — możecie go stosować przed każdą sesją pracy lub ruchu.">
-      <div class="tag">Slajd 08 / 11 · 0:50</div>
-      <h2>Protokół wejścia w flow (8 kroków)</h2>
-      <div class="grid2">
-        <img src="../assets/images/08_protokol_flow.png" alt="Protokół wejścia w flow" />
-        <p>Od wyboru jednej czynności i oddechu, przez działanie, aż po krótką refleksję.</p>
-      </div>
-    </section>
-
-    <section class="slide" data-time="1:15" data-script="Zapraszam do bezpiecznego, 5-minutowego ćwiczenia uważności. Pamiętajcie, że każdy ruch można pominąć lub dostosować do swoich możliwości.">
-      <div class="tag">Slajd 09 / 11 · 1:15</div>
-      <h2>Ćwiczenie: „5 minut świadomego skupienia”</h2>
-      <ul>
-        <li><strong>30 s</strong> — przygotowanie spokojnego miejsca</li>
-        <li><strong>1 min</strong> — spokojna obserwacja oddechu</li>
-        <li><strong>2 min</strong> — łagodne ruchy lub rozciąganie (opcjonalnie)</li>
-        <li><strong>1 min</strong> — uwaga na odczuciach · <strong>30 s</strong> — refleksja</li>
-      </ul>
-    </section>
-
-    <section class="slide" data-time="0:45" data-script="Podsumowując: flow można świadomie zapraszać do codzienności poprzez małe cele, dopasowane wyzwania i uważny oddech.">
-      <div class="tag">Slajd 10 / 11 · 0:45</div>
-      <h2>Podsumowanie warsztatu</h2>
-      <ul>
-        <li>Flow to stan głębokiego zaangażowania.</li>
-        <li>Joga uczy łączenia oddechu, uwagi i dopasowanego wyzwania.</li>
-      </ul>
-    </section>
-
-    <section class="slide" data-time="0:35" data-script="Źródła naukowe prezentacji: Abuhamdeh & Csíkszentmihályi (2012), Csíkszentmihályi (1990), Ryan & Deci (2000). Dziękuję!">
-      <div class="tag">Slajd 11 / 11 · 0:35</div>
-      <h2>Źródła</h2>
-      <ul>
-        <li>Abuhamdeh, S., &amp; Csikszentmihalyi, M. (2012). <em>Personality and Social Psychology Bulletin</em>, 38(3), 317–330.</li>
-        <li>Csikszentmihalyi, M. (1990). <em>Flow: The Psychology of Optimal Experience</em>.</li>
-        <li>Ryan, R. M., &amp; Deci, E. L. (2000). <em>American Psychologist</em>, 55(1), 68–78.</li>
-      </ul>
-    </section>
+  <main class="stage" id="stage" data-view="present">
+    <section class="slide-card" id="slideBox"></section>
+    <aside class="study-card" id="studyBox"></aside>
   </main>
-  <div class="script-panel" id="scriptPanel"></div>
   <footer class="controls">
-    <div style="display:flex;gap:8px;"><button onclick="prev()">← Poprzedni</button><button onclick="next()">Następny →</button></div>
-    <div id="counter" style="font-weight:600;">Slajd 1 / 11 · 0:35</div>
-    <div style="display:flex;gap:8px;"><button class="sec" onclick="toggleScript()">Scenariusz</button><button class="sec" onclick="toggleFS()">Pełny ekran</button></div>
+    <div style="display:flex;gap:8px;"><button onclick="deckPrev()">← Poprzedni</button><button onclick="deckNext()">Następny →</button></div>
+    <div id="counter" style="font-weight:600;">Slajd 1 / 11</div>
+    <button class="sec" onclick="deckFS()">Pełny ekran</button>
   </footer>
-  <script>
-    const slides = [...document.querySelectorAll('.slide')]; let idx = 0;
-    const counter = document.getElementById('counter'), sp = document.getElementById('scriptPanel');
-    function show(n) { idx = Math.max(0, Math.min(slides.length - 1, n)); slides.forEach((s, i) => s.classList.toggle('active', i === idx)); counter.textContent = `Slajd ${idx+1} / ${slides.length} · ${slides[idx].dataset.time}`; sp.textContent = slides[idx].dataset.script; }
-    function next() { show(idx + 1); } function prev() { show(idx - 1); }
-    function toggleScript() { sp.classList.toggle('open'); }
-    function toggleFS() { if (!document.fullscreenElement) document.documentElement.requestFullscreen(); else document.exitFullscreen(); }
-    document.addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === ' ') next(); if (e.key === 'ArrowLeft') prev(); });
-    show(0);
-  </script>
+  <script src="../assets/js/slides-data.js"></script>
+  <script src="../assets/js/deck-engine.js"></script>
 </body>
 </html>
