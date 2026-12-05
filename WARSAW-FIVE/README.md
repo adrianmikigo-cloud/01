@@ -1,0 +1,208 @@
+# WARSAW FIVE
+
+**An original animated series set in Warsaw — visual development package & online portfolio.**
+
+Five teenagers from five different Warsaw districts discover that the city is drawing a map of its own
+history — and that someone has been erasing parts of it for seventy years.
+
+---
+
+## Live portfolio
+
+| What | URL |
+|---|---|
+| Portfolio (GitHub Pages) | https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/ |
+
+The site is fully static — no build step, no framework, no external requests. It runs straight from the
+repository.
+
+---
+
+## What is in this folder
+
+```
+WARSAW-FIVE/
+├── index.html                    # the whole portfolio (single page, hash navigation)
+├── README.md                     # this file
+├── assets/
+│   ├── css/site.css              # dark cinematic design system, responsive
+│   ├── js/
+│   │   ├── site.js               # vanilla ES module: renders every section from project.json
+│   │   └── image-manifest.json   # generated: real pixel size + derivative paths for every image
+│   ├── data/project.json         # single source of truth: characters, locations, scenes, copy
+│   ├── favicon.svg
+│   ├── img/                      # ORIGINAL full-quality PNGs (never modified)
+│   │   ├── cover/                # main key art
+│   │   ├── characters/
+│   │   │   ├── portraits/        # head-and-shoulders portraits, one per character
+│   │   │   └── full-body/        # full-figure character designs, one per character
+│   │   ├── locations/            # environment plates (Warsaw locations)
+│   │   ├── backgrounds/          # sky / city backdrop plates
+│   │   ├── scenes/               # finished scene illustrations, one file per scene
+│   │   ├── illustrations/        # style explorations
+│   │   ├── concept-art/          # visual development studies
+│   │   ├── behind-the-scenes/    # process documentation
+│   │   └── reference/            # photographic reference plates
+│   ├── img-webp/                 # generated: full-size WebP used by the lightbox
+│   └── thumbs/                   # generated: 720 px + 1400 px WebP previews
+├── tools/
+│   ├── build_assets.py           # regenerates WebP derivatives + image-manifest.json
+│   ├── check_assets.mjs          # verifies every image referenced by the data exists
+│   └── fetch_canvas_art.py       # copies selected pieces from ../IMAGE-STUDIO
+└── tests/
+    └── e2e.mjs                   # jsdom end-to-end test of the published page
+```
+
+### Naming convention
+
+Descriptive English, lower-case kebab-case, subject first, type last:
+
+```
+character-<first>-<last>-portrait.png
+character-<first>-<last>-full-body.png
+location-<place>-<district>-<time-of-day>.png     e.g. location-palace-of-culture-dusk.png
+scene-<number>-<slug>.png                         e.g. scene-01-night-tram.png
+study-<style>.png                                 e.g. study-watercolour-srodmiescie.png
+ref-<subject>.png
+```
+
+No spaces, no Polish diacritics in filenames (diacritics are kept in the visible names).
+
+---
+
+## The five
+
+| # | Character | Age | Role | District |
+|---|---|---|---|---|
+| 01 | Zosia Wiśniewska | 15 | The Artist | Powiśle |
+| 02 | Kuba Nowak | 16 | The Tinkerer | Praga |
+| 03 | Mila Kowalczyk | 15 | The Runner | Ochota |
+| 04 | Antek Zieliński | 13 | The Cartographer | Śródmieście |
+| 05 | Nina Sokołowska | 16 | The Storyteller | Praga |
+
+Each character has a **portrait** (head and shoulders, defined lighting) and a **full-body design**
+(complete figure on a neutral studio ground). Profiles with biography, wants/fears/flaws and colour
+palette live in `assets/data/project.json` and are rendered by the site.
+
+## Locations
+
+| Location | District | Function in the season |
+|---|---|---|
+| Palace of Culture and Science | Śródmieście | The fixed landmark every map is measured against |
+| Praga Rooftops | Praga | Kuba's workshop; the crossing that avoids the bridges |
+| Vistula Boulevards | Powiśle | Where the five can actually talk |
+| Centrum Metro Station | Śródmieście | The threshold — every episode passes through it |
+| Ochota Athletics Track | Ochota | Mila's territory and the season's emotional barometer |
+| Śródmieście Courtyard | Śródmieście | The buried centre of the mystery |
+
+## Scenes
+
+Five finished frames, each a separate illustration (never a sheet or collage):
+
+1. **The Night Tram** (Act I) — a number 4 tram that should not be running at 1 a.m.
+2. **The Ledger** (Act I) — grandfather's workbench drawer, seventy years of maps in one notebook
+3. **Five Against the Skyline** (Act II) — the first real fight, on a roof
+4. **Under the Courtyard** (Act III) — the tree comes up
+5. **The River Keeps It** (Act III) — they give the map back to the water
+
+---
+
+## The website
+
+A single static page with hash navigation — no routing server needed, works on GitHub Pages out of the box.
+
+| Section | Anchor | Contents |
+|---|---|---|
+| Hero | `#top` | Key art, logline, format metadata, live art count |
+| Overview | `#overview` | Project description, fact table, contents index |
+| Characters | `#characters` | Five-card strip + five full profiles (portrait, full body, bio, traits, palette) |
+| Locations | `#locations` | Editorial grid, first plate featured |
+| Scenes | `#scenes` | Alternating large-frame scene illustrations with act labels |
+| Illustrations | `#illustrations` | Style explorations |
+| Development | `#development` | Concept art + the photographic reference plate |
+| Process | `#process` | Behind-the-scenes frame and the five-step pipeline |
+| Gallery | `#gallery` | Every piece, filterable, masonry, opens the lightbox |
+
+**Design** — near-black surface (`#0a0c0f`), warm amber accent (`#e5a340`), teal secondary
+(`#4e9d95`), condensed display type over a neutral body face. Motion is limited to short, purposeful
+transitions and disabled entirely under `prefers-reduced-motion`.
+
+**Behaviour**
+- Lightbox viewer: full-size WebP, title, caption, position counter, download, `←`/`→`/`Esc` keys,
+  focus returned to the trigger on close.
+- Gallery category filter.
+- Sticky header with scroll-spy on the current section.
+- Mobile drawer navigation below 900 px.
+- Every image is lazy-loaded with explicit `width`/`height` (no layout shift) and served through
+  `srcset` (720 px / 1400 px WebP).
+
+---
+
+## Working on it locally
+
+Any static server works; the page fetches its JSON, so `file://` will not do.
+
+```bash
+cd WARSAW-FIVE
+python3 -m http.server 5300 --bind 0.0.0.0
+# open http://localhost:5300/
+```
+
+### Rebuilding image derivatives
+
+Run this after adding or replacing any PNG in `assets/img/`:
+
+```bash
+python3 tools/build_assets.py
+```
+
+It writes `assets/thumbs/**` (720 px + 1400 px WebP), `assets/img-webp/**` (full-size WebP) and
+refreshes `assets/js/image-manifest.json`. Character images are centre-cropped to a consistent 4:5
+frame in the *derivatives only* — the originals stay untouched.
+
+### Tests
+
+```bash
+# with the server above running
+node tests/e2e.mjs http://127.0.0.1:5300/
+node tools/check_assets.mjs
+```
+
+The end-to-end test loads the real page in jsdom, runs the real `site.js`, and asserts that every
+section rendered, every referenced image resolves, the filters work and the lightbox opens, pages and
+closes. `check_assets.mjs` verifies the data → file mapping without a browser.
+
+---
+
+## Publication
+
+GitHub Pages serves this repository from the `main` branch root, so this folder is published as
+`/01/WARSAW-FIVE/` exactly as committed. There is **no build step at deploy time** — what is in the
+repository is what is online.
+
+- All asset paths inside `index.html` are **relative** (`assets/...`), so the site works both at
+  `/01/WARSAW-FIVE/` and at a domain root.
+- `.nojekyll` exists at the repository root, so folders are served verbatim.
+- After any asset change: rebuild derivatives, commit, push, then hard-refresh (Pages caches for a few
+  minutes).
+
+---
+
+## Production notes & honesty
+
+- Every image in this package was produced for this project. No third-party stock art is used.
+- **Resolution:** the image pipeline outputs at production *preview* resolution (roughly 1376 px on the
+  long edge). The site therefore ships WebP derivatives at 720/1400 px, which is what is displayed; the
+  full-size WebP is what the lightbox opens. We do not label anything as 4K, and we do not upscale.
+  Full-resolution masters, once rendered, drop into the same filenames and only `build_assets.py` needs
+  to run again.
+- **Style consistency:** locations and scenes are generated from a locked landmark list (Palace of
+  Culture with its clock tower and spire right of centre, the twisted glass tower to its left, the station
+  hall far left, the roundabout, tram tracks, lawn squares) so the city reads as the same place in every
+  frame.
+- The series itself is fiction. Real Warsaw landmarks are used as setting; the story, characters and
+  events are invented.
+
+---
+
+© 2026 Adrian Miki Studio. All artwork original to this project.

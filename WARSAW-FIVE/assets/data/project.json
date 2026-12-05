@@ -1,0 +1,435 @@
+{
+  "project": {
+    "id": "warsaw-five",
+    "title": "WARSAW FIVE",
+    "subtitle": "Pięć przyjaciół, jedno miasto, jedna tajemnica",
+    "tagline": "An original animated series set in Warsaw.",
+    "logline": "Five teenagers from different corners of Warsaw discover that the city itself is drawing a map — and that someone has been erasing parts of it for seventy years. To finish the map they have to trust each other with the only thing none of them can draw: the truth.",
+    "episodes": "Season 01 · 12 × 22 min",
+    "format": "Animated series · 2.39:1 · 24 fps",
+    "audience": "10–14, family co-viewing",
+    "status": "In development · visual development package",
+    "genres": [
+      "Adventure",
+      "Mystery",
+      "Coming of age"
+    ],
+    "setting": "Warsaw, Poland — Śródmieście, Praga, Powiśle, Ochota",
+    "coverImage": "assets/img/cover/key-art-warsaw-dusk.png"
+  },
+  "crew": [
+    {
+      "role": "Created by",
+      "name": "Adrian Miki Studio"
+    },
+    {
+      "role": "Art direction",
+      "name": "Visual development unit"
+    },
+    {
+      "role": "Story",
+      "name": "Warsaw Five writers' room"
+    },
+    {
+      "role": "Pipeline",
+      "name": "Canvas 01 — image studio + curated AI concepts"
+    }
+  ],
+  "characters": [
+    {
+      "id": "zosia",
+      "slug": "zosia-wisniewska",
+      "name": "Zosia Wiśniewska",
+      "shortName": "Zosia",
+      "age": 15,
+      "role": "The Artist",
+      "epithet": "Draws what she sees — and what she is afraid of",
+      "district": "Powiśle",
+      "portrait": "characters/portraits/zosia-wisniewska-portrait.png",
+      "fullBody": "characters/full-body/zosia-wisniewska-full-body.png",
+      "palette": [
+        "#E9A03C",
+        "#C4552F",
+        "#2E6E6A",
+        "#F2E3C6"
+      ],
+      "logline": "The one who notices the city is changing, because she draws it every day.",
+      "bio": "Zosia fills sketchbooks faster than her family can buy them. She maps Warsaw by hand — tram stops, crumbling plaster, the exact colour of the sky at 4 p.m. in November. When her drawings start disagreeing with the real city, she is the first to see it, and the last to be believed.",
+      "traits": [
+        {
+          "label": "Wants",
+          "value": "To be taken seriously as an artist"
+        },
+        {
+          "label": "Fears",
+          "value": "That she is making it all up"
+        },
+        {
+          "label": "Flaw",
+          "value": "Keeps proof to herself until it is too late"
+        },
+        {
+          "label": "Signature",
+          "value": "Paint-stained cuffs, a pencil behind the ear"
+        }
+      ],
+      "voice": "Fast, warm, apologises mid-sentence and then says the sharpest thing in the room."
+    },
+    {
+      "id": "kuba",
+      "slug": "kuba-nowak",
+      "name": "Kuba Nowak",
+      "shortName": "Kuba",
+      "age": 16,
+      "role": "The Tinkerer",
+      "epithet": "Fixes everything except the thing that matters",
+      "district": "Praga",
+      "portrait": "characters/portraits/kuba-nowak-portrait.png",
+      "fullBody": "characters/full-body/kuba-nowak-full-body.png",
+      "palette": [
+        "#6E7F4B",
+        "#C9A227",
+        "#2B3A42",
+        "#D8CFC0"
+      ],
+      "logline": "His grandfather's workshop hides the first real clue.",
+      "bio": "Kuba can bring a 1970s radio back to life with a paper clip and contempt. He runs a repair bench out of a garage on the Praga side, takes cash only, and does not ask where things came from. The workshop — and the ledger his grandfather kept — turns out to be the hinge the whole mystery swings on.",
+      "traits": [
+        {
+          "label": "Wants",
+          "value": "To keep the workshop, and to not become his father"
+        },
+        {
+          "label": "Fears",
+          "value": "Being needed — and failing anyway"
+        },
+        {
+          "label": "Flaw",
+          "value": "Solves machines to avoid conversations"
+        },
+        {
+          "label": "Signature",
+          "value": "Goggles on the forehead, grease on one knuckle"
+        }
+      ],
+      "voice": "Dry, low, one-line answers. Talks to objects more easily than to people."
+    },
+    {
+      "id": "mila",
+      "slug": "mila-kowalczyk",
+      "name": "Mila Kowalczyk",
+      "shortName": "Mila",
+      "age": 15,
+      "role": "The Runner",
+      "epithet": "Knows every shortcut because she has run all of them",
+      "district": "Ochota",
+      "portrait": "characters/portraits/mila-kowalczyk-portrait.png",
+      "fullBody": "characters/full-body/mila-kowalczyk-full-body.png",
+      "palette": [
+        "#B3242B",
+        "#EFE7DD",
+        "#1E3B3A",
+        "#7E8C8D"
+      ],
+      "logline": "The only one who can physically keep up with the map.",
+      "bio": "Mila trains six days a week for a city championship she is not sure she still wants. She knows Warsaw by gradient — which underpass floods, which courtyard cuts the wind, which stairwell has forty-one steps. She is the group's engine and its conscience, and she is exhausted in a way she has not told anyone.",
+      "traits": [
+        {
+          "label": "Wants",
+          "value": "To win something that is actually hers"
+        },
+        {
+          "label": "Fears",
+          "value": "Slowing down and being left behind"
+        },
+        {
+          "label": "Flaw",
+          "value": "Runs into danger to avoid standing still"
+        },
+        {
+          "label": "Signature",
+          "value": "Braids, whistle, fingerless gloves"
+        }
+      ],
+      "voice": "Clipped, direct, counts under her breath when she is nervous."
+    },
+    {
+      "id": "antek",
+      "slug": "antek-zielinski",
+      "name": "Antek Zieliński",
+      "shortName": "Antek",
+      "age": 13,
+      "role": "The Cartographer",
+      "epithet": "Youngest, smallest, and the only one who reads the footnotes",
+      "district": "Śródmieście",
+      "portrait": "characters/portraits/antek-zielinski-portrait.png",
+      "fullBody": "characters/full-body/antek-zielinski-full-body.png",
+      "palette": [
+        "#2C4A63",
+        "#8C9E6E",
+        "#D9B26A",
+        "#EAE2D6"
+      ],
+      "logline": "He can name every building on a 1938 street plan, from memory.",
+      "bio": "Antek is the kind of kid who memorises tram timetables for fun and then apologises for it. He carries a folded city plan in his backpack and a second, older plan in his head — the Warsaw that is not on any current map. He is the one who realises the mystery is written in the gaps.",
+      "traits": [
+        {
+          "label": "Wants",
+          "value": "To be useful to people older than him"
+        },
+        {
+          "label": "Fears",
+          "value": "That he is too small to matter"
+        },
+        {
+          "label": "Flaw",
+          "value": "Hoards information instead of sharing it"
+        },
+        {
+          "label": "Signature",
+          "value": "Too-big glasses, too-big parka, pencil behind the ear"
+        }
+      ],
+      "voice": "Precise, a little breathless, cites dates and then checks if anyone minded."
+    },
+    {
+      "id": "nina",
+      "slug": "nina-sokolowska",
+      "name": "Nina Sokołowska",
+      "shortName": "Nina",
+      "age": 16,
+      "role": "The Storyteller",
+      "epithet": "Records everything, so nothing can be erased twice",
+      "district": "Praga",
+      "portrait": "characters/portraits/nina-sokolowska-portrait.png",
+      "fullBody": "characters/full-body/nina-sokolowska-full-body.png",
+      "palette": [
+        "#C9932F",
+        "#3A2A22",
+        "#7A2E36",
+        "#E6D6BE"
+      ],
+      "logline": "The cassette tapes she collects are the memory the city lost.",
+      "bio": "Nina works the counter at her aunt's second-hand shop and records everything — street noise, interviews with old neighbours, the sound of a courtyard at 2 a.m. She is the group's archive and its skeptic: the only one who asks who benefits from the story they are chasing.",
+      "traits": [
+        {
+          "label": "Wants",
+          "value": "To keep the proof that her street existed"
+        },
+        {
+          "label": "Fears",
+          "value": "Being edited out"
+        },
+        {
+          "label": "Flaw",
+          "value": "Trusts recordings more than people"
+        },
+        {
+          "label": "Signature",
+          "value": "Leopard coat, cassette player, orange headphones"
+        }
+      ],
+      "voice": "Low and amused, drops a devastating question and lets it sit."
+    }
+  ],
+  "locations": [
+    {
+      "id": "palace-of-culture",
+      "name": "Palace of Culture and Science",
+      "district": "Śródmieście",
+      "image": "locations/palace-of-culture-dusk.png",
+      "role": "The landmark that never moves — the anchor for every map",
+      "text": "The group's fixed point. Clocks on the tower face four different directions and, on one page of Zosia's sketchbook, five."
+    },
+    {
+      "id": "praga-rooftops",
+      "name": "Praga Rooftops",
+      "district": "Praga",
+      "image": "locations/praga-rooftops-night.png",
+      "role": "Kuba's workshop, and the way across the river without a bridge",
+      "text": "Cobblestones, cables, chimney pots and neon. The part of Warsaw the postcards skip, where the boys' grandparents still keep their own maps."
+    },
+    {
+      "id": "vistula-boulevards",
+      "name": "Vistula Boulevards",
+      "district": "Powiśle",
+      "image": "locations/vistula-boulevards-golden-hour.png",
+      "role": "Where the five of them actually talk",
+      "text": "Concrete steps down to the water, a low sun behind the bridges, the river carrying the reflection of a skyline that keeps adding floors."
+    },
+    {
+      "id": "metro-station",
+      "name": "Centrum Metro Station",
+      "district": "Śródmieście",
+      "image": "locations/centrum-metro-station.png",
+      "role": "The threshold — every episode starts or ends underground",
+      "text": "Fluorescent light, wet stairs, a map on the wall with one station the ticket machines do not recognise."
+    },
+    {
+      "id": "ochota-track",
+      "name": "Ochota Athletics Track",
+      "district": "Ochota",
+      "image": "locations/ochota-athletics-track-dawn.png",
+      "role": "Mila's territory, and the season's emotional barometer",
+      "text": "Fog on the lanes at 6 a.m., one floodlight that never switches off, the whole city still asleep behind the fence."
+    },
+    {
+      "id": "courtyard",
+      "name": "Śródmieście Courtyard",
+      "district": "Śródmieście",
+      "image": "locations/srodmiescie-courtyard-rain.png",
+      "role": "The buried centre of the mystery",
+      "text": "Four walls, one tree, forty windows. Every building in Warsaw has a courtyard like it — which is exactly why nobody looks twice."
+    }
+  ],
+  "backgrounds": [
+    {
+      "id": "dusk-skyline",
+      "title": "Dusk Skyline Plate",
+      "image": "backgrounds/dusk-skyline-plate.png",
+      "note": "Clean sky-and-skyline plate with the Palace and the towers, no foreground action. Backgrounds like this are painted once and reused across episodes."
+    },
+    {
+      "id": "night-city",
+      "title": "Night City Plate",
+      "image": "backgrounds/night-city-plate.png",
+      "note": "The same skyline after dark — warm windows, cold sky, tram light trails. Used for rooftop and tram-interior night work."
+    }
+  ],
+  "scenes": [
+    {
+      "id": "tram-chase",
+      "title": "The Night Tram",
+      "act": "Act I",
+      "image": "scenes/scene-01-night-tram-chase.png",
+      "caption": "A number 4 tram that should not be running at 1 a.m. leads them across the river."
+    },
+    {
+      "id": "workshop-discovery",
+      "title": "The Ledger",
+      "act": "Act I",
+      "image": "scenes/scene-02-workshop-ledger.png",
+      "caption": "Kuba opens his grandfather's workbench drawer and finds seventy years of maps in one notebook."
+    },
+    {
+      "id": "rooftop-argument",
+      "title": "Five Against the Skyline",
+      "act": "Act II",
+      "image": "scenes/scene-03-rooftop-argument.png",
+      "caption": "The first real fight, on a roof, with the whole city pretending not to listen."
+    },
+    {
+      "id": "courtyard-reveal",
+      "title": "Under the Courtyard",
+      "act": "Act II",
+      "image": "scenes/scene-04-courtyard-reveal.png",
+      "caption": "The tree comes up. What is beneath it has been waiting longer than any of them."
+    },
+    {
+      "id": "boulevard-night",
+      "title": "The River Keeps It",
+      "act": "Act III",
+      "image": "scenes/scene-05-boulevard-night.png",
+      "caption": "They give the map back to the water, and the water gives something back."
+    }
+  ],
+  "styles": [
+    {
+      "id": "style-01-japanese-anime",
+      "title": "Japanese Anime",
+      "image": "styles/style-01-japanese-anime.png",
+      "note": "Hand-painted anime background — soft skies, clean architectural line, saturated highlights. The reference for how the city should feel in the pilot's dream sequence."
+    },
+    {
+      "id": "style-02-hand-drawn-pencil-ink",
+      "title": "Hand-Drawn Pencil & Ink",
+      "image": "styles/style-02-hand-drawn-pencil-ink.png",
+      "note": "Graphite and ink wash. This is Zosia's own sketchbook language, used for the in-story drawings that reveal the map."
+    },
+    {
+      "id": "style-03-stylized-3d-animation",
+      "title": "Stylized 3D Animation",
+      "image": "styles/style-03-stylized-3d-animation.png",
+      "note": "Shaped, readable forms with a painted finish — the closest match to the series' intended rendered look."
+    },
+    {
+      "id": "style-04-realistic-digital-painting",
+      "title": "Realistic Digital Painting",
+      "image": "styles/style-04-realistic-digital-painting.png",
+      "note": "Loose matte-painting brushwork with strong atmospheric depth, used for establishing shots and title cards."
+    },
+    {
+      "id": "style-05-comic-book-graphic-novel",
+      "title": "Comic Book / Graphic Novel",
+      "image": "styles/style-05-comic-book-graphic-novel.png",
+      "note": "Heavy ink line, flat cel shading and a limited palette — reserved for the episode cold opens."
+    },
+    {
+      "id": "style-06-watercolour-architectural",
+      "title": "Watercolour Architectural",
+      "image": "styles/style-06-watercolour-architectural.png",
+      "note": "Wet-on-wet washes with lifted highlights. The texture reference for the season's end-credit illustrations."
+    },
+    {
+      "id": "style-07-unreal-engine-5-environment",
+      "title": "Unreal Engine 5 Environment",
+      "image": "styles/style-07-unreal-engine-5-environment.png",
+      "note": "Photoreal real-time lighting study — a benchmark for how far the rendered look can be pushed."
+    },
+    {
+      "id": "style-08-semi-realistic-animated-movie",
+      "title": "Semi-Realistic Animated Movie",
+      "image": "styles/style-08-semi-realistic-animated-movie.png",
+      "note": "The locked target: cinematic light, believable materials, expressive but not cartoony proportions."
+    },
+    {
+      "id": "style-09-architectural-concept-art",
+      "title": "Architectural Concept Art",
+      "image": "styles/style-09-architectural-concept-art.png",
+      "note": "Graphic, desaturated, structural. Used by the background team to block a location before painting."
+    },
+    {
+      "id": "style-10-photorealistic-original",
+      "title": "Photorealistic Original",
+      "image": "styles/style-10-photorealistic-original.png",
+      "note": "The photographic plate itself, kept in the package as the ground truth every style is measured against."
+    }
+  ],
+  "conceptArt": [
+    {
+      "id": "early-skyline",
+      "title": "Skyline Study — First Pass",
+      "image": "concept-art/skyline-study-first-pass.png",
+      "note": "Before the art direction locked, the series was going to sit on top of the skyline. It read as a travel poster, not a story."
+    },
+    {
+      "id": "palette-lock",
+      "title": "Palette Lock",
+      "image": "concept-art/palette-lock-study.png",
+      "note": "Teal shadow, amber key, one saturated accent per character. The rule that keeps five very different kids in one frame."
+    }
+  ],
+  "behindTheScenes": [
+    {
+      "id": "process-board",
+      "title": "Board to Frame",
+      "image": "behind-the-scenes/process-board-to-frame.png",
+      "note": "Rough board, colour keys, then the finished frame — the same pipeline for every scene in this package.",
+      "steps": [
+        "Write the beat in one sentence",
+        "Rough board: silhouette only, no faces",
+        "Colour key: two values, one accent",
+        "Style pass and paint over",
+        "Continuity check against the landmark list"
+      ]
+    }
+  ],
+  "reference": [
+    {
+      "id": "drone-srodmiescie",
+      "title": "Drone Plate — Śródmieście",
+      "image": "reference/warsaw-city-centre-drone-plate.png",
+      "note": "The photographic plate the whole visual development package is built on: Palace of Culture, Varso Tower, the station hall, the roundabout and the tram tracks."
+    }
+  ]
+}
