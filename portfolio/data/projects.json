@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:39:32.581Z",
+  "generatedAt": "2026-12-05T18:53:25.947Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -2587,7 +2587,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 17 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 18 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -2618,8 +2618,8 @@
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 313,
-          "sizeKB": 195166,
+          "fileCount": 353,
+          "sizeKB": 214004,
           "children": [
             "css",
             "data",
@@ -2657,7 +2657,7 @@
         {
           "name": "README.md",
           "type": "file",
-          "sizeKB": 18
+          "sizeKB": 20
         }
       ],
       "stats": {
@@ -2665,15 +2665,15 @@
         "cssFiles": 1,
         "jsFiles": 3,
         "jsonFiles": 2,
-        "totalFiles": 318,
-        "totalSizeKB": 195224,
+        "totalFiles": 358,
+        "totalSizeKB": 214064,
         "subpages": 1
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T18:38:38Z"
+      "lastUpdated": "2026-12-05T18:52:21Z"
     },
     {
       "folder": "www01",
