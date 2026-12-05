@@ -1,0 +1,227 @@
+{
+  "categories": [
+    { "id": "wszystkie", "label": "Wszystkie tematy" },
+    { "id": "nowoczesne-wnetrza", "label": "Nowoczesne wnętrza" },
+    { "id": "naturalne-materialy", "label": "Naturalne materiały" },
+    { "id": "minimalizm", "label": "Minimalizm" },
+    { "id": "oswietlenie", "label": "Oświetlenie" },
+    { "id": "kolorystyka", "label": "Kolorystyka" },
+    { "id": "meble-i-dodatki", "label": "Meble i dodatki" },
+    { "id": "trendy-wnetrzarskie", "label": "Trendy wnętrzarskie" }
+  ],
+  "articles": [
+    {
+      "id": "jak-stworzyc-przytulny-salon",
+      "num": "01",
+      "category": "nowoczesne-wnetrza",
+      "categoryLabel": "Nowoczesne wnętrza",
+      "readTime": "5 min czytania",
+      "featured": true,
+      "title": "Jak stworzyć przytulny salon?",
+      "excerpt": "Minimalizm nie musi być chłodny. Poznaj zasady łączenia proporcji, faktur tkanin, ciepłego światła i naturalnego drewna, dzięki którym otwarty salon zaprasza do codziennego odpoczynku.",
+      "image": "assets/images/inspiration/art-01-salon.jpg",
+      "alt": "Jasny, przytulny minimalistyczny salon z kominkiem, dywanem o grubym splocie i dębowym stolikiem",
+      "quote": "Przytulność nie rodzi się z liczby przedmiotów, lecz z harmonii światła, akustyki i faktur, których chce się dotknąć.",
+      "body": [
+        "Współczesne salony coraz częściej łączą funkcję wypoczynkową, jadalnianą i kuchenną. Najczęstszym wyzwaniem w otwartym planie nie jest brak miejsca, ale zachowanie poczucia intymności. Zamiast stawiać ścianki działowe, strefy warto wyznaczać skalą dywanu, układem sofy oraz zróżnicowanym oświetleniem.",
+        "Kluczem do ocieplenia jasnej bazy w kolorach Ivory i Sand jest świadome warstwowanie faktur. Gładki tynk zestaw z miękką tkaniną bouclé, matowy trawertyn z dzianinowym pledem z wełny, a szkło przeszkleń z drewnianymi żaluzjami, które miękko filtrują ostre promienie słońca.",
+        "Nie zapominaj o proporcjach mebli. Duży, spokojny narożnik i jeden wyrazisty, niski stolik z litego drewna lub kamienia wyglądają znacznie szlachetniej niż kilka drobnych, przypadkowych brył. Równie ważny jest oddech wokół mebli — pusta przestrzeń pozwala dostrzec jakość użytych materiałów.",
+        "Wieczorny klimat buduje kilka niezależnych punktów światła o temperaturze 2700K: ukryty pasek LED pod szafką RTV, lampka stołowa z mlecznym kloszem oraz ciepły blask kominka lub świec."
+      ],
+      "tips": [
+        "Wybierz dywan na tyle duży, aby przednie nogi sofy i foteli swobodnie na nim spoczywały.",
+        "Łącz minimum trzy różne faktury w jednej palecie barw (np. drewno, kamień, bouclé).",
+        "Stosuj żarówki o spójnej, ciepłej barwie światła (2700K) i wysokim współczynniku CRI ≥ 90.",
+        "Zostaw jedną ścianę lub strefę spokojną — wzrok potrzebuje miejsca na odpoczynek."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/living-ivory-oak.jpg", "caption": "Otwarty salon z dywanem wyznaczającym strefę relaksu" },
+        { "src": "assets/images/portfolio/living-warm-sand.jpg", "caption": "Ciepłe światło wieczorne i miękkie tekstylia" },
+        { "src": "assets/images/details/det-table-round.jpg", "caption": "Okrągły stolik łagodzący geometrię zabudów" },
+        { "src": "assets/images/materials/mat-textiles.jpg", "caption": "Warstwowanie naturalnych splotów wełny i lnu" }
+      ],
+      "related": ["naturalne-drewno-we-wspolczesnych-wnetrzach", "jak-dobrac-oswietlenie-do-wnetrza", "bez-i-kamien-ponadczasowe-polaczenie"]
+    },
+    {
+      "id": "naturalne-drewno-we-wspolczesnych-wnetrzach",
+      "num": "02",
+      "category": "naturalne-materialy",
+      "categoryLabel": "Naturalne materiały",
+      "readTime": "4 min czytania",
+      "featured": false,
+      "title": "Naturalne drewno we współczesnych wnętrzach",
+      "excerpt": "Od jasnego, szczotkowanego dębu na poddaszu po głęboki fornir wędzonego orzecha w kuchni — jak łączyć gatunki, ryflowania i wykończenia, aby uniknąć efektu chaosu.",
+      "image": "assets/images/inspiration/art-02-drewno.jpg",
+      "alt": "Próbki naturalnego dębu szczotkowanego i ryflowanego orzecha na lnianej tkaninie",
+      "quote": "Drewno jest jedynym materiałem konstrukcyjnym, który wnosi do architektury jednocześnie ciepło wizualne, rytm i akustyczny spokój.",
+      "body": [
+        "W nowoczesnej architekturze wnętrz drewno dawno wyszło poza rolę posadzki. Pojawia się jako wielkoformatowe panele ścienne, pionowe lamele porządkujące proporcje ścian, ryflowane fronty wysp kuchennych oraz pełna okładzina połaci dachowych.",
+        "Najważniejszą zasadą przy pracy z drewnem jest konsekwencja tonacji. W jednym otwartym wnętrzu najlepiej trzymać się jednego dominującego gatunku — lub świadomie skontrastować dwa wyraźnie różne odcienie (np. jasną podłogę dębową i ciemny akcent orzecha), unikając dwóch „prawie takich samych” brązów.",
+        "Wykończenie powierzchni decyduje o tym, jak materiał odbija światło. Zamiast grubych, błyszczących lakierów wybieramy naturalne oleje i lakiery głęboko matowe, które zachowują otwarty por drewna i przyjemną, jedwabistą fakturę pod dłonią."
+      ],
+      "tips": [
+        "Porównuj próbki drewna w pionie i w poziomie — ten sam fornir inaczej odbija światło na ścianie i podłodze.",
+        "Stosuj pionowe ryflowanie jako akcent (np. bok wyspy lub szafka łazienkowa), a nie na każdej powierzchni.",
+        "W pomieszczeniach wilgotnych dobieraj gatunki stabilne i właściwie zabezpieczone olejem lub lakierem matowym."
+      ],
+      "gallery": [
+        { "src": "assets/images/materials/mat-wood.jpg", "caption": "Dąb szczotkowany i ryflowany orzech w świetle dziennym" },
+        { "src": "assets/images/portfolio/attic-lounge.jpg", "caption": "Pełna drewniana architektura poddasza" },
+        { "src": "assets/images/portfolio/living-walnut-olive.jpg", "caption": "Głęboki panel z orzecha amerykańskiego w salonie" },
+        { "src": "assets/images/portfolio/kitchen-walnut.jpg", "caption": "Pionowe usłojenie w górnej zabudowie kuchennej" }
+      ],
+      "related": ["bez-i-kamien-ponadczasowe-polaczenie", "jak-stworzyc-przytulny-salon", "cieply-minimalizm-i-sztuka-mebli"]
+    },
+    {
+      "id": "bez-i-kamien-ponadczasowe-polaczenie",
+      "num": "03",
+      "category": "naturalne-materialy",
+      "categoryLabel": "Naturalne materiały · Trendy",
+      "readTime": "5 min czytania",
+      "featured": false,
+      "title": "Beż i kamień – ponadczasowe połączenie",
+      "excerpt": "Dlaczego duet piaskowych barw z trawertynem, wapieniem i kwarcytem nigdy się nie starzeje? Zobacz, jak budować głębię w pozornie monochromatycznym wnętrzu.",
+      "image": "assets/images/inspiration/art-03-bez-kamien.jpg",
+      "alt": "Kuchnia w odcieniach beżu i taupe z monolityczną wyspą z trawertynu",
+      "quote": "Monochromatyczna paleta nie oznacza nudy — zmusza oko do docenienia rysunku kamienia, światłocienia i perfekcji styków.",
+      "body": [
+        "Beżowy minimalizm bywa mylnie kojarzony z płaskimi, sterylnymi przestrzeniami. Różnicę robi obecność naturalnego kamienia o autentycznej strukturze: porowatego trawertynu rzymskiego, matowego wapienia lub subtelnie użylonego kwarcytu Taj Mahal.",
+        "Aby paleta Ivory–Sand–Taupe zachowała szlachetność, potrzebuje punktu zakotwiczenia. Wystarczy niewielki udział ciemniejszego brązu (#51473F) lub grafitu (#292824) — w smukłych ramach okien, nogach krzeseł, armaturze czy ceramicznych dodatkach — by jasne płaszczyzny natychmiast zyskały głębię.",
+        "W strefach intensywnie użytkowanych (jak blaty kuchenne) warto dobierać kamień świadomie pod kątem nasiąkliwości i impregnacji, ewentualnie łączyć naturalny trawertyn na powierzchniach pionowych z bardziej odpornym kwarcytem na blacie roboczym."
+      ],
+      "tips": [
+        "Wybieraj wykończenie matowe (honed) lub szczotkowane (leathered) zamiast lustrzanego poleru.",
+        "Uważaj na podtony beżu — nie mieszaj przypadkowo bardzo chłodnych szarości z żółtymi kremami.",
+        "Wprowadź co najmniej jeden ciemny, graficzny detal jako kontrast dla jasnego kamienia."
+      ],
+      "gallery": [
+        { "src": "assets/images/materials/mat-stone.jpg", "caption": "Trawertyn, wapień i piaskowiec — bogactwo faktur" },
+        { "src": "assets/images/portfolio/kitchen-travertine.jpg", "caption": "Monolityczna wyspa kuchenna z trawertynu" },
+        { "src": "assets/images/portfolio/bathroom-spa.jpg", "caption": "Wielkoformatowy kamień w łazience spa" },
+        { "src": "assets/images/materials/mat-marble.jpg", "caption": "Miękkie, kremowe użylenie kwarcytu Taj Mahal" }
+      ],
+      "related": ["mala-lazienka-duze-mozliwosci", "naturalne-drewno-we-wspolczesnych-wnetrzach", "kolory-ziemi-i-odwazne-akcenty"]
+    },
+    {
+      "id": "jak-dobrac-oswietlenie-do-wnetrza",
+      "num": "04",
+      "category": "oswietlenie",
+      "categoryLabel": "Oświetlenie",
+      "readTime": "6 min czytania",
+      "featured": false,
+      "title": "Jak dobrać oświetlenie do wnętrza?",
+      "excerpt": "Nawet najpiękniejsze materiały tracą urok w płaskim świetle jednej lampy sufitowej. Poznaj metodę trzech warstw światła stosowaną w projektach LOKI STUDIO.",
+      "image": "assets/images/inspiration/art-04-oswietlenie.jpg",
+      "alt": "Salon z rzeźbiarskimi lampami wiszącymi, bursztynowymi kulami nad stołem i ukrytym podświetleniem LED",
+      "quote": "Dobrze zaplanowane światło potrafi całkowicie zmienić odbiór tej samej przestrzeni — od energetycznego poranka po wyciszony wieczór.",
+      "body": [
+        "Światło projektujemy równolegle z układem funkcjonalnym, zanim powstaną pierwsze ściany i sufity podwieszane. Traktujemy je w trzech uzupełniających się warstwach: ogólnej (architektonicznej), zadaniowej (roboczej) oraz nastrojowej (dekoracyjnej).",
+        "Warstwa ogólna zapewnia wygodne poruszanie się i porządkuje architekturę — to dyskretne oczka wpuszczane, szynoprzewody lub subtelne linie LED w suficie. Warstwa zadaniowa doświetla konkretne czynności: blat kuchenny, lustro łazienkowe, biurko na poddaszu czy stół jadalniany.",
+        "Największą magię tworzy jednak trzecia warstwa — nastrojowa. Podświetlenie ściany z tynku wapiennego, łuna pod wiszącą szafką RTV, alabastrowy zwis przy łóżku lub rzeźbiarska lampa nad sofą wydobywają faktury i zamieniają wieczór w spokojny rytuał."
+      ],
+      "tips": [
+        "Rozdziel obwody świetlne tak, aby móc włączyć samo światło nastrojowe bez górnych opraw.",
+        "Lampa nad stołem jadalnianym najlepiej wygląda zawieszona ok. 70–85 cm nad blatem.",
+        "Unikaj zimnych barw w strefach mieszkalnych — 2700K–3000K najwierniej oddaje drewno i beże.",
+        "Przy lustrze w łazience łącz podświetlenie halo z miękkim światłem bocznym na wysokości twarzy."
+      ],
+      "gallery": [
+        { "src": "assets/images/details/det-pebble-lamps.jpg", "caption": "Rzeźbiarskie oprawy jako centralna forma salonu" },
+        { "src": "assets/images/details/det-bath-mirror.jpg", "caption": "Poświata halo i alabastrowy kinkiet w łazience" },
+        { "src": "assets/images/details/det-bedroom-lamp.jpg", "caption": "Nisko zawieszona kula z naturalnego alabastru" },
+        { "src": "assets/images/details/det-attic-rafters.jpg", "caption": "Ukryte linie LED podkreślające skosy poddasza" }
+      ],
+      "related": ["jak-stworzyc-przytulny-salon", "mala-lazienka-duze-mozliwosci", "cieply-minimalizm-i-sztuka-mebli"]
+    },
+    {
+      "id": "mala-lazienka-duze-mozliwosci",
+      "num": "05",
+      "category": "trendy-wnetrzarskie",
+      "categoryLabel": "Trendy wnętrzarskie · Łazienki",
+      "readTime": "4 min czytania",
+      "featured": false,
+      "title": "Mała łazienka – duże możliwości",
+      "excerpt": "Ograniczony metraż nie wyklucza efektu prywatnego spa. Odkryj sprawdzone zabiegi optyczne, formaty płyt i rozwiązania stolarskie, które powiększają przestrzeń.",
+      "image": "assets/images/inspiration/art-05-lazienka.jpg",
+      "alt": "Minimalistyczna łazienka z podwieszaną szafką dębową, kamiennym blatem i łukowymi lustrami z podświetleniem",
+      "quote": "W niewielkiej łazience kluczem do wrażenia luksusu jest umiar materiałowy i maksymalnie ukryte przechowywanie.",
+      "body": [
+        "Im mniejsze pomieszczenie, tym mniej podziałów powinno się w nim pojawić. Zastosowanie jednej, spójnej okładziny wielkoformatowej (np. jasnego trawertynu, spieku lub mikrocementu) na ścianach i podłodze zaciera granice kubatury i optycznie powiększa wnętrze.",
+        "Drugim sprzymierzeńcem małych łazienek jest lekkość brył: podwieszana szafka umywalkowa z odkrytą podłogą pod spodem, bezramowa tafla szkła walk-in oraz armatura podtynkowa, która oszczędza cenne centymetry wokół umywalki i pod prysznicem.",
+        "Wszystkie codzienne kosmetyki warto schować w pełnowysokościowej zabudowie nad stelażem WC lub w płytkich szafkach lustrzanych. Na blacie zostaje tylko jeden ceramiczny dozownik i złożony lniany ręcznik."
+      ],
+      "tips": [
+        "Ogranicz paletę do 2–3 materiałów (np. jasny kamień, ciepły dąb i szczotkowany mosiądz).",
+        "Wysokie lustro (np. łukowe lub do sufitu) podwaja ilość światła i głębię pomieszczenia.",
+        "Stosuj fugę dobraną idealnie pod kolor płytek, aby powierzchnia tworzyła spokojną taflę."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/bathroom-vanity.jpg", "caption": "Podwieszana zabudowa powiększa widoczną podłogę" },
+        { "src": "assets/images/portfolio/bathroom-spa.jpg", "caption": "Spójny kamień na ścianie i posadzce" },
+        { "src": "assets/images/details/det-bath-tub.jpg", "caption": "Oszczędność dodatków buduje nastrój spa" },
+        { "src": "assets/images/materials/mat-metals.jpg", "caption": "Armatura podtynkowa uwalnia powierzchnię blatu" }
+      ],
+      "related": ["bez-i-kamien-ponadczasowe-polaczenie", "jak-dobrac-oswietlenie-do-wnetrza", "cieply-minimalizm-i-sztuka-mebli"]
+    },
+    {
+      "id": "cieply-minimalizm-i-sztuka-mebli",
+      "num": "06",
+      "category": "minimalizm",
+      "categoryLabel": "Minimalizm · Meble i dodatki",
+      "readTime": "4 min czytania",
+      "featured": false,
+      "title": "Ciepły minimalizm: mniej przedmiotów, lepsze rzemiosło",
+      "excerpt": "Jak wybierać meble i dodatki, by każdy element w domu miał swoją funkcję, piękną sylwetkę i ponadczasową jakość wykonania.",
+      "image": "assets/images/inspiration/art-06-minimalizm.jpg",
+      "alt": "Ciepła minimalistyczna sypialnia z naturalnego dębu, lnu i alabastrowym oświetleniem",
+      "quote": "Dobrze dobrana forma ceramicznego wazonu czy zaokrąglona krawędź dębowego stołu mówią więcej niż przepełniona półka.",
+      "body": [
+        "Warm minimalism odrzuca chłód sterylnych galerii, jednocześnie pozostając wiernym prostocie. Zamiast kupować wiele drobnych dekoracji, kierujemy uwagę na rzeźbiarską jakość głównych mebli: stół z litego drewna, tapicerowane krzesła bouclé o miękkim oparciu, ręcznie formowane naczynia z kamionki.",
+        "Kluczowa jest także relacja między liniami prostymi a obłymi. Architektura pomieszczenia dostarcza geometrii (ściany, okna, zabudowy), natomiast meble i dodatki mogą tę geometrię delikatnie przełamywać łukami, zaokrągleniami i miękkością tkanin.",
+        "Taka przestrzeń jest nie tylko piękniejsza na zdjęciach — przede wszystkim łatwiej utrzymać w niej codzienny porządek i spokój myśli."
+      ],
+      "tips": [
+        "Stosuj zasadę równowagi: do prostej zabudowy kuchennej dobierz okrągły stół lub obłe hokery.",
+        "Grupuj dodatki w nieparzyste, niskie kompozycje (np. 2 wazony różnej wysokości i gałązka oliwna).",
+        "Inwestuj w elementy, których dotykasz każdego dnia: uchwyty, baterie, tkaninę sofy i stół."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/bedroom-ivory.jpg", "caption": "Sypialnia oczyszczona ze zbędnych bodźców" },
+        { "src": "assets/images/portfolio/apartment-dining.jpg", "caption": "Rzeźbiarski stół i krzesła bouclé jako główny akcent" },
+        { "src": "assets/images/materials/mat-ceramics.jpg", "caption": "Duet matowych naczyń na trawertynowej konsoli" },
+        { "src": "assets/images/details/det-table-organic.jpg", "caption": "Miękka linia kamiennego stolika kawowego" }
+      ],
+      "related": ["jak-stworzyc-przytulny-salon", "naturalne-drewno-we-wspolczesnych-wnetrzach", "kolory-ziemi-i-odwazne-akcenty"]
+    },
+    {
+      "id": "kolory-ziemi-i-odwazne-akcenty",
+      "num": "07",
+      "category": "kolorystyka",
+      "categoryLabel": "Kolorystyka · Meble i dodatki",
+      "readTime": "5 min czytania",
+      "featured": false,
+      "title": "Kolory ziemi i akcenty: zasada 60 / 30 / 10 w praktyce",
+      "excerpt": "Spokojna baza Ivory i Sand otwiera drzwi zarówno do subtelnej terakoty i oliwki, jak i galeryjnego błękitu z ochrą. Sprawdź, jak dawkować kolor bez ryzyka.",
+      "image": "assets/images/inspiration/art-07-kolorystyka.jpg",
+      "alt": "Salon z neutralną bazą trawertynową oraz akcentami łupkowego błękitu i ciepłej ochry",
+      "quote": "Kolor w luksusowym wnętrzu działa najlepiej wtedy, gdy jest przygaszony, zakorzeniony w naturze i ma wokół siebie dużo ciszy.",
+      "body": [
+        "Klasyczna proporcja 60 / 30 / 10 pozwala pewnie komponować nawet śmielsze palety. 60% stanowi jasna, spokojna baza architektoniczna (ściany, sufity, posadzka), 30% to kolor drugorzędny budujący charakter (np. drewno, duża sofa lub zabudowa kuchenna), a 10% — akcenty skupiające wzrok.",
+        "W projektach koncepcyjnych LOKI STUDIO świetnie widać to na przykładzie tej samej kubatury salonu: zmiana akcentu z oliwki na paloną glinę lub zestawienie łupkowego błękitu z ciepłą ochrą tworzy zupełnie odmienny temperament wnętrza.",
+        "Jeśli obawiasz się intensywniejszego koloru na stałych elementach, wprowadź go przez elementy wymienne: fotel, obraz, poduszki, zasłony lub ceramikę. Baza z kamienia i kości słoniowej przyjmie każdą z tych zmian z naturalną elegancją."
+      ],
+      "tips": [
+        "Testuj próbki farb i tkanin o trzech porach dnia — rano, w południe i przy wieczornym świetle LED.",
+        "Powtórz kolor akcentowy w minimum trzech miejscach w pomieszczeniu (np. fotel, poduszka, obraz).",
+        "Wybieraj odcienie „złamane” szarością lub brązem — wyglądają szlachetniej niż czyste barwy podstawowe."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/living-slate-ochre.jpg", "caption": "Trawertyn + łupkowy błękit + ciepła ochra" },
+        { "src": "assets/images/portfolio/living-petal-gallery.jpg", "caption": "Sztuka jako punkt wyjścia dla palety pokoju" },
+        { "src": "assets/images/portfolio/living-terracotta-pebble.jpg", "caption": "Wariant z akcentem palonej terakoty" },
+        { "src": "assets/images/materials/mat-colors.jpg", "caption": "Zbliżenie na harmonijne proporcje barw" }
+      ],
+      "related": ["bez-i-kamien-ponadczasowe-polaczenie", "cieply-minimalizm-i-sztuka-mebli", "jak-stworzyc-przytulny-salon"]
+    }
+  ]
+}

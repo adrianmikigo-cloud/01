@@ -7,6 +7,18 @@
  */
 const PROJECTS = [
   {
+    name: "LOKI STUDIO — Aranżacja Wnętrz",
+    category: "Websites",
+    description:
+      "Wielostronicowa, redakcyjna strona pracowni aranżacji wnętrz (16 stron HTML, 5-slajdowy hero slider Ken Burns, 9 projektów koncepcyjnych, magazyn 7 artykułów, interaktywny Material Board, lightbox i dane w JSON).",
+    status: "Completed",
+    preview: "01-WEBSITES/LOKI-STUDIO/assets/images/hero/hero-01.jpg",
+    tech: ["HTML5", "CSS3", "JavaScript", "JSON"],
+    folder: "LokiStudio/01-WEBSITES/LOKI-STUDIO/",
+    liveUrl: "https://adrianmikigo-cloud.github.io/01/LokiStudio/01-WEBSITES/LOKI-STUDIO/",
+    githubUrl: "https://github.com/adrianmikigo-cloud/01/tree/main/LokiStudio/01-WEBSITES/LOKI-STUDIO",
+  },
+  {
     name: "LokiStudio",
     category: "Websites",
     description:

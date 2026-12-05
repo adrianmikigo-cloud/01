@@ -1,0 +1,511 @@
+{
+  "categories": [
+    { "id": "wszystkie", "label": "Wszystkie projekty" },
+    { "id": "salony", "label": "Salony" },
+    { "id": "kuchnie", "label": "Kuchnie" },
+    { "id": "lazienki", "label": "Łazienki" },
+    { "id": "sypialnie", "label": "Sypialnie" },
+    { "id": "apartamenty", "label": "Apartamenty" },
+    { "id": "domy", "label": "Domy" },
+    { "id": "detale", "label": "Detale i inspiracje" }
+  ],
+  "projects": [
+    {
+      "id": "01",
+      "slug": "projekt-01-natural-elegance",
+      "code": "PROJEKT 01",
+      "title": "Natural Elegance",
+      "subtitle": "Jasna strefa dzienna z kominkiem i otwartą kuchnią",
+      "status": "Koncepcja / Inspiracja",
+      "categories": ["salony", "kuchnie", "domy"],
+      "primaryCategory": "Salony · Domy",
+      "style": "Warm Minimalism",
+      "layout": "wide",
+      "aspect": "16/9",
+      "featured": true,
+      "heroImage": "assets/images/portfolio/living-ivory-oak.jpg",
+      "alt": "Natural Elegance — przestronny salon w odcieniach kości słoniowej i dębu z otwartą kuchnią, ryflowaną wyspą i kominkiem",
+      "summary": "Natural Elegance to koncepcja wnętrza oparta na spokojnej kolorystyce, naturalnym drewnie i subtelnych kontrastach. Przemyślana kompozycja tworzy harmonijną przestrzeń do codziennego życia.",
+      "concept": [
+        "Natural Elegance to koncepcja wnętrza oparta na spokojnej kolorystyce, naturalnym drewnie i subtelnych kontrastach. Przemyślana kompozycja tworzy harmonijną przestrzeń do codziennego życia.",
+        "Otwarta strefa dzienna płynnie łączy salon wypoczynkowy, jadalnię skąpaną w porannym świetle oraz kuchnię z ryflowaną wyspą. Żaluzje z naturalnego drewna filtrują promienie słońca, rysując na jasnej posadzce spokojny, zmienny w ciągu dnia rytm cieni.",
+        "Drugi wariant koncepcyjny zestawiono z cieplejszą wyspą w fornirze dębowym, lnianym abażurem nad okrągłym stołem oraz smukłymi mosiężnymi oprawami, pokazując jak subtelna zmiana oświetlenia i drewna potrafi pogłębić nastrój tej samej architektury."
+      ],
+      "palette": [
+        { "name": "Ivory", "hex": "#F5F2EC" },
+        { "name": "Sand", "hex": "#D6C7B4" },
+        { "name": "Taupe", "hex": "#A99B8B" },
+        { "name": "Warm Oak", "hex": "#9E8262" },
+        { "name": "Charcoal", "hex": "#292824" }
+      ],
+      "materials": [
+        "Matowy trawertyn i płyty wapienne w zabudowie kominka oraz wyspy",
+        "Naturalny dąb szczotkowany — szafka RTV, stolik kawowy i lamele",
+        "Tkanina bouclé w odcieniu kości słoniowej na sofie i pufie",
+        "Drewniane żaluzje okienne i ręcznie tkany dywan o grubym splocie",
+        "Matowe fronty kuchenne taupe z ciepłym podświetleniem LED 2700K"
+      ],
+      "inspirations": "Skandynawska prostota połączona z ciepłem europejskich domów śródziemnomorskich — architektura, w której główną dekoracją pozostaje dzienne światło, ogień w kominku i żywa zieleń za oknem.",
+      "details": [
+        "Ukryta linia LED przy suficie oraz pod wiszącą zabudową RTV optycznie odciąża bryły.",
+        "Smukła oprawa liniowa nad wyspą równoważy miękkie, obłe klosze nad stołem jadalnianym.",
+        "Monolityczny okrągły stolik z dębu koresponduje z miękką formą pufy bouclé.",
+        "Dwa komplementarne warianty wyspy (kamień ryflowany oraz ciepły dąb) dla porównania nastroju."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/living-ivory-oak.jpg", "caption": "Główne ujęcie koncepcyjne — wariant Ivory & Travertine Island (materiał LOKI STUDIO)", "ratio": "wide" },
+        { "src": "assets/images/portfolio/living-warm-sand.jpg", "caption": "Wariant II — wyspa z ciepłego dębu, mosiężne zwisy i okrągły stół (materiał LOKI STUDIO)", "ratio": "wide" },
+        { "src": "assets/images/details/det-fireplace-ivory.jpg", "caption": "Detal narożnego kominka w kamiennej obudowie i wyspy kuchennej", "ratio": "portrait" },
+        { "src": "assets/images/details/det-island-brass.jpg", "caption": "Pionowe zwisy z mosiądzu nad drewnianą wyspą i hokerami bouclé", "ratio": "portrait" },
+        { "src": "assets/images/details/det-table-round.jpg", "caption": "Zbliżenie na dębowy stolik kawowy, ceramikę i naturalne światło", "ratio": "landscape" },
+        { "src": "assets/images/portfolio/kitchen-travertine.jpg", "caption": "Inspiracja strefy kuchennej — ryflowany monolit trawertynowy", "ratio": "wide" },
+        { "src": "assets/images/portfolio/apartment-dining.jpg", "caption": "Kontynuacja palety w strefie jadalnianej z łukowym przejściem", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-stone.jpg", "caption": "Próbki trawertynu, wapienia i piaskowca dla tej koncepcji", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-wood.jpg", "caption": "Zestawienie naturalnego dębu z ryflowanym fornirem", "ratio": "landscape" }
+      ],
+      "related": ["projekt-02-walnut-sanctuary", "projekt-03-terracotta-warmth", "projekt-07-travertine-kitchen"]
+    },
+    {
+      "id": "02",
+      "slug": "projekt-02-walnut-sanctuary",
+      "code": "PROJEKT 02",
+      "title": "Walnut & Olive Sanctuary",
+      "subtitle": "Szlachetny orzech, oliwkowa kuchnia i organiczny kamień",
+      "status": "Koncepcja / Inspiracja",
+      "categories": ["salony", "kuchnie", "domy"],
+      "primaryCategory": "Salony · Kuchnie",
+      "style": "Modern Luxury",
+      "layout": "tall",
+      "aspect": "4/3",
+      "featured": true,
+      "heroImage": "assets/images/portfolio/living-walnut-olive.jpg",
+      "alt": "Walnut & Olive Sanctuary — salon z ciemną ścianą z orzecha, oliwkowymi szafkami kuchennymi, rzeźbiarskim stolikiem i koniakowym fotelem",
+      "summary": "Wyrazista koncepcja salonu z aneksem, w której głęboki fornir orzechowy spotyka się z zgaszoną oliwką, rzeźbiarskim stolikiem z wapienia i ciepłym akcentem koniakowej tapicerki.",
+      "concept": [
+        "Projekt bada równowagę między ciemnym, otulającym drewnem a jasną, neutralną bazą podłogi i sofy. Ściana telewizyjna wyłożona pionowym fornirem orzechowym płynnie koresponduje z górną zabudową kuchenną.",
+        "Dolne fronty kuchni oraz wysoka bryła kominka utrzymano w zgaszonym, mineralnym odcieniu oliwki, dzięki czemu zieleń ogrodu naturalnie przenika do wnętrza.",
+        "Centralnym punktem strefy wypoczynkowej jest organiczny stolik kawowy o miękkiej linii, skontrastowany z chromowanym stolikiem bocznym i potrójnym żyrandolem pierścieniowym LED."
+      ],
+      "palette": [
+        { "name": "Ivory", "hex": "#F5F2EC" },
+        { "name": "Dark Walnut", "hex": "#51473F" },
+        { "name": "Muted Olive", "hex": "#595D48" },
+        { "name": "Cognac Rust", "hex": "#8F4A27" },
+        { "name": "Sand Stone", "hex": "#D6C7B4" }
+      ],
+      "materials": [
+        "Fornir orzech amerykański o pionowym, spokojnym usłojeniu",
+        "Tynk wapienny w odcieniu oliwkowo-ziemistym na bryle kominka",
+        "Matowy wapień o organicznej linii (stolik kawowy) i kwarcyt Taj Mahal",
+        "Kremowa sofa o wyczuwalnym splocie oraz koniakowy welur na fotelu",
+        "Polerowany chrom i ciepłe oprawy pierścieniowe LED"
+      ],
+      "inspirations": "Współczesne rezydencje mid-century w ciepłym, europejskim wydaniu — naturalne barwy lasu, drewna i kamienia wzbogacone dyskretnym błyskiem metalu.",
+      "details": [
+        "Okrągły stół jadalniany z ryflowaną nogą powtarza pionowy rytm okładziny orzechowej.",
+        "Podwieszana szafka RTV w kolorze taupe z dolną linią LED równoważy ciemną ścianę.",
+        "Koniakowy fotel z chromowanym stolikiem tworzy kameralny kącik kawowy przy oknie.",
+        "Gruby, oliwkowy pled i poduszki spajają kolorystykę salonu z kominkiem i kuchnią."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/living-walnut-olive.jpg", "caption": "Pełna panorama strefy dziennej Walnut & Olive (materiał LOKI STUDIO)", "ratio": "wide" },
+        { "src": "assets/images/details/det-walnut-dining.jpg", "caption": "Oś jadalni z okrągłym stołem i oliwkowo-orzechową kuchnią", "ratio": "portrait" },
+        { "src": "assets/images/details/det-table-organic.jpg", "caption": "Rzeźbiarski stolik kawowy o organicznym obrysie z kamienia", "ratio": "landscape" },
+        { "src": "assets/images/portfolio/kitchen-walnut.jpg", "caption": "Rozwinięcie koncepcji kuchni w wędzonym orzechu i kwarcycie", "ratio": "wide" },
+        { "src": "assets/images/portfolio/bedroom-suite.jpg", "caption": "Spójna kontynuacja orzechowej okładziny w sypialni głównej", "ratio": "wide" },
+        { "src": "assets/images/materials/mat-wood.jpg", "caption": "Próba forniru orzechowego ryflowanego i szczotkowanego dębu", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-marble.jpg", "caption": "Delikatne użylenie kamiennego fartucha w strefie kuchni", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-stone.jpg", "caption": "Matowe kamienie naturalne w ciepłej tonacji", "ratio": "landscape" }
+      ],
+      "related": ["projekt-01-natural-elegance", "projekt-04-charcoal-harmony", "projekt-09-ivory-linen-suite"]
+    },
+    {
+      "id": "03",
+      "slug": "projekt-03-terracotta-warmth",
+      "code": "PROJEKT 03",
+      "title": "Terracotta & Pebble",
+      "subtitle": "Organiczne oświetlenie, trawertyn i ciepło palonej gliny",
+      "status": "Koncepcja / Inspiracja",
+      "categories": ["salony", "apartamenty", "domy"],
+      "primaryCategory": "Salony · Inspiracje",
+      "style": "Organic Warm Minimalism",
+      "layout": "tall",
+      "aspect": "4/3",
+      "featured": true,
+      "heroImage": "assets/images/portfolio/living-terracotta-pebble.jpg",
+      "alt": "Terracotta & Pebble — ciepły salon z dwiema rzeźbiarskimi lampami przypominającymi kamienie, pufą w kolorze terakoty i kominkiem",
+      "summary": "Koncepcja inspirowana jesiennym światłem i organicznymi formami natury — rzeźbiarskie klosze z gipsu, niskie stoliki z trawertynu oraz akcenty ciepłej terakoty.",
+      "concept": [
+        "W projekcie Terracotta & Pebble zrezygnowano z ostrych krawędzi na rzecz miękkich, rzeźbiarskich brył. Nad strefą wypoczynkową unoszą się dwie asymetryczne, matowe oprawy o fakturze naturalnego kamienia.",
+        "Spokojną bazę w kolorach Ivory, Sand i Taupe ożywiają precyzyjnie dawkowane akcenty terakoty — okrągła pufa, poduszka na sofie oraz suszone gałązki i jesienne hortensje.",
+        "Trio bursztynowych kul świetlnych nad jadalnią wzmacnia złocisty nastrój, współgrając z drewnianymi lamelami po lewej stronie ściany TV oraz podświetleniem wnękowym."
+      ],
+      "palette": [
+        { "name": "Ivory", "hex": "#F5F2EC" },
+        { "name": "Sand", "hex": "#D6C7B4" },
+        { "name": "Taupe", "hex": "#A99B8B" },
+        { "name": "Terracotta", "hex": "#B4623E" },
+        { "name": "Dark Brown", "hex": "#51473F" }
+      ],
+      "materials": [
+        "Trawertyn szlifowany — dwa niskie, monolityczne stoliki i obudowa kominka",
+        "Pionowe lamele dębowe i zabudowa RTV w ciepłym fornirze",
+        "Mineralny tynk strukturalny w kolorze piasku na ścianie medialnej",
+        "Matowe, rzeźbiarskie lampy gipsowo-kompozytowe i szkło bursztynowe",
+        "Miękka tapicerka z tłoczonym wzorem oraz welur w kolorze palonej gliny"
+      ],
+      "inspirations": "Sztuka ceramiczna, otoczaki rzeczne i barwy złotej godziny — wnętrze zaprojektowane tak, by otulało spokojem i naturalnym ciepłem.",
+      "details": [
+        "Asymetryczne zawieszenie dwóch dużych lamp porządkuje proporcje wysokiego salonu.",
+        "Niska kompozycja dwóch stolików o różnych wysokościach ułatwia codzienne użytkowanie.",
+        "Mleczna lampka stołowa typu grzybek daje kameralne, wieczorne światło przy strefie TV.",
+        "Dwukolorowa kuchnia (taupe + naturalny dąb) dyskretnie wtapia się w tło jadalni."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/living-terracotta-pebble.jpg", "caption": "Główny kadr Terracotta & Pebble w świetle złotej godziny (materiał LOKI STUDIO)", "ratio": "wide" },
+        { "src": "assets/images/details/det-pebble-lamps.jpg", "caption": "Rzeźbiarskie lampy wiszące i pionowy rytm lameli dębowych", "ratio": "portrait" },
+        { "src": "assets/images/materials/mat-colors.jpg", "caption": "Zbliżenie na paletę barw: terakota, trawertyn i piaskowe tkaniny", "ratio": "landscape" },
+        { "src": "assets/images/portfolio/living-warm-sand.jpg", "caption": "Pokrewna estetyka w jaśniejszej odsłonie z wyspą kuchenną", "ratio": "wide" },
+        { "src": "assets/images/portfolio/house-terrace.jpg", "caption": "Otwarcie strefy dziennej na ciepły dziedziniec z drzewem oliwnym", "ratio": "wide" },
+        { "src": "assets/images/details/det-terrace-olive.jpg", "caption": "Detal śródziemnomorskiej zieleni w kamiennej donicy", "ratio": "portrait" },
+        { "src": "assets/images/materials/mat-ceramics.jpg", "caption": "Matowa ceramika i len w naturalnym świetle dziennym", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-stone.jpg", "caption": "Naturalne bloki kamienne — faktura otwartych porów", "ratio": "landscape" }
+      ],
+      "related": ["projekt-01-natural-elegance", "projekt-06-timber-attic-retreat", "projekt-08-serene-stone-spa"]
+    },
+    {
+      "id": "04",
+      "slug": "projekt-04-charcoal-harmony",
+      "code": "PROJEKT 04",
+      "title": "Charcoal & Stone Harmony",
+      "subtitle": "Architektoniczny grafit, ciepły orzech i nastrojowe światło",
+      "status": "Koncepcja / Inspiracja",
+      "categories": ["salony", "kuchnie", "domy"],
+      "primaryCategory": "Salony · Domy",
+      "style": "Contemporary Minimalist",
+      "layout": "standard",
+      "aspect": "4/3",
+      "featured": true,
+      "heroImage": "assets/images/portfolio/living-charcoal-stone.jpg",
+      "alt": "Charcoal & Stone Harmony — elegancki salon z antracytową ścianą betonową, czarnym i drewnianym stolikiem oraz kominkiem",
+      "summary": "Nowoczesna, wieczorowa interpretacja przestrzeni dziennej: mineralny antracyt, ciemne spieki, ciepłe drewno i precyzyjne linie światła LED.",
+      "concept": [
+        "Charcoal & Stone Harmony udowadnia, że ciemna paleta może pozostać niezwykle przytulna. Antracytowy kamień na ścianie TV i bryle kominka zestawiono z ciepłą temperaturą światła LED (2700K), głębokim orzechem oraz jasną, miękką sofą.",
+        "Kuchnia zyskuje graficzną wyrazistość dzięki połączeniu matowego grafitu z poziomym pasem drewnianych frontów oraz dyskretnemu oświetleniu szynowemu.",
+        "Duże przeszklenia z drewnianymi żaluzjami równoważą architektoniczny chłód kamienia naturalnym widokiem ogrodu."
+      ],
+      "palette": [
+        { "name": "Charcoal", "hex": "#292824" },
+        { "name": "Mineral Slate", "hex": "#4B4A47" },
+        { "name": "Dark Walnut", "hex": "#6E4A30" },
+        { "name": "Sand", "hex": "#D6C7B4" },
+        { "name": "Ivory", "hex": "#F5F2EC" }
+      ],
+      "materials": [
+        "Wielkoformatowy spiek lub tynk mineralny w odcieniu głębokiego antracytu",
+        "Matowe fronty meblowe charcoal łączone z naturalnym orzechem",
+        "Zestaw stolików kawowych: czerniony dąb oraz ciepły fornir naturalny",
+        "Kremowa sofa, biała pufa bouclé i melanżowy dywan o przetartym wzorze",
+        "Wpuszczany profil LED w suficie oraz czarne pierścienie świetlne"
+      ],
+      "inspirations": "Współczesna architektura butikowych hoteli i domów jednorodzinnych z mocnym akcentem wieczornego oświetlenia scenicznego.",
+      "details": [
+        "Ciągła linia LED wpuszczona w sufit definiuje strefę wypoczynkową bez podziału podłogi.",
+        "Podświetlenie cokołu kominka i szafki RTV tworzy efekt lewitujących brył.",
+        "Czarna ceramiczna waza i świeczniki budują wieczorną, kameralną atmosferę.",
+        "Jasne krzesła bouclé odcinają się miękko na tle ciemnej zabudowy kuchennej."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/living-charcoal-stone.jpg", "caption": "Strefa dzienna w palecie Charcoal & Walnut (materiał LOKI STUDIO)", "ratio": "wide" },
+        { "src": "assets/images/details/det-fireplace-charcoal.jpg", "caption": "Antracytowa obudowa kominka z podświetlaną ławą i kuchnią w tle", "ratio": "portrait" },
+        { "src": "assets/images/materials/mat-concrete.jpg", "caption": "Struktura mineralnego tynku i grafitowej zabudowy kuchennej", "ratio": "landscape" },
+        { "src": "assets/images/portfolio/kitchen-walnut.jpg", "caption": "Inspiracja kuchni z matowym antracytem i wędzonym orzechem", "ratio": "wide" },
+        { "src": "assets/images/portfolio/bedroom-suite.jpg", "caption": "Sypialnia w spójnej, wieczorowej tonacji orzecha i taupe", "ratio": "wide" },
+        { "src": "assets/images/materials/mat-wood.jpg", "caption": "Detal naturalnego usłojenia i ryflowania drewna", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-marble.jpg", "caption": "Kontrast ciemnych frontów z jasnym użyleniem blatu", "ratio": "landscape" },
+        { "src": "assets/images/portfolio/living-walnut-olive.jpg", "caption": "Alternatywna, cieplejsza wersja kontrastowej strefy dziennej", "ratio": "landscape" }
+      ],
+      "related": ["projekt-02-walnut-sanctuary", "projekt-07-travertine-kitchen", "projekt-09-ivory-linen-suite"]
+    },
+    {
+      "id": "05",
+      "slug": "projekt-05-slate-ochre-gallery",
+      "code": "PROJEKT 05",
+      "title": "Slate & Ochre Gallery",
+      "subtitle": "Galeryjna elegancja: łupkowy błękit, ochra, szkło i chrom",
+      "status": "Koncepcja / Inspiracja",
+      "categories": ["salony", "apartamenty", "kuchnie"],
+      "primaryCategory": "Apartamenty · Salony",
+      "style": "Editorial Contemporary",
+      "layout": "wide",
+      "aspect": "16/9",
+      "featured": true,
+      "heroImage": "assets/images/portfolio/living-slate-ochre.jpg",
+      "alt": "Slate & Ochre Gallery — nowoczesny salon z łupkowoniebieską sofą i kuchnią, żółtym fotelem, szklanym stolikiem i kominkiem z trawertynu",
+      "summary": "Odważniejsza odsłona nowoczesnego apartamentu, w której neutralną bazę trawertynu i kości słoniowej wzbogacono o zgaszony błękit, ciepłą ochrę, dymione szkło oraz satynową stal.",
+      "concept": [
+        "Koncepcja Slate & Ochre Gallery powstała w dwóch uzupełniających się wariantach — pokazujących, jak sztuka, rzeźbiarskie oświetlenie i szlachetne metale potrafią nadać przestrzeni indywidualny, galeryjny ton bez utraty codziennego komfortu.",
+        "Pierwsza odsłona zestawia potrójny żyrandol pierścieniowy i marmurowy fartuch kuchenny z dymionym stolikiem na chromowanych podstawach oraz łukową lampą podłogową.",
+        "Druga odsłona wprowadza wielkoformatowe malarstwo abstrakcyjne, dwie organiczne lampy o formie płatków oraz stalowy panel nad blatem kuchni — podkreślając współczesny, europejski rys wnętrza."
+      ],
+      "palette": [
+        { "name": "Ivory", "hex": "#F5F2EC" },
+        { "name": "Travertine", "hex": "#D6C7B4" },
+        { "name": "Slate Blue", "hex": "#5C7382" },
+        { "name": "Warm Ochre", "hex": "#D4A138" },
+        { "name": "Brushed Steel", "hex": "#8D9094" }
+      ],
+      "materials": [
+        "Wielkoformatowy trawertyn w matowym wykończeniu na kominku",
+        "Fronty kuchenne w odcieniu łupkowego błękitu + marmur lub szczotkowana stal",
+        "Dymione szkło gięte oraz polerowany chrom (stoliki i lampy)",
+        "Tkaniny tapicerskie o melanżowym splocie (błękit i musztardowa ochra)",
+        "Satynowe, kremowe ściany mineralne stanowiące tło dla sztuki"
+      ],
+      "inspirations": "Włoskie i paryskie galerie designu — świadoma gra kolorem uzupełniającym na neutralnym, architektonicznym tle.",
+      "details": [
+        "Dwie niezależne propozycje oświetlenia centralnego: geometryczne ringi lub lekkie płatki.",
+        "Powtórzenie koloru ochry na fotelu, krzesłach i poduszce spaja cały plan otwarty.",
+        "Chromowane, lustrzane detale odbijają dzienne światło z dużych przeszkleń.",
+        "Abstrakcyjny obraz obok strefy TV przełamuje symetrię i wprowadza rytm koloru."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/living-slate-ochre.jpg", "caption": "Wariant I — marmur w kuchni, lampa łukowa i ringi LED (materiał LOKI STUDIO)", "ratio": "wide" },
+        { "src": "assets/images/portfolio/living-petal-gallery.jpg", "caption": "Wariant II — rzeźbiarskie lampy-płatki, stal i obraz (materiał LOKI STUDIO)", "ratio": "wide" },
+        { "src": "assets/images/details/det-petal-art.jpg", "caption": "Detal strefy wypoczynkowej: malarstwo abstrakcyjne, fotel i chrom", "ratio": "portrait" },
+        { "src": "assets/images/portfolio/apartment-dining.jpg", "caption": "Spokojniejsza jadalnia w palecie kości słoniowej i dębu", "ratio": "wide" },
+        { "src": "assets/images/details/det-dining-arch.jpg", "caption": "Łukowe przejście i proporcje apartamentu", "ratio": "portrait" },
+        { "src": "assets/images/materials/mat-stone.jpg", "caption": "Trawertyn i wapień jako neutralna baza kolorystyczna", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-marble.jpg", "caption": "Naturalne użylenie kamienia w strefie roboczej", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-metals.jpg", "caption": "Szlachetne detale metalowe i wykończenia armatury", "ratio": "landscape" }
+      ],
+      "related": ["projekt-01-natural-elegance", "projekt-03-terracotta-warmth", "projekt-08-serene-stone-spa"]
+    },
+    {
+      "id": "06",
+      "slug": "projekt-06-timber-attic-retreat",
+      "code": "PROJEKT 06",
+      "title": "Timber Attic Retreat",
+      "subtitle": "Drewniane poddasze w trzech odsłonach: strefa relaksu i pracownia",
+      "status": "Koncepcja / Inspiracja",
+      "categories": ["domy", "sypialnie", "detale"],
+      "primaryCategory": "Domy · Poddasze",
+      "style": "Nordic Warm Minimalism",
+      "layout": "standard",
+      "aspect": "4/3",
+      "featured": true,
+      "heroImage": "assets/images/portfolio/attic-lounge.jpg",
+      "alt": "Timber Attic Retreat — drewniane poddasze z widocznymi krokwiami, trójkątnym oknem o zachodzie słońca i niską strefą relaksu z poduszkami",
+      "summary": "Trzy warianty aranżacji tego samego poddasza wyłożonego jasnym dębem: intymna strefa wypoczynku pod oknem szczytowym, gabinet z pełną zabudową na wymiar oraz lekka pracownia z wolnostojącym biurkiem.",
+      "concept": [
+        "Skosy poddasza nie muszą być ograniczeniem — w koncepcji Timber Attic Retreat stają się głównym walorem architektonicznym. Symetryczny rytm krokwi z jasnego dębu prowadzi wzrok wprost ku trójkątnemu oknu otwierającemu widok na zachód słońca.",
+        "Niskie ścianki kolankowe w pełni wykorzystano jako gładką, bezuchwytową zabudowę do przechowywania, a wzdłuż linii styku ze skosem ukryto ciepłą taśmę LED, która wieczorem optycznie unosi połać dachu.",
+        "Przedstawiamy trzy gotowe scenariusze funkcji dla jednej kubatury: 1) miękki kącik wypoczynkowo-czytelniczy z niskim materacem modułowym, 2) ergonomiczne biuro z długim blatem i szufladami na wymiar, 3) minimalistyczne studio z pełnym przeszkleniem do podłogi i lekkim stołem."
+      ],
+      "palette": [
+        { "name": "Light Oak", "hex": "#D2B48C" },
+        { "name": "Ivory", "hex": "#F5F2EC" },
+        { "name": "Sand Jute", "hex": "#C2A685" },
+        { "name": "Plaster Taupe", "hex": "#A99B8B" },
+        { "name": "Frame Charcoal", "hex": "#292824" }
+      ],
+      "materials": [
+        "Naturalny dąb i sklejka liściasta o jasnym, matowym wykończeniu",
+        "Ukryta zabudowa meblowa kolankowa (system push-to-open)",
+        "Ręcznie pleciony dywan z juty oraz dzianinowe pufy wełniane",
+        "Prany len w odcieniu owsianym i piaskowym (materace, poduszki)",
+        "Mineralny tynk strukturalny lub okładzina dębowa na pionie kominowym"
+      ],
+      "inspirations": "Japońska kultura niskiego wypoczynku i nordyckie domy drewniane — cisza, zapach naturalnego drewna i bezpośredni kontakt z krajobrazem.",
+      "details": [
+        "Trzy punktowe oczka w kalenicy doświetlają środek pomieszczenia bez obniżania stropu.",
+        "Ciepłe linie LED wzdłuż ścianek kolankowych wydobywają rysunek słojów sklejki i krokwi.",
+        "Okno połaciowe równoważy światło boczne z widokiem z okna szczytowego.",
+        "Modułowa aranżacja pozwala łatwo zamienić pracownię w pokój gościnny lub strefę relaksu."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/attic-lounge.jpg", "caption": "Wariant I — prywatna strefa lounge i czytania przy zachodzie słońca (materiał LOKI STUDIO)", "ratio": "wide" },
+        { "src": "assets/images/portfolio/attic-study-builtin.jpg", "caption": "Wariant II — gabinet z pełną zabudową biurka i szuflad na wymiar (materiał LOKI STUDIO)", "ratio": "wide" },
+        { "src": "assets/images/portfolio/attic-study-minimal.jpg", "caption": "Wariant III — wolnostojący stół dębowy i okno do samej podłogi (materiał LOKI STUDIO)", "ratio": "wide" },
+        { "src": "assets/images/details/det-attic-window.jpg", "caption": "Oś widokowa trójkątnego okna i zabudowy gabinetu", "ratio": "portrait" },
+        { "src": "assets/images/details/det-attic-rafters.jpg", "caption": "Rytm dębowych krokwi, okno połaciowe i ukryta linia LED", "ratio": "portrait" },
+        { "src": "assets/images/materials/mat-textiles.jpg", "caption": "Warstwy tkanin: gruby splot wełny, juta i prany len", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-wood.jpg", "caption": "Detal naturalnego dębu szczotkowanego", "ratio": "landscape" },
+        { "src": "assets/images/portfolio/bedroom-ivory.jpg", "caption": "Pokrewna estetyka naturalnego drewna i lnu w sypialni", "ratio": "landscape" }
+      ],
+      "related": ["projekt-09-ivory-linen-suite", "projekt-01-natural-elegance", "projekt-03-terracotta-warmth"]
+    },
+    {
+      "id": "07",
+      "slug": "projekt-07-travertine-kitchen",
+      "code": "PROJEKT 07",
+      "title": "Monolith Travertine Kitchen",
+      "subtitle": "Architektoniczna kuchnia z wyspą z trawertynu i wariantem orzechowym",
+      "status": "Koncepcja / Inspiracja",
+      "categories": ["kuchnie", "apartamenty", "domy"],
+      "primaryCategory": "Kuchnie",
+      "style": "Minimalist Architecture",
+      "layout": "tall",
+      "aspect": "16/9",
+      "featured": false,
+      "heroImage": "assets/images/portfolio/kitchen-travertine.jpg",
+      "alt": "Monolith Travertine Kitchen — luksusowa kuchnia z monolityczną wyspą z trawertynu, ryflowanym panelem i frontami taupe",
+      "summary": "Studium dwóch ponadczasowych kuchni na wymiar: jasnego monolitu z rzymskiego trawertynu i matowego taupe oraz głębszej, kontrastowej odsłony z wędzonego orzecha i kwarcytu Taj Mahal.",
+      "concept": [
+        "Współczesna kuchnia coraz częściej funkcjonuje jako integralny element salonu. Dlatego w koncepcji Monolith Travertine Kitchen wszystkie urządzenia AGD i uchwyty zostały dyskretnie ukryte za gładkimi płaszczyznami matowych frontów.",
+        "Główną rolę gra tu wyspa wykończona szlifowanym trawertynem z delikatnym pionowym ryflowaniem, zestawiona z armaturą ze szczotkowanego brązu i ciepłym podświetleniem wnęki roboczej.",
+        "Jako uzupełnienie pokazujemy ciemniejszy wariant materiałowy z pionowym fornirem orzechowym, dolną zabudową w kolorze charcoal oraz naturalnym kwarcytem o miękkim rysunku żył."
+      ],
+      "palette": [
+        { "name": "Ivory", "hex": "#F5F2EC" },
+        { "name": "Travertine", "hex": "#DDD1BF" },
+        { "name": "Taupe Matte", "hex": "#8B7D6E" },
+        { "name": "Smoked Walnut", "hex": "#51473F" },
+        { "name": "Antique Bronze", "hex": "#6E5742" }
+      ],
+      "materials": [
+        "Honed Roman travertine — wodospadowa wyspa i fartuch ścienny",
+        "Matowe, bezuchwytowe fronty lakierowane w kolorze ciepłego taupe",
+        "Kwarcyt naturalny Taj Mahal i wędzony orzech (wariant II)",
+        "Armatura oraz smukłe uchwyty ze szczotkowanego brązu",
+        "Hokery z ciemnego drewna z siedziskami z kremowej tkaniny bouclé"
+      ],
+      "inspirations": "Włoska kultura rzeźbionego kamienia i bezkompromisowa ergonomia współczesnego stolarstwa kuchennego.",
+      "details": [
+        "Wodospadowe łączenie płyt kamiennych pod kątem 45° podkreśla monolityczny charakter wyspy.",
+        "Ryflowany panel frontowy łamie dużą płaszczyznę i wprowadza subtelny światłocień.",
+        "Wysoka zabudowa do samego sufitu maksymalizuje przestrzeń przechowywania.",
+        "Ciepłe podświetlenie podszafkowe 2700K eksponuje porowatą fakturę kamienia."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/kitchen-travertine.jpg", "caption": "Kuchnia główna — trawertyn rzymski i matowe fronty taupe", "ratio": "wide" },
+        { "src": "assets/images/portfolio/kitchen-walnut.jpg", "caption": "Wariant kontrastowy — wędzony orzech i kwarcyt Taj Mahal", "ratio": "wide" },
+        { "src": "assets/images/details/det-island-travertine.jpg", "caption": "Zbliżenie na ryflowany bok wyspy i hokery bouclé", "ratio": "portrait" },
+        { "src": "assets/images/details/det-island-brass.jpg", "caption": "Inspiracja drewnianej wyspy z mosiężnymi zwisami", "ratio": "portrait" },
+        { "src": "assets/images/materials/mat-marble.jpg", "caption": "Rysunek naturalnych żył kwarcytu i bateria w kolorze brązu", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-stone.jpg", "caption": "Zestawienie kamieni naturalnych o matowym szlifie", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-wood.jpg", "caption": "Próbki dębu i ryflowanego orzecha dla zabudowy stolarskiej", "ratio": "landscape" },
+        { "src": "assets/images/portfolio/living-ivory-oak.jpg", "caption": "Relacja wyspy kuchennej z jadalnią i salonem", "ratio": "wide" }
+      ],
+      "related": ["projekt-01-natural-elegance", "projekt-04-charcoal-harmony", "projekt-08-serene-stone-spa"]
+    },
+    {
+      "id": "08",
+      "slug": "projekt-08-serene-stone-spa",
+      "code": "PROJEKT 08",
+      "title": "Serene Stone Spa",
+      "subtitle": "Prywatny salon kąpielowy z trawertynu i łukowymi lustrami",
+      "status": "Koncepcja / Inspiracja",
+      "categories": ["lazienki", "domy", "apartamenty"],
+      "primaryCategory": "Łazienki",
+      "style": "Warm Minimalism · Spa",
+      "layout": "standard",
+      "aspect": "16/9",
+      "featured": false,
+      "heroImage": "assets/images/portfolio/bathroom-spa.jpg",
+      "alt": "Serene Stone Spa — luksusowa łazienka z wolnostojącą matową wanną, trawertynowymi ścianami i drzewem oliwnym",
+      "summary": "Kojąca koncepcja łazienki zaprojektowanej jak kameralne spa: matowa wanna wolnostojąca, wielkoformatowy trawertyn, podwójna szafka z ryflowanego dębu oraz podświetlane lustra łukowe.",
+      "concept": [
+        "Strefa kąpielowa opiera się na spójności jednego dominującego materiału — szlifowanego trawertynu pokrywającego ściany i posadzkę. Dzięki ograniczeniu podziałów wnętrze zyskuje spokojny, architektoniczny oddech.",
+        "Naturalne światło sączące się przez mleczne przeszklenie i lekkie lniane zasłony miękko wydobywa fakturę kamienia. Wieczorem rolę tę przejmuje ukryta wnęka świetlna w suficie oraz ciepła poświata za lustrami.",
+        "Strefa umywalkowa równoważy prostotę kamiennego blatu ze zintegrowanymi misami, ryflowanym frontem dębowym i biżuteryjną armaturą podtynkową ze szczotkowanego mosiądzu."
+      ],
+      "palette": [
+        { "name": "Ivory", "hex": "#F5F2EC" },
+        { "name": "Roman Travertine", "hex": "#D6C7B4" },
+        { "name": "Limewash Sand", "hex": "#C5B7A5" },
+        { "name": "Natural Oak", "hex": "#9E7E58" },
+        { "name": "Brushed Brass", "hex": "#9B8159" }
+      ],
+      "materials": [
+        "Wielkoformatowe płyty z trawertynu matowego oraz tynk wapienny odporny na wilgoć",
+        "Matowa wanna wolnostojąca z konglomeratu kamiennego",
+        "Wodoodporny fornir dębowy o drobnym, pionowym ryflowaniu",
+        "Armatura podtynkowa i podłogowa w szczotkowanym mosiądzu / brązie",
+        "Lniane zasłony, bawełniane ręczniki i kamionkowe akcesoria"
+      ],
+      "inspirations": "Starożytne termy w minimalistycznej, współczesnej interpretacji — rytuał ciszy, wody i naturalnego światła.",
+      "details": [
+        "Dwa wysokie lustra w kształcie łuku z miękkim podświetleniem halo eliminują ostre cienie na twarzy.",
+        "Zintegrowane umywalki wykute w tym samym blacie ułatwiają utrzymanie czystości.",
+        "Strefa prysznica walk-in dyskretnie oddzielona jedną taflą bezramowego szkła.",
+        "Naturalny stołek dębowy i roślina w kamiennej donicy wprowadzają domowe ciepło."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/bathroom-spa.jpg", "caption": "Strefa kąpielowa — wanna wolnostojąca, trawertyn i światło dzienne", "ratio": "wide" },
+        { "src": "assets/images/portfolio/bathroom-vanity.jpg", "caption": "Podwójna strefa umywalkowa z ryflowanym dębem i lustrami LED", "ratio": "wide" },
+        { "src": "assets/images/details/det-bath-tub.jpg", "caption": "Detal wanny, baterii podłogowej i stołka dębowego", "ratio": "portrait" },
+        { "src": "assets/images/details/det-bath-mirror.jpg", "caption": "Łukowe lustro z ciepłym halo i alabastrowy kinkiet", "ratio": "portrait" },
+        { "src": "assets/images/materials/mat-metals.jpg", "caption": "Zbliżenie na podtynkową armaturę mosiężną i kamienny blat", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-stone.jpg", "caption": "Próbki trawertynu i wapienia do stref mokrych", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-ceramics.jpg", "caption": "Kamionka i neutralne dodatki dekoracyjne", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-wood.jpg", "caption": "Naturalne usłojenie dębu i orzecha", "ratio": "landscape" }
+      ],
+      "related": ["projekt-09-ivory-linen-suite", "projekt-07-travertine-kitchen", "projekt-01-natural-elegance"]
+    },
+    {
+      "id": "09",
+      "slug": "projekt-09-ivory-linen-suite",
+      "code": "PROJEKT 09",
+      "title": "Ivory Linen & Walnut Suite",
+      "subtitle": "Dwie odsłony sypialni: jasny poranny len oraz nastrojowy apartament",
+      "status": "Koncepcja / Inspiracja",
+      "categories": ["sypialnie", "apartamenty", "domy"],
+      "primaryCategory": "Sypialnie",
+      "style": "Serene Modern Luxury",
+      "layout": "wide",
+      "aspect": "16/9",
+      "featured": false,
+      "heroImage": "assets/images/portfolio/bedroom-ivory.jpg",
+      "alt": "Ivory Linen & Walnut Suite — spokojna minimalistyczna sypialnia z łóżkiem bouclé, ryflowaną ścianą dębową i zwisającą alabastrową lampą",
+      "summary": "Sypialnia zaprojektowana wokół jakości odpoczynku: warstwowy len, ryflowane drewno, miękkie rozproszone światło alabastru i naturalna akustyka tkanin.",
+      "concept": [
+        "W pierwszej, jasnej odsłonie główną rolę gra światło poranne przefiltrowane przez pełnowysokościowe zasłony z woalu i lnu. Ryflowana lamperia z naturalnego dębu otula strefę łóżka i integruje lewitujące szafki nocne.",
+        "Druga odsłona to bardziej kameralny apartament z panoramicznym oknem: głęboki panel orzechowy obwiedziony delikatną poświatą LED, trawertynowy stolik cylindryczny i fotel bouclé do wieczornej lektury.",
+        "Obie propozycje łączy konsekwentne wyciszenie bodźców, brak zbędnych dekoracji oraz przyjemne w dotyku, naturalne materiały."
+      ],
+      "palette": [
+        { "name": "Warm White", "hex": "#FFFFFF" },
+        { "name": "Ivory", "hex": "#F5F2EC" },
+        { "name": "Sand", "hex": "#D6C7B4" },
+        { "name": "Taupe", "hex": "#A99B8B" },
+        { "name": "Dark Brown", "hex": "#51473F" }
+      ],
+      "materials": [
+        "Niskie łóżko tapicerowane tkaniną bouclé lub wełną w kolorze taupe",
+        "Ryflowana okładzina dębowa oraz gładki fornir orzechowy (wariant II)",
+        "Tynk wapienny (limewash) w ciepłym, piaskowym odcieniu",
+        "Deska dębowa i klasyczna jodełka z dużym dywanem wełniano-jutowym",
+        "Oprawy z naturalnego alabastru, trawertynu i lnianych abażurów"
+      ],
+      "inspirations": "Minimalistyczne apartamenty hotelowe i filozofia slow living — wnętrze, które naturalnie zwalnia tempo pod koniec dnia.",
+      "details": [
+        "Alabastrowa kula zawieszona nisko przy łóżku uwalnia blat szafki nocnej.",
+        "Podwieszane szafki nocne ułatwiają utrzymanie czystości i dodają lekkości.",
+        "Szyny zasłonowe ukryte w suficie optycznie podwyższają pomieszczenie.",
+        "Trzystopniowe oświetlenie (obrys LED, lampki nocne, delikatny plafon) dopasowuje nastrój."
+      ],
+      "gallery": [
+        { "src": "assets/images/portfolio/bedroom-ivory.jpg", "caption": "Wariant I — poranna sypialnia w jasnym dębie i kości słoniowej", "ratio": "wide" },
+        { "src": "assets/images/portfolio/bedroom-suite.jpg", "caption": "Wariant II — wieczorowy apartament z panelem z orzecha", "ratio": "wide" },
+        { "src": "assets/images/details/det-bedroom-lamp.jpg", "caption": "Detal alabastrowej lampy, szafki nocnej i ryflowanego dębu", "ratio": "portrait" },
+        { "src": "assets/images/portfolio/attic-lounge.jpg", "caption": "Pokrewna strefa relaksu w naturalnym drewnie i lnie", "ratio": "wide" },
+        { "src": "assets/images/portfolio/bathroom-spa.jpg", "caption": "Prywatna łazienka spa utrzymana w tej samej palecie", "ratio": "wide" },
+        { "src": "assets/images/materials/mat-textiles.jpg", "caption": "Warstwowanie naturalnego lnu, dzianiny wełnianej i juty", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-wood.jpg", "caption": "Porównanie jasnego dębu i ciemnego orzecha", "ratio": "landscape" },
+        { "src": "assets/images/materials/mat-ceramics.jpg", "caption": "Ręcznie formowana ceramika w naturalnym świetle", "ratio": "landscape" }
+      ],
+      "related": ["projekt-08-serene-stone-spa", "projekt-06-timber-attic-retreat", "projekt-02-walnut-sanctuary"]
+    }
+  ],
+  "detailsGallery": [
+    { "src": "assets/images/details/det-pebble-lamps.jpg", "title": "Rzeźbiarskie światło", "caption": "Asymetryczne oprawy o kamiennej fakturze i rytm lameli dębowych · Inspiracja", "ratio": "portrait" },
+    { "src": "assets/images/details/det-fireplace-ivory.jpg", "title": "Monolit kominka", "caption": "Jasny kamień naturalny i narożne palenisko w strefie dziennej · Inspiracja", "ratio": "portrait" },
+    { "src": "assets/images/details/det-table-organic.jpg", "title": "Forma organiczna", "caption": "Niski stolik z szlifowanego wapienia w towarzystwie oliwki · Inspiracja", "ratio": "landscape" },
+    { "src": "assets/images/details/det-bath-mirror.jpg", "title": "Łuk i poświata LED", "caption": "Minimalistyczne lustro łukowe, mosiądz i ryflowany dąb · Inspiracja", "ratio": "portrait" },
+    { "src": "assets/images/details/det-dining-arch.jpg", "title": "Oś widokowa", "caption": "Łukowe przejście w tynku wapiennym prowadzące do holu · Inspiracja", "ratio": "portrait" },
+    { "src": "assets/images/details/det-bedroom-lamp.jpg", "title": "Światło alabastru", "caption": "Delikatny zwis nad podwieszaną szafką dębową · Inspiracja", "ratio": "portrait" },
+    { "src": "assets/images/details/det-terrace-olive.jpg", "title": "Wnętrze i ogród", "caption": "Drzewo oliwne w kamiennej donicy widoczne z salonu · Inspiracja", "ratio": "portrait" },
+    { "src": "assets/images/details/det-fireplace-charcoal.jpg", "title": "Ciepło w graficie", "caption": "Antracytowa bryła kominka złagodzona linią LED 2700K · Inspiracja", "ratio": "portrait" }
+  ]
+}

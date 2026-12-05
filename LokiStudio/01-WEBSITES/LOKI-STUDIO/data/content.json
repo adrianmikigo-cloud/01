@@ -1,0 +1,299 @@
+{
+  "brand": {
+    "name": "LOKI STUDIO",
+    "subtitle": "ARANŻACJA WNĘTRZ",
+    "tagline": "Projektujemy przestrzenie, które mają charakter.",
+    "motto": "Piękno tkwi w szczegółach. Komfort zaczyna się od dobrego projektu.",
+    "description": "Projektujemy wnętrza dopasowane do Twojego stylu życia. Łączymy estetykę, funkcjonalność i starannie dobrane materiały.",
+    "styleKeywords": [
+      "Modern Luxury",
+      "Warm Minimalism",
+      "Natural Materials",
+      "Minimalist Architecture",
+      "Editorial Design"
+    ]
+  },
+  "contact": {
+    "isPlaceholder": true,
+    "notice": "Dane firmy poniżej są szablonem do łatwej edycji w pliku data/content.json. Nie zawierają fikcyjnych danych adresowych ani numerów telefonu.",
+    "email": "",
+    "emailPlaceholder": "[adres e-mail studia — do uzupełnienia w data/content.json]",
+    "phone": "",
+    "phonePlaceholder": "[numer telefonu — do uzupełnienia w data/content.json]",
+    "address": "[adres pracowni / miasto — do uzupełnienia w data/content.json]",
+    "hours": "[godziny spotkań — np. pon.–pt., po wcześniejszym umówieniu]",
+    "area": "Projekty stacjonarne i online — zakres do uzupełnienia",
+    "social": [
+      { "label": "Instagram", "handle": "[@lokistudio — do uzupełnienia]", "url": "" },
+      { "label": "Pinterest", "handle": "[Loki Studio — do uzupełnienia]", "url": "" },
+      { "label": "Behance", "handle": "[Loki Studio — do uzupełnienia]", "url": "" }
+    ]
+  },
+  "heroSlides": [
+    {
+      "index": "01",
+      "eyebrow": "EDYCJA KONCEPCYJNA · SALON & KUCHNIA",
+      "title": "Tworzymy przestrzenie, w których chce się żyć.",
+      "description": "Projektujemy wnętrza dopasowane do Twojego stylu życia. Łączymy estetykę, funkcjonalność i starannie dobrane materiały.",
+      "image": "assets/images/hero/hero-01.jpg",
+      "alt": "Jasny minimalistyczny salon w odcieniach kości słoniowej i naturalnego dębu z otwartą kuchnią, ryflowaną wyspą z trawertynu i kominkiem",
+      "caption": "Koncepcja 01 — Natural Elegance · Ivory & Dąb",
+      "projectLink": "projects/projekt-01-natural-elegance.html"
+    },
+    {
+      "index": "02",
+      "eyebrow": "WARM MINIMALISM · ŚWIATŁO I FORMA",
+      "title": "Harmonia ciepłego kamienia i rzeźbiarskiego światła.",
+      "description": "Organiczne oprawy, matowy trawertyn i subtelne akcenty terakoty budują wnętrze, które wycisza o każdej porze dnia.",
+      "image": "assets/images/hero/hero-02.jpg",
+      "alt": "Ciepły salon z rzeźbiarskimi lampami w formie kamieni, monolitycznymi stolikami z trawertynu, lamelami dębowymi i akcentem terakoty",
+      "caption": "Koncepcja 03 — Terracotta & Pebble · Inspiracja",
+      "projectLink": "projects/projekt-03-terracotta-warmth.html"
+    },
+    {
+      "index": "03",
+      "eyebrow": "CONTEMPORARY LUXURY · ORZECH I OLIWKA",
+      "title": "Szlachetne kontrasty zakorzenione w naturze.",
+      "description": "Głęboki orzech amerykański, wapienny tynk w odcieniu oliwki i organiczny kamień tworzą ponadczasowy charakter strefy dziennej.",
+      "image": "assets/images/hero/hero-03.jpg",
+      "alt": "Elegancki salon z panelem z ciemnego orzecha, oliwkową zabudową kuchenną, kominkiem i organicznym kamiennym stolikiem kawowym",
+      "caption": "Koncepcja 02 — Walnut & Olive Sanctuary · Inspiracja",
+      "projectLink": "projects/projekt-02-walnut-sanctuary.html"
+    },
+    {
+      "index": "04",
+      "eyebrow": "ARCHITEKTURA WNĘTRZ · OTWARTA PRZESTRZEŃ",
+      "title": "Płynne przejście między domem a ogrodem.",
+      "description": "Naturalny wapień, smukłe przeszklenia i śródziemnomorski spokój dziedzińca powiększają codzienną strefę relaksu.",
+      "image": "assets/images/hero/hero-04.jpg",
+      "alt": "Nowoczesny minimalistyczny dom z otwartym przeszkleniem na kamienny taras z drzewem oliwnym i drewnianymi meblami wypoczynkowymi",
+      "caption": "Koncepcja — Courtyard Pavilion · Inspiracja",
+      "projectLink": "pages/projekty.html?kategoria=domy"
+    },
+    {
+      "index": "05",
+      "eyebrow": "PRYWATNY AZYL · DREWNO I ZACHÓD SŁOŃCA",
+      "title": "Piękno tkwi w szczegółach i proporcjach.",
+      "description": "Poddasze wyłożone naturalnym dębem, ukryte linie światła i miękkie sploty lnu zamieniają skosy w miejsce prawdziwego odpoczynku.",
+      "image": "assets/images/hero/hero-05.jpg",
+      "alt": "Przytulne drewniane poddasze z widocznymi krokwiami dębowymi, trójkątnym oknem z widokiem na zachód słońca i niską strefą wypoczynku z lnu",
+      "caption": "Koncepcja 06 — Timber Attic Retreat · Inspiracja",
+      "projectLink": "projects/projekt-06-timber-attic-retreat.html"
+    }
+  ],
+  "studio": {
+    "heading": "Projektowanie zaczyna się od zrozumienia przestrzeni.",
+    "paragraphs": [
+      "LOKI STUDIO to miejsce, w którym pomysły spotykają się z estetyką i funkcjonalnością. Wierzymy, że dobrze zaprojektowane wnętrze powinno odpowiadać na potrzeby domowników, a jednocześnie zachwycać detalami.",
+      "Każdy projekt traktujemy indywidualnie. Zwracamy uwagę na proporcje, światło, faktury i materiały. Tworzymy przestrzenie ponadczasowe, komfortowe i pełne charakteru."
+    ],
+    "pillars": [
+      {
+        "num": "01",
+        "title": "Proporcje i cisza formy",
+        "text": "Zanim wybierzemy pierwszy materiał, badamy osie widokowe, rytm ścian i ergonomię codziennych ścieżek. Spokojna architektura nie męczy wzroku i pięknie się starzeje."
+      },
+      {
+        "num": "02",
+        "title": "Światło jako materiał",
+        "text": "Projektujemy jednocześnie dla światła dziennego i wieczornego nastroju. Łączymy naturalne przeszklenia z warstwowym oświetleniem pośrednim, architektonicznym i dekoracyjnym."
+      },
+      {
+        "num": "03",
+        "title": "Autentyczne faktury",
+        "text": "Stawiamy na materiały, które są przyjemne w dotyku: szczotkowany dąb, orzech, matowy trawertyn, mineralne tynki, len, wełnę bouclé oraz szlachetne metale."
+      },
+      {
+        "num": "04",
+        "title": "Komfort bez kompromisów",
+        "text": "Luksus rozumiemy jako codzienną wygodę — intuicyjne przechowywanie, wyciszoną akustykę, trwałe wykończenia i rozwiązania dopasowane do realnego rytmu domu."
+      }
+    ],
+    "manifestoQuotes": [
+      "Mniej hałasu wizualnego. Więcej światła i oddechu.",
+      "Materiały mają nie tylko wyglądać — mają budzić spokój w dotyku.",
+      "Ponadczasowość wygrywa z chwilową modą.",
+      "Każdy detal jest częścią większej kompozycji."
+    ]
+  },
+  "process": [
+    {
+      "num": "01",
+      "title": "ROZMOWA",
+      "subtitle": "Poznanie potrzeb i charakteru miejsca",
+      "short": "Poznajemy potrzeby, oczekiwania i styl życia klienta.",
+      "detail": "Rozpoczynamy od uważnego wywiadu, analizy rzutów lub wizyty w przestrzeni oraz określenia oczekiwań funkcjonalnych, estetycznych i budżetowych. To moment, w którym powstaje solidny brief projektowy.",
+      "deliverables": [
+        "Brief funkcjonalny i ankieta stylu życia",
+        "Analiza potencjału i uwarunkowań przestrzeni",
+        "Ustalenie harmonogramu i zakresu współpracy"
+      ],
+      "image": "assets/images/portfolio/attic-study-builtin.jpg",
+      "icon": "dialogue"
+    },
+    {
+      "num": "02",
+      "title": "KONCEPCJA",
+      "subtitle": "Układ funkcjonalny i kierunek wizualny",
+      "short": "Tworzymy kierunek stylistyczny, inspiracje i pierwsze rozwiązania.",
+      "detail": "Opracowujemy warianty układu funkcjonalnego 2D, moodboardy kolorystyczno-materiałowe oraz spójną narrację estetyczną. Ustalamy strefy dzienne, komunikację i kluczowe akcenty architektoniczne.",
+      "deliverables": [
+        "Warianty układów funkcjonalnych (rzuty 2D)",
+        "Tablice inspiracji i kierunek kolorystyczny",
+        "Wstępna koncepcja brył, zabudów i światła"
+      ],
+      "image": "assets/images/portfolio/living-terracotta-pebble.jpg",
+      "icon": "concept"
+    },
+    {
+      "num": "03",
+      "title": "PROJEKT",
+      "subtitle": "Wizualizacje, materiały i dokumentacja",
+      "short": "Dopracowujemy układ, materiały, kolory i oświetlenie.",
+      "detail": "Przekładamy zatwierdzoną koncepcję na fotorealistyczne wizualizacje 3D, precyzyjne rysunki wykonawcze oraz kompletne zestawienia materiałowe i wyposażenia gotowe do wycen oraz realizacji.",
+      "deliverables": [
+        "Fotorealistyczne wizualizacje 3D kluczowych ujęć",
+        "Dobór konkretnych okładzin, mebli, lamp i armatury",
+        "Rysunki techniczne dla wykonawców i stolarzy"
+      ],
+      "image": "assets/images/materials/mat-wood.jpg",
+      "icon": "blueprint"
+    },
+    {
+      "num": "04",
+      "title": "REALIZACJA",
+      "subtitle": "Spójność detali na etapie wdrożenia",
+      "short": "Przygotowujemy finalne rozwiązania i dbamy o spójność całej aranżacji.",
+      "detail": "Wspieramy w doprecyzowaniu detali wykończeniowych, zestawianiu próbek na żywo i końcowej stylizacji przestrzeni — tak, aby efekt końcowy zachował charakter i harmonię projektu.",
+      "deliverables": [
+        "Konsultacje techniczne i weryfikacja próbek",
+        "Zestawienie zakupowe i kolejność prac",
+        "Wskazówki stylizacji, tkanin i oświetlenia"
+      ],
+      "image": "assets/images/portfolio/living-ivory-oak.jpg",
+      "icon": "finish"
+    }
+  ],
+  "materials": [
+    {
+      "id": "wood",
+      "name": "Drewno",
+      "latin": "Dąb szczotkowany · Orzech wędzony",
+      "group": "Okładziny i stolarstwo",
+      "swatch": "#B89974",
+      "description": "Naturalne usłojenie dębu i głębia orzecha wprowadzają ciepło, rytm lameli i akustyczny komfort.",
+      "finish": "Matowy olej naturalny, ryflowanie pionowe, fornir naturalny",
+      "image": "assets/images/materials/mat-wood.jpg"
+    },
+    {
+      "id": "stone",
+      "name": "Kamień",
+      "latin": "Trawertyn rzymski · Wapień · Piaskowiec",
+      "group": "Monolity i ściany",
+      "swatch": "#D6C7B4",
+      "description": "Porowaty trawertyn i szlifowany wapień nadają wyspom, kominkom i łazienkom rzeźbiarską szlachetność.",
+      "finish": "Szlif matowy (honed), otwarte pory lub żywicowanie, groszkowanie",
+      "image": "assets/images/materials/mat-stone.jpg"
+    },
+    {
+      "id": "marble",
+      "name": "Marmur",
+      "latin": "Kwarcyt Taj Mahal · Calacatta Warm",
+      "group": "Blaty i akcenty",
+      "swatch": "#E5DDD0",
+      "description": "Subtelne, miękkie użylenie w tonacji kości słoniowej i taupe staje się naturalnym obrazem w kuchni i łazience.",
+      "finish": "Satynowy mat (leathered / honed), fazowane krawędzie",
+      "image": "assets/images/materials/mat-marble.jpg"
+    },
+    {
+      "id": "concrete",
+      "name": "Beton architektoniczny",
+      "latin": "Mikrocement · Tynk wapienny",
+      "group": "Powierzchnie ciągłe",
+      "swatch": "#5C5852",
+      "description": "Bezspoinowe, mineralne powierzchnie w odcieniach ciepłego grafitu i greige budują architektoniczne tło dla światła.",
+      "finish": "Przecierka ręczna, jedwabisty mat, impregnacja hydrofobowa",
+      "image": "assets/images/materials/mat-concrete.jpg"
+    },
+    {
+      "id": "textiles",
+      "name": "Tkaniny",
+      "latin": "Bouclé · Len belgijski · Wełna · Juta",
+      "group": "Tapicerka i miękkość",
+      "swatch": "#D9CEBE",
+      "description": "Warstwowe sploty naturalnych włókien ocieplają minimalizm, poprawiają akustykę i zapraszają do odpoczynku.",
+      "finish": "Gruby splot bouclé, prany len, ręcznie tkana juta",
+      "image": "assets/images/materials/mat-textiles.jpg"
+    },
+    {
+      "id": "metals",
+      "name": "Metale",
+      "latin": "Mosiądz szczotkowany · Brąz · Stal",
+      "group": "Armatura i detale",
+      "swatch": "#9C8462",
+      "description": "Biżuteryjne wykończenie wnętrza — subtelne baterie, uchwyty i oprawy świetlne bez agresywnego połysku.",
+      "finish": "Szczotkowany mosiądz, patynowany brąz, satynowy chrom",
+      "image": "assets/images/materials/mat-metals.jpg"
+    },
+    {
+      "id": "ceramics",
+      "name": "Ceramika",
+      "latin": "Kamionka · Rękodzieło · Matowy gres",
+      "group": "Dekoracje i płytki",
+      "swatch": "#EDE7DC",
+      "description": "Organiczne naczynia, matowa kamionka i wielkoformatowe płyty ceramiczne dopełniają architektoniczną ciszę.",
+      "finish": "Nieszkliwiony biskwit, szkliwo satynowe, faktura piasku",
+      "image": "assets/images/materials/mat-ceramics.jpg"
+    },
+    {
+      "id": "colors",
+      "name": "Naturalne kolory",
+      "latin": "Ivory · Sand · Terakota · Oliwka",
+      "group": "Paleta chromatyczna",
+      "swatch": "#B4704E",
+      "description": "Spokojna baza barw ziemi wzbogacona wyważonymi akcentami palonej gliny, zgaszonej oliwki lub łupkowego błękitu.",
+      "finish": "Farby wapienne i głęboko matowe emulsje mineralne",
+      "image": "assets/images/materials/mat-colors.jpg"
+    }
+  ],
+  "colorSwatches": [
+    { "id": "ivory", "name": "Ivory", "hex": "#F5F2EC", "role": "Baza świetlna · Ściany i sufity" },
+    { "id": "warm-white", "name": "Warm White", "hex": "#FFFFFF", "role": "Czysty akcent · Tekstylia i światło" },
+    { "id": "sand", "name": "Sand", "hex": "#D6C7B4", "role": "Ciepły piasek · Kamień i drewno" },
+    { "id": "taupe", "name": "Taupe", "hex": "#A99B8B", "role": "Spokojna głębia · Zabudowy" },
+    { "id": "dark-brown", "name": "Dark Brown", "hex": "#51473F", "role": "Szlachetny kontrast · Orzech i brąz" },
+    { "id": "charcoal", "name": "Charcoal", "hex": "#292824", "role": "Rama architektoniczna · Detale" },
+    { "id": "olive", "name": "Muted Olive", "hex": "#5C604D", "role": "Akcent natury · Fronty i tekstylia" },
+    { "id": "terracotta", "name": "Warm Clay", "hex": "#B46B49", "role": "Akcent ciepła · Ceramika i tkaniny" }
+  ],
+  "faq": [
+    {
+      "q": "Jak wygląda współpraca ze studiem?",
+      "a": "Współpracę dzielimy na cztery przejrzyste etapy: rozmowę i brief, koncepcję funkcjonalno-stylistyczną, szczegółowy projekt z wizualizacjami 3D i doborem materiałów oraz wsparcie na etapie realizacji. Na każdym kroku wspólnie akceptujemy kluczowe decyzje."
+    },
+    {
+      "q": "Od czego zaczyna się projekt?",
+      "a": "Pierwszym krokiem jest wysłanie krótkiego zapytania przez formularz kontaktowy (rodzaj przestrzeni, przybliżony metraż, oczekiwany termin i ulubiony kierunek estetyczny). Następnie umawiamy rozmowę wstępną i przygotowujemy indywidualną propozycję zakresu prac."
+    },
+    {
+      "q": "Czy można zaprojektować tylko jedno pomieszczenie?",
+      "a": "Tak. Realizujemy zarówno kompleksowe projekty całych mieszkań i domów, jak i opracowania pojedynczych, wymagających stref — takich jak kuchnia z wyspą, salon z jadalnią, łazienka spa, sypialnia czy poddasze."
+    },
+    {
+      "q": "Czy pomagacie w wyborze materiałów?",
+      "a": "Tak — dobór materiałów to fundament naszych projektów. Przygotowujemy spójne zestawienia podłóg, kamienia, płytek, fornirów, farb, tkanin, armatury i opraw oświetleniowych wraz z próbkami, aby wszystkie faktury harmonijnie ze sobą współgrały."
+    },
+    {
+      "q": "Jak długo trwa przygotowanie projektu?",
+      "a": "Czas opracowania zależy od metrażu i wybranego zakresu (koncepcja vs. projekt kompleksowy z rysunkami wykonawczymi). Dla pojedynczego pomieszczenia jest to zazwyczaj kilka tygodni, a dla całego domu lub apartamentu — od kilku tygodni do paru miesięcy. Dokładny harmonogram ustalamy przed startem."
+    },
+    {
+      "q": "Czy można zamówić konsultację?",
+      "a": "Oczywiście. Oferujemy jednorazowe konsultacje projektowe dla osób, które potrzebują wsparcia w układzie funkcjonalnym, wyborze kolorystyki, oświetlenia, materiałów lub oceny potencjału nieruchomości przed zakupem."
+    },
+    {
+      "q": "Czy prezentowane na stronie projekty to gotowe realizacje?",
+      "a": "Wszystkie projekty prezentowane obecnie w portfolio są projektami koncepcyjnymi i inspiracjami studyjnymi LOKI STUDIO — wyraźnie oznaczonymi jako „Koncepcja / Inspiracja”. Pokazują nasz język estetyczny, pracę ze światłem oraz podejście do materiałów."
+    }
+  ]
+}
