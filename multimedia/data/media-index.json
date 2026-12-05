@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T14:48:50.161Z",
+  "generatedAt": "2026-12-05T14:50:12.496Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 793,
-    "totalProjects": 111,
-    "totalBytes": 687297224,
-    "totalSizeFormatted": "655 MB",
+    "totalFiles": 823,
+    "totalProjects": 112,
+    "totalBytes": 736537975,
+    "totalSizeFormatted": "702 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -36,7 +36,7 @@
       "www32",
       "www33"
     ],
-    "duplicatesSkippedCount": 152,
+    "duplicatesSkippedCount": 154,
     "duplicatesSkipped": [
       {
         "skippedPath": "BielonIMG/1.jpg",
@@ -91,6 +91,12 @@
         "originalPath": "bielon-fighter/docs/9.jpg",
         "sha1": "8d6e76deacc0",
         "sizeBytes": 18346
+      },
+      {
+        "skippedPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/03_CINEMATIC_CROP_IN_start.jpg",
+        "originalPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/01_SLOW_CINEMATIC_ZOOM_IN_start.jpg",
+        "sha1": "8c28c99c9ff5",
+        "sizeBytes": 645208
       },
       {
         "skippedPath": "g001/APPAREL/MOCKUPS/03_mockup_hoodie_studio_front.jpg",
@@ -151,6 +157,12 @@
         "originalPath": "g001/SOCIAL_MEDIA/FACEBOOK/01_fb_avatar_profilowy_1080x1080.jpg",
         "sha1": "a0fde60f2678",
         "sizeBytes": 53478
+      },
+      {
+        "skippedPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+        "originalPath": "CINEMATIC_ANIMATIONS_10_SHOTS/00_SOURCE_original.jpg",
+        "sha1": "5b7f9448e280",
+        "sizeBytes": 454095
       },
       {
         "skippedPath": "IMAGE-STUDIO/public/projects/warsaw-city-centre/3d-animation/04_STYLIZED_3D_ANIMATION_4K.png",
@@ -220,7 +232,7 @@
       },
       {
         "skippedPath": "IMAGE-STUDIO/public/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
-        "originalPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+        "originalPath": "CINEMATIC_ANIMATIONS_10_SHOTS/00_SOURCE_original.jpg",
         "sha1": "5b7f9448e280",
         "sizeBytes": 454095
       },
@@ -940,7 +952,7 @@
       },
       {
         "skippedPath": "WARSAW_4K_STYLES/00_SOURCE_original.jpg",
-        "originalPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+        "originalPath": "CINEMATIC_ANIMATIONS_10_SHOTS/00_SOURCE_original.jpg",
         "sha1": "5b7f9448e280",
         "sizeBytes": 454095
       },
@@ -965,10 +977,10 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 164,
+      "PHOTOGRAPHY": 184,
       "GRAPHIC DESIGN": 333,
       "DIGITAL ART": 29,
-      "VIDEO": 65,
+      "VIDEO": 75,
       "MUSIC & AUDIO": 38,
       "ANIMATION": 2,
       "LOGOS & BRANDING": 84,
@@ -979,10 +991,10 @@
     },
     "formatCounts": {
       "PDF": 8,
-      "JPG": 210,
+      "JPG": 230,
       "MD": 23,
       "PNG": 207,
-      "MP4": 67,
+      "MP4": 77,
       "TXT": 57,
       "SVG": 126,
       "PSD": 4,
@@ -992,8 +1004,8 @@
     },
     "mediaTypeCounts": {
       "document": 88,
-      "image": 596,
-      "video": 67,
+      "image": 616,
+      "video": 77,
       "design": 4,
       "audio": 38
     }
@@ -1394,6 +1406,103 @@
         "m_ca988c6bd863",
         "m_33f8cfe4fe86",
         "m_690cb98e6a0e"
+      ]
+    },
+    {
+      "id": "proj_54707ae0fd",
+      "title": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "sourceDir": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/CINEMATIC_ANIMATIONS_10_SHOTS",
+      "description": "10 separate Full HD (1920 × 1080, 16:9, 24 fps, 7.0 s) cinematic camera movement clips generated from the repository's Warsaw City Centre aerial photograph (WARSAW4KSTYLES/00SOURCEoriginal.jpg and its 4K 16:9 master WARSAW4KSTYLES/01ORIGINALPHOTOREALISTIC4K.png).",
+      "fileCount": 12,
+      "totalBytes": 40435325,
+      "totalSizeFormatted": "39 MB",
+      "categories": [
+        "PHOTOGRAPHY",
+        "VIDEO"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image",
+        "video"
+      ],
+      "filterGroups": [
+        "images",
+        "videos"
+      ],
+      "extensions": [
+        "JPG",
+        "MP4"
+      ],
+      "lastModified": "2026-12-05T14:26:43Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_999a9f1a3da5.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_999a9f1a3da5",
+      "assetIds": [
+        "m_999a9f1a3da5",
+        "m_dd0c6be91c8c",
+        "m_422b0dc57f87",
+        "m_860aa87df773",
+        "m_412153089ff9",
+        "m_c7c838dd6035",
+        "m_472b5d41c908",
+        "m_2dcd6d54b5ee",
+        "m_a34e2c36b1bb",
+        "m_d19fbf78a6ac",
+        "m_b848b0efa032",
+        "m_8e265e8ad7f7"
+      ]
+    },
+    {
+      "id": "proj_51f4a0a9a9",
+      "title": "CINEMATIC_ANIMATIONS_10_SHOTS — frames",
+      "sourceDir": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "description": "Katalog źródłowy CINEMATIC_ANIMATIONS_10_SHOTS/frames — 19 plików (JPG) o łącznym rozmiarze 8.8 MB.",
+      "fileCount": 19,
+      "totalBytes": 9259521,
+      "totalSizeFormatted": "8.8 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-05T14:26:43Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_f256d558de00.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_f256d558de00",
+      "assetIds": [
+        "m_f256d558de00",
+        "m_4c711aba8225",
+        "m_6a144e0ba996",
+        "m_2d571d1e52be",
+        "m_11f4016f32d4",
+        "m_4a08affb0a76",
+        "m_8964cd62d231",
+        "m_61698d8c9eb5",
+        "m_530618324a6e",
+        "m_9b19fb5b946c",
+        "m_d523da4ee476",
+        "m_a150ba597c52",
+        "m_20a102aef981",
+        "m_0d03d0880149",
+        "m_4bc9c64d54af",
+        "m_48cd90010198",
+        "m_81257790e182",
+        "m_57ad67a6274b",
+        "m_a9661129fade"
       ]
     },
     {
@@ -2327,7 +2436,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T14:48:18.421Z",
+      "lastModified": "2026-12-05T14:49:38.808Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -2892,38 +3001,6 @@
       "coverAssetId": "m_c50c92d5c9cd",
       "assetIds": [
         "m_c50c92d5c9cd"
-      ]
-    },
-    {
-      "id": "proj_8863306b84",
-      "title": "IMAGE-STUDIO — app · projects · warsaw city centre · source",
-      "sourceDir": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source",
-      "rootFolder": "IMAGE-STUDIO",
-      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/source",
-      "description": "Katalog źródłowy IMAGE-STUDIO/app/projects/warsaw-city-centre/source — 1 plik (JPG) o łącznym rozmiarze 443 KB.",
-      "fileCount": 1,
-      "totalBytes": 454095,
-      "totalSizeFormatted": "443 KB",
-      "categories": [
-        "PHOTOGRAPHY"
-      ],
-      "primaryCategory": "PHOTOGRAPHY",
-      "mediaTypes": [
-        "image"
-      ],
-      "filterGroups": [
-        "images"
-      ],
-      "extensions": [
-        "JPG"
-      ],
-      "lastModified": "2026-12-05T12:31:09Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_5d4f20b6ee35.webp",
-      "coverMediaType": "image",
-      "coverExt": "jpg",
-      "coverAssetId": "m_5d4f20b6ee35",
-      "assetIds": [
-        "m_5d4f20b6ee35"
       ]
     },
     {
@@ -4886,7 +4963,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T14:48:19.003Z",
+      "lastModified": "2026-12-05T14:49:39.261Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -6975,6 +7052,997 @@
       ],
       "projectId": "proj_3070ccf4d1",
       "projectTitle": "BIELONS002"
+    },
+    {
+      "id": "m_999a9f1a3da5",
+      "title": "SOURCE original",
+      "fileName": "00_SOURCE_original.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/00_SOURCE_original.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/00_SOURCE_original.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/00_SOURCE_original.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/00_SOURCE_original.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 454095,
+      "sizeFormatted": "443 KB",
+      "sha1": "5b7f9448e280",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_999a9f1a3da5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_999a9f1a3da5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1780,
+        "height": 1186,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_dd0c6be91c8c",
+      "title": "SLOW CINEMATIC ZOOM IN",
+      "fileName": "01_SLOW_CINEMATIC_ZOOM_IN.mp4",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/01_SLOW_CINEMATIC_ZOOM_IN.mp4",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/01_SLOW_CINEMATIC_ZOOM_IN.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/01_SLOW_CINEMATIC_ZOOM_IN.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/01_SLOW_CINEMATIC_ZOOM_IN.mp4",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 4524508,
+      "sizeFormatted": "4.3 MB",
+      "sha1": "3f2e0df7f1c3",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_dd0c6be91c8c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_dd0c6be91c8c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 7,
+        "bitrateKbps": 5170,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_422b0dc57f87",
+      "title": "EXTREME DETAIL ZOOM",
+      "fileName": "02_EXTREME_DETAIL_ZOOM.mp4",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/02_EXTREME_DETAIL_ZOOM.mp4",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/02_EXTREME_DETAIL_ZOOM.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/02_EXTREME_DETAIL_ZOOM.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/02_EXTREME_DETAIL_ZOOM.mp4",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 2949496,
+      "sizeFormatted": "2.8 MB",
+      "sha1": "ccffcbf36890",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_422b0dc57f87.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_422b0dc57f87.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 7,
+        "bitrateKbps": 3370,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_860aa87df773",
+      "title": "CINEMATIC CROP IN",
+      "fileName": "03_CINEMATIC_CROP_IN.mp4",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/03_CINEMATIC_CROP_IN.mp4",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/03_CINEMATIC_CROP_IN.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/03_CINEMATIC_CROP_IN.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/03_CINEMATIC_CROP_IN.mp4",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 4431424,
+      "sizeFormatted": "4.2 MB",
+      "sha1": "2d4f64b209e3",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_860aa87df773.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_860aa87df773.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 7,
+        "bitrateKbps": 5064,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_412153089ff9",
+      "title": "DOLLY IN CAMERA",
+      "fileName": "04_DOLLY_IN_CAMERA.mp4",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/04_DOLLY_IN_CAMERA.mp4",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/04_DOLLY_IN_CAMERA.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/04_DOLLY_IN_CAMERA.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/04_DOLLY_IN_CAMERA.mp4",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 4294150,
+      "sizeFormatted": "4.1 MB",
+      "sha1": "2321c557e2a9",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_412153089ff9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_412153089ff9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 7,
+        "bitrateKbps": 4907,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_c7c838dd6035",
+      "title": "CINEMATIC PAN",
+      "fileName": "05_CINEMATIC_PAN.mp4",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/05_CINEMATIC_PAN.mp4",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/05_CINEMATIC_PAN.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/05_CINEMATIC_PAN.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/05_CINEMATIC_PAN.mp4",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 2731237,
+      "sizeFormatted": "2.6 MB",
+      "sha1": "b8678bcad8d5",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_c7c838dd6035.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c7c838dd6035.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 7,
+        "bitrateKbps": 3121,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_472b5d41c908",
+      "title": "TILT UP",
+      "fileName": "06_TILT_UP.mp4",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/06_TILT_UP.mp4",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/06_TILT_UP.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/06_TILT_UP.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/06_TILT_UP.mp4",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 2942610,
+      "sizeFormatted": "2.8 MB",
+      "sha1": "97af27228d24",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_472b5d41c908.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_472b5d41c908.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 7,
+        "bitrateKbps": 3362,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_2dcd6d54b5ee",
+      "title": "WINDOW FOCUS",
+      "fileName": "07_WINDOW_FOCUS.mp4",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/07_WINDOW_FOCUS.mp4",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/07_WINDOW_FOCUS.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/07_WINDOW_FOCUS.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/07_WINDOW_FOCUS.mp4",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 4071647,
+      "sizeFormatted": "3.9 MB",
+      "sha1": "fd4dabf684c6",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_2dcd6d54b5ee.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2dcd6d54b5ee.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 7,
+        "bitrateKbps": 4653,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_a34e2c36b1bb",
+      "title": "2 5D PARALLAX",
+      "fileName": "08_2_5D_PARALLAX.mp4",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/08_2_5D_PARALLAX.mp4",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/08_2_5D_PARALLAX.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/08_2_5D_PARALLAX.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/08_2_5D_PARALLAX.mp4",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 5203307,
+      "sizeFormatted": "5.0 MB",
+      "sha1": "6052ce5ccfe5",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_a34e2c36b1bb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a34e2c36b1bb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 7,
+        "bitrateKbps": 5946,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_d19fbf78a6ac",
+      "title": "CINEMATIC REVEAL",
+      "fileName": "09_CINEMATIC_REVEAL.mp4",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/09_CINEMATIC_REVEAL.mp4",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/09_CINEMATIC_REVEAL.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/09_CINEMATIC_REVEAL.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/09_CINEMATIC_REVEAL.mp4",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 3250484,
+      "sizeFormatted": "3.1 MB",
+      "sha1": "4178b9724e53",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_d19fbf78a6ac.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d19fbf78a6ac.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 7,
+        "bitrateKbps": 3714,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_b848b0efa032",
+      "title": "FINAL HERO SHOT",
+      "fileName": "10_FINAL_HERO_SHOT.mp4",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/10_FINAL_HERO_SHOT.mp4",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/10_FINAL_HERO_SHOT.mp4",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/10_FINAL_HERO_SHOT.mp4",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/10_FINAL_HERO_SHOT.mp4",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "mp4",
+      "mediaType": "video",
+      "sizeBytes": 4657391,
+      "sizeFormatted": "4.4 MB",
+      "sha1": "7d39430bf9b0",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_b848b0efa032.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b848b0efa032.webp",
+      "previewSupported": true,
+      "metadata": {
+        "duration": 7,
+        "bitrateKbps": 5322,
+        "videoCodec": "h264",
+        "width": 1920,
+        "height": 1080,
+        "fps": 24
+      },
+      "category": "VIDEO",
+      "filterGroups": [
+        "videos"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_8e265e8ad7f7",
+      "title": "CONTACT SHEET",
+      "fileName": "CONTACT_SHEET.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/CONTACT_SHEET.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/CONTACT_SHEET.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/CONTACT_SHEET.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/CONTACT_SHEET.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 924976,
+      "sizeFormatted": "903 KB",
+      "sha1": "3767c64ac46e",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_8e265e8ad7f7.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8e265e8ad7f7.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 3200,
+        "height": 720,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_54707ae0fd",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "id": "m_f256d558de00",
+      "title": "SLOW CINEMATIC ZOOM IN end",
+      "fileName": "01_SLOW_CINEMATIC_ZOOM_IN_end.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/01_SLOW_CINEMATIC_ZOOM_IN_end.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/01_SLOW_CINEMATIC_ZOOM_IN_end.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/01_SLOW_CINEMATIC_ZOOM_IN_end.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/01_SLOW_CINEMATIC_ZOOM_IN_end.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 440503,
+      "sizeFormatted": "430 KB",
+      "sha1": "02796eb42bad",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_f256d558de00.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f256d558de00.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_4c711aba8225",
+      "title": "SLOW CINEMATIC ZOOM IN start",
+      "fileName": "01_SLOW_CINEMATIC_ZOOM_IN_start.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/01_SLOW_CINEMATIC_ZOOM_IN_start.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/01_SLOW_CINEMATIC_ZOOM_IN_start.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/01_SLOW_CINEMATIC_ZOOM_IN_start.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/01_SLOW_CINEMATIC_ZOOM_IN_start.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 645208,
+      "sizeFormatted": "630 KB",
+      "sha1": "8c28c99c9ff5",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_4c711aba8225.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4c711aba8225.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_6a144e0ba996",
+      "title": "EXTREME DETAIL ZOOM end",
+      "fileName": "02_EXTREME_DETAIL_ZOOM_end.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/02_EXTREME_DETAIL_ZOOM_end.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/02_EXTREME_DETAIL_ZOOM_end.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/02_EXTREME_DETAIL_ZOOM_end.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/02_EXTREME_DETAIL_ZOOM_end.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 183579,
+      "sizeFormatted": "179 KB",
+      "sha1": "a40fe45a96e1",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_6a144e0ba996.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6a144e0ba996.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_2d571d1e52be",
+      "title": "EXTREME DETAIL ZOOM start",
+      "fileName": "02_EXTREME_DETAIL_ZOOM_start.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/02_EXTREME_DETAIL_ZOOM_start.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/02_EXTREME_DETAIL_ZOOM_start.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/02_EXTREME_DETAIL_ZOOM_start.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/02_EXTREME_DETAIL_ZOOM_start.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 452809,
+      "sizeFormatted": "442 KB",
+      "sha1": "113ab1d6c5ea",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_2d571d1e52be.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2d571d1e52be.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_11f4016f32d4",
+      "title": "CINEMATIC CROP IN end",
+      "fileName": "03_CINEMATIC_CROP_IN_end.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/03_CINEMATIC_CROP_IN_end.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/03_CINEMATIC_CROP_IN_end.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/03_CINEMATIC_CROP_IN_end.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/03_CINEMATIC_CROP_IN_end.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 449672,
+      "sizeFormatted": "439 KB",
+      "sha1": "13a3cb73d4ac",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_11f4016f32d4.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_11f4016f32d4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_4a08affb0a76",
+      "title": "DOLLY IN CAMERA end",
+      "fileName": "04_DOLLY_IN_CAMERA_end.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/04_DOLLY_IN_CAMERA_end.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/04_DOLLY_IN_CAMERA_end.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/04_DOLLY_IN_CAMERA_end.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/04_DOLLY_IN_CAMERA_end.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 470899,
+      "sizeFormatted": "460 KB",
+      "sha1": "a89f8460d851",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_4a08affb0a76.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4a08affb0a76.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_8964cd62d231",
+      "title": "DOLLY IN CAMERA start",
+      "fileName": "04_DOLLY_IN_CAMERA_start.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/04_DOLLY_IN_CAMERA_start.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/04_DOLLY_IN_CAMERA_start.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/04_DOLLY_IN_CAMERA_start.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/04_DOLLY_IN_CAMERA_start.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 649652,
+      "sizeFormatted": "634 KB",
+      "sha1": "87bda3312aba",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_8964cd62d231.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8964cd62d231.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_61698d8c9eb5",
+      "title": "CINEMATIC PAN end",
+      "fileName": "05_CINEMATIC_PAN_end.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/05_CINEMATIC_PAN_end.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/05_CINEMATIC_PAN_end.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/05_CINEMATIC_PAN_end.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/05_CINEMATIC_PAN_end.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 502812,
+      "sizeFormatted": "491 KB",
+      "sha1": "9408c3c866dd",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_61698d8c9eb5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_61698d8c9eb5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_530618324a6e",
+      "title": "CINEMATIC PAN start",
+      "fileName": "05_CINEMATIC_PAN_start.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/05_CINEMATIC_PAN_start.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/05_CINEMATIC_PAN_start.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/05_CINEMATIC_PAN_start.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/05_CINEMATIC_PAN_start.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 463784,
+      "sizeFormatted": "453 KB",
+      "sha1": "ca861c7b0012",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_530618324a6e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_530618324a6e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_9b19fb5b946c",
+      "title": "TILT UP end",
+      "fileName": "06_TILT_UP_end.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/06_TILT_UP_end.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/06_TILT_UP_end.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/06_TILT_UP_end.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/06_TILT_UP_end.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 334431,
+      "sizeFormatted": "327 KB",
+      "sha1": "28870d4fb342",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_9b19fb5b946c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_9b19fb5b946c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_d523da4ee476",
+      "title": "TILT UP start",
+      "fileName": "06_TILT_UP_start.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/06_TILT_UP_start.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/06_TILT_UP_start.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/06_TILT_UP_start.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/06_TILT_UP_start.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 569975,
+      "sizeFormatted": "557 KB",
+      "sha1": "8f432747cc86",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_d523da4ee476.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d523da4ee476.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_a150ba597c52",
+      "title": "WINDOW FOCUS end",
+      "fileName": "07_WINDOW_FOCUS_end.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/07_WINDOW_FOCUS_end.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/07_WINDOW_FOCUS_end.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/07_WINDOW_FOCUS_end.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/07_WINDOW_FOCUS_end.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 274970,
+      "sizeFormatted": "269 KB",
+      "sha1": "a2e85f3e1033",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_a150ba597c52.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a150ba597c52.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_20a102aef981",
+      "title": "WINDOW FOCUS start",
+      "fileName": "07_WINDOW_FOCUS_start.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/07_WINDOW_FOCUS_start.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/07_WINDOW_FOCUS_start.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/07_WINDOW_FOCUS_start.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/07_WINDOW_FOCUS_start.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 593707,
+      "sizeFormatted": "580 KB",
+      "sha1": "036a03c9bfce",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_20a102aef981.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_20a102aef981.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_0d03d0880149",
+      "title": "2 5D PARALLAX end",
+      "fileName": "08_2_5D_PARALLAX_end.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/08_2_5D_PARALLAX_end.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/08_2_5D_PARALLAX_end.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/08_2_5D_PARALLAX_end.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/08_2_5D_PARALLAX_end.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 543047,
+      "sizeFormatted": "530 KB",
+      "sha1": "acbf660a6dd1",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_0d03d0880149.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0d03d0880149.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_4bc9c64d54af",
+      "title": "2 5D PARALLAX start",
+      "fileName": "08_2_5D_PARALLAX_start.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/08_2_5D_PARALLAX_start.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/08_2_5D_PARALLAX_start.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/08_2_5D_PARALLAX_start.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/08_2_5D_PARALLAX_start.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 585710,
+      "sizeFormatted": "572 KB",
+      "sha1": "0cbe4cca2bad",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_4bc9c64d54af.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4bc9c64d54af.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_48cd90010198",
+      "title": "CINEMATIC REVEAL end",
+      "fileName": "09_CINEMATIC_REVEAL_end.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/09_CINEMATIC_REVEAL_end.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/09_CINEMATIC_REVEAL_end.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/09_CINEMATIC_REVEAL_end.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/09_CINEMATIC_REVEAL_end.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 486418,
+      "sizeFormatted": "475 KB",
+      "sha1": "abd33e61d045",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_48cd90010198.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_48cd90010198.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_81257790e182",
+      "title": "CINEMATIC REVEAL start",
+      "fileName": "09_CINEMATIC_REVEAL_start.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/09_CINEMATIC_REVEAL_start.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/09_CINEMATIC_REVEAL_start.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/09_CINEMATIC_REVEAL_start.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/09_CINEMATIC_REVEAL_start.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 556870,
+      "sizeFormatted": "544 KB",
+      "sha1": "db066655cb58",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_81257790e182.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_81257790e182.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_57ad67a6274b",
+      "title": "FINAL HERO SHOT end",
+      "fileName": "10_FINAL_HERO_SHOT_end.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/10_FINAL_HERO_SHOT_end.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/10_FINAL_HERO_SHOT_end.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/10_FINAL_HERO_SHOT_end.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/10_FINAL_HERO_SHOT_end.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 437242,
+      "sizeFormatted": "427 KB",
+      "sha1": "3c68da7e5ecd",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_57ad67a6274b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_57ad67a6274b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_a9661129fade",
+      "title": "FINAL HERO SHOT start",
+      "fileName": "10_FINAL_HERO_SHOT_start.jpg",
+      "relPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames/10_FINAL_HERO_SHOT_start.jpg",
+      "url": "../CINEMATIC_ANIMATIONS_10_SHOTS/frames/10_FINAL_HERO_SHOT_start.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/frames/10_FINAL_HERO_SHOT_start.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/CINEMATIC_ANIMATIONS_10_SHOTS/frames/10_FINAL_HERO_SHOT_start.jpg",
+      "dirPath": "CINEMATIC_ANIMATIONS_10_SHOTS/frames",
+      "rootFolder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 618233,
+      "sizeFormatted": "604 KB",
+      "sha1": "6e7ac5f9faa4",
+      "lastModified": "2026-12-05T14:26:43Z",
+      "thumbnail": "../multimedia/thumbnails/m_a9661129fade.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a9661129fade.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1920,
+        "height": 1080,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_51f4a0a9a9",
+      "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
     },
     {
       "id": "m_dc6e910433d1",
@@ -13180,7 +14248,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T14:48:18.420Z",
+      "lastModified": "2026-12-05T14:49:38.808Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -13340,7 +14408,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T14:48:18.421Z",
+      "lastModified": "2026-12-05T14:49:38.808Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -15337,37 +16405,6 @@
       ],
       "projectId": "proj_be2971fb66",
       "projectTitle": "IMAGE-STUDIO — app · projects · warsaw city centre · realistic"
-    },
-    {
-      "id": "m_5d4f20b6ee35",
-      "title": "warsaw city centre drone in warsaw 2",
-      "fileName": "warsaw-city-centre_drone-in-warsaw-2.jpg",
-      "relPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
-      "url": "../IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
-      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
-      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
-      "dirPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source",
-      "rootFolder": "IMAGE-STUDIO",
-      "ext": "jpg",
-      "mediaType": "image",
-      "sizeBytes": 454095,
-      "sizeFormatted": "443 KB",
-      "sha1": "5b7f9448e280",
-      "lastModified": "2026-12-05T12:31:09Z",
-      "thumbnail": "../multimedia/thumbnails/m_5d4f20b6ee35.webp",
-      "thumbnailRepoPath": "multimedia/thumbnails/m_5d4f20b6ee35.webp",
-      "previewSupported": true,
-      "metadata": {
-        "width": 1780,
-        "height": 1186,
-        "colorMode": "RGB"
-      },
-      "category": "PHOTOGRAPHY",
-      "filterGroups": [
-        "images"
-      ],
-      "projectId": "proj_8863306b84",
-      "projectTitle": "IMAGE-STUDIO — app · projects · warsaw city centre · source"
     },
     {
       "id": "m_86a950b9c3b7",
@@ -27792,7 +28829,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T14:48:19.003Z",
+      "lastModified": "2026-12-05T14:49:39.261Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
