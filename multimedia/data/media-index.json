@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T10:40:47.658Z",
+  "generatedAt": "2026-12-05T11:19:33.317Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 627,
-    "totalProjects": 82,
-    "totalBytes": 502807413,
-    "totalSizeFormatted": "480 MB",
+    "totalFiles": 665,
+    "totalProjects": 88,
+    "totalBytes": 589734127,
+    "totalSizeFormatted": "562 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -252,12 +252,12 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 152,
-      "GRAPHIC DESIGN": 208,
+      "GRAPHIC DESIGN": 245,
       "DIGITAL ART": 29,
       "VIDEO": 65,
       "MUSIC & AUDIO": 20,
       "ANIMATION": 2,
-      "LOGOS & BRANDING": 79,
+      "LOGOS & BRANDING": 80,
       "3D PROJECTS": 0,
       "DOCUMENTS": 71,
       "PRESENTATIONS": 1,
@@ -267,7 +267,7 @@
       "PDF": 8,
       "JPG": 201,
       "MD": 18,
-      "PNG": 104,
+      "PNG": 142,
       "MP4": 67,
       "TXT": 56,
       "SVG": 124,
@@ -278,7 +278,7 @@
     },
     "mediaTypeCounts": {
       "document": 82,
-      "image": 454,
+      "image": 492,
       "video": 67,
       "design": 4,
       "audio": 20
@@ -1613,7 +1613,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T10:40:21.145Z",
+      "lastModified": "2026-12-05T11:19:02.216Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -1746,6 +1746,237 @@
         "m_ba4b62cd3ad3",
         "m_0b5e37996545",
         "m_d15159054103"
+      ]
+    },
+    {
+      "id": "proj_2e2a0523ea",
+      "title": "GRAFIKA INTERFEJSU 01 — A POSTACIE",
+      "sourceDir": "GRAFIKA INTERFEJSU 01/A_POSTACIE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE",
+      "description": "Katalog źródłowy GRAFIKA INTERFEJSU 01/A_POSTACIE — 7 plików (PNG) o łącznym rozmiarze 9.2 MB.",
+      "fileCount": 7,
+      "totalBytes": 9623675,
+      "totalSizeFormatted": "9.2 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T11:08:27Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_04b8883dff2e.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_04b8883dff2e",
+      "assetIds": [
+        "m_04b8883dff2e",
+        "m_87bd5c265def",
+        "m_5718fd582ab5",
+        "m_d0bb0e63accc",
+        "m_3133917d349f",
+        "m_d5c47d9cfda6",
+        "m_6780a2868aa5"
+      ]
+    },
+    {
+      "id": "proj_014b2eb121",
+      "title": "GRAFIKA INTERFEJSU 01 — B LOKACJE",
+      "sourceDir": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE",
+      "description": "Katalog źródłowy GRAFIKA INTERFEJSU 01/B_LOKACJE — 14 plików (PNG) o łącznym rozmiarze 39 MB.",
+      "fileCount": 14,
+      "totalBytes": 40997431,
+      "totalSizeFormatted": "39 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T11:14:36Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_ad58b67e6753.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_ad58b67e6753",
+      "assetIds": [
+        "m_ad58b67e6753",
+        "m_eb70d0f16c42",
+        "m_b9142e38e0f5",
+        "m_a282a9097bb1",
+        "m_a6984eb67e9d",
+        "m_2042e2294de8",
+        "m_58989dcdd62e",
+        "m_bba6d5ada765",
+        "m_1598ee43ecf7",
+        "m_82b11f317a6e",
+        "m_a5697a3c50c3",
+        "m_1c8e84d32329",
+        "m_e00d63e68c44",
+        "m_def35257fa2a"
+      ]
+    },
+    {
+      "id": "proj_ec68a0c33e",
+      "title": "GRAFIKA INTERFEJSU 01 — C MEBLE",
+      "sourceDir": "GRAFIKA INTERFEJSU 01/C_MEBLE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/GRAFIKA%20INTERFEJSU%2001/C_MEBLE",
+      "description": "Katalog źródłowy GRAFIKA INTERFEJSU 01/C_MEBLE — 3 pliki (PNG) o łącznym rozmiarze 4.1 MB.",
+      "fileCount": 3,
+      "totalBytes": 4313850,
+      "totalSizeFormatted": "4.1 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T11:14:36Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_62298d9146c0.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_62298d9146c0",
+      "assetIds": [
+        "m_62298d9146c0",
+        "m_02f87f0b0d9f",
+        "m_63de0294431f"
+      ]
+    },
+    {
+      "id": "proj_48eb22a39c",
+      "title": "GRAFIKA INTERFEJSU 01 — D PRZEDMIOTY",
+      "sourceDir": "GRAFIKA INTERFEJSU 01/D_PRZEDMIOTY",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/GRAFIKA%20INTERFEJSU%2001/D_PRZEDMIOTY",
+      "description": "Katalog źródłowy GRAFIKA INTERFEJSU 01/D_PRZEDMIOTY — 2 pliki (PNG) o łącznym rozmiarze 3.1 MB.",
+      "fileCount": 2,
+      "totalBytes": 3259628,
+      "totalSizeFormatted": "3.1 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T11:14:36Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_a73b0e0bcd0a.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_a73b0e0bcd0a",
+      "assetIds": [
+        "m_a73b0e0bcd0a",
+        "m_4eb8ee2cdf1d"
+      ]
+    },
+    {
+      "id": "proj_f6ba2e5dde",
+      "title": "GRAFIKA INTERFEJSU 01 — E SWIAT",
+      "sourceDir": "GRAFIKA INTERFEJSU 01/E_SWIAT",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/GRAFIKA%20INTERFEJSU%2001/E_SWIAT",
+      "description": "Katalog źródłowy GRAFIKA INTERFEJSU 01/E_SWIAT — 2 pliki (PNG) o łącznym rozmiarze 2.7 MB.",
+      "fileCount": 2,
+      "totalBytes": 2865867,
+      "totalSizeFormatted": "2.7 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T11:14:36Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_096c6e0095fb.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_096c6e0095fb",
+      "assetIds": [
+        "m_096c6e0095fb",
+        "m_cfa5737bfee9"
+      ]
+    },
+    {
+      "id": "proj_6537a311c0",
+      "title": "GRAFIKA INTERFEJSU 01 — F UI",
+      "sourceDir": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/GRAFIKA%20INTERFEJSU%2001/F_UI",
+      "description": "Katalog źródłowy GRAFIKA INTERFEJSU 01/F_UI — 10 plików (PNG) o łącznym rozmiarze 25 MB.",
+      "fileCount": 10,
+      "totalBytes": 25866263,
+      "totalSizeFormatted": "25 MB",
+      "categories": [
+        "LOGOS & BRANDING",
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "LOGOS & BRANDING",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T11:17:21Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_dec0f6f031ef.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_dec0f6f031ef",
+      "assetIds": [
+        "m_dec0f6f031ef",
+        "m_b4bc377a3283",
+        "m_34966b2011c0",
+        "m_b38859011f2a",
+        "m_31900e5c43b0",
+        "m_c204fa5b3ac7",
+        "m_c8f8bf591bd4",
+        "m_9a17ae8d4edd",
+        "m_0b19275245ca",
+        "m_4f76d66427ba"
       ]
     },
     {
@@ -3191,7 +3422,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T10:40:21.534Z",
+      "lastModified": "2026-12-05T11:19:02.716Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -11378,7 +11609,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T10:40:21.144Z",
+      "lastModified": "2026-12-05T11:19:02.216Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -11538,7 +11769,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T10:40:21.145Z",
+      "lastModified": "2026-12-05T11:19:02.216Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -11937,6 +12168,1222 @@
       ],
       "projectId": "proj_bf89e4379d",
       "projectTitle": "G001 — SOCIAL MEDIA · YOUTUBE"
+    },
+    {
+      "id": "m_04b8883dff2e",
+      "title": "hero alt poses sheet",
+      "fileName": "hero_alt_poses_sheet.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE/hero_alt_poses_sheet.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/hero_alt_poses_sheet.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/hero_alt_poses_sheet.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/hero_alt_poses_sheet.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1226903,
+      "sizeFormatted": "1.2 MB",
+      "sha1": "ca1767ac0021",
+      "lastModified": "2026-12-05T11:08:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_04b8883dff2e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_04b8883dff2e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_2e2a0523ea",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — A POSTACIE"
+    },
+    {
+      "id": "m_87bd5c265def",
+      "title": "hero main sheet",
+      "fileName": "hero_main_sheet.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE/hero_main_sheet.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/hero_main_sheet.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/hero_main_sheet.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/hero_main_sheet.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1465156,
+      "sizeFormatted": "1.4 MB",
+      "sha1": "192710ffce28",
+      "lastModified": "2026-12-05T11:08:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_87bd5c265def.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_87bd5c265def.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_2e2a0523ea",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — A POSTACIE"
+    },
+    {
+      "id": "m_5718fd582ab5",
+      "title": "npc gardener sheet",
+      "fileName": "npc_gardener_sheet.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE/npc_gardener_sheet.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_gardener_sheet.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_gardener_sheet.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_gardener_sheet.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1621488,
+      "sizeFormatted": "1.5 MB",
+      "sha1": "748b7216dc15",
+      "lastModified": "2026-12-05T11:08:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_5718fd582ab5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_5718fd582ab5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_2e2a0523ea",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — A POSTACIE"
+    },
+    {
+      "id": "m_d0bb0e63accc",
+      "title": "npc neighbor sheet",
+      "fileName": "npc_neighbor_sheet.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE/npc_neighbor_sheet.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_neighbor_sheet.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_neighbor_sheet.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_neighbor_sheet.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1410373,
+      "sizeFormatted": "1.3 MB",
+      "sha1": "154d65d746a1",
+      "lastModified": "2026-12-05T11:08:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_d0bb0e63accc.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d0bb0e63accc.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_2e2a0523ea",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — A POSTACIE"
+    },
+    {
+      "id": "m_3133917d349f",
+      "title": "npc quest characters sheet",
+      "fileName": "npc_quest_characters_sheet.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE/npc_quest_characters_sheet.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_quest_characters_sheet.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_quest_characters_sheet.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_quest_characters_sheet.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1256498,
+      "sizeFormatted": "1.2 MB",
+      "sha1": "e8e99c780b1c",
+      "lastModified": "2026-12-05T11:08:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_3133917d349f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3133917d349f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_2e2a0523ea",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — A POSTACIE"
+    },
+    {
+      "id": "m_d5c47d9cfda6",
+      "title": "npc shopkeeper sheet",
+      "fileName": "npc_shopkeeper_sheet.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE/npc_shopkeeper_sheet.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_shopkeeper_sheet.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_shopkeeper_sheet.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_shopkeeper_sheet.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1331324,
+      "sizeFormatted": "1.3 MB",
+      "sha1": "15e93ce93330",
+      "lastModified": "2026-12-05T11:08:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_d5c47d9cfda6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d5c47d9cfda6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_2e2a0523ea",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — A POSTACIE"
+    },
+    {
+      "id": "m_6780a2868aa5",
+      "title": "npc townsfolk kids sheet",
+      "fileName": "npc_townsfolk_kids_sheet.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE/npc_townsfolk_kids_sheet.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_townsfolk_kids_sheet.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_townsfolk_kids_sheet.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/A_POSTACIE/npc_townsfolk_kids_sheet.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/A_POSTACIE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1311933,
+      "sizeFormatted": "1.3 MB",
+      "sha1": "ee7b4f2a8d76",
+      "lastModified": "2026-12-05T11:08:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_6780a2868aa5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_6780a2868aa5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_2e2a0523ea",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — A POSTACIE"
+    },
+    {
+      "id": "m_ad58b67e6753",
+      "title": "hero house exterior",
+      "fileName": "01_hero_house_exterior.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/01_hero_house_exterior.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/01_hero_house_exterior.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/01_hero_house_exterior.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/01_hero_house_exterior.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3008153,
+      "sizeFormatted": "2.9 MB",
+      "sha1": "a2e0e1a20c8c",
+      "lastModified": "2026-12-05T11:08:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_ad58b67e6753.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_ad58b67e6753.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_eb70d0f16c42",
+      "title": "bedroom",
+      "fileName": "02_bedroom.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/02_bedroom.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/02_bedroom.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/02_bedroom.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/02_bedroom.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2855044,
+      "sizeFormatted": "2.7 MB",
+      "sha1": "0945aabe22db",
+      "lastModified": "2026-12-05T11:08:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_eb70d0f16c42.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_eb70d0f16c42.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_b9142e38e0f5",
+      "title": "living room",
+      "fileName": "03_living_room.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/03_living_room.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/03_living_room.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/03_living_room.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/03_living_room.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2857538,
+      "sizeFormatted": "2.7 MB",
+      "sha1": "31382b126b94",
+      "lastModified": "2026-12-05T11:11:31Z",
+      "thumbnail": "../multimedia/thumbnails/m_b9142e38e0f5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b9142e38e0f5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_a282a9097bb1",
+      "title": "kitchen",
+      "fileName": "04_kitchen.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/04_kitchen.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/04_kitchen.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/04_kitchen.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/04_kitchen.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2946656,
+      "sizeFormatted": "2.8 MB",
+      "sha1": "226bfce9fa96",
+      "lastModified": "2026-12-05T11:11:31Z",
+      "thumbnail": "../multimedia/thumbnails/m_a282a9097bb1.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a282a9097bb1.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_a6984eb67e9d",
+      "title": "bathroom",
+      "fileName": "05_bathroom.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/05_bathroom.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/05_bathroom.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/05_bathroom.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/05_bathroom.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2876163,
+      "sizeFormatted": "2.7 MB",
+      "sha1": "97494919c673",
+      "lastModified": "2026-12-05T11:11:31Z",
+      "thumbnail": "../multimedia/thumbnails/m_a6984eb67e9d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a6984eb67e9d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_2042e2294de8",
+      "title": "hallway",
+      "fileName": "06_hallway.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/06_hallway.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/06_hallway.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/06_hallway.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/06_hallway.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2879594,
+      "sizeFormatted": "2.7 MB",
+      "sha1": "a66fb25f5282",
+      "lastModified": "2026-12-05T11:11:31Z",
+      "thumbnail": "../multimedia/thumbnails/m_2042e2294de8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_2042e2294de8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_58989dcdd62e",
+      "title": "garage",
+      "fileName": "07_garage.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/07_garage.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/07_garage.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/07_garage.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/07_garage.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2762779,
+      "sizeFormatted": "2.6 MB",
+      "sha1": "bfb7b039b6de",
+      "lastModified": "2026-12-05T11:11:31Z",
+      "thumbnail": "../multimedia/thumbnails/m_58989dcdd62e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_58989dcdd62e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_bba6d5ada765",
+      "title": "garden",
+      "fileName": "08_garden.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/08_garden.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/08_garden.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/08_garden.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/08_garden.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3074206,
+      "sizeFormatted": "2.9 MB",
+      "sha1": "1dda380f291d",
+      "lastModified": "2026-12-05T11:11:31Z",
+      "thumbnail": "../multimedia/thumbnails/m_bba6d5ada765.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_bba6d5ada765.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_1598ee43ecf7",
+      "title": "street",
+      "fileName": "09_street.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/09_street.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/09_street.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/09_street.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/09_street.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2992401,
+      "sizeFormatted": "2.9 MB",
+      "sha1": "8e16209fb422",
+      "lastModified": "2026-12-05T11:11:31Z",
+      "thumbnail": "../multimedia/thumbnails/m_1598ee43ecf7.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1598ee43ecf7.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_82b11f317a6e",
+      "title": "shop",
+      "fileName": "10_shop.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/10_shop.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/10_shop.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/10_shop.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/10_shop.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2892978,
+      "sizeFormatted": "2.8 MB",
+      "sha1": "062e27a18378",
+      "lastModified": "2026-12-05T11:11:31Z",
+      "thumbnail": "../multimedia/thumbnails/m_82b11f317a6e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_82b11f317a6e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_a5697a3c50c3",
+      "title": "park",
+      "fileName": "11_park.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/11_park.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/11_park.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/11_park.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/11_park.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3149563,
+      "sizeFormatted": "3.0 MB",
+      "sha1": "405ae38fed55",
+      "lastModified": "2026-12-05T11:11:31Z",
+      "thumbnail": "../multimedia/thumbnails/m_a5697a3c50c3.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a5697a3c50c3.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_1c8e84d32329",
+      "title": "playground",
+      "fileName": "12_playground.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/12_playground.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/12_playground.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/12_playground.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/12_playground.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3003839,
+      "sizeFormatted": "2.9 MB",
+      "sha1": "60d17cdd155f",
+      "lastModified": "2026-12-05T11:11:31Z",
+      "thumbnail": "../multimedia/thumbnails/m_1c8e84d32329.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1c8e84d32329.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_e00d63e68c44",
+      "title": "library",
+      "fileName": "13_library.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/13_library.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/13_library.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/13_library.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/13_library.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2894716,
+      "sizeFormatted": "2.8 MB",
+      "sha1": "6954e962b3e0",
+      "lastModified": "2026-12-05T11:14:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_e00d63e68c44.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e00d63e68c44.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_def35257fa2a",
+      "title": "workshop",
+      "fileName": "14_workshop.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE/14_workshop.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/14_workshop.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/14_workshop.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/B_LOKACJE/14_workshop.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/B_LOKACJE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2803801,
+      "sizeFormatted": "2.7 MB",
+      "sha1": "904f089f1a56",
+      "lastModified": "2026-12-05T11:14:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_def35257fa2a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_def35257fa2a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_014b2eb121",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — B LOKACJE"
+    },
+    {
+      "id": "m_62298d9146c0",
+      "title": "furniture bedroom living pack",
+      "fileName": "furniture_bedroom_living_pack.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/C_MEBLE/furniture_bedroom_living_pack.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/C_MEBLE/furniture_bedroom_living_pack.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/C_MEBLE/furniture_bedroom_living_pack.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/C_MEBLE/furniture_bedroom_living_pack.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/C_MEBLE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1452514,
+      "sizeFormatted": "1.4 MB",
+      "sha1": "ab8d3be5f73d",
+      "lastModified": "2026-12-05T11:14:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_62298d9146c0.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_62298d9146c0.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_ec68a0c33e",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — C MEBLE"
+    },
+    {
+      "id": "m_02f87f0b0d9f",
+      "title": "furniture decor storage pack",
+      "fileName": "furniture_decor_storage_pack.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/C_MEBLE/furniture_decor_storage_pack.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/C_MEBLE/furniture_decor_storage_pack.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/C_MEBLE/furniture_decor_storage_pack.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/C_MEBLE/furniture_decor_storage_pack.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/C_MEBLE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1482586,
+      "sizeFormatted": "1.4 MB",
+      "sha1": "29618163751c",
+      "lastModified": "2026-12-05T11:14:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_02f87f0b0d9f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_02f87f0b0d9f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_ec68a0c33e",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — C MEBLE"
+    },
+    {
+      "id": "m_63de0294431f",
+      "title": "furniture kitchen electronics pack",
+      "fileName": "furniture_kitchen_electronics_pack.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/C_MEBLE/furniture_kitchen_electronics_pack.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/C_MEBLE/furniture_kitchen_electronics_pack.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/C_MEBLE/furniture_kitchen_electronics_pack.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/C_MEBLE/furniture_kitchen_electronics_pack.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/C_MEBLE",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1378750,
+      "sizeFormatted": "1.3 MB",
+      "sha1": "6e3e7ef4ac25",
+      "lastModified": "2026-12-05T11:14:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_63de0294431f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_63de0294431f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_ec68a0c33e",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — C MEBLE"
+    },
+    {
+      "id": "m_a73b0e0bcd0a",
+      "title": "collectibles clues pack",
+      "fileName": "collectibles_clues_pack.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/D_PRZEDMIOTY/collectibles_clues_pack.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/D_PRZEDMIOTY/collectibles_clues_pack.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/D_PRZEDMIOTY/collectibles_clues_pack.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/D_PRZEDMIOTY/collectibles_clues_pack.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/D_PRZEDMIOTY",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1994549,
+      "sizeFormatted": "1.9 MB",
+      "sha1": "e60b226539dd",
+      "lastModified": "2026-12-05T11:14:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_a73b0e0bcd0a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a73b0e0bcd0a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_48eb22a39c",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — D PRZEDMIOTY"
+    },
+    {
+      "id": "m_4eb8ee2cdf1d",
+      "title": "collectibles tools puzzles pack",
+      "fileName": "collectibles_tools_puzzles_pack.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/D_PRZEDMIOTY/collectibles_tools_puzzles_pack.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/D_PRZEDMIOTY/collectibles_tools_puzzles_pack.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/D_PRZEDMIOTY/collectibles_tools_puzzles_pack.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/D_PRZEDMIOTY/collectibles_tools_puzzles_pack.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/D_PRZEDMIOTY",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1265079,
+      "sizeFormatted": "1.2 MB",
+      "sha1": "592c7f8f3ea9",
+      "lastModified": "2026-12-05T11:14:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_4eb8ee2cdf1d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4eb8ee2cdf1d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_48eb22a39c",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — D PRZEDMIOTY"
+    },
+    {
+      "id": "m_096c6e0095fb",
+      "title": "world nature pack",
+      "fileName": "world_nature_pack.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/E_SWIAT/world_nature_pack.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/E_SWIAT/world_nature_pack.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/E_SWIAT/world_nature_pack.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/E_SWIAT/world_nature_pack.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/E_SWIAT",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1560473,
+      "sizeFormatted": "1.5 MB",
+      "sha1": "b347af382195",
+      "lastModified": "2026-12-05T11:14:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_096c6e0095fb.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_096c6e0095fb.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f6ba2e5dde",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — E SWIAT"
+    },
+    {
+      "id": "m_cfa5737bfee9",
+      "title": "world town props pack",
+      "fileName": "world_town_props_pack.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/E_SWIAT/world_town_props_pack.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/E_SWIAT/world_town_props_pack.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/E_SWIAT/world_town_props_pack.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/E_SWIAT/world_town_props_pack.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/E_SWIAT",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 1305394,
+      "sizeFormatted": "1.2 MB",
+      "sha1": "91b4c3adc942",
+      "lastModified": "2026-12-05T11:14:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_cfa5737bfee9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_cfa5737bfee9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_f6ba2e5dde",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — E SWIAT"
+    },
+    {
+      "id": "m_dec0f6f031ef",
+      "title": "logo little world adventure",
+      "fileName": "logo_little_world_adventure.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/F_UI/logo_little_world_adventure.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/F_UI/logo_little_world_adventure.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/F_UI/logo_little_world_adventure.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/F_UI/logo_little_world_adventure.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2205055,
+      "sizeFormatted": "2.1 MB",
+      "sha1": "b95c63e8649e",
+      "lastModified": "2026-12-05T11:08:27Z",
+      "thumbnail": "../multimedia/thumbnails/m_dec0f6f031ef.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_dec0f6f031ef.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "LOGOS & BRANDING",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6537a311c0",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — F UI"
+    },
+    {
+      "id": "m_b4bc377a3283",
+      "title": "ui buttons and inventory icons",
+      "fileName": "ui_buttons_and_inventory_icons.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/F_UI/ui_buttons_and_inventory_icons.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/F_UI/ui_buttons_and_inventory_icons.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_buttons_and_inventory_icons.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_buttons_and_inventory_icons.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2167080,
+      "sizeFormatted": "2.1 MB",
+      "sha1": "770c5f2f0263",
+      "lastModified": "2026-12-05T11:17:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_b4bc377a3283.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b4bc377a3283.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6537a311c0",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — F UI"
+    },
+    {
+      "id": "m_34966b2011c0",
+      "title": "ui dialogue panel",
+      "fileName": "ui_dialogue_panel.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/F_UI/ui_dialogue_panel.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/F_UI/ui_dialogue_panel.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_dialogue_panel.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_dialogue_panel.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2363653,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "bec4b45be091",
+      "lastModified": "2026-12-05T11:17:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_34966b2011c0.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_34966b2011c0.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6537a311c0",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — F UI"
+    },
+    {
+      "id": "m_b38859011f2a",
+      "title": "ui notifications achievements",
+      "fileName": "ui_notifications_achievements.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/F_UI/ui_notifications_achievements.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/F_UI/ui_notifications_achievements.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_notifications_achievements.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_notifications_achievements.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2605215,
+      "sizeFormatted": "2.5 MB",
+      "sha1": "b50b462c709b",
+      "lastModified": "2026-12-05T11:17:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_b38859011f2a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b38859011f2a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6537a311c0",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — F UI"
+    },
+    {
+      "id": "m_31900e5c43b0",
+      "title": "ui pause screen",
+      "fileName": "ui_pause_screen.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/F_UI/ui_pause_screen.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/F_UI/ui_pause_screen.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_pause_screen.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_pause_screen.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2469038,
+      "sizeFormatted": "2.4 MB",
+      "sha1": "74e91569fefb",
+      "lastModified": "2026-12-05T11:17:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_31900e5c43b0.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_31900e5c43b0.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6537a311c0",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — F UI"
+    },
+    {
+      "id": "m_c204fa5b3ac7",
+      "title": "ui puzzle window",
+      "fileName": "ui_puzzle_window.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/F_UI/ui_puzzle_window.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/F_UI/ui_puzzle_window.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_puzzle_window.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_puzzle_window.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2454835,
+      "sizeFormatted": "2.3 MB",
+      "sha1": "c1644870dd06",
+      "lastModified": "2026-12-05T11:17:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_c204fa5b3ac7.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c204fa5b3ac7.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6537a311c0",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — F UI"
+    },
+    {
+      "id": "m_c8f8bf591bd4",
+      "title": "ui quest panel and journal",
+      "fileName": "ui_quest_panel_and_journal.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/F_UI/ui_quest_panel_and_journal.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/F_UI/ui_quest_panel_and_journal.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_quest_panel_and_journal.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_quest_panel_and_journal.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2755668,
+      "sizeFormatted": "2.6 MB",
+      "sha1": "db16e36177ee",
+      "lastModified": "2026-12-05T11:17:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_c8f8bf591bd4.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c8f8bf591bd4.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6537a311c0",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — F UI"
+    },
+    {
+      "id": "m_9a17ae8d4edd",
+      "title": "ui start screen",
+      "fileName": "ui_start_screen.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/F_UI/ui_start_screen.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/F_UI/ui_start_screen.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_start_screen.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_start_screen.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2962708,
+      "sizeFormatted": "2.8 MB",
+      "sha1": "bee7f0daafa0",
+      "lastModified": "2026-12-05T11:14:36Z",
+      "thumbnail": "../multimedia/thumbnails/m_9a17ae8d4edd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_9a17ae8d4edd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6537a311c0",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — F UI"
+    },
+    {
+      "id": "m_0b19275245ca",
+      "title": "ui victory screen",
+      "fileName": "ui_victory_screen.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/F_UI/ui_victory_screen.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/F_UI/ui_victory_screen.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_victory_screen.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_victory_screen.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2818018,
+      "sizeFormatted": "2.7 MB",
+      "sha1": "1fff1723f978",
+      "lastModified": "2026-12-05T11:17:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_0b19275245ca.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0b19275245ca.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6537a311c0",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — F UI"
+    },
+    {
+      "id": "m_4f76d66427ba",
+      "title": "ui world map",
+      "fileName": "ui_world_map.png",
+      "relPath": "GRAFIKA INTERFEJSU 01/F_UI/ui_world_map.png",
+      "url": "../GRAFIKA%20INTERFEJSU%2001/F_UI/ui_world_map.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_world_map.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/GRAFIKA%20INTERFEJSU%2001/F_UI/ui_world_map.png",
+      "dirPath": "GRAFIKA INTERFEJSU 01/F_UI",
+      "rootFolder": "GRAFIKA INTERFEJSU 01",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3064993,
+      "sizeFormatted": "2.9 MB",
+      "sha1": "6ea04d4b84ba",
+      "lastModified": "2026-12-05T11:17:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_4f76d66427ba.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4f76d66427ba.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1408,
+        "height": 768,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_6537a311c0",
+      "projectTitle": "GRAFIKA INTERFEJSU 01 — F UI"
     },
     {
       "id": "m_86a950b9c3b7",
@@ -19878,7 +21325,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T10:40:21.534Z",
+      "lastModified": "2026-12-05T11:19:02.716Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
