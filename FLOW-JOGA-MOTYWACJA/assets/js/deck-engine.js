@@ -19,7 +19,9 @@
         <div>
           <h1>${s.title}</h1>
           <p class="subtitle">${s.subtitle}</p>
+          ${s.intro ? `<p style="margin:0 0 12px;line-height:1.55;">${s.intro}</p>` : ""}
           <ul>${s.bullets.map(b => `<li>${b}</li>`).join("")}</ul>
+          ${s.example ? `<div style="margin-top:14px;padding:10px 14px;border-radius:8px;background:var(--soft);font-size:0.93rem;"><strong>Przykład w praktyce:</strong> ${s.example}</div>` : ""}
         </div>
         <div class="media"><img src="${s.img}" alt="${s.imgAlt}" /></div>
       </div>
