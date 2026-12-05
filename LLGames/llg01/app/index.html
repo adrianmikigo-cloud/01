@@ -11,13 +11,22 @@
     <meta property="og:title" content="Little World Adventure — The Missing Key" />
     <meta property="og:description" content="Explore a hand-painted little village, solve puzzles and find the missing key." />
     <meta property="og:image" content="./assets/backgrounds/keyart-title.webp" />
-    <script type="module" crossorigin src="/01/LLGames/llg01/app/build/index-DVV-jQjh.js"></script>
+    <script type="module" crossorigin src="/01/LLGames/llg01/app/build/index-ScA1Unly.js"></script>
     <link rel="modulepreload" crossorigin href="/01/LLGames/llg01/app/build/rolldown-runtime-Dl_DZoUm.js">
     <link rel="modulepreload" crossorigin href="/01/LLGames/llg01/app/build/phaser-NnmzN3s0.js">
-    <link rel="stylesheet" crossorigin href="/01/LLGames/llg01/app/build/index-BuJp1HHS.css">
+    <link rel="stylesheet" crossorigin href="/01/LLGames/llg01/app/build/index-CBjUAJO3.css">
   </head>
   <body>
     <div id="app">
+      <!--
+        Static fallback shown until the game boots (and what GitHub Pages
+        previews/crawlers see). Mirrors the real title screen; the game replaces
+        it as soon as the module loads.
+      -->
+      <div id="static-shell" aria-hidden="true">
+        <img src="./assets/backgrounds/title-preview.svg" alt="Little World Adventure — The Missing Key" />
+        <p>Loading Little World Adventure…</p>
+      </div>
       <div id="game-root" aria-label="Game canvas"></div>
 
       <!-- Boot / loading curtain -->

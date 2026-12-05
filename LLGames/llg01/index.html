@@ -14,6 +14,15 @@
   </head>
   <body>
     <div id="app">
+      <!--
+        Static fallback shown until the game boots (and what GitHub Pages
+        previews/crawlers see). Mirrors the real title screen; the game replaces
+        it as soon as the module loads.
+      -->
+      <div id="static-shell" aria-hidden="true">
+        <img src="./assets/backgrounds/title-preview.svg" alt="Little World Adventure — The Missing Key" />
+        <p>Loading Little World Adventure…</p>
+      </div>
       <div id="game-root" aria-label="Game canvas"></div>
 
       <!-- Boot / loading curtain -->

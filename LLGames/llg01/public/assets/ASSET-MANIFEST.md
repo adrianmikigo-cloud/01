@@ -42,6 +42,12 @@ Legend for **Źródło** (source):
 | `environments/workshop.webp` | 1280×720 | STAGE | Pracownia zegarmistrza |
 | `environments/playground.webp` | 1280×720 | STAGE | Plac zabaw |
 
+### 3a. Makieta ekranu startowego
+
+| Plik | Rozmiar | Przeznaczenie |
+|---|---|---|
+| `backgrounds/title-preview.svg` | 1280×720 | Wektorowa makieta ekranu startowego (logo + przyciski), używana jako podgląd przed startem gry i og:image dla katalogu projektów |
+
 ## 4. Characters (sprite sheets + json)
 
 Wszystkie arkusze: **1024×640 px**, siatka **8 kolumn × 4 wiersze**, komórka

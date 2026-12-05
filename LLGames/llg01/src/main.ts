@@ -36,6 +36,8 @@ if (typeof window !== 'undefined') (window as any).__LWA__ = lwa;
 
 function boot(): void {
   document.body.classList.add('is-booting');
+  // the static first-paint shell has done its job
+  document.getElementById('static-shell')?.remove();
 
   // logic layer first: UI needs state
   const settings = state.data.settings;

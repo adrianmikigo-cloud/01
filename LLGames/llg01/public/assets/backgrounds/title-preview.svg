@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f7d79b"/><stop offset="55%" stop-color="#e8a93b"/><stop offset="100%" stop-color="#c4613b"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ca46b"/><stop offset="1" stop-color="#4f6a40"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%">
+      <stop offset="0" stop-color="#fdf1cf" stop-opacity=".95"/><stop offset="1" stop-color="#fdf1cf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1280" height="720" fill="url(#sky)"/>
+  <circle cx="1010" cy="190" r="190" fill="url(#glow)"/>
+  <circle cx="1010" cy="190" r="66" fill="#fdf1cf"/>
+  <g fill="#fdf6e6" opacity=".85">
+    <ellipse cx="250" cy="150" rx="86" ry="34"/><ellipse cx="316" cy="142" rx="60" ry="28"/>
+    <ellipse cx="760" cy="110" rx="66" ry="26"/>
+  </g>
+  <path d="M-20 470 Q220 340 520 430 Q800 516 1300 380 L1300 720 L-20 720Z" fill="url(#hill)"/>
+  <path d="M-20 540 Q260 470 560 540 Q860 610 1300 520 L1300 720 L-20 720Z" fill="#3f5733" opacity=".9"/>
+  <!-- cottage -->
+  <g>
+    <rect x="742" y="352" width="220" height="150" rx="12" fill="#f6e7c9" stroke="#2b201a" stroke-width="9"/>
+    <path d="M724 356 L852 266 L980 356Z" fill="#c4613b" stroke="#2b201a" stroke-width="9" stroke-linejoin="round"/>
+    <rect x="820" y="424" width="64" height="78" rx="8" fill="#8b5a34" stroke="#2b201a" stroke-width="8"/>
+    <circle cx="868" cy="464" r="5" fill="#e8a93b"/>
+    <g fill="#f7d79b" stroke="#2b201a" stroke-width="7">
+      <rect x="764" y="388" width="44" height="44" rx="6"/><rect x="896" y="388" width="44" height="44" rx="6"/>
+    </g>
+    <rect x="828" y="278" width="26" height="44" rx="5" fill="#a0482c" stroke="#2b201a" stroke-width="6"/>
+  </g>
+  <!-- logo -->
+  <g transform="translate(120 190)">
+    <rect x="-24" y="-56" width="560" height="132" rx="26" fill="#fdf6e6" opacity=".14"/>
+    <text x="0" y="0" font-family="'Baloo 2', Trebuchet MS, sans-serif" font-size="76" font-weight="800" fill="#fdf6e6" stroke="#2b201a" stroke-width="6" paint-order="stroke">Little World</text>
+    <text x="0" y="72" font-family="'Baloo 2', Trebuchet MS, sans-serif" font-size="76" font-weight="800" fill="#f7c961" stroke="#2b201a" stroke-width="6" paint-order="stroke">Adventure</text>
+  </g>
+  <text x="122" y="350" font-family="Caveat, cursive" font-size="40" fill="#fdf6e6" stroke="#2b201a" stroke-width="4" paint-order="stroke">Episode 01 — The Missing Key</text>
+  <g font-family="'Baloo 2', Trebuchet MS, sans-serif" font-size="30" font-weight="700">
+    <rect x="120" y="392" width="340" height="66" rx="16" fill="#f7c961" stroke="#2b201a" stroke-width="6"/>
+    <text x="152" y="436" fill="#2b201a">🌱  NEW GAME</text>
+    <rect x="120" y="478" width="340" height="66" rx="16" fill="#fdf6e6" opacity=".92" stroke="#2b201a" stroke-width="6"/>
+    <text x="152" y="522" fill="#2b201a">▶  CONTINUE</text>
+    <rect x="120" y="564" width="164" height="58" rx="14" fill="#274d4c" stroke="#fdf6e6" stroke-width="4" opacity=".95"/>
+    <text x="146" y="603" font-size="25" fill="#f6e7c9">⚙  SETTINGS</text>
+    <rect x="296" y="564" width="164" height="58" rx="14" fill="#274d4c" stroke="#fdf6e6" stroke-width="4" opacity=".95"/>
+    <text x="330" y="603" font-size="25" fill="#f6e7c9">🌻  ABOUT</text>
+  </g>
+  <text x="1120" y="694" text-anchor="end" font-family="'Baloo 2', sans-serif" font-size="20" fill="#fdf6e6" opacity=".8">Sunny Hill</text>
+</svg>
