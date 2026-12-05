@@ -83,6 +83,18 @@
         "title": "Four-view model sheet",
         "file": "characters/turnarounds/zosia-wisniewska-turnaround.png",
         "note": "Front, three-quarter, profile and back, on one line at one height — the sheet the modelling and 2D teams work from."
+      },
+      "sheets": {
+        "poses": {
+          "title": "Pose sheet · five",
+          "file": "characters/poses/zosia-wisniewska-poses.png",
+          "note": "Sketchbook under the arm, then mid-stride looking back, a low crouch, a lean against nothing, and the point. The point is the pose the whole series is built on."
+        },
+        "expressions": {
+          "title": "Expression sheet · eight",
+          "file": "characters/expressions-sheets/zosia-wisniewska-expressions.png",
+          "note": "Neutral, surprise, held-back anger, laughter, worry, resolve, grief, and the look she gives a street that is not on the map."
+        }
       }
     },
     {
@@ -132,6 +144,18 @@
         "title": "Four-view model sheet",
         "file": "characters/turnarounds/kuba-nowak-turnaround.png",
         "note": "Front, three-quarter, profile and back, on one line at one height — the sheet the modelling and 2D teams work from."
+      },
+      "sheets": {
+        "poses": {
+          "title": "Pose sheet · five",
+          "file": "characters/poses/kuba-nowak-poses.png",
+          "note": "Hands in pockets, then kneeling at floor level, hauling a crate, sitting it out, and walking away with one flat hand raised. He leaves in most of them."
+        },
+        "expressions": {
+          "title": "Expression sheet · eight",
+          "file": "characters/expressions-sheets/kuba-nowak-expressions.png",
+          "note": "Guarded, then surprise he swallows, real anger, a short laugh, sullen hurt, lifted chin, exhaustion, and the grin he does not want seen."
+        }
       }
     },
     {
@@ -181,6 +205,18 @@
         "title": "Turnaround · Mila",
         "file": "characters/turnarounds/mila-kowalczyk-turnaround.png",
         "note": "Boxer braids read clean in profile and back; the whistle sits exactly on the sternum line in all four."
+      },
+      "sheets": {
+        "poses": {
+          "title": "Pose sheet · five",
+          "file": "characters/poses/mila-kowalczyk-poses.png",
+          "note": "Hands on hips, a full sprint stride, a fast squat stretch, arms crossed with a hip out, and a reach on tiptoe. Everything is timed, even standing still."
+        },
+        "expressions": {
+          "title": "Expression sheet · eight",
+          "file": "characters/expressions-sheets/mila-kowalczyk-expressions.png",
+          "note": "Watchful, competitive focus, a victory laugh, one eyebrow of irritation, swallowed fear, pride, disappointment, and the face before a start line."
+        }
       }
     },
     {
@@ -230,6 +266,18 @@
         "title": "Turnaround · Antek",
         "file": "characters/turnarounds/antek-zielinski-turnaround.png",
         "note": "The backpack is the silhouette - it only works if it stays too big in front, three-quarter and back."
+      },
+      "sheets": {
+        "poses": {
+          "title": "Pose sheet · five",
+          "file": "characters/poses/antek-zielinski-poses.png",
+          "note": "Gripping both straps, scrambling up something, crouched over a map, sitting with the pack in his lap, and backing away with his hands up. The backpack leads every pose."
+        },
+        "expressions": {
+          "title": "Expression sheet · eight",
+          "file": "characters/expressions-sheets/antek-zielinski-expressions.png",
+          "note": "Nervous, delighted, full panic, stubborn, tongue-between-teeth concentration, hurt confusion, exhausted relief, and a small proud smile."
+        }
       }
     },
     {
@@ -279,6 +327,18 @@
         "title": "Turnaround · Nina",
         "file": "characters/turnarounds/nina-sokolowska-turnaround.png",
         "note": "Coat flare and the cassette strap are the two shapes that must survive every angle."
+      },
+      "sheets": {
+        "poses": {
+          "title": "Pose sheet · five",
+          "file": "characters/poses/nina-sokolowska-poses.png",
+          "note": "Headphones on and eyes closed, a dance step, a cassette held up, a coat flare in a walk, and legs swinging from a ledge. The coat does half the acting."
+        },
+        "expressions": {
+          "title": "Expression sheet · eight",
+          "file": "characters/expressions-sheets/nina-sokolowska-expressions.png",
+          "note": "Amused, delighted, a slow knowing smile, cold contempt, grief pressed in, whole-face laughter, listening with eyes shut, and a glare straight down the lens."
+        }
       }
     }
   ],

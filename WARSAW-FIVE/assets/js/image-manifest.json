@@ -79,6 +79,46 @@
     "width": 768,
     "height": 1376
   },
+  "characters/expressions-sheets/antek-zielinski-expressions.png": {
+    "src": "assets/img/characters/expressions-sheets/antek-zielinski-expressions.png",
+    "thumb": "assets/thumbs/characters/expressions-sheets/antek-zielinski-expressions.webp",
+    "thumb2x": "assets/thumbs/characters/expressions-sheets/antek-zielinski-expressions@2x.webp",
+    "webp": "assets/img-webp/characters/expressions-sheets/antek-zielinski-expressions.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/expressions-sheets/kuba-nowak-expressions.png": {
+    "src": "assets/img/characters/expressions-sheets/kuba-nowak-expressions.png",
+    "thumb": "assets/thumbs/characters/expressions-sheets/kuba-nowak-expressions.webp",
+    "thumb2x": "assets/thumbs/characters/expressions-sheets/kuba-nowak-expressions@2x.webp",
+    "webp": "assets/img-webp/characters/expressions-sheets/kuba-nowak-expressions.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/expressions-sheets/mila-kowalczyk-expressions.png": {
+    "src": "assets/img/characters/expressions-sheets/mila-kowalczyk-expressions.png",
+    "thumb": "assets/thumbs/characters/expressions-sheets/mila-kowalczyk-expressions.webp",
+    "thumb2x": "assets/thumbs/characters/expressions-sheets/mila-kowalczyk-expressions@2x.webp",
+    "webp": "assets/img-webp/characters/expressions-sheets/mila-kowalczyk-expressions.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/expressions-sheets/nina-sokolowska-expressions.png": {
+    "src": "assets/img/characters/expressions-sheets/nina-sokolowska-expressions.png",
+    "thumb": "assets/thumbs/characters/expressions-sheets/nina-sokolowska-expressions.webp",
+    "thumb2x": "assets/thumbs/characters/expressions-sheets/nina-sokolowska-expressions@2x.webp",
+    "webp": "assets/img-webp/characters/expressions-sheets/nina-sokolowska-expressions.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/expressions-sheets/zosia-wisniewska-expressions.png": {
+    "src": "assets/img/characters/expressions-sheets/zosia-wisniewska-expressions.png",
+    "thumb": "assets/thumbs/characters/expressions-sheets/zosia-wisniewska-expressions.webp",
+    "thumb2x": "assets/thumbs/characters/expressions-sheets/zosia-wisniewska-expressions@2x.webp",
+    "webp": "assets/img-webp/characters/expressions-sheets/zosia-wisniewska-expressions.webp",
+    "width": 1408,
+    "height": 768
+  },
   "characters/full-body/antek-zielinski-full-body.png": {
     "src": "assets/img/characters/full-body/antek-zielinski-full-body.png",
     "thumb": "assets/thumbs/characters/full-body/antek-zielinski-full-body.webp",
@@ -182,6 +222,46 @@
     "webp": "assets/img-webp/characters/portraits/zosia-wisniewska-portrait.webp",
     "width": 768,
     "height": 960
+  },
+  "characters/poses/antek-zielinski-poses.png": {
+    "src": "assets/img/characters/poses/antek-zielinski-poses.png",
+    "thumb": "assets/thumbs/characters/poses/antek-zielinski-poses.webp",
+    "thumb2x": "assets/thumbs/characters/poses/antek-zielinski-poses@2x.webp",
+    "webp": "assets/img-webp/characters/poses/antek-zielinski-poses.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/poses/kuba-nowak-poses.png": {
+    "src": "assets/img/characters/poses/kuba-nowak-poses.png",
+    "thumb": "assets/thumbs/characters/poses/kuba-nowak-poses.webp",
+    "thumb2x": "assets/thumbs/characters/poses/kuba-nowak-poses@2x.webp",
+    "webp": "assets/img-webp/characters/poses/kuba-nowak-poses.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/poses/mila-kowalczyk-poses.png": {
+    "src": "assets/img/characters/poses/mila-kowalczyk-poses.png",
+    "thumb": "assets/thumbs/characters/poses/mila-kowalczyk-poses.webp",
+    "thumb2x": "assets/thumbs/characters/poses/mila-kowalczyk-poses@2x.webp",
+    "webp": "assets/img-webp/characters/poses/mila-kowalczyk-poses.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/poses/nina-sokolowska-poses.png": {
+    "src": "assets/img/characters/poses/nina-sokolowska-poses.png",
+    "thumb": "assets/thumbs/characters/poses/nina-sokolowska-poses.webp",
+    "thumb2x": "assets/thumbs/characters/poses/nina-sokolowska-poses@2x.webp",
+    "webp": "assets/img-webp/characters/poses/nina-sokolowska-poses.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "characters/poses/zosia-wisniewska-poses.png": {
+    "src": "assets/img/characters/poses/zosia-wisniewska-poses.png",
+    "thumb": "assets/thumbs/characters/poses/zosia-wisniewska-poses.webp",
+    "thumb2x": "assets/thumbs/characters/poses/zosia-wisniewska-poses@2x.webp",
+    "webp": "assets/img-webp/characters/poses/zosia-wisniewska-poses.webp",
+    "width": 1408,
+    "height": 768
   },
   "characters/turnarounds/antek-zielinski-turnaround.png": {
     "src": "assets/img/characters/turnarounds/antek-zielinski-turnaround.png",
