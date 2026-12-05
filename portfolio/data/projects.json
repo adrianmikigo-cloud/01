@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T23:45:58.221Z",
+  "generatedAt": "2026-12-05T00:17:07.471Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -390,44 +390,77 @@
         "HTML5",
         "CSS3",
         "CSS Variables",
-        "JavaScript"
+        "JavaScript",
+        "Motion & Lenis",
+        "JSON Data"
       ],
       "features": [
         "Responsywny design",
         "Nawigacja",
+        "Formularze kontaktowe",
         "Wyszukiwarka",
+        "Filtrowanie",
         "Animacje",
-        "Interaktywne elementy"
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Podstrony i SEO Open Graph"
       ],
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 10 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
           "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
         },
         {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
           "name": "Wyszukiwarka",
           "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
         },
         {
           "name": "Animacje",
           "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
         },
         {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
           "name": "Interaktywne elementy",
           "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "17 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
         {
           "name": "01-WEBSITES/",
           "type": "dir",
-          "fileCount": 1,
-          "sizeKB": 1,
+          "fileCount": 94,
+          "sizeKB": 15528,
           "children": [
+            "LOKI-STUDIO",
             "README.md"
           ]
         },
@@ -571,7 +604,7 @@
           "name": "assets/",
           "type": "dir",
           "fileCount": 4,
-          "sizeKB": 38,
+          "sizeKB": 39,
           "children": [
             "css",
             "img",
@@ -590,19 +623,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 1,
-        "cssFiles": 1,
-        "jsFiles": 2,
-        "jsonFiles": 0,
-        "totalFiles": 89,
-        "totalSizeKB": 25047,
-        "subpages": 1
+        "htmlFiles": 17,
+        "cssFiles": 4,
+        "jsFiles": 6,
+        "jsonFiles": 4,
+        "totalFiles": 182,
+        "totalSizeKB": 40575,
+        "subpages": 17
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T00:45:07+01:00"
+      "lastUpdated": "2026-12-05T00:15:51Z"
     },
     {
       "folder": "m001",
