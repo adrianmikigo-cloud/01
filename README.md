@@ -28,6 +28,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www22/              # Projekt 22 — KOCIEWIE PULSE (Emil Kowalski Mobile-Native & Design Engineering Audit): magazyn sportowo-eventowy 100svh, Bebas Neue + Oswald + Montserrat + Inter + Manrope, szuflady Vaul z gestem 1:1, zakładki clip-path, 43 strony Open Graph, zero inline CSS
 ├── www28/              # Projekt 28 — PRECIZION2026: strona twórcy YouTube (@PRECIZION2026) — HTML5 + CSS3 + Vanilla JS ES modules, dane z YouTube Data API v3 lub migawki RSS, odtwarzanie na stronie, Shorts, galeria, projekty, kontakt, 404, polityka prywatności
 ├── www32/              # Projekt 32 — KOCIEWIE LIVE: portal wydarzeń Kociewia (76 wydarzeń, 8 układów × 7 motywów, kalendarz, mapa Leaflet, 76 statycznych podstron SEO)
+├── LLGames/            # Projekt 34 — LLGames: prosta gra sandbox dla dzieci w stylu Toca Boca (16 pomieszczeń, 4 postacie × 4 emocje, 20 przedmiotów, plecak, autozapis)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
 ├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
@@ -227,6 +228,17 @@ Nowa, samodzielna odsłona portalu wydarzeń dla Kociewia zbudowana na rzeczywis
 - [`www32/wydarzenia/`](www32/wydarzenia/) + [`www32/sitemap.xml`](www32/sitemap.xml) + [`www32/robots.txt`](www32/robots.txt) + [`www32/manifest.webmanifest`](www32/manifest.webmanifest) — **76 statycznych podstron** wydarzeń z canonical, Open Graph i JSON-LD `Event` (działających bez JS), sitemap bez adresów hash, robots i manifest PWA
 - [`www32/scripts/`](www32/scripts/) — `check-data.mjs` (walidacja danych: 0 błędów), `build-pages.mjs` (regeneracja 76 podstron, sitemap, robots i manifestu) oraz `migrate-legacy.mjs` (migracja danych ze starszych wersji); pełna instrukcja utrzymania i rozwoju w [`www32/README.md`](www32/README.md)
 
+### `LLGames/` — LLGames: prosta gra sandbox dla dzieci w stylu Toca Boca (`LLGames/index.html`)
+
+Mała gra do zabawy w przeglądarce, bez przegrywania, bez czasu i bez reklam. Świat **Słoneczne Wzgórze** ma 4 obszary (Dom, Ogród, Miasteczko, Plaża) i **16 pomieszczeń**; w każdym jest 3–6 hotspotów, które wydają dźwięk, pokazują zdanie albo chowają przedmiot:
+
+- [`LLGames/index.html`](LLGames/index.html) + [`LLGames/404.html`](LLGames/404.html) — hero z mapą świata, wybór jednej z 4 postaci, karty obszarów, instrukcja „Jak się bawić”, galeria 16 pomieszczeń oraz pełnoekranowy widok pomieszczenia (postać, dymek dialogowy, plecak na 5 przedmiotów, przyciski wyjść)
+- [`LLGames/js/main.js`](LLGames/js/main.js) + [`LLGames/js/chr.js`](LLGames/js/chr.js) + [`LLGames/js/itm.js`](LLGames/js/itm.js) + [`LLGames/js/rms.js`](LLGames/js/rms.js) + [`LLGames/js/wld.js`](LLGames/js/wld.js) — warstwy danych i logika: wybór postaci, użycie przedmiotu z plecaka na hotspocie, graf przejść między pokojami, autozapis stanu w `localStorage`, dźwięki (pliki `.wav` + krótki syntezator Web Audio), `prefers-reduced-motion`, obsługa klawiatury i `Escape`
+- [`LLGames/css/main.css`](LLGames/css/main.css) — płaski styl inspirowany Toca Boca: grube obrysy, paleta róż/turkus/żółty/fiolet, duże przyciski (min. 48 px), pełne RWD i tryb pełnoekranowy
+- [`LLGames/chr/`](LLGames/chr/) + [`LLGames/rms/`](LLGames/rms/) + [`LLGames/itm/`](LLGames/itm/) + [`LLGames/ui/`](LLGames/ui/) + [`LLGames/snd/`](LLGames/snd/) — **64 grafiki SVG** (4 postacie × 4 emocje, 16 teł pomieszczeń 1600×1000, 20 ikon przedmiotów, ikony UI, mapa, favicon) i 8 dźwięków, generowane skryptem [`LLGames/tools/gen.py`](LLGames/tools/gen.py)
+- [`LLGames/tools/smoke.mjs`](LLGames/tools/smoke.mjs) — test dymny w jsdom (**380 asercji**: kompletność plików, spójność danych, render list, kliknięcia w postać, „Zaczynamy”, hotspot, wyjście i „Wróć”); uruchomienie: `cd LLGames && npm install && npm test`, szczegóły w [`LLGames/README.md`](LLGames/README.md)
+- Brief, z którego powstał projekt, leży w [`LLGames/PROMPT.md`](LLGames/PROMPT.md) — zawiera układ folderów (krótkie nazwy), opis świata, postaci, pomieszczeń i przedmiotów
+
 **Podgląd lokalny:**
 
 ```bash
@@ -254,9 +266,10 @@ python3 -m http.server 8080
 # http://localhost:8080/www28/   (audyt: cd www28 && npm run check && npm test)
 # http://localhost:8080/www31/
 # http://localhost:8080/www32/   (dane: cd www32 && node scripts/check-data.mjs)
+# http://localhost:8080/LLGames/  (testy: cd LLGames && npm install && npm test)
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — portfolio zbiorcze pod `/` oraz projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`–`/www22/`, `/www28/`–`/www32/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — portfolio zbiorcze pod `/` oraz projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`–`/www22/`, `/www28/`–`/www32/` oraz gra `/LLGames/`.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 

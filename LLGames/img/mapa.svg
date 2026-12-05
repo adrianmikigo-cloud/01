@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" width="1200" height="700">
+<rect width="1200" height="700" rx="40" fill="#BFE9FF"/>
+<path d="M0 470 q300 -90 600 -10 q300 80 600 -20 v260 h-1200 z" fill="#9BE07A"/>
+<path d="M0 560 h1200" stroke="#FFF6E9" stroke-width="40"/>
+<path d="M120 700 V520 H1080 V700" stroke="#FFF6E9" stroke-width="34" fill="none"/>
+<circle cx="1040" cy="120" r="62" fill="#FFD447"/>
+<g stroke="#2C2340" stroke-width="7">
+  <rect x="120" y="300" width="230" height="180" rx="18" fill="#FFB3D9"/>
+  <rect x="480" y="250" width="170" height="230" rx="18" fill="#FFE3A3"/>
+  <rect x="790" y="290" width="250" height="190" rx="18" fill="#FF9CC7"/>
+</g>
+<text x="235" y="400" font-family="Verdana" font-size="34" fill="#2C2340" text-anchor="middle">DOM</text>
+<text x="565" y="380" font-family="Verdana" font-size="30" fill="#2C2340" text-anchor="middle">OGRÓD</text>
+<text x="915" y="400" font-family="Verdana" font-size="30" fill="#2C2340" text-anchor="middle">MIASTO</text>
+<path d="M0 640 q300 -40 600 0 q300 40 600 0 v60 h-1200 z" fill="#FFE1A8"/>
+<text x="600" y="668" font-family="Verdana" font-size="28" fill="#2C2340" text-anchor="middle">PLAŻA</text>
+<circle cx="380" cy="120" r="40" fill="#FFFFFF" opacity="0.85"/>
+<circle cx="440" cy="110" r="28" fill="#FFFFFF" opacity="0.85"/>
+</svg>

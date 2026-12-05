@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>LLGames — Słoneczne Wzgórze · zabawa w przeglądarce</title>
+  <meta name="description" content="LLGames to mała gra do zabawy dla dzieci w stylu Toca Boca: wybierz postać, zwiedzaj dom, ogród, miasteczko i plażę, dotykaj przedmiotów i zbieraj je do plecaka. Bez przegrywania i bez reklam." />
+  <meta name="theme-color" content="#FF6FB5" />
+  <meta name="color-scheme" content="light" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="pl_PL" />
+  <meta property="og:title" content="LLGames — Słoneczne Wzgórze" />
+  <meta property="og:description" content="Mała gra dla dzieci w stylu Toca Boca. Wybierz postać i baw się w domu, ogrodzie, miasteczku i na plaży." />
+  <meta property="og:image" content="./img/og-image.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="LLGames — kolorowy napis na tle w barwach różu, fioletu i turkusu" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <link rel="icon" href="./img/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./img/apple-touch-icon.png" />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/main.css" />
+</head>
+<body>
+  <a class="skip" href="#main">Przejdź do treści</a>
+
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="LLGames — początek strony">
+      <span class="brand__logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="40" height="40"><rect width="64" height="64" rx="18" fill="#FF6FB5"/><circle cx="24" cy="26" r="6" fill="#2C2340"/><circle cx="40" cy="26" r="6" fill="#2C2340"/><path d="M20 38 q12 14 24 0" fill="none" stroke="#2C2340" stroke-width="5" stroke-linecap="round"/></svg>
+      </span>
+      <span class="brand__name">LL<span>Games</span></span>
+    </a>
+
+    <nav class="topnav" aria-label="Menu główne">
+      <a href="#swiat">Świat</a>
+      <a href="#postacie">Postacie</a>
+      <a href="#jak">Jak grać</a>
+    </nav>
+
+    <div class="topbar__tools">
+      <button class="iconbtn" id="btnSound" type="button" aria-pressed="true" aria-label="Wyłącz dźwięk">
+        <img src="./ui/sound.svg" alt="" width="26" height="26" />
+      </button>
+      <button class="iconbtn" id="btnFull" type="button" aria-label="Pełny ekran">
+        <img src="./ui/full.svg" alt="" width="26" height="26" />
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="top">
+      <div class="hero__text">
+        <p class="tag">mała gra · duża wyobraźnia</p>
+        <h1>Baw się w <span class="hl hl--pink">Słonecznym</span> <span class="hl hl--turq">Wzgórzu</span></h1>
+        <p class="lead">Wybierz postać, wejdź do domu, ogrodu, miasteczka albo na plażę. Dotykaj wszystkiego, co się rusza — nic nie da się zepsuć i nikt nie przegrywa.</p>
+        <div class="hero__cta">
+          <button class="btn btn--big" id="btnStart" type="button">
+            <img src="./ui/play.svg" alt="" width="28" height="28" /> Zaczynamy
+          </button>
+          <a class="btn btn--ghost" href="#postacie">Wybierz postać</a>
+        </div>
+        <ul class="pills" aria-label="Najważniejsze informacje">
+          <li>bez reklam</li>
+          <li>bez przegrywania</li>
+          <li>działa na telefonie</li>
+        </ul>
+      </div>
+
+      <div class="hero__art">
+        <div class="bubble bubble--1" aria-hidden="true"></div>
+        <div class="bubble bubble--2" aria-hidden="true"></div>
+        <img class="hero__map" src="./img/mapa.svg" alt="Mapa świata: dom, ogród, miasteczko i plaża" width="1200" height="700" />
+        <div class="hero__chars" aria-hidden="true">
+          <img src="./chr/mila-radosc.svg" alt="" />
+          <img src="./chr/bobo-smiech.svg" alt="" />
+          <img src="./chr/kiki-zdziwienie.svg" alt="" />
+          <img src="./chr/zek-radosc.svg" alt="" />
+        </div>
+      </div>
+    </section>
+
+    <!-- POSTACIE -->
+    <section class="section" id="postacie" aria-labelledby="h-chars">
+      <div class="section__head">
+        <h2 id="h-chars">Kto idzie na spacer?</h2>
+        <p>Dotknij postaci, żeby ją wybrać. Możesz zmienić zdanie w każdej chwili.</p>
+      </div>
+      <div class="chars" id="charsGrid"></div>
+      <p class="hint" id="charHint" aria-live="polite">Postać: jeszcze nie wybrana.</p>
+    </section>
+
+    <!-- ŚWIAT -->
+    <section class="section section--tint" id="swiat" aria-labelledby="h-world">
+      <div class="section__head">
+        <h2 id="h-world">Cztery zakątki świata</h2>
+        <p>W każdym miejscu jest kilka pomieszczeń. Kliknij, żeby wejść — w środku czekają hotspoty.</p>
+      </div>
+      <div class="areas" id="areasGrid"></div>
+    </section>
+
+    <!-- JAK GRAĆ -->
+    <section class="section" id="jak" aria-labelledby="h-how">
+      <div class="section__head">
+        <h2 id="h-how">Jak się bawić</h2>
+        <p>Trzy proste rzeczy. Reszta to już twoja wyobraźnia.</p>
+      </div>
+      <div class="steps">
+        <article class="step step--pink">
+          <span class="step__num">1</span>
+          <h3>Dotknij</h3>
+          <p>Każdy błyszczący punkt w pomieszczeniu coś robi: wydaje dźwięk, pokazuje zdanie albo chowa przedmiot.</p>
+        </article>
+        <article class="step step--turq">
+          <span class="step__num">2</span>
+          <h3>Zbieraj</h3>
+          <p>Przedmioty trafiają do plecaka (5 miejsc). Kliknij przedmiot, a potem hotspot, żeby go użyć.</p>
+        </article>
+        <article class="step step--violet">
+          <span class="step__num">3</span>
+          <h3>Zwiedzaj</h3>
+          <p>Strzałki na dole prowadzą do sąsiednich pomieszczeń. Gra sama pamięta, gdzie byłeś.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- GALERIA POMIESZCZEŃ -->
+    <section class="section section--tint" id="galeria" aria-labelledby="h-gallery">
+      <div class="section__head">
+        <h2 id="h-gallery">Zajrzyj do środka</h2>
+        <p>Szesnaście pomieszczeń, cztery światy, jedno popołudnie zabawy.</p>
+      </div>
+      <div class="gallery" id="galleryGrid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__brand">
+      <span class="brand__name">LL<span>Games</span></span>
+      <p>Prosta gra do zabawy w przeglądarce. Bez kont, bez reklam, bez zbierania danych.</p>
+    </div>
+    <nav class="footer__nav" aria-label="Stopka">
+      <a href="#top">Góra</a>
+      <a href="#postacie">Postacie</a>
+      <a href="#swiat">Świat</a>
+      <a href="#jak">Jak grać</a>
+    </nav>
+    <p class="footer__copy">© <span id="rok">2026</span> LLGames · Słoneczne Wzgórze</p>
+  </footer>
+
+  <!-- WIDOK POMIESZCZENIA -->
+  <div class="room" id="room" role="dialog" aria-modal="true" aria-labelledby="roomName" hidden>
+    <div class="room__stage">
+      <img class="room__bg" id="roomBg" src="./rms/kuchnia.svg" alt="" />
+      <div class="room__hotspots" id="roomHotspots"></div>
+
+      <div class="room__top">
+        <button class="chip chip--back" id="btnBack" type="button">
+          <img src="./ui/back.svg" alt="" width="20" height="20" /> Wróć
+        </button>
+        <h2 class="room__title" id="roomName">Kuchnia</h2>
+        <div class="room__badge" id="roomArea">Dom</div>
+      </div>
+
+      <div class="room__char" id="roomChar">
+        <img id="roomCharImg" src="./chr/mila-radosc.svg" alt="Postać w pomieszczeniu" />
+        <span class="room__say" id="roomSay" hidden></span>
+      </div>
+
+      <div class="room__bottom">
+        <div class="bag" id="bag" aria-label="Plecak">
+          <span class="bag__label">Plecak</span>
+          <div class="bag__slots" id="bagSlots"></div>
+        </div>
+        <div class="exits" id="exits" aria-label="Wyjścia"></div>
+      </div>
+
+      <p class="room__hint" id="roomHint">Kliknij błyszczący punkt, żeby coś się stało.</p>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="sparkles" id="sparkles" aria-hidden="true"></div>
+
+  <noscript>
+    <p class="noscript">Ta gra potrzebuje włączonego JavaScriptu. Włącz go w przeglądarce i odśwież stronę.</p>
+  </noscript>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "name": "llgames",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LLGames — mała gra sandbox dla dzieci w stylu Toca Boca (czysty HTML/CSS/JS, bez build-stepu)",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node tools/smoke.mjs",
+    "gen": "python3 tools/gen.py",
+    "check": "node tools/smoke.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1"
+  }
+}
