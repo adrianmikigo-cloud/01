@@ -1,6 +1,7 @@
 import type { StyleCategory } from '../data/styles';
 import type { AspectId } from '../data/frames';
 import type { AnimAspect, Duration } from '../data/animation';
+import type { CinemaAspect, EasingId, Rect } from './cinema';
 
 /** MODE A keeps the place, MODE B allows interpretation. Chosen per generation. */
 export type PreservationMode = 'exact' | 'creative';
@@ -90,3 +91,46 @@ export const DEFAULT_SETTINGS: Settings = {
   defaultVariants: 1,
   showPrompts: true,
 };
+
+/* --------------------------------------------------------------- cinema --- */
+
+/** One of the ten cinematic shots of a selected building. */
+export interface CinemaShot {
+  shotId: string;
+  name: string;
+  framePrompt: string;
+  videoPrompt: string;
+  effects: string[];
+  duration: number;
+  aspect: CinemaAspect;
+  easing: EasingId;
+  zoomStart: number;
+  zoomEnd: number;
+}
+
+/**
+ * A cinema setup: ONE source photograph, ONE selected building and the ten
+ * shots derived from it. Everything needed to rebuild every frame is here.
+ */
+export interface CinemaSession {
+  id: string;
+  projectId: string;
+  sourceId: string;
+  sourceName: string;
+  sourceBlobId: string;
+  imageWidth: number;
+  imageHeight: number;
+  aspect: CinemaAspect;
+  /** the selected building, normalised */
+  subject: Rect;
+  /** detail point for window / extreme detail shots, normalised */
+  focus: { x: number; y: number };
+  /** optional foreground polygon for 2.5D parallax */
+  foreground: Array<{ x: number; y: number }> | null;
+  looks: string[];
+  fxStrength: number;
+  note: string;
+  shots: CinemaShot[];
+  createdAt: number;
+  updatedAt: number;
+}

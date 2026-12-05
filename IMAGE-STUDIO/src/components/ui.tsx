@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { copyText } from '../lib/images';
 
 export function Card({ title, sub, actions, children, tight }: {
@@ -65,6 +65,11 @@ export function Empty({ icon, title, text, action }: { icon: string; title: stri
 export function Modal({ title, sub, onClose, children, head }: {
   title: ReactNode; sub?: ReactNode; onClose: () => void; children: ReactNode; head?: ReactNode;
 }) {
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => { if (e.key === 'Escape') onClose(); };
+    window.addEventListener('keydown', onKey);
+    return () => window.removeEventListener('keydown', onKey);
+  }, [onClose]);
   return (
     <div className="modal-backdrop" onClick={onClose} role="dialog" aria-modal="true">
       <div className="modal" onClick={(e) => e.stopPropagation()}>

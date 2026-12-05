@@ -2,7 +2,7 @@ import { createContext, useCallback, useContext, useEffect, useMemo, useRef, use
 import { clearStore, del, delBlob, forgetBlobUrl, getAll, get, put, putBlob, saveSettings, loadSettings, uid, type StoreName } from '../lib/db';
 import { decodeImage, ACCEPTED, MAX_BYTES } from '../lib/images';
 import { seedSampleProject } from '../lib/seed';
-import { DEFAULT_SETTINGS, type AnimationPrompt, type Project, type Settings, type SourceImage, type Variant } from '../lib/types';
+import { DEFAULT_SETTINGS, type AnimationPrompt, type CinemaSession, type Project, type Settings, type SourceImage, type Variant } from '../lib/types';
 
 export interface Toast { id: string; text: string; kind: 'ok' | 'warn' | 'err' }
 
@@ -12,6 +12,7 @@ interface StudioState {
   sources: SourceImage[];
   variants: Variant[];
   animations: AnimationPrompt[];
+  cinemas: CinemaSession[];
   settings: Settings;
   activeProjectId: string | null;
   toasts: Toast[];
@@ -28,6 +29,8 @@ interface StudioApi extends StudioState {
   addSources: (projectId: string, files: File[]) => Promise<SourceImage[]>;
   addVariant: (v: Omit<Variant, 'id' | 'createdAt' | 'blobId'>, file: Blob) => Promise<Variant>;
   addAnimation: (a: Omit<AnimationPrompt, 'id' | 'createdAt'>) => Promise<AnimationPrompt>;
+  saveCinema: (c: Omit<CinemaSession, 'id' | 'createdAt' | 'updatedAt'> & { id?: string }) => Promise<CinemaSession>;
+  deleteCinema: (id: string) => Promise<void>;
   deleteVariant: (id: string) => Promise<void>;
   deleteSource: (id: string) => Promise<void>;
   deleteAnimation: (id: string) => Promise<void>;
@@ -45,7 +48,7 @@ const sortNewest = <T extends { createdAt: number }>(rows: T[]): T[] => [...rows
 
 export function StudioProvider({ children }: { children: ReactNode }) {
   const [state, setState] = useState<StudioState>({
-    ready: false, projects: [], sources: [], variants: [], animations: [],
+    ready: false, projects: [], sources: [], variants: [], animations: [], cinemas: [],
     settings: loadSettings(DEFAULT_SETTINGS), activeProjectId: null, toasts: [],
   });
   const booted = useRef(false);
@@ -57,9 +60,10 @@ export function StudioProvider({ children }: { children: ReactNode }) {
   }, []);
 
   const reload = useCallback(async () => {
-    const [projects, sources, variants, animations] = await Promise.all([
+    const [projects, sources, variants, animations, cinemas] = await Promise.all([
       getAll<Project>('projects'), getAll<SourceImage>('sources'),
       getAll<Variant>('variants'), getAll<AnimationPrompt>('animations'),
+      getAll<CinemaSession>('cinema'),
     ]);
     setState((s) => ({
       ...s,
@@ -67,6 +71,7 @@ export function StudioProvider({ children }: { children: ReactNode }) {
       sources: sortNewest(sources),
       variants: sortNewest(variants),
       animations: sortNewest(animations),
+      cinemas: sortNewest(cinemas),
       activeProjectId: s.activeProjectId && projects.some((p) => p.id === s.activeProjectId)
         ? s.activeProjectId
         : sortNewest(projects)[0]?.id ?? null,
@@ -113,9 +118,11 @@ export function StudioProvider({ children }: { children: ReactNode }) {
       const sources = (await getAll<SourceImage>('sources')).filter((s) => s.projectId === id);
       const variants = (await getAll<Variant>('variants')).filter((v) => v.projectId === id);
       const anims = (await getAll<AnimationPrompt>('animations')).filter((a) => a.projectId === id);
+      const cinemas = (await getAll<CinemaSession>('cinema')).filter((c) => c.projectId === id);
       for (const s of sources) { await delBlob(s.blobId); forgetBlobUrl(s.blobId); await del('sources', s.id); }
       for (const v of variants) { await delBlob(v.blobId); forgetBlobUrl(v.blobId); await del('variants', v.id); }
       for (const a of anims) await del('animations', a.id);
+      for (const c of cinemas) await del('cinema', c.id);
       await del('projects', id);
       await reload();
       notify('Project deleted');
@@ -169,6 +176,28 @@ export function StudioProvider({ children }: { children: ReactNode }) {
       return anim;
     };
 
+    const saveCinema = async (c: Omit<CinemaSession, 'id' | 'createdAt' | 'updatedAt'> & { id?: string }): Promise<CinemaSession> => {
+      const existing = c.id ? await get<CinemaSession>('cinema', c.id) : undefined;
+      const now = Date.now();
+      const session: CinemaSession = {
+        ...c,
+        id: existing?.id ?? uid('cinema'),
+        createdAt: existing?.createdAt ?? now,
+        updatedAt: now,
+      };
+      await put('cinema', session);
+      setState((st) => ({
+        ...st,
+        cinemas: [session, ...st.cinemas.filter((x) => x.id !== session.id)],
+      }));
+      return session;
+    };
+
+    const deleteCinema = async (id: string) => {
+      await del('cinema', id);
+      setState((st) => ({ ...st, cinemas: st.cinemas.filter((x) => x.id !== id) }));
+    };
+
     const deleteVariant = async (id: string) => {
       const v = await get<Variant>('variants', id);
       if (v) { await delBlob(v.blobId); forgetBlobUrl(v.blobId); }
@@ -189,9 +218,9 @@ export function StudioProvider({ children }: { children: ReactNode }) {
     };
 
     const resetAll = async () => {
-      const stores: StoreName[] = ['projects', 'sources', 'variants', 'animations', 'blobs', 'meta'];
+      const stores: StoreName[] = ['projects', 'sources', 'variants', 'animations', 'cinema', 'blobs', 'meta'];
       await Promise.all(stores.map((st) => clearStore(st)));
-      setState((s) => ({ ...s, projects: [], sources: [], variants: [], animations: [], activeProjectId: null }));
+      setState((s) => ({ ...s, projects: [], sources: [], variants: [], animations: [], cinemas: [], activeProjectId: null }));
       notify('All local data cleared');
     };
 
@@ -204,6 +233,7 @@ export function StudioProvider({ children }: { children: ReactNode }) {
         sources: state.sources.map((s) => ({ ...s, thumb: undefined })),
         variants: state.variants.map((v) => ({ ...v, thumb: undefined })),
         animations: state.animations,
+        cinemaSessions: state.cinemas,
         settings: state.settings,
       };
       return new Blob([JSON.stringify(payload, null, 2)], { type: 'application/json' });
@@ -215,6 +245,7 @@ export function StudioProvider({ children }: { children: ReactNode }) {
       setSettings: (patch: Partial<Settings>) => setState((s) => ({ ...s, settings: { ...s.settings, ...patch } })),
       setActiveProject: (id: string | null) => setState((s) => ({ ...s, activeProjectId: id })),
       createProject, renameProject, deleteProject, addSources, addVariant, addAnimation,
+      saveCinema, deleteCinema,
       deleteVariant, deleteSource, deleteAnimation, resetAll, exportBundle,
     };
   }, [state, notify, reload]);
