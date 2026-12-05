@@ -8,8 +8,9 @@ declare const process: { env: Record<string, string | undefined> };
  * Published from a sub-directory of the repository:
  *   https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/
  * Pages serves the `main` branch root, so:
- *   index.html  — small landing page that links into the studio
- *   studio.html — the actual React app (built into app/studio.html)
+ *   index.html — small landing page that forwards into the studio
+ *   app/       — the built React app (app/index.html + app/assets + app/projects)
+ * `app.html` is only the Vite entry; postbuild renames it to app/index.html.
  * `VITE_BASE` overrides the path for another host; the trailing slash matters.
  */
 const prodBase = process.env.VITE_BASE ?? '/01/IMAGE-STUDIO/app/';
@@ -25,7 +26,7 @@ export default defineConfig(({ command }) => ({
     sourcemap: false,
     chunkSizeWarningLimit: 1200,
     rollupOptions: {
-      input: { studio: path.resolve(import.meta.dirname, 'studio.html') },
+      input: { app: path.resolve(import.meta.dirname, 'app.html') },
     },
   },
   server: {

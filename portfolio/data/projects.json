@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T13:48:05.488Z",
+  "generatedAt": "2026-12-05T13:52:41.226Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -516,15 +516,15 @@
     {
       "folder": "IMAGE-STUDIO",
       "displayCode": "IMAGE-STUDIO",
-      "title": "Image Studio — one photo, four styles, ten camera shots",
-      "description": "Local-first studio: one source photograph into four styled variants and ten cinematic camera shots, with Google Flow prompts and PNG frame export. Projects, prompts and images stay in your browser.",
+      "title": "Image Studio — one photo, many styles",
+      "description": "Local-first studio: one source photograph into styled variants, camera frames and animation prompts. Projects, prompts and images stay in your browser.",
       "url": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/",
       "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/IMAGE-STUDIO",
       "thumbnail": "portfolio/thumbnails/IMAGE-STUDIO.webp",
       "thumbnailFallback": "portfolio/thumbnails/IMAGE-STUDIO.jpg",
       "hasThumbnail": true,
       "entryFile": "index.html",
-      "redirectTarget": "app/studio.html",
+      "redirectTarget": "app/index.html",
       "technologies": [
         "HTML5",
         "CSS3",
@@ -548,7 +548,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 14 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 7 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -576,27 +576,26 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "4 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "3 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
         {
           "name": "app/",
           "type": "dir",
-          "fileCount": 12,
-          "sizeKB": 11129,
+          "fileCount": 16,
+          "sizeKB": 26752,
           "children": [
             "assets",
             "index.html",
-            "projects",
-            "studio.html"
+            "projects"
           ]
         },
         {
           "name": "public/",
           "type": "dir",
-          "fileCount": 8,
-          "sizeKB": 10738,
+          "fileCount": 14,
+          "sizeKB": 26386,
           "children": [
             "projects"
           ]
@@ -605,7 +604,7 @@
           "name": "scripts/",
           "type": "dir",
           "fileCount": 1,
-          "sizeKB": 2,
+          "sizeKB": 1,
           "children": [
             "postbuild.mjs"
           ]
@@ -637,6 +636,11 @@
           ]
         },
         {
+          "name": "app.html",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
           "name": "index.html",
           "type": "file",
           "sizeKB": 1
@@ -654,12 +658,7 @@
         {
           "name": "README.md",
           "type": "file",
-          "sizeKB": 9
-        },
-        {
-          "name": "studio.html",
-          "type": "file",
-          "sizeKB": 2
+          "sizeKB": 10
         },
         {
           "name": "tsconfig.json",
@@ -673,19 +672,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 4,
-        "cssFiles": 3,
+        "htmlFiles": 3,
+        "cssFiles": 2,
         "jsFiles": 44,
         "jsonFiles": 6,
-        "totalFiles": 71,
-        "totalSizeKB": 22276,
-        "subpages": 4
+        "totalFiles": 81,
+        "totalSizeKB": 53547,
+        "subpages": 3
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "github-pages-api",
-      "lastUpdated": "2026-12-05T13:29:06+00:00"
+      "lastUpdated": "2026-12-05T13:50:12+00:00"
     },
     {
       "folder": "LLGames",

@@ -333,8 +333,8 @@ Katalog: `PRIME_MMA_LUKASZ_BIELON/` · Wpis w katalogu portfolio i galerii multi
 Lokalne studio obrazu: ze zdjęcia (miasto, ulica, budynek) powstają cztery interpretacje stylistyczne
 oraz — w module **Cinema studio** — dziesięć filmowych ujęć kamery wyliczonych z jednego pliku.
 
-- **Podgląd online:** https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/ (wejście przekierowuje na build w `app/studio.html`)
-- **Cinema studio:** https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/app/studio.html#/cinema
+- **Podgląd online:** https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/ (wejście przekierowuje na build w `app/`)
+- **Cinema studio:** https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/app/#/cinema
 - **Style:** fotorealizm, anime, rysunek (ink + akwarela), stylizowane 3D — osobne pliki, zachowane proporcje i perspektywa budynków.
 - **10 ujęć kamery:** slow zoom in, extreme detail zoom, cinematic crop in, dolly in, pan to building, tilt up, window focus, parallax 2.5D, cinematic reveal, final hero shot — każde z własnym ruchem kamery, czasem trwania i easowaniem.
 - **Edytor kadru:** zaznaczenie budynku, punkt ostrości, formaty 16:9 / 9:16 / 4:3 / 1:1, siatka i podgląd ruchu (24 fps).
@@ -343,7 +343,7 @@ oraz — w module **Cinema studio** — dziesięć filmowych ujęć kamery wylic
 - **Eksport:** 10 klatek PNG (prawdziwe kadry wycięte ze zdjęcia), prompty `.txt` i projekt `.json` w jednym ZIP.
 - **Prywatność:** zdjęcia, projekty i prompty zostają w przeglądarce (IndexedDB); brak serwera i brak wysyłania plików.
 - **Uczciwie:** studio **nie renderuje wideo** — animuje kamerę na zdjęciu, eksportuje kadry i pisze prompty do animacji w Google Flow.
-- **Technologia:** React 19 + TypeScript (strict) + Vite 7, testy `npm test` (92 logiki + 70 DOM), build publikowany do `app/`.
+- **Technologia:** React 19 + TypeScript (strict) + Vite 7, testy `npm test` (93 logiki + 70 DOM), build publikowany do `app/`.
 - **Przykładowy projekt:** Pałac Kultury i Nauki w Warszawie — jedno zdjęcie źródłowe (`warsaw-city-centre`) i 10 ujęć wokół niego.
 
 Katalog: `IMAGE-STUDIO/` · Build: `IMAGE-STUDIO/app/` · Wpis w katalogu portfolio generowany automatycznie.

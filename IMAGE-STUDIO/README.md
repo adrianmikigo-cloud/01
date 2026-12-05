@@ -5,7 +5,8 @@ A local-first studio for turning a single source photograph into independent vis
 interpretations, and from them into ready-to-paste Google Flow animation prompts.
 
 Published at **https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/**
-(the built app lives in [`app/`](./app) — Pages serves the `main` branch root).
+→ forwards to `…/IMAGE-STUDIO/app/` (Pages legacy deploy serves the `main` branch
+root, so the built app is committed in [`app/`](./app)).
 
 ---
 
@@ -122,13 +123,14 @@ localStorage for settings · zero runtime dependencies beyond React.
 
 ```bash
 npm install
-npm run dev        # http://localhost:5180/studio.html
-npm test           # 92 logic checks + 70 DOM checks (cinema included)
+npm run dev        # http://localhost:5180/app.html
+npm test           # 93 logic checks + 70 DOM checks (cinema included)
 npm run build      # typecheck + production build into dist/
 ```
 
-Publishing: `npm run build`, then copy `dist/*` into `app/`, and `app/studio.html`
-to `app/index.html` so both `…/IMAGE-STUDIO/` and `…/IMAGE-STUDIO/app/` open the studio.
+Publishing is one command: `npm run build` also runs `scripts/postbuild.mjs`,
+which renames the built entry to `app/index.html`, copies `dist/` into `app/` and
+mirrors the bundled example project. Commit `app/` — that is the deployment.
 
 ---
 
@@ -137,6 +139,7 @@ to `app/index.html` so both `…/IMAGE-STUDIO/` and `…/IMAGE-STUDIO/app/` open
 ```
 IMAGE-STUDIO/
 ├─ app/                  ← published build (Pages serves this)
+├─ app.html / index.html ← Vite entry + landing page (source files)
 ├─ public/projects/      ← bundled example project (Warsaw city centre)
 ├─ src/
 │  ├─ data/              styles.ts · frames.ts · animation.ts · cinema.ts
@@ -153,7 +156,9 @@ IMAGE-STUDIO/
 ## Bundled example
 
 `public/projects/warsaw-city-centre/` holds one aerial photograph of Warsaw and
-four independent interpretations of it (photorealistic, Japanese anime,
-hand-drawn, stylized 3D) in the real folder structure with a `metadata/project.json`.
+**ten** independent interpretations of it — photorealistic, Japanese anime,
+pencil & ink, stylized 3D, digital painting, comic book, watercolour, Unreal
+Engine 5, semi-realistic animation and architectural concept art — in the real
+folder structure with a `metadata/project.json`.
 The app loads it into IndexedDB on first run so the gallery, comparison slider and
 ZIP export can be tried without uploading anything. It deletes like any project.
