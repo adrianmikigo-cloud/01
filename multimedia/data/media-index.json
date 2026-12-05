@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T15:48:23.502Z",
+  "generatedAt": "2026-12-05T15:59:30.425Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 827,
-    "totalProjects": 113,
-    "totalBytes": 738986261,
-    "totalSizeFormatted": "705 MB",
+    "totalFiles": 839,
+    "totalProjects": 115,
+    "totalBytes": 760501588,
+    "totalSizeFormatted": "725 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -978,22 +978,22 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 184,
-      "GRAPHIC DESIGN": 333,
+      "GRAPHIC DESIGN": 341,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
       "ANIMATION": 2,
       "LOGOS & BRANDING": 84,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 78,
-      "PRESENTATIONS": 4,
+      "DOCUMENTS": 79,
+      "PRESENTATIONS": 7,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
-      "PDF": 12,
+      "PDF": 16,
       "JPG": 230,
       "MD": 23,
-      "PNG": 207,
+      "PNG": 215,
       "MP4": 77,
       "TXT": 57,
       "SVG": 126,
@@ -1003,8 +1003,8 @@
       "MP3": 12
     },
     "mediaTypeCounts": {
-      "document": 92,
-      "image": 616,
+      "document": 96,
+      "image": 624,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -1503,6 +1503,82 @@
         "m_81257790e182",
         "m_57ad67a6274b",
         "m_a9661129fade"
+      ]
+    },
+    {
+      "id": "proj_e73c6d210e",
+      "title": "FLOW-JOGA-MOTYWACJA — assets · images",
+      "sourceDir": "FLOW-JOGA-MOTYWACJA/assets/images",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/FLOW-JOGA-MOTYWACJA/assets/images",
+      "description": "Katalog źródłowy FLOW-JOGA-MOTYWACJA/assets/images — 8 plików (PNG) o łącznym rozmiarze 18 MB.",
+      "fileCount": 8,
+      "totalBytes": 19349783,
+      "totalSizeFormatted": "18 MB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T15:58:00Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_0d8cc58083cd.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_0d8cc58083cd",
+      "assetIds": [
+        "m_0d8cc58083cd",
+        "m_629df1f5efea",
+        "m_e2b471c4981b",
+        "m_a1163a1583b8",
+        "m_73ded9d5c50c",
+        "m_02dd0392714a",
+        "m_5f89d291b3dd",
+        "m_9ee9e129b511"
+      ]
+    },
+    {
+      "id": "proj_d03bf97d54",
+      "title": "FLOW-JOGA-MOTYWACJA — pdf",
+      "sourceDir": "FLOW-JOGA-MOTYWACJA/pdf",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/FLOW-JOGA-MOTYWACJA/pdf",
+      "description": "Katalog źródłowy FLOW-JOGA-MOTYWACJA/pdf — 4 pliki (PDF) o łącznym rozmiarze 2.1 MB.",
+      "fileCount": 4,
+      "totalBytes": 2165544,
+      "totalSizeFormatted": "2.1 MB",
+      "categories": [
+        "DOCUMENTS",
+        "PRESENTATIONS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "PDF"
+      ],
+      "lastModified": "2026-12-05T15:58:00Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_d6bfe07b13b5.webp",
+      "coverMediaType": "document",
+      "coverExt": "pdf",
+      "coverAssetId": "m_d6bfe07b13b5",
+      "assetIds": [
+        "m_d6bfe07b13b5",
+        "m_8e4c7fba721e",
+        "m_98f36016983b",
+        "m_babd0b1ede3d"
       ]
     },
     {
@@ -2472,7 +2548,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T15:47:39.185Z",
+      "lastModified": "2026-12-05T15:58:48.050Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -4999,7 +5075,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T15:47:39.718Z",
+      "lastModified": "2026-12-05T15:58:48.590Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -8079,6 +8155,386 @@
       ],
       "projectId": "proj_51f4a0a9a9",
       "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_0d8cc58083cd",
+      "title": "joga harmonia",
+      "fileName": "01_joga_harmonia.png",
+      "relPath": "FLOW-JOGA-MOTYWACJA/assets/images/01_joga_harmonia.png",
+      "url": "../FLOW-JOGA-MOTYWACJA/assets/images/01_joga_harmonia.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/assets/images/01_joga_harmonia.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/assets/images/01_joga_harmonia.png",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/assets/images",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3057811,
+      "sizeFormatted": "2.9 MB",
+      "sha1": "9df8995e4587",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_0d8cc58083cd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0d8cc58083cd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e73c6d210e",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — assets · images"
+    },
+    {
+      "id": "m_629df1f5efea",
+      "title": "koncentracja oddech",
+      "fileName": "02_koncentracja_oddech.png",
+      "relPath": "FLOW-JOGA-MOTYWACJA/assets/images/02_koncentracja_oddech.png",
+      "url": "../FLOW-JOGA-MOTYWACJA/assets/images/02_koncentracja_oddech.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/assets/images/02_koncentracja_oddech.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/assets/images/02_koncentracja_oddech.png",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/assets/images",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3495041,
+      "sizeFormatted": "3.3 MB",
+      "sha1": "6d95f83310a0",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_629df1f5efea.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_629df1f5efea.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1024,
+        "height": 1536,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e73c6d210e",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — assets · images"
+    },
+    {
+      "id": "m_e2b471c4981b",
+      "title": "flow podczas jogi",
+      "fileName": "03_flow_podczas_jogi.png",
+      "relPath": "FLOW-JOGA-MOTYWACJA/assets/images/03_flow_podczas_jogi.png",
+      "url": "../FLOW-JOGA-MOTYWACJA/assets/images/03_flow_podczas_jogi.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/assets/images/03_flow_podczas_jogi.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/assets/images/03_flow_podczas_jogi.png",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/assets/images",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2931279,
+      "sizeFormatted": "2.8 MB",
+      "sha1": "cdb55539c3c1",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_e2b471c4981b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_e2b471c4981b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e73c6d210e",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — assets · images"
+    },
+    {
+      "id": "m_a1163a1583b8",
+      "title": "rownowaga wyzwanie",
+      "fileName": "04_rownowaga_wyzwanie.png",
+      "relPath": "FLOW-JOGA-MOTYWACJA/assets/images/04_rownowaga_wyzwanie.png",
+      "url": "../FLOW-JOGA-MOTYWACJA/assets/images/04_rownowaga_wyzwanie.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/assets/images/04_rownowaga_wyzwanie.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/assets/images/04_rownowaga_wyzwanie.png",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/assets/images",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2979498,
+      "sizeFormatted": "2.8 MB",
+      "sha1": "0832edd69366",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_a1163a1583b8.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a1163a1583b8.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1024,
+        "height": 1536,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e73c6d210e",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — assets · images"
+    },
+    {
+      "id": "m_73ded9d5c50c",
+      "title": "oddech natura",
+      "fileName": "05_oddech_natura.png",
+      "relPath": "FLOW-JOGA-MOTYWACJA/assets/images/05_oddech_natura.png",
+      "url": "../FLOW-JOGA-MOTYWACJA/assets/images/05_oddech_natura.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/assets/images/05_oddech_natura.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/assets/images/05_oddech_natura.png",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/assets/images",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3492089,
+      "sizeFormatted": "3.3 MB",
+      "sha1": "91d6c9f9031f",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_73ded9d5c50c.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_73ded9d5c50c.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1536,
+        "height": 1024,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e73c6d210e",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — assets · images"
+    },
+    {
+      "id": "m_02dd0392714a",
+      "title": "motywacja wewnetrzna",
+      "fileName": "06_motywacja_wewnetrzna.png",
+      "relPath": "FLOW-JOGA-MOTYWACJA/assets/images/06_motywacja_wewnetrzna.png",
+      "url": "../FLOW-JOGA-MOTYWACJA/assets/images/06_motywacja_wewnetrzna.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/assets/images/06_motywacja_wewnetrzna.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/assets/images/06_motywacja_wewnetrzna.png",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/assets/images",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3275968,
+      "sizeFormatted": "3.1 MB",
+      "sha1": "0f5f9d2696b2",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_02dd0392714a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_02dd0392714a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1024,
+        "height": 1536,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e73c6d210e",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — assets · images"
+    },
+    {
+      "id": "m_5f89d291b3dd",
+      "title": "schemat flow",
+      "fileName": "07_schemat_flow.png",
+      "relPath": "FLOW-JOGA-MOTYWACJA/assets/images/07_schemat_flow.png",
+      "url": "../FLOW-JOGA-MOTYWACJA/assets/images/07_schemat_flow.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/assets/images/07_schemat_flow.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/assets/images/07_schemat_flow.png",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/assets/images",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 53927,
+      "sizeFormatted": "53 KB",
+      "sha1": "6a6c39e330d0",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_5f89d291b3dd.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_5f89d291b3dd.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e73c6d210e",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — assets · images"
+    },
+    {
+      "id": "m_9ee9e129b511",
+      "title": "protokol flow",
+      "fileName": "08_protokol_flow.png",
+      "relPath": "FLOW-JOGA-MOTYWACJA/assets/images/08_protokol_flow.png",
+      "url": "../FLOW-JOGA-MOTYWACJA/assets/images/08_protokol_flow.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/assets/images/08_protokol_flow.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/assets/images/08_protokol_flow.png",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/assets/images",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 64170,
+      "sizeFormatted": "63 KB",
+      "sha1": "ca3327995fce",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_9ee9e129b511.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_9ee9e129b511.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 900,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_e73c6d210e",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — assets · images"
+    },
+    {
+      "id": "m_d6bfe07b13b5",
+      "title": "Materialy Uczestnika Flow Joga",
+      "fileName": "Materialy_Uczestnika_Flow_Joga.pdf",
+      "relPath": "FLOW-JOGA-MOTYWACJA/pdf/Materialy_Uczestnika_Flow_Joga.pdf",
+      "url": "../FLOW-JOGA-MOTYWACJA/pdf/Materialy_Uczestnika_Flow_Joga.pdf",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/pdf/Materialy_Uczestnika_Flow_Joga.pdf",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/pdf/Materialy_Uczestnika_Flow_Joga.pdf",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/pdf",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "pdf",
+      "mediaType": "document",
+      "sizeBytes": 260377,
+      "sizeFormatted": "254 KB",
+      "sha1": "463676b3d4f7",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_d6bfe07b13b5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d6bfe07b13b5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "pageCount": 3,
+        "width": 1240,
+        "height": 1754
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d03bf97d54",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — pdf"
+    },
+    {
+      "id": "m_8e4c7fba721e",
+      "title": "Prezentacja Flow Joga Wersja A",
+      "fileName": "Prezentacja_Flow_Joga_Wersja_A.pdf",
+      "relPath": "FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_A.pdf",
+      "url": "../FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_A.pdf",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_A.pdf",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_A.pdf",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/pdf",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "pdf",
+      "mediaType": "document",
+      "sizeBytes": 640241,
+      "sizeFormatted": "625 KB",
+      "sha1": "4b262bf600ea",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_8e4c7fba721e.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_8e4c7fba721e.webp",
+      "previewSupported": true,
+      "metadata": {
+        "pageCount": 11,
+        "width": 1600,
+        "height": 900
+      },
+      "category": "PRESENTATIONS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d03bf97d54",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — pdf"
+    },
+    {
+      "id": "m_98f36016983b",
+      "title": "Prezentacja Flow Joga Wersja B",
+      "fileName": "Prezentacja_Flow_Joga_Wersja_B.pdf",
+      "relPath": "FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_B.pdf",
+      "url": "../FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_B.pdf",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_B.pdf",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_B.pdf",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/pdf",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "pdf",
+      "mediaType": "document",
+      "sizeBytes": 643661,
+      "sizeFormatted": "629 KB",
+      "sha1": "9a99d4ebfaf0",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_98f36016983b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_98f36016983b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "pageCount": 11,
+        "width": 1600,
+        "height": 900
+      },
+      "category": "PRESENTATIONS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d03bf97d54",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — pdf"
+    },
+    {
+      "id": "m_babd0b1ede3d",
+      "title": "Prezentacja Flow Joga Wersja C",
+      "fileName": "Prezentacja_Flow_Joga_Wersja_C.pdf",
+      "relPath": "FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_C.pdf",
+      "url": "../FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_C.pdf",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_C.pdf",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/FLOW-JOGA-MOTYWACJA/pdf/Prezentacja_Flow_Joga_Wersja_C.pdf",
+      "dirPath": "FLOW-JOGA-MOTYWACJA/pdf",
+      "rootFolder": "FLOW-JOGA-MOTYWACJA",
+      "ext": "pdf",
+      "mediaType": "document",
+      "sizeBytes": 621265,
+      "sizeFormatted": "607 KB",
+      "sha1": "d1b33b0b4743",
+      "lastModified": "2026-12-05T15:58:00Z",
+      "thumbnail": "../multimedia/thumbnails/m_babd0b1ede3d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_babd0b1ede3d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "pageCount": 11,
+        "width": 1600,
+        "height": 900
+      },
+      "category": "PRESENTATIONS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_d03bf97d54",
+      "projectTitle": "FLOW-JOGA-MOTYWACJA — pdf"
     },
     {
       "id": "m_dd84fe03ff79",
@@ -14408,7 +14864,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T15:47:39.185Z",
+      "lastModified": "2026-12-05T15:58:48.050Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -14568,7 +15024,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T15:47:39.185Z",
+      "lastModified": "2026-12-05T15:58:48.050Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -28989,7 +29445,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T15:47:39.718Z",
+      "lastModified": "2026-12-05T15:58:48.590Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
