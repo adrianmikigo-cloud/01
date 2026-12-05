@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-05T23:49:44.369Z",
+  "generatedAt": "2026-12-05T23:56:15.889Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalFiles": 1385,
     "totalProjects": 181,
-    "totalBytes": 992089674,
+    "totalBytes": 992090196,
     "totalSizeFormatted": "946 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
@@ -36,7 +36,7 @@
       "www32",
       "www33"
     ],
-    "duplicatesSkippedCount": 296,
+    "duplicatesSkippedCount": 301,
     "duplicatesSkipped": [
       {
         "skippedPath": "BielonIMG/1.jpg",
@@ -1401,6 +1401,24 @@
         "sizeBytes": 61090
       },
       {
+        "skippedPath": "WARSAW-FIVE/seg/akt-2/srodmiescie/sceny/scene-03-five-against-the-skyline.webp",
+        "originalPath": "WARSAW-FIVE/scene/scene-03-five-against-the-skyline.webp",
+        "sha1": "9231c297893b",
+        "sizeBytes": 157124
+      },
+      {
+        "skippedPath": "WARSAW-FIVE/seg/akt-2/srodmiescie/sceny/scene-04-under-the-courtyard.webp",
+        "originalPath": "WARSAW-FIVE/scene/scene-04-under-the-courtyard.webp",
+        "sha1": "69ea4d89527e",
+        "sizeBytes": 126796
+      },
+      {
+        "skippedPath": "WARSAW-FIVE/seg/akt-2/srodmiescie/sceny/scene-06-the-map-room.webp",
+        "originalPath": "WARSAW-FIVE/scene/scene-06-the-map-room.webp",
+        "sha1": "92330133dba0",
+        "sizeBytes": 151946
+      },
+      {
         "skippedPath": "WARSAW-FIVE/seg/akt-2/stare-miasto/lokacje/location-old-town-square-winter.webp",
         "originalPath": "WARSAW-FIVE/loc/location-old-town-square-winter.webp",
         "sha1": "852215397506",
@@ -1579,6 +1597,18 @@
         "originalPath": "WARSAW-FIVE/chars/antek-zielinski-portrait.webp",
         "sha1": "43a3c7f30250",
         "sizeBytes": 61090
+      },
+      {
+        "skippedPath": "WARSAW-FIVE/seg/akt-3/srodmiescie/sceny/scene-05-the-river-keeps-it.webp",
+        "originalPath": "WARSAW-FIVE/scene/scene-05-the-river-keeps-it.webp",
+        "sha1": "f49116abf7f9",
+        "sizeBytes": 121906
+      },
+      {
+        "skippedPath": "WARSAW-FIVE/seg/akt-3/srodmiescie/sceny/scene-07-the-rooftop-goodbye.webp",
+        "originalPath": "WARSAW-FIVE/scene/scene-07-the-rooftop-goodbye.webp",
+        "sha1": "131a3baae535",
+        "sizeBytes": 57336
       },
       {
         "skippedPath": "WARSAW-FIVE/seg/akt-3/srodmiescie/sceny/scene-08-the-archive.webp",
@@ -3552,7 +3582,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T23:49:05.551Z",
+      "lastModified": "2026-12-05T23:55:42.273Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -6260,7 +6290,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T23:49:06.048Z",
+      "lastModified": "2026-12-05T23:55:42.854Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -8993,10 +9023,10 @@
       "sourceDir": "WARSAW-FIVE/seg",
       "rootFolder": "WARSAW-FIVE",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW-FIVE/seg",
-      "description": "Katalog źródłowy WARSAW-FIVE/seg — 1 plik (MD) o łącznym rozmiarze 2.0 KB.",
+      "description": "Katalog źródłowy WARSAW-FIVE/seg — 1 plik (MD) o łącznym rozmiarze 2.5 KB.",
       "fileCount": 1,
-      "totalBytes": 2026,
-      "totalSizeFormatted": "2.0 KB",
+      "totalBytes": 2548,
+      "totalSizeFormatted": "2.5 KB",
       "categories": [
         "DOCUMENTS"
       ],
@@ -9010,7 +9040,7 @@
       "extensions": [
         "MD"
       ],
-      "lastModified": "2026-12-05T23:39:17Z",
+      "lastModified": "2026-12-05T23:54:48Z",
       "coverThumbnail": null,
       "coverMediaType": "document",
       "coverExt": "md",
@@ -19170,7 +19200,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T23:49:05.551Z",
+      "lastModified": "2026-12-05T23:55:42.273Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -19330,7 +19360,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T23:49:05.551Z",
+      "lastModified": "2026-12-05T23:55:42.273Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -34486,7 +34516,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T23:49:06.048Z",
+      "lastModified": "2026-12-05T23:55:42.854Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -54679,16 +54709,16 @@
       "rootFolder": "WARSAW-FIVE",
       "ext": "md",
       "mediaType": "document",
-      "sizeBytes": 2026,
-      "sizeFormatted": "2.0 KB",
-      "sha1": "7ab104a72f54",
-      "lastModified": "2026-12-05T23:39:17Z",
+      "sizeBytes": 2548,
+      "sizeFormatted": "2.5 KB",
+      "sha1": "86efdff6beeb",
+      "lastModified": "2026-12-05T23:54:48Z",
       "thumbnail": null,
       "thumbnailRepoPath": null,
       "previewSupported": true,
       "metadata": {
         "lineCount": 30,
-        "wordCount": 369,
+        "wordCount": 468,
         "documentHeading": "Sceny i akty — segregacja zdjęć",
         "excerpt": "Indeks wygenerowany przez tools/segreguj.mjs. Struktura: seg/<akt/<dzielnica/<kategoria/."
       },
