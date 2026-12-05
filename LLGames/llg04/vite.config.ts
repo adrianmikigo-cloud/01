@@ -14,6 +14,8 @@ export default defineConfig({
     rollupOptions: {
       input: 'vite-entry.html',
       output: {
+        format: 'iife',
+        name: 'LittleWorldAdventure',
         entryFileNames: 'assets/game.js',
         chunkFileNames: 'assets/chunk-[name].js',
         assetFileNames: 'assets/[name][extname]'
