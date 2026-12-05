@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#284638" />
+  <meta name="description" content="Little World Adventure: The Missing Key — epizod przygodowej gry eksploracyjnej." />
+  <title>Little World Adventure — The Missing Key</title>
+  <link rel="preload" as="image" href="./public/assets/ui/ui_start_screen.png" />
+  <link rel="stylesheet" href="./game.css" />
+</head>
+<body>
+  <main id="game-app" aria-label="Little World Adventure">
+    <div id="start-screen" class="start-screen">
+      <img class="start-art" src="./public/assets/ui/ui_start_screen.png" alt="Ilustracja świata Little World Adventure" />
+      <div class="start-vignette"></div>
+      <section class="start-card">
+        <img class="game-logo" src="./public/assets/ui/logo_little_world_adventure.png" alt="Little World Adventure" />
+        <p class="episode">THE MISSING KEY <span>•</span> EPISODE 01</p>
+        <div class="start-actions">
+          <button class="wood-button primary" id="new-game">Nowa przygoda <span>✦</span></button>
+          <button class="wood-button" id="continue-game">Kontynuuj <span>↗</span></button>
+          <div class="minor-actions"><button class="text-button" id="open-settings">Ustawienia</button><button class="text-button" id="open-about">O grze</button></div>
+        </div>
+        <p class="start-note">Przygoda zapisywana automatycznie na tym urządzeniu</p>
+      </section>
+      <div class="credits">ORYGINALNA PRZYGODA • MAŁY ŚWIAT, WIELKA TAJEMNICA</div>
+    </div>
+
+    <section id="game-screen" class="game-screen hidden" aria-label="Rozgrywka">
+      <header class="topbar">
+        <a class="brand" href="./" aria-label="Little World Adventure — menu"><img src="./public/assets/ui/logo_little_world_adventure.png" alt="" /></a>
+        <div class="top-location"><span class="eyebrow">EPISODE 01</span><strong id="location-name">Sypialnia</strong></div>
+        <div class="top-actions"><button class="round-button" data-panel="map" aria-label="Mapa" title="Mapa (M)">⌖</button><button class="round-button" data-panel="journal" aria-label="Dziennik" title="Dziennik (J)">▤</button><button class="round-button" data-panel="inventory" aria-label="Ekwipunek" title="Ekwipunek (I)">◈</button><button class="round-button" id="pause-game" aria-label="Pauza">Ⅱ</button></div>
+      </header>
+      <div class="game-layout">
+        <aside class="quest-rail">
+          <div class="rail-heading"><span class="eyebrow">AKTUALNA MISJA</span><span id="mission-index">01 / 12</span></div>
+          <h1 id="mission-title">Tajemnica nowego domu</h1>
+          <p id="mission-summary" class="muted"></p>
+          <div class="progress-track"><i id="mission-progress"></i></div>
+          <ol id="objective-list" class="objective-list"></ol>
+          <button class="hint-button" id="hint-button">✧ Podpowiedź</button>
+          <div class="rail-divider"></div>
+          <div class="mini-label">PLECAK <span id="inventory-count">0</span></div>
+          <div class="inventory-preview" id="inventory-preview"></div>
+          <button class="rail-link" data-panel="inventory">Otwórz ekwipunek <span>→</span></button>
+          <div class="save-status"><span class="save-dot"></span> Zapis automatyczny</div>
+        </aside>
+        <div class="world-column">
+          <div class="world-frame">
+            <div id="phaser-root" aria-label="Plansza gry"></div>
+            <div id="scene-hint" class="scene-hint hidden"></div>
+            <div id="toast" class="toast" role="status" aria-live="polite"></div>
+            <button class="scene-interact" id="interact-button">INTERAKCJA <kbd>E</kbd></button>
+            <div class="mobile-controls" aria-label="Sterowanie dotykowe"><div id="joystick" class="joystick"><span></span></div><button id="mobile-interact" class="mobile-interact">✦</button></div>
+          </div>
+          <footer class="world-footer"><span><kbd>WASD</kbd> / <kbd>←↑↓→</kbd> ruch</span><span><kbd>E</kbd> interakcja</span><span><kbd>I</kbd> plecak</span><span><kbd>M</kbd> mapa</span><span><kbd>J</kbd> dziennik</span><button id="sound-toggle" class="sound-toggle" aria-label="Włącz lub wyłącz dźwięk">♫ Dźwięk: <span>WŁ.</span></button></footer>
+        </div>
+      </div>
+    </section>
+
+    <div id="modal-root" class="modal-root hidden" role="dialog" aria-modal="true" aria-label="Panel gry"><div id="modal-card" class="modal-card"></div></div>
+  </main>
+  <script type="module" src="./dist/assets/game.js"></script>
+</body>
+</html>
