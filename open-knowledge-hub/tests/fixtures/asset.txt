@@ -1,0 +1,2 @@
+Open Knowledge Hub — test pliku lokalnego.
+Ten plik służy do weryfikacji uploadu, podglądu i eksportu.

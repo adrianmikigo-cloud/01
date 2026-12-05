@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pl" data-theme="dark" data-density="comfortable">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Open Knowledge & Digital Asset Hub — centralny katalog otwartej wiedzy, API, multimediów, bibliotek i modeli AI dla projektów." />
+  <meta name="theme-color" content="#080b11" />
+  <meta property="og:title" content="Open Knowledge & Digital Asset Hub" />
+  <meta property="og:description" content="Odkrywaj, weryfikuj i organizuj otwarte źródła wiedzy, API i zasoby cyfrowe." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="./assets/og-cover.svg" />
+  <title>Open Knowledge Hub · Dashboard</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Przejdź do treści</a>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Nawigacja główna">
+      <a class="brand" href="#/overview" aria-label="Open Knowledge Hub — strona główna">
+        <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 40 40" fill="none"><path d="M20 4 34 12v16L20 36 6 28V12L20 4Z" stroke="currentColor" stroke-width="1.5"/><path d="m12 15 8-4 8 4-8 4-8-4Zm0 6 8 4 8-4M12 27l8 4 8-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span><strong>OPEN KNOWLEDGE</strong><small>DIGITAL ASSET HUB</small></span>
+      </a>
+      <nav class="sidebar__nav" id="primaryNav"></nav>
+      <div class="sidebar__footer">
+        <div class="local-status"><span class="status-dot status-dot--green"></span><span><strong>LOCAL-FIRST</strong><small>IndexedDB · bez konta</small></span></div>
+        <p>Otwórz wiedzę. Zachowaj źródło. Sprawdź licencję.</p>
+      </div>
+    </aside>
+    <div class="sidebar-backdrop" id="sidebarBackdrop" hidden></div>
+    <div class="workspace">
+      <header class="topbar">
+        <button class="icon-button topbar__menu" data-action="toggle-sidebar" aria-label="Otwórz menu" aria-expanded="false" aria-controls="sidebar"></button>
+        <div class="topbar__breadcrumb" id="breadcrumb"><span>OPEN KNOWLEDGE</span><strong>OVERVIEW</strong></div>
+        <form class="quick-search" data-form="quick-search" role="search"><span aria-hidden="true"></span><input id="quickSearchInput" type="search" placeholder="Szukaj w całym hubie…" aria-label="Szybkie wyszukiwanie" autocomplete="off" /><kbd>⌘ K</kbd></form>
+        <div class="topbar__actions">
+          <button class="icon-button" data-action="nav" data-href="#/collections" aria-label="Ulubione" title="Ulubione"></button>
+          <button class="icon-button" data-action="toggle-theme" aria-label="Zmień motyw" title="Zmień motyw"></button>
+          <a class="avatar" href="#/settings" aria-label="Ustawienia">OK</a>
+        </div>
+      </header>
+      <main class="main" id="mainContent" tabindex="-1"></main>
+      <footer class="app-footer"><span>© <span id="currentYear"></span> Open Knowledge Hub</span><span>Dane lokalne · źródła zewnętrzne · licencje do weryfikacji</span></footer>
+    </div>
+  </div>
+  <noscript><div class="noscript">Ta aplikacja wymaga JavaScript do wyszukiwania, zapisywania danych lokalnych i wywoływania publicznych API.</div></noscript>
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

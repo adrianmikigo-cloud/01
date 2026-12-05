@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T16:47:15.964Z",
+  "generatedAt": "2026-12-05T17:51:51.017Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 42,
+    "totalDetected": 43,
     "publishedCount": 41,
-    "unpublishedCount": 1,
-    "thumbnailsCount": 42,
+    "unpublishedCount": 2,
+    "thumbnailsCount": 43,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -216,8 +216,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-02T17:57:50Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "CINEMATIC_ANIMATIONS_10_SHOTS",
@@ -366,8 +366,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T14:37:44Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "FLOW-JOGA-MOTYWACJA",
@@ -503,8 +503,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T16:46:06Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "FLOW-MOTYWACJA-WEWNETRZNA",
@@ -598,8 +598,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T15:10:51Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "g001",
@@ -757,8 +757,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-02T00:14:53Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "GRAFIKA INTERFEJSU 01",
@@ -892,8 +892,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T12:28:27Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "IMAGE-STUDIO",
@@ -1065,8 +1065,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T13:53:17Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "LLGames",
@@ -1361,8 +1361,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T15:47:49+01:00"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "LokiStudio",
@@ -1408,7 +1408,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -1624,8 +1624,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T00:15:51Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "m001",
@@ -1707,8 +1707,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-02T00:56:51Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "nowe-projekty",
@@ -1747,7 +1747,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Interaktywne elementy",
@@ -1874,8 +1874,222 @@
       "status": "unpublished",
       "statusLabel": "Niedostępny online",
       "verifiedOnline": false,
-      "verificationMethod": "http-404",
-      "lastUpdated": "2026-12-04T20:10:17Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
+    },
+    {
+      "folder": "open-knowledge-hub",
+      "displayCode": "OPEN-KNOWLEDGE-HUB",
+      "title": "Open Knowledge Hub · Dashboard",
+      "description": "Open Knowledge & Digital Asset Hub — centralny katalog otwartej wiedzy, API, multimediów, bibliotek i modeli AI dla projektów.",
+      "url": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/",
+      "repoUrl": null,
+      "thumbnail": "portfolio/thumbnails/open-knowledge-hub.webp",
+      "thumbnailFallback": "portfolio/thumbnails/open-knowledge-hub.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Filtrowanie",
+        "Animacje",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Odtwarzacz multimediów i sesji"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 2,
+          "children": [
+            "favicon.svg",
+            "og-cover.svg"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 48,
+          "children": [
+            "styles.css"
+          ]
+        },
+        {
+          "name": "docs/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 25,
+          "children": [
+            "API.md",
+            "ARCHITECTURE.md",
+            "LICENSES.md",
+            "SECURITY.md",
+            "SOURCES.md"
+          ]
+        },
+        {
+          "name": "examples/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 2,
+          "children": [
+            "README.md",
+            "resources.csv",
+            "resources.json"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 27,
+          "sizeKB": 265,
+          "children": [
+            "adapters.js",
+            "app.js",
+            "data",
+            "db.js",
+            "search.js",
+            "state.js",
+            "ui.js",
+            "utils.js"
+          ]
+        },
+        {
+          "name": "screenshots/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 663,
+          "children": [
+            "dashboard-desktop.png",
+            "dashboard-mobile.png"
+          ]
+        },
+        {
+          "name": "scripts/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 14,
+          "children": [
+            "browser-test.mjs",
+            "check-catalog.mjs"
+          ]
+        },
+        {
+          "name": "tests/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 6,
+          "children": [
+            "core.test.mjs",
+            "fixtures"
+          ]
+        },
+        {
+          "name": ".nojekyll",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "AUDYT-SRODOWISKA.md",
+          "type": "file",
+          "sizeKB": 9
+        },
+        {
+          "name": "browser-test-report.json",
+          "type": "file",
+          "sizeKB": 4
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 3
+        },
+        {
+          "name": "package.json",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 12
+        },
+        {
+          "name": "TEST-REPORT.md",
+          "type": "file",
+          "sizeKB": 8
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 30,
+        "jsonFiles": 4,
+        "totalFiles": 52,
+        "totalSizeKB": 1061,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T17:48:15.255Z"
     },
     {
       "folder": "PRIME_MMA_LUKASZ_BIELON",
@@ -2053,8 +2267,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-02T19:55:17Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "rolka-bielon",
@@ -2119,8 +2333,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-02T19:36:36Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "rolka-bielon-s002",
@@ -2185,8 +2399,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-03T00:07:53Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "ujecia",
@@ -2339,8 +2553,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-04T19:37:43Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "WARSAW-FIVE",
@@ -2458,8 +2672,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T16:03:44Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www01",
@@ -2500,7 +2714,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Filtrowanie",
@@ -2552,8 +2766,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T12:25:53Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www02",
@@ -2594,7 +2808,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Filtrowanie",
@@ -2646,8 +2860,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T13:16:31Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www03",
@@ -2688,7 +2902,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Filtrowanie",
@@ -2756,8 +2970,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T14:35:42Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www04",
@@ -2800,7 +3014,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Filtrowanie",
@@ -2883,8 +3097,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T15:34:56Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www05",
@@ -2929,7 +3143,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -3016,8 +3230,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T16:17:04Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www06",
@@ -3062,7 +3276,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -3149,8 +3363,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T16:42:25Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www07",
@@ -3195,7 +3409,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -3282,8 +3496,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T17:08:48Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www08",
@@ -3408,8 +3622,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T17:37:09Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www09",
@@ -3537,8 +3751,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T18:13:56Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www11",
@@ -3561,7 +3775,6 @@
       "features": [
         "Responsywny design",
         "Nawigacja",
-        "Formularze kontaktowe",
         "Wyszukiwarka",
         "Filtrowanie",
         "Animacje",
@@ -3581,10 +3794,6 @@
         {
           "name": "Nawigacja",
           "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
-        },
-        {
-          "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -3687,8 +3896,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T18:55:36Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www13",
@@ -3706,8 +3915,7 @@
         "HTML5",
         "CSS3",
         "CSS Variables",
-        "JavaScript",
-        "Leaflet Maps"
+        "JavaScript"
       ],
       "features": [
         "Responsywny design",
@@ -3731,7 +3939,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Animacje",
@@ -3819,8 +4027,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T19:17:10Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www14",
@@ -3843,7 +4051,6 @@
       "features": [
         "Responsywny design",
         "Nawigacja",
-        "Formularze kontaktowe",
         "Wyszukiwarka",
         "Filtrowanie",
         "Animacje",
@@ -3863,10 +4070,6 @@
         {
           "name": "Nawigacja",
           "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
-        },
-        {
-          "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -3969,8 +4172,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T19:50:29Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www15",
@@ -4016,7 +4219,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Wyszukiwarka",
@@ -4124,8 +4327,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T20:29:42Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www16",
@@ -4292,8 +4495,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-29T20:53:16Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www17",
@@ -4320,7 +4523,6 @@
         "Motion & Lenis",
         "PostgreSQL & Prisma",
         "Chart.js / Recharts",
-        "Leaflet Maps",
         "JSON Data"
       ],
       "features": [
@@ -4544,8 +4746,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-30T11:59:21Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www18",
@@ -4685,8 +4887,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-30T13:43:42Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www19",
@@ -4828,8 +5030,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-30T15:30:09Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www20",
@@ -4969,8 +5171,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-30T15:58:55Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www21",
@@ -4988,8 +5190,7 @@
         "HTML5",
         "CSS3",
         "CSS Variables",
-        "JavaScript",
-        "Leaflet Maps"
+        "JavaScript"
       ],
       "features": [
         "Responsywny design",
@@ -5135,8 +5336,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-30T16:38:26Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www22",
@@ -5305,8 +5506,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-30T17:20:07Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www23",
@@ -5553,8 +5754,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-11-30T18:44:50Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www28",
@@ -5573,7 +5774,6 @@
         "CSS3",
         "CSS Variables",
         "JavaScript",
-        "Leaflet Maps",
         "PWA",
         "JSON Data"
       ],
@@ -5599,7 +5799,7 @@
         },
         {
           "name": "Formularze kontaktowe",
-          "evidence": "Formularz HTML z obsługą zdarzeń i walidacją pól w JS"
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
         },
         {
           "name": "Animacje",
@@ -5753,8 +5953,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-01T16:00:15Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www30",
@@ -5898,8 +6098,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-01T17:42:02Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www31",
@@ -6036,8 +6236,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-01T23:23:43Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www32",
@@ -6265,8 +6465,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-01T23:58:20Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     },
     {
       "folder": "www33",
@@ -6408,8 +6608,8 @@
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-02T17:11:44Z"
+      "verificationMethod": "github-pages-api",
+      "lastUpdated": "2026-12-05T16:47:31+00:00"
     }
   ]
 }

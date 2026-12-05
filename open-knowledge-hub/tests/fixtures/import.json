@@ -1,0 +1,10 @@
+[
+  {
+    "name": "Imported Test Resource",
+    "url": "https://example.com/imported-resource",
+    "description": "Zasób testowy importu JSON.",
+    "category": "knowledge",
+    "license": "CC0",
+    "tags": ["test", "import"]
+  }
+]
