@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T19:14:59.539Z",
+  "generatedAt": "2026-12-05T19:34:45.868Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -2631,6 +2631,21 @@
           ]
         },
         {
+          "name": "export/",
+          "type": "dir",
+          "fileCount": 7,
+          "sizeKB": 240953,
+          "children": [
+            "README-EXPORT.md",
+            "warsaw-five-standalone.tar.gz.part-aa",
+            "warsaw-five-standalone.tar.gz.part-ab",
+            "warsaw-five-standalone.tar.gz.part-ac",
+            "warsaw-five-standalone.tar.gz.part-ad",
+            "warsaw-five-standalone.tar.gz.part-ae",
+            "warsaw-five-standalone.tar.gz.part-af"
+          ]
+        },
+        {
           "name": "tests/",
           "type": "dir",
           "fileCount": 1,
@@ -2650,6 +2665,11 @@
           ]
         },
         {
+          "name": ".nojekyll",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
           "name": "index.html",
           "type": "file",
           "sizeKB": 17
@@ -2665,15 +2685,15 @@
         "cssFiles": 1,
         "jsFiles": 3,
         "jsonFiles": 2,
-        "totalFiles": 402,
-        "totalSizeKB": 241088,
+        "totalFiles": 410,
+        "totalSizeKB": 482041,
         "subpages": 1
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-05T19:14:00Z"
+      "lastUpdated": "2026-12-05T19:33:42Z"
     },
     {
       "folder": "www01",
