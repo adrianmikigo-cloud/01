@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Poradnik Prezentera (11 części) — FLOW, Joga i Motywacja Wewnętrzna</title>
+  <style>
+    :root { --bg:#faf6ef; --card:#ffffff; --ink:#2f362f; --muted:#5c665c; --accent:#5c725c; --soft:#eef3ec; --border:#e2ddd2; }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+    .wrap{max-width:980px;margin:0 auto;padding:24px 20px 60px}
+    header{border-bottom:1px solid var(--border);padding-bottom:18px;margin-bottom:24px}
+    h1{font-family:Georgia,serif;margin:0 0 8px}
+    .toc{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:18px 22px;margin-bottom:28px}
+    .toc ul{columns:2;gap:24px;margin:8px 0 0;padding-left:20px}
+    .toc a{color:var(--accent);text-decoration:none;font-weight:600}
+    .part{background:var(--card);border:1px solid var(--border);border-left:6px solid var(--accent);border-radius:12px;padding:22px 26px;margin-bottom:20px}
+    .part h2{margin:0 0 12px;font-family:Georgia,serif;font-size:1.3rem}
+    .row{margin-bottom:10px;font-size:.95rem;color:var(--muted)}
+    .row strong{color:var(--ink)}
+    .speech{background:var(--soft);padding:10px 14px;border-radius:8px;margin:10px 0}
+    .takeaway{background:#f7f2ea;padding:10px 14px;border-radius:8px;font-weight:600}
+    @media(max-width:700px){.toc ul{columns:1}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Poradnik Prezentera — Materiał do Nauki (11 części)</h1>
+      <p style="color:var(--muted);margin:0;">Rozbudowane wyjaśnienia, wiedza dodatkowa, przykłady z jogi i życia codziennego, tekst do powiedzenia oraz pytania odbiorców. <a href="../index.html" style="color:var(--accent);font-weight:600;">← Powrót do strony projektu</a></p>
+    </header>
+    <nav class="toc"><strong>Spis treści</strong><ul id="toc"></ul></nav>
+    <main id="content"></main>
+  </div>
+  <script src="../assets/js/slides-data.js"></script>
+  <script>
+    const toc = document.getElementById("toc"), content = document.getElementById("content");
+    for (const s of window.FLOW_SLIDES) {
+      toc.innerHTML += `<li><a href="#s${s.id}">${s.tag}</a></li>`;
+      const g = s.guide;
+      content.innerHTML += `
+        <article class="part" id="s${s.id}">
+          <h2>${s.tag} — ${s.title}</h2>
+          <div class="row"><strong>1. Treść slajdu:</strong> ${s.subtitle}</div>
+          <div class="row"><strong>2. Rozszerzone wyjaśnienie:</strong> ${g.explanation}</div>
+          <div class="row"><strong>3. Co prezenter powinien wiedzieć:</strong> ${g.presenterKnow}</div>
+          <div class="row"><strong>4. Najważniejsze pojęcia:</strong> ${g.concepts}</div>
+          <div class="row"><strong>5. Przykład z jogi:</strong> ${g.yogaExample}</div>
+          <div class="row"><strong>6. Przykład z życia codziennego:</strong> ${g.lifeExample}</div>
+          <div class="speech"><strong>7. Co dokładnie powiedzieć (${s.time}):</strong> „${g.speech}”</div>
+          <div class="row"><strong>8. Możliwe pytania i odpowiedzi:</strong> ${g.qa}</div>
+          <div class="takeaway"><strong>9. Najważniejszy wniosek:</strong> ${g.takeaway}</div>
+        </article>
+      `;
+    }
+  </script>
+</body>
+</html>
