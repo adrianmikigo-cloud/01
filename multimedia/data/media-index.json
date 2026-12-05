@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-05T13:50:42.381Z",
+  "generatedAt": "2026-12-05T13:54:35.452Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 781,
-    "totalProjects": 108,
-    "totalBytes": 626620712,
-    "totalSizeFormatted": "598 MB",
+    "totalFiles": 793,
+    "totalProjects": 111,
+    "totalBytes": 687297224,
+    "totalSizeFormatted": "655 MB",
     "excludedWwwCount": 26,
     "excludedWwwDirectories": [
       "www01",
@@ -36,7 +36,7 @@
       "www32",
       "www33"
     ],
-    "duplicatesSkippedCount": 151,
+    "duplicatesSkippedCount": 152,
     "duplicatesSkipped": [
       {
         "skippedPath": "BielonIMG/1.jpg",
@@ -939,6 +939,12 @@
         "sizeBytes": 3973393
       },
       {
+        "skippedPath": "WARSAW_4K_STYLES/00_SOURCE_original.jpg",
+        "originalPath": "IMAGE-STUDIO/app/projects/warsaw-city-centre/source/warsaw-city-centre_drone-in-warsaw-2.jpg",
+        "sha1": "5b7f9448e280",
+        "sizeBytes": 454095
+      },
+      {
         "skippedPath": "WYNIKI_30_UJEC/CONTACT_SHEET.jpg",
         "originalPath": "ujecia/assets/contact-sheet.jpg",
         "sha1": "7dd400dc4e7c",
@@ -959,8 +965,8 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 155,
-      "GRAPHIC DESIGN": 330,
+      "PHOTOGRAPHY": 164,
+      "GRAPHIC DESIGN": 333,
       "DIGITAL ART": 29,
       "VIDEO": 65,
       "MUSIC & AUDIO": 38,
@@ -973,9 +979,9 @@
     },
     "formatCounts": {
       "PDF": 8,
-      "JPG": 202,
+      "JPG": 210,
       "MD": 23,
-      "PNG": 203,
+      "PNG": 207,
       "MP4": 67,
       "TXT": 57,
       "SVG": 126,
@@ -986,7 +992,7 @@
     },
     "mediaTypeCounts": {
       "document": 88,
-      "image": 584,
+      "image": 596,
       "video": 67,
       "design": 4,
       "audio": 38
@@ -2321,7 +2327,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-05T13:50:14.613Z",
+      "lastModified": "2026-12-05T13:54:04.710Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -4880,7 +4886,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-05T13:50:15.054Z",
+      "lastModified": "2026-12-05T13:54:05.236Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -5208,6 +5214,113 @@
       "coverAssetId": "m_8d64750fc9e9",
       "assetIds": [
         "m_8d64750fc9e9"
+      ]
+    },
+    {
+      "id": "proj_49d69fcfba",
+      "title": "Warsaw City Centre — 4K Style Transformation",
+      "sourceDir": "WARSAW_4K_STYLES",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW_4K_STYLES",
+      "description": "Source photo: warsaw-city-centredrone-in-warsaw-2.jpg (1780 × 1186, 3:2)",
+      "fileCount": 4,
+      "totalBytes": 48526729,
+      "totalSizeFormatted": "46 MB",
+      "categories": [
+        "PHOTOGRAPHY",
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "PNG"
+      ],
+      "lastModified": "2026-12-05T12:44:55Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_034df75a6511.webp",
+      "coverMediaType": "image",
+      "coverExt": "png",
+      "coverAssetId": "m_034df75a6511",
+      "assetIds": [
+        "m_034df75a6511",
+        "m_4d99c9d7d347",
+        "m_5d48bc2b3fb9",
+        "m_73b9b61e2c4f"
+      ]
+    },
+    {
+      "id": "proj_55e28d308f",
+      "title": "WARSAW_4K_STYLES —  qa",
+      "sourceDir": "WARSAW_4K_STYLES/_qa",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW_4K_STYLES/_qa",
+      "description": "Katalog źródłowy WARSAW_4K_STYLES/_qa — 4 pliki (JPG) o łącznym rozmiarze 2.0 MB.",
+      "fileCount": 4,
+      "totalBytes": 2066325,
+      "totalSizeFormatted": "2.0 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-05T12:44:55Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_b128a07504c6.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_b128a07504c6",
+      "assetIds": [
+        "m_b128a07504c6",
+        "m_c85011b228ef",
+        "m_7fc6526c7af5",
+        "m_c20d43e13760"
+      ]
+    },
+    {
+      "id": "proj_2bfac724aa",
+      "title": "WARSAW_4K_STYLES — web jpg",
+      "sourceDir": "WARSAW_4K_STYLES/web_jpg",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/WARSAW_4K_STYLES/web_jpg",
+      "description": "Katalog źródłowy WARSAW_4K_STYLES/web_jpg — 4 pliki (JPG) o łącznym rozmiarze 9.6 MB.",
+      "fileCount": 4,
+      "totalBytes": 10083458,
+      "totalSizeFormatted": "9.6 MB",
+      "categories": [
+        "PHOTOGRAPHY"
+      ],
+      "primaryCategory": "PHOTOGRAPHY",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images"
+      ],
+      "extensions": [
+        "JPG"
+      ],
+      "lastModified": "2026-12-05T12:44:55Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_a693cb8758a2.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_a693cb8758a2",
+      "assetIds": [
+        "m_a693cb8758a2",
+        "m_1a217448986f",
+        "m_f2f68ce60814",
+        "m_5ddd0a6fcb1a"
       ]
     },
     {
@@ -13067,7 +13180,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-05T13:50:14.612Z",
+      "lastModified": "2026-12-05T13:54:04.709Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -13227,7 +13340,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-05T13:50:14.613Z",
+      "lastModified": "2026-12-05T13:54:04.710Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -27679,7 +27792,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-05T13:50:15.054Z",
+      "lastModified": "2026-12-05T13:54:05.236Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -31617,6 +31730,381 @@
       ],
       "projectId": "proj_513ab39fca",
       "projectTitle": "w10 — rolka 9:16 z napisami (BielonS001)"
+    },
+    {
+      "id": "m_b128a07504c6",
+      "title": "prev 01",
+      "fileName": "prev_01.jpg",
+      "relPath": "WARSAW_4K_STYLES/_qa/prev_01.jpg",
+      "url": "../WARSAW_4K_STYLES/_qa/prev_01.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/_qa/prev_01.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/_qa/prev_01.jpg",
+      "dirPath": "WARSAW_4K_STYLES/_qa",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 460613,
+      "sizeFormatted": "450 KB",
+      "sha1": "0b08253985cb",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_b128a07504c6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_b128a07504c6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 788,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_55e28d308f",
+      "projectTitle": "WARSAW_4K_STYLES —  qa"
+    },
+    {
+      "id": "m_c85011b228ef",
+      "title": "prev 02",
+      "fileName": "prev_02.jpg",
+      "relPath": "WARSAW_4K_STYLES/_qa/prev_02.jpg",
+      "url": "../WARSAW_4K_STYLES/_qa/prev_02.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/_qa/prev_02.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/_qa/prev_02.jpg",
+      "dirPath": "WARSAW_4K_STYLES/_qa",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 531608,
+      "sizeFormatted": "519 KB",
+      "sha1": "fbd9f4c636c7",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_c85011b228ef.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c85011b228ef.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 788,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_55e28d308f",
+      "projectTitle": "WARSAW_4K_STYLES —  qa"
+    },
+    {
+      "id": "m_7fc6526c7af5",
+      "title": "prev 03",
+      "fileName": "prev_03.jpg",
+      "relPath": "WARSAW_4K_STYLES/_qa/prev_03.jpg",
+      "url": "../WARSAW_4K_STYLES/_qa/prev_03.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/_qa/prev_03.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/_qa/prev_03.jpg",
+      "dirPath": "WARSAW_4K_STYLES/_qa",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 596404,
+      "sizeFormatted": "582 KB",
+      "sha1": "a6d69875ae61",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_7fc6526c7af5.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7fc6526c7af5.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 788,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_55e28d308f",
+      "projectTitle": "WARSAW_4K_STYLES —  qa"
+    },
+    {
+      "id": "m_c20d43e13760",
+      "title": "prev 04",
+      "fileName": "prev_04.jpg",
+      "relPath": "WARSAW_4K_STYLES/_qa/prev_04.jpg",
+      "url": "../WARSAW_4K_STYLES/_qa/prev_04.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/_qa/prev_04.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/_qa/prev_04.jpg",
+      "dirPath": "WARSAW_4K_STYLES/_qa",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 477700,
+      "sizeFormatted": "467 KB",
+      "sha1": "74259b7231bd",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_c20d43e13760.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c20d43e13760.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1400,
+        "height": 788,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_55e28d308f",
+      "projectTitle": "WARSAW_4K_STYLES —  qa"
+    },
+    {
+      "id": "m_034df75a6511",
+      "title": "ORIGINAL PHOTOREALISTIC 4K",
+      "fileName": "01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "relPath": "WARSAW_4K_STYLES/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "url": "../WARSAW_4K_STYLES/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/01_ORIGINAL_PHOTOREALISTIC_4K.png",
+      "dirPath": "WARSAW_4K_STYLES",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 11542640,
+      "sizeFormatted": "11 MB",
+      "sha1": "3fc013de81ae",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_034df75a6511.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_034df75a6511.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 3840,
+        "height": 2160,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_49d69fcfba",
+      "projectTitle": "Warsaw City Centre — 4K Style Transformation"
+    },
+    {
+      "id": "m_4d99c9d7d347",
+      "title": "JAPANESE ANIME 4K",
+      "fileName": "02_JAPANESE_ANIME_4K.png",
+      "relPath": "WARSAW_4K_STYLES/02_JAPANESE_ANIME_4K.png",
+      "url": "../WARSAW_4K_STYLES/02_JAPANESE_ANIME_4K.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/02_JAPANESE_ANIME_4K.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/02_JAPANESE_ANIME_4K.png",
+      "dirPath": "WARSAW_4K_STYLES",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 12118155,
+      "sizeFormatted": "12 MB",
+      "sha1": "d4be7b90cfc4",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_4d99c9d7d347.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4d99c9d7d347.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 3840,
+        "height": 2160,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_49d69fcfba",
+      "projectTitle": "Warsaw City Centre — 4K Style Transformation"
+    },
+    {
+      "id": "m_5d48bc2b3fb9",
+      "title": "HAND DRAWN ILLUSTRATION 4K",
+      "fileName": "03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "relPath": "WARSAW_4K_STYLES/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "url": "../WARSAW_4K_STYLES/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/03_HAND_DRAWN_ILLUSTRATION_4K.png",
+      "dirPath": "WARSAW_4K_STYLES",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 13570523,
+      "sizeFormatted": "13 MB",
+      "sha1": "aa0ba5ef930f",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_5d48bc2b3fb9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_5d48bc2b3fb9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 3840,
+        "height": 2160,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_49d69fcfba",
+      "projectTitle": "Warsaw City Centre — 4K Style Transformation"
+    },
+    {
+      "id": "m_73b9b61e2c4f",
+      "title": "STYLIZED 3D ANIMATION 4K",
+      "fileName": "04_STYLIZED_3D_ANIMATION_4K.png",
+      "relPath": "WARSAW_4K_STYLES/04_STYLIZED_3D_ANIMATION_4K.png",
+      "url": "../WARSAW_4K_STYLES/04_STYLIZED_3D_ANIMATION_4K.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/04_STYLIZED_3D_ANIMATION_4K.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/04_STYLIZED_3D_ANIMATION_4K.png",
+      "dirPath": "WARSAW_4K_STYLES",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 11295411,
+      "sizeFormatted": "11 MB",
+      "sha1": "e6320da3185a",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_73b9b61e2c4f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_73b9b61e2c4f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 3840,
+        "height": 2160,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_49d69fcfba",
+      "projectTitle": "Warsaw City Centre — 4K Style Transformation"
+    },
+    {
+      "id": "m_a693cb8758a2",
+      "title": "ORIGINAL PHOTOREALISTIC 4K 3840x2160",
+      "fileName": "01_ORIGINAL_PHOTOREALISTIC_4K_3840x2160.jpg",
+      "relPath": "WARSAW_4K_STYLES/web_jpg/01_ORIGINAL_PHOTOREALISTIC_4K_3840x2160.jpg",
+      "url": "../WARSAW_4K_STYLES/web_jpg/01_ORIGINAL_PHOTOREALISTIC_4K_3840x2160.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/web_jpg/01_ORIGINAL_PHOTOREALISTIC_4K_3840x2160.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/web_jpg/01_ORIGINAL_PHOTOREALISTIC_4K_3840x2160.jpg",
+      "dirPath": "WARSAW_4K_STYLES/web_jpg",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 2270061,
+      "sizeFormatted": "2.2 MB",
+      "sha1": "a6555c982397",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_a693cb8758a2.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a693cb8758a2.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 3840,
+        "height": 2160,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_2bfac724aa",
+      "projectTitle": "WARSAW_4K_STYLES — web jpg"
+    },
+    {
+      "id": "m_1a217448986f",
+      "title": "JAPANESE ANIME 4K 3840x2160",
+      "fileName": "02_JAPANESE_ANIME_4K_3840x2160.jpg",
+      "relPath": "WARSAW_4K_STYLES/web_jpg/02_JAPANESE_ANIME_4K_3840x2160.jpg",
+      "url": "../WARSAW_4K_STYLES/web_jpg/02_JAPANESE_ANIME_4K_3840x2160.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/web_jpg/02_JAPANESE_ANIME_4K_3840x2160.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/web_jpg/02_JAPANESE_ANIME_4K_3840x2160.jpg",
+      "dirPath": "WARSAW_4K_STYLES/web_jpg",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 2504505,
+      "sizeFormatted": "2.4 MB",
+      "sha1": "8ddc7497c036",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_1a217448986f.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1a217448986f.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 3840,
+        "height": 2160,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_2bfac724aa",
+      "projectTitle": "WARSAW_4K_STYLES — web jpg"
+    },
+    {
+      "id": "m_f2f68ce60814",
+      "title": "HAND DRAWN ILLUSTRATION 4K 3840x2160",
+      "fileName": "03_HAND_DRAWN_ILLUSTRATION_4K_3840x2160.jpg",
+      "relPath": "WARSAW_4K_STYLES/web_jpg/03_HAND_DRAWN_ILLUSTRATION_4K_3840x2160.jpg",
+      "url": "../WARSAW_4K_STYLES/web_jpg/03_HAND_DRAWN_ILLUSTRATION_4K_3840x2160.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/web_jpg/03_HAND_DRAWN_ILLUSTRATION_4K_3840x2160.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/web_jpg/03_HAND_DRAWN_ILLUSTRATION_4K_3840x2160.jpg",
+      "dirPath": "WARSAW_4K_STYLES/web_jpg",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 3070993,
+      "sizeFormatted": "2.9 MB",
+      "sha1": "99ba357c4614",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_f2f68ce60814.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_f2f68ce60814.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 3840,
+        "height": 2160,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_2bfac724aa",
+      "projectTitle": "WARSAW_4K_STYLES — web jpg"
+    },
+    {
+      "id": "m_5ddd0a6fcb1a",
+      "title": "STYLIZED 3D ANIMATION 4K 3840x2160",
+      "fileName": "04_STYLIZED_3D_ANIMATION_4K_3840x2160.jpg",
+      "relPath": "WARSAW_4K_STYLES/web_jpg/04_STYLIZED_3D_ANIMATION_4K_3840x2160.jpg",
+      "url": "../WARSAW_4K_STYLES/web_jpg/04_STYLIZED_3D_ANIMATION_4K_3840x2160.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/WARSAW_4K_STYLES/web_jpg/04_STYLIZED_3D_ANIMATION_4K_3840x2160.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/WARSAW_4K_STYLES/web_jpg/04_STYLIZED_3D_ANIMATION_4K_3840x2160.jpg",
+      "dirPath": "WARSAW_4K_STYLES/web_jpg",
+      "rootFolder": "WARSAW_4K_STYLES",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 2237899,
+      "sizeFormatted": "2.1 MB",
+      "sha1": "509efdcd1b77",
+      "lastModified": "2026-12-05T12:44:55Z",
+      "thumbnail": "../multimedia/thumbnails/m_5ddd0a6fcb1a.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_5ddd0a6fcb1a.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 3840,
+        "height": 2160,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_2bfac724aa",
+      "projectTitle": "WARSAW_4K_STYLES — web jpg"
     },
     {
       "id": "m_2b066f172c14",
