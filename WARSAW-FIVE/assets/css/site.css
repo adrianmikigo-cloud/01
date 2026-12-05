@@ -2156,3 +2156,232 @@ picture {
 .scene-media.is-pending {
   aspect-ratio: 16 / 9;
 }
+
+/* ==========================================================================
+   Poster (hero) + expression studies + props
+   ========================================================================== */
+
+.hero-poster {
+  position: absolute;
+  right: clamp(2.5rem, 7vw, 5.5rem);
+  bottom: clamp(2.5rem, 6vw, 4.5rem);
+  width: clamp(150px, 15vw, 260px);
+  z-index: 2;
+}
+
+.poster-frame {
+  position: relative;
+  display: block;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 30px 70px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(0, 0, 0, 0.4);
+  cursor: zoom-in;
+  transition: transform 0.45s var(--ease-out), box-shadow 0.45s var(--ease-out);
+}
+
+.poster-frame img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transition: transform 0.7s var(--ease-out);
+}
+
+.poster-frame:hover,
+.poster-frame:focus-visible {
+  transform: translateY(-4px) rotate(-0.6deg);
+  box-shadow: 0 40px 90px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(255, 255, 255, 0.12);
+}
+
+.poster-frame:hover img {
+  transform: scale(1.03);
+}
+
+.poster-tag {
+  position: absolute;
+  inset: auto 0 0 0;
+  padding: 2rem 0.7rem 0.65rem;
+  background: linear-gradient(to top, rgba(6, 8, 10, 0.95), rgba(6, 8, 10, 0));
+  font-family: var(--font-mono);
+  font-size: 0.54rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--ink-soft);
+  text-align: center;
+}
+
+@media (max-width: 1080px) {
+  .hero-poster {
+    position: static;
+    width: min(240px, 52vw);
+    margin-top: 2.25rem;
+  }
+
+  .hero {
+    display: block;
+  }
+
+  .hero-inner {
+    display: block;
+  }
+}
+
+/* --- expression study inside a profile ---------------------------------- */
+.expression-block {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: 0.9rem;
+  align-items: center;
+  margin-top: 1.5rem;
+  padding: 0.7rem;
+  border: 1px solid var(--line);
+  border-left: 2px solid var(--teal);
+  border-radius: var(--radius);
+  background: rgba(255, 255, 255, 0.018);
+}
+
+.expression-media {
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: zoom-in;
+  background: var(--surface-2);
+  aspect-ratio: 16 / 10;
+}
+
+.expression-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.6s var(--ease-out);
+}
+
+.expression-media:hover img {
+  transform: scale(1.04);
+}
+
+.expression-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.expression-label {
+  margin: 0 0 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.58rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--teal);
+}
+
+.expression-note {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.5;
+  color: var(--ink-mute);
+}
+
+@media (max-width: 560px) {
+  .expression-block {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* --- props --------------------------------------------------------------- */
+.prop-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.8rem, 1.8vw, 1.25rem);
+}
+
+.prop-card {
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background: var(--surface);
+  display: flex;
+  flex-direction: column;
+  transition: border-color 0.3s var(--ease-soft), transform 0.4s var(--ease-out);
+}
+
+.prop-card:hover {
+  border-color: var(--line-strong);
+  transform: translateY(-3px);
+}
+
+.prop-media {
+  aspect-ratio: 16 / 10;
+  overflow: hidden;
+  cursor: zoom-in;
+  background: var(--surface-2);
+}
+
+.prop-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.7s var(--ease-out);
+}
+
+.prop-card:hover .prop-media img {
+  transform: scale(1.035);
+}
+
+.prop-media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.prop-body {
+  padding: 1rem 1.15rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.prop-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.prop-title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  line-height: 1;
+}
+
+.prop-owner {
+  flex: none;
+  font-family: var(--font-mono);
+  font-size: 0.55rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--amber);
+  border: 1px solid rgba(229, 163, 64, 0.32);
+  border-radius: 999px;
+  padding: 0.24rem 0.6rem;
+}
+
+.prop-note {
+  margin-top: 0.5rem;
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--ink-mute);
+}
+
+@media (max-width: 1080px) {
+  .prop-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .prop-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

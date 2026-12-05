@@ -23,6 +23,46 @@
     "width": 1408,
     "height": 768
   },
+  "characters/expressions/antek-zielinski-fear.png": {
+    "src": "assets/img/characters/expressions/antek-zielinski-fear.png",
+    "thumb": "assets/thumbs/characters/expressions/antek-zielinski-fear.webp",
+    "thumb2x": "assets/thumbs/characters/expressions/antek-zielinski-fear@2x.webp",
+    "webp": "assets/img-webp/characters/expressions/antek-zielinski-fear.webp",
+    "width": 1376,
+    "height": 768
+  },
+  "characters/expressions/kuba-nowak-laughter.png": {
+    "src": "assets/img/characters/expressions/kuba-nowak-laughter.png",
+    "thumb": "assets/thumbs/characters/expressions/kuba-nowak-laughter.webp",
+    "thumb2x": "assets/thumbs/characters/expressions/kuba-nowak-laughter@2x.webp",
+    "webp": "assets/img-webp/characters/expressions/kuba-nowak-laughter.webp",
+    "width": 1376,
+    "height": 768
+  },
+  "characters/expressions/mila-kowalczyk-exhaustion.png": {
+    "src": "assets/img/characters/expressions/mila-kowalczyk-exhaustion.png",
+    "thumb": "assets/thumbs/characters/expressions/mila-kowalczyk-exhaustion.webp",
+    "thumb2x": "assets/thumbs/characters/expressions/mila-kowalczyk-exhaustion@2x.webp",
+    "webp": "assets/img-webp/characters/expressions/mila-kowalczyk-exhaustion.webp",
+    "width": 768,
+    "height": 1376
+  },
+  "characters/expressions/nina-sokolowska-resolve.png": {
+    "src": "assets/img/characters/expressions/nina-sokolowska-resolve.png",
+    "thumb": "assets/thumbs/characters/expressions/nina-sokolowska-resolve.webp",
+    "thumb2x": "assets/thumbs/characters/expressions/nina-sokolowska-resolve@2x.webp",
+    "webp": "assets/img-webp/characters/expressions/nina-sokolowska-resolve.webp",
+    "width": 768,
+    "height": 1376
+  },
+  "characters/expressions/zosia-wisniewska-determination.png": {
+    "src": "assets/img/characters/expressions/zosia-wisniewska-determination.png",
+    "thumb": "assets/thumbs/characters/expressions/zosia-wisniewska-determination.webp",
+    "thumb2x": "assets/thumbs/characters/expressions/zosia-wisniewska-determination@2x.webp",
+    "webp": "assets/img-webp/characters/expressions/zosia-wisniewska-determination.webp",
+    "width": 768,
+    "height": 1376
+  },
   "characters/full-body/antek-zielinski-full-body.png": {
     "src": "assets/img/characters/full-body/antek-zielinski-full-body.png",
     "thumb": "assets/thumbs/characters/full-body/antek-zielinski-full-body.webp",
@@ -174,6 +214,38 @@
     "webp": "assets/img-webp/locations/location-vistula-boulevards-golden-hour.webp",
     "width": 1600,
     "height": 672
+  },
+  "poster/poster-warsaw-five-vertical.png": {
+    "src": "assets/img/poster/poster-warsaw-five-vertical.png",
+    "thumb": "assets/thumbs/poster/poster-warsaw-five-vertical.webp",
+    "thumb2x": "assets/thumbs/poster/poster-warsaw-five-vertical@2x.webp",
+    "webp": "assets/img-webp/poster/poster-warsaw-five-vertical.webp",
+    "width": 848,
+    "height": 1264
+  },
+  "props/prop-antenna-key.png": {
+    "src": "assets/img/props/prop-antenna-key.png",
+    "thumb": "assets/thumbs/props/prop-antenna-key.webp",
+    "thumb2x": "assets/thumbs/props/prop-antenna-key@2x.webp",
+    "webp": "assets/img-webp/props/prop-antenna-key.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "props/prop-nina-cassette-recorder.png": {
+    "src": "assets/img/props/prop-nina-cassette-recorder.png",
+    "thumb": "assets/thumbs/props/prop-nina-cassette-recorder.webp",
+    "thumb2x": "assets/thumbs/props/prop-nina-cassette-recorder@2x.webp",
+    "webp": "assets/img-webp/props/prop-nina-cassette-recorder.webp",
+    "width": 1408,
+    "height": 768
+  },
+  "props/prop-zosia-sketchbook.png": {
+    "src": "assets/img/props/prop-zosia-sketchbook.png",
+    "thumb": "assets/thumbs/props/prop-zosia-sketchbook.webp",
+    "thumb2x": "assets/thumbs/props/prop-zosia-sketchbook@2x.webp",
+    "webp": "assets/img-webp/props/prop-zosia-sketchbook.webp",
+    "width": 1408,
+    "height": 768
   },
   "reference/drone-srodmiescie.png": {
     "src": "assets/img/reference/drone-srodmiescie.png",
