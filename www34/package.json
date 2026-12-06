@@ -1,0 +1,15 @@
+{
+  "name": "handlowiec-w-terenie-www34",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Handlowiec w Terenie — pulpit przedstawiciela handlowego B2B (czysty HTML/CSS/Vanilla JS ES modules, bez build-stepu)",
+  "type": "module",
+  "scripts": {
+    "start": "python3 -m http.server 8080",
+    "test": "node tests/smoke.mjs",
+    "check": "node tests/smoke.mjs"
+  },
+  "devDependencies": {
+    "jsdom": "^25.0.1"
+  }
+}

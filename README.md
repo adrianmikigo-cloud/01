@@ -28,6 +28,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www22/              # Projekt 22 — KOCIEWIE PULSE (Emil Kowalski Mobile-Native & Design Engineering Audit): magazyn sportowo-eventowy 100svh, Bebas Neue + Oswald + Montserrat + Inter + Manrope, szuflady Vaul z gestem 1:1, zakładki clip-path, 43 strony Open Graph, zero inline CSS
 ├── www28/              # Projekt 28 — PRECIZION2026: strona twórcy YouTube (@PRECIZION2026) — HTML5 + CSS3 + Vanilla JS ES modules, dane z YouTube Data API v3 lub migawki RSS, odtwarzanie na stronie, Shorts, galeria, projekty, kontakt, 404, polityka prywatności
 ├── www32/              # Projekt 32 — KOCIEWIE LIVE: portal wydarzeń Kociewia (76 wydarzeń, 8 układów × 7 motywów, kalendarz, mapa Leaflet, 76 statycznych podstron SEO)
+├── www34/              # HANDLOWIEC W TERENIE — pulpit przedstawiciela handlowego B2B (trasa wizyt, raporty ze spotkań, klienci, Kanban ofert, zamówienia, follow-upy, cele i prowizje, 2 motywy × 4 akcenty)
 ├── IMAGE-STUDIO/       # Image Studio — jedno zdjęcie, 4 style, 10 ujęć kamery (React + TypeScript + Vite, publikowane z app/)
 ├── LLGames/            # Projekt 34 — LLGames: prosta gra sandbox dla dzieci w stylu Toca Boca (16 pomieszczeń, 4 postacie × 4 emocje, 20 przedmiotów, plecak, autozapis)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
@@ -240,6 +241,16 @@ Mała gra do zabawy w przeglądarce, bez przegrywania, bez czasu i bez reklam. �
 - [`LLGames/tools/smoke.mjs`](LLGames/tools/smoke.mjs) — test dymny w jsdom (**380 asercji**: kompletność plików, spójność danych, render list, kliknięcia w postać, „Zaczynamy”, hotspot, wyjście i „Wróć”); uruchomienie: `cd LLGames && npm install && npm test`, szczegóły w [`LLGames/README.md`](LLGames/README.md)
 - Brief, z którego powstał projekt, leży w [`LLGames/PROMPT.md`](LLGames/PROMPT.md) — zawiera układ folderów (krótkie nazwy), opis świata, postaci, pomieszczeń i przedmiotów
 
+### `www34/` — HANDLOWIEC W TERENIE: pulpit przedstawiciela handlowego B2B (`www34/index.html`)
+
+Mobilno-desktopowy pulpit pracy handlowca w trasie, zbudowany bez build-stepu (HTML5 + CSS Variables + Vanilla JS ES modules, własne wykresy SVG, zapis lokalny w `localStorage`):
+
+- [`www34/index.html`](www34/index.html) — szkielet aplikacji z routingiem hash (`#/pulpit`, `#/trasa`, `#/klienci`, `#/lejek`, `#/zamowienia`, `#/zadania`, `#/raporty`, `#/ustawienia`), lokalnym spritem 45 ikon SVG, paletą wyszukiwania **`Ctrl+K` / `/`**, skrótem **`N`** (szybkie dodanie) i dolną nawigacją mobilną z centralnym przyciskiem `+`
+- [`www34/js/store.js`](www34/js/store.js) + [`www34/js/seed.js`](www34/js/seed.js) + [`www34/js/forms.js`](www34/js/forms.js) — pełny obieg pracy w terenie: check-in wizyty → **raport zakończenia** jednocześnie księgujący zamówienie, ofertę w lejku i zadanie follow-up; baza klientów B2B z segmentacją A/B/C i alertami „Wymaga kontaktu” (14/21/35 dni), szuflada klienta 360°, Kanban drag & drop + strzałki dotykowe/klawiatura, wygrana oferta → zamówienie, automatyczna numeracja `ZAM/RRRR/MM/NNN`, cel miesięczny i prowizja
+- [`www34/js/utils.js`](www34/js/utils.js) + [`www34/js/charts.js`](www34/js/charts.js) — nawigacja pojedynczego przystanku i całej trasy w Google Maps (z miastem startowym i waypoints), eksport trasy do **`.ics`** z alarmem 30 min przed spotkaniem, eksporty CSV (BOM dla Excela), kopia zapasowa/import JSON, wydruk planu dnia oraz wykresy SVG: 6 miesięcy względem celu, lejek konwersji, wyniki wizyt, kanały zamówień i Top 5 klientów
+- [`www34/css/`](www34/css/) — 2 motywy (jasny / ciemny) × 4 akcenty (Kobalt, Szmaragd, Miedź, Fiolet) z kontrastem **≥ 4.5:1**, modale jako dolne szuflady z gestem *swipe-to-dismiss*, pułapka i zachowanie fokusu, ochrona XSS przez escapowanie danych, `prefers-reduced-motion`, `@media print`
+- [`www34/tests/smoke.mjs`](www34/tests/smoke.mjs) — test integracyjny w jsdom (11 scenariuszy użytkownika + 222 kontrole statyczne ikon i CSS, 0 błędów konsoli): `cd www34 && npm install && npm test`; dane startowe są fikcyjnym zestawem **DEMO** generowanym względem bieżącej daty, z możliwością wyczyszczenia do własnej bazy. Pełna dokumentacja: [`www34/README.md`](www34/README.md)
+
 **Podgląd lokalny:**
 
 ```bash
@@ -267,10 +278,11 @@ python3 -m http.server 8080
 # http://localhost:8080/www28/   (audyt: cd www28 && npm run check && npm test)
 # http://localhost:8080/www31/
 # http://localhost:8080/www32/   (dane: cd www32 && node scripts/check-data.mjs)
+# http://localhost:8080/www34/   (testy: cd www34 && npm install && npm test)
 # http://localhost:8080/LLGames/  (testy: cd LLGames && npm install && npm test)
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — portfolio zbiorcze pod `/` oraz projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`–`/www22/`, `/www28/`–`/www32/` oraz gra `/LLGames/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — portfolio zbiorcze pod `/` oraz projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`–`/www22/`, `/www28/`–`/www32/`, `/www34/` oraz gra `/LLGames/`.
 
 ## 1a. Skille growе (nowość)
 
