@@ -31,7 +31,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── IMAGE-STUDIO/       # Image Studio — jedno zdjęcie, 4 style, 10 ujęć kamery (React + TypeScript + Vite, publikowane z app/)
 ├── LLGames/            # Projekt 34 — LLGames: prosta gra sandbox dla dzieci w stylu Toca Boca (16 pomieszczeń, 4 postacie × 4 emocje, 20 przedmiotów, plecak, autozapis)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
-├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów
+├── .agents/skills/     # Zainstalowane skille aktywne dla wszystkich projektów (w tym warsaw-five-art)
 ├── .claude/skills/     # Symlinki skilli dla Claude Code
 └── skills-lock.json    # Lockfile zainstalowanych skilli
 ```
@@ -290,6 +290,22 @@ Do katalogu `.agents/skills/` dołożone zostały skille do tworzenia gier z rep
 | `prototype-fast`, `game-jam` | szybki prototyp i domknięcie zakresu |
 
 Linki w `.claude/skills/` działają jak dotychczas (symlinki do `.agents/skills/`).
+
+### 1b. `warsaw-five-art` — kolejne grafiki w stałym stylu (własny)
+
+Pierwszy **projektowy** skill w repo: pilnuje, żeby nowe grafiki do Warsaw Five wyglądały jak reszta
+z `WARSAW-FIVE/assets/img/**` (98 plików), a nie jak osobna sesja.
+
+| Plik | Zawartość |
+| --- | --- |
+| [`SKILL.md`](.agents/skills/warsaw-five-art/SKILL.md) | formaty klatek + rozmiary, konwencja nazw, czerwone linie, pipeline wpięcia, publikacja, pułapki |
+| [`STYL.md`](.agents/skills/warsaw-five-art/STYL.md) | system wizualny: paleta w hexach, model światła, kamera, materiały, ton narracyjny |
+| [`PROMPTY.md`](.agents/skills/warsaw-five-art/PROMPTY.md) | cztery bloki promptów do kopiowania (lokacja / scena / prop / portret) + **następne 10 grafik** z opisami |
+
+Skrót: 1600×672 dla lokacji, scen i teł, 1408×768 dla propów, 768×1376 dla portretów głównej obsady;
+noc w `#0a0c0f`–`#1b2a33` z jednym ciepłym światłem `#e5a340`; w grafice **nigdy** tekstu ani logo.
+
+Skill jest podlinkowany w `.claude/skills/warsaw-five-art` i nie wymaga instalacji.
 
 ## 2. Wspólne skille (dla wszystkich projektów `www01`, `www02`, `www03`, …)
 

@@ -133,6 +133,13 @@ sprawdz(d.querySelectorAll('#galleryGrid figure').length === 37, `kafle segregac
 sprawdz(d.querySelectorAll('#galleryFilter .chip').length === 4, 'filtry kategorii (wszystko + 3)');
 sprawdz(d.querySelector('#galleryFilter .chip').textContent.includes('(37)'), 'licznik w filtrze galerii');
 sprawdz(d.querySelectorAll('#actsGrid .act-card').length === 4, '4 karty aktów');
+// plansza ma 8 kafli i musi mieć obie dzielnice (regresja: 7 Pragi wypychało Śródmieście)
+{
+  const pokoje = window.WF_GRA.gra.pokoje();
+  const dzielnice = new Set(pokoje.map((p) => p.dzielnica));
+  sprawdz(pokoje.length === 8, `8 kafli planszy (${pokoje.length})`);
+  sprawdz(dzielnice.has('Praga') && dzielnice.has('Śródmieście'), `obie dzielnice na planszy (${[...dzielnice].join(', ')})`);
+}
 sprawdz(d.querySelectorAll('#sceneRows .scene-row').length === 12, `12 wierszy scen (${d.querySelectorAll('#sceneRows .scene-row').length})`);
 // scena 05 musi być przed 06 — kolejność wierszy idzie za numerem sceny, nie za kolejnością aktów w JSON
 sprawdz(

@@ -400,8 +400,26 @@ node tests/gra-e2e.mjs
 ```
 
 Test stawia własny serwer statyczny, ładuje `gra.html` w jsdom, uruchamia prawdziwy `js/gra.js`
-i sprawdza 47 warunków: renderowanie sekcji, istnienie każdego pliku z `seg/index.json`, kafle segregacji,
+i sprawdza 49 warunków: renderowanie sekcji, istnienie każdego pliku z `seg/index.json`, kafle segregacji,
 start gry, ruch postaci, zbieranie przedmiotów, zapis w `localStorage` i lightbox.
+
+---
+
+### Kolejne grafiki w tym samym stylu
+
+Nowe lokacje, sceny, propy i portrety robi się według skilla **`warsaw-five-art`**
+(`.agents/skills/warsaw-five-art/`) — jest w tym samym repozytorium, obok `web-deploy` i `strony-www`:
+
+| Plik | Co daje |
+|---|---|
+| `SKILL.md` | rozmiary klatek (1600×672 / 1408×768 / 768×1376), nazwy plików, „czerwone linie", pipeline wpięcia i publikacji |
+| `STYL.md` | paleta w hexach, model światła (ciepły praktyk + zimne wypełnienie + mgła), kamera, materiały, ton |
+| `PROMPTY.md` | gotowe bloki promptów (lokacja / scena / prop / portret) i **następne 10 grafik** z miejscami wpięcia |
+
+Kolejność po dodaniu PNG do `assets/img/…`: `build_assets.py` → `check_assets.mjs` → `gra-assets.mjs`
+→ `segreguj.mjs` → `tests/e2e.mjs` + `tests/gra-e2e.mjs`. Wszystko musi przejść przed commitem.
+Przy scenach od `scene-13` w górę **pole `act` w `project.json` jest obowiązkowe** — bez niego akt
+zostanie wyliczony z numeru sceny i scena trafi do złego aktu.
 
 ---
 

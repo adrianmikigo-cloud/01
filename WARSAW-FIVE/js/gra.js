@@ -360,8 +360,15 @@ const gra = {
   /** Zbiera dostępne pokoje: Praga i Śródmieście mają pierwszeństwo. */
   pokoje() {
     if (!PROJ) return [];
-    const typowe = (PROJ.locations || []).filter((l) => ['Praga', 'Śródmieście'].includes(l.district));
-    return (typowe.length ? typowe : PROJ.locations || []).slice(0, 8).map((l) => {
+    const priorytet = ['Praga', 'Śródmieście'];
+    const typowe = (PROJ.locations || []).filter((l) => priorytet.includes(l.district));
+    // po równo z obu dzielnic — inaczej 7 lokacji Pragi wypycha całe Śródmieście z planszy
+    const naDzielnice = Math.max(1, Math.floor(8 / priorytet.length));
+    const wybrane = [];
+    for (const d of priorytet) wybrane.push(...typowe.filter((l) => l.district === d).slice(0, naDzielnice));
+    for (const l of typowe) if (wybrane.length < 8 && !wybrane.includes(l)) wybrane.push(l);
+    const lista = wybrane.length ? wybrane : (PROJ.locations || []).slice(0, 8);
+    return lista.slice(0, 8).map((l) => {
       const plik = l.file || l.image || '';
       const baza = plik.split('/').pop().replace(/\.png$/i, '');
       return { id: l.id, nazwa: l.name, dzielnica: l.district, tlo: `loc/${baza}.webp`, role: l.role || '' };
