@@ -9,6 +9,9 @@ Otwarty pakiet skilli (Agent Skills / `SKILL.md`) do budowy, wdrażania i audytu
 | [`strony-www`](strony-www/SKILL.md) | Budowa stron www od zera: stack, sekcje one-page, design system, animacje (Intersection Observer), RWD, walidacja formularzy |
 | [`web-deploy`](web-deploy/SKILL.md) | Wdrażanie na GitHub Pages i Vercel: krok po kroku, diagnoza 404/403, domeny, weryfikacja po publikacji |
 | [`web-quality`](web-quality/SKILL.md) | Audyt przed publikacją: HTML/CSS/JS, dostępność, wydajność, SEO, RWD — gotowe skrypty testowe |
+| [`program-nauczania`](program-nauczania/SKILL.md) | Oficjalne programy nauczania: KMK Bildungsstandards, Lehrpläne/Bildungspläne landów, polska podstawa programowa — zakres materiału, metryka źródła, cytowanie |
+| [`oficjalne-wydania`](oficjalne-wydania/SKILL.md) | Oficjalne wydania książek: katalogi wydawców, ISBN + weryfikacja sumy kontrolnej, metadane vs. treść chroniona, cytowanie serii |
+| [`tresci-z-internetu`](tresci-z-internetu/SKILL.md) | Treści z internetu: drzewo decyzji licencji (PD/CC), weryfikacja wiarygodności, cytowanie, import z publicznych API, atrybucja |
 
 ## Instalacja
 
@@ -37,7 +40,13 @@ skills/
 │   └── SKILL.md      # wymagane: frontmatter (name, description) + instrukcje
 ├── web-deploy/
 │   └── SKILL.md
-└── web-quality/
+├── web-quality/
+│   └── SKILL.md
+├── program-nauczania/
+│   └── SKILL.md
+├── oficjalne-wydania/
+│   └── SKILL.md
+└── tresci-z-internetu/
     └── SKILL.md
 ```
 

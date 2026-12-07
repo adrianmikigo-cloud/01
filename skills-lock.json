@@ -182,6 +182,11 @@
       "source": "emilkowalski/skills",
       "sourceType": "github"
     },
+    "oficjalne-wydania": {
+      "computedHash": "138b236346ba50cf85c5ab9fe4adfedfd08c55e15a5fb8ed358df2673b0c83b4",
+      "source": "./skills",
+      "sourceType": "local"
+    },
     "pdf": {
       "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0",
       "computedHash": "c9c58ce1e1c334d4beb50dfe97aee27aee1d074aed17b3aa1df03b8982028200",
@@ -202,6 +207,11 @@
       "skillPath": "skills/genres/platformer/SKILL.md",
       "source": "gamedev-skills/awesome-gamedev-agent-skills",
       "sourceType": "github"
+    },
+    "program-nauczania": {
+      "computedHash": "3aeb01ee8977e21b8f1f3b34aecfc44bb0790e2453238542dfae7b79fb014c29",
+      "source": "./skills",
+      "sourceType": "local"
     },
     "prototype": {
       "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
@@ -258,6 +268,11 @@
       "skillPath": "SKILL.md",
       "source": "deusyu/translate-book",
       "sourceType": "github"
+    },
+    "tresci-z-internetu": {
+      "computedHash": "e51c38c552b6f17df525faa8100499afc52e5d5353b713fb1838c958c4395714",
+      "source": "./skills",
+      "sourceType": "local"
     },
     "web-deploy": {
       "commit": "8f6845b021be4d7807288d1005078c5df41cbe68",
