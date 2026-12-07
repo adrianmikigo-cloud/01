@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T13:44:02.145Z",
+  "generatedAt": "2026-12-07T23:49:16.993Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1392,
+    "totalFiles": 1395,
     "totalProjects": 182,
-    "totalBytes": 993150548,
+    "totalBytes": 993165773,
     "totalSizeFormatted": "947 MB",
     "excludedWwwCount": 27,
     "excludedWwwDirectories": [
@@ -1861,7 +1861,7 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 224,
-      "GRAPHIC DESIGN": 838,
+      "GRAPHIC DESIGN": 841,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
@@ -1876,7 +1876,7 @@
       "PDF": 17,
       "JPG": 234,
       "MD": 34,
-      "PNG": 304,
+      "PNG": 307,
       "MP4": 77,
       "TXT": 58,
       "SVG": 140,
@@ -1887,7 +1887,7 @@
     },
     "mediaTypeCounts": {
       "document": 109,
-      "image": 1164,
+      "image": 1167,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -2394,14 +2394,14 @@
       "sourceDir": "flex-und-flora-4/assets",
       "rootFolder": "flex-und-flora-4",
       "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/flex-und-flora-4/assets",
-      "description": "Katalog źródłowy flex-und-flora-4/assets — 7 plików (SVG, JPG, WEBP) o łącznym rozmiarze 1.0 MB.",
-      "fileCount": 7,
-      "totalBytes": 1060352,
+      "description": "Katalog źródłowy flex-und-flora-4/assets — 10 plików (SVG, PNG, JPG, WEBP) o łącznym rozmiarze 1.0 MB.",
+      "fileCount": 10,
+      "totalBytes": 1075577,
       "totalSizeFormatted": "1.0 MB",
       "categories": [
         "LOGOS & BRANDING",
-        "PHOTOGRAPHY",
-        "GRAPHIC DESIGN"
+        "GRAPHIC DESIGN",
+        "PHOTOGRAPHY"
       ],
       "primaryCategory": "LOGOS & BRANDING",
       "mediaTypes": [
@@ -2413,16 +2413,20 @@
       ],
       "extensions": [
         "SVG",
+        "PNG",
         "JPG",
         "WEBP"
       ],
-      "lastModified": "2026-12-07T13:18:09Z",
-      "coverThumbnail": "../multimedia/thumbnails/m_3e324320ef47.webp",
+      "lastModified": "2026-12-07T23:22:53Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_a8228dd48628.webp",
       "coverMediaType": "image",
-      "coverExt": "jpg",
-      "coverAssetId": "m_3e324320ef47",
+      "coverExt": "png",
+      "coverAssetId": "m_a8228dd48628",
       "assetIds": [
         "m_361ec9ada50d",
+        "m_a8228dd48628",
+        "m_0c4638128c67",
+        "m_1c8ba436bf78",
         "m_3e324320ef47",
         "m_7b3d7c325b15",
         "m_c2ab815c8318",
@@ -3626,7 +3630,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-07T13:43:07.355Z",
+      "lastModified": "2026-12-07T23:48:29.866Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -6334,7 +6338,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-07T13:43:07.943Z",
+      "lastModified": "2026-12-07T23:48:30.449Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -11762,6 +11766,102 @@
         "isVector": true
       },
       "category": "LOGOS & BRANDING",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4abbb7f532",
+      "projectTitle": "FLEX-UND-FLORA-4 — assets"
+    },
+    {
+      "id": "m_a8228dd48628",
+      "title": "icon 192",
+      "fileName": "icon-192.png",
+      "relPath": "flex-und-flora-4/assets/icon-192.png",
+      "url": "../flex-und-flora-4/assets/icon-192.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/assets/icon-192.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/flex-und-flora-4/assets/icon-192.png",
+      "dirPath": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 9095,
+      "sizeFormatted": "8.9 KB",
+      "sha1": "46270c123cc3",
+      "lastModified": "2026-12-07T23:22:53Z",
+      "thumbnail": "../multimedia/thumbnails/m_a8228dd48628.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_a8228dd48628.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 192,
+        "height": 192,
+        "colorMode": "RGBA"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4abbb7f532",
+      "projectTitle": "FLEX-UND-FLORA-4 — assets"
+    },
+    {
+      "id": "m_0c4638128c67",
+      "title": "icon 512",
+      "fileName": "icon-512.png",
+      "relPath": "flex-und-flora-4/assets/icon-512.png",
+      "url": "../flex-und-flora-4/assets/icon-512.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/assets/icon-512.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/flex-und-flora-4/assets/icon-512.png",
+      "dirPath": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 3530,
+      "sizeFormatted": "3.4 KB",
+      "sha1": "a024b4817cb8",
+      "lastModified": "2026-12-07T23:22:53Z",
+      "thumbnail": "../multimedia/thumbnails/m_0c4638128c67.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_0c4638128c67.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 512,
+        "height": 512,
+        "colorMode": "RGBA"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4abbb7f532",
+      "projectTitle": "FLEX-UND-FLORA-4 — assets"
+    },
+    {
+      "id": "m_1c8ba436bf78",
+      "title": "icon maskable 512",
+      "fileName": "icon-maskable-512.png",
+      "relPath": "flex-und-flora-4/assets/icon-maskable-512.png",
+      "url": "../flex-und-flora-4/assets/icon-maskable-512.png",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/assets/icon-maskable-512.png",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/flex-und-flora-4/assets/icon-maskable-512.png",
+      "dirPath": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "ext": "png",
+      "mediaType": "image",
+      "sizeBytes": 2600,
+      "sizeFormatted": "2.5 KB",
+      "sha1": "f12d67f1da30",
+      "lastModified": "2026-12-07T23:22:53Z",
+      "thumbnail": "../multimedia/thumbnails/m_1c8ba436bf78.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1c8ba436bf78.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 512,
+        "height": 512,
+        "colorMode": "RGBA"
+      },
+      "category": "GRAPHIC DESIGN",
       "filterGroups": [
         "images",
         "graphics"
@@ -19465,7 +19565,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-07T13:43:07.354Z",
+      "lastModified": "2026-12-07T23:48:29.865Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -19625,7 +19725,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-07T13:43:07.355Z",
+      "lastModified": "2026-12-07T23:48:29.866Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -34781,7 +34881,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-07T13:43:07.943Z",
+      "lastModified": "2026-12-07T23:48:30.449Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
