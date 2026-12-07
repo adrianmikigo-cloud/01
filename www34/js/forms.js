@@ -8,13 +8,13 @@ import {
   addClientNote, checkInVisit, clientAddress, completeVisit, deleteClient, deleteDeal,
   deleteOrder, deleteProduct, deleteTask, deleteVisit, getActiveDomain, getClient,
   getClientsMap, getClientStats, getClientTimeline, getDomainOverview, getNextVisit,
-  getProduct, getState, saveClient, saveCompetitor, saveDeal, saveExpense, saveOrder,
+  getProduct, getState, getVisitsByDate, saveClient, saveCompetitor, saveDeal, saveExpense, saveOrder,
   saveProduct, saveTask, saveVisit, setVisitStatus, stageInfo, switchDomain,
 } from './store.js';
 import {
-  MILEAGE_RATES_2026, addDays, addMinutesToHM, escapeHtml, formatCompactPLN,
-  formatDateShort, formatDec, formatPLN, icon, initials, mapsUrl, scoreTone,
-  telHref, todayISO,
+  MILEAGE_RATES_2026, addDays, addMinutesToHM, buildAutoVisitSchedule, escapeHtml,
+  formatCompactPLN, formatDateShort, formatDec, formatPLN, icon, initials, mapsUrl,
+  optimizeRouteOrder, scoreTone, telHref, todayISO,
 } from './utils.js';
 import {
   bindLiveValidation, closeAllModals, closeModal, confirmDialog,
@@ -476,6 +476,192 @@ export function openClientDetail(clientId, activeTab = 'timeline') {
 }
 
 /* --------------------------------------------------------------------------
+   Plan zbiorczy — wiele adresów, automatyczne terminy i GPS dla klientów
+   -------------------------------------------------------------------------- */
+
+function normalizeRouteAddress(value) {
+  return String(value || '')
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('pl-PL')
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function routeRowsForAddresses(addresses) {
+  const clients = getState().clients;
+  return addresses.map((address, index) => {
+    const normalized = normalizeRouteAddress(address);
+    const client = clients.find((candidate) => normalizeRouteAddress(clientAddress(candidate)) === normalized) || null;
+    return { address, index, client, clientId: client?.id || '' };
+  });
+}
+
+function orderRouteRows(rows) {
+  const canOptimize = rows.length > 1 && rows.every((row) => row.client
+    && row.client.lat != null && row.client.lng != null
+    && Number.isFinite(Number(row.client.lat)) && Number.isFinite(Number(row.client.lng)));
+  if (!canOptimize) return { rows, optimized: false };
+  const ordered = optimizeRouteOrder(
+    rows.map((row) => ({ ...row, clientId: row.client.id })),
+    getClientsMap(),
+    getActiveDomain().startCoords,
+  ).ordered;
+  return { rows: ordered, optimized: true };
+}
+
+export function openBulkVisitPlanner(preset = {}) {
+  const initialDate = preset.date || todayISO();
+  const existing = getVisitsByDate(initialDate).filter((visit) => visit.status !== 'cancelled');
+  const lastExisting = existing.reduce((latest, visit) => {
+    const [hour, minute] = String(visit.time || '09:00').split(':').map(Number);
+    return Math.max(latest, hour * 60 + minute + (Number(visit.durationMin) || 45));
+  }, 8 * 60 + 30);
+  const nextStartMinute = lastExisting + 20;
+  const initialStart = existing.length && nextStartMinute < 23 * 60 + 59
+    ? `${String(Math.floor(nextStartMinute / 60)).padStart(2, '0')}:${String(nextStartMinute % 60).padStart(2, '0')}`
+    : '09:00';
+
+  const entry = openModal({
+    title: 'Zaplanuj kilka przystanków',
+    subtitle: 'Wklej adresy — system wyliczy godziny, a rozpoznane punkty ułoży według GPS.',
+    size: 'lg',
+    body: `
+      <form id="bulk-route-form" class="form-grid" novalidate>
+        <div class="field span-2">
+          <label for="br-addresses">Adresy <span class="req">*</span></label>
+          <textarea class="input" id="br-addresses" name="addresses" rows="6" required maxlength="5000" placeholder="Jeden adres w każdym wierszu, np.&#10;ul. Długa 10, 80-827 Gdańsk&#10;ul. Grunwaldzka 20, 80-236 Gdańsk&#10;al. Zwycięstwa 5, 80-219 Gdańsk"></textarea>
+          <p class="field__hint">Każdy niepusty wiersz to osobny przystanek. Możesz wkleić listę prosto z notatnika.</p>
+        </div>
+        <div class="field">
+          <label for="br-date">Dzień trasy <span class="req">*</span></label>
+          <input class="input" type="date" id="br-date" name="date" required value="${escapeHtml(initialDate)}">
+        </div>
+        <div class="field">
+          <label for="br-start">Początek dnia</label>
+          <input class="input" type="time" id="br-start" name="startTime" required value="${escapeHtml(initialStart)}">
+        </div>
+        <div class="field">
+          <label for="br-duration">Czas jednej wizyty</label>
+          <select class="select" id="br-duration" name="durationMin">
+            ${[30, 45, 60, 90].map((m) => `<option value="${m}" ${m === 45 ? 'selected' : ''}>${m} min</option>`).join('')}
+          </select>
+        </div>
+        <div class="field">
+          <label for="br-buffer">Przerwa / dojazd</label>
+          <select class="select" id="br-buffer" name="travelBufferMin">
+            ${[0, 15, 20, 30, 45, 60].map((m) => `<option value="${m}" ${m === 20 ? 'selected' : ''}>${m} min</option>`).join('')}
+          </select>
+        </div>
+        <div class="field span-2">
+          <div id="br-preview" class="card" aria-live="polite" style="padding:14px 16px"></div>
+        </div>
+      </form>`,
+    footer: `
+      <button type="button" class="btn btn--secondary" data-modal-close>Anuluj</button>
+      <button type="submit" form="bulk-route-form" class="btn btn--primary">${icon('spark')} Ułóż i dodaj do trasy</button>`,
+    onMount: (panel) => {
+      const form = panel.querySelector('#bulk-route-form');
+      const addressesInput = form.elements.addresses;
+      const preview = panel.querySelector('#br-preview');
+
+      const getPlan = () => {
+        const addresses = addressesInput.value.split(/\r?\n/).map((line) => line.trim()).filter(Boolean);
+        if (!addresses.length) return { addresses, rows: [], slots: [], optimized: false, error: 'Wklej adresy — po jednym w każdym wierszu.' };
+        if (addresses.length > 20) return { addresses, rows: [], slots: [], optimized: false, error: 'Jedna trasa może mieć maksymalnie 20 przystanków.' };
+        const route = orderRouteRows(routeRowsForAddresses(addresses));
+        try {
+          const slots = buildAutoVisitSchedule(route.rows.map((row) => row.address), {
+            startTime: form.elements.startTime.value,
+            durationMin: Number(form.elements.durationMin.value),
+            travelBufferMin: Number(form.elements.travelBufferMin.value),
+          });
+          return { addresses, ...route, slots, error: '' };
+        } catch (error) {
+          return { addresses, ...route, slots: [], error: error.message };
+        }
+      };
+
+      const renderPreview = () => {
+        const plan = getPlan();
+        if (plan.error) {
+          preview.innerHTML = `<p class="small muted">${escapeHtml(plan.error)}</p>`;
+          return;
+        }
+        const matchedCount = plan.rows.filter((row) => row.client).length;
+        const routeNote = plan.optimized
+          ? `Kolejność dobrana według zapisanych współrzędnych GPS (${matchedCount} dopasowanych klientów).`
+          : 'Godziny wyliczane automatycznie; kolejność zgodna z listą. Adresy można później zoptymalizować GPS, jeśli są zapisane w kartach klientów.';
+        preview.innerHTML = `
+          <div style="display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap">
+            <strong>Podgląd · ${plan.slots.length} przystanków</strong>
+            <span class="tiny muted">${escapeHtml(routeNote)}</span>
+          </div>
+          <ol style="margin:10px 0 0;padding-left:22px;display:grid;gap:5px">
+            ${plan.slots.map((slot, index) => `<li class="small"><strong class="mono">${escapeHtml(slot.time)}–${escapeHtml(slot.endTime)}</strong> · ${escapeHtml(slot.address)}${plan.rows[index]?.client ? ` <span class="tiny muted">(${escapeHtml(plan.rows[index].client.name)})</span>` : ''}</li>`).join('')}
+          </ol>`;
+      };
+
+      ['input', 'change'].forEach((eventName) => form.addEventListener(eventName, renderPreview));
+      renderPreview();
+
+      form.addEventListener('submit', (event) => {
+        event.preventDefault();
+        const plan = getPlan();
+        if (plan.error) {
+          showToast(plan.error, 'warning');
+          return;
+        }
+        if (plan.slots.length < 2) {
+          showToast('Dodaj co najmniej dwa adresy, aby zaplanować serię.', 'warning');
+          return;
+        }
+        const date = form.elements.date.value;
+        if (!date) {
+          showToast('Wybierz dzień trasy.', 'warning');
+          return;
+        }
+
+        const existingVisits = getVisitsByDate(date).filter((visit) => visit.status !== 'cancelled');
+        const overlaps = plan.slots.some((slot) => {
+          const start = slot.time.split(':').reduce((sum, n) => sum * 60 + Number(n), 0);
+          const end = start + slot.durationMin;
+          return existingVisits.some((visit) => {
+            const [hour, minute] = String(visit.time || '09:00').split(':').map(Number);
+            const oldStart = hour * 60 + minute;
+            const oldEnd = oldStart + (Number(visit.durationMin) || 45);
+            return start < oldEnd && end > oldStart;
+          });
+        });
+        if (overlaps) {
+          showToast('Plan nakłada się na istniejącą wizytę. Zmień godzinę startu lub dzień.', 'warning');
+          return;
+        }
+
+        const purpose = getActiveDomain().visitPurposes[0] || 'Wizyta handlowa';
+        plan.slots.forEach((slot, index) => {
+          const row = plan.rows[index];
+          saveVisit({
+            date,
+            time: slot.time,
+            durationMin: slot.durationMin,
+            clientId: row.client?.id || '',
+            stopName: row.client?.name || `Przystanek ${index + 1}`,
+            address: row.address,
+            purpose,
+            status: 'planned',
+            order: index,
+          });
+        });
+        closeModal(entry);
+        showToast(`Zaplanowano ${plan.slots.length} przystanków na ${formatDateShort(date)}.`);
+      });
+    },
+  });
+  return entry;
+}
+
+/* --------------------------------------------------------------------------
    Wizyta — planowanie / edycja
    -------------------------------------------------------------------------- */
 
@@ -493,9 +679,10 @@ export function openVisitForm(visitId = null, preset = {}, onSaved = null) {
     body: `
       <form id="visit-form" class="form-grid" novalidate>
         <div class="field span-2">
-          <label for="vf-client">Klient <span class="req">*</span></label>
-          <select class="select" id="vf-client" name="clientId" required>${clientOptionsHTML(selectedClient)}</select>
+          <label for="vf-client">Klient${isEdit && !v.clientId ? ' (opcjonalnie dla adresu spoza bazy)' : ' <span class="req">*</span>'}</label>
+          <select class="select" id="vf-client" name="clientId" ${isEdit && !v.clientId ? '' : 'required'}>${clientOptionsHTML(selectedClient, { allowEmpty: isEdit && !v.clientId, emptyLabel: '— Adres spoza bazy —' })}</select>
         </div>
+        ${isEdit && !v.clientId ? `<div class="field span-2"><label for="vf-stop-name">Nazwa przystanku</label><input class="input" id="vf-stop-name" name="stopName" maxlength="100" value="${escapeHtml(v.stopName || '')}" placeholder="Np. Hurtownia — wejście od zaplecza"></div>` : ''}
         <div class="field">
           <label for="vf-date">Data <span class="req">*</span></label>
           <input class="input" type="date" id="vf-date" name="date" required value="${escapeHtml(v?.date || preset.date || todayISO())}">
@@ -576,6 +763,7 @@ export function openVisitForm(visitId = null, preset = {}, onSaved = null) {
         const fd = new FormData(form);
         const data = {
           clientId: fd.get('clientId'),
+          stopName: String(fd.get('stopName') || '').trim(),
           date: fd.get('date'),
           time: fd.get('time'),
           durationMin: Number(fd.get('durationMin')) || 45,

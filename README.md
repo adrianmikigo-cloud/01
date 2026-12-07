@@ -28,7 +28,7 @@ Repozytorium przechowuje kolejne projekty stron internetowych w osobnych podkata
 ├── www22/              # Projekt 22 — KOCIEWIE PULSE (Emil Kowalski Mobile-Native & Design Engineering Audit): magazyn sportowo-eventowy 100svh, Bebas Neue + Oswald + Montserrat + Inter + Manrope, szuflady Vaul z gestem 1:1, zakładki clip-path, 43 strony Open Graph, zero inline CSS
 ├── www28/              # Projekt 28 — PRECIZION2026: strona twórcy YouTube (@PRECIZION2026) — HTML5 + CSS3 + Vanilla JS ES modules, dane z YouTube Data API v3 lub migawki RSS, odtwarzanie na stronie, Shorts, galeria, projekty, kontakt, 404, polityka prywatności
 ├── www32/              # Projekt 32 — KOCIEWIE LIVE: portal wydarzeń Kociewia (76 wydarzeń, 8 układów × 7 motywów, kalendarz, mapa Leaflet, 76 statycznych podstron SEO)
-├── www34/              # HANDLOWIEC PRO v2.0 — multi-branżowy system SFA/CRM dla przedstawiciela w terenie (6 dziedzin w tym Sieć PLUS · małe sklepy, 11 widoków, audyt POSM Perfect Store, katalog SKU + oferty PDF, mapa offline + optymalizacja GPS, kilometrówka 2026, 3 motywy × 6 akcentów × 3 gęstości, PWA offline)
+├── www34/              # HANDLOWIEC PRO v2.0 — multi-branżowy system SFA/CRM dla przedstawiciela w terenie (6 dziedzin w tym Sieć PLUS · małe sklepy, 11 widoków, planowanie serii adresów z automatycznymi terminami, audyt POSM Perfect Store, katalog SKU + oferty PDF, mapa offline + optymalizacja GPS, kilometrówka 2026, 3 motywy × 6 akcentów × 3 gęstości, PWA offline)
 ├── IMAGE-STUDIO/       # Image Studio — jedno zdjęcie, 4 style, 10 ujęć kamery (React + TypeScript + Vite, publikowane z app/)
 ├── LLGames/            # Projekt 34 — LLGames: prosta gra sandbox dla dzieci w stylu Toca Boca (16 pomieszczeń, 4 postacie × 4 emocje, 20 przedmiotów, plecak, autozapis)
 ├── skills/             # Własny pakiet skilli (strony-www, web-deploy, web-quality)
@@ -282,7 +282,7 @@ python3 -m http.server 8080
 # http://localhost:8080/LLGames/  (testy: cd LLGames && npm install && npm test)
 ```
 
-**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — portfolio zbiorcze pod `/` oraz projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`–`/www22/`, `/www28/`–`/www32/`, `/www34/` oraz gra `/LLGames/`.
+**Wdrożenie:** GitHub Pages (`main` + `/(root)`) — portfolio zbiorcze pod `/`, katalog nowych koncepcji pod `/nowe-projekty/` (w tym 9 niezależnych demonstracji), oraz projekty dostępne pod ścieżkami `/www01/`–`/www07/`, `/www08/joga.html`, `/www09/joga.html`, `/www11/`, `/www13/`–`/www23/`, `/www28/`, `/www30/`–`/www34/`, `/IMAGE-STUDIO/`, `/open-knowledge-hub/`, `/WARSAW-FIVE/`, `/ujecia/`, `/PRIME_MMA_LUKASZ_BIELON/` i `/LLGames/`.
 
 ## 1a. Skille growе (nowość)
 
