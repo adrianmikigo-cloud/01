@@ -8,6 +8,7 @@ import { MATHE_UNITS } from '../data/mathe.js';
 import { FLASHCARDS } from '../data/fiszki.js';
 import { getState } from '../core/store.js';
 import { icons, escapeHtml, renderPlHint } from '../core/icons.js';
+import { t, tl } from '../core/i18n.js';
 
 function getHeftProgress(id, st) {
   if (id === 'sprache') {
@@ -22,13 +23,13 @@ function getHeftProgress(id, st) {
   }
   if (id === 'lesen') {
     const total = LESEN_TEXTS.length;
-    const done = LESEN_TEXTS.filter((t) => st.reading[t.id]?.done).length;
-    return { earned: done, total, pct: Math.round((done / total) * 100), label: `${done}/${total} Texte` };
+    const done = LESEN_TEXTS.filter((tx) => st.reading[tx.id]?.done).length;
+    return { earned: done, total, pct: Math.round((done / total) * 100), label: t('common.textsCount', { N: `${done}/${total}` }) };
   }
   if (id === 'texte') {
     const count = st.writings.length;
     const target = 4;
-    return { earned: count, total: target, pct: Math.min(100, Math.round((count / target) * 100)), label: `${count} gespeichert` };
+    return { earned: count, total: target, pct: Math.min(100, Math.round((count / target) * 100)), label: t('common.savedCount', { N: count }) };
   }
   if (id === 'mathe') {
     const total = MATHE_UNITS.length * 3;
@@ -41,9 +42,9 @@ function getHeftProgress(id, st) {
 function getGreeting(st) {
   const name = st.studentName ? `, ${escapeHtml(st.studentName)}` : '';
   const solved = st.stats.todaySolved || 0;
-  if (solved === 0) return `Hallo${name}! Bereit für Deutsch & Mathe 4?`;
-  if (solved < st.settings.dailyGoal) return `Super Start${name}! Noch ${st.settings.dailyGoal - solved} bis zum Tagesziel!`;
-  return `Klasse gemacht${name}! Tagesziel erreicht!`;
+  if (solved === 0) return t('home.greetNew', { X: name });
+  if (solved < st.settings.dailyGoal) return t('home.greetHalf', { X: name, N: st.settings.dailyGoal - solved });
+  return t('home.greetDone', { X: name });
 }
 
 export function renderHome() {
@@ -62,32 +63,32 @@ export function renderHome() {
         <div>
           <span class="hero__tag">
             ${icons.spark(15)}
-            <span>Grundschule · 4. Klasse · DE ↔ PL</span>
+            <span>${escapeHtml(t('home.tag'))}</span>
           </span>
           <h1 id="heroTitle" class="hero__title">
-            Deutsch &amp; Mathe 4 <span>mit Fiete &amp; Lotta!</span>
+            ${escapeHtml(t('home.title1'))} <span>${escapeHtml(t('home.title2'))}</span>
           </h1>
           <p class="hero__desc">
-            Interaktive Themenhefte nach dem Konzept von <strong>Flex und Flora 4 (Deutsch)</strong> &amp; <strong>Flex und Flo 4 (Mathematik)</strong> – auf drei Niveaustufen (I–III), mit Vorlesefunktion und polnischer Hilfe.
-            ${renderPlHint('4 zeszyty z języka niemieckiego oraz pełny dział matematyki dla 4. klasy Grundschule: 108 zadań, dyktando TTS, Kopfrechnen-Blitz, tabela pozycyjna do 1 000 000 i fiszki DE↔PL.')}
+            ${t('home.desc')}
+            ${renderPlHint(t('home.descHint'))}
           </p>
 
           <div class="hero__actions">
             <button type="button" class="btn btn--primary btn--lg" data-action="start-quick-round">
               ${icons.spark(19)}
-              <span>Los geht’s! · Szybka runda (5)</span>
+              <span>${escapeHtml(t('home.ctaQuick'))}</span>
             </button>
             <a href="#mathe" class="btn btn--secondary btn--lg" style="border-color:var(--mathe-border);color:var(--mathe-dark)">
               ${icons.mathe(19)}
-              <span>Mathematik 4 · NOWOŚĆ</span>
+              <span>${escapeHtml(t('home.ctaMathe'))}</span>
             </a>
             <a href="#diktat" class="btn btn--secondary btn--lg">
               ${icons.speaker(19)}
-              <span>Hör-Diktat (TTS)</span>
+              <span>${escapeHtml(t('home.ctaDiktat'))}</span>
             </a>
           </div>
 
-          <div class="hero__stats" aria-label="Twoje statystyki">
+          <div class="hero__stats" aria-label="${escapeHtml(t('home.statsAria'))}">
             <div class="mini-stat">
               <svg class="mini-stat__ring" viewBox="0 0 34 34" aria-hidden="true">
                 <circle cx="17" cy="17" r="${ringR}" fill="none" stroke="#e9dfc4" stroke-width="4"/>
@@ -99,15 +100,15 @@ export function renderHome() {
               </svg>
               <div>
                 <div class="mini-stat__val">${st.stats.todaySolved || 0} / ${goal}</div>
-                <div class="mini-stat__lbl">Tagesziel · Dziś</div>
+                <div class="mini-stat__lbl">${escapeHtml(t('home.goal'))}</div>
               </div>
             </div>
 
             <div class="mini-stat">
               <span style="color:#cf4336">${icons.flame(22)}</span>
               <div>
-                <div class="mini-stat__val">${st.stats.streak || 0} ${st.stats.streak === 1 ? 'Tag' : 'Tage'}</div>
-                <div class="mini-stat__lbl">Seria nauki</div>
+                <div class="mini-stat__val">${st.stats.streak || 0} ${st.stats.streak === 1 ? escapeHtml(t('home.streakOne')) : escapeHtml(t('home.streakMany'))}</div>
+                <div class="mini-stat__lbl">${escapeHtml(t('home.streakLabel'))}</div>
               </div>
             </div>
 
@@ -115,7 +116,7 @@ export function renderHome() {
               <span style="color:#2463d1">${icons.check(22)}</span>
               <div>
                 <div class="mini-stat__val">${st.stats.solvedTotal > 0 ? `${accuracy}%` : '–'}</div>
-                <div class="mini-stat__lbl">Trafność (${st.stats.solvedTotal})</div>
+                <div class="mini-stat__lbl">${escapeHtml(t('home.accuracy'))} (${st.stats.solvedTotal})</div>
               </div>
             </div>
           </div>
@@ -126,7 +127,7 @@ export function renderHome() {
             <source srcset="./assets/mascot-duo.webp" type="image/webp" />
             <img
               src="./assets/mascot-duo.jpg"
-              alt="Fiete der Fuchs und Lotta die Eule — Twoi pomocnicy do nauki niemieckiego"
+              alt="${escapeHtml(t('home.mascotAlt'))}"
               class="hero__img"
               width="320"
               height="320"
@@ -142,10 +143,10 @@ export function renderHome() {
       <section aria-labelledby="hefteHeading">
         <div class="section-head">
           <div>
-            <p class="section-head__eyebrow">Lernpaket Deutsch 4 · 4 Kompetenzbereiche</p>
-            <h2 id="hefteHeading" class="section-head__title">Wähle dein Themenheft · Wybierz zeszyt</h2>
+            <p class="section-head__eyebrow">${escapeHtml(t('home.eyebrowDe'))}</p>
+            <h2 id="hefteHeading" class="section-head__title">${escapeHtml(t('home.pickHeft'))}</h2>
           </div>
-          <span class="small muted">Arbeite in deinem eigenen Tempo! (I · II · III)</span>
+          <span class="small muted">${escapeHtml(t('home.ownPace'))}</span>
         </div>
 
         <div class="hefte-grid">
@@ -166,7 +167,7 @@ export function renderHome() {
                   ${h.chips.map((c) => `<span class="topic-tag">${escapeHtml(c)}</span>`).join('')}
                 </div>
                 <div class="notebook-card__foot">
-                  <div class="progress-bar" role="progressbar" aria-valuenow="${p.pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Postęp ${escapeHtml(h.titleDe)}">
+                  <div class="progress-bar" role="progressbar" aria-valuenow="${p.pct}" aria-valuemin="0" aria-valuemax="100" aria-label="${escapeHtml(t('common.progress'))} ${escapeHtml(h.titleDe)}">
                     <div class="progress-bar__fill" style="width:${p.pct}%"></div>
                   </div>
                   <span class="notebook-card__pct">${p.label}</span>
@@ -180,10 +181,10 @@ export function renderHome() {
       <section aria-labelledby="matheHeading">
         <div class="section-head">
           <div>
-            <p class="section-head__eyebrow">Lernpaket Mathematik 4 · Flex und Flo Companion</p>
-            <h2 id="matheHeading" class="section-head__title">Mathematik 4 · Klasa 4 (NOWOŚĆ)</h2>
+            <p class="section-head__eyebrow">${escapeHtml(t('home.eyebrowMathe'))}</p>
+            <h2 id="matheHeading" class="section-head__title">${escapeHtml(t('home.matheHead'))}</h2>
           </div>
-          <span class="small muted">6 Themen (36 Aufgaben) + 3 interaktive Trainer</span>
+          <span class="small muted">${escapeHtml(t('home.matheMeta'))}</span>
         </div>
 
         ${(() => {
@@ -191,34 +192,29 @@ export function renderHome() {
           return `
             <div class="notebook-card notebook-card--wide math-grid-bg" data-heft="mathe" style="cursor:default">
               <div class="notebook-card__top">
-                <span class="notebook-card__label">Mathe 4 · Bis 1 000 000</span>
+                <span class="notebook-card__label">${escapeHtml(t('home.matheLabel'))}</span>
                 <span class="notebook-card__icon">${icons.mathe(24)}</span>
               </div>
               <div class="row-between" style="align-items:flex-start;gap:1.25rem">
                 <div style="flex:1;min-width:240px">
-                  <h3 class="notebook-card__title" style="font-size:1.5rem">Mathematik 4 · Zahlen, Rechnen, Geometrie &amp; Größen</h3>
+                  <h3 class="notebook-card__title" style="font-size:1.5rem">${t('home.matheTitle')}</h3>
                   <p class="notebook-card__sub">
-                    Zahlenraum bis 1 000 000, schriftliches Rechnen, Punkt vor Strich, Geometrie mit SVG-Skizzen, Sachrechnen, Brüche und Diagramme.
-                    ${renderPlHint('Pełny program matematyki 4. klasy z rysunkami SVG, klawiaturą numeryczną, lektorem niemieckich liczb oraz słowniczkiem pojęć matematycznych DE↔PL.')}
+                    ${t('home.matheDesc')}
+                    ${renderPlHint(t('home.matheHint'))}
                   </p>
                   <div class="notebook-card__topics">
-                    <span class="topic-tag">Bis 1 000 000</span>
-                    <span class="topic-tag">+ / − schriftlich</span>
-                    <span class="topic-tag">· / : &amp; Punkt vor Strich</span>
-                    <span class="topic-tag">Geometrie &amp; Körper</span>
-                    <span class="topic-tag">Größen &amp; Sachrechnen</span>
-                    <span class="topic-tag">Brüche &amp; Daten</span>
+                    ${[0, 1, 2, 3, 4, 5].map((i) => `<span class="topic-tag">${tl('home.matheTopics', i)}</span>`).join('')}
                   </div>
                 </div>
                 <div class="stack" style="gap:0.5rem;min-width:220px">
-                  <a href="#mathe" class="btn btn--primary">📘 Otwórz 6 tematów →</a>
-                  <a href="#mathe/blitz" class="btn btn--secondary btn--sm">⚡ Kopfrechnen-Blitz (${st.stats.kopfrechnenDone || 0})</a>
-                  <a href="#mathe/tafel" class="btn btn--secondary btn--sm">🔢 Stellenwerttafel (TTS)</a>
-                  <a href="#mathe/einheiten" class="btn btn--secondary btn--sm">📏 Einheiten-Rechner</a>
+                  <a href="#mathe" class="btn btn--primary">📘 ${escapeHtml(t('home.openTopics'))}</a>
+                  <a href="#mathe/blitz" class="btn btn--secondary btn--sm">⚡ ${escapeHtml(t('home.blitz'))} (${st.stats.kopfrechnenDone || 0})</a>
+                  <a href="#mathe/tafel" class="btn btn--secondary btn--sm">🔢 ${escapeHtml(t('home.tafel'))}</a>
+                  <a href="#mathe/einheiten" class="btn btn--secondary btn--sm">📏 ${escapeHtml(t('home.units'))}</a>
                 </div>
               </div>
               <div class="notebook-card__foot">
-                <div class="progress-bar" role="progressbar" aria-valuenow="${mp.pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Postęp Mathematik 4">
+                <div class="progress-bar" role="progressbar" aria-valuenow="${mp.pct}" aria-valuemin="0" aria-valuemax="100" aria-label="${escapeHtml(t('common.progress'))} ${escapeHtml(t('home.matheLabel'))}">
                   <div class="progress-bar__fill" style="width:${mp.pct}%"></div>
                 </div>
                 <span class="notebook-card__pct">${mp.label}</span>
@@ -231,34 +227,34 @@ export function renderHome() {
       <section aria-labelledby="beilagenHeading">
         <div class="section-head">
           <div>
-            <p class="section-head__eyebrow">Digitale Beilagen · Pomocniki z pakietu</p>
-            <h2 id="beilagenHeading" class="section-head__title">Wachlarz, fiszki i test Stoppschild</h2>
+            <p class="section-head__eyebrow">${escapeHtml(t('home.eyebrowBeilagen'))}</p>
+            <h2 id="beilagenHeading" class="section-head__title">${escapeHtml(t('home.beilagenHead'))}</h2>
           </div>
         </div>
 
         <div class="beilagen-grid">
           <a href="#fiszki" class="beilage-card">
             <span class="beilage-card__icon" style="background:#f3eeff;color:#6d3fd1">${icons.fiszki(20)}</span>
-            <span class="beilage-card__title">Fachwörter &amp; Fiszki</span>
-            <span class="beilage-card__desc">${knownCards}/${FLASHCARDS.length} opanowanych · w tym polecenia z książki!</span>
+            <span class="beilage-card__title">${t('home.fiszkiTitle')}</span>
+            <span class="beilage-card__desc">${escapeHtml(t('home.fiszkiDesc', { N: `${knownCards}/${FLASHCARDS.length}` }))}</span>
           </a>
 
           <a href="#fiszki/faecher" class="beilage-card">
             <span class="beilage-card__icon" style="background:#fef0ee;color:#cf4336">${icons.fan(20)}</span>
-            <span class="beilage-card__title">Rechtschreib-Fächer</span>
-            <span class="beilage-card__desc">5 strategii pisowni: Schwingen, Verlängern, Ableiten…</span>
+            <span class="beilage-card__title">${escapeHtml(t('home.faecherTitle'))}</span>
+            <span class="beilage-card__desc">${escapeHtml(t('home.faecherDesc'))}</span>
           </a>
 
           <a href="#portfolio/diagnose" class="beilage-card">
             <span class="beilage-card__icon" style="background:#fef0ee;color:#cf4336">${icons.shield(20)}</span>
-            <span class="beilage-card__title">Stoppschild · Test</span>
-            <span class="beilage-card__desc">Krótki test diagnostyczny z podpowiedzią, co powtórzyć.</span>
+            <span class="beilage-card__title">${escapeHtml(t('home.stopTitle'))}</span>
+            <span class="beilage-card__desc">${escapeHtml(t('home.stopDesc'))}</span>
           </a>
 
           <a href="#portfolio" class="beilage-card">
             <span class="beilage-card__icon" style="background:#fff8db;color:#945504">${icons.portfolio(20)}</span>
-            <span class="beilage-card__title">„Das kann ich jetzt!“</span>
-            <span class="beilage-card__desc">Portfolio postępów, odznaki i dyplom do wydruku.</span>
+            <span class="beilage-card__title">${t('home.portfolioTitle')}</span>
+            <span class="beilage-card__desc">${escapeHtml(t('home.portfolioDesc'))}</span>
           </a>
         </div>
       </section>

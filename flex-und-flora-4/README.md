@@ -17,11 +17,18 @@ Interaktywna aplikacja i gra webowa do nauki **języka niemieckiego i matematyki
 | **Diagnose & „Das kann ich jetzt!“** | Test *Stoppschild* (zakresy: Deutsch + Mathe, Deutsch, Mathematik 4, Sprache, Schreiben) z rekomendacjami działów do powtórki, lista samooceny (16 punktów), 11 odznak, dyplom do wydruku (`@media print`) oraz kopia zapasowa JSON. |
 
 ## Udogodnienia
+- **Interfejs w 3 językach: PL / DE / EN** (przełącznik `PL|DE|EN` w nagłówku) — menu, przyciski, komunikaty, portfolio, manifest PWA i `<title>` tłumaczą się natychmiast; wybór zapamiętywany w `localStorage`. Treści dydaktyczne zadań (`promptDe/promptPl`, reguły, teksty) pozostają dwujęzyczne DE↔PL.
 - Przełącznik trybu **DE + PL** / **Nur DE** (z dyskretnym przyciskiem `PL?` przy każdym zadaniu).
 - Wbudowana klawiatura znaków **ä ö ü ß Ä Ö Ü** pod każdym polem tekstowym (wygodna na polskiej klawiaturze).
 - Czytanie na głos po niemiecku (`Web Speech API`, `de-DE`) w tempie normalnym i wolnym (*Langsam*).
 - Tryb **Aa+** (większa czcionka i szersze odstępy wspierające czytanie).
 - Zapisywanie postępów lokalnie w `localStorage` (zero backendu, działa w pełni statycznie na GitHub Pages).
+
+## Faza 1: PWA, CI i dostępność
+
+- **PWA:** trzy manifesty (`manifest.pl/de/en.webmanifest`, przełączane zgodnie z językiem interfejsu), ikony PNG 192/512 + *maskable* (generowane skryptem `tools/make-icons.py`) oraz `sw.js` (precache powłoki aplikacji, nawigacje z fallbackiem offline, assets cache-first).
+- **CI:** workflow `.github/workflows/flex-und-flora-test.yml` uruchamia przy push/PR cztery bramki: integralność danych, słownik i18n, PWA i audyt dostępności.
+- **Dostępność (WCAG 2.1 AA):** skip-link, landmarki, `aria-current` w nawigacji, `aria-pressed` na przełącznikach, etykiety `aria-label` dla kontrolek ikonowych, widoczny focus (`:focus-visible`), `prefers-reduced-motion`, kontrast tekstu ≥ 4.5:1 i elementów UI ≥ 3:1 (tokeny w `css/tokens.css`).
 
 ## Uruchomienie i testy
 
@@ -29,6 +36,18 @@ Interaktywna aplikacja i gra webowa do nauki **języka niemieckiego i matematyki
 # test integralności danych i algorytmów (Node 22+)
 node tests/data-check.mjs
 
+# słownik interfejsu: kompletność PL/DE/EN + brak brakujących kluczy
+node tests/i18n-check.mjs
+
+# PWA: manifesty, lista precache service workera, podpięcie w HTML
+node tests/pwa-check.mjs
+
+# audyt dostępności: landmarki, focus, motion, kontrast, alt w <img>
+node tests/a11y-check.mjs
+
 # lokalny podgląd statyczny
 python3 -m http.server 8080 --bind 0.0.0.0
+
+# (opcjonalnie) regeneracja ikon PWA z geometrii favicon.svg
+pip install pillow && python3 tools/make-icons.py
 ```

@@ -1,0 +1,49 @@
+name: Test flex-und-flora-4
+
+on:
+  push:
+    paths:
+      - 'flex-und-flora-4/**'
+      - '.github/workflows/flex-und-flora-test.yml'
+  pull_request:
+    paths:
+      - 'flex-und-flora-4/**'
+      - '.github/workflows/flex-und-flora-test.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version: '22'
+
+      - name: Data integrity (units, exercises, diktat, Texte, Fiszki)
+        working-directory: flex-und-flora-4
+        run: node tests/data-check.mjs
+
+      - name: i18n dictionary (PL/DE/EN completeness, no missing keys)
+        working-directory: flex-und-flora-4
+        run: node tests/i18n-check.mjs
+
+      - name: PWA (manifests pl/de/en, service worker precache, HTML wiring)
+        working-directory: flex-und-flora-4
+        run: node tests/pwa-check.mjs
+
+      - name: Accessibility audit (landmarks, focus ring, motion, contrast, img alt)
+        working-directory: flex-und-flora-4
+        run: node tests/a11y-check.mjs
+
+      - name: JS syntax check (all modules + service worker)
+        working-directory: flex-und-flora-4
+        run: |
+          find js -name '*.js' -print0 | xargs -0 -n1 node --check
+          node --check sw.js

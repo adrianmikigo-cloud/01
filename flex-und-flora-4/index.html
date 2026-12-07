@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl" data-lang-mode="bilingual" data-font-size="normal">
+<html lang="pl" data-ui-lang="pl" data-lang-mode="bilingual" data-font-size="normal">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -9,7 +9,14 @@
     content="Interaktywna aplikacja i gra edukacyjna DE↔PL dla 4. klasy Grundschule: Deutsch (Flex und Flora 4) oraz Mathematik (Flex und Flo 4) — quizy, dyktando TTS, Kopfrechnen-Blitz, Stellenwerttafel, fiszki i portfolio."
   />
   <meta name="theme-color" content="#FAF7F0" />
+  <meta name="color-scheme" content="light" />
   <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="manifest" href="./manifest.pl.webmanifest" id="manifestLink" />
+  <link rel="apple-touch-icon" href="./assets/icon-192.png" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Deutsch 4" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -23,48 +30,77 @@
   <link rel="stylesheet" href="./css/app.css" />
 </head>
 <body>
-  <a class="skip-link" href="#mainContent">Przejdź do treści / Zum Inhalt springen</a>
+  <a class="skip-link" href="#mainContent" data-i18n="shell.skip">Przejdź do treści</a>
 
   <div class="app-shell">
     <header class="topbar" role="banner">
       <div class="container topbar__inner">
-        <a href="#home" class="brand" data-nav="home" aria-label="Deutsch 4 Lernstudio – Strona główna">
+        <a href="#home" class="brand" data-nav="home" data-i18n-aria="shell.brandAria">
           <span class="brand__mark" aria-hidden="true">
             <img src="./assets/favicon.svg" alt="" width="38" height="38" />
           </span>
           <span class="brand__text">
             <span class="brand__title">Klasse <strong>4</strong></span>
-            <span class="brand__sub">Deutsch &amp; Mathe · DE↔PL</span>
+            <span class="brand__sub" data-i18n="shell.brandSub">Deutsch &amp; Mathe · DE↔PL</span>
           </span>
         </a>
 
-        <nav class="topnav" aria-label="Nawigacja główna">
-          <a class="topnav__link" href="#home" data-nav="home">Start</a>
-          <a class="topnav__link" href="#heft/sprache" data-nav="sprache">Sprache</a>
-          <a class="topnav__link" href="#heft/schreiben" data-nav="schreiben">Schreiben</a>
-          <a class="topnav__link" href="#lesen" data-nav="lesen">Lesen</a>
-          <a class="topnav__link" href="#texte" data-nav="texte">Texte</a>
-          <a class="topnav__link" href="#mathe" data-nav="mathe">Mathe</a>
-          <a class="topnav__link" href="#fiszki" data-nav="fiszki">Fiszki</a>
-          <a class="topnav__link" href="#portfolio" data-nav="portfolio">Test</a>
+        <nav class="topnav" data-i18n-aria="shell.navAria">
+          <a class="topnav__link" href="#home" data-nav="home" data-i18n="nav.start">Start</a>
+          <a class="topnav__link" href="#heft/sprache" data-nav="sprache" data-i18n="nav.sprache">Sprache</a>
+          <a class="topnav__link" href="#heft/schreiben" data-nav="schreiben" data-i18n="nav.schreiben">Schreiben</a>
+          <a class="topnav__link" href="#lesen" data-nav="lesen" data-i18n="nav.lesen">Lesen</a>
+          <a class="topnav__link" href="#texte" data-nav="texte" data-i18n="nav.texte">Texte</a>
+          <a class="topnav__link" href="#mathe" data-nav="mathe" data-i18n="nav.mathe">Mathe</a>
+          <a class="topnav__link" href="#fiszki" data-nav="fiszki" data-i18n="nav.fiszki">Fiszki</a>
+          <a class="topnav__link" href="#portfolio" data-nav="portfolio" data-i18n="nav.test">Test</a>
         </nav>
 
         <div class="topbar__controls">
-          <div class="lang-switch" role="group" aria-label="Tryb języka / Sprachmodus">
+          <div class="lang-switch" role="group" data-i18n-aria="shell.uiLangGroup">
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-action="set-ui-lang"
+              data-value="pl"
+              title="Polski"
+              lang="pl"
+            >PL</button>
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-action="set-ui-lang"
+              data-value="de"
+              title="Deutsch"
+              lang="de"
+            >DE</button>
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-action="set-ui-lang"
+              data-value="en"
+              title="English"
+              lang="en"
+            >EN</button>
+          </div>
+
+          <div class="lang-switch lang-switch--hints" role="group" data-i18n-aria="shell.hintGroup">
             <button
               type="button"
               class="lang-switch__btn"
               data-action="set-lang"
               data-value="bilingual"
-              title="Niemiecki + podpowiedzi po polsku"
+              data-i18n="shell.hintOn"
+              data-i18n-title="shell.hintOnTitle"
             >DE+PL</button>
             <button
               type="button"
               class="lang-switch__btn"
               data-action="set-lang"
               data-value="de"
-              title="Tylko niemiecki (tłumaczenie PL po kliknięciu)"
-            >Nur DE</button>
+              data-i18n="shell.hintOff"
+              data-i18n-title="shell.hintOffTitle"
+            >Tylko DE</button>
           </div>
 
           <button
@@ -73,7 +109,8 @@
             id="btnFontToggle"
             data-action="toggle-font"
             aria-label="Powiększ czcionkę / Große Schrift"
-            title="Większa czcionka i odstępy (ułatwienie czytania)"
+            data-i18n-aria="shell.fontAria"
+            data-i18n-title="shell.fontTitle"
           >
             <span class="icon-btn__aa" aria-hidden="true">Aa+</span>
           </button>
@@ -84,10 +121,10 @@
             id="btnSoundToggle"
             data-action="toggle-sound"
             aria-label="Dźwięki efektów / Töne"
-            title="Włącz/wyłącz dźwięki"
+            data-i18n-aria="shell.soundAria"
           ></button>
 
-          <a href="#portfolio" class="stat-pill stat-pill--stars" data-nav="portfolio" title="Twoje gwiazdki / Deine Sterne">
+          <a href="#portfolio" class="stat-pill stat-pill--stars" data-nav="portfolio" data-i18n-title="shell.starsTitle">
             <span class="stat-pill__icon" aria-hidden="true">★</span>
             <span id="headerStars">0</span>
           </a>
@@ -99,8 +136,8 @@
       <noscript>
         <div class="container" style="padding: 3rem 1rem;">
           <div class="card" style="padding: 2rem;">
-            <h1>Wymagany JavaScript</h1>
-            <p>Włącz obsługę JavaScript w przeglądarce, aby korzystać z aplikacji Deutsch 4 Lernstudio.</p>
+            <h1 data-i18n="shell.noscriptH">Wymagany JavaScript</h1>
+            <p data-i18n="shell.noscriptP">Włącz obsługę JavaScript w przeglądarce, aby korzystać z aplikacji Deutsch 4 Lernstudio.</p>
           </div>
         </div>
       </noscript>
@@ -108,51 +145,51 @@
 
     <footer class="site-footer">
       <div class="container site-footer__inner">
-        <p class="site-footer__note">
+        <p class="site-footer__note" data-i18n-html="shell.footerNote">
           <strong>Klasse 4 Lernstudio · Deutsch &amp; Mathe (DE ↔ PL)</strong> — niezależna aplikacja do nauki z autorskimi zadaniami i tekstami,
           dopasowana zakresem do <em>Flex und Flora 4 Deutsch</em> oraz <em>Flex und Flo 4 Mathematik</em> (Grundschule, klasa 4).
           Nie zawiera skanów ani materiałów objętych prawem autorskim wydawnictwa Westermann / Diesterweg.
         </p>
         <div class="site-footer__links">
-          <a href="#portfolio" data-nav="portfolio">Das kann ich jetzt!</a>
-          <a href="#fiszki" data-nav="fiszki">Słowniczek poleceń</a>
-          <a href="../">← Katalog projektów</a>
+          <a href="#portfolio" data-nav="portfolio" data-i18n="shell.footerSelf">Das kann ich jetzt!</a>
+          <a href="#fiszki" data-nav="fiszki" data-i18n="shell.footerGlossary">Słowniczek poleceń</a>
+          <a href="../" data-i18n="shell.footerCatalog">← Katalog projektów</a>
         </div>
       </div>
     </footer>
 
-    <nav class="mobile-nav" aria-label="Nawigacja mobilna">
+    <nav class="mobile-nav" data-i18n-aria="shell.mobileNavAria">
       <a class="mobile-nav__item" href="#home" data-nav="home">
         <span class="mobile-nav__icon" data-icon="home"></span>
-        <span>Start</span>
+        <span data-i18n="nav.start">Start</span>
       </a>
       <a class="mobile-nav__item" href="#heft/sprache" data-nav="sprache">
         <span class="mobile-nav__icon" data-icon="sprache"></span>
-        <span>Sprache</span>
+        <span data-i18n="nav.sprache">Sprache</span>
       </a>
       <a class="mobile-nav__item" href="#heft/schreiben" data-nav="schreiben">
         <span class="mobile-nav__icon" data-icon="schreiben"></span>
-        <span>Schreiben</span>
+        <span data-i18n="nav.schreiben">Schreiben</span>
       </a>
       <a class="mobile-nav__item" href="#lesen" data-nav="lesen">
         <span class="mobile-nav__icon" data-icon="lesen"></span>
-        <span>Lesen</span>
+        <span data-i18n="nav.lesen">Lesen</span>
       </a>
       <a class="mobile-nav__item" href="#texte" data-nav="texte">
         <span class="mobile-nav__icon" data-icon="texte"></span>
-        <span>Texte</span>
+        <span data-i18n="nav.texte">Texte</span>
       </a>
       <a class="mobile-nav__item" href="#mathe" data-nav="mathe">
         <span class="mobile-nav__icon" data-icon="mathe"></span>
-        <span>Mathe</span>
+        <span data-i18n="nav.mathe">Mathe</span>
       </a>
       <a class="mobile-nav__item" href="#fiszki" data-nav="fiszki">
         <span class="mobile-nav__icon" data-icon="fiszki"></span>
-        <span>Fiszki</span>
+        <span data-i18n="nav.fiszki">Fiszki</span>
       </a>
       <a class="mobile-nav__item" href="#portfolio" data-nav="portfolio">
         <span class="mobile-nav__icon" data-icon="portfolio"></span>
-        <span>Test</span>
+        <span data-i18n="nav.test">Test</span>
       </a>
     </nav>
   </div>

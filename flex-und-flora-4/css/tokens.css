@@ -10,9 +10,9 @@
   /* Ink */
   --ink: #1f2622;
   --ink-secondary: #4e5852;
-  --ink-muted: #6c756e;
+  --ink-muted: #667069;
   --border: #e4dbc5;
-  --border-strong: #cfc2a3;
+  --border-strong: #9a8c68;
 
   /* 4 Themenhefte Colors (WCAG AA contrast) */
   --sprache: #2463d1;
@@ -43,7 +43,7 @@
   /* Accents & Status */
   --accent-plum: #6d3fd1;
   --accent-plum-soft: #f3eeff;
-  --star: #e5a400;
+  --star: #a16207;
   --star-soft: #fff8db;
   --ok: #157a4e;
   --ok-soft: #e6f8ef;

@@ -14,6 +14,7 @@ import { getState, saveWriting, deleteWriting } from '../core/store.js';
 import { icons, escapeHtml, renderPlHint } from '../core/icons.js';
 import { speakGerman, stopSpeaking } from '../core/speech.js';
 import { playCorrect, playWrong, playFanfare } from '../core/sound.js';
+import { t } from '../core/i18n.js';
 
 const UMLAUTS = ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü', '„', '“'];
 
@@ -84,7 +85,7 @@ export function mountTexteView(container, { onToast, onConfetti }) {
   function renderUmlautBar(targetId) {
     return `
       <div class="umlaut-bar">
-        <span class="umlaut-bar__lbl">Zeichen DE:</span>
+        <span class="umlaut-bar__lbl">${escapeHtml(t('quiz.charsDE'))}:</span>
         ${UMLAUTS.map((u) => `<button type="button" class="umlaut-key" data-insert-to="${targetId}" data-char="${escapeHtml(u)}">${escapeHtml(u)}</button>`).join('')}
       </div>
     `;
@@ -102,7 +103,7 @@ export function mountTexteView(container, { onToast, onConfetti }) {
       }
       bubbles.push(`<span class="${cls}"></span>`);
     }
-    const status = count === target ? '✓ Perfekt!' : count > target ? `${count}/${target} (za dużo)` : `${count}/${target}`;
+    const status = count === target ? t('texte.perfectStatus') : count > target ? `${count}/${target} ${t('texte.tooMany')}` : `${count}/${target}`;
     return `<span class="row" style="gap:0.45rem"><span class="syllable-bubbles" aria-hidden="true">${bubbles.join('')}</span><span style="color:${count === target ? 'var(--ok)' : count > target ? 'var(--err)' : 'var(--ink-muted)'}">${status}</span></span>`;
   }
 
@@ -117,40 +118,40 @@ export function mountTexteView(container, { onToast, onConfetti }) {
           <div class="card p-card">
             <div class="row-between">
               <div>
-                <h2>🌸 Haiku-Werkstatt (5 – 7 – 5 Silben)</h2>
-                ${renderPlHint('Japoński krótki wiersz o przyrodzie — 3 wersy, bez rymów: 5, 7 i 5 sylab!')}
+                <h2>${t('texte.haikuH')}</h2>
+                ${renderPlHint(t('texte.haikuHint'))}
               </div>
-              <button type="button" class="tts-btn" id="btnSpeakHaiku">${icons.speaker(16)} <span>Vorlesen</span></button>
+              <button type="button" class="tts-btn" id="btnSpeakHaiku">${icons.speaker(16)} <span>${escapeHtml(t('common.listen'))}</span></button>
             </div>
 
             <div class="mt-2">
-              <label class="small" style="font-weight:800" for="haikuTitle">Überschrift / Tytuł</label>
+              <label class="small" style="font-weight:800" for="haikuTitle">${escapeHtml(t('texte.headlineLabel'))}</label>
               <input id="haikuTitle" class="answer-input mt-1" style="font-size:1rem;padding:0.55rem 0.85rem" value="${escapeHtml(haiku.title)}" />
             </div>
 
             <div class="mt-2">
               <div class="haiku-row">
                 <div class="haiku-row__head">
-                  <label for="haikuL1">1. Zeile (5 Silben)</label>
+                  <label for="haikuL1">${escapeHtml(t('texte.line1'))}</label>
                   <span id="sylL1">${renderSyllableBubbles(c1, 5)}</span>
                 </div>
-                <input id="haikuL1" class="answer-input" placeholder="z. B. Leiser Herbstwind weht" value="${escapeHtml(haiku.l1)}" />
+                <input id="haikuL1" class="answer-input" placeholder="${escapeHtml(t('texte.ph1'))}" value="${escapeHtml(haiku.l1)}" />
               </div>
 
               <div class="haiku-row">
                 <div class="haiku-row__head">
-                  <label for="haikuL2">2. Zeile (7 Silben)</label>
+                  <label for="haikuL2">${escapeHtml(t('texte.line2'))}</label>
                   <span id="sylL2">${renderSyllableBubbles(c2, 7)}</span>
                 </div>
-                <input id="haikuL2" class="answer-input" placeholder="z. B. bunte Blätter tanzen sacht" value="${escapeHtml(haiku.l2)}" />
+                <input id="haikuL2" class="answer-input" placeholder="${escapeHtml(t('texte.ph2'))}" value="${escapeHtml(haiku.l2)}" />
               </div>
 
               <div class="haiku-row">
                 <div class="haiku-row__head">
-                  <label for="haikuL3">3. Zeile (5 Silben)</label>
+                  <label for="haikuL3">${escapeHtml(t('texte.line3'))}</label>
                   <span id="sylL3">${renderSyllableBubbles(c3, 5)}</span>
                 </div>
-                <input id="haikuL3" class="answer-input" placeholder="z. B. Ruhe im Garten" value="${escapeHtml(haiku.l3)}" />
+                <input id="haikuL3" class="answer-input" placeholder="${escapeHtml(t('texte.ph3'))}" value="${escapeHtml(haiku.l3)}" />
               </div>
             </div>
 
@@ -158,20 +159,20 @@ export function mountTexteView(container, { onToast, onConfetti }) {
 
             <div id="haikuStatus" class="feedback ${perfect ? 'feedback--ok' : ''}" style="${perfect ? '' : 'background:var(--texte-soft);border-color:var(--texte-border);color:var(--texte-dark)'}">
               ${perfect
-                ? '<strong>★ Perfektes Haiku (5 – 7 – 5)!</strong> Jetzt anhören und im Portfolio speichern!'
-                : '<span>Klopfe jede Silbe mit der Hand mit (z. B. <em>Som-mer-wind</em> = 3 Silben).</span>'}
+                ? t('texte.haikuPerfect')
+                : t('texte.haikuSyllableTip')}
             </div>
 
             <div class="row mt-2">
-              <button type="button" class="btn btn--primary" id="btnSaveHaiku">${icons.check(17)} <span>Im Portfolio speichern (+4 ★)</span></button>
-              <button type="button" class="btn btn--secondary btn--sm" data-load-example="0">Beispiel 1: Herbst</button>
-              <button type="button" class="btn btn--secondary btn--sm" data-load-example="1">Beispiel 2: Fluss</button>
+              <button type="button" class="btn btn--primary" id="btnSaveHaiku">${icons.check(17)} <span>${escapeHtml(t('texte.savePortfolio4'))}</span></button>
+              <button type="button" class="btn btn--secondary btn--sm" data-load-example="0">${escapeHtml(t('texte.example1'))}</button>
+              <button type="button" class="btn btn--secondary btn--sm" data-load-example="1">${escapeHtml(t('texte.example2'))}</button>
             </div>
           </div>
 
           <aside class="card p-card">
-            <h3>🌿 Wörter-Schatzkiste (klicke zum Einfügen!)</h3>
-            ${renderPlHint('Kliknij zwrot, aby dodać go do aktywnego wersu Haiku:')}
+            <h3>${escapeHtml(t('texte.treasureH'))}</h3>
+            ${renderPlHint(t('texte.treasureHint'))}
             <div class="chip-bank mt-2">
               ${HAIKU_BANK.map(
                 (w) =>
@@ -179,7 +180,7 @@ export function mountTexteView(container, { onToast, onConfetti }) {
               ).join('')}
             </div>
             <p class="small muted mt-2">
-              * Licznik sylab rozpoznaje niemieckie dwugłoski (<em>ei, au, eu, äu, ie</em>) oraz ponad 100 wyrazów przyrodniczych.
+              ${t('texte.syllableNote')}
             </p>
           </aside>
         </div>
@@ -193,10 +194,10 @@ export function mountTexteView(container, { onToast, onConfetti }) {
           <div class="card p-card">
             <div class="row-between">
               <div>
-                <h2>✨ Fantasiegeschichte weiterschreiben</h2>
-                ${renderPlHint('Wybierz początek historii i dopisz rozwinięcie (Höhepunkt) oraz zakończenie (Schluss) w czasie Präteritum!')}
+                <h2>${escapeHtml(t('texte.storyH'))}</h2>
+                ${renderPlHint(t('texte.storyHint'))}
               </div>
-              <button type="button" class="tts-btn" id="btnSpeakStory">${icons.speaker(16)} <span>Vorlesen</span></button>
+              <button type="button" class="tts-btn" id="btnSpeakStory">${icons.speaker(16)} <span>${escapeHtml(t('common.listen'))}</span></button>
             </div>
 
             <div class="pill-tabs mt-2">
@@ -207,38 +208,38 @@ export function mountTexteView(container, { onToast, onConfetti }) {
             </div>
 
             <div class="mt-2">
-              <label class="small" style="font-weight:800" for="storyTitle">Überschrift / Tytuł</label>
+              <label class="small" style="font-weight:800" for="storyTitle">${escapeHtml(t('texte.headlineLabel'))}</label>
               <input id="storyTitle" class="answer-input mt-1" style="font-size:1rem;padding:0.52rem 0.85rem" value="${escapeHtml(story.title)}" />
             </div>
 
             <div class="mt-2">
-              <label class="sr-only" for="storyArea">Deine Geschichte</label>
+              <label class="sr-only" for="storyArea">${escapeHtml(t('texte.storyAreaLabel'))}</label>
               <textarea id="storyArea" class="lined-paper" rows="8">${escapeHtml(story.text)}</textarea>
             </div>
 
             ${renderUmlautBar('storyArea')}
 
             <div class="row mt-2">
-              <button type="button" class="btn btn--primary" id="btnSaveStory">${icons.check(17)} <span>Speichern (+4 ★)</span></button>
-              <button type="button" class="btn btn--secondary btn--sm" id="btnExportStory">${icons.download(15)} <span>Als .txt laden</span></button>
+              <button type="button" class="btn btn--primary" id="btnSaveStory">${icons.check(17)} <span>${escapeHtml(t('texte.save4'))}</span></button>
+              <button type="button" class="btn btn--secondary btn--sm" id="btnExportStory">${icons.download(15)} <span>${escapeHtml(t('texte.exportTxt'))}</span></button>
             </div>
           </div>
 
           <aside class="stack">
             <div class="card p-card">
-              <h3>🔄 Überarbeitungskreis (Live-Check)</h3>
-              ${renderPlHint('Cyfrowa wersja koła sprawdzającego z pakietu Flex und Flora 4:')}
+              <h3>${escapeHtml(t('texte.revisionH'))}</h3>
+              ${renderPlHint(t('texte.revisionHint'))}
               <div class="check-list" id="storyChecks">
-                <div class="check-item ${a.wordCount >= 35 ? 'is-done' : ''}">${a.wordCount >= 35 ? '✓' : '○'} Mindestens 35 Wörter (${a.wordCount})</div>
-                <div class="check-item ${a.startsUpper ? 'is-done' : ''}">${a.startsUpper ? '✓' : '○'} Satzanfänge großgeschrieben</div>
-                <div class="check-item ${a.endsPunct ? 'is-done' : ''}">${a.endsPunct ? '✓' : '○'} Satzzeichen am Ende (. ! ?)</div>
-                <div class="check-item ${a.variedOpeners ? 'is-done' : ''}">${a.variedOpeners ? '✓' : '○'} Abwechslungsreiche Satzanfänge</div>
-                <div class="check-item ${a.usedVivid.length >= 1 ? 'is-done' : ''}">${a.usedVivid.length >= 1 ? '✓' : '○'} Treffende Verben genutzt (${a.usedVivid.length})</div>
+                <div class="check-item ${a.wordCount >= 35 ? 'is-done' : ''}">${a.wordCount >= 35 ? '✓' : '○'} ${escapeHtml(t('texte.check35', { N: a.wordCount }))}</div>
+                <div class="check-item ${a.startsUpper ? 'is-done' : ''}">${a.startsUpper ? '✓' : '○'} ${escapeHtml(t('texte.checkUpper'))}</div>
+                <div class="check-item ${a.endsPunct ? 'is-done' : ''}">${a.endsPunct ? '✓' : '○'} ${escapeHtml(t('texte.checkPunct'))}</div>
+                <div class="check-item ${a.variedOpeners ? 'is-done' : ''}">${a.variedOpeners ? '✓' : '○'} ${escapeHtml(t('texte.checkVaried'))}</div>
+                <div class="check-item ${a.usedVivid.length >= 1 ? 'is-done' : ''}">${a.usedVivid.length >= 1 ? '✓' : '○'} ${escapeHtml(t('texte.checkVerbs', { N: a.usedVivid.length }))}</div>
               </div>
             </div>
 
             <div class="card p-card">
-              <h3>💬 Wortfeld-Helfer (klicke zum Einfügen)</h3>
+              <h3>${escapeHtml(t('texte.wortfeldH'))}</h3>
               ${WORTFELD_HELPERS.slice(0, 3)
                 .map(
                   (g) => `
@@ -263,7 +264,7 @@ export function mountTexteView(container, { onToast, onConfetti }) {
       return `
         <div class="workshop-grid">
           <div class="card p-card">
-            <h2>🥣 Reihenfolge-Spiel: ${escapeHtml(ANLEITUNG_CHALLENGE.titleDe)}</h2>
+            <h2>${escapeHtml(t('texte.orderH', { T: ANLEITUNG_CHALLENGE.titleDe }))}</h2>
             ${renderPlHint(ANLEITUNG_CHALLENGE.titlePl)}
             <div class="order-list">
               ${anleitungSteps
@@ -274,8 +275,8 @@ export function mountTexteView(container, { onToast, onConfetti }) {
                     <div class="${cls}">
                       <span><strong style="color:var(--texte-dark)">${i + 1}.</strong> ${escapeHtml(step.text)}</span>
                       <span class="order-row__btns">
-                        <button type="button" class="icon-btn" style="width:32px;height:32px" data-move-step="${i}" data-dir="-1" aria-label="W górę" ${i === 0 ? 'disabled' : ''}>${icons.up(15)}</button>
-                        <button type="button" class="icon-btn" style="width:32px;height:32px" data-move-step="${i}" data-dir="1" aria-label="W dół" ${i === anleitungSteps.length - 1 ? 'disabled' : ''}>${icons.down(15)}</button>
+                        <button type="button" class="icon-btn" style="width:32px;height:32px" data-move-step="${i}" data-dir="-1" aria-label="${escapeHtml(t('texte.upAria'))}" ${i === 0 ? 'disabled' : ''}>${icons.up(15)}</button>
+                        <button type="button" class="icon-btn" style="width:32px;height:32px" data-move-step="${i}" data-dir="1" aria-label="${escapeHtml(t('texte.downAria'))}" ${i === anleitungSteps.length - 1 ? 'disabled' : ''}>${icons.down(15)}</button>
                       </span>
                     </div>
                   `;
@@ -284,25 +285,25 @@ export function mountTexteView(container, { onToast, onConfetti }) {
             </div>
             ${anleitungChecked
               ? `<div class="feedback ${allRight ? 'feedback--ok' : 'feedback--err'}">
-                   ${allRight ? '<strong>★ Perfekte Reihenfolge!</strong> Achte auf die Zeitwörter: Zuerst → Danach → Anschließend → Dann → Zum Schluss!' : 'Noch nicht ganz – schau genau auf die roten Schritte und die Zeitwörter am Satzanfang!'}
+                   ${allRight ? t('texte.orderPerfect') : escapeHtml(t('texte.orderNotYet'))}
                  </div>`
               : ''}
             <div class="row mt-2">
-              <button type="button" class="btn btn--primary" id="btnCheckOrder">${icons.check(17)} <span>Reihenfolge prüfen</span></button>
-              <button type="button" class="btn btn--secondary btn--sm" id="btnShuffleOrder">${icons.rotate(15)} <span>Neu mischen</span></button>
+              <button type="button" class="btn btn--primary" id="btnCheckOrder">${icons.check(17)} <span>${escapeHtml(t('texte.checkOrder'))}</span></button>
+              <button type="button" class="btn btn--secondary btn--sm" id="btnShuffleOrder">${icons.rotate(15)} <span>${escapeHtml(t('texte.reshuffle'))}</span></button>
             </div>
           </div>
 
           <div class="card p-card">
-            <h3>✍️ Eigene Anleitung schreiben</h3>
-            ${renderPlHint('Napisz własną krótką instrukcję (np. jak zrobić kanapkę lub samolot z papieru):')}
+            <h3>${escapeHtml(t('texte.ownAnleitungH'))}</h3>
+            ${renderPlHint(t('texte.ownAnleitungHint'))}
             <div class="chip-bank mt-1">
               ${WORTFELD_HELPERS[3].words.map((w) => `<button type="button" class="word-chip" data-append-anl="${escapeHtml(w)}">${escapeHtml(w)}</button>`).join('')}
             </div>
             <textarea id="anlArea" class="lined-paper mt-2" rows="6">${escapeHtml(anleitungText)}</textarea>
             ${renderUmlautBar('anlArea')}
             <div class="row mt-2">
-              <button type="button" class="btn btn--primary btn--sm" id="btnSaveAnl">${icons.check(16)} <span>Speichern (+4 ★)</span></button>
+              <button type="button" class="btn btn--primary btn--sm" id="btnSaveAnl">${icons.check(16)} <span>${escapeHtml(t('texte.save4'))}</span></button>
             </div>
           </div>
         </div>
@@ -315,11 +316,11 @@ export function mountTexteView(container, { onToast, onConfetti }) {
       return `
         <div class="workshop-grid">
           <div class="card p-card">
-            <h2>📰 Bericht schreiben (Die 6 W-Fragen)</h2>
-            ${renderPlHint('W sprawozdaniu piszemy krótko, rzeczowo (bez wymyślania!) i w czasie przeszłym — odpowiedz na 6 pytań na W:')}
+            <h2>${escapeHtml(t('texte.berichtH'))}</h2>
+            ${renderPlHint(t('texte.berichtHint'))}
             <div class="stack-sm mt-2">
               <div>
-                <label class="small" style="font-weight:800" for="berTitle">Überschrift / Nagłówek</label>
+                <label class="small" style="font-weight:800" for="berTitle">${escapeHtml(t('texte.headlineLabel'))}</label>
                 <input id="berTitle" class="answer-input" style="font-size:1rem;padding:0.5rem 0.8rem" value="${escapeHtml(bericht.title)}" />
               </div>
               ${BERICHT_W_FRAGEN.map(
@@ -335,19 +336,19 @@ export function mountTexteView(container, { onToast, onConfetti }) {
               ).join('')}
             </div>
             <div class="row mt-2">
-              <button type="button" class="btn btn--primary" id="btnSaveBericht" ${filled < 3 ? 'disabled' : ''}>${icons.check(17)} <span>Bericht speichern (+4 ★)</span></button>
-              <button type="button" class="btn btn--secondary btn--sm" id="btnFillBericht">Beispiel einfügen</button>
+              <button type="button" class="btn btn--primary" id="btnSaveBericht" ${filled < 3 ? 'disabled' : ''}>${icons.check(17)} <span>${escapeHtml(t('texte.saveBericht'))}</span></button>
+              <button type="button" class="btn btn--secondary btn--sm" id="btnFillBericht">${escapeHtml(t('texte.fillExample'))}</button>
             </div>
           </div>
 
           <aside class="card p-card">
             <div class="row-between">
-              <h3 id="berichtCountHead">Vorschau · Podgląd (${filled}/6 W)</h3>
-              <button type="button" class="tts-btn" id="btnSpeakBericht">${icons.speaker(15)} <span>Hören</span></button>
+              <h3 id="berichtCountHead">${escapeHtml(t('texte.previewH', { N: filled }))}</h3>
+              <button type="button" class="tts-btn" id="btnSpeakBericht">${icons.speaker(15)} <span>${escapeHtml(t('texte.listen'))}</span></button>
             </div>
             <div class="mt-2" style="background:var(--bg-warm);border:1.5px solid var(--border);border-radius:var(--r-md);padding:1rem;min-height:140px">
-              <h4 id="berichtPrevTitle" style="margin-bottom:0.45rem">${escapeHtml(bericht.title || 'Mein Bericht')}</h4>
-              <p id="berichtPrevBody">${preview ? escapeHtml(preview.replace(/\.\./g, '.')) : '<span class="muted">Wypełnij pola po lewej stronie…</span>'}</p>
+              <h4 id="berichtPrevTitle" style="margin-bottom:0.45rem">${escapeHtml(bericht.title || t('texte.myBericht'))}</h4>
+              <p id="berichtPrevBody">${preview ? escapeHtml(preview.replace(/\.\./g, '.')) : `<span class="muted">${escapeHtml(t('texte.fillLeft'))}</span>`}</p>
             </div>
           </aside>
         </div>
@@ -359,23 +360,23 @@ export function mountTexteView(container, { onToast, onConfetti }) {
       <div class="card p-card" style="max-width:760px;margin-inline:auto">
         <div class="row-between">
           <div>
-            <h2>✉️ Eine freundliche E-Mail schreiben</h2>
-            ${renderPlHint('Sprawdź części e-maila: Betreff (temat), Anrede (powitanie + przecinek!), Hauptteil (małą literą po przecinku!) i Grußformel (pozdrowienie).')}
+            <h2>${escapeHtml(t('texte.emailH'))}</h2>
+            ${renderPlHint(t('texte.emailHint'))}
           </div>
-          <button type="button" class="tts-btn" id="btnSpeakEmail">${icons.speaker(16)} <span>Vorlesen</span></button>
+          <button type="button" class="tts-btn" id="btnSpeakEmail">${icons.speaker(16)} <span>${escapeHtml(t('common.listen'))}</span></button>
         </div>
         <div class="mt-2">
-          <label class="small" style="font-weight:800" for="emailSubj">Betreff (Temat)</label>
+          <label class="small" style="font-weight:800" for="emailSubj">${escapeHtml(t('texte.subjectLabel'))}</label>
           <input id="emailSubj" class="answer-input mt-1" style="font-size:1rem;padding:0.55rem 0.85rem" value="${escapeHtml(email.subject)}" />
         </div>
         <div class="mt-2">
-          <label class="small" style="font-weight:800" for="emailBody">Nachricht (Treść)</label>
+          <label class="small" style="font-weight:800" for="emailBody">${escapeHtml(t('texte.messageLabel'))}</label>
           <textarea id="emailBody" class="lined-paper mt-1" rows="7">${escapeHtml(email.text)}</textarea>
         </div>
         ${renderUmlautBar('emailBody')}
         <div class="row mt-2">
-          <button type="button" class="btn btn--primary" id="btnSaveEmail">${icons.check(17)} <span>E-Mail speichern (+4 ★)</span></button>
-          <button type="button" class="btn btn--secondary btn--sm" id="btnExportEmail">${icons.download(15)} <span>Als .txt laden</span></button>
+          <button type="button" class="btn btn--primary" id="btnSaveEmail">${icons.check(17)} <span>${escapeHtml(t('texte.saveEmail'))}</span></button>
+          <button type="button" class="btn btn--secondary btn--sm" id="btnExportEmail">${icons.download(15)} <span>${escapeHtml(t('texte.exportTxt'))}</span></button>
         </div>
       </div>
     `;
@@ -387,27 +388,27 @@ export function mountTexteView(container, { onToast, onConfetti }) {
       <div class="container view-enter" data-heft="texte">
         <div class="heft-banner">
           <div>
-            <a href="#home" class="heft-banner__crumb">${icons.arrowLeft(15)} <span>Alle Themenhefte</span></a>
-            <h1 class="heft-banner__title">Heft 4: Texte schreiben 4</h1>
+            <a href="#home" class="heft-banner__crumb">${icons.arrowLeft(15)} <span>${escapeHtml(t('common.backHome'))}</span></a>
+            <h1 class="heft-banner__title">${escapeHtml(t('texte.title'))}</h1>
             <p class="muted mt-1">
-              Planen → Schreiben → Überarbeiten. Deine Texte landen automatisch im Portfolio!
-              ${renderPlHint('Interaktywny warsztat pisania: Haiku 5-7-5 z licznikiem sylab, opowiadanie, instrukcja, sprawozdanie (W-Fragen) i e-mail.')}
+              ${escapeHtml(t('texte.desc'))}
+              ${renderPlHint(t('texte.descHint'))}
             </p>
           </div>
           <div class="heft-banner__meta">
-            <span class="stat-pill"><span class="stat-pill__icon">★</span> ${st.writings.length} Texte gespeichert</span>
+            <span class="stat-pill"><span class="stat-pill__icon">★</span> ${escapeHtml(t('texte.savedCount', { N: st.writings.length }))}</span>
           </div>
         </div>
 
         <div class="pill-tabs" style="margin-bottom:1.15rem">
           ${[
-            { id: 'haiku', label: '🌸 Haiku (5-7-5)' },
-            { id: 'geschichte', label: '✨ Fantasiegeschichte' },
-            { id: 'anleitung', label: '🥣 Anleitung' },
-            { id: 'bericht', label: '📰 Bericht (W-Fragen)' },
-            { id: 'email', label: '✉️ E-Mail' },
+            { id: 'haiku', label: t('texte.tabHaiku') },
+            { id: 'geschichte', label: t('texte.tabStory') },
+            { id: 'anleitung', label: t('texte.tabAnleitung') },
+            { id: 'bericht', label: t('texte.tabBericht') },
+            { id: 'email', label: t('texte.tabEmail') },
           ]
-            .map((t) => `<button type="button" class="pill-tab ${tab === t.id ? 'is-active' : ''}" data-wt="${t.id}">${t.label}</button>`)
+            .map((f) => `<button type="button" class="pill-tab ${tab === f.id ? 'is-active' : ''}" data-wt="${f.id}">${escapeHtml(f.label)}</button>`)
             .join('')}
         </div>
 
@@ -418,8 +419,8 @@ export function mountTexteView(container, { onToast, onConfetti }) {
             <section class="mt-3">
               <div class="section-head">
                 <div>
-                  <p class="section-head__eyebrow">Deine Textsammlung</p>
-                  <h2 class="section-head__title">Gespeicherte Texte (${st.writings.length})</h2>
+                  <p class="section-head__eyebrow">${escapeHtml(t('texte.collectionEyebrow'))}</p>
+                  <h2 class="section-head__title">${escapeHtml(t('texte.collectionTitle', { N: st.writings.length }))}</h2>
                 </div>
               </div>
               <div class="units-grid">
@@ -434,9 +435,9 @@ export function mountTexteView(container, { onToast, onConfetti }) {
                       <h3>${escapeHtml(w.title)}</h3>
                       <p class="small" style="white-space:pre-line;background:var(--bg-warm);padding:0.6rem;border-radius:10px;border:1px solid var(--border)">${escapeHtml(w.content)}</p>
                       <div class="row" style="margin-top:auto">
-                        <button type="button" class="btn btn--secondary btn--sm" data-read-saved="${w.id}">${icons.speaker(14)} <span>Hören</span></button>
+                        <button type="button" class="btn btn--secondary btn--sm" data-read-saved="${w.id}">${icons.speaker(14)} <span>${escapeHtml(t('texte.listen'))}</span></button>
                         <button type="button" class="btn btn--secondary btn--sm" data-dl-saved="${w.id}">${icons.download(14)}</button>
-                        <button type="button" class="btn btn--danger btn--sm" data-del-saved="${w.id}" aria-label="Usuń tekst">${icons.trash(14)}</button>
+                        <button type="button" class="btn btn--danger btn--sm" data-del-saved="${w.id}" aria-label="${escapeHtml(t('texte.delAria'))}">${icons.trash(14)}</button>
                       </div>
                     </article>
                   `
@@ -493,8 +494,8 @@ export function mountTexteView(container, { onToast, onConfetti }) {
         box.className = `feedback ${perf ? 'feedback--ok' : ''}`;
         box.style.cssText = perf ? '' : 'background:var(--texte-soft);border-color:var(--texte-border);color:var(--texte-dark)';
         box.innerHTML = perf
-          ? '<strong>★ Perfektes Haiku (5 – 7 – 5)!</strong> Jetzt anhören und im Portfolio speichern!'
-          : '<span>Klopfe jede Silbe mit der Hand mit (z. B. <em>Som-mer-wind</em> = 3 Silben).</span>';
+          ? t('texte.haikuPerfect')
+          : t('texte.haikuSyllableTip');
       }
     };
 
@@ -534,17 +535,17 @@ export function mountTexteView(container, { onToast, onConfetti }) {
 
     container.querySelector('#btnSpeakHaiku')?.addEventListener('click', (e) => {
       const full = [haiku.l1, haiku.l2, haiku.l3].filter(Boolean).join('. ');
-      if (!full) return onToast?.('Wpisz najpierw przynajmniej jeden wers Haiku!', 'warn');
+      if (!full) return onToast?.(t('texte.toastHaikuLine'), 'warn');
       speakGerman(full, { rate: 0.85, button: e.currentTarget, onError: (m) => onToast?.(m, 'warn') });
     });
 
     container.querySelector('#btnSaveHaiku')?.addEventListener('click', () => {
       const content = [haiku.l1.trim(), haiku.l2.trim(), haiku.l3.trim()].filter(Boolean).join('\n');
-      if (!content) return onToast?.('Napisz najpierw swoje Haiku!', 'warn');
-      saveWriting({ type: 'haiku', typeLabel: 'Haiku', title: haiku.title || 'Mein Haiku', content });
+      if (!content) return onToast?.(t('texte.toastHaikuEmpty'), 'warn');
+      saveWriting({ type: 'haiku', typeLabel: 'Haiku', title: haiku.title || t('texte.myHaiku'), content });
       playFanfare();
       onConfetti?.();
-      onToast?.('Haiku zapisane w portfolio (+4 ★)!', 'ok');
+      onToast?.(t('texte.toastHaikuSaved'), 'ok');
       render();
     });
 
@@ -566,11 +567,11 @@ export function mountTexteView(container, { onToast, onConfetti }) {
       const box = container.querySelector('#storyChecks');
       if (box) {
         box.innerHTML = `
-          <div class="check-item ${a.wordCount >= 35 ? 'is-done' : ''}">${a.wordCount >= 35 ? '✓' : '○'} Mindestens 35 Wörter (${a.wordCount})</div>
-          <div class="check-item ${a.startsUpper ? 'is-done' : ''}">${a.startsUpper ? '✓' : '○'} Satzanfänge großgeschrieben</div>
-          <div class="check-item ${a.endsPunct ? 'is-done' : ''}">${a.endsPunct ? '✓' : '○'} Satzzeichen am Ende (. ! ?)</div>
-          <div class="check-item ${a.variedOpeners ? 'is-done' : ''}">${a.variedOpeners ? '✓' : '○'} Abwechslungsreiche Satzanfänge</div>
-          <div class="check-item ${a.usedVivid.length >= 1 ? 'is-done' : ''}">${a.usedVivid.length >= 1 ? '✓' : '○'} Treffende Verben genutzt (${a.usedVivid.length})</div>
+          <div class="check-item ${a.wordCount >= 35 ? 'is-done' : ''}">${a.wordCount >= 35 ? '✓' : '○'} ${escapeHtml(t('texte.check35', { N: a.wordCount }))}</div>
+          <div class="check-item ${a.startsUpper ? 'is-done' : ''}">${a.startsUpper ? '✓' : '○'} ${escapeHtml(t('texte.checkUpper'))}</div>
+          <div class="check-item ${a.endsPunct ? 'is-done' : ''}">${a.endsPunct ? '✓' : '○'} ${escapeHtml(t('texte.checkPunct'))}</div>
+          <div class="check-item ${a.variedOpeners ? 'is-done' : ''}">${a.variedOpeners ? '✓' : '○'} ${escapeHtml(t('texte.checkVaried'))}</div>
+          <div class="check-item ${a.usedVivid.length >= 1 ? 'is-done' : ''}">${a.usedVivid.length >= 1 ? '✓' : '○'} ${escapeHtml(t('texte.checkVerbs', { N: a.usedVivid.length }))}</div>
         `;
       }
     });
@@ -587,10 +588,10 @@ export function mountTexteView(container, { onToast, onConfetti }) {
     });
 
     container.querySelector('#btnSaveStory')?.addEventListener('click', () => {
-      if (story.text.trim().length < 20) return onToast?.('Dopisz jeszcze kilka słów!', 'warn');
+      if (story.text.trim().length < 20) return onToast?.(t('texte.toastStoryShort'), 'warn');
       saveWriting({ type: 'geschichte', typeLabel: 'Geschichte', title: story.title, content: story.text });
       playFanfare();
-      onToast?.('Opowiadanie zapisane (+4 ★)!', 'ok');
+      onToast?.(t('texte.toastStorySaved'), 'ok');
       render();
     });
 
@@ -618,7 +619,7 @@ export function mountTexteView(container, { onToast, onConfetti }) {
       if (ok) {
         playCorrect();
         onConfetti?.();
-        onToast?.('Świetnie! Idealna kolejność przepisu!', 'ok');
+        onToast?.(t('texte.toastOrderOk'), 'ok');
       } else {
         playWrong();
       }
@@ -639,10 +640,10 @@ export function mountTexteView(container, { onToast, onConfetti }) {
       });
     });
     container.querySelector('#btnSaveAnl')?.addEventListener('click', () => {
-      if (anleitungText.trim().length < 20) return onToast?.('Dokończ swoją instrukcję!', 'warn');
-      saveWriting({ type: 'anleitung', typeLabel: 'Anleitung', title: 'Meine Anleitung', content: anleitungText });
+      if (anleitungText.trim().length < 20) return onToast?.(t('texte.toastAnlShort'), 'warn');
+      saveWriting({ type: 'anleitung', typeLabel: 'Anleitung', title: t('texte.myAnleitung'), content: anleitungText });
       playCorrect();
-      onToast?.('Instrukcja zapisana (+4 ★)!', 'ok');
+      onToast?.(t('texte.toastAnlSaved'), 'ok');
       render();
     });
 
@@ -651,14 +652,14 @@ export function mountTexteView(container, { onToast, onConfetti }) {
       const filled = BERICHT_W_FRAGEN.filter((f) => (bericht[f.key] || '').trim().length > 2).length;
       const preview = BERICHT_W_FRAGEN.map((f) => (bericht[f.key] || '').trim()).filter(Boolean).join('. ') + (filled ? '.' : '');
       const head = container.querySelector('#berichtCountHead');
-      if (head) head.textContent = `Vorschau · Podgląd (${filled}/6 W)`;
+      if (head) head.textContent = t('texte.previewH', { N: filled });
       const tEl = container.querySelector('#berichtPrevTitle');
-      if (tEl) tEl.textContent = bericht.title || 'Mein Bericht';
+      if (tEl) tEl.textContent = bericht.title || t('texte.myBericht');
       const bEl = container.querySelector('#berichtPrevBody');
       if (bEl) {
         bEl.innerHTML = preview
           ? escapeHtml(preview.replace(/\.\./g, '.'))
-          : '<span class="muted">Wypełnij pola po lewej stronie…</span>';
+          : `<span class="muted">${escapeHtml(t('texte.fillLeft'))}</span>`;
       }
       const saveBtn = container.querySelector('#btnSaveBericht');
       if (saveBtn) saveBtn.disabled = filled < 3;
@@ -679,14 +680,14 @@ export function mountTexteView(container, { onToast, onConfetti }) {
     });
     container.querySelector('#btnSpeakBericht')?.addEventListener('click', (e) => {
       const txt = BERICHT_W_FRAGEN.map((f) => bericht[f.key]).filter(Boolean).join('. ');
-      if (!txt) return onToast?.('Wypełnij najpierw pola W-Fragen!', 'warn');
+      if (!txt) return onToast?.(t('texte.toastFillW'), 'warn');
       speakGerman(txt, { rate: 0.9, button: e.currentTarget, onError: (m) => onToast?.(m, 'warn') });
     });
     container.querySelector('#btnSaveBericht')?.addEventListener('click', () => {
       const content = BERICHT_W_FRAGEN.map((f) => (bericht[f.key] || '').trim()).filter(Boolean).join('. ').replace(/\.\./g, '.') + '.';
-      saveWriting({ type: 'bericht', typeLabel: 'Bericht', title: bericht.title || 'Mein Bericht', content });
+      saveWriting({ type: 'bericht', typeLabel: 'Bericht', title: bericht.title || t('texte.myBericht'), content });
       playFanfare();
-      onToast?.('Sprawozdanie zapisane (+4 ★)!', 'ok');
+      onToast?.(t('texte.toastBerichtSaved'), 'ok');
       render();
     });
 
@@ -697,9 +698,9 @@ export function mountTexteView(container, { onToast, onConfetti }) {
       speakGerman(email.text, { rate: 0.9, button: e.currentTarget, onError: (m) => onToast?.(m, 'warn') });
     });
     container.querySelector('#btnSaveEmail')?.addEventListener('click', () => {
-      saveWriting({ type: 'email', typeLabel: 'E-Mail', title: email.subject || 'Meine E-Mail', content: email.text });
+      saveWriting({ type: 'email', typeLabel: 'E-Mail', title: email.subject || t('texte.myEmail'), content: email.text });
       playCorrect();
-      onToast?.('E-Mail zapisany (+4 ★)!', 'ok');
+      onToast?.(t('texte.toastEmailSaved'), 'ok');
       render();
     });
     container.querySelector('#btnExportEmail')?.addEventListener('click', () => {
@@ -723,7 +724,7 @@ export function mountTexteView(container, { onToast, onConfetti }) {
     container.querySelectorAll('[data-del-saved]').forEach((btn) => {
       btn.addEventListener('click', () => {
         deleteWriting(btn.dataset.delSaved);
-        onToast?.('Tekst usunięty.');
+        onToast?.(t('texte.toastDeleted'));
         render();
       });
     });
