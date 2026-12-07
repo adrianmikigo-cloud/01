@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pl" data-lang-mode="bilingual" data-font-size="normal">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deutsch 4 · Lernstudio (Flex &amp; Flora 4 DE ↔ PL)</title>
+  <meta
+    name="description"
+    content="Interaktywna aplikacja i gra edukacyjna DE↔PL dla 4. klasy Grundschule inspirowana programem Flex und Flora 4 Deutsch: 4 zeszyty tematyczne, 3 poziomy trudności, dyktando TTS, fiszki, warsztat Haiku i portfolio postępów."
+  />
+  <meta name="theme-color" content="#FAF7F0" />
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:ital,wght@0,500;0,600;0,700;0,800;1,600&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="./css/tokens.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/app.css" />
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Przejdź do treści / Zum Inhalt springen</a>
+
+  <div class="app-shell">
+    <header class="topbar" role="banner">
+      <div class="container topbar__inner">
+        <a href="#home" class="brand" data-nav="home" aria-label="Deutsch 4 Lernstudio – Strona główna">
+          <span class="brand__mark" aria-hidden="true">
+            <img src="./assets/favicon.svg" alt="" width="38" height="38" />
+          </span>
+          <span class="brand__text">
+            <span class="brand__title">Deutsch <strong>4</strong></span>
+            <span class="brand__sub">Lernstudio · Fiete &amp; Lotta</span>
+          </span>
+        </a>
+
+        <nav class="topnav" aria-label="Nawigacja główna">
+          <a class="topnav__link" href="#home" data-nav="home">Start</a>
+          <a class="topnav__link" href="#heft/sprache" data-nav="sprache">Sprache</a>
+          <a class="topnav__link" href="#heft/schreiben" data-nav="schreiben">Schreiben</a>
+          <a class="topnav__link" href="#lesen" data-nav="lesen">Lesen</a>
+          <a class="topnav__link" href="#texte" data-nav="texte">Texte</a>
+          <a class="topnav__link" href="#fiszki" data-nav="fiszki">Fiszki</a>
+          <a class="topnav__link" href="#portfolio" data-nav="portfolio">Diagnose</a>
+        </nav>
+
+        <div class="topbar__controls">
+          <div class="lang-switch" role="group" aria-label="Tryb języka / Sprachmodus">
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-action="set-lang"
+              data-value="bilingual"
+              title="Niemiecki + podpowiedzi po polsku"
+            >DE+PL</button>
+            <button
+              type="button"
+              class="lang-switch__btn"
+              data-action="set-lang"
+              data-value="de"
+              title="Tylko niemiecki (tłumaczenie PL po kliknięciu)"
+            >Nur DE</button>
+          </div>
+
+          <button
+            type="button"
+            class="icon-btn"
+            id="btnFontToggle"
+            data-action="toggle-font"
+            aria-label="Powiększ czcionkę / Große Schrift"
+            title="Większa czcionka i odstępy (ułatwienie czytania)"
+          >
+            <span class="icon-btn__aa" aria-hidden="true">Aa+</span>
+          </button>
+
+          <button
+            type="button"
+            class="icon-btn"
+            id="btnSoundToggle"
+            data-action="toggle-sound"
+            aria-label="Dźwięki efektów / Töne"
+            title="Włącz/wyłącz dźwięki"
+          ></button>
+
+          <a href="#portfolio" class="stat-pill stat-pill--stars" data-nav="portfolio" title="Twoje gwiazdki / Deine Sterne">
+            <span class="stat-pill__icon" aria-hidden="true">★</span>
+            <span id="headerStars">0</span>
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="mainContent" class="main" tabindex="-1">
+      <noscript>
+        <div class="container" style="padding: 3rem 1rem;">
+          <div class="card" style="padding: 2rem;">
+            <h1>Wymagany JavaScript</h1>
+            <p>Włącz obsługę JavaScript w przeglądarce, aby korzystać z aplikacji Deutsch 4 Lernstudio.</p>
+          </div>
+        </div>
+      </noscript>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container site-footer__inner">
+        <p class="site-footer__note">
+          <strong>Deutsch 4 Lernstudio (DE ↔ PL)</strong> — niezależna aplikacja do nauki z autorskimi zadaniami i tekstami,
+          dopasowana zakresem do 4 zeszytów <em>Flex und Flora 4 Deutsch</em> (Grundschule, klasa 4).
+          Nie zawiera skanów ani materiałów objętych prawem autorskim wydawnictwa Westermann / Diesterweg.
+        </p>
+        <div class="site-footer__links">
+          <a href="#portfolio" data-nav="portfolio">Das kann ich jetzt!</a>
+          <a href="#fiszki" data-nav="fiszki">Słowniczek poleceń</a>
+          <a href="../">← Katalog projektów</a>
+        </div>
+      </div>
+    </footer>
+
+    <nav class="mobile-nav" aria-label="Nawigacja mobilna">
+      <a class="mobile-nav__item" href="#home" data-nav="home">
+        <span class="mobile-nav__icon" data-icon="home"></span>
+        <span>Start</span>
+      </a>
+      <a class="mobile-nav__item" href="#heft/sprache" data-nav="sprache">
+        <span class="mobile-nav__icon" data-icon="sprache"></span>
+        <span>Sprache</span>
+      </a>
+      <a class="mobile-nav__item" href="#heft/schreiben" data-nav="schreiben">
+        <span class="mobile-nav__icon" data-icon="schreiben"></span>
+        <span>Schreiben</span>
+      </a>
+      <a class="mobile-nav__item" href="#lesen" data-nav="lesen">
+        <span class="mobile-nav__icon" data-icon="lesen"></span>
+        <span>Lesen</span>
+      </a>
+      <a class="mobile-nav__item" href="#texte" data-nav="texte">
+        <span class="mobile-nav__icon" data-icon="texte"></span>
+        <span>Texte</span>
+      </a>
+      <a class="mobile-nav__item" href="#fiszki" data-nav="fiszki">
+        <span class="mobile-nav__icon" data-icon="fiszki"></span>
+        <span>Fiszki</span>
+      </a>
+      <a class="mobile-nav__item" href="#portfolio" data-nav="portfolio">
+        <span class="mobile-nav__icon" data-icon="portfolio"></span>
+        <span>Test</span>
+      </a>
+    </nav>
+  </div>
+
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+  <div id="toastStack" class="toast-stack" role="status" aria-live="polite"></div>
+  <div id="modalRoot" class="modal-root" hidden></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>
