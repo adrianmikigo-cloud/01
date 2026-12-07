@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T13:43:50.839Z",
+  "generatedAt": "2026-12-07T23:47:30.081Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -10,6 +10,10 @@
     "skippedDirectories": [
       {
         "folder": "02",
+        "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
+      },
+      {
+        "folder": "agent",
         "reason": "Brak plików HTML / aplikacji webowej (katalog mediów lub zasobów)"
       },
       {
@@ -385,7 +389,8 @@
         "HTML5",
         "CSS3",
         "CSS Variables",
-        "JavaScript"
+        "JavaScript",
+        "PWA"
       ],
       "features": [
         "Responsywny design",
@@ -394,7 +399,9 @@
         "Filtrowanie",
         "Animacje",
         "Interaktywne elementy",
-        "Zapisywanie danych"
+        "Zapisywanie danych",
+        "Integracje z API i danymi",
+        "Wykresy i kalkulatory"
       ],
       "featureDetails": [
         {
@@ -424,22 +431,31 @@
         {
           "name": "Zapisywanie danych",
           "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Wykresy i kalkulatory",
+          "evidence": "Wizualizacja statystyk, wykresy danych lub interaktywne kalkulatory"
         }
       ],
       "structure": [
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 7,
-          "sizeKB": 1036,
+          "fileCount": 10,
+          "sizeKB": 1050,
           "children": [
             "favicon.svg",
+            "icon-192.png",
+            "icon-512.png",
+            "icon-maskable-512.png",
             "mascot-duo.jpg",
             "mascot-duo.webp",
             "reading-elbe.jpg",
-            "reading-elbe.webp",
-            "reading-fabel.jpg",
-            "reading-fabel.webp"
+            "reading-elbe.webp"
           ]
         },
         {
@@ -456,8 +472,8 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 23,
-          "sizeKB": 354,
+          "fileCount": 24,
+          "sizeKB": 416,
           "children": [
             "app.js",
             "core",
@@ -468,19 +484,51 @@
         {
           "name": "tests/",
           "type": "dir",
-          "fileCount": 1,
-          "sizeKB": 9,
+          "fileCount": 4,
+          "sizeKB": 19,
           "children": [
-            "data-check.mjs"
+            "a11y-check.mjs",
+            "data-check.mjs",
+            "i18n-check.mjs",
+            "pwa-check.mjs"
+          ]
+        },
+        {
+          "name": "tools/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 3,
+          "children": [
+            "make-icons.py"
           ]
         },
         {
           "name": "index.html",
           "type": "file",
-          "sizeKB": 7
+          "sizeKB": 9
+        },
+        {
+          "name": "manifest.de.webmanifest",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "manifest.en.webmanifest",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "manifest.pl.webmanifest",
+          "type": "file",
+          "sizeKB": 1
         },
         {
           "name": "README.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "sw.js",
           "type": "file",
           "sizeKB": 3
         }
@@ -488,17 +536,17 @@
       "stats": {
         "htmlFiles": 1,
         "cssFiles": 3,
-        "jsFiles": 24,
+        "jsFiles": 29,
         "jsonFiles": 0,
-        "totalFiles": 36,
-        "totalSizeKB": 1459,
+        "totalFiles": 48,
+        "totalSizeKB": 1557,
         "subpages": 1
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-07T13:42:19Z"
+      "lastUpdated": "2026-12-07T23:22:53Z"
     },
     {
       "folder": "FLOW-JOGA-MOTYWACJA",
