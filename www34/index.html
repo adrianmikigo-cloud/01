@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="pl" class="no-js" data-theme="light" data-accent="plus" data-density="modern" data-domain="plus-retail">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Handlowiec PRO — Multi-branżowy Pulpit Przedstawiciela w Terenie (www34)</title>
+  <meta name="description" content="Multi-branżowy system SFA / CRM dla przedstawiciela handlowego w terenie: sieć PLUS (małe sklepy prepaid), B2B, FMCG, OZE, HoReCa, Pharma OTC. Trasa GPS, audyt POSM Perfect Store, katalog SKU, koszyk i oferty PDF, kilometrówka 2026.">
+  <meta name="theme-color" content="#007a3b">
+  <meta property="og:title" content="Handlowiec PRO — Pulpit Przedstawiciela w Terenie v2.0">
+  <meta property="og:description" content="6 gotowych dziedzin (w tym Sieć PLUS · małe sklepy), optymalizacja trasy GPS, audyt POSM Perfect Store, katalog SKU z ofertami PDF, lejek Kanban i kilometrówka 2026.">
+  <meta property="og:type" content="website">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="js/early.js"></script>
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <!-- Ikony SVG (sprite lokalny, 100% offline, zero zewnętrznych zależności) -->
+  <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false" class="svg-sprite">
+    <defs>
+      <symbol id="i-pulpit" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="9" rx="1.5"/><rect x="14" y="3" width="7" height="5" rx="1.5"/><rect x="14" y="12" width="7" height="9" rx="1.5"/><rect x="3" y="16" width="7" height="5" rx="1.5"/></symbol>
+      <symbol id="i-route" viewBox="0 0 24 24"><circle cx="6" cy="19" r="3"/><path d="M9 19h5.5a3.5 3.5 0 0 0 0-7h-5a3.5 3.5 0 0 1 0-7H15"/><path d="M18 2c-2 0-3.5 1.5-3.5 3.5C14.5 8.5 18 11 18 11s3.5-2.5 3.5-5.5C21.5 3.5 20 2 18 2Z"/><circle cx="18" cy="5.5" r=".8"/></symbol>
+      <symbol id="i-clients" viewBox="0 0 24 24"><path d="M3 21h18"/><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/><path d="M9 7h1M14 7h1M9 11h1M14 11h1M9 15h1M14 15h1"/></symbol>
+      <symbol id="i-pipeline" viewBox="0 0 24 24"><path d="M4 4h16l-6.2 7.2v5.6l-3.6 2.2v-7.8L4 4Z"/></symbol>
+      <symbol id="i-orders" viewBox="0 0 24 24"><path d="M6 7h12l1 14H5L6 7Z"/><path d="M9 7V5a3 3 0 0 1 6 0v2"/><path d="M9 12h6"/></symbol>
+      <symbol id="i-tasks" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="m7 12 3 3 7-7"/><path d="M8 2v4M16 2v4"/></symbol>
+      <symbol id="i-reports" viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 16v-4M12 16V8M17 16v-6"/></symbol>
+      <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h2M10 12h10M4 18h8M16 18h4"/><circle cx="16" cy="6" r="2"/><circle cx="8" cy="12" r="2"/><circle cx="14" cy="18" r="2"/></symbol>
+      <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></symbol>
+      <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></symbol>
+      <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></symbol>
+      <symbol id="i-nav" viewBox="0 0 24 24"><path d="m3 11 19-9-9 19-2-8-8-2Z"/></symbol>
+      <symbol id="i-play" viewBox="0 0 24 24"><path d="m7 4 13 8-13 8V4Z"/></symbol>
+      <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 12 4.5 4.5L19 7"/></symbol>
+      <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+      <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+      <symbol id="i-alert" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 8v4.5M12 16h.01"/></symbol>
+      <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18"/></symbol>
+      <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+      <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+      <symbol id="i-chevron-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+      <symbol id="i-chevron-up" viewBox="0 0 24 24"><path d="m18 15-6-6-6 6"/></symbol>
+      <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></symbol>
+      <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 19V5m-6 6 6-6 6 6"/></symbol>
+      <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14m6-6-6 6-6-6"/></symbol>
+      <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M7 7h10v10"/></symbol>
+      <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+      <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"/></symbol>
+      <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></symbol>
+      <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M17 8l-5-5-5 5M12 3v12"/></symbol>
+      <symbol id="i-printer" viewBox="0 0 24 24"><path d="M6 9V3h12v6"/><path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/><rect x="6" y="14" width="12" height="8"/></symbol>
+      <symbol id="i-edit" viewBox="0 0 24 24"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5Z"/></symbol>
+      <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6M10 11v6M14 11v6"/></symbol>
+      <symbol id="i-car" viewBox="0 0 24 24"><path d="m5 11 1.5-4.5A2 2 0 0 1 8.4 5h7.2a2 2 0 0 1 1.9 1.5L19 11"/><path d="M4 11h16a1 1 0 0 1 1 1v5H3v-5a1 1 0 0 1 1-1Z"/><path d="M5 17v2M19 17v2M6.5 14h1M16.5 14h1"/></symbol>
+      <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+      <symbol id="i-wallet" viewBox="0 0 24 24"><rect x="3" y="6" width="18" height="14" rx="2"/><path d="M3 10h18M16 15h2"/><path d="M6 6V4h11v2"/></symbol>
+      <symbol id="i-building" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 21v-4h6v4M8 7h2M14 7h2M8 11h2M14 11h2"/></symbol>
+      <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+      <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6M8 13h8M8 17h5"/></symbol>
+      <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+      <symbol id="i-note" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2Z"/><path d="M8 8h8M8 12h5"/></symbol>
+      <symbol id="i-trend" viewBox="0 0 24 24"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol>
+      <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></symbol>
+      <symbol id="i-refresh" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 15.5-6.4L21 8"/><path d="M21 3v5h-5"/><path d="M21 12a9 9 0 0 1-15.5 6.4L3 16"/><path d="M3 21v-5h5"/></symbol>
+      <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></symbol>
+      <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M3 12h18"/></symbol>
+      <!-- Nowe ikony v2.0 (dziedziny, audyt, katalog, mapa, POSM, offline) -->
+      <symbol id="i-sim" viewBox="0 0 24 24"><path d="M10 3h7a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V8l5-5Z"/><rect x="8" y="11" width="8" height="6" rx="1"/><path d="M12 11v6M8 14h8"/></symbol>
+      <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9 5 4h14l2 5"/><path d="M3 9a3 3 0 0 0 6 0 3 3 0 0 0 6 0 3 3 0 0 0 6 0"/><path d="M5 12v8h14v-8"/><path d="M9 20v-5h6v5"/></symbol>
+      <symbol id="i-zap" viewBox="0 0 24 24"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8Z"/></symbol>
+      <symbol id="i-coffee" viewBox="0 0 24 24"><path d="M17 8h1a4 4 0 0 1 0 8h-1"/><path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4V8Z"/><path d="M6 2v3M10 2v3M14 2v3"/></symbol>
+      <symbol id="i-heart" viewBox="0 0 24 24"><path d="M12 21s-7-4.5-9-9a5.2 5.2 0 0 1 9-4 5.2 5.2 0 0 1 9 4c-2 4.5-9 9-9 9Z"/><path d="M9.5 12h5M12 9.5v5"/></symbol>
+      <symbol id="i-catalog" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></symbol>
+      <symbol id="i-audit" viewBox="0 0 24 24"><path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/><rect x="9" y="3" width="6" height="4" rx="1"/><path d="m9 14 2 2 4-4"/></symbol>
+      <symbol id="i-map" viewBox="0 0 24 24"><path d="M3 6l6-3 6 3 6-3v15l-6 3-6-3-6 3V6Z"/><path d="M9 3v15M15 6v15"/></symbol>
+      <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 4.5-9 4.5-9-4.5L12 3Z"/><path d="m3 12 9 4.5 9-4.5"/><path d="m3 16.5 9 4.5 9-4.5"/></symbol>
+      <symbol id="i-cart" viewBox="0 0 24 24"><circle cx="9" cy="20" r="1.5"/><circle cx="17" cy="20" r="1.5"/><path d="M3 4h2l2.4 11.2a1 1 0 0 0 1 .8h9.2a1 1 0 0 0 1-.8L21 8H7"/></symbol>
+      <symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8a2 2 0 0 1 2-2h2l2-2h4l2 2h2a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2V8Z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+      <symbol id="i-award" viewBox="0 0 24 24"><circle cx="12" cy="8.5" r="5.5"/><path d="M8.5 13.5 7 22l5-3 5 3-1.5-8.5"/></symbol>
+      <symbol id="i-eye" viewBox="0 0 24 24"><path d="M2 12s3.8-6.5 10-6.5S22 12 22 12s-3.8 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="2.8"/></symbol>
+      <symbol id="i-spark" viewBox="0 0 24 24"><path d="m12 3 1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8L12 3Z"/><path d="M19 16v4M17 18h4"/></symbol>
+      <symbol id="i-box" viewBox="0 0 24 24"><path d="m12 3 8 4.5v9L12 21l-8-4.5v-9L12 3Z"/><path d="m4 7.5 8 4.5 8-4.5M12 12v9"/></symbol>
+      <symbol id="i-wifi" viewBox="0 0 24 24"><path d="M5 12.5a10 10 0 0 1 14 0M8.5 16a5 5 0 0 1 7 0M12 19.5h.01"/></symbol>
+      <symbol id="i-wifi-off" viewBox="0 0 24 24"><path d="M2 2l20 20M8.5 16a5 5 0 0 1 7 0M12 19.5h.01M5 12.5a10 10 0 0 1 5.2-2.6M16.2 10.6a10 10 0 0 1 2.8 1.9"/></symbol>
+      <symbol id="i-sliders" viewBox="0 0 24 24"><path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M2 14h4M10 8h4M18 16h4"/></symbol>
+    </defs>
+  </svg>
+
+  <a class="skip-link" href="#main-content">Przejdź do treści pulpitu</a>
+
+  <div class="app-shell" id="app-shell">
+    <div class="sidebar-backdrop" id="sidebar-backdrop" hidden></div>
+
+    <aside class="sidebar" id="sidebar" aria-label="Nawigacja główna">
+      <div class="sidebar__brand">
+        <a href="#/pulpit" class="brand" aria-label="Handlowiec PRO — strona główna pulpitu">
+          <img src="favicon.svg" alt="" width="34" height="34" class="brand__mark">
+          <span class="brand__text">
+            <strong>HANDLOWIEC <span class="brand__ver">PRO</span></strong>
+            <small id="sidebar-brand-sub">Field Sales · v2.0</small>
+          </span>
+        </a>
+        <button type="button" class="icon-btn sidebar__close" id="sidebar-close" aria-label="Zamknij menu">
+          <svg class="icon"><use href="#i-x"/></svg>
+        </button>
+      </div>
+
+      <!-- Przełącznik dziedziny -->
+      <div class="sidebar__domain">
+        <button type="button" class="domain-switcher-btn" id="sidebar-domain-btn" aria-label="Zmień dziedzinę sprzedaży">
+          <span class="domain-switcher-btn__icon" id="sidebar-domain-icon"><svg class="icon"><use href="#i-sim"/></svg></span>
+          <span class="domain-switcher-btn__text">
+            <strong id="sidebar-domain-name">Sieć PLUS</strong>
+            <small id="sidebar-domain-tag">Małe sklepy · prepaid</small>
+          </span>
+          <svg class="icon icon--sm"><use href="#i-chevron-down"/></svg>
+        </button>
+      </div>
+
+      <nav class="sidebar__nav" aria-label="Moduły pulpitu">
+        <p class="nav-caption">Praca w terenie</p>
+        <a href="#/pulpit" class="nav-link" data-route="pulpit">
+          <svg class="icon"><use href="#i-pulpit"/></svg><span>Pulpit</span>
+        </a>
+        <a href="#/trasa" class="nav-link" data-route="trasa">
+          <svg class="icon"><use href="#i-route"/></svg><span>Trasa i wizyty</span>
+          <span class="nav-count" id="nav-count-trasa" hidden></span>
+        </a>
+        <a href="#/audyt" class="nav-link" data-route="audyt">
+          <svg class="icon"><use href="#i-audit"/></svg><span>Audyt &amp; POSM</span>
+          <span class="nav-count nav-count--warn" id="nav-count-posm" hidden></span>
+        </a>
+        <a href="#/mapa" class="nav-link" data-route="mapa">
+          <svg class="icon"><use href="#i-map"/></svg><span>Mapa i km 2026</span>
+        </a>
+        <a href="#/zadania" class="nav-link" data-route="zadania">
+          <svg class="icon"><use href="#i-tasks"/></svg><span>Zadania</span>
+          <span class="nav-count nav-count--warn" id="nav-count-zadania" hidden></span>
+        </a>
+
+        <p class="nav-caption">Sprzedaż i baza</p>
+        <a href="#/klienci" class="nav-link" data-route="klienci">
+          <svg class="icon"><use href="#i-clients"/></svg><span id="nav-label-klienci">Sklepy / punkty</span>
+          <span class="nav-count nav-count--muted" id="nav-count-klienci"></span>
+        </a>
+        <a href="#/katalog" class="nav-link" data-route="katalog">
+          <svg class="icon"><use href="#i-catalog"/></svg><span>Katalog &amp; oferty</span>
+          <span class="nav-count" id="nav-count-koszyk" hidden></span>
+        </a>
+        <a href="#/lejek" class="nav-link" data-route="lejek">
+          <svg class="icon"><use href="#i-pipeline"/></svg><span>Lejek i oferty</span>
+        </a>
+        <a href="#/zamowienia" class="nav-link" data-route="zamowienia">
+          <svg class="icon"><use href="#i-orders"/></svg><span>Zamówienia</span>
+        </a>
+
+        <p class="nav-caption">Analiza</p>
+        <a href="#/raporty" class="nav-link" data-route="raporty">
+          <svg class="icon"><use href="#i-reports"/></svg><span>Raporty i cele</span>
+        </a>
+        <a href="#/ustawienia" class="nav-link" data-route="ustawienia">
+          <svg class="icon"><use href="#i-settings"/></svg><span>Ustawienia</span>
+        </a>
+      </nav>
+
+      <div class="sidebar__footer">
+        <a href="#/raporty" class="sidebar-goal" id="sidebar-goal" aria-label="Postęp celu miesięcznego — zobacz raporty">
+          <div class="sidebar-goal__head">
+            <span><svg class="icon"><use href="#i-target"/></svg> Cel miesiąca</span>
+            <strong id="sidebar-goal-pct">0%</strong>
+          </div>
+          <div class="progress progress--sm" role="presentation">
+            <span id="sidebar-goal-bar" style="transform:scaleX(0)"></span>
+          </div>
+          <div class="sidebar-goal__meta" id="sidebar-goal-meta">—</div>
+        </a>
+        <div class="sidebar-profile" id="sidebar-profile">
+          <span class="avatar" id="sidebar-avatar" aria-hidden="true">PH</span>
+          <span class="sidebar-profile__text">
+            <strong id="sidebar-rep-name">Przedstawiciel</strong>
+            <small id="sidebar-rep-territory">Region</small>
+          </span>
+          <span class="demo-pill" id="demo-pill" title="Dane demonstracyjne zapisane lokalnie">DEMO</span>
+        </div>
+      </div>
+    </aside>
+
+    <div class="app-main">
+      <header class="topbar">
+        <div class="topbar__left">
+          <button type="button" class="icon-btn topbar__menu" id="sidebar-open" aria-label="Otwórz menu" aria-expanded="false" aria-controls="sidebar">
+            <svg class="icon"><use href="#i-menu"/></svg>
+          </button>
+          <div class="topbar__heading">
+            <h1 id="view-title">Pulpit</h1>
+            <p id="view-subtitle" class="topbar__subtitle"></p>
+          </div>
+        </div>
+
+        <div class="topbar__actions">
+          <span class="net-pill" id="net-pill" title="Status połączenia — aplikacja działa również offline">
+            <span class="net-pill__dot" aria-hidden="true"></span>
+            <span id="net-pill-label">Offline-ready</span>
+          </span>
+          <button type="button" class="btn btn--soft btn--sm topbar__domain" id="topbar-domain-btn" title="Zmień dziedzinę sprzedaży">
+            <svg class="icon icon--sm"><use href="#i-layers"/></svg>
+            <span id="topbar-domain-label">Sieć PLUS</span>
+          </button>
+          <button type="button" class="search-trigger" id="search-trigger" aria-label="Szukaj w bazie (Ctrl+K)">
+            <svg class="icon"><use href="#i-search"/></svg>
+            <span class="search-trigger__label">Szukaj punktu, SKU, oferty…</span>
+            <kbd class="kbd">Ctrl K</kbd>
+          </button>
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Przełącz motyw (jasny / ciemny / w słońcu)" title="Motyw: jasny / ciemny / w słońcu">
+            <svg class="icon icon-sun"><use href="#i-sun"/></svg>
+            <svg class="icon icon-moon"><use href="#i-moon"/></svg>
+          </button>
+          <button type="button" class="btn btn--primary topbar__add" id="quick-add-top">
+            <svg class="icon"><use href="#i-plus"/></svg>
+            <span>Dodaj</span>
+          </button>
+        </div>
+      </header>
+
+      <main id="main-content" class="view-root" tabindex="-1">
+        <noscript>
+          <div class="notice notice--warn">Ten pulpit wymaga włączonego JavaScriptu — wszystkie dane przetwarzane są lokalnie w Twojej przeglądarce.</div>
+        </noscript>
+      </main>
+    </div>
+  </div>
+
+  <!-- Dolna nawigacja mobilna (tryb w trasie) -->
+  <nav class="mobile-nav" aria-label="Nawigacja mobilna">
+    <a href="#/pulpit" class="mobile-nav__item" data-route="pulpit">
+      <svg class="icon"><use href="#i-pulpit"/></svg><span>Pulpit</span>
+    </a>
+    <a href="#/trasa" class="mobile-nav__item" data-route="trasa">
+      <svg class="icon"><use href="#i-route"/></svg><span>Trasa</span>
+      <span class="mobile-nav__dot" id="mobile-dot-trasa" hidden></span>
+    </a>
+    <button type="button" class="mobile-nav__fab" id="quick-add-fab" aria-label="Szybkie dodanie: wizyta, audyt, zamówienie, zadanie">
+      <svg class="icon"><use href="#i-plus"/></svg>
+    </button>
+    <a href="#/audyt" class="mobile-nav__item" data-route="audyt">
+      <svg class="icon"><use href="#i-audit"/></svg><span>Audyt</span>
+    </a>
+    <a href="#/katalog" class="mobile-nav__item" data-route="katalog">
+      <svg class="icon"><use href="#i-catalog"/></svg><span>Katalog</span>
+    </a>
+  </nav>
+
+  <!-- Warstwy modalne, paleta poleceń i komunikaty -->
+  <div id="modal-root"></div>
+  <div id="palette-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite" aria-atomic="false"></div>
+  <input type="file" id="import-file" accept="application/json,.json" hidden>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
