@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T13:19:32.057Z",
+  "generatedAt": "2026-12-07T13:43:50.839Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 45,
-    "publishedCount": 44,
-    "unpublishedCount": 1,
+    "publishedCount": 45,
+    "unpublishedCount": 0,
     "thumbnailsCount": 45,
     "skippedDirectories": [
       {
@@ -372,8 +372,8 @@
     {
       "folder": "flex-und-flora-4",
       "displayCode": "FLEX-UND-FLORA-4",
-      "title": "Deutsch 4 · Lernstudio (Flex & Flora 4 DE ↔ PL)",
-      "description": "Interaktywna aplikacja i gra edukacyjna DE↔PL dla 4. klasy Grundschule inspirowana programem Flex und Flora 4 Deutsch: 4 zeszyty tematyczne, 3 poziomy trudności, dyktando TTS, fiszki, warsztat Haiku i portfolio postępów.",
+      "title": "Deutsch & Mathe 4 · Lernstudio (Flex & Flora / Flo 4 DE ↔ PL)",
+      "description": "Interaktywna aplikacja i gra edukacyjna DE↔PL dla 4. klasy Grundschule: Deutsch (Flex und Flora 4) oraz Mathematik (Flex und Flo 4) — quizy, dyktando TTS, Kopfrechnen-Blitz, Stellenwerttafel, fiszki i portfolio.",
       "url": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/",
       "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/flex-und-flora-4",
       "thumbnail": "portfolio/thumbnails/flex-und-flora-4.webp",
@@ -399,7 +399,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 3 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 4 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -446,7 +446,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 3,
-          "sizeKB": 45,
+          "sizeKB": 50,
           "children": [
             "app.css",
             "base.css",
@@ -456,8 +456,8 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 20,
-          "sizeKB": 264,
+          "fileCount": 23,
+          "sizeKB": 354,
           "children": [
             "app.js",
             "core",
@@ -469,7 +469,7 @@
           "name": "tests/",
           "type": "dir",
           "fileCount": 1,
-          "sizeKB": 7,
+          "sizeKB": 9,
           "children": [
             "data-check.mjs"
           ]
@@ -488,17 +488,17 @@
       "stats": {
         "htmlFiles": 1,
         "cssFiles": 3,
-        "jsFiles": 21,
+        "jsFiles": 24,
         "jsonFiles": 0,
-        "totalFiles": 33,
-        "totalSizeKB": 1360,
+        "totalFiles": 36,
+        "totalSizeKB": 1459,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
-      "lastUpdated": "2026-12-07T13:18:09Z"
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-07T13:42:19Z"
     },
     {
       "folder": "FLOW-JOGA-MOTYWACJA",
