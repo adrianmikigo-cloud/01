@@ -1,5 +1,7 @@
 // Crisp inline SVG icons (Lucide-inspired rounded strokes for Grundschule feel)
 
+import { t } from './i18n.js';
+
 const S = (body, size = 20) =>
   `<svg width="${size}" height="${size}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
 
@@ -41,11 +43,11 @@ export function escapeHtml(str) {
 }
 
 export function renderNiveau(level) {
-  const labels = { 1: 'I · Basis', 2: 'II · Standard', 3: 'III · Knobel' };
+  const labels = { 1: t('common.niveauIBasis'), 2: t('common.niveauIStandard'), 3: t('common.niveauIIKnobel') };
   const dots = [1, 2, 3]
     .map((n) => `<i class="${n <= level ? '' : 'is-empty'}"></i>`)
     .join('');
-  return `<span class="niveau-badge niveau-badge--${level}" title="Poziom trudności ${labels[level] || level}"><span class="niveau-dots" aria-hidden="true">${dots}</span>${labels[level] || 'I'}</span>`;
+  return `<span class="niveau-badge niveau-badge--${level}" title="${escapeHtml(t('common.niveauBadgeTitle'))} ${escapeHtml(labels[level] || String(level))}"><span class="niveau-dots" aria-hidden="true">${dots}</span>${labels[level] || 'I'}</span>`;
 }
 
 export function renderPlHint(plText, block = true) {

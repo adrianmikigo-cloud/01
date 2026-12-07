@@ -6,6 +6,7 @@ import { getState, setFlashcardStatus } from '../core/store.js';
 import { icons, escapeHtml, renderPlHint } from '../core/icons.js';
 import { speakGerman, stopSpeaking } from '../core/speech.js';
 import { playFlip, playCorrect } from '../core/sound.js';
+import { t } from '../core/i18n.js';
 
 export function mountFiszkiView(container, { initialMode = 'cards', initialDeck = 'auftraege', onToast }) {
   let mode = initialMode; // 'cards' | 'list' | 'faecher'
@@ -43,25 +44,25 @@ export function mountFiszkiView(container, { initialMode = 'cards', initialDeck 
       <div class="container view-enter" style="--theme:var(--accent-plum);--theme-dark:#5127ad;--theme-soft:var(--accent-plum-soft);--theme-border:#cbb7f7">
         <div class="heft-banner">
           <div>
-            <a href="#home" class="heft-banner__crumb">${icons.arrowLeft(15)} <span>Alle Themenhefte</span></a>
-            <h1 class="heft-banner__title">Fiszki, Wörterliste &amp; Rechtschreib-Fächer</h1>
+            <a href="#home" class="heft-banner__crumb">${icons.arrowLeft(15)} <span>${escapeHtml(t('common.backHome'))}</span></a>
+            <h1 class="heft-banner__title">${escapeHtml(t('fiszki.title'))}</h1>
             <p class="muted mt-1">
-              Polecenia z podręcznika (<em>Umkreise! Stelle um! Leite ab!</em>), terminy gramatyczne, Merkwörter i 5 strategii pisowni z lektorem DE.
+              ${t('fiszki.desc')}
             </p>
           </div>
           <div class="heft-banner__meta">
-            <span class="stat-pill"><span class="stat-pill__icon">★</span> ${knownTotal} / ${FLASHCARDS.length} opanowanych</span>
+            <span class="stat-pill"><span class="stat-pill__icon">★</span> ${escapeHtml(t('fiszki.knownCount', { N: knownTotal, A: FLASHCARDS.length }))}</span>
           </div>
         </div>
 
         <div class="row-between" style="margin-bottom:1.1rem">
           <div class="pill-tabs">
-            <button type="button" class="pill-tab ${mode === 'cards' ? 'is-active' : ''}" data-mode="cards">${icons.fiszki(15)} <span>Fiszki 3D</span></button>
-            <button type="button" class="pill-tab ${mode === 'list' ? 'is-active' : ''}" data-mode="list">📖 <span>Wörterliste (DE↔PL)</span></button>
-            <button type="button" class="pill-tab ${mode === 'faecher' ? 'is-active' : ''}" data-mode="faecher">${icons.fan(15)} <span>Rechtschreib-Fächer</span></button>
+            <button type="button" class="pill-tab ${mode === 'cards' ? 'is-active' : ''}" data-mode="cards">${icons.fiszki(15)} <span>${escapeHtml(t('fiszki.tabCards'))}</span></button>
+            <button type="button" class="pill-tab ${mode === 'list' ? 'is-active' : ''}" data-mode="list">📖 <span>${escapeHtml(t('fiszki.tabList'))}</span></button>
+            <button type="button" class="pill-tab ${mode === 'faecher' ? 'is-active' : ''}" data-mode="faecher">${icons.fan(15)} <span>${escapeHtml(t('heft.faecherBtn'))}</span></button>
           </div>
           ${mode === 'list'
-            ? `<input type="search" id="dictSearch" class="search-input" placeholder="Szukaj DE lub PL (np. Umkreise)…" value="${escapeHtml(search)}" />`
+            ? `<input type="search" id="dictSearch" class="search-input" placeholder="${escapeHtml(t('fiszki.searchPh'))}" value="${escapeHtml(search)}" aria-label="${escapeHtml(t('fiszki.searchPh'))}" />`
             : ''}
         </div>
 
@@ -75,7 +76,7 @@ export function mountFiszkiView(container, { initialMode = 'cards', initialDeck 
                 }).join('')}
               </div>
               ${mode === 'cards'
-                ? `<label class="small row" style="font-weight:800;cursor:pointer"><input type="checkbox" id="chkUnlearned" ${onlyUnlearned ? 'checked' : ''} /> Tylko do powtórki</label>`
+                ? `<label class="small row" style="font-weight:800;cursor:pointer"><input type="checkbox" id="chkUnlearned" ${onlyUnlearned ? 'checked' : ''} /> ${escapeHtml(t('fiszki.onlyUnlearned'))}</label>`
                 : ''}
             </div>
           `
@@ -95,9 +96,9 @@ export function mountFiszkiView(container, { initialMode = 'cards', initialDeck 
       return `
         <div class="card summary-card">
           <div style="font-size:2.6rem">🎉</div>
-          <h2>Alle Karten in diesem Stapel gelernt!</h2>
-          <p class="muted mt-1">Wszystkie fiszki z tego zestawu masz oznaczone jako „Kann ich!”.</p>
-          <button type="button" class="btn btn--primary mt-2" id="btnShowAllCards">Pokaż wszystkie ponownie</button>
+          <h2>${escapeHtml(t('fiszki.allLearnedH'))}</h2>
+          <p class="muted mt-1">${escapeHtml(t('fiszki.allLearnedP'))}</p>
+          <button type="button" class="btn btn--primary mt-2" id="btnShowAllCards">${escapeHtml(t('fiszki.showAll'))}</button>
         </div>
       `;
     }
@@ -107,30 +108,30 @@ export function mountFiszkiView(container, { initialMode = 'cards', initialDeck 
       <div class="flashcard-stage">
         <div class="row-between" style="margin-bottom:0.55rem">
           <span class="small muted"><strong>${escapeHtml(deckMeta?.labelDe || '')}</strong> · ${escapeHtml(deckMeta?.labelPl || '')}</span>
-          <span class="quiz-counter">${cardIdx + 1} / ${cards.length} ${status === 'known' ? '· ✓ Kann ich' : ''}</span>
+          <span class="quiz-counter">${cardIdx + 1} / ${cards.length} ${status === 'known' ? escapeHtml(t('fiszki.knownBadge')) : ''}</span>
         </div>
 
-        <div class="flashcard ${flipped ? 'is-flipped' : ''}" id="flashcardBox" role="button" tabindex="0" aria-label="Odwróć fiszkę (Spacja)">
+        <div class="flashcard ${flipped ? 'is-flipped' : ''}" id="flashcardBox" role="button" tabindex="0" aria-label="${escapeHtml(t('fiszki.flipAria'))}">
           <div class="flashcard__face flashcard__face--front">
-            <span class="strategy-chip">Deutsch</span>
+            <span class="strategy-chip">${escapeHtml(t('fiszki.german'))}</span>
             <div class="flashcard__term">${escapeHtml(card.de)}</div>
-            <button type="button" class="tts-btn" id="btnSpeakCard">${icons.speaker(16)} <span>Anhören (DE)</span></button>
-            <span class="flashcard__hint">Kliknij lub naciśnij Spację, aby zobaczyć tłumaczenie PL ↻</span>
+            <button type="button" class="tts-btn" id="btnSpeakCard">${icons.speaker(16)} <span>${escapeHtml(t('fiszki.listenDe'))}</span></button>
+            <span class="flashcard__hint">${escapeHtml(t('fiszki.frontHint'))}</span>
           </div>
           <div class="flashcard__face flashcard__face--back">
-            <span class="strategy-chip" style="background:#eaf9f1;color:#146340;border-color:#b3e5cb">Polski · Beispiel</span>
+            <span class="strategy-chip" style="background:#eaf9f1;color:#146340;border-color:#b3e5cb">${escapeHtml(t('fiszki.backChip'))}</span>
             <div class="flashcard__term" style="font-size:clamp(1.35rem,3vw,1.8rem)">${escapeHtml(card.pl)}</div>
-            <div class="flashcard__example"><strong>Beispiel:</strong> ${escapeHtml(card.ex)}</div>
-            <button type="button" class="tts-btn" id="btnSpeakExample">${icons.speaker(15)} <span>Beispiel hören</span></button>
-            <span class="flashcard__hint">Klawisze: 1 = powtórz · 2 = umiem · A = odsłuchaj</span>
+            <div class="flashcard__example"><strong>${escapeHtml(t('fiszki.example'))}</strong> ${escapeHtml(card.ex)}</div>
+            <button type="button" class="tts-btn" id="btnSpeakExample">${icons.speaker(15)} <span>${escapeHtml(t('fiszki.listenExample'))}</span></button>
+            <span class="flashcard__hint">${escapeHtml(t('fiszki.backHint'))}</span>
           </div>
         </div>
 
         <div class="row mt-2" style="justify-content:center">
-          <button type="button" class="btn btn--secondary" id="btnPrevCard">${icons.arrowLeft(16)}</button>
-          <button type="button" class="btn btn--danger" id="btnPracticeCard">1 · Noch üben</button>
-          <button type="button" class="btn btn--ok" id="btnKnowCard">2 · Kann ich! (+1 ★)</button>
-          <button type="button" class="btn btn--secondary" id="btnNextCard">${icons.arrowRight(16)}</button>
+          <button type="button" class="btn btn--secondary" id="btnPrevCard" aria-label="${escapeHtml(t('fiszki.prevAria'))}">${icons.arrowLeft(16)}</button>
+          <button type="button" class="btn btn--danger" id="btnPracticeCard">${escapeHtml(t('fiszki.practice'))}</button>
+          <button type="button" class="btn btn--ok" id="btnKnowCard">${escapeHtml(t('fiszki.know'))}</button>
+          <button type="button" class="btn btn--secondary" id="btnNextCard" aria-label="${escapeHtml(t('fiszki.nextAria'))}">${icons.arrowRight(16)}</button>
         </div>
       </div>
     `;
@@ -143,10 +144,10 @@ export function mountFiszkiView(container, { initialMode = 'cards', initialDeck 
           <table class="data-table">
             <thead>
               <tr>
-                <th>Deutsch</th>
-                <th>Polski</th>
-                <th>Beispiel</th>
-                <th style="width:110px">Audio / Status</th>
+                <th>${escapeHtml(t('fiszki.german'))}</th>
+                <th>${escapeHtml(t('fiszki.polish'))}</th>
+                <th>${escapeHtml(t('fiszki.example'))}</th>
+                <th style="width:110px">${escapeHtml(t('fiszki.thAudio'))}</th>
               </tr>
             </thead>
             <tbody>
@@ -160,15 +161,15 @@ export function mountFiszkiView(container, { initialMode = 'cards', initialDeck 
                         <td class="small muted">${escapeHtml(c.ex)}</td>
                         <td>
                           <div class="row" style="gap:0.3rem;flex-wrap:nowrap">
-                            <button type="button" class="icon-btn" style="width:32px;height:32px" data-say="${escapeHtml(c.de)}" aria-label="Odsłuchaj ${escapeHtml(c.de)}">${icons.speaker(15)}</button>
-                            <button type="button" class="icon-btn ${st.flashcards[c.id] === 'known' ? 'is-active' : ''}" style="width:32px;height:32px" data-toggle-known="${c.id}" title="Oznacz jako opanowane">${icons.check(15)}</button>
+                            <button type="button" class="icon-btn" style="width:32px;height:32px" data-say="${escapeHtml(c.de)}" aria-label="${escapeHtml(t('fiszki.sayAria', { W: c.de }))}">${icons.speaker(15)}</button>
+                            <button type="button" class="icon-btn ${st.flashcards[c.id] === 'known' ? 'is-active' : ''}" style="width:32px;height:32px" data-toggle-known="${c.id}" title="${escapeHtml(t('fiszki.markKnown'))}">${icons.check(15)}</button>
                           </div>
                         </td>
                       </tr>
                     `
                     )
                     .join('')
-                : `<tr><td colspan="4" class="muted" style="text-align:center;padding:1.5rem">Brak wyników dla „${escapeHtml(search)}”.</td></tr>`}
+                : `<tr><td colspan="4" class="muted" style="text-align:center;padding:1.5rem">${escapeHtml(t('fiszki.noResults', { Q: search }))}</td></tr>`}
             </tbody>
           </table>
         </div>
@@ -180,9 +181,9 @@ export function mountFiszkiView(container, { initialMode = 'cards', initialDeck 
     return `
       <section>
         <div class="card p-card" style="margin-bottom:1rem;background:var(--bg-warm)">
-          <h2>🌈 Dein digitaler Rechtschreib-Fächer</h2>
+          <h2>${escapeHtml(t('fiszki.faecherH'))}</h2>
           <p class="muted small mt-1">
-            5 najważniejszych strategii z papierowego wachlarza w pakiecie <strong>Flex und Flora 4</strong>. Kliknij dowolny przykład, żeby go odsłuchać!
+            ${t('fiszki.faecherP')}
           </p>
         </div>
         <div class="faecher-grid">
@@ -198,7 +199,7 @@ export function mountFiszkiView(container, { initialMode = 'cards', initialDeck 
                 ${s.examples
                   .map(
                     (ex) =>
-                      `<button type="button" class="topic-tag" style="cursor:pointer" data-say="${escapeHtml(ex.replace(/→|←|-/g, ' '))}" title="Kliknij, aby posłuchać">🔊 ${escapeHtml(ex)}</button>`
+                      `<button type="button" class="topic-tag" style="cursor:pointer" data-say="${escapeHtml(ex.replace(/→|←|-/g, ' '))}" title="${escapeHtml(t('fiszki.clickToListen'))}">🔊 ${escapeHtml(ex)}</button>`
                   )
                   .join('')}
               </div>

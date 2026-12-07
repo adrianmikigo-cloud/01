@@ -5,6 +5,7 @@ import { getState, recordAnswer, recordReadingComplete } from '../core/store.js'
 import { icons, escapeHtml, renderNiveau, renderPlHint } from '../core/icons.js';
 import { speakGerman, speakLinesSequentially, stopSpeaking } from '../core/speech.js';
 import { playCorrect, playWrong, playFanfare } from '../core/sound.js';
+import { t } from '../core/i18n.js';
 
 function annotateVocab(line, vocab) {
   if (!vocab) return escapeHtml(line);
@@ -52,7 +53,7 @@ export function mountLesenView(container, { onToast, onConfetti }) {
 
   function render() {
     const st = getState();
-    const txt = LESEN_TEXTS.find((t) => t.id === activeId) || LESEN_TEXTS[0];
+    const txt = LESEN_TEXTS.find((tx) => tx.id === activeId) || LESEN_TEXTS[0];
     const answeredCount = txt.questions.filter((q) => answers[q.id] !== undefined).length;
     const correctCount = txt.questions.filter((q) => answers[q.id] === q.answer).length;
     const allAnswered = answeredCount === txt.questions.length;
@@ -61,25 +62,25 @@ export function mountLesenView(container, { onToast, onConfetti }) {
       <div class="container view-enter" data-heft="lesen">
         <div class="heft-banner">
           <div>
-            <a href="#home" class="heft-banner__crumb">${icons.arrowLeft(15)} <span>Alle Themenhefte</span></a>
-            <h1 class="heft-banner__title">Heft 3: Lesen 4</h1>
+            <a href="#home" class="heft-banner__crumb">${icons.arrowLeft(15)} <span>${escapeHtml(t('common.backHome'))}</span></a>
+            <h1 class="heft-banner__title">${escapeHtml(t('lesen.title'))}</h1>
             <p class="muted mt-1">
-              Texte mit Zeilenzähler, anklickbaren Wörter-Hilfen und Vorlesefunktion.
-              ${renderPlHint('5 oryginalnych tekstów z numeracją wierszy (jak w Flex und Flora 4). Klikaj zielone słowa, aby zobaczyć tłumaczenie PL!')}
+              ${escapeHtml(t('lesen.desc'))}
+              ${renderPlHint(t('lesen.descHint'))}
             </p>
           </div>
           <div class="heft-banner__meta">
-            <span class="stat-pill"><span class="stat-pill__icon">★</span> ${LESEN_TEXTS.filter((t) => st.reading[t.id]?.done).length} / ${LESEN_TEXTS.length} Texte</span>
+            <span class="stat-pill"><span class="stat-pill__icon">★</span> ${LESEN_TEXTS.filter((tx) => st.reading[tx.id]?.done).length} / ${LESEN_TEXTS.length} ${escapeHtml(t('lesen.textsWord'))}</span>
           </div>
         </div>
 
-        <div class="pill-tabs" role="tablist" aria-label="Wybierz tekst do czytania" style="margin-bottom:1.15rem">
-          ${LESEN_TEXTS.map((t, i) => {
-            const r = st.reading[t.id];
+        <div class="pill-tabs" role="tablist" aria-label="${escapeHtml(t('lesen.pickAria'))}" style="margin-bottom:1.15rem">
+          ${LESEN_TEXTS.map((tx, i) => {
+            const r = st.reading[tx.id];
             return `
-              <button type="button" class="pill-tab ${t.id === txt.id ? 'is-active' : ''}" data-pick-text="${t.id}">
-                <span>${i + 1}. ${escapeHtml(t.kindDe)}</span>
-                ${r?.done ? `<span aria-label="ukończono">✓</span>` : ''}
+              <button type="button" class="pill-tab ${tx.id === txt.id ? 'is-active' : ''}" data-pick-text="${tx.id}">
+                <span>${i + 1}. ${escapeHtml(tx.kindDe)}</span>
+                ${r?.done ? `<span aria-label="${escapeHtml(t('lesen.doneAria'))}">✓</span>` : ''}
               </button>
             `;
           }).join('')}
@@ -102,20 +103,20 @@ export function mountLesenView(container, { onToast, onConfetti }) {
                   ${renderNiveau(txt.niveau)}
                 </div>
                 <div class="row">
-                  <button type="button" class="tts-btn" id="btnReadAll">${icons.speaker(16)} <span>Vorlesen</span></button>
-                  <button type="button" class="tts-btn" id="btnReadSlow">${icons.snail(15)} <span>Langsam</span></button>
+                  <button type="button" class="tts-btn" id="btnReadAll">${icons.speaker(16)} <span>${escapeHtml(t('common.listen'))}</span></button>
+                  <button type="button" class="tts-btn" id="btnReadSlow">${icons.snail(15)} <span>${escapeHtml(t('common.listenSlow'))}</span></button>
                 </div>
               </div>
 
               <h2 class="mt-2" style="font-size:1.55rem">${escapeHtml(txt.titleDe)}</h2>
               ${renderPlHint(txt.titlePl)}
 
-              <div class="reading-lines" role="region" aria-label="Tekst z numeracją wierszy">
+              <div class="reading-lines" role="region" aria-label="${escapeHtml(t('lesen.linesAria'))}">
                 ${txt.lines
                   .map(
                     (line, i) => `
                     <div class="reading-line ${activeLine === i ? 'is-active' : ''}" data-line-idx="${i}">
-                      <span class="reading-line__num" aria-label="Zeile ${i + 1}">${i + 1}</span>
+                      <span class="reading-line__num" aria-label="${escapeHtml(t('lesen.lineAria', { N: i + 1 }))}">${i + 1}</span>
                       <span class="reading-line__text">${annotateVocab(line, txt.vocab)}</span>
                     </div>
                   `
@@ -141,7 +142,7 @@ export function mountLesenView(container, { onToast, onConfetti }) {
 
               ${txt.chat
                 ? `
-                  <div class="chat-mock" aria-label="Podgląd wiadomości w czacie">
+                  <div class="chat-mock" aria-label="${escapeHtml(t('lesen.chatAria'))}">
                     ${txt.chat
                       .map(
                         (m) => `
@@ -163,14 +164,14 @@ export function mountLesenView(container, { onToast, onConfetti }) {
                       <strong>${escapeHtml(activeVocab.de)}</strong> = ${escapeHtml(activeVocab.pl)}
                     </div>
                     <div class="row">
-                      <button type="button" class="tts-btn" id="btnSpeakVocab">${icons.speaker(14)} <span>Hören</span></button>
-                      <button type="button" class="btn btn--sm btn--secondary" id="btnCloseVocab">✕</button>
+                      <button type="button" class="tts-btn" id="btnSpeakVocab">${icons.speaker(14)} <span>${escapeHtml(t('lesen.listenShort'))}</span></button>
+                      <button type="button" class="btn btn--sm btn--secondary" id="btnCloseVocab" aria-label="${escapeHtml(t('lesen.closeVocab'))}">✕</button>
                     </div>
                   </div>
                 `
-                : `<p class="small muted mt-1">💡 Tipp: Klicke ein <strong style="color:var(--lesen-dark)">grün markiertes Wort</strong> im Text an, um die polnische Übersetzung zu sehen.</p>`}
+                : `<p class="small muted mt-1">${t('lesen.tip')}</p>`}
 
-              <div class="leporello" aria-label="Lese-Leporello">
+              <div class="leporello" aria-label="${escapeHtml(t('lesen.leporelloAria'))}">
                 ${LESE_LEPORELLO.map(
                   (s) => `
                   <div class="leporello__step">
@@ -184,13 +185,13 @@ export function mountLesenView(container, { onToast, onConfetti }) {
             </div>
           </article>
 
-          <section class="stack" aria-label="Pytania do tekstu">
+          <section class="stack" aria-label="${escapeHtml(t('lesen.questionsAria'))}">
             <div class="card p-card">
               <div class="row-between">
-                <h3>Fragen zum Text</h3>
+                <h3>${escapeHtml(t('lesen.questionsH'))}</h3>
                 <span class="small" style="font-weight:800;color:var(--lesen-dark)">${correctCount} / ${txt.questions.length} ✓</span>
               </div>
-              ${renderPlHint('Pytania sprawdzające zrozumienie tekstu — kliknij „Zeile”, żeby podświetlić odpowiedni wiersz!')}
+              ${renderPlHint(t('lesen.questionsHint'))}
             </div>
 
             ${txt.questions
@@ -201,8 +202,8 @@ export function mountLesenView(container, { onToast, onConfetti }) {
                 return `
                   <div class="card p-card">
                     <div class="row-between" style="margin-bottom:0.4rem">
-                      <span class="unit-card__code">Frage ${qi + 1}</span>
-                      ${isDone ? `<button type="button" class="btn btn--soft btn--sm" data-jump-line="${q.lineRef - 1}">📍 Zeile ${q.lineRef}</button>` : ''}
+                      <span class="unit-card__code">${escapeHtml(t('lesen.questionN', { N: qi + 1 }))}</span>
+                      ${isDone ? `<button type="button" class="btn btn--soft btn--sm" data-jump-line="${q.lineRef - 1}">${escapeHtml(t('lesen.jumpLine', { N: q.lineRef }))}</button>` : ''}
                     </div>
                     <p style="font-family:var(--font-display);font-weight:600;font-size:1.05rem">${escapeHtml(q.promptDe)}</p>
                     ${renderPlHint(q.promptPl)}
@@ -225,7 +226,7 @@ export function mountLesenView(container, { onToast, onConfetti }) {
                     </div>
                     ${isDone
                       ? `<div class="feedback ${isOk ? 'feedback--ok' : 'feedback--err'}" style="margin-top:0.7rem;padding:0.68rem 0.85rem;font-size:0.88rem">
-                           <strong>${isOk ? '★ Richtig!' : 'Schau in Zeile ' + q.lineRef + ':'}</strong>
+                           <strong>${escapeHtml(isOk ? t('lesen.right') : t('lesen.lookLine', { N: q.lineRef }))}</strong>
                            <span>${escapeHtml(q.explainPl)}</span>
                          </div>`
                       : ''}
@@ -237,9 +238,9 @@ export function mountLesenView(container, { onToast, onConfetti }) {
             ${allAnswered
               ? `
                 <div class="card p-card" style="background:var(--lesen-soft);border-color:var(--lesen-border);text-align:center">
-                  <h3>🎉 Text geschafft: ${correctCount} / ${txt.questions.length}!</h3>
-                  <p class="small muted mt-1">Wynik zapisany w Twoim portfolio „Das kann ich jetzt!“.</p>
-                  <button type="button" class="btn btn--secondary btn--sm mt-2" id="btnResetText">${icons.rotate(15)} <span>Fragen wiederholen</span></button>
+                  <h3>${escapeHtml(t('lesen.doneTitle', { N: correctCount, A: txt.questions.length }))}</h3>
+                  <p class="small muted mt-1">${escapeHtml(t('lesen.savedPortfolio'))}</p>
+                  <button type="button" class="btn btn--secondary btn--sm mt-2" id="btnResetText">${icons.rotate(15)} <span>${escapeHtml(t('lesen.repeatQuestions'))}</span></button>
                 </div>
               `
               : ''}
@@ -347,7 +348,7 @@ export function mountLesenView(container, { onToast, onConfetti }) {
             playFanfare();
             onConfetti?.();
           }
-          onToast?.(`Zapisano wynik czytania: ${cor}/${txt.questions.length} (+${res.bonus} ★ bonus!)`, 'ok');
+          onToast?.(t('lesen.savedToast', { N: cor, A: txt.questions.length, B: res.bonus }), 'ok');
         }
         render();
       });

@@ -1,5 +1,7 @@
 // Web Speech API wrapper for clear German (de-DE) read-aloud TTS
 
+import { t } from './i18n.js';
+
 let activeBtn = null;
 let cachedVoice = null;
 let voicesLoaded = false;
@@ -50,7 +52,7 @@ export function speakGerman(text, { rate = 0.94, button = null, onEnd = null, on
   if (!clean) return false;
 
   if (!isSpeechSupported()) {
-    if (onError) onError('Twoja przeglądarka nie obsługuje czytania na głos (Web Speech API).');
+    if (onError) onError(t('tts.unsupported'));
     return false;
   }
 
@@ -85,7 +87,7 @@ export function speakGerman(text, { rate = 0.94, button = null, onEnd = null, on
     if (button) button.classList.remove('is-speaking');
     if (activeBtn === button) activeBtn = null;
     if (ev.error !== 'interrupted' && ev.error !== 'canceled' && onError) {
-      onError('Nie udało się odtworzyć głosu DE. Sprawdź dźwięk lub głos niemiecki w systemie.');
+      onError(t('tts.failed'));
     }
   };
 
@@ -95,7 +97,7 @@ export function speakGerman(text, { rate = 0.94, button = null, onEnd = null, on
 
 export function speakLinesSequentially(lines, { rate = 0.92, onLine = null, onDone = null, onError = null } = {}) {
   if (!isSpeechSupported()) {
-    if (onError) onError('Przeglądarka nie obsługuje czytania na głos (Web Speech API).');
+    if (onError) onError(t('tts.unsupported'));
     return () => {};
   }
   stopSpeaking();

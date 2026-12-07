@@ -9,6 +9,7 @@ import {
   recordDiktatComplete,
   recordDiagnose,
 } from './core/store.js';
+import { t, LANGS, getLang, setLang, initI18n, applyStaticI18n, onLangChange } from './core/i18n.js';
 import { stopSpeaking } from './core/speech.js';
 import { SPRACHE_UNITS } from './data/sprache.js';
 import { SCHREIBEN_UNITS, DIKTAT_ITEMS } from './data/schreiben.js';
@@ -29,6 +30,7 @@ const modalRootEl = document.getElementById('modalRoot');
 const confettiLayerEl = document.getElementById('confettiLayer');
 const btnFontToggle = document.getElementById('btnFontToggle');
 const btnSoundToggle = document.getElementById('btnSoundToggle');
+const manifestLink = document.getElementById('manifestLink');
 
 let cleanupView = null;
 const heftUiState = {
@@ -79,7 +81,7 @@ function openConfirmModal({ title, body, confirmLabel = 'OK', onOk }) {
       <h2 id="modalTitle">${escapeHtml(title)}</h2>
       <p class="muted mt-1">${escapeHtml(body)}</p>
       <div class="row mt-3" style="justify-content:flex-end">
-        <button type="button" class="btn btn--secondary btn--sm" id="modalCancel">Anuluj</button>
+        <button type="button" class="btn btn--secondary btn--sm" id="modalCancel">${escapeHtml(t('common.cancel'))}</button>
         <button type="button" class="btn btn--danger btn--sm" id="modalConfirm">${escapeHtml(confirmLabel)}</button>
       </div>
     </div>
@@ -114,6 +116,12 @@ function syncChrome(st = getState()) {
     btn.setAttribute('aria-pressed', String(active));
   });
 
+  document.querySelectorAll('[data-action="set-ui-lang"]').forEach((btn) => {
+    const active = btn.dataset.value === getLang();
+    btn.classList.toggle('is-active', active);
+    btn.setAttribute('aria-pressed', String(active));
+  });
+
   btnFontToggle.classList.toggle('is-active', st.settings.fontSize === 'large');
   btnFontToggle.setAttribute('aria-pressed', String(st.settings.fontSize === 'large'));
 
@@ -124,7 +132,10 @@ function syncChrome(st = getState()) {
 
 function setActiveNav(navKey) {
   document.querySelectorAll('[data-nav]').forEach((el) => {
-    el.classList.toggle('is-active', el.dataset.nav === navKey);
+    const active = el.dataset.nav === navKey;
+    el.classList.toggle('is-active', active);
+    if (active) el.setAttribute('aria-current', 'page');
+    else el.removeAttribute('aria-current');
   });
 }
 
@@ -147,15 +158,17 @@ function startQuickRound() {
   const picked = shuffle(pool).slice(0, 5);
   cleanupView = mountExerciseSession(mainEl, {
     heft: 'sprache',
-    titleDe: 'Szybka runda · Schnell-Mix',
-    titlePl: '5 losowych zadań (Deutsch & Mathe)',
+    titleDe: t('quiz.quickTitle'),
+    titlePl: t('quiz.quickDesc'),
     items: picked,
     backHash: '#home',
-    backLabel: 'Start',
+    backLabel: t('nav.start'),
     onToast: showToast,
     onConfetti: burstConfetti,
     onFinish: ({ correct, total }) =>
-      `<p class="small mt-2" style="color:var(--ok);font-weight:800">+${correct} ★ zdobytych w tej rundzie! (${correct}/${total})</p>`,
+      `<p class="small mt-2" style="color:var(--ok);font-weight:800">${escapeHtml(
+        t('quiz.roundWon', { N: correct, A: correct, B: total })
+      )}</p>`,
   });
   window.scrollTo({ top: 0, behavior: 'auto' });
 }
@@ -182,21 +195,21 @@ function startDiagnoseSession({ scope = 'all', niveau = 'all', count = 8 }) {
   }
   const items = shuffle(pool).slice(0, Math.min(count, pool.length));
   const scopeLabel = {
-    all: 'Deutsch + Mathe',
-    deutsch: 'Deutsch 4',
-    mathe: 'Mathematik 4',
-    sprache: 'Sprache 4',
-    schreiben: 'Schreiben 4',
-  }[scope] || 'Deutsch + Mathe';
-  const label = `${scopeLabel} · ${niveau === 'all' ? 'I–III' : 'Niveau ' + niveau}`;
+    all: t('quiz.diagLabelAll'),
+    deutsch: t('quiz.diagLabelDe'),
+    mathe: t('quiz.diagLabelMa'),
+    sprache: t('quiz.diagLabelSp'),
+    schreiben: t('quiz.diagLabelSc'),
+  }[scope] || t('quiz.diagLabelAll');
+  const label = `${scopeLabel} · ${niveau === 'all' ? 'I–III' : `${t('quiz.diagNiveau')} ${niveau}`}`;
 
   cleanupView = mountExerciseSession(mainEl, {
     heft: scope === 'schreiben' ? 'schreiben' : scope === 'mathe' ? 'mathe' : 'sprache',
-    titleDe: 'Stoppschild: Diagnose-Check',
+    titleDe: t('quiz.diagTitle'),
     titlePl: label,
     items,
     backHash: '#portfolio/diagnose',
-    backLabel: 'Diagnose',
+    backLabel: t('nav.test'),
     onToast: showToast,
     onConfetti: burstConfetti,
     onFinish: ({ correct, total, pct, results }) => {
@@ -210,11 +223,11 @@ function startDiagnoseSession({ scope = 'all', niveau = 'all', count = 8 }) {
         });
       const recs = [...missedMap.values()];
       if (!recs.length) {
-        return `<div class="feedback feedback--ok mt-2"><strong>🎉 Keine Lücken gefunden!</strong> Alle getesteten Themen sitzen sicher. Bonus: +6 ★!</div>`;
+        return `<div class="feedback feedback--ok mt-2"><strong>${escapeHtml(t('quiz.noGaps'))}</strong> ${escapeHtml(t('quiz.noGapsSub'))}</div>`;
       }
       return `
         <div class="mt-2" style="text-align:left;background:var(--bg-warm);border:1.5px solid var(--border);border-radius:var(--r-md);padding:0.95rem">
-          <strong>📌 Empfehlung · Warto powtórzyć:</strong>
+          <strong>${escapeHtml(t('quiz.recommend'))}</strong>
           <ul style="margin:0.45rem 0 0;padding-left:1.2rem">
             ${recs
               .map((r) => {
@@ -253,11 +266,11 @@ function openHeft(heftId) {
           unmountCurrent();
           cleanupView = mountExerciseSession(mainEl, {
             heft: heftId,
-            titleDe: `${heftId === 'sprache' ? 'Sprache untersuchen' : 'Richtig schreiben'} · Mix`,
-            titlePl: '6 mieszanych zadań z całego zeszytu',
+            titleDe: heftId === 'sprache' ? t('quiz.heftMixDe') : t('quiz.heftMixSc'),
+            titlePl: t('heft.mixDesc'),
             items: shuffle(pool).slice(0, 6),
             backHash: `#heft/${heftId}`,
-            backLabel: 'Heft',
+            backLabel: t('heft.backHeft'),
             onToast: showToast,
             onConfetti: burstConfetti,
           });
@@ -275,14 +288,14 @@ function openHeft(heftId) {
           titlePl: unit.titlePl,
           items: filtered.map((e) => ({ ...e, heft: heftId })),
           backHash: `#heft/${heftId}`,
-          backLabel: 'Zurück zum Heft',
+          backLabel: t('heft.backHeft'),
           onToast: showToast,
           onConfetti: burstConfetti,
           onFinish: ({ correct, total }) => {
             const res = recordUnitComplete(unit.id, correct, total);
             return res.bonus > 0
-              ? `<p class="small mt-2" style="color:#825a00;font-weight:800">⭐ Nowy rekord! Bonus: +${res.bonus} ★!</p>`
-              : `<p class="small muted mt-2">Wynik zapisany w zeszycie i portfolio.</p>`;
+              ? `<p class="small mt-2" style="color:#825a00;font-weight:800">${escapeHtml(t('heft.newRecord', { N: res.bonus }))}</p>`
+              : `<p class="small muted mt-2">${escapeHtml(t('heft.savedIn'))}</p>`;
           },
         });
         window.scrollTo({ top: 0, behavior: 'auto' });
@@ -301,20 +314,27 @@ function openDiktat(levelParam) {
     type: 'diktat',
     heft: 'schreiben',
   }));
-  const lvlLabel = lvl === 1 ? 'Niveau I · Słowa' : lvl === 2 ? 'Niveau II · Trudne słowa' : lvl === 3 ? 'Niveau III · Zdania' : 'Gemischt (6)';
+  const lvlLabel =
+    lvl === 1
+      ? `Niveau I · ${t('quiz.diktatLevel1')}`
+      : lvl === 2
+        ? `Niveau II · ${t('quiz.diktatLevel2')}`
+        : lvl === 3
+          ? `Niveau III · ${t('quiz.diktatLevel3')}`
+          : t('quiz.diktatMixed');
   cleanupView = mountExerciseSession(mainEl, {
     heft: 'schreiben',
-    titleDe: 'Hör-Diktat (Deutsch 4)',
+    titleDe: t('quiz.diktatTitle'),
     titlePl: lvlLabel,
     items,
     backHash: '#heft/schreiben',
-    backLabel: 'Richtig schreiben',
+    backLabel: t('quiz.diktatBack'),
     onToast: showToast,
     onConfetti: burstConfetti,
     autoSpeakDiktat: true,
     onFinish: ({ correct, total }) => {
       const res = recordDiktatComplete(correct, total);
-      return `<p class="small mt-2" style="color:var(--ok);font-weight:800">🎧 Dyktando ukończone!${res.bonus ? ` Bonus: +${res.bonus} ★!` : ''}</p>`;
+      return `<p class="small mt-2" style="color:var(--ok);font-weight:800">🎧 ${escapeHtml(t('quiz.diktatDone'))}${res.bonus ? escapeHtml(t('quiz.bonus', { N: res.bonus })) : ''}</p>`;
     },
   });
 }
@@ -333,11 +353,11 @@ function openMathe(sub) {
         unmountCurrent();
         cleanupView = mountExerciseSession(mainEl, {
           heft: 'mathe',
-          titleDe: 'Mathematik 4 · Mix',
-          titlePl: '6 mieszanych zadań z matematyki',
+          titleDe: t('quiz.matheMixTitle'),
+          titlePl: t('quiz.matheMixDesc'),
           items: shuffle(pool).slice(0, 6),
           backHash: '#mathe',
-          backLabel: 'Mathe 4',
+          backLabel: t('quiz.matheMixBack'),
           onToast: showToast,
           onConfetti: burstConfetti,
         });
@@ -355,14 +375,14 @@ function openMathe(sub) {
         titlePl: unit.titlePl,
         items: filtered.map((e) => ({ ...e, heft: 'mathe' })),
         backHash: '#mathe',
-        backLabel: 'Mathe 4',
+        backLabel: t('quiz.matheMixBack'),
         onToast: showToast,
         onConfetti: burstConfetti,
         onFinish: ({ correct, total }) => {
           const res = recordUnitComplete(unit.id, correct, total);
           return res.bonus > 0
-            ? `<p class="small mt-2" style="color:#825a00;font-weight:800">⭐ Nowy rekord! Bonus: +${res.bonus} ★!</p>`
-            : `<p class="small muted mt-2">Wynik zapisany w dziale Mathematik 4 i portfolio.</p>`;
+            ? `<p class="small mt-2" style="color:#825a00;font-weight:800">${escapeHtml(t('heft.newRecord', { N: res.bonus }))}</p>`
+            : `<p class="small muted mt-2">${escapeHtml(t('heft.savedMathe'))}</p>`;
         },
       });
       window.scrollTo({ top: 0, behavior: 'auto' });
@@ -409,6 +429,10 @@ function route() {
   window.scrollTo({ top: 0, behavior: 'auto' });
 }
 
+// ——— i18n: init from stored settings, translate static shell ———
+initI18n(getState().settings.uiLang);
+applyStaticI18n();
+
 // Fill mobile nav icons
 document.querySelectorAll('.mobile-nav__icon[data-icon]').forEach((el) => {
   const fn = icons[el.dataset.icon];
@@ -424,16 +448,27 @@ document.addEventListener('click', (e) => {
   if (act === 'set-lang') {
     const val = actionEl.dataset.value;
     updateSettings({ langMode: val });
-    showToast(val === 'bilingual' ? 'Tryb DE + PL: podpowiedzi polskie włączone.' : 'Modus „Nur DE“: kliknij „PL?”, gdy potrzebujesz tłumaczenia.');
+    showToast(val === 'bilingual' ? t('toast.hintOn') : t('toast.hintOff'));
+  } else if (act === 'set-ui-lang') {
+    const val = actionEl.dataset.value;
+    if (!LANGS.includes(val)) return;
+    setLang(val);
+    updateSettings({ uiLang: val });
+    if (manifestLink) manifestLink.href = `./manifest.${val}.webmanifest`;
+    showToast(t(val === 'pl' ? 'toast.uiPl' : val === 'de' ? 'toast.uiDe' : 'toast.uiEn'));
+    // Re-render static shell + current view in the new language
+    applyStaticI18n();
+    syncChrome();
+    route();
   } else if (act === 'toggle-font') {
     const cur = getState().settings.fontSize;
     const next = cur === 'large' ? 'normal' : 'large';
     updateSettings({ fontSize: next });
-    showToast(next === 'large' ? 'Powiększona czcionka i większe odstępy włączone.' : 'Standardowy rozmiar czcionki.');
+    showToast(next === 'large' ? t('toast.fontLarge') : t('toast.fontNormal'));
   } else if (act === 'toggle-sound') {
     const next = !getState().settings.soundOn;
     updateSettings({ soundOn: next });
-    showToast(next ? 'Dźwięki efektów włączone.' : 'Dźwięki efektów wyciszone.');
+    showToast(next ? t('toast.soundOn') : t('toast.soundOff'));
   } else if (act === 'peek-pl') {
     actionEl.closest('.pl-peek')?.classList.toggle('is-revealed');
   } else if (act === 'start-quick-round') {
@@ -453,3 +488,18 @@ subscribe(syncChrome);
 syncChrome();
 window.addEventListener('hashchange', route);
 route();
+
+// Safety net: if another module changes uiLang, keep shell in sync
+onLangChange(() => {
+  applyStaticI18n();
+  syncChrome();
+});
+
+// ——— PWA: register service worker (Phase 1) ———
+if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./sw.js').catch(() => {
+      /* offline mode unavailable — app still works online */
+    });
+  });
+}

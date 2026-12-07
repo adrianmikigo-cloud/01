@@ -6,6 +6,7 @@ import { playCorrect, playWrong, playFanfare } from '../core/sound.js';
 import { computeSpellingDiff, normalizeAnswer } from '../core/diff.js';
 import { normalizeMathAnswer } from '../core/math-utils.js';
 import { recordAnswer } from '../core/store.js';
+import { t } from '../core/i18n.js';
 
 const UMLAUTS = ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'];
 const NUM_KEYS = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', ',', ':'];
@@ -14,7 +15,7 @@ function formatSentence(raw) {
   const escaped = escapeHtml(raw || '');
   return escaped
     .replace(/\[([^\]]+)\]/g, '<span class="mark-word">$1</span>')
-    .replace(/___/g, '<span class="quiz-blank" aria-label="luka">&nbsp;&nbsp;&nbsp;&nbsp;</span>');
+    .replace(/___/g, `<span class="quiz-blank" aria-label="${escapeHtml(t('quiz.blank'))}">&nbsp;&nbsp;&nbsp;&nbsp;</span>`);
 }
 
 function renderDiffHtml(userVal, targetVal) {
@@ -23,8 +24,8 @@ function renderDiffHtml(userVal, targetVal) {
     .map((op) => {
       const ch = op.ch === ' ' ? '&nbsp;' : escapeHtml(op.ch);
       if (op.type === 'ok') return `<span class="diff-ch diff-ch--ok">${ch}</span>`;
-      if (op.type === 'bad') return `<span class="diff-ch diff-ch--bad" title="Zbędna lub błędna litera">${ch}</span>`;
-      return `<span class="diff-ch diff-ch--miss" title="Brakująca litera">${ch}</span>`;
+      if (op.type === 'bad') return `<span class="diff-ch diff-ch--bad" title="${escapeHtml(t('quiz.letterWrong'))}">${ch}</span>`;
+      return `<span class="diff-ch diff-ch--miss" title="${escapeHtml(t('quiz.letterMissing'))}">${ch}</span>`;
     })
     .join('');
 }
@@ -36,7 +37,7 @@ export function mountExerciseSession(container, config) {
     titlePl,
     items,
     backHash = '#home',
-    backLabel = 'Zurück',
+    backLabel = t('common.back'),
     onFinish,
     onToast,
     onConfetti,
@@ -74,30 +75,30 @@ export function mountExerciseSession(container, config) {
 
     if (item.type === 'diktat') {
       bodyHtml = `
-        <h2 class="quiz-prompt">Hör genau zu und schreibe richtig auf!</h2>
-        ${renderPlHint('Posłuchaj uważnie (normalnie lub wolno) i wpisz poprawnie. Pamiętaj o wielkich literach, rodzajniku i kropce w zdaniach!')}
+        <h2 class="quiz-prompt">${escapeHtml(t('quiz.diktatPrompt'))}</h2>
+        ${renderPlHint(t('quiz.diktatHint'))}
         <div class="diktat-stage">
           <div class="diktat-stage__btns">
             <button type="button" class="btn btn--primary" id="btnDiktatNormal">
-              ${icons.speaker(19)} <span>Anhören (normal)</span>
+              ${icons.speaker(19)} <span>${escapeHtml(t('quiz.diktatNormal'))}</span>
             </button>
             <button type="button" class="btn btn--secondary" id="btnDiktatSlow">
-              ${icons.snail(18)} <span>Langsam · Wolno</span>
+              ${icons.snail(18)} <span>${escapeHtml(t('quiz.diktatSlow'))}</span>
             </button>
           </div>
           <div class="row" style="justify-content:center">
             <button type="button" class="btn btn--sm btn--soft" id="btnDiktatSilben">
-              ${session.showSilben ? 'Silben verstecken' : '〰️ Schwing-Tipp (sylaby)'}
+              ${session.showSilben ? escapeHtml(t('quiz.diktatSilbenHide')) : escapeHtml(t('quiz.diktatSilbenShow'))}
             </button>
             <button type="button" class="btn btn--sm btn--secondary" id="btnDiktatPl">
-              ${session.showPlDiktat ? 'PL ukryj' : 'PL podpowiedź'}
+              ${session.showPlDiktat ? escapeHtml(t('quiz.diktatPlHide')) : escapeHtml(t('quiz.diktatPlShow'))}
             </button>
           </div>
-          ${session.showSilben ? `<div class="diktat-hint">${escapeHtml(item.silben.replace(/[A-Za-zÄÖÜäöüß]/g, (c, i, str) => (i === 0 || str[i - 1] === ' ' ? c : '•')))} · (${item.silben.split(/[\s-]+/).length} części)</div>` : ''}
+          ${session.showSilben ? `<div class="diktat-hint">${escapeHtml(item.silben.replace(/[A-Za-zÄÖÜäöüß]/g, (c, i, str) => (i === 0 || str[i - 1] === ' ' ? c : '•')))} · ${escapeHtml(t('quiz.partsCount', { N: item.silben.split(/[\s-]+/).length }))}</div>` : ''}
           ${session.showPlDiktat ? `<div class="diktat-hint">PL: ${escapeHtml(item.hintPl)}</div>` : ''}
         </div>
         <div class="answer-input-wrap">
-          <label class="sr-only" for="quizTextInput">Deine Schreibweise</label>
+          <label class="sr-only" for="quizTextInput">${escapeHtml(t('quiz.yourSpelling'))}</label>
           <input
             id="quizTextInput"
             class="answer-input"
@@ -106,12 +107,12 @@ export function mountExerciseSession(container, config) {
             autocorrect="off"
             autocapitalize="off"
             spellcheck="false"
-            placeholder="Schreibe hier…"
+            placeholder="${escapeHtml(t('quiz.writeHere'))}"
             value="${escapeHtml(session.userAnswer)}"
             ${session.answered ? 'disabled' : ''}
           />
-          <div class="umlaut-bar" aria-label="Niemieckie znaki specjalne">
-            <span class="umlaut-bar__lbl">Zeichen DE:</span>
+          <div class="umlaut-bar" aria-label="${escapeHtml(t('quiz.umlautAria'))}">
+            <span class="umlaut-bar__lbl">${escapeHtml(t('quiz.charsDE'))}:</span>
             ${UMLAUTS.map((u) => `<button type="button" class="umlaut-key" data-umlaut="${u}" ${session.answered ? 'disabled' : ''}>${u}</button>`).join('')}
           </div>
         </div>
@@ -125,7 +126,7 @@ export function mountExerciseSession(container, config) {
         ${item.sentence ? `
           <div class="quiz-sentence">
             <span>${formatSentence(item.sentence)}</span>
-            ${item.tts ? `<button type="button" class="tts-btn" id="btnSpeakItem" title="Vorlesen (DE)">${icons.speaker(16)} <span>DE</span></button>` : ''}
+            ${item.tts ? `<button type="button" class="tts-btn" id="btnSpeakItem" title="${escapeHtml(t('quiz.ttsTitle'))}">${icons.speaker(16)} <span>DE</span></button>` : ''}
           </div>
         ` : ''}
         <div class="options-grid ${longOpts ? 'options-grid--single' : ''}">
@@ -153,11 +154,11 @@ export function mountExerciseSession(container, config) {
         ${item.sentence ? `
           <div class="quiz-sentence">
             <span>${formatSentence(item.sentence)}</span>
-            ${item.tts ? `<button type="button" class="tts-btn" id="btnSpeakItem" title="Vorlesen (DE)">${icons.speaker(16)} <span>DE</span></button>` : ''}
+            ${item.tts ? `<button type="button" class="tts-btn" id="btnSpeakItem" title="${escapeHtml(t('quiz.ttsTitle'))}">${icons.speaker(16)} <span>DE</span></button>` : ''}
           </div>
         ` : ''}
         <div class="answer-input-wrap">
-          <label class="sr-only" for="quizTextInput">Deine Antwort</label>
+          <label class="sr-only" for="quizTextInput">${escapeHtml(t('quiz.yourAnswer'))}</label>
           <input
             id="quizTextInput"
             class="answer-input"
@@ -167,21 +168,21 @@ export function mountExerciseSession(container, config) {
             autocorrect="off"
             autocapitalize="off"
             spellcheck="false"
-            placeholder="${escapeHtml(item.placeholder || 'Deine Antwort…')}"
+            placeholder="${escapeHtml(item.placeholder || t('quiz.answerPh'))}"
             value="${escapeHtml(session.userAnswer)}"
             ${session.answered ? 'disabled' : ''}
           />
           ${isNum
             ? `
-              <div class="umlaut-bar" aria-label="Cyfry i znaki matematyczne">
-                <span class="umlaut-bar__lbl">Ziffern:</span>
+              <div class="umlaut-bar" aria-label="${escapeHtml(t('quiz.numKeysAria'))}">
+                <span class="umlaut-bar__lbl">${escapeHtml(t('quiz.digits'))}:</span>
                 ${NUM_KEYS.map((k) => `<button type="button" class="umlaut-key" data-umlaut="${k}" ${session.answered ? 'disabled' : ''}>${k}</button>`).join('')}
-                <button type="button" class="umlaut-key" data-backspace="1" aria-label="Usuń znak" ${session.answered ? 'disabled' : ''}>⌫</button>
+                <button type="button" class="umlaut-key" data-backspace="1" aria-label="${escapeHtml(t('quiz.deleteChar'))}" ${session.answered ? 'disabled' : ''}>⌫</button>
               </div>
             `
             : `
-              <div class="umlaut-bar" aria-label="Niemieckie znaki specjalne">
-                <span class="umlaut-bar__lbl">Zeichen DE:</span>
+              <div class="umlaut-bar" aria-label="${escapeHtml(t('quiz.umlautAria'))}">
+                <span class="umlaut-bar__lbl">${escapeHtml(t('quiz.charsDE'))}:</span>
                 ${UMLAUTS.map((u) => `<button type="button" class="umlaut-key" data-umlaut="${u}" ${session.answered ? 'disabled' : ''}>${u}</button>`).join('')}
               </div>
             `}
@@ -195,7 +196,7 @@ export function mountExerciseSession(container, config) {
                 `<button type="button" class="word-tile word-tile--placed" data-tile-remove="${pos}" ${session.answered ? 'disabled' : ''}>${escapeHtml(item.tiles[ti])}</button>`
             )
             .join('') + (item.punctuation ? `<span style="font-family:var(--font-display);font-weight:700;font-size:1.35rem;color:var(--theme-dark)">${escapeHtml(item.punctuation)}</span>` : '')
-        : `<span class="tile-zone__placeholder">Klicke die Wortkarten unten in der richtigen Reihenfolge an… / Klikaj klocki poniżej</span>`;
+        : `<span class="tile-zone__placeholder">${escapeHtml(t('quiz.tilePlaceholder'))}</span>`;
 
       bodyHtml = `
         <h2 class="quiz-prompt">${escapeHtml(item.promptDe)}</h2>
@@ -203,15 +204,15 @@ export function mountExerciseSession(container, config) {
         ${item.sentence ? `
           <div class="quiz-sentence">
             <span class="small muted">${escapeHtml(item.sentence)}</span>
-            ${item.tts ? `<button type="button" class="tts-btn" id="btnSpeakItem" title="Vorlesen (DE)">${icons.speaker(16)} <span>DE</span></button>` : ''}
+            ${item.tts ? `<button type="button" class="tts-btn" id="btnSpeakItem" title="${escapeHtml(t('quiz.ttsTitle'))}">${icons.speaker(16)} <span>DE</span></button>` : ''}
           </div>
         ` : ''}
-        <div class="tile-zone" aria-label="Ułożone zdanie">${placedHtml}</div>
-        <div class="tile-bank" aria-label="Dostępne klocki">
+        <div class="tile-zone" aria-label="${escapeHtml(t('quiz.sentenceAria'))}">${placedHtml}</div>
+        <div class="tile-bank" aria-label="${escapeHtml(t('quiz.tilesAria'))}">
           ${item.tiles
-            .map((t, i) => {
+            .map((tile, i) => {
               const used = session.selectedTiles.includes(i);
-              return `<button type="button" class="word-tile ${used ? 'is-used' : ''}" data-tile-add="${i}" ${session.answered || used ? 'disabled' : ''}>${escapeHtml(t)}</button>`;
+              return `<button type="button" class="word-tile ${used ? 'is-used' : ''}" data-tile-add="${i}" ${session.answered || used ? 'disabled' : ''}>${escapeHtml(tile)}</button>`;
             })
             .join('')}
         </div>
@@ -225,11 +226,11 @@ export function mountExerciseSession(container, config) {
       feedbackHtml = `
         <div class="feedback ${session.lastOk ? 'feedback--ok' : 'feedback--err'}" role="alert">
           <div class="feedback__title">
-            ${session.lastOk ? '★ Super! Richtig gelöst!' : 'Fast! Schau dir die Lösung genau an:'}
+            ${escapeHtml(session.lastOk ? t('quiz.feedbackOk') : t('quiz.feedbackBad'))}
           </div>
-          ${!session.lastOk ? `<div><strong>Lösung:</strong> <code>${escapeHtml(target)}</code></div>` : ''}
-          ${showDiff ? `<div><span class="small">Porównanie liter (żółte = brakuje, przekreślone = do poprawy):</span><div class="diff-box">${renderDiffHtml(session.userAnswer, target)}</div></div>` : ''}
-          ${item.type === 'diktat' ? `<div class="small">Sylaby: <strong>${escapeHtml(item.silben)}</strong> · PL: ${escapeHtml(item.hintPl)}</div>` : ''}
+          ${!session.lastOk ? `<div><strong>${escapeHtml(t('quiz.solution'))}:</strong> <code>${escapeHtml(target)}</code></div>` : ''}
+          ${showDiff ? `<div><span class="small">${escapeHtml(t('quiz.diffHint'))}</span><div class="diff-box">${renderDiffHtml(session.userAnswer, target)}</div></div>` : ''}
+          ${item.type === 'diktat' ? `<div class="small">${escapeHtml(t('quiz.sylbenLabel'))}: <strong>${escapeHtml(item.silben)}</strong> · PL: ${escapeHtml(item.hintPl)}</div>` : ''}
           ${item.explainDe ? `<div>${escapeHtml(item.explainDe)}</div>` : ''}
           ${item.explainPl ? `<div class="pl-hint small">${escapeHtml(item.explainPl)}</div>` : ''}
         </div>
@@ -271,15 +272,15 @@ export function mountExerciseSession(container, config) {
             <div class="quiz-footer">
               <div>
                 ${item.type === 'tiles' && !session.answered && session.selectedTiles.length > 0
-                  ? `<button type="button" class="btn btn--secondary btn--sm" id="btnResetTiles">${icons.rotate(15)} <span>Leeren</span></button>`
+                  ? `<button type="button" class="btn btn--secondary btn--sm" id="btnResetTiles">${icons.rotate(15)} <span>${escapeHtml(t('quiz.clear'))}</span></button>`
                   : ''}
               </div>
               <div class="row">
                 ${!session.answered && item.type !== 'mc'
-                  ? `<button type="button" class="btn btn--primary" id="btnCheck" ${canCheck ? '' : 'disabled'}>${icons.check(18)} <span>Prüfen · Sprawdź</span></button>`
+                  ? `<button type="button" class="btn btn--primary" id="btnCheck" ${canCheck ? '' : 'disabled'}>${icons.check(18)} <span>${escapeHtml(t('common.check'))}</span></button>`
                   : ''}
                 ${session.answered
-                  ? `<button type="button" class="btn ${session.lastOk ? 'btn--ok' : 'btn--primary'}" id="btnNext"><span>${session.idx + 1 === items.length ? 'Ergebnis · Wynik' : 'Weiter · Dalej'}</span> ${icons.arrowRight(18)}</button>`
+                  ? `<button type="button" class="btn ${session.lastOk ? 'btn--ok' : 'btn--primary'}" id="btnNext"><span>${session.idx + 1 === items.length ? escapeHtml(t('common.result')) : escapeHtml(t('common.next'))}</span> ${icons.arrowRight(18)}</button>`
                   : ''}
               </div>
             </div>
@@ -488,17 +489,17 @@ export function mountExerciseSession(container, config) {
     container.innerHTML = `
       <div class="container view-enter" data-heft="${heft}">
         <div class="card summary-card">
-          <div class="summary-stars" aria-label="Zdobyto ${stars} z 3 gwiazdek">
+          <div class="summary-stars" aria-label="${escapeHtml(t('quiz.starsWon', { N: stars }))}">
             ${[1, 2, 3].map((n) => `<span class="${n <= stars ? '' : 'is-dim'}">★</span>`).join('')}
           </div>
           <div class="summary-score">${session.correct} / ${total} (${pct}%)</div>
-          <h2>${pct >= 90 ? 'Fantastisch! Vollprofi!' : pct >= 70 ? 'Super gemacht!' : pct >= 40 ? 'Guter Anfang – weiter so!' : 'Übung macht den Meister!'}</h2>
+          <h2>${escapeHtml(pct >= 90 ? t('quiz.super') : pct >= 70 ? t('quiz.wellDone') : pct >= 40 ? t('quiz.goodStart') : t('quiz.practiceMore'))}</h2>
           <p class="muted mt-1">
             ${escapeHtml(titleDe)} ${titlePl ? `· ${escapeHtml(titlePl)}` : ''}
           </p>
           ${extraHtml || ''}
           <div class="row mt-3" style="justify-content:center">
-            <button type="button" class="btn btn--primary" id="btnRetry">${icons.rotate(17)} <span>Nochmal üben</span></button>
+            <button type="button" class="btn btn--primary" id="btnRetry">${icons.rotate(17)} <span>${escapeHtml(t('quiz.again'))}</span></button>
             <a href="${backHash}" class="btn btn--secondary">${icons.arrowLeft(17)} <span>${escapeHtml(backLabel)}</span></a>
           </div>
         </div>

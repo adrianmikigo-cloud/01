@@ -1,0 +1,42 @@
+{
+  "name": "Deutsch & Mathe 4 · Lernstudio (Flex & Flora / Flo 4 DE ↔ PL)",
+  "short_name": "Deutsch 4",
+  "description": "Interaktywna aplikacja DE↔PL dla 4. klasy Grundschule: Deutsch (Flex und Flora 4) i Mathematik (Flex und Flo 4) — quizy, dyktando TTS, fiszki i portfolio.",
+  "lang": "pl",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FAF7F0",
+  "theme_color": "#FAF7F0",
+  "categories": [
+    "education",
+    "kids"
+  ],
+  "icons": [
+    {
+      "src": "./assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

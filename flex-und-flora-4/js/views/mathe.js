@@ -7,6 +7,7 @@ import { getState, recordAnswer, recordKopfrechnenComplete } from '../core/store
 import { icons, escapeHtml, renderPlHint } from '../core/icons.js';
 import { speakGerman, stopSpeaking } from '../core/speech.js';
 import { playCorrect, playWrong, playFanfare } from '../core/sound.js';
+import { t } from '../core/i18n.js';
 
 const PLACES = [
   { key: 'M', label: 'M', nameDe: 'Million', namePl: 'Milion', val: 1_000_000, max: 1 },
@@ -72,24 +73,24 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
       <div class="container view-enter" data-heft="mathe">
         <div class="heft-banner math-grid-bg">
           <div>
-            <a href="#home" class="heft-banner__crumb">${icons.arrowLeft(15)} <span>Start · Alle Fächer</span></a>
-            <h1 class="heft-banner__title">Mathematik 4 · Flex &amp; Flo Companion</h1>
+            <a href="#home" class="heft-banner__crumb">${icons.arrowLeft(15)} <span>${escapeHtml(t('mathe.crumb'))}</span></a>
+            <h1 class="heft-banner__title">${escapeHtml(t('mathe.title'))}</h1>
             <p class="muted mt-1">
-              Zahlenraum bis 1 000 000, schriftliches Rechnen, Geometrie, Größen, Kopfrechnen-Blitz und Stellenwerttafel.
-              ${renderPlHint('Dział matematyki dla 4. klasy Grundschule (DE↔PL): 6 tematów, 36 zadań z rysunkami SVG, nieskończony trener rachunku pamięciowego, tabela pozycyjna z lektorem DE i przelicznik jednostek.')}
+              ${escapeHtml(t('mathe.desc'))}
+              ${renderPlHint(t('mathe.descHint'))}
             </p>
           </div>
           <div class="heft-banner__meta">
             <span class="stat-pill"><span class="stat-pill__icon">★</span> ${earnedStars} / ${totalStars}</span>
-            <button type="button" class="btn btn--primary" id="btnMatheMix">${icons.spark(18)} <span>Mathe-Mix (6)</span></button>
+            <button type="button" class="btn btn--primary" id="btnMatheMix">${icons.spark(18)} <span>${escapeHtml(t('mathe.mix'))}</span></button>
           </div>
         </div>
 
-        <div class="pill-tabs" style="margin-bottom:1.2rem" role="tablist" aria-label="Narzędzia matematyki">
-          <button type="button" class="pill-tab ${tab === 'themen' ? 'is-active' : ''}" data-mtab="themen">📘 Themen (6)</button>
-          <button type="button" class="pill-tab ${tab === 'blitz' ? 'is-active' : ''}" data-mtab="blitz">⚡ Kopfrechnen-Blitz</button>
-          <button type="button" class="pill-tab ${tab === 'tafel' ? 'is-active' : ''}" data-mtab="tafel">🔢 Stellenwerttafel</button>
-          <button type="button" class="pill-tab ${tab === 'einheiten' ? 'is-active' : ''}" data-mtab="einheiten">📏 Einheiten-Rechner</button>
+        <div class="pill-tabs" style="margin-bottom:1.2rem" role="tablist" aria-label="${escapeHtml(t('mathe.toolsAria'))}">
+          <button type="button" class="pill-tab ${tab === 'themen' ? 'is-active' : ''}" data-mtab="themen">${escapeHtml(t('mathe.tabThemen'))}</button>
+          <button type="button" class="pill-tab ${tab === 'blitz' ? 'is-active' : ''}" data-mtab="blitz">${escapeHtml(t('mathe.tabBlitz'))}</button>
+          <button type="button" class="pill-tab ${tab === 'tafel' ? 'is-active' : ''}" data-mtab="tafel">${escapeHtml(t('mathe.tabTafel'))}</button>
+          <button type="button" class="pill-tab ${tab === 'einheiten' ? 'is-active' : ''}" data-mtab="einheiten">${escapeHtml(t('mathe.tabEinheiten'))}</button>
         </div>
 
         ${tab === 'themen' ? renderThemen(st) : ''}
@@ -106,20 +107,20 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
     const activeRule = openRuleId ? MATHE_UNITS.find((u) => u.id === openRuleId) : null;
     return `
       <div class="row-between">
-        <div class="pill-tabs" aria-label="Filtr poziomu trudności">
+        <div class="pill-tabs" aria-label="${escapeHtml(t('heft.filterAria'))}">
           ${[
-            { v: 'all', l: 'Alle Niveaus (I–III)' },
-            { v: '1', l: '● I · Basis' },
-            { v: '2', l: '●● II · Standard' },
-            { v: '3', l: '●●● III · Knobel' },
+            { v: 'all', l: t('common.niveauAll') },
+            { v: '1', l: t('mathe.niv1') },
+            { v: '2', l: t('mathe.niv2') },
+            { v: '3', l: t('mathe.niv3') },
           ]
             .map(
               (f) =>
-                `<button type="button" class="btn btn--sm ${String(niveauFilter) === f.v ? 'btn--primary' : 'btn--secondary'}" data-mniv="${f.v}">${f.l}</button>`
+                `<button type="button" class="btn btn--sm ${String(niveauFilter) === f.v ? 'btn--primary' : 'btn--secondary'}" data-mniv="${f.v}">${escapeHtml(f.l)}</button>`
             )
             .join('')}
         </div>
-        <a href="#fiszki/mathe" class="btn btn--sm btn--secondary">${icons.fiszki(15)} <span>Słowniczek Mathe DE↔PL</span></a>
+        <a href="#fiszki/mathe" class="btn btn--sm btn--secondary">${icons.fiszki(15)} <span>${escapeHtml(t('mathe.glossaryBtn'))}</span></a>
       </div>
 
       ${activeRule
@@ -127,14 +128,14 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
           <section class="regel-card mt-2" aria-label="${escapeHtml(activeRule.rule.titleDe)}">
             <div class="regel-card__head">
               <div>
-                <span class="regel-card__badge">${icons.bulb(14)} ${escapeHtml(activeRule.code)} · Merkkasten</span>
+                <span class="regel-card__badge">${icons.bulb(14)} ${escapeHtml(t('heft.ruleBadge', { C: activeRule.code }))}</span>
                 <h3 class="mt-1">${escapeHtml(activeRule.rule.titleDe)}</h3>
                 ${renderPlHint(activeRule.rule.titlePl)}
               </div>
               <div class="row">
-                <button type="button" class="tts-btn" id="btnSpeakMatheRule">${icons.speaker(16)} <span>Vorlesen</span></button>
-                <button type="button" class="btn btn--primary btn--sm" data-start-munit="${activeRule.id}">Jetzt üben →</button>
-                <button type="button" class="btn btn--secondary btn--sm" id="btnCloseMRule" aria-label="Zamknij">✕</button>
+                <button type="button" class="tts-btn" id="btnSpeakMatheRule">${icons.speaker(16)} <span>${escapeHtml(t('common.listen'))}</span></button>
+                <button type="button" class="btn btn--primary btn--sm" data-start-munit="${activeRule.id}">${escapeHtml(t('common.nowPractice'))}</button>
+                <button type="button" class="btn btn--secondary btn--sm" id="btnCloseMRule" aria-label="${escapeHtml(t('common.close'))}">✕</button>
               </div>
             </div>
             <ul class="regel-list">
@@ -158,18 +159,18 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
             <article class="unit-card">
               <div class="unit-card__head">
                 <span class="unit-card__code">${escapeHtml(u.code)}</span>
-                <span class="unit-card__stars" title="Najlepszy wynik: ${prog.bestPct}%">${starsStr}</span>
+                <span class="unit-card__stars" title="${escapeHtml(t('heft.bestTitle', { N: prog.bestPct }))}">${starsStr}</span>
               </div>
               <h2 class="unit-card__title">${escapeHtml(u.titleDe)}</h2>
               <p class="unit-card__desc">
                 ${renderPlHint(u.titlePl + ' · ' + u.descPl)}
                 <span class="small muted" style="display:block;margin-top:0.3rem">
-                  ${count} ${count === 1 ? 'Aufgabe' : 'Aufgaben'}${prog.bestPct ? ` · Bestwert: <strong>${prog.bestPct}%</strong>` : ''}
+                  ${count === 1 ? escapeHtml(t('heft.taskCount', { N: count })) : escapeHtml(t('heft.tasksCount', { N: count }))}${prog.bestPct ? `${escapeHtml(t('heft.bestPct'))}<strong>${prog.bestPct}%</strong>` : ''}
                 </span>
               </p>
               <div class="unit-card__actions">
-                <button type="button" class="btn btn--soft btn--sm" data-mrule="${u.id}">${icons.bulb(15)} <span>Regel</span></button>
-                <button type="button" class="btn btn--primary btn--sm" data-start-munit="${u.id}" ${count === 0 ? 'disabled' : ''}><span>Üben</span> ${icons.arrowRight(15)}</button>
+                <button type="button" class="btn btn--soft btn--sm" data-mrule="${u.id}">${icons.bulb(15)} <span>${escapeHtml(t('common.rule'))}</span></button>
+                <button type="button" class="btn btn--primary btn--sm" data-start-munit="${u.id}" ${count === 0 ? 'disabled' : ''}><span>${escapeHtml(t('common.practice'))}</span> ${icons.arrowRight(15)}</button>
               </div>
             </article>
           `;
@@ -178,14 +179,14 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
 
       <div class="diktat-banner" style="border-color:var(--mathe-border);background:linear-gradient(135deg,#f1fbfd,#e6f7fa)">
         <div>
-          <h3>⚡ Chcesz poćwiczyć tabliczkę i szybkie liczenie?</h3>
+          <h3>${escapeHtml(t('mathe.ctaH'))}</h3>
           <p class="muted small mt-1">
-            Uruchom <strong>Kopfrechnen-Blitz</strong> (świeże, losowe zadania z klawiaturą dotykową) albo sprawdź, jak czytać liczby do 1 000 000 po niemiecku w <strong>Stellenwerttafel</strong>!
+            ${t('mathe.ctaP')}
           </p>
         </div>
         <div class="row">
-          <button type="button" class="btn btn--primary btn--sm" data-mtab="blitz">⚡ Kopfrechnen-Blitz</button>
-          <button type="button" class="btn btn--secondary btn--sm" data-mtab="tafel">🔢 Stellenwerttafel</button>
+          <button type="button" class="btn btn--primary btn--sm" data-mtab="blitz">${escapeHtml(t('mathe.tabBlitz'))}</button>
+          <button type="button" class="btn btn--secondary btn--sm" data-mtab="tafel">${escapeHtml(t('mathe.tabTafel'))}</button>
         </div>
       </div>
     `;
@@ -198,44 +199,44 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
         <div class="card p-card math-grid-bg" style="max-width:720px;margin-inline:auto">
           <div class="row-between">
             <div>
-              <h2>⚡ Kopfrechnen-Blitz (10 zadań)</h2>
-              ${renderPlHint('Nieskończony generator rachunku pamięciowego — za każdym razem nowe przykłady!')}
+              <h2>${escapeHtml(t('mathe.blitzH'))}</h2>
+              ${renderPlHint(t('mathe.blitzHint'))}
             </div>
-            <span class="strategy-chip">Serii ukończonych: ${st.stats.kopfrechnenDone || 0}</span>
+            <span class="strategy-chip">${escapeHtml(t('mathe.blitzDone', { N: st.stats.kopfrechnenDone || 0 }))}</span>
           </div>
 
           <div class="stack mt-3">
             <div>
-              <div class="small" style="font-weight:800;margin-bottom:0.4rem">1. Działania (Rechenart):</div>
+              <div class="small" style="font-weight:800;margin-bottom:0.4rem">${escapeHtml(t('mathe.blitzStep1'))}</div>
               <div class="pill-tabs">
                 ${[
-                  { v: 'mix', l: '🎲 Alles gemischt' },
-                  { v: 'addsub', l: '+ / − Plus & Minus' },
-                  { v: 'mul', l: '· Mal (Einmaleins)' },
-                  { v: 'div', l: ': Geteilt' },
-                  { v: 'pvs', l: '⭐ Punkt vor Strich' },
+                  { v: 'mix', l: t('mathe.blitzMix') },
+                  { v: 'addsub', l: t('mathe.blitzAddSub') },
+                  { v: 'mul', l: t('mathe.blitzMul') },
+                  { v: 'div', l: t('mathe.blitzDiv') },
+                  { v: 'pvs', l: t('mathe.blitzPvs') },
                 ]
-                  .map((m) => `<button type="button" class="btn btn--sm ${blitzMode === m.v ? 'btn--primary' : 'btn--secondary'}" data-bmode="${m.v}">${m.l}</button>`)
+                  .map((m) => `<button type="button" class="btn btn--sm ${blitzMode === m.v ? 'btn--primary' : 'btn--secondary'}" data-bmode="${m.v}">${escapeHtml(m.l)}</button>`)
                   .join('')}
               </div>
             </div>
 
             <div>
-              <div class="small" style="font-weight:800;margin-bottom:0.4rem">2. Poziom (Niveau):</div>
+              <div class="small" style="font-weight:800;margin-bottom:0.4rem">${escapeHtml(t('mathe.blitzStep2'))}</div>
               <div class="pill-tabs">
                 ${[
-                  { v: 1, l: '● I · Basis (do 100 / małe 1×1)' },
-                  { v: 2, l: '●● II · Standard (do 1 000 / dziesiątki)' },
-                  { v: 3, l: '●●● III · Profi (tysiące / 12–24 · n)' },
+                  { v: 1, l: t('mathe.blitzLvl1') },
+                  { v: 2, l: t('mathe.blitzLvl2') },
+                  { v: 3, l: t('mathe.blitzLvl3') },
                 ]
-                  .map((l) => `<button type="button" class="btn btn--sm ${blitzLevel === l.v ? 'btn--primary' : 'btn--secondary'}" data-blvl="${l.v}">${l.l}</button>`)
+                  .map((l) => `<button type="button" class="btn btn--sm ${blitzLevel === l.v ? 'btn--primary' : 'btn--secondary'}" data-blvl="${l.v}">${escapeHtml(l.l)}</button>`)
                   .join('')}
               </div>
             </div>
           </div>
 
           <div class="mt-3">
-            <button type="button" class="btn btn--primary btn--lg" id="btnStartBlitz">${icons.spark(19)} <span>Start! · 10 Aufgaben</span></button>
+            <button type="button" class="btn btn--primary btn--lg" id="btnStartBlitz">${icons.spark(19)} <span>${escapeHtml(t('mathe.blitzStart'))}</span></button>
           </div>
         </div>
       `;
@@ -252,11 +253,11 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
             ${[1, 2, 3].map((n) => `<span class="${n <= stars ? '' : 'is-dim'}">★</span>`).join('')}
           </div>
           <div class="summary-score">${blitzCorrect} / ${total} (${pct}%)</div>
-          <h2>${pct >= 80 ? 'Blitzschnell gerechnet!' : 'Super trainiert!'}</h2>
-          <p class="muted mt-1">Najdłuższa seria bez błędu (Combo): <strong>${blitzBestCombo} 🔥</strong></p>
+          <h2>${escapeHtml(pct >= 80 ? t('mathe.blitzFast') : t('mathe.blitzTrained'))}</h2>
+          <p class="muted mt-1">${escapeHtml(t('mathe.blitzComboBest'))} <strong>${blitzBestCombo} 🔥</strong></p>
           <div class="row mt-3" style="justify-content:center">
-            <button type="button" class="btn btn--primary" id="btnReplayBlitz">${icons.rotate(17)} <span>Neue 10 Aufgaben!</span></button>
-            <button type="button" class="btn btn--secondary" id="btnLobbyBlitz">Ustawienia</button>
+            <button type="button" class="btn btn--primary" id="btnReplayBlitz">${icons.rotate(17)} <span>${escapeHtml(t('mathe.blitzReplay'))}</span></button>
+            <button type="button" class="btn btn--secondary" id="btnLobbyBlitz">${escapeHtml(t('mathe.blitzSettings'))}</button>
           </div>
         </div>
       `;
@@ -268,7 +269,7 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
     return `
       <div class="quiz-wrap">
         <div class="quiz-topbar">
-          <button type="button" class="btn btn--secondary btn--sm" id="btnLobbyBlitz">${icons.arrowLeft(15)} <span>Stopp</span></button>
+          <button type="button" class="btn btn--secondary btn--sm" id="btnLobbyBlitz">${icons.arrowLeft(15)} <span>${escapeHtml(t('mathe.blitzStop'))}</span></button>
           <div class="progress-bar"><div class="progress-bar__fill" style="width:${pct}%"></div></div>
           <span class="quiz-counter">${blitzIdx + 1} / ${blitzItems.length}</span>
         </div>
@@ -276,14 +277,14 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
         <div class="card p-card math-grid-bg" style="text-align:center">
           <div class="row-between" style="margin-bottom:0.75rem">
             <span class="strategy-chip">✓ ${blitzCorrect}</span>
-            <span class="strategy-chip" style="background:#fff6e5;color:#945504;border-color:#f7d79d">🔥 Combo: ${blitzCombo}</span>
+            <span class="strategy-chip" style="background:#fff6e5;color:#945504;border-color:#f7d79d">${escapeHtml(t('mathe.blitzCombo', { N: blitzCombo }))}</span>
             <button type="button" class="tts-btn" id="btnSpeakBlitz">${icons.speaker(15)} <span>DE</span></button>
           </div>
 
           <div class="blitz-expr" aria-live="polite">${escapeHtml(q.expr)} = <span class="blitz-expr__ans">${blitzInput ? escapeHtml(blitzInput) : '?'}</span></div>
 
           <div style="max-width:300px;margin:0.85rem auto 0">
-            <label class="sr-only" for="blitzField">Ergebnis</label>
+            <label class="sr-only" for="blitzField">${escapeHtml(t('mathe.blitzFieldLabel'))}</label>
             <input
               id="blitzField"
               type="text"
@@ -295,7 +296,7 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
               value="${escapeHtml(blitzInput)}"
               ${blitzFeedback ? 'disabled' : ''}
             />
-            <div class="numpad mt-2" aria-label="Klawiatura numeryczna">
+            <div class="numpad mt-2" aria-label="${escapeHtml(t('mathe.numpadAria'))}">
               ${['7', '8', '9', '4', '5', '6', '1', '2', '3', 'C', '0', '⌫']
                 .map((k) => `<button type="button" class="numpad__key" data-numkey="${k}" ${blitzFeedback ? 'disabled' : ''}>${k}</button>`)
                 .join('')}
@@ -305,16 +306,16 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
           ${blitzFeedback
             ? `
               <div class="feedback ${blitzFeedback.ok ? 'feedback--ok' : 'feedback--err'}" style="text-align:left;max-width:460px;margin:1rem auto 0">
-                <div class="feedback__title">${blitzFeedback.ok ? '★ Richtig! (+1 ★)' : `Knapp! Richtig ist: ${formatDeNumber(blitzFeedback.expected)}`}</div>
+                <div class="feedback__title">${blitzFeedback.ok ? escapeHtml(t('mathe.blitzRight')) : escapeHtml(t('mathe.blitzClose', { N: formatDeNumber(blitzFeedback.expected) }))}</div>
                 <div class="small">${escapeHtml(blitzFeedback.tip)}</div>
               </div>
               <button type="button" class="btn ${blitzFeedback.ok ? 'btn--ok' : 'btn--primary'} mt-2" id="btnNextBlitz">
-                <span>${blitzIdx + 1 === blitzItems.length ? 'Ergebnis · Wynik' : 'Weiter · Dalej'}</span> ${icons.arrowRight(17)}
+                <span>${blitzIdx + 1 === blitzItems.length ? escapeHtml(t('common.result')) : escapeHtml(t('common.next'))}</span> ${icons.arrowRight(17)}
               </button>
             `
             : `
               <button type="button" class="btn btn--primary btn--lg mt-2" id="btnCheckBlitz" ${blitzInput.trim() ? '' : 'disabled'}>
-                ${icons.check(18)} <span>Prüfen · Sprawdź</span>
+                ${icons.check(18)} <span>${escapeHtml(t('common.check'))}</span>
               </button>
             `}
         </div>
@@ -329,12 +330,12 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
       <div class="card p-card math-grid-bg">
         <div class="row-between">
           <div>
-            <h2>🔢 Interaktive Stellenwerttafel (bis 1 000 000)</h2>
-            ${renderPlHint('Klikaj + / − w kolumnach, zobacz jak liczba brzmi po niemiecku i odsłuchaj ją na głos!')}
+            <h2>${escapeHtml(t('mathe.tafelH'))}</h2>
+            ${renderPlHint(t('mathe.tafelHint'))}
           </div>
           <div class="row">
-            <button type="button" class="btn btn--soft btn--sm" id="btnTafelChallenge">🎯 Zadanie: Ułóż liczbę!</button>
-            <button type="button" class="btn btn--secondary btn--sm" id="btnTafelRandom">🎲 Losuj</button>
+            <button type="button" class="btn btn--soft btn--sm" id="btnTafelChallenge">${escapeHtml(t('mathe.tafelChallenge'))}</button>
+            <button type="button" class="btn btn--secondary btn--sm" id="btnTafelRandom">${escapeHtml(t('mathe.tafelRandom'))}</button>
             <button type="button" class="btn btn--secondary btn--sm" id="btnTafelZero">0</button>
           </div>
         </div>
@@ -344,24 +345,24 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
             <div class="feedback mt-2" style="background:var(--mathe-soft);border-color:var(--mathe-border);color:var(--mathe-dark)">
               <div class="row-between">
                 <div>
-                  <strong>🎯 Baue diese Zahl! · Ułóż tę liczbę:</strong>
+                  <strong>${escapeHtml(t('mathe.tafelGoal'))}</strong>
                   <div style="font-family:var(--font-display);font-size:1.15rem;margin-top:0.2rem;word-break:break-word">
                     „${escapeHtml(numberToGerman(tafelGoal))}“
                   </div>
                 </div>
                 <div class="row">
-                  <button type="button" class="tts-btn" id="btnSpeakGoal">${icons.speaker(15)} <span>Hören</span></button>
-                  <button type="button" class="btn btn--primary btn--sm" id="btnCheckGoal">${icons.check(15)} <span>Prüfen</span></button>
+                  <button type="button" class="tts-btn" id="btnSpeakGoal">${icons.speaker(15)} <span>${escapeHtml(t('texte.listen'))}</span></button>
+                  <button type="button" class="btn btn--primary btn--sm" id="btnCheckGoal">${icons.check(15)} <span>${escapeHtml(t('common.checkShort'))}</span></button>
                   <button type="button" class="btn btn--secondary btn--sm" id="btnCancelGoal">✕</button>
                 </div>
               </div>
-              ${tafelStatus === 'ok' ? `<div style="color:var(--ok);font-weight:800;margin-top:0.35rem">★ Perfekt! Das ist genau ${formatDeNumber(tafelGoal)}! (+1 ★)</div>` : ''}
-              ${tafelStatus === 'bad' ? `<div style="color:var(--err);font-weight:800;margin-top:0.35rem">Noch nicht ganz – du hast gerade ${formatDeNumber(val)}. Probier weiter!</div>` : ''}
+              ${tafelStatus === 'ok' ? `<div style="color:var(--ok);font-weight:800;margin-top:0.35rem">${escapeHtml(t('mathe.tafelOk', { N: formatDeNumber(tafelGoal) }))}</div>` : ''}
+              ${tafelStatus === 'bad' ? `<div style="color:var(--err);font-weight:800;margin-top:0.35rem">${escapeHtml(t('mathe.tafelBad', { N: formatDeNumber(val) }))}</div>` : ''}
             </div>
           `
           : ''}
 
-        <div class="tafel-grid mt-2" role="group" aria-label="Tabela pozycyjna M do E">
+        <div class="tafel-grid mt-2" role="group" aria-label="${escapeHtml(t('mathe.tafelGridAria'))}">
           ${PLACES.map((p, i) => {
             const d = digits[i];
             const disabledForMillion = digits[0] === 1 && i > 0;
@@ -372,9 +373,9 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
                   <span>${p.nameDe}</span>
                   <span class="pl-hint" style="font-size:0.68rem">${p.namePl}</span>
                 </div>
-                <button type="button" class="tafel-col__btn" data-tinc="${i}" aria-label="Zwiększ ${p.label}" ${disabledForMillion || d >= p.max ? 'disabled' : ''}>+</button>
+                <button type="button" class="tafel-col__btn" data-tinc="${i}" aria-label="${escapeHtml(t('mathe.tafelIncAria', { L: p.label }))}" ${disabledForMillion || d >= p.max ? 'disabled' : ''}>+</button>
                 <div class="tafel-col__digit">${disabledForMillion ? 0 : d}</div>
-                <button type="button" class="tafel-col__btn" data-tdec="${i}" aria-label="Zmniejsz ${p.label}" ${disabledForMillion || d <= 0 ? 'disabled' : ''}>−</button>
+                <button type="button" class="tafel-col__btn" data-tdec="${i}" aria-label="${escapeHtml(t('mathe.tafelDecAria', { L: p.label }))}" ${disabledForMillion || d <= 0 ? 'disabled' : ''}>−</button>
                 <div class="tafel-dots" aria-hidden="true">
                   ${Array.from({ length: disabledForMillion ? 0 : d }, () => '<i></i>').join('')}
                 </div>
@@ -389,8 +390,8 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
             <div class="tafel-readout__word">${escapeHtml(wordDe)}</div>
           </div>
           <div class="row">
-            <button type="button" class="btn btn--primary" id="btnSpeakTafel">${icons.speaker(18)} <span>Zahl vorlesen (DE)</span></button>
-            <button type="button" class="btn btn--secondary" id="btnSpeakTafelSlow">${icons.snail(17)} <span>Langsam</span></button>
+            <button type="button" class="btn btn--primary" id="btnSpeakTafel">${icons.speaker(18)} <span>${escapeHtml(t('mathe.tafelSpeak'))}</span></button>
+            <button type="button" class="btn btn--secondary" id="btnSpeakTafelSlow">${icons.snail(17)} <span>${escapeHtml(t('common.listenSlow'))}</span></button>
           </div>
         </div>
       </div>
@@ -406,8 +407,8 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
 
     return `
       <div class="card p-card math-grid-bg" style="max-width:780px;margin-inline:auto">
-        <h2>📏 Einheiten-Rechner &amp; Spickzettel</h2>
-        ${renderPlHint('Wpisz liczbę i zobacz przeliczenie na wszystkie jednostki z 4. klasy!')}
+        <h2>${escapeHtml(t('mathe.convH'))}</h2>
+        ${renderPlHint(t('mathe.convHint'))}
 
         <div class="pill-tabs mt-2">
           ${UNIT_CONVERSIONS.map(
@@ -418,11 +419,11 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
 
         <div class="row mt-3">
           <div style="flex:1;min-width:160px">
-            <label class="small" style="font-weight:800" for="convInput">Wert / Liczba</label>
-            <input id="convInput" class="answer-input mt-1" inputmode="decimal" value="${escapeHtml(convVal)}" placeholder="z. B. 2,5" />
+            <label class="small" style="font-weight:800" for="convInput">${escapeHtml(t('mathe.convValueLabel'))}</label>
+            <input id="convInput" class="answer-input mt-1" inputmode="decimal" value="${escapeHtml(convVal)}" placeholder="${escapeHtml(t('mathe.convPh'))}" />
           </div>
           <div style="min-width:150px">
-            <label class="small" style="font-weight:800" for="convSelect">Einheit / Jednostka</label>
+            <label class="small" style="font-weight:800" for="convSelect">${escapeHtml(t('mathe.convUnitLabel'))}</label>
             <select id="convSelect" class="answer-input mt-1" style="padding:0.86rem 0.9rem">
               ${cat.units.map((u) => `<option value="${u.key}" ${u.key === baseUnit.key ? 'selected' : ''}>${escapeHtml(u.label)}</option>`).join('')}
             </select>
@@ -445,7 +446,7 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
         </div>
 
         <div class="regel-card mt-3" style="margin-bottom:0">
-          <strong>💡 Merkregel:</strong> ${escapeHtml(cat.tip)}
+          <strong>${escapeHtml(t('mathe.merkregel'))}</strong> ${escapeHtml(cat.tip)}
         </div>
       </div>
     `;
@@ -481,7 +482,7 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
         playFanfare();
         onConfetti?.();
       }
-      if (res.bonus) onToast?.(`Kopfrechnen-Blitz ukończony! Bonus +${res.bonus} ★!`, 'ok');
+      if (res.bonus) onToast?.(t('mathe.blitzDoneToast', { N: res.bonus }), 'ok');
     }
     render();
   }

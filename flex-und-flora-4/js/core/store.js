@@ -1,5 +1,7 @@
 // LocalStorage state store with daily goal, streak, unit mastery, flashcards, saved texts, backup/restore
 
+import { t } from './i18n.js';
+
 const STORAGE_KEY = 'deutsch4_lernstudio_v1';
 
 function todayKey() {
@@ -24,7 +26,8 @@ export function createDefaultState() {
     version: 1,
     studentName: '',
     settings: {
-      langMode: 'bilingual', // 'bilingual' | 'de'
+      langMode: 'bilingual', // 'bilingual' | 'de' — widoczność polskich podpowiedzi treści
+      uiLang: 'pl',          // 'pl' | 'de' | 'en' — język interfejsu (menu, przyciski, komunikaty)
       fontSize: 'normal',    // 'normal' | 'large'
       soundOn: true,
       dailyGoal: 10,
@@ -253,7 +256,7 @@ export function exportProgressJson() {
 export function importProgressJson(raw) {
   const parsed = JSON.parse(raw);
   if (!parsed || typeof parsed !== 'object' || !parsed.stats) {
-    throw new Error('Nieprawidłowy plik kopii zapasowej.');
+    throw new Error(t('store.badBackup'));
   }
   const base = createDefaultState();
   state = {
