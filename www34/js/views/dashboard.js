@@ -1,359 +1,404 @@
 /* ==========================================================================
-   www34 — Widok: Pulpit (poranny brief, następna wizyta, KPI, pilne zadania)
+   www34 — Widok: Pulpit dnia (multi-branżowy v2 z KPI, sparkline, kampaniami)
    ========================================================================== */
 
 import {
-  TASK_TYPES, checkInVisit, clientAddress,
-  getClient, getMonthStats, getNextVisit, getState, getTaskBuckets,
-  getVisitsByDate, toggleTask,
+  bumpCampaign, checkInVisit, clientAddress, getActiveDomain, getClient,
+  getMonthStats, getNextVisit, getSmartVisitRecommendations, getState,
+  getTaskBuckets, getVisitsByDate, toggleTask,
 } from '../store.js';
+import { salesBarChart, sparklineChart } from '../charts.js';
 import {
-  addMonths, clamp, diffDays, escapeHtml, formatCompactPLN, formatDateFull,
-  formatMonthYear, formatPLN, formatPct, icon, mapsUrl, telHref, todayISO,
+  addMonthsKey, clamp, escapeHtml, formatCompactPLN, formatDateShort,
+  formatElapsed, formatMonthShort, formatMonthYear, formatPLN, formatPct,
+  greetingPL, icon, mapsUrl, scoreTone, telHref, todayISO,
 } from '../utils.js';
 import {
-  openClientDetail, openOrderForm, openTaskForm, openVisitForm, openVisitReport,
+  openClientDetail, openDomainSwitcherModal, openOrderForm,
+  openTaskForm, openVisitForm, openVisitReport,
 } from '../forms.js';
 import { showToast } from '../modals.js';
 
-let demoNoticeDismissed = false;
-
-function greeting() {
-  const h = new Date().getHours();
-  if (h < 10) return 'Dzień dobry';
-  if (h < 17) return 'Miłego dnia w trasie';
-  return 'Dobry wieczór';
-}
-
-function nextVisitCard(next) {
-  if (!next) {
-    return `
-      <section class="next-visit" aria-label="Następna wizyta">
-        <div class="next-visit__eyebrow">${icon('route')} Plan wizyt</div>
-        <div class="next-visit__main">
-          <div>
-            <div class="next-visit__time" style="font-size:22px">Brak zaplanowanych wizyt</div>
-            <div class="next-visit__meta">Dodaj przystanki do trasy, aby mieć plan dnia pod ręką.</div>
-          </div>
-        </div>
-        <div class="next-visit__actions">
-          <button type="button" class="btn btn--white" data-act="plan-visit">${icon('plus')} Zaplanuj wizytę</button>
-        </div>
-      </section>`;
-  }
-
-  const c = getClient(next.clientId);
-  const addr = next.address || clientAddress(c);
-  const isActive = next.status === 'in_progress';
+function monthlyHistorySeries(state, count = 6) {
   const today = todayISO();
-  const isToday = next.date === today;
-  let whenPill = formatMonthYear(next.date);
-  if (isActive) {
-    const start = next.checkInAt ? new Date(next.checkInAt) : null;
-    whenPill = `WIZYTA W TOKU${start && !Number.isNaN(start.getTime()) ? ` · od ${String(start.getHours()).padStart(2, '0')}:${String(start.getMinutes()).padStart(2, '0')}` : ''}`;
-  } else if (isToday) {
-    whenPill = 'DZIŚ W PLANIE';
-  } else {
-    const d = diffDays(next.date, today);
-    whenPill = d === 1 ? 'JUTRO' : `ZA ${d} DNI`;
+  const baseKey = today.slice(0, 7);
+  const res = [];
+  for (let i = -(count - 1); i <= 0; i += 1) {
+    const mk = addMonthsKey(baseKey, i);
+    const val = state.orders
+      .filter((o) => o.date.startsWith(mk) && o.status !== 'cancelled')
+      .reduce((s, o) => s + (Number(o.valueNet) || 0), 0);
+    const units = state.orders
+      .filter((o) => o.date.startsWith(mk) && o.status !== 'cancelled')
+      .reduce((s, o) => s + (Number(o.simUnits) || 0), 0);
+    res.push({
+      mk,
+      label: formatMonthShort(mk),
+      fullLabel: formatMonthYear(`${mk}-01`),
+      value: val,
+      units,
+      target: state.settings.monthlyTarget,
+      isCurrent: i === 0,
+    });
   }
-
-  return `
-    <section class="next-visit" aria-label="${isActive ? 'Bieżąca wizyta' : 'Następna wizyta'}">
-      <div class="next-visit__eyebrow">
-        ${icon(isActive ? 'play' : 'pin')}
-        <span>${isActive ? 'Trwa spotkanie' : 'Następna wizyta'}</span>
-        <span class="next-visit__pill">${escapeHtml(whenPill)}</span>
-      </div>
-      <div class="next-visit__main">
-        <div style="min-width:0">
-          <div class="next-visit__time">${escapeHtml(next.time)} <span style="font-size:14px;font-weight:600;opacity:.8">· ${next.durationMin || 45} min</span></div>
-          <div class="next-visit__client">${escapeHtml(c?.name || 'Klient')}</div>
-          <div class="next-visit__meta">
-            <span>${icon('briefcase', 'icon icon--sm')} ${escapeHtml(next.purpose || 'Spotkanie handlowe')}</span>
-            ${addr ? `<span>${icon('pin', 'icon icon--sm')} ${escapeHtml(addr)}</span>` : ''}
-          </div>
-        </div>
-        ${c ? `<span class="seg-badge seg-${escapeHtml(c.segment)}" style="background:rgba(255,255,255,.2);color:#fff" title="Segment ${escapeHtml(c.segment)}">${escapeHtml(c.segment)}</span>` : ''}
-      </div>
-      ${c?.notes ? `<p class="small" style="position:relative;z-index:1;margin-top:12px;padding:8px 10px;border-radius:8px;background:rgba(0,0,0,.12);color:rgba(255,255,255,.92)">${icon('info', 'icon icon--sm')} <strong>Wskazówka:</strong> ${escapeHtml(c.notes.length > 150 ? `${c.notes.slice(0, 150)}…` : c.notes)}</p>` : ''}
-      <div class="next-visit__actions">
-        ${isActive
-          ? `<button type="button" class="btn btn--white" data-act="report" data-id="${next.id}">${icon('check')} Zakończ i dodaj raport</button>`
-          : `<button type="button" class="btn btn--white" data-act="start" data-id="${next.id}">${icon('play')} Rozpocznij wizytę</button>`}
-        ${addr ? `<a class="btn btn--glass" href="${escapeHtml(mapsUrl(addr))}" target="_blank" rel="noopener noreferrer">${icon('nav')} Nawiguj</a>` : ''}
-        ${c?.phone ? `<a class="btn btn--glass" href="${escapeHtml(telHref(c.phone))}">${icon('phone')} Zadzwoń</a>` : ''}
-        ${c ? `<button type="button" class="btn btn--glass" data-act="client" data-id="${c.id}">${icon('clients')} Karta klienta</button>` : ''}
-      </div>
-    </section>`;
+  return res;
 }
 
 export function renderDashboard(root) {
   const state = getState();
+  const dom = getActiveDomain();
   const today = todayISO();
   const stats = getMonthStats(today);
-  const prevDate = addMonths(today, -1);
-  const prevStats = getMonthStats(prevDate);
-  const next = getNextVisit();
-  const todayVisits = getVisitsByDate(today);
   const buckets = getTaskBuckets();
-  const urgentTasks = [...buckets.overdue, ...buckets.today].slice(0, 5);
-  const firstName = (state.settings.repName || 'Handlowcze').trim().split(/\s+/)[0];
+  const todayVisits = getVisitsByDate(today);
+  const next = getNextVisit();
+  const nextClient = next ? getClient(next.clientId) : null;
+  const nextAddr = next ? (next.address || clientAddress(nextClient)) : '';
+  const recs = getSmartVisitRecommendations(4);
+  const series = monthlyHistorySeries(state, 6);
+  const salesSpark = series.map((x) => x.value);
+  const unitsSpark = series.map((x) => x.units);
 
-  const doneToday = todayVisits.filter((v) => v.status === 'done').length;
-  const kmToday = todayVisits.reduce((s, v) => s + (Number(v.km) || 0), 0);
-  const remaining = Math.max(0, stats.target - stats.sales);
-  const forecastTotal = stats.sales + stats.weightedPipeline;
-  const forecastPct = stats.target > 0 ? (forecastTotal / stats.target) * 100 : 0;
+  const todayDone = todayVisits.filter((v) => v.status === 'done').length;
+  const todayTotal = todayVisits.filter((v) => v.status !== 'cancelled').length;
+  const remainingToTarget = Math.max(0, stats.target - stats.sales);
+  const firstName = (state.settings.repName || '').trim().split(/\s+/)[0] || '';
+  const barScale = clamp(stats.pct / 100, 0, 1);
+  const unitScale = clamp(stats.unitPct / 100, 0, 1);
 
-  const commDelta = prevStats.commission > 0
-    ? ((stats.commission - prevStats.commission) / prevStats.commission) * 100
-    : null;
+  const urgentTasks = [...buckets.overdue, ...buckets.today]
+    .sort((a, b) => a.dueDate.localeCompare(b.dueDate) || (a.dueTime || '99').localeCompare(b.dueTime || '99'))
+    .slice(0, 5);
+
+  const alerts = [];
+  if (buckets.overdue.length) alerts.push({ tone: 'danger', text: `${buckets.overdue.length} zadania po terminie`, href: '#/zadania' });
+  if (stats.oosTotal > 0) alerts.push({ tone: 'warning', text: `${stats.oosTotal} braków SKU (OOS) w audytach`, href: '#/audyt?tab=history' });
+  if (stats.lowPosmCount > 0) alerts.push({ tone: 'warning', text: `${stats.lowPosmCount} niskie stany POSM w bagażniku`, href: '#/audyt?tab=trunk' });
+
+  const isEmpty = !state.clients.length && !state.orders.length && !state.visits.length;
 
   root.innerHTML = `
     <div class="view-enter view-stack">
-      <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px">
-        <div>
-          <p class="eyebrow">${escapeHtml(formatDateFull(today))}</p>
-          <h2 style="font-size:clamp(21px,2.4vw,27px);font-weight:800;letter-spacing:-0.03em;margin-top:4px">${escapeHtml(greeting())}, ${escapeHtml(firstName)} 👋</h2>
-          <p class="muted" style="margin-top:4px;font-size:13px">
-            ${todayVisits.length
-              ? `Masz dziś <strong class="text-accent">${todayVisits.length} ${todayVisits.length === 1 ? 'wizytę' : 'wizyty'}</strong> (${doneToday} zakończone)${buckets.urgentCount ? ` oraz <strong class="${buckets.overdue.length ? 'text-danger' : 'text-warning'}">${buckets.urgentCount} pilnych follow-upów</strong>` : ''}.`
-              : 'Nie masz dziś wizyt w trasie — dobry dzień na domknięcie follow-upów i ofert.'}
-          </p>
-        </div>
-        <div class="btn-row no-print">
-          <button type="button" class="btn btn--secondary" data-act="quick-order">${icon('orders')} Dodaj zamówienie</button>
-          <button type="button" class="btn btn--soft" data-act="quick-task">${icon('plus')} Follow-up</button>
-        </div>
-      </div>
-
-      ${state.settings.demoMode && !demoNoticeDismissed ? `
-        <div class="notice notice--accent no-print" role="status">
-          ${icon('info')}
-          <div style="flex:1">
-            Pracujesz na <strong>przykładowych danych DEMO</strong> (fikcyjne firmy z Pomorza i Kujaw). Każda zmiana zapisuje się lokalnie w tej przeglądarce.
-            Możesz <a href="#/ustawienia" class="text-accent strong" style="text-decoration:underline">wyczyścić bazę w Ustawieniach</a>, aby wprowadzić własnych klientów.
+      ${state.settings.demoMode ? `
+        <div class="demo-banner no-print" role="status">
+          <span class="demo-banner__dot" aria-hidden="true"></span>
+          <span>Tryb <strong>DEMO · ${escapeHtml(dom.shortName)}</strong> — realistyczne dane wzorcowe zapisywane lokalnie.</span>
+          <div class="btn-row" style="margin-left:auto;gap:6px">
+            <button type="button" class="btn btn--sm btn--soft" data-act="switch-domain">${icon('layers')} Zmień dziedzinę</button>
+            <a class="btn btn--sm btn--ghost" href="#/ustawienia">Ustawienia</a>
           </div>
-          <button type="button" class="icon-btn" data-act="dismiss-demo" aria-label="Ukryj komunikat DEMO" style="width:28px;height:28px">${icon('x', 'icon icon--sm')}</button>
         </div>` : ''}
 
+      <section class="hero-strip card">
+        <div class="hero-strip__left">
+          <div class="hero-strip__eyebrow">
+            <button type="button" class="domain-chip" data-act="switch-domain" title="Przełącz dziedzinę sprzedaży">
+              ${icon(dom.icon, 'icon icon--sm')}
+              <span>${escapeHtml(dom.shortName)}</span>
+              <span class="faint">· ${escapeHtml(dom.tagline)}</span>
+              ${icon('chevron-down', 'icon icon--sm')}
+            </button>
+            <span class="tiny muted">${escapeHtml(state.settings.territory || '')}</span>
+          </div>
+          <h2 class="hero-strip__title">${escapeHtml(greetingPL(firstName))}</h2>
+          <p class="hero-strip__sub">
+            Dziś masz <strong>${todayTotal}</strong> ${todayTotal === 1 ? 'wizytę' : todayTotal >= 2 && todayTotal <= 4 ? 'wizyty' : 'wizyt'} w trasie
+            (wykonane: <strong>${todayDone}</strong>),
+            realizacja celu to <strong class="text-accent">${formatPct(stats.pct, 0)}</strong>.
+            ${stats.sales >= stats.target && stats.target > 0
+              ? 'Cel miesięczny osiągnięty!'
+              : `Do planu brakuje <strong>${escapeHtml(formatPLN(remainingToTarget))}</strong>.`}
+          </p>
+        </div>
+        <div class="hero-strip__actions no-print">
+          <button type="button" class="btn btn--primary" data-act="new-visit">${icon('route')} Zaplanuj wizytę</button>
+          <a href="#/audyt" class="btn btn--soft">${icon('audit')} Nowy audyt</a>
+          <a href="#/katalog" class="btn btn--secondary">${icon('cart')} Katalog / oferta</a>
+        </div>
+      </section>
+
+      ${alerts.length ? `
+        <div class="alerts-strip no-print" aria-label="Szybkie alerty operacyjne">
+          ${alerts.map((a) => `
+            <a href="${a.href}" class="alert-pill alert-pill--${a.tone}">
+              ${icon('alert', 'icon icon--sm')}
+              <span>${escapeHtml(a.text)}</span>
+              ${icon('arrow-right', 'icon icon--sm')}
+            </a>`).join('')}
+        </div>` : ''}
+
+      <!-- KPI Bento Grid -->
       <section class="grid-kpi" aria-label="Kluczowe wskaźniki miesiąca">
         <article class="card kpi">
           <div class="kpi__top">
             <span class="kpi__label">Sprzedaż · ${escapeHtml(formatMonthYear(today).split(' ')[0])}</span>
-            <span class="kpi__icon">${icon('trend')}</span>
+            ${sparklineChart(salesSpark, { color: 'var(--accent)', width: 78, height: 24 })}
           </div>
-          <div class="kpi__value">${escapeHtml(formatCompactPLN(stats.sales))}</div>
-          <div class="progress progress--sm" role="progressbar" aria-valuenow="${Math.round(stats.pct)}" aria-valuemin="0" aria-valuemax="100" aria-label="Realizacja celu sprzedażowego">
-            <span style="transform:scaleX(${clamp(stats.pct / 100, 0, 1).toFixed(3)})"></span>
-          </div>
+          <div class="kpi__value">${escapeHtml(formatPLN(stats.sales))}</div>
+          <div class="progress progress--sm"><span style="transform:scaleX(${barScale.toFixed(3)})"></span></div>
           <div class="kpi__foot">
-            <span><strong class="${stats.pct >= 100 ? 'text-success' : 'text-accent'}">${formatPct(stats.pct, 0)}</strong> celu</span>
-            <span>${remaining > 0 ? `brakuje ${escapeHtml(formatCompactPLN(remaining))}` : `+${escapeHtml(formatCompactPLN(stats.sales - stats.target))} ponad cel`}</span>
+            <span><strong class="${stats.pct >= 100 ? 'text-success' : 'text-accent'}">${formatPct(stats.pct, 0)}</strong> z ${escapeHtml(formatCompactPLN(stats.target))}</span>
+            <span>${stats.ordersCount} zam.</span>
           </div>
         </article>
 
         <article class="card kpi">
           <div class="kpi__top">
-            <span class="kpi__label">Szacowana prowizja</span>
+            <span class="kpi__label">${escapeHtml(dom.unitMetric.shortLabel)}</span>
+            ${sparklineChart(unitsSpark, { color: 'var(--success)', width: 78, height: 24 })}
+          </div>
+          <div class="kpi__value">${stats.simUnits} <small class="muted" style="font-size:14px">${escapeHtml(dom.unitMetric.unit)}</small></div>
+          <div class="progress progress--sm progress--success"><span style="transform:scaleX(${unitScale.toFixed(3)})"></span></div>
+          <div class="kpi__foot">
+            <span><strong class="text-success">${formatPct(stats.unitPct, 0)}</strong> celu (${stats.unitTarget})</span>
+            ${stats.bonusEarnings > 0 ? `<span class="text-success">+${escapeHtml(formatPLN(stats.bonusEarnings))}</span>` : `<span>${escapeHtml(dom.unitMetric.unit)}</span>`}
+          </div>
+        </article>
+
+        <article class="card kpi">
+          <div class="kpi__top">
+            <span class="kpi__label">Prowizja + premie</span>
             <span class="kpi__icon kpi__icon--success">${icon('wallet')}</span>
           </div>
-          <div class="kpi__value">${escapeHtml(formatPLN(stats.commission))}</div>
+          <div class="kpi__value">${escapeHtml(formatPLN(stats.totalEarnings))}</div>
           <div class="kpi__foot">
-            <span>Stawka ${escapeHtml(String(state.settings.commissionRate))}% netto</span>
-            ${commDelta !== null ? `<span class="${commDelta >= 0 ? 'text-success' : 'text-danger'}">${commDelta >= 0 ? '+' : ''}${formatPct(commDelta, 0)} m/m</span>` : `<span>${stats.ordersCount} zamówień</span>`}
+            <span>Prow. ${state.settings.commissionRate}%: ${escapeHtml(formatCompactPLN(stats.commission))}</span>
+            <span>Bonusy: ${escapeHtml(formatCompactPLN(stats.bonusEarnings))}</span>
           </div>
         </article>
 
         <article class="card kpi">
           <div class="kpi__top">
-            <span class="kpi__label">Wizyty w tym miesiącu</span>
-            <span class="kpi__icon kpi__icon--info">${icon('route')}</span>
+            <span class="kpi__label">Audyt Perfect Store</span>
+            <span class="kpi__icon kpi__icon--info">${icon('award')}</span>
           </div>
-          <div class="kpi__value">${stats.visitsDone} <span class="muted" style="font-size:15px;font-weight:600">/ ${stats.visitsTotal}</span></div>
+          <div class="kpi__value ${stats.avgAuditScore != null ? `text-${scoreTone(stats.avgAuditScore)}` : ''}">
+            ${stats.avgAuditScore != null ? formatPct(stats.avgAuditScore, 0) : '—'}
+          </div>
           <div class="kpi__foot">
-            <span>Skuteczność: <strong class="text-success">${formatPct(stats.visitConversion, 0)}</strong></span>
-            <span>${stats.visitsPlanned} w planie</span>
-          </div>
-        </article>
-
-        <article class="card kpi">
-          <div class="kpi__top">
-            <span class="kpi__label">Otwarty lejek ofert</span>
-            <span class="kpi__icon kpi__icon--warning">${icon('pipeline')}</span>
-          </div>
-          <div class="kpi__value">${escapeHtml(formatCompactPLN(stats.openPipeline))}</div>
-          <div class="kpi__foot">
-            <span>Ważony: <strong>${escapeHtml(formatCompactPLN(stats.weightedPipeline))}</strong></span>
-            <a href="#/lejek" class="text-accent strong">${stats.openDealsCount} szans →</a>
+            <span>${stats.auditsCount} audytów · dystr. ${formatPct(stats.distributionPct, 0)}</span>
+            <span>${stats.totalKm} km (${escapeHtml(formatCompactPLN(stats.mileageReimbursement))})</span>
           </div>
         </article>
       </section>
 
-      <div class="grid-dash">
-        <div class="stack">
-          ${nextVisitCard(next)}
+      ${isEmpty ? `
+        <section class="card empty-state" style="padding:48px 20px">
+          <div class="empty-state__icon">${icon(dom.icon)}</div>
+          <strong>Pusta przestrzeń robocza (${escapeHtml(dom.shortName)})</strong>
+          <p>Dodaj pierwszy punkt sprzedaży, ułóż trasę lub przywróć dane wzorcowe DEMO w ustawieniach.</p>
+          <div class="btn-row" style="justify-content:center">
+            <button type="button" class="btn btn--primary" data-act="new-visit">${icon('plus')} Dodaj wizytę</button>
+            <a href="#/ustawienia" class="btn btn--secondary">${icon('refresh')} Przywróć DEMO</a>
+          </div>
+        </section>` : `
 
-          <section class="card" aria-labelledby="dash-route-title">
-            <div class="card__head">
-              <div>
-                <h3 class="card__title" id="dash-route-title">${icon('route')} Dzisiejsza trasa</h3>
-                <p class="card__subtitle">${doneToday}/${todayVisits.length} wizyt zakończonych${kmToday ? ` · ${kmToday} km w planie/trasie` : ''}</p>
+        <!-- Następna wizyta + Smart rekomendacje -->
+        <div class="grid-dash">
+          <div class="stack" style="gap:18px">
+            ${next ? `
+              <section class="card next-visit ${next.status === 'in_progress' ? 'is-live' : ''}" aria-label="Najbliższa wizyta">
+                <div class="next-visit__bar">
+                  <span class="badge ${next.status === 'in_progress' ? 'badge--warning' : 'badge--accent'}">
+                    ${next.status === 'in_progress'
+                      ? `<span class="live-dot" aria-hidden="true"></span> W TRAKCIE · <span class="mono" data-live-timer="${escapeHtml(next.checkInAt || '')}">${escapeHtml(formatElapsed(next.checkInAt))}</span>`
+                      : `${next.date === today ? 'NASTĘPNA DZIŚ' : formatDateShort(next.date)} · ${escapeHtml(next.time)}`}
+                  </span>
+                  <div class="btn-row" style="gap:6px">
+                    ${next.km ? `<span class="tiny muted">${icon('car', 'icon icon--sm')} ${next.km} km</span>` : ''}
+                    ${nextClient?.segment ? `<span class="seg-badge seg-${escapeHtml(nextClient.segment)}">${escapeHtml(nextClient.segment)}</span>` : ''}
+                  </div>
+                </div>
+                <div class="next-visit__main">
+                  <h3 class="next-visit__name">
+                    <button type="button" data-open-client="${next.clientId}" style="background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left">
+                      ${escapeHtml(nextClient?.name || 'Punkt sprzedaży')}
+                    </button>
+                  </h3>
+                  <p class="small muted">${icon('pin', 'icon icon--sm')} ${escapeHtml(nextAddr || 'Brak adresu')}${nextClient?.contactPerson ? ` · ${escapeHtml(nextClient.contactPerson)}` : ''}</p>
+                  ${next.purpose ? `<p class="next-visit__purpose">${escapeHtml(next.purpose)}</p>` : ''}
+                </div>
+                <div class="btn-row no-print">
+                  ${next.status === 'in_progress'
+                    ? `<button type="button" class="btn btn--success" data-act="finish-visit" data-id="${next.id}">${icon('check')} Zakończ i raportuj</button>`
+                    : `<button type="button" class="btn btn--primary" data-act="checkin" data-id="${next.id}">${icon('play')} Check-in (jestem)</button>`}
+                  <a class="btn btn--soft" href="#/audyt?clientId=${encodeURIComponent(next.clientId)}&visitId=${encodeURIComponent(next.id)}">${icon('audit')} Audyt POSM</a>
+                  <a class="btn btn--secondary" href="#/katalog?clientId=${encodeURIComponent(next.clientId)}">${icon('cart')} Oferta</a>
+                  ${nextAddr ? `<a class="btn btn--secondary" href="${escapeHtml(mapsUrl(nextAddr))}" target="_blank" rel="noopener noreferrer">${icon('nav')} Nawiguj</a>` : ''}
+                  ${nextClient?.phone ? `<a class="btn btn--ghost" href="${escapeHtml(telHref(nextClient.phone))}">${icon('phone')} Zadzwoń</a>` : ''}
+                </div>
+              </section>` : `
+              <section class="card empty-state" style="padding:32px 20px">
+                <div class="empty-state__icon">${icon('check')}</div>
+                <strong>Brak zaplanowanych wizyt na dziś</strong>
+                <p>Wszystkie wizyty zamknięte albo dzień jest jeszcze wolny.</p>
+                <div class="btn-row" style="justify-content:center">
+                  <button type="button" class="btn btn--primary btn--sm" data-act="new-visit">${icon('plus')} Dodaj wizytę</button>
+                  <a href="#/mapa" class="btn btn--soft btn--sm">${icon('map')} Otwórz mapę</a>
+                </div>
+              </section>`}
+
+            <!-- Wykres 6 miesięcy -->
+            <section class="card">
+              <div class="card__head">
+                <div>
+                  <h3 class="card__title">${icon('reports')} Sprzedaż netto (ostatnie 6 mies.)</h3>
+                  <p class="card__subtitle">Realizacja względem planu ${escapeHtml(formatPLN(stats.target))} / mies.</p>
+                </div>
+                <a href="#/raporty" class="btn btn--ghost btn--sm">Pełne raporty ${icon('arrow-right', 'icon icon--sm')}</a>
               </div>
-              <a href="#/trasa" class="btn btn--sm btn--ghost no-print">Pełna trasa ${icon('arrow-right')}</a>
-            </div>
-            <div class="card__body card__body--flush">
-              ${todayVisits.length ? `
-                <div class="route-compact">
-                  ${todayVisits.map((v) => {
-                    const c = getClient(v.clientId);
-                    const nodeCls = v.status === 'done' ? 'route-compact__node--done' : v.status === 'in_progress' ? 'route-compact__node--active' : '';
-                    const stBadge = v.status === 'done'
-                      ? '<span class="badge badge--success">Zakończona</span>'
-                      : v.status === 'in_progress'
-                        ? '<span class="badge badge--accent">W toku</span>'
-                        : v.status === 'cancelled'
-                          ? '<span class="badge badge--outline">Odwołana</span>'
-                          : `<button type="button" class="btn btn--sm btn--soft no-print" data-act="report" data-id="${v.id}">Raport</button>`;
+              <div class="card__body">
+                ${salesBarChart(series)}
+              </div>
+            </section>
+
+            <!-- Aktywne kampanie & premie -->
+            ${state.campaigns.length ? `
+              <section class="card">
+                <div class="card__head">
+                  <div>
+                    <h3 class="card__title">${icon('award')} Aktywne kampanie i konkursy sprzedażowe</h3>
+                    <p class="card__subtitle">Bieżący kwartał / miesiąc · ${escapeHtml(dom.shortName)}</p>
+                  </div>
+                </div>
+                <div class="card__body stack" style="gap:12px">
+                  ${state.campaigns.map((cmp) => {
+                    const pct = cmp.target ? (cmp.current / cmp.target) * 100 : 0;
+                    const done = pct >= 100;
                     return `
-                      <div class="route-compact__item">
-                        <span class="route-compact__time">${escapeHtml(v.time)}</span>
-                        <span class="route-compact__node ${nodeCls}"></span>
-                        <button type="button" style="background:none;border:0;padding:0;text-align:left;min-width:0" data-act="client" data-id="${v.clientId}">
-                          <div class="route-compact__name truncate">${escapeHtml(c?.name || 'Klient')}</div>
-                          <div class="route-compact__city truncate">${escapeHtml(c?.city || '')}${v.purpose ? ` · ${escapeHtml(v.purpose)}` : ''}</div>
-                        </button>
-                        ${stBadge}
+                      <div class="campaign-card ${done ? 'is-done' : ''}">
+                        <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:10px">
+                          <div style="min-width:0">
+                            <div class="btn-row" style="gap:6px;margin-bottom:2px">
+                              <strong style="font-size:13.5px">${escapeHtml(cmp.title)}</strong>
+                              <span class="badge badge--${done ? 'success' : 'accent'}" style="min-height:19px;font-size:10px">${escapeHtml(cmp.reward)}</span>
+                            </div>
+                            <p class="tiny muted">${escapeHtml(cmp.note || '')} · do ${escapeHtml(formatDateShort(cmp.endsAt))}</p>
+                          </div>
+                          <button type="button" class="btn btn--soft btn--sm no-print" data-bump-cmp="${cmp.id}" aria-label="Dodaj 1 do kampanii ${escapeHtml(cmp.title)}">+1</button>
+                        </div>
+                        <div style="display:flex;align-items:center;gap:10px;margin-top:8px">
+                          <div class="progress progress--sm ${done ? 'progress--success' : ''}" style="flex:1">
+                            <span style="transform:scaleX(${clamp(pct / 100, 0, 1).toFixed(3)})"></span>
+                          </div>
+                          <span class="num tiny strong">${cmp.current} / ${cmp.target} ${escapeHtml(cmp.unit)} (${Math.round(pct)}%)</span>
+                        </div>
                       </div>`;
                   }).join('')}
-                </div>` : `
-                <div class="empty-state">
-                  <div class="empty-state__icon">${icon('calendar')}</div>
-                  <strong>Brak wizyt na dziś</strong>
-                  <p>Zaplanuj trasę na dziś lub przejrzyj klientów wymagających kontaktu.</p>
-                  <button type="button" class="btn btn--soft btn--sm" data-act="plan-visit">${icon('plus')} Zaplanuj wizytę</button>
-                </div>`}
-            </div>
-          </section>
-        </div>
+                </div>
+              </section>` : ''}
+          </div>
 
-        <div class="stack">
-          <section class="card" aria-labelledby="dash-goal-title">
-            <div class="card__head">
-              <div>
-                <h3 class="card__title" id="dash-goal-title">${icon('target')} Cel miesięczny</h3>
-                <p class="card__subtitle">${escapeHtml(formatMonthYear(today))} · wartość netto</p>
+          <div class="stack" style="gap:18px">
+            <!-- Rekomendacje: Kogo odwiedzić -->
+            <section class="card">
+              <div class="card__head">
+                <div>
+                  <h3 class="card__title">${icon('spark')} Priorytety wizyt</h3>
+                  <p class="card__subtitle">Scoring: segment, czas od kontaktu, audyt, OOS</p>
+                </div>
+                <a href="#/trasa" class="btn btn--ghost btn--sm">Trasa</a>
               </div>
-              <a href="#/ustawienia" class="icon-btn no-print" aria-label="Zmień cel miesięczny w ustawieniach">${icon('edit')}</a>
-            </div>
-            <div class="card__body goal-hero">
-              <div class="goal-hero__numbers">
-                <span class="goal-hero__value">${escapeHtml(formatPLN(stats.sales))}</span>
-                <span class="goal-hero__target">z ${escapeHtml(formatPLN(stats.target))}</span>
-              </div>
-              <div class="progress ${stats.pct >= 100 ? 'progress--success' : ''}" role="progressbar" aria-valuenow="${Math.round(stats.pct)}" aria-valuemin="0" aria-valuemax="100" aria-label="Cel miesięczny">
-                <span style="transform:scaleX(${clamp(stats.pct / 100, 0, 1).toFixed(3)})"></span>
-              </div>
-              <div class="goal-hero__legend">
-                <span><i class="dot" style="color:var(--accent)"></i>Zrealizowano: <strong>${formatPct(stats.pct, 1)}</strong></span>
-                <span><i class="dot" style="color:var(--warning)"></i>Prognoza z lejkiem ważonym: <strong>${formatPct(forecastPct, 0)}</strong></span>
-              </div>
-              <hr class="divider">
-              <p class="small muted">
-                ${forecastPct >= 100
-                  ? `Łącznie z ważonym lejkiem (${escapeHtml(formatCompactPLN(stats.weightedPipeline))}) jesteś na dobrej drodze do przekroczenia celu.`
-                  : `Aby domknąć cel wyłącznie z obecnego lejku, potrzebujesz jeszcze ok. <strong>${escapeHtml(formatCompactPLN(Math.max(0, stats.target - forecastTotal)))}</strong> nowej sprzedaży.`}
-              </p>
-            </div>
-          </section>
-
-          <section class="card" aria-labelledby="dash-tasks-title">
-            <div class="card__head">
-              <div>
-                <h3 class="card__title" id="dash-tasks-title">${icon('tasks')} Pilne follow-upy</h3>
-                <p class="card__subtitle">
-                  ${buckets.overdue.length ? `<span class="text-danger strong">${buckets.overdue.length} po terminie</span> · ` : ''}${buckets.today.length} na dziś
-                </p>
-              </div>
-              <a href="#/zadania" class="btn btn--sm btn--ghost no-print">Wszystkie ${icon('arrow-right')}</a>
-            </div>
-            <div class="card__body card__body--flush">
-              ${urgentTasks.length ? `
-                <ul class="mini-list">
-                  ${urgentTasks.map((t) => {
-                    const c = t.clientId ? getClient(t.clientId) : null;
-                    const overdue = t.dueDate < today;
-                    const type = TASK_TYPES[t.type] || TASK_TYPES.other;
-                    return `
-                      <li class="mini-list__item task-row ${t.done ? 'is-done' : ''}">
-                        <button type="button" class="task-check" data-act="toggle-task" data-id="${t.id}" aria-pressed="${t.done}" aria-label="Oznacz zadanie jako wykonane: ${escapeHtml(t.title)}">${icon('check')}</button>
-                        <div class="mini-list__body">
-                          <div class="mini-list__title task-row__title"><span class="priority-flag priority-${escapeHtml(t.priority)}" style="margin-right:6px"></span>${escapeHtml(t.title)}</div>
-                          <div class="mini-list__meta">
-                            <span class="${overdue ? 'text-danger strong' : 'text-warning'}">${overdue ? 'Po terminie' : 'Dziś'}${t.dueTime ? ` ${escapeHtml(t.dueTime)}` : ''}</span>
-                            <span>${icon(type.icon, 'icon icon--sm')} ${escapeHtml(type.label)}</span>
-                            ${c ? `<button type="button" class="text-accent" style="background:none;border:0;padding:0;font:inherit" data-act="client" data-id="${c.id}">${escapeHtml(c.name)}</button>` : ''}
-                          </div>
+              <div class="card__body card__body--flush">
+                ${recs.length ? `
+                  <ul class="compact-list">
+                    ${recs.map((r) => `
+                      <li class="compact-row">
+                        <span class="seg-badge seg-${escapeHtml(r.client.segment)}">${escapeHtml(r.client.segment)}</span>
+                        <div style="min-width:0;flex:1">
+                          <button type="button" class="strong small truncate" style="display:block;max-width:100%;background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left" data-open-client="${r.client.id}">
+                            ${escapeHtml(r.client.name)}
+                          </button>
+                          <div class="tiny muted truncate">${escapeHtml(r.client.city || '')} · ${escapeHtml(r.reason)}</div>
                         </div>
-                        ${c?.phone && t.type === 'call' ? `<a class="icon-btn no-print" href="${escapeHtml(telHref(c.phone))}" aria-label="Zadzwoń do ${escapeHtml(c.name)}" style="width:32px;height:32px">${icon('phone', 'icon icon--sm')}</a>` : ''}
-                      </li>`;
-                  }).join('')}
-                </ul>` : `
-                <div class="empty-state" style="padding:24px 16px">
-                  <div class="empty-state__icon">${icon('check')}</div>
-                  <strong>Wszystko na bieżąco!</strong>
-                  <p>Brak przeterminowanych i dzisiejszych follow-upów.</p>
-                </div>`}
-            </div>
-          </section>
+                        <button type="button" class="btn btn--soft btn--sm no-print" data-plan-client="${r.client.id}" title="Dodaj wizytę">${icon('plus')}</button>
+                      </li>`).join('')}
+                  </ul>` : '<div class="empty-state" style="padding:20px"><p class="small">Wszystkie kluczowe punkty są pod opieką.</p></div>'}
+              </div>
+            </section>
 
-          <section class="card" aria-labelledby="dash-activity-title">
-            <div class="card__head">
-              <h3 class="card__title" id="dash-activity-title">${icon('clock')} Ostatnia aktywność</h3>
-            </div>
-            <div class="card__body card__body--flush">
-              ${state.activities.length ? `
-                <ul class="mini-list">
-                  ${state.activities.slice(0, 4).map((a) => `
-                    <li class="mini-list__item" style="padding-top:10px;padding-bottom:10px">
-                      <span class="dot" style="margin-top:6px;color:var(--accent)"></span>
-                      <div class="mini-list__body">
-                        <div class="mini-list__title" style="font-weight:500">${escapeHtml(a.text)}</div>
-                        <div class="mini-list__meta"><span>${escapeHtml(a.at.slice(0, 10))}${a.at.length >= 16 ? ` · ${escapeHtml(a.at.slice(11, 16))}` : ''}</span></div>
-                      </div>
-                    </li>`).join('')}
-                </ul>` : `<div class="empty-state" style="padding:22px"><p>Brak zapisanej aktywności.</p></div>`}
-            </div>
-          </section>
-        </div>
-      </div>
+            <!-- Pilne zadania -->
+            <section class="card">
+              <div class="card__head">
+                <div>
+                  <h3 class="card__title">${icon('tasks')} Pilne zadania (${buckets.urgentCount})</h3>
+                  <p class="card__subtitle">Po terminie i na dziś</p>
+                </div>
+                <button type="button" class="btn btn--ghost btn--sm no-print" data-act="new-task">${icon('plus')}</button>
+              </div>
+              <div class="card__body card__body--flush">
+                ${urgentTasks.length ? `
+                  <ul class="compact-list">
+                    ${urgentTasks.map((t) => {
+                      const c = t.clientId ? getClient(t.clientId) : null;
+                      const over = t.dueDate < today;
+                      return `
+                        <li class="compact-row">
+                          <button type="button" class="task-check" data-toggle-task="${t.id}" aria-label="Oznacz wykonane: ${escapeHtml(t.title)}">${icon('check')}</button>
+                          <div style="min-width:0;flex:1">
+                            <div class="small strong truncate">${escapeHtml(t.title)}</div>
+                            <div class="tiny ${over ? 'text-danger strong' : 'muted'}">${over ? `Po terminie (${escapeHtml(formatDateShort(t.dueDate))})` : 'Dziś'}${c ? ` · ${escapeHtml(c.name)}` : ''}</div>
+                          </div>
+                        </li>`;
+                    }).join('')}
+                  </ul>` : '<div class="empty-state" style="padding:22px"><p class="small">Brak zaległych zadań — dobra robota!</p></div>'}
+              </div>
+            </section>
+
+            <!-- Dzisiejszy plan w skrócie -->
+            <section class="card">
+              <div class="card__head">
+                <div>
+                  <h3 class="card__title">${icon('route')} Trasa dziś (${todayDone}/${todayTotal})</h3>
+                </div>
+                <a href="#/mapa" class="btn btn--ghost btn--sm">${icon('map', 'icon icon--sm')} Mapa</a>
+              </div>
+              <div class="card__body card__body--flush">
+                ${todayVisits.length ? `
+                  <ul class="compact-list">
+                    ${todayVisits.map((v) => {
+                      const c = getClient(v.clientId);
+                      const isDone = v.status === 'done';
+                      const isLive = v.status === 'in_progress';
+                      return `
+                        <li class="compact-row ${isDone ? 'is-muted' : ''}">
+                          <span class="mono tiny strong" style="min-width:38px;color:${isLive ? 'var(--warning)' : 'var(--muted)'}">${escapeHtml(v.time)}</span>
+                          <div style="min-width:0;flex:1">
+                            <button type="button" class="small strong truncate" style="display:block;max-width:100%;background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left;${isDone ? 'text-decoration:line-through' : ''}" data-open-client="${v.clientId}">
+                              ${escapeHtml(c?.name || 'Punkt')}
+                            </button>
+                            <div class="tiny muted truncate">${escapeHtml(c?.city || '')}${v.auditScore != null ? ` · Audyt ${v.auditScore}%` : ''}</div>
+                          </div>
+                          <span class="badge badge--${isDone ? 'success' : isLive ? 'warning' : 'outline'}" style="min-height:19px;font-size:10px">
+                            ${isDone ? 'OK' : isLive ? 'Live' : 'Plan'}
+                          </span>
+                        </li>`;
+                    }).join('')}
+                  </ul>` : '<div class="empty-state" style="padding:20px"><p class="small">Brak przystanków na dziś.</p></div>'}
+              </div>
+            </section>
+          </div>
+        </div>`}
     </div>`;
 
   root.onclick = (e) => {
+    const openCli = e.target.closest('[data-open-client]');
+    if (openCli) { openClientDetail(openCli.dataset.openClient); return; }
+    const planCli = e.target.closest('[data-plan-client]');
+    if (planCli) { openVisitForm(null, { clientId: planCli.dataset.planClient, date: today }); return; }
+    const togTask = e.target.closest('[data-toggle-task]');
+    if (togTask) { toggleTask(togTask.dataset.toggleTask); showToast('Zaktualizowano zadanie.'); return; }
+    const bump = e.target.closest('[data-bump-cmp]');
+    if (bump) { bumpCampaign(bump.dataset.bumpCmp, 1); showToast('Zapisano +1 w kampanii!'); return; }
+
     const btn = e.target.closest('[data-act]');
     if (!btn) return;
     const { act, id } = btn.dataset;
-    if (act === 'dismiss-demo') {
-      demoNoticeDismissed = true;
-      btn.closest('.notice').remove();
-    } else if (act === 'start') {
-      checkInVisit(id);
-      showToast('Rozpoczęto wizytę. Gdy skończysz, kliknij „Zakończ i dodaj raport”.', 'info');
-    } else if (act === 'report') {
-      openVisitReport(id);
-    } else if (act === 'client') {
-      openClientDetail(id);
-    } else if (act === 'plan-visit') {
-      openVisitForm(null, { date: today });
-    } else if (act === 'quick-order') {
-      openOrderForm(null, { clientId: next?.clientId });
-    } else if (act === 'quick-task') {
-      openTaskForm();
-    } else if (act === 'toggle-task') {
-      toggleTask(id);
-      const t = getState().tasks.find((x) => x.id === id);
-      if (t?.done) showToast('Zadanie wykonane — dobra robota!');
-    }
+    if (act === 'switch-domain') openDomainSwitcherModal();
+    else if (act === 'new-visit') openVisitForm(null, { date: today });
+    else if (act === 'new-order') openOrderForm();
+    else if (act === 'new-task') openTaskForm();
+    else if (act === 'checkin') { checkInVisit(id); showToast('Rozpoczęto wizytę (check-in). Timer uruchomiony!'); }
+    else if (act === 'finish-visit') openVisitReport(id);
   };
 }

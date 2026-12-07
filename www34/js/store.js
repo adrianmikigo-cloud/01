@@ -1,13 +1,22 @@
 /* ==========================================================================
-   www34 — Stan aplikacji, trwałość w localStorage, selektory i akcje
+   www34 — Stan aplikacji (multi-branżowy v2), localStorage, selektory, akcje
+   Każda z 6 dziedzin ma własną, niezależną przestrzeń roboczą w localStorage.
    ========================================================================== */
 
-import { createSeedState, createEmptyState } from './seed.js';
 import {
-  addDays, diffDays, formatPLN, monthKey, todayISO, uid,
+  DEFAULT_DOMAIN_ID, DOMAINS, DOMAIN_LIST,
+  createDomainSeedState, createEmptyDomainState, getDomain,
+} from './domains.js';
+import {
+  addDays, addMinutesToHM, diffDays, formatPLN, monthKey,
+  optimizeRouteOrder, roadKm, todayISO, uid,
 } from './utils.js';
 
-const STORAGE_KEY = 'www34.salesrep.v1';
+const LEGACY_KEY = 'www34.salesrep.v1';
+const ACTIVE_DOMAIN_KEY = 'www34.activeDomain.v2';
+const domainKey = (id) => `www34.salesrep.v2.${id}`;
+
+export { DEFAULT_DOMAIN_ID, DOMAINS, DOMAIN_LIST, getDomain };
 
 export const STAGES = [
   { id: 'lead', label: 'Nowy kontakt', probability: 10, color: '#64748b' },
@@ -52,12 +61,42 @@ export const CLIENT_STATUSES = {
   dormant: { label: 'Uśpiony', tone: 'warning' },
 };
 
-const listeners = new Set();
-let state = loadState();
-let clientsMap = new Map();
-rebuildIndex();
+export const EXPENSE_CATEGORIES = {
+  mileage: { label: 'Kilometrówka', color: '#2563eb', icon: 'car' },
+  fuel: { label: 'Paliwo', color: '#0ea5e9', icon: 'zap' },
+  parking: { label: 'Parkingi', color: '#f59e0b', icon: 'pin' },
+  highway: { label: 'Autostrady / opłaty', color: '#8b5cf6', icon: 'route' },
+  posm: { label: 'Materiały / próbki', color: '#10b981', icon: 'box' },
+  meal: { label: 'Dieta / spotkanie', color: '#ec4899', icon: 'coffee' },
+  other: { label: 'Inne koszty', color: '#64748b', icon: 'file' },
+};
 
-function isValidState(s) {
+export const THREAT_LEVELS = {
+  low: { label: 'Niskie', tone: 'info' },
+  med: { label: 'Średnie', tone: 'warning' },
+  high: { label: 'Wysokie', tone: 'danger' },
+};
+
+const listeners = new Set();
+let activeDomainId = loadActiveDomainId();
+let state = loadDomainState(activeDomainId);
+let clientsMap = new Map();
+let cart = createEmptyCart();
+rebuildIndex();
+applyDocumentAttributes();
+
+function createEmptyCart(clientId = '') {
+  return {
+    clientId,
+    discountPct: 0,
+    paymentDays: 14,
+    validDays: 14,
+    note: '',
+    items: [], // { productId, qty, discountPct, unitPrice }
+  };
+}
+
+function isValidBaseState(s) {
   return Boolean(
     s && typeof s === 'object'
     && s.settings && typeof s.settings === 'object'
@@ -67,31 +106,103 @@ function isValidState(s) {
   );
 }
 
-function loadState() {
+function normalizeState(s, fallbackDomainId = DEFAULT_DOMAIN_ID) {
+  const domId = DOMAINS[s.domainId] ? s.domainId : fallbackDomainId;
+  const dom = getDomain(domId);
+  s.version = 2;
+  s.domainId = dom.id;
+  s.meta = s.meta || { createdAt: new Date().toISOString(), updatedAt: new Date().toISOString() };
+  s.settings = {
+    repName: 'Przedstawiciel Handlowy',
+    company: dom.name,
+    territory: 'Pomorze',
+    monthlyTarget: 50000,
+    commissionRate: 5,
+    unitBonus: dom.unitMetric.bonusDefault,
+    unitTarget: dom.unitMetric.targetDefault,
+    mileageRate: 1.15,
+    vehicleType: 'car_over_900',
+    theme: 'light',
+    accent: dom.defaultAccent,
+    density: 'modern',
+    routeStartCity: dom.startCoords.city,
+    demoMode: false,
+    ...s.settings,
+  };
+  if (!Array.isArray(s.products)) s.products = [];
+  if (!Array.isArray(s.audits)) s.audits = [];
+  if (!Array.isArray(s.posmStock)) s.posmStock = [];
+  if (!Array.isArray(s.campaigns)) s.campaigns = [];
+  if (!Array.isArray(s.competitors)) s.competitors = [];
+  if (!Array.isArray(s.expenses)) s.expenses = [];
+  return s;
+}
+
+function loadActiveDomainId() {
   try {
-    const raw = localStorage.getItem(STORAGE_KEY);
+    const saved = localStorage.getItem(ACTIVE_DOMAIN_KEY);
+    if (saved && DOMAINS[saved]) return saved;
+  } catch { /* ignore */ }
+  return DEFAULT_DOMAIN_ID;
+}
+
+function loadDomainState(domId) {
+  const safeId = DOMAINS[domId] ? domId : DEFAULT_DOMAIN_ID;
+  try {
+    const raw = localStorage.getItem(domainKey(safeId));
     if (raw) {
       const parsed = JSON.parse(raw);
-      if (isValidState(parsed)) return parsed;
+      if (isValidBaseState(parsed)) return normalizeState(parsed, safeId);
+    }
+    // Migracja z v1 dla profilu b2b-pack (jeśli użytkownik miał zapisane dane)
+    if (safeId === 'b2b-pack') {
+      const legacy = localStorage.getItem(LEGACY_KEY);
+      if (legacy) {
+        const parsedLegacy = JSON.parse(legacy);
+        if (isValidBaseState(parsedLegacy)) {
+          const base = createDomainSeedState('b2b-pack', {});
+          const merged = normalizeState({
+            ...parsedLegacy,
+            domainId: 'b2b-pack',
+            products: base.products,
+            posmStock: base.posmStock,
+            campaigns: base.campaigns,
+          }, 'b2b-pack');
+          persist(merged, 'b2b-pack');
+          return merged;
+        }
+      }
     }
   } catch (err) {
     console.warn('[www34] Nie udało się odczytać localStorage:', err);
   }
-  const seed = createSeedState();
-  persist(seed);
+  const docTheme = typeof document !== 'undefined' ? document.documentElement.getAttribute('data-theme') : 'light';
+  const docDensity = typeof document !== 'undefined' ? document.documentElement.getAttribute('data-density') : 'modern';
+  const seed = createDomainSeedState(safeId, { theme: docTheme || 'light', density: docDensity || 'modern' });
+  persist(seed, safeId);
   return seed;
 }
 
-function persist(s = state) {
+function persist(s = state, domId = activeDomainId) {
   s.meta = s.meta || {};
   s.meta.updatedAt = new Date().toISOString();
   try {
-    localStorage.setItem(STORAGE_KEY, JSON.stringify(s));
+    localStorage.setItem(ACTIVE_DOMAIN_KEY, domId);
+    localStorage.setItem(domainKey(domId), JSON.stringify(s));
     return true;
   } catch (err) {
     console.warn('[www34] Zapis w localStorage nie powiódł się:', err);
     return false;
   }
+}
+
+function applyDocumentAttributes() {
+  if (typeof document === 'undefined') return;
+  const el = document.documentElement;
+  el.setAttribute('data-theme', state.settings.theme || 'light');
+  el.setAttribute('data-accent', state.settings.accent || getActiveDomain().defaultAccent);
+  el.setAttribute('data-density', state.settings.density || 'modern');
+  el.setAttribute('data-domain', activeDomainId);
 }
 
 function rebuildIndex() {
@@ -114,6 +225,54 @@ export function getState() {
   return state;
 }
 
+export function getActiveDomain() {
+  return getDomain(activeDomainId);
+}
+
+export function getDomainOverview(domId) {
+  try {
+    if (domId === activeDomainId) {
+      return {
+        initialized: true,
+        clients: state.clients.length,
+        products: state.products.length,
+        orders: state.orders.length,
+        demoMode: Boolean(state.settings.demoMode),
+      };
+    }
+    const raw = localStorage.getItem(domainKey(domId));
+    if (raw) {
+      const p = JSON.parse(raw);
+      return {
+        initialized: true,
+        clients: Array.isArray(p.clients) ? p.clients.length : 0,
+        products: Array.isArray(p.products) ? p.products.length : 0,
+        orders: Array.isArray(p.orders) ? p.orders.length : 0,
+        demoMode: Boolean(p.settings?.demoMode),
+      };
+    }
+  } catch { /* ignore */ }
+  return { initialized: false, clients: null, products: null, orders: null, demoMode: true };
+}
+
+export function switchDomain(newDomainId) {
+  if (!DOMAINS[newDomainId] || newDomainId === activeDomainId) return state;
+  // Zapisz bieżący obszar roboczy przed przełączeniem
+  const currentTheme = state.settings.theme;
+  const currentDensity = state.settings.density;
+  persist(state, activeDomainId);
+
+  activeDomainId = newDomainId;
+  state = loadDomainState(newDomainId);
+  // Zachowaj wybrany motyw i gęstość ekranu (np. ciemny w aucie), akcent dopasuj do dziedziny
+  state.settings.theme = currentTheme;
+  state.settings.density = currentDensity;
+  cart = createEmptyCart();
+  applyDocumentAttributes();
+  commit('domain:switch', { domainId: newDomainId });
+  return state;
+}
+
 export function getClientsMap() {
   return clientsMap;
 }
@@ -122,8 +281,12 @@ export function getClient(id) {
   return clientsMap.get(id) || null;
 }
 
+export function getProduct(id) {
+  return state.products.find((p) => p.id === id) || null;
+}
+
 export function clientName(id) {
-  return clientsMap.get(id)?.name || 'Klient usunięty / nieznany';
+  return clientsMap.get(id)?.name || 'Punkt usunięty / nieznany';
 }
 
 export function clientAddress(c, fallback = '') {
@@ -139,11 +302,11 @@ function logActivity(type, text, clientId = null) {
     text,
     clientId,
   });
-  if (state.activities.length > 300) state.activities.length = 300;
+  if (state.activities.length > 350) state.activities.length = 350;
 }
 
 /* --------------------------------------------------------------------------
-   Selektory
+   Selektory i analityka
    -------------------------------------------------------------------------- */
 
 export function getVisitsByDate(dateISO) {
@@ -159,8 +322,61 @@ export function getNextVisit() {
     .sort((a, b) => `${a.date}${a.time}`.localeCompare(`${b.date}${b.time}`))[0];
   if (active) return active;
   return state.visits
-    .filter((v) => v.status === 'planned' && (v.date > today || (v.date === today)))
+    .filter((v) => v.status === 'planned' && v.date >= today)
     .sort((a, b) => `${a.date}${a.time}`.localeCompare(`${b.date}${b.time}`))[0] || null;
+}
+
+export function getLatestClientAudit(clientId) {
+  return state.audits
+    .filter((a) => a.clientId === clientId)
+    .sort((a, b) => b.date.localeCompare(a.date))[0] || null;
+}
+
+export function getAuditStats(mk = null) {
+  const list = mk ? state.audits.filter((a) => a.date.startsWith(mk)) : state.audits;
+  const avgScore = list.length
+    ? list.reduce((s, a) => s + (Number(a.score) || 0), 0) / list.length
+    : null;
+  const perfectCount = list.filter((a) => (Number(a.score) || 0) >= 85).length;
+  const oosTotal = list.reduce((s, a) => s + (a.oosIds?.length || 0), 0);
+  const simFromAudits = list.reduce((s, a) => s + (Number(a.simActivations) || 0), 0);
+  const posmIssuedCount = list.reduce(
+    (s, a) => s + Object.values(a.posmIssued || {}).reduce((x, y) => x + (Number(y) || 0), 0),
+    0,
+  );
+  return { count: list.length, avgScore, perfectCount, oosTotal, simFromAudits, posmIssuedCount };
+}
+
+export function getMileageSummary(monthISO = todayISO()) {
+  const mk = monthKey(monthISO);
+  const rate = Number(state.settings.mileageRate) || 1.15;
+  const visitKm = state.visits
+    .filter((v) => v.date.startsWith(mk) && v.status === 'done')
+    .reduce((s, v) => s + (Number(v.km) || 0), 0);
+  const plannedKm = state.visits
+    .filter((v) => v.date.startsWith(mk) && ['planned', 'in_progress'].includes(v.status))
+    .reduce((s, v) => s + (Number(v.km) || 0), 0);
+  const monthExpenses = state.expenses.filter((e) => e.date.startsWith(mk));
+  const loggedMileageKm = monthExpenses
+    .filter((e) => e.category === 'mileage')
+    .reduce((s, e) => s + (Number(e.km) || 0), 0);
+  const totalKm = Math.max(visitKm, loggedMileageKm);
+  const mileageReimbursement = Math.round(totalKm * rate * 100) / 100;
+  const otherExpenses = monthExpenses
+    .filter((e) => e.category !== 'mileage')
+    .reduce((s, e) => s + (Number(e.amount) || 0), 0);
+  return {
+    monthKey: mk,
+    rate,
+    visitKm,
+    plannedKm,
+    loggedMileageKm,
+    totalKm,
+    mileageReimbursement,
+    otherExpenses,
+    totalCost: Math.round((mileageReimbursement + otherExpenses) * 100) / 100,
+    expensesCount: monthExpenses.length,
+  };
 }
 
 export function getMonthStats(monthISO = todayISO()) {
@@ -171,6 +387,13 @@ export function getMonthStats(monthISO = todayISO()) {
   const pct = target > 0 ? (sales / target) * 100 : 0;
   const commission = sales * ((Number(state.settings.commissionRate) || 0) / 100);
 
+  const simUnits = orders.reduce((sum, o) => sum + (Number(o.simUnits) || 0), 0);
+  const unitBonus = Number(state.settings.unitBonus) || 0;
+  const unitTarget = Number(state.settings.unitTarget) || 0;
+  const unitPct = unitTarget > 0 ? (simUnits / unitTarget) * 100 : 0;
+  const bonusEarnings = simUnits * unitBonus;
+  const totalEarnings = commission + bonusEarnings;
+
   const monthVisits = state.visits.filter((v) => v.date.startsWith(mk));
   const visitsDone = monthVisits.filter((v) => v.status === 'done');
   const withOrder = visitsDone.filter((v) => v.report?.outcome === 'order').length;
@@ -179,6 +402,14 @@ export function getMonthStats(monthISO = todayISO()) {
   const openPipeline = openDeals.reduce((s, d) => s + (Number(d.value) || 0), 0);
   const weightedPipeline = openDeals.reduce((s, d) => s + ((Number(d.value) || 0) * (Number(d.probability) || 0)) / 100, 0);
 
+  const activeClients = state.clients.filter((c) => c.status === 'active').length;
+  const orderingClients = new Set(orders.map((o) => o.clientId)).size;
+  const distributionPct = activeClients ? Math.min(100, (orderingClients / activeClients) * 100) : 0;
+
+  const auditInfo = getAuditStats();
+  const mileage = getMileageSummary(monthISO);
+  const lowPosmCount = state.posmStock.filter((p) => p.qty <= p.minQty).length;
+
   return {
     monthKey: mk,
     sales,
@@ -186,6 +417,11 @@ export function getMonthStats(monthISO = todayISO()) {
     target,
     pct,
     commission,
+    simUnits,
+    unitTarget,
+    unitPct,
+    bonusEarnings,
+    totalEarnings,
     visitsTotal: monthVisits.length,
     visitsDone: visitsDone.length,
     visitsPlanned: monthVisits.filter((v) => v.status === 'planned' || v.status === 'in_progress').length,
@@ -193,6 +429,15 @@ export function getMonthStats(monthISO = todayISO()) {
     openDealsCount: openDeals.length,
     openPipeline,
     weightedPipeline,
+    activeClients,
+    orderingClients,
+    distributionPct,
+    avgAuditScore: auditInfo.avgScore,
+    auditsCount: auditInfo.count,
+    oosTotal: auditInfo.oosTotal,
+    totalKm: mileage.totalKm,
+    mileageReimbursement: mileage.mileageReimbursement,
+    lowPosmCount,
   };
 }
 
@@ -213,6 +458,7 @@ export function getClientStats(clientId) {
   const orders = state.orders.filter((o) => o.clientId === clientId && o.status !== 'cancelled');
   const totalSales = orders.reduce((s, o) => s + (Number(o.valueNet) || 0), 0);
   const monthSales = orders.filter((o) => o.date.startsWith(mk)).reduce((s, o) => s + (Number(o.valueNet) || 0), 0);
+  const monthUnits = orders.filter((o) => o.date.startsWith(mk)).reduce((s, o) => s + (Number(o.simUnits) || 0), 0);
   const deals = state.deals.filter((d) => d.clientId === clientId);
   const openDeals = deals.filter((d) => !['won', 'lost'].includes(d.stage));
   const openTasks = state.tasks.filter((t) => t.clientId === clientId && !t.done);
@@ -225,10 +471,13 @@ export function getClientStats(clientId) {
   const daysSinceContact = lastContact ? diffDays(today, lastContact) : null;
   const staleLimit = c?.segment === 'A' ? 14 : c?.segment === 'B' ? 21 : 35;
   const isStale = !nextVisit && (daysSinceContact === null || daysSinceContact > staleLimit);
+  const latestAudit = getLatestClientAudit(clientId);
+  const auditsCount = state.audits.filter((a) => a.clientId === clientId).length;
   return {
     ordersCount: orders.length,
     totalSales,
     monthSales,
+    monthUnits,
     dealsCount: deals.length,
     openDeals,
     openDealsValue: openDeals.reduce((s, d) => s + (Number(d.value) || 0), 0),
@@ -240,10 +489,54 @@ export function getClientStats(clientId) {
     daysSinceContact,
     isStale,
     staleLimit,
+    latestAudit,
+    auditScore: latestAudit ? latestAudit.score : null,
+    auditsCount,
   };
 }
 
-export function getClientTimeline(clientId, limit = 30) {
+/**
+ * Rekomendacje „Kogo odwiedzić” (scoring EMIGO-style: segment, przeterminowanie,
+ * niski wynik audytu, wykryte braki OOS, otwarta oferta, brak wizyty w planie).
+ */
+export function getSmartVisitRecommendations(limit = 4) {
+  const scored = state.clients.map((c) => {
+    const s = getClientStats(c.id);
+    if (s.nextVisit && s.nextVisit.date === todayISO()) return null;
+    let score = c.segment === 'A' ? 35 : c.segment === 'B' ? 22 : 12;
+    const reasons = [];
+    if (s.isStale) {
+      score += 32;
+      reasons.push(s.daysSinceContact != null ? `${s.daysSinceContact} dni bez kontaktu` : 'brak kontaktu');
+    } else if (s.daysSinceContact != null && s.daysSinceContact >= Math.round(s.staleLimit * 0.65)) {
+      score += 14;
+      reasons.push(`kontakt ${s.daysSinceContact} dni temu`);
+    }
+    if (s.latestAudit && s.latestAudit.score < 80) {
+      score += 24;
+      reasons.push(`audyt ${s.latestAudit.score}%`);
+    }
+    if (s.latestAudit?.oosIds?.length) {
+      score += 20;
+      reasons.push(`${s.latestAudit.oosIds.length} braki SKU (OOS)`);
+    }
+    if (s.openDeals.length) {
+      score += 15;
+      reasons.push(`otwarta oferta`);
+    }
+    if (c.status === 'prospect') {
+      score += 10;
+      reasons.push('nowy prospekt');
+    }
+    if (s.nextVisit) score -= 25;
+    if (!reasons.length) reasons.push(`segment ${c.segment} · rutynowa wizyta`);
+    return { client: c, stats: s, score, reason: reasons.slice(0, 2).join(' · ') };
+  }).filter(Boolean);
+
+  return scored.sort((a, b) => b.score - a.score).slice(0, limit);
+}
+
+export function getClientTimeline(clientId, limit = 35) {
   const items = [];
   state.visits
     .filter((v) => v.clientId === clientId && v.status === 'done' && v.report)
@@ -257,9 +550,26 @@ export function getClientTimeline(clientId, limit = 30) {
       text: v.report.summary,
       extra: [
         v.report.orderValue ? `Zamówienie: ${formatPLN(v.report.orderValue)}` : '',
+        v.auditScore != null ? `Audyt: ${v.auditScore}%` : '',
         v.report.nextStep ? `Następny krok: ${v.report.nextStep}${v.report.nextDate ? ` (${v.report.nextDate})` : ''}` : '',
       ].filter(Boolean).join(' · '),
       refId: v.id,
+    }));
+
+  state.audits
+    .filter((a) => a.clientId === clientId)
+    .forEach((a) => items.push({
+      sortKey: `${a.date}T12:00`,
+      kind: 'audit',
+      date: a.date,
+      time: '',
+      title: `Audyt Perfect Store — ${a.score}%`,
+      text: a.notes || 'Wykonano kontrolę standardów i dostępności.',
+      extra: [
+        a.oosIds?.length ? `Braki OOS: ${a.oosIds.length}` : 'Pełna dostępność SKU',
+        a.simActivations ? `${getActiveDomain().unitMetric.shortLabel}: ${a.simActivations}` : '',
+      ].filter(Boolean).join(' · '),
+      refId: a.id,
     }));
 
   state.activities
@@ -284,21 +594,23 @@ export function getClientTimeline(clientId, limit = 30) {
 
 export function updateSettings(patch) {
   Object.assign(state.settings, patch);
-  if (patch.theme) document.documentElement.setAttribute('data-theme', patch.theme);
-  if (patch.accent) document.documentElement.setAttribute('data-accent', patch.accent);
+  applyDocumentAttributes();
   commit('settings');
 }
 
-export function resetDemo() {
-  const { theme, accent } = state.settings;
-  state = createSeedState();
-  state.settings.theme = theme;
-  state.settings.accent = accent;
+export function resetDemo(targetDomainId = activeDomainId) {
+  const { theme, accent, density } = state.settings;
+  activeDomainId = DOMAINS[targetDomainId] ? targetDomainId : activeDomainId;
+  state = createDomainSeedState(activeDomainId, { theme, accent, density });
+  cart = createEmptyCart();
+  applyDocumentAttributes();
   commit('reset');
 }
 
 export function clearAllData() {
-  state = createEmptyState(state.settings);
+  state = createEmptyDomainState(activeDomainId, state.settings);
+  cart = createEmptyCart();
+  applyDocumentAttributes();
   commit('clear');
 }
 
@@ -308,22 +620,24 @@ export function exportJSON() {
 
 export function importJSON(jsonText) {
   const parsed = JSON.parse(jsonText);
-  if (!isValidState(parsed)) {
+  if (!isValidBaseState(parsed)) {
     throw new Error('Plik nie ma struktury kopii zapasowej pulpitu (www34).');
   }
-  parsed.version = 1;
-  state = parsed;
-  if (state.settings.theme) document.documentElement.setAttribute('data-theme', state.settings.theme);
-  if (state.settings.accent) document.documentElement.setAttribute('data-accent', state.settings.accent);
+  const normalized = normalizeState(parsed, activeDomainId);
+  activeDomainId = normalized.domainId;
+  state = normalized;
+  cart = createEmptyCart();
+  applyDocumentAttributes();
   commit('import');
 }
 
 /* --------------------------------------------------------------------------
-   Akcje — klienci
+   Akcje — klienci / punkty sprzedaży
    -------------------------------------------------------------------------- */
 
 export function saveClient(data, id = null) {
   const today = todayISO();
+  const coords = getActiveDomain().startCoords;
   if (id) {
     const c = getClient(id);
     if (!c) return null;
@@ -331,17 +645,22 @@ export function saveClient(data, id = null) {
     commit('client:update', { id });
     return c;
   }
+  const lat = data.lat != null && data.lat !== '' ? Number(data.lat) : Number((coords.lat + (Math.random() - 0.5) * 0.16).toFixed(4));
+  const lng = data.lng != null && data.lng !== '' ? Number(data.lng) : Number((coords.lng + (Math.random() - 0.5) * 0.22).toFixed(4));
   const c = {
     id: uid('cli'),
     name: '', nip: '', segment: 'B', status: 'prospect', industry: '',
     city: '', street: '', postal: '', phone: '', email: '',
     contactPerson: '', contactRole: '', notes: '',
+    meta: {},
     lastContactAt: null,
     createdAt: new Date().toISOString(),
     ...data,
+    lat: Number.isNaN(lat) ? coords.lat : lat,
+    lng: Number.isNaN(lng) ? coords.lng : lng,
   };
   state.clients.unshift(c);
-  logActivity('client_added', `Dodano klienta: ${c.name}`, c.id);
+  logActivity('client_added', `Dodano: ${c.name}`, c.id);
   if (!c.lastContactAt) c.lastContactAt = c.status === 'active' ? today : null;
   commit('client:add', { id: c.id });
   return c;
@@ -350,12 +669,14 @@ export function saveClient(data, id = null) {
 export function deleteClient(id) {
   const hasOrders = state.orders.some((o) => o.clientId === id);
   if (hasOrders) {
-    return { ok: false, reason: 'Klient ma powiązane zamówienia. Zmień jego status na „Uśpiony”, aby zachować historię sprzedaży.' };
+    return { ok: false, reason: 'Ten punkt ma powiązane zamówienia. Zmień status na „Uśpiony”, aby zachować historię sprzedaży.' };
   }
   state.clients = state.clients.filter((c) => c.id !== id);
   state.visits = state.visits.filter((v) => v.clientId !== id);
   state.deals = state.deals.filter((d) => d.clientId !== id);
   state.tasks = state.tasks.filter((t) => t.clientId !== id);
+  state.audits = state.audits.filter((a) => a.clientId !== id);
+  state.competitors = state.competitors.filter((a) => a.clientId !== id);
   state.activities = state.activities.filter((a) => a.clientId !== id);
   commit('client:delete', { id });
   return { ok: true };
@@ -370,7 +691,7 @@ export function addClientNote(clientId, text, touchContact = true, kind = 'note'
 }
 
 /* --------------------------------------------------------------------------
-   Akcje — wizyty i trasa
+   Akcje — wizyty, trasa i optymalizacja GPS
    -------------------------------------------------------------------------- */
 
 export function saveVisit(data, id = null) {
@@ -385,13 +706,14 @@ export function saveVisit(data, id = null) {
     id: uid('vis'),
     date: todayISO(),
     time: '09:00',
-    durationMin: 45,
+    durationMin: 35,
     clientId: '',
-    purpose: 'Spotkanie handlowe',
+    purpose: getActiveDomain().visitPurposes[0] || 'Spotkanie handlowe',
     status: 'planned',
     checkInAt: null,
     checkOutAt: null,
     km: null,
+    auditScore: null,
     report: null,
     createdAt: new Date().toISOString(),
     ...data,
@@ -418,13 +740,76 @@ export function moveVisit(id, direction) {
     v.time = swap.time;
     swap.time = t;
   } else {
-    // Przy identycznej godzinie zmieniamy kolejność w obrębie tego samego slotu
     dayVisits.forEach((item, i) => { item.order = i; });
     const tmpOrder = v.order;
     v.order = swap.order;
     swap.order = tmpOrder;
   }
   commit('visit:reorder', { id });
+}
+
+export function applyOptimizedRoute(dateISO) {
+  const planned = getVisitsByDate(dateISO).filter((v) => v.status === 'planned');
+  if (planned.length < 2) return { changed: false, beforeKm: 0, afterKm: 0, savedKm: 0 };
+  const times = planned.map((v) => v.time);
+  const res = optimizeRouteOrder(planned, clientsMap, getActiveDomain().startCoords);
+  res.ordered.forEach((v, i) => {
+    v.time = times[i] || v.time;
+    v.order = i;
+    if (res.legsKm[i] != null) v.km = res.legsKm[i];
+  });
+  logActivity('route', `Zoptymalizowano trasę na ${dateISO}: ${res.beforeKm} km → ${res.afterKm} km (oszczędność ${res.savedKm} km)`);
+  commit('visit:optimize', { dateISO, ...res });
+  return { changed: true, ...res };
+}
+
+export function autoGenerateDayRoute(dateISO, maxStops = 4) {
+  const existing = getVisitsByDate(dateISO).filter((v) => v.status !== 'cancelled');
+  const existingClientIds = new Set(existing.map((v) => v.clientId));
+  const candidates = getSmartVisitRecommendations(12)
+    .filter((r) => !existingClientIds.has(r.client.id))
+    .slice(0, maxStops);
+  if (!candidates.length) return 0;
+
+  let startTime = existing.length
+    ? addMinutesToHM(existing[existing.length - 1].time, (existing[existing.length - 1].durationMin || 35) + 30)
+    : '09:00';
+  let prevPt = getActiveDomain().startCoords;
+  const purpose = getActiveDomain().visitPurposes[0] || 'Wizyta handlowa';
+
+  const ordered = optimizeRouteOrder(
+    candidates.map((r) => ({ clientId: r.client.id, reason: r.reason })),
+    clientsMap,
+    prevPt,
+  ).ordered;
+
+  ordered.forEach((item, idx) => {
+    const c = getClient(item.clientId);
+    const pt = c && typeof c.lat === 'number' ? { lat: c.lat, lng: c.lng } : null;
+    const km = pt ? roadKm(prevPt, pt) : 12;
+    if (pt) prevPt = pt;
+    state.visits.push({
+      id: uid('vis'),
+      date: dateISO,
+      time: startTime,
+      durationMin: 35,
+      clientId: item.clientId,
+      purpose: item.reason ? `${purpose} (${item.reason})` : purpose,
+      status: 'planned',
+      checkInAt: null,
+      checkOutAt: null,
+      km,
+      order: existing.length + idx,
+      auditScore: null,
+      report: null,
+      createdAt: new Date().toISOString(),
+    });
+    startTime = addMinutesToHM(startTime, 75);
+  });
+
+  logActivity('route', `Wygenerowano trasę (${ordered.length} przystanków) na ${dateISO}`);
+  commit('visit:autogenerate', { dateISO, count: ordered.length });
+  return ordered.length;
 }
 
 export function checkInVisit(id) {
@@ -450,6 +835,7 @@ export function completeVisit(id, report, options = {}) {
     outcome: report.outcome || 'info',
     summary: report.summary || '',
     orderValue: report.orderValue ? Number(report.orderValue) : null,
+    simUnits: report.simUnits ? Number(report.simUnits) : null,
     nextStep: report.nextStep || '',
     nextDate: report.nextDate || null,
   };
@@ -470,6 +856,7 @@ export function completeVisit(id, report, options = {}) {
       clientId: v.clientId,
       date: v.date,
       valueNet: orderValue,
+      simUnits: Number(options.simUnits ?? report.simUnits) || 0,
       status: 'new',
       source: 'visit',
       visitId: v.id,
@@ -521,6 +908,418 @@ export function setVisitStatus(id, status) {
 }
 
 /* --------------------------------------------------------------------------
+   Akcje — katalog produktów (SKU) i koszyk ofertowy
+   -------------------------------------------------------------------------- */
+
+export function saveProduct(data, id = null) {
+  if (id) {
+    const p = getProduct(id);
+    if (!p) return null;
+    Object.assign(p, data, {
+      priceNet: Number(data.priceNet) || 0,
+      retailPrice: Number(data.retailPrice) || 0,
+      vatRate: Number(data.vatRate ?? 23),
+      marginPct: Number(data.marginPct) || 0,
+      bonusPln: Number(data.bonusPln) || 0,
+      minStock: Number(data.minStock) || 0,
+      suggestedQty: Math.max(1, Number(data.suggestedQty) || 1),
+    });
+    commit('product:update', { id });
+    return p;
+  }
+  const p = {
+    id: uid('prd'),
+    sku: `SKU-${Math.floor(1000 + Math.random() * 9000)}`,
+    name: 'Nowy produkt',
+    category: 'Ogólne',
+    unit: 'szt.',
+    priceNet: 0,
+    retailPrice: 0,
+    vatRate: 23,
+    marginPct: 20,
+    bonusPln: 0,
+    minStock: 1,
+    suggestedQty: 5,
+    isTop: false,
+    isPromo: false,
+    promoText: '',
+    isSim: false,
+    isPosm: false,
+    description: '',
+    ...data,
+  };
+  p.priceNet = Number(p.priceNet) || 0;
+  p.retailPrice = Number(p.retailPrice) || 0;
+  p.vatRate = Number(p.vatRate ?? 23);
+  p.marginPct = Number(p.marginPct) || 0;
+  p.bonusPln = Number(p.bonusPln) || 0;
+  state.products.unshift(p);
+  commit('product:add', { id: p.id });
+  return p;
+}
+
+export function deleteProduct(id) {
+  state.products = state.products.filter((p) => p.id !== id);
+  cart.items = cart.items.filter((i) => i.productId !== id);
+  commit('product:delete', { id });
+}
+
+export function getCart() {
+  return cart;
+}
+
+export function setCartMeta(patch) {
+  Object.assign(cart, patch);
+  listeners.forEach((fn) => fn(state, { type: 'cart:update', detail: {}, saved: true }));
+}
+
+export function addToCart(productId, qty = null) {
+  const p = getProduct(productId);
+  if (!p) return;
+  const addQty = Math.max(1, Number(qty ?? p.suggestedQty) || 1);
+  const existing = cart.items.find((i) => i.productId === productId);
+  if (existing) existing.qty += addQty;
+  else {
+    cart.items.push({
+      productId: p.id,
+      qty: addQty,
+      discountPct: 0,
+      unitPrice: Number(p.priceNet) || 0,
+    });
+  }
+  listeners.forEach((fn) => fn(state, { type: 'cart:update', detail: { productId }, saved: true }));
+}
+
+export function updateCartItem(productId, patch) {
+  const item = cart.items.find((i) => i.productId === productId);
+  if (!item) return;
+  Object.assign(item, patch);
+  if (Number(item.qty) <= 0) {
+    cart.items = cart.items.filter((i) => i.productId !== productId);
+  }
+  listeners.forEach((fn) => fn(state, { type: 'cart:update', detail: { productId }, saved: true }));
+}
+
+export function removeCartItem(productId) {
+  cart.items = cart.items.filter((i) => i.productId !== productId);
+  listeners.forEach((fn) => fn(state, { type: 'cart:update', detail: { productId }, saved: true }));
+}
+
+export function clearCart() {
+  cart = createEmptyCart(cart.clientId);
+  listeners.forEach((fn) => fn(state, { type: 'cart:clear', detail: {}, saved: true }));
+}
+
+export function loadSuggestedOrderToCart(clientId, productIds = []) {
+  cart = createEmptyCart(clientId);
+  cart.note = 'Zamówienie sugerowane na podstawie audytu braków (OOS / niski stan)';
+  productIds.forEach((pid) => {
+    const p = getProduct(pid);
+    if (p) {
+      cart.items.push({
+        productId: p.id,
+        qty: Math.max(1, Number(p.suggestedQty) || 1),
+        discountPct: 0,
+        unitPrice: Number(p.priceNet) || 0,
+      });
+    }
+  });
+  listeners.forEach((fn) => fn(state, { type: 'cart:suggested', detail: { clientId }, saved: true }));
+}
+
+export function computeCartTotals() {
+  const globalDisc = Math.min(50, Math.max(0, Number(cart.discountPct) || 0));
+  const commRate = (Number(state.settings.commissionRate) || 0) / 100;
+  let subtotalNet = 0;
+  let totalNet = 0;
+  let totalVat = 0;
+  let totalBonus = 0;
+  let simUnits = 0;
+  let marginSum = 0;
+
+  const lines = cart.items.map((i) => {
+    const p = getProduct(i.productId);
+    if (!p) return null;
+    const qty = Math.max(1, Number(i.qty) || 1);
+    const unitPrice = Math.max(0, Number(i.unitPrice ?? p.priceNet) || 0);
+    const lineDisc = Math.min(50, Math.max(0, Number(i.discountPct) || 0));
+    const rawNet = qty * unitPrice;
+    const afterLine = rawNet * (1 - lineDisc / 100);
+    const finalNet = afterLine * (1 - globalDisc / 100);
+    const vatRate = Number(p.vatRate ?? 23);
+    const vat = finalNet * (vatRate / 100);
+    const gross = finalNet + vat;
+    subtotalNet += rawNet;
+    totalNet += finalNet;
+    totalVat += vat;
+    totalBonus += (Number(p.bonusPln) || 0) * qty;
+    if (p.isSim) simUnits += qty * (Number(p.simCount) || 1);
+    marginSum += finalNet * ((Number(p.marginPct) || 0) / 100);
+    return {
+      productId: p.id,
+      sku: p.sku,
+      name: p.name,
+      unit: p.unit,
+      qty,
+      unitPrice,
+      discountPct: lineDisc,
+      vatRate,
+      lineNet: Math.round(finalNet * 100) / 100,
+      lineVat: Math.round(vat * 100) / 100,
+      lineGross: Math.round(gross * 100) / 100,
+      isPosm: Boolean(p.isPosm),
+    };
+  }).filter(Boolean);
+
+  const commission = totalNet * commRate;
+  const avgMarginPct = totalNet > 0 ? (marginSum / totalNet) * 100 : 0;
+
+  return {
+    lines,
+    itemCount: lines.reduce((s, l) => s + l.qty, 0),
+    subtotalNet: Math.round(subtotalNet * 100) / 100,
+    discountAmount: Math.round((subtotalNet - totalNet) * 100) / 100,
+    globalDisc,
+    totalNet: Math.round(totalNet * 100) / 100,
+    totalVat: Math.round(totalVat * 100) / 100,
+    totalGross: Math.round((totalNet + totalVat) * 100) / 100,
+    commission: Math.round(commission * 100) / 100,
+    totalBonus: Math.round(totalBonus * 100) / 100,
+    totalRepIncome: Math.round((commission + totalBonus) * 100) / 100,
+    simUnits,
+    avgMarginPct,
+  };
+}
+
+export function checkoutCartAsOrder() {
+  const totals = computeCartTotals();
+  if (!cart.clientId || !totals.lines.length) return null;
+  const summary = totals.lines.slice(0, 3).map((l) => `${l.qty}× ${l.sku}`).join(', ')
+    + (totals.lines.length > 3 ? ` (+${totals.lines.length - 3})` : '');
+  const order = saveOrder({
+    clientId: cart.clientId,
+    date: todayISO(),
+    valueNet: totals.totalNet,
+    valueGross: totals.totalGross,
+    discountPct: totals.globalDisc,
+    paymentDays: Number(cart.paymentDays) || 14,
+    simUnits: totals.simUnits,
+    status: 'new',
+    source: 'visit',
+    note: cart.note ? `${cart.note} · ${summary}` : summary,
+    items: totals.lines,
+  });
+  cart = createEmptyCart(cart.clientId);
+  return order;
+}
+
+export function checkoutCartAsDeal(title = '') {
+  const totals = computeCartTotals();
+  if (!cart.clientId || !totals.lines.length) return null;
+  const c = getClient(cart.clientId);
+  const deal = saveDeal({
+    clientId: cart.clientId,
+    title: title || `Oferta z katalogu — ${c?.name || 'klient'} (${totals.lines.length} poz.)`,
+    value: totals.totalNet,
+    stage: 'quote',
+    probability: 50,
+    expectedClose: addDays(todayISO(), Number(cart.validDays) || 14),
+    notes: [
+      cart.note,
+      `Pozycje: ${totals.lines.map((l) => `${l.qty} ${l.unit} ${l.name}`).join('; ')}`,
+      totals.globalDisc ? `Rabat globalny: ${totals.globalDisc}%` : '',
+    ].filter(Boolean).join(' | '),
+    items: totals.lines,
+  });
+  cart = createEmptyCart(cart.clientId);
+  return deal;
+}
+
+/* --------------------------------------------------------------------------
+   Akcje — audyt POSM / Perfect Store, bagażnik, konkurencja, kampanie
+   -------------------------------------------------------------------------- */
+
+export function saveAudit(data) {
+  const dom = getActiveDomain();
+  const checks = data.checks || {};
+  const maxW = dom.checklist.reduce((s, item) => s + item.weight, 0) || 100;
+  const gotW = dom.checklist.reduce((s, item) => s + (checks[item.id] ? item.weight : 0), 0);
+  const score = Math.round((gotW / maxW) * 100);
+
+  const audit = {
+    id: uid('aud'),
+    clientId: data.clientId,
+    visitId: data.visitId || null,
+    date: data.date || todayISO(),
+    score,
+    checks,
+    oosIds: Array.isArray(data.oosIds) ? data.oosIds : [],
+    lowStockIds: Array.isArray(data.lowStockIds) ? data.lowStockIds : [],
+    posmIssued: data.posmIssued || {},
+    simActivations: Math.max(0, Number(data.simActivations) || 0),
+    competitorBrand: data.competitorBrand || '',
+    competitorNote: data.competitorNote || '',
+    photoDataUrl: data.photoDataUrl || '',
+    photoCaption: data.photoCaption || '',
+    notes: data.notes || '',
+    createdAt: new Date().toISOString(),
+  };
+
+  state.audits.unshift(audit);
+
+  // Odejmij wydane POSM z bagażnika
+  Object.entries(audit.posmIssued).forEach(([pid, qty]) => {
+    const n = Math.max(0, Number(qty) || 0);
+    if (!n) return;
+    const item = state.posmStock.find((x) => x.id === pid);
+    if (item) {
+      item.qty = Math.max(0, item.qty - n);
+      item.issuedTotal = (item.issuedTotal || 0) + n;
+    }
+  });
+
+  // Powiąż wynik z wizytą i zaktualizuj datę kontaktu
+  if (audit.visitId) {
+    const v = state.visits.find((x) => x.id === audit.visitId);
+    if (v) v.auditScore = score;
+  }
+  const c = getClient(audit.clientId);
+  if (c && (!c.lastContactAt || audit.date >= c.lastContactAt)) {
+    c.lastContactAt = audit.date;
+  }
+
+  // Jeśli dodano wpis konkurencji, zapisz go też w rejestrze konkurencji
+  if (audit.competitorBrand && audit.competitorNote) {
+    state.competitors.unshift({
+      id: uid('cmp'),
+      clientId: audit.clientId,
+      date: audit.date,
+      brand: audit.competitorBrand,
+      activity: audit.competitorNote,
+      priceInfo: data.competitorPrice || '',
+      threat: data.competitorThreat || 'med',
+      notes: 'Zapisano podczas audytu wizyty.',
+    });
+  }
+
+  // Zaktualizuj postęp pierwszej kampanii jeśli podano aktywacje
+  if (audit.simActivations > 0 && state.campaigns[0]) {
+    state.campaigns[0].current = (Number(state.campaigns[0].current) || 0) + audit.simActivations;
+  }
+
+  logActivity(
+    'audit',
+    `Audyt ${c?.name || 'punktu'}: wynik ${score}%${audit.oosIds.length ? ` · ${audit.oosIds.length} braki OOS` : ''}`,
+    audit.clientId,
+  );
+  commit('audit:add', { id: audit.id, score });
+  return audit;
+}
+
+export function deleteAudit(id) {
+  state.audits = state.audits.filter((a) => a.id !== id);
+  commit('audit:delete', { id });
+}
+
+export function adjustPosmStock(id, delta) {
+  const item = state.posmStock.find((x) => x.id === id);
+  if (!item) return;
+  item.qty = Math.max(0, (Number(item.qty) || 0) + Number(delta));
+  if (delta < 0) item.issuedTotal = (Number(item.issuedTotal) || 0) + Math.abs(Number(delta));
+  commit('posm:update', { id });
+}
+
+export function addPosmItem(name, qty = 10, minQty = 4, unit = 'szt.') {
+  const item = {
+    id: uid('posm'),
+    name: String(name || 'Materiał POSM').trim(),
+    unit: String(unit || 'szt.').trim(),
+    qty: Math.max(0, Number(qty) || 0),
+    minQty: Math.max(0, Number(minQty) || 0),
+    issuedTotal: 0,
+  };
+  state.posmStock.push(item);
+  commit('posm:add', { id: item.id });
+  return item;
+}
+
+export function saveCompetitor(data, id = null) {
+  if (id) {
+    const x = state.competitors.find((c) => c.id === id);
+    if (!x) return null;
+    Object.assign(x, data);
+    commit('competitor:update', { id });
+    return x;
+  }
+  const item = {
+    id: uid('co'),
+    clientId: data.clientId || null,
+    date: data.date || todayISO(),
+    brand: data.brand || getActiveDomain().competitorBrands[0] || 'Konkurent',
+    activity: data.activity || '',
+    priceInfo: data.priceInfo || '',
+    threat: data.threat || 'med',
+    notes: data.notes || '',
+  };
+  state.competitors.unshift(item);
+  logActivity('competitor', `Konkurencja (${item.brand}): ${item.activity}`, item.clientId);
+  commit('competitor:add', { id: item.id });
+  return item;
+}
+
+export function deleteCompetitor(id) {
+  state.competitors = state.competitors.filter((c) => c.id !== id);
+  commit('competitor:delete', { id });
+}
+
+export function bumpCampaign(id, delta = 1) {
+  const cmp = state.campaigns.find((c) => c.id === id);
+  if (!cmp) return;
+  cmp.current = Math.max(0, (Number(cmp.current) || 0) + Number(delta));
+  commit('campaign:update', { id });
+}
+
+/* --------------------------------------------------------------------------
+   Akcje — kilometrówka 2026 i koszty delegacji
+   -------------------------------------------------------------------------- */
+
+export function saveExpense(data, id = null) {
+  const isMileage = data.category === 'mileage';
+  const km = isMileage ? Math.max(0, Number(data.km) || 0) : 0;
+  const rate = isMileage ? (Number(data.ratePerKm) || Number(state.settings.mileageRate) || 1.15) : 0;
+  const amount = isMileage
+    ? Math.round(km * rate * 100) / 100
+    : Math.max(0, Math.round((Number(data.amount) || 0) * 100) / 100);
+
+  if (id) {
+    const ex = state.expenses.find((x) => x.id === id);
+    if (!ex) return null;
+    Object.assign(ex, data, { km, ratePerKm: rate, amount });
+    commit('expense:update', { id });
+    return ex;
+  }
+  const ex = {
+    id: uid('exp'),
+    date: data.date || todayISO(),
+    category: data.category || 'mileage',
+    title: data.title || 'Przejazd służbowy',
+    km,
+    ratePerKm: rate,
+    amount,
+    clientId: data.clientId || null,
+    notes: data.notes || '',
+  };
+  state.expenses.unshift(ex);
+  commit('expense:add', { id: ex.id });
+  return ex;
+}
+
+export function deleteExpense(id) {
+  state.expenses = state.expenses.filter((x) => x.id !== id);
+  commit('expense:delete', { id });
+}
+
+/* --------------------------------------------------------------------------
    Akcje — zamówienia
    -------------------------------------------------------------------------- */
 
@@ -543,7 +1342,10 @@ export function saveOrder(data, idOrOpts = null, maybeOpts = {}) {
   if (id) {
     const o = state.orders.find((x) => x.id === id);
     if (!o) return null;
-    Object.assign(o, data, { valueNet: Number(data.valueNet) || 0 });
+    Object.assign(o, data, {
+      valueNet: Number(data.valueNet) || 0,
+      simUnits: Number(data.simUnits ?? o.simUnits) || 0,
+    });
     if (!opts.silent) commit('order:update', { id });
     return o;
   }
@@ -554,11 +1356,16 @@ export function saveOrder(data, idOrOpts = null, maybeOpts = {}) {
     clientId: data.clientId || '',
     date,
     valueNet: Number(data.valueNet) || 0,
+    valueGross: data.valueGross != null ? Number(data.valueGross) : Math.round((Number(data.valueNet) || 0) * 1.23 * 100) / 100,
+    discountPct: Number(data.discountPct) || 0,
+    paymentDays: Number(data.paymentDays) || 14,
+    simUnits: Number(data.simUnits) || 0,
     status: data.status || 'new',
     source: data.source || 'visit',
     visitId: data.visitId || null,
     dealId: data.dealId || null,
     note: data.note || '',
+    items: Array.isArray(data.items) ? data.items : [],
     createdAt: new Date().toISOString(),
   };
   state.orders.unshift(o);
@@ -606,6 +1413,7 @@ export function saveDeal(data, idOrOpts = null, maybeOpts = {}) {
     updatedAt: now,
     notes: data.notes || '',
     lostReason: data.lostReason || '',
+    items: Array.isArray(data.items) ? data.items : [],
   };
   state.deals.unshift(d);
   logActivity('deal_stage', `Nowa szansa: ${d.title} (${formatPLN(d.value)})`, d.clientId);
@@ -681,16 +1489,23 @@ export function deleteTask(id) {
 /* Synchronizacja między kartami przeglądarki */
 if (typeof window !== 'undefined') {
   window.addEventListener('storage', (e) => {
-    if (e.key !== STORAGE_KEY || !e.newValue) return;
+    if (e.key === ACTIVE_DOMAIN_KEY && e.newValue && DOMAINS[e.newValue]) {
+      activeDomainId = e.newValue;
+      state = loadDomainState(activeDomainId);
+      rebuildIndex();
+      applyDocumentAttributes();
+      listeners.forEach((fn) => fn(state, { type: 'external', detail: {}, saved: true }));
+      return;
+    }
+    if (e.key !== domainKey(activeDomainId) || !e.newValue) return;
     try {
       const parsed = JSON.parse(e.newValue);
-      if (isValidState(parsed)) {
-        state = parsed;
+      if (isValidBaseState(parsed)) {
+        state = normalizeState(parsed, activeDomainId);
         rebuildIndex();
+        applyDocumentAttributes();
         listeners.forEach((fn) => fn(state, { type: 'external', detail: {}, saved: true }));
       }
-    } catch {
-      /* ignoruj uszkodzone wpisy z innych kart */
-    }
+    } catch { /* ignore */ }
   });
 }

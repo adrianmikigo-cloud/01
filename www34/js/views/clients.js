@@ -1,322 +1,291 @@
 /* ==========================================================================
-   www34 — Widok: Klienci B2B (baza kontrahentów, segmenty, cykl kontaktu)
+   www34 — Widok: Baza punktów sprzedaży / klientów (v2: meta + wynik audytu)
    ========================================================================== */
 
 import {
-  CLIENT_STATUSES, clientAddress, getClientStats, getState,
+  CLIENT_STATUSES, clientAddress, getActiveDomain, getClientStats, getState,
 } from '../store.js';
 import {
   debounce, downloadFile, escapeHtml, formatCompactPLN, formatDateShort,
-  formatPLN, icon, initials, normalizeSearch, telHref, toCSV,
+  icon, initials, mapsUrl, normalizeSearch, scoreTone, telHref, toCSV,
 } from '../utils.js';
 import { openClientDetail, openClientForm, openVisitForm } from '../forms.js';
 import { showToast } from '../modals.js';
 
 const ui = {
   q: '',
-  filter: 'all',
-  city: 'all',
-  sort: 'stale',
-  view: 'cards',
+  segment: 'all',
+  status: 'all',
+  staleOnly: false,
+  lowAuditOnly: false,
+  sort: 'sales', // sales | name | contact | segment | audit
 };
 
-const FILTERS = [
-  { id: 'all', label: 'Wszyscy' },
-  { id: 'stale', label: 'Wymagają kontaktu' },
-  { id: 'A', label: 'Segment A' },
-  { id: 'B', label: 'Segment B' },
-  { id: 'C', label: 'Segment C' },
-  { id: 'prospect', label: 'Prospekty' },
-  { id: 'dormant', label: 'Uśpieni' },
-];
-
-function filteredClients() {
-  const { clients } = getState();
+function getFiltered() {
   const nq = normalizeSearch(ui.q);
-  const enriched = clients.map((c) => ({ c, s: getClientStats(c.id) }));
-
-  const list = enriched.filter(({ c, s }) => {
-    if (ui.filter === 'stale' && !s.isStale) return false;
-    if (['A', 'B', 'C'].includes(ui.filter) && c.segment !== ui.filter) return false;
-    if (['prospect', 'dormant', 'active'].includes(ui.filter) && c.status !== ui.filter) return false;
-    if (ui.city !== 'all' && c.city !== ui.city) return false;
+  const enriched = getState().clients.map((c) => ({ c, s: getClientStats(c.id) }));
+  const filtered = enriched.filter(({ c, s }) => {
+    if (ui.segment !== 'all' && c.segment !== ui.segment) return false;
+    if (ui.status !== 'all' && c.status !== ui.status) return false;
+    if (ui.staleOnly && !s.isStale) return false;
+    if (ui.lowAuditOnly && !(s.auditScore != null && s.auditScore < 85)) return false;
     if (nq) {
-      const hay = normalizeSearch([c.name, c.city, c.nip, c.contactPerson, c.industry, c.email, c.street].join(' '));
+      const metaText = c.meta ? Object.values(c.meta).join(' ') : '';
+      const hay = normalizeSearch([
+        c.name, c.city, c.street, c.nip, c.industry, c.contactPerson, c.phone, c.email, metaText,
+      ].join(' '));
       if (!hay.includes(nq)) return false;
     }
     return true;
   });
 
-  list.sort((a, b) => {
+  filtered.sort((a, b) => {
     if (ui.sort === 'name') return a.c.name.localeCompare(b.c.name, 'pl');
-    if (ui.sort === 'sales') return b.s.totalSales - a.s.totalSales;
     if (ui.sort === 'segment') return a.c.segment.localeCompare(b.c.segment) || b.s.totalSales - a.s.totalSales;
-    // stale: najpierw wymagający kontaktu, potem najstarsza data kontaktu
-    const av = a.s.lastContact || '0000-00-00';
-    const bv = b.s.lastContact || '0000-00-00';
-    if (a.s.isStale !== b.s.isStale) return a.s.isStale ? -1 : 1;
-    return av.localeCompare(bv);
+    if (ui.sort === 'audit') return (a.s.auditScore ?? 999) - (b.s.auditScore ?? 999);
+    if (ui.sort === 'contact') {
+      const da = a.s.daysSinceContact ?? 9999;
+      const db = b.s.daysSinceContact ?? 9999;
+      return db - da;
+    }
+    return b.s.monthSales - a.s.monthSales || b.s.totalSales - a.s.totalSales;
   });
-
-  return list;
-}
-
-function contactLabel(s) {
-  if (s.daysSinceContact === null) return 'Brak kontaktu';
-  if (s.daysSinceContact === 0) return 'Dziś';
-  if (s.daysSinceContact === 1) return 'Wczoraj';
-  return `${s.daysSinceContact} dni temu`;
+  return filtered;
 }
 
 function renderList(root) {
-  const list = filteredClients();
-  const container = root.querySelector('#clients-list');
-  const countEl = root.querySelector('#clients-count');
-  if (!container) return;
+  const dom = getActiveDomain();
+  const list = getFiltered();
+  const allCount = getState().clients.length;
+  const staleTotal = getState().clients.filter((c) => getClientStats(c.id).isStale).length;
 
-  if (countEl) {
-    countEl.textContent = `${list.length} ${list.length === 1 ? 'firma' : list.length < 5 ? 'firmy' : 'firm'}`;
-  }
+  const counter = root.querySelector('#clients-count');
+  if (counter) counter.textContent = list.length === allCount ? `${allCount} pozycji` : `${list.length} z ${allCount}`;
+  const staleChip = root.querySelector('[data-stale-chip]');
+  if (staleChip) staleChip.textContent = `Wymagają kontaktu (${staleTotal})`;
 
-  root.querySelectorAll('[data-filter]').forEach((btn) => {
-    const f = btn.dataset.filter;
-    const allCount = getState().clients.filter((c) => {
-      const s = getClientStats(c.id);
-      if (f === 'all') return true;
-      if (f === 'stale') return s.isStale;
-      if (['A', 'B', 'C'].includes(f)) return c.segment === f;
-      return c.status === f;
-    }).length;
-    btn.setAttribute('aria-pressed', String(ui.filter === f));
-    const badge = btn.querySelector('.count');
-    if (badge) badge.textContent = allCount;
-  });
+  const wrap = root.querySelector('#clients-results');
+  if (!wrap) return;
 
   if (!list.length) {
-    container.innerHTML = `
-      <div class="card empty-state" style="padding:44px 20px">
-        <div class="empty-state__icon">${icon('search')}</div>
-        <strong>Brak klientów spełniających kryteria</strong>
-        <p>Zmień wyszukiwaną frazę lub filtry, albo dodaj nowego kontrahenta.</p>
+    wrap.innerHTML = `
+      <div class="card empty-state" style="padding:48px 20px">
+        <div class="empty-state__icon">${icon('clients')}</div>
+        <strong>${allCount ? 'Brak pasujących rekordów' : `Brak pozycji w bazie (${escapeHtml(dom.terminology.clientLabel)})`}</strong>
+        <p>${allCount ? 'Zmień frazę wyszukiwania lub wyczyść aktywne filtry.' : `Dodaj pierwszy ${escapeHtml(dom.terminology.clientSingular)}, aby planować trasy i audyty.`}</p>
         <div class="btn-row" style="justify-content:center">
-          <button type="button" class="btn btn--secondary btn--sm" data-act="clear-filters">Wyczyść filtry</button>
-          <button type="button" class="btn btn--primary btn--sm" data-act="new-client">${icon('plus')} Nowy klient</button>
+          ${allCount ? `<button type="button" class="btn btn--secondary btn--sm" data-act="clear-filters">Wyczyść filtry</button>` : ''}
+          <button type="button" class="btn btn--primary btn--sm" data-act="add-client">${icon('plus')} Dodaj</button>
         </div>
       </div>`;
     return;
   }
 
-  if (ui.view === 'table') {
-    container.innerHTML = `
-      <div class="card table-wrap">
-        <table class="table">
-          <thead>
-            <tr>
-              <th>Firma</th>
-              <th>Segm.</th>
-              <th>Osoba kontaktowa</th>
-              <th>Ostatni kontakt</th>
-              <th class="num-cell">Sprzedaż (mies.)</th>
-              <th class="num-cell">Otwarte oferty</th>
-              <th><span class="sr-only">Akcje</span></th>
-            </tr>
-          </thead>
-          <tbody>
-            ${list.map(({ c, s }) => `
-              <tr class="is-clickable">
+  const desktopTable = `
+    <div class="card table-wrap clients-desktop">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>${escapeHtml(dom.terminology.clientLabel)} / miasto</th>
+            <th>Seg.</th>
+            <th>Status / profil</th>
+            <th>Kontakt</th>
+            <th>Audyt POSM</th>
+            <th class="num-cell">Sprzedaż (m-c)</th>
+            <th><span class="sr-only">Akcje</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          ${list.map(({ c, s }) => {
+            const addr = clientAddress(c);
+            const status = CLIENT_STATUSES[c.status] || { label: c.status, tone: 'outline' };
+            const contactText = s.daysSinceContact === null
+              ? 'Brak'
+              : s.daysSinceContact === 0 ? 'Dziś' : `${s.daysSinceContact} dni temu`;
+            const metaVals = c.meta ? Object.values(c.meta).filter(Boolean).slice(0, 2) : [];
+            return `
+              <tr class="is-clickable" data-open-client="${c.id}">
                 <td>
-                  <button type="button" class="strong" style="background:none;border:0;padding:0;text-align:left;color:inherit" data-act="open" data-id="${c.id}">${escapeHtml(c.name)}</button>
-                  <div class="small muted">${escapeHtml(c.city || '—')}${c.industry ? ` · ${escapeHtml(c.industry)}` : ''}</div>
+                  <div style="display:flex;align-items:center;gap:11px;min-width:0">
+                    <span class="avatar">${escapeHtml(initials(c.name))}</span>
+                    <div style="min-width:0">
+                      <div class="strong truncate" style="max-width:250px">${escapeHtml(c.name)}</div>
+                      <div class="tiny muted truncate" style="max-width:250px">${escapeHtml(c.city || '—')}${c.industry ? ` · ${escapeHtml(c.industry)}` : ''}</div>
+                    </div>
+                  </div>
                 </td>
                 <td><span class="seg-badge seg-${escapeHtml(c.segment)}">${escapeHtml(c.segment)}</span></td>
                 <td>
-                  <div>${escapeHtml(c.contactPerson || '—')}</div>
-                  ${c.phone ? `<a class="small text-accent" href="${escapeHtml(telHref(c.phone))}">${escapeHtml(c.phone)}</a>` : ''}
+                  <span class="badge badge--${status.tone}">${status.label}</span>
+                  ${metaVals.length ? `<div class="tiny muted truncate" style="max-width:170px;margin-top:3px">${escapeHtml(metaVals.join(' · '))}</div>` : ''}
                 </td>
                 <td>
-                  ${s.isStale ? `<span class="badge badge--warning">${icon('alert')} ${escapeHtml(contactLabel(s))}</span>` : `<span class="small">${escapeHtml(contactLabel(s))}</span>`}
-                  ${s.nextVisit ? `<div class="tiny muted" style="margin-top:3px">Wizyta: ${escapeHtml(formatDateShort(s.nextVisit.date))}</div>` : ''}
+                  <div class="small">${escapeHtml(c.contactPerson || '—')}</div>
+                  <div class="tiny ${s.isStale ? 'text-danger strong' : 'muted'}">${s.isStale ? '⚠ ' : ''}${escapeHtml(contactText)}</div>
                 </td>
-                <td class="num-cell strong">${escapeHtml(formatPLN(s.monthSales))}</td>
-                <td class="num-cell">${s.openDeals.length ? `<span class="badge badge--accent">${escapeHtml(formatCompactPLN(s.openDealsValue))}</span>` : '<span class="muted">—</span>'}</td>
                 <td>
-                  <div class="btn-row" style="flex-wrap:nowrap;justify-content:flex-end">
-                    <button type="button" class="btn btn--sm btn--soft" data-act="visit" data-id="${c.id}">${icon('plus')} Wizyta</button>
-                    <button type="button" class="btn btn--sm btn--ghost" data-act="open" data-id="${c.id}" aria-label="Otwórz kartę ${escapeHtml(c.name)}">${icon('arrow-right')}</button>
+                  ${s.auditScore != null
+                    ? `<span class="badge badge--${scoreTone(s.auditScore)}">${s.auditScore}%</span>${s.latestAudit?.oosIds?.length ? `<div class="tiny text-danger" style="margin-top:2px">${s.latestAudit.oosIds.length} OOS</div>` : ''}`
+                    : '<span class="tiny faint">Brak audytu</span>'}
+                </td>
+                <td class="num-cell">
+                  <div class="strong">${escapeHtml(formatCompactPLN(s.monthSales))}</div>
+                  ${s.openDealsValue > 0 ? `<div class="tiny muted">Lejek: ${escapeHtml(formatCompactPLN(s.openDealsValue))}</div>` : ''}
+                </td>
+                <td class="no-print" data-stop>
+                  <div class="btn-row" style="justify-content:flex-end;flex-wrap:nowrap;gap:4px">
+                    <a class="icon-btn" style="width:30px;height:30px" href="#/audyt?clientId=${encodeURIComponent(c.id)}" aria-label="Audyt ${escapeHtml(c.name)}" title="Rozpocznij audyt POSM">${icon('audit', 'icon icon--sm')}</a>
+                    ${c.phone ? `<a class="icon-btn" style="width:30px;height:30px" href="${escapeHtml(telHref(c.phone))}" aria-label="Zadzwoń">${icon('phone', 'icon icon--sm')}</a>` : ''}
+                    ${addr ? `<a class="icon-btn" style="width:30px;height:30px" href="${escapeHtml(mapsUrl(addr))}" target="_blank" rel="noopener noreferrer" aria-label="Nawiguj">${icon('nav', 'icon icon--sm')}</a>` : ''}
+                    <button type="button" class="icon-btn" style="width:30px;height:30px" data-act="visit" data-id="${c.id}" aria-label="Zaplanuj wizytę">${icon('calendar', 'icon icon--sm')}</button>
                   </div>
                 </td>
-              </tr>`).join('')}
-          </tbody>
-        </table>
-      </div>`;
-    return;
-  }
-
-  container.innerHTML = `
-    <div class="client-grid">
-      ${list.map(({ c, s }) => `
-        <article class="card client-card">
-          <div class="client-card__top">
-            <span class="avatar">${escapeHtml(initials(c.name))}</span>
-            <div class="client-card__info">
-              <div class="btn-row" style="gap:5px;margin-bottom:3px">
-                <span class="badge badge--${CLIENT_STATUSES[c.status]?.tone || 'outline'}" style="min-height:19px;font-size:10px">${CLIENT_STATUSES[c.status]?.label || escapeHtml(c.status)}</span>
-                ${s.isStale ? `<span class="badge badge--warning" style="min-height:19px;font-size:10px">${icon('alert')} Wymaga kontaktu</span>` : ''}
-              </div>
-              <button type="button" class="client-card__name clamp-2" data-act="open" data-id="${c.id}">${escapeHtml(c.name)}</button>
-              <p class="client-card__sub truncate">${escapeHtml(c.city || '—')}${c.industry ? ` · ${escapeHtml(c.industry)}` : ''}</p>
-            </div>
-            <span class="seg-badge seg-${escapeHtml(c.segment)}" title="Segment ${escapeHtml(c.segment)}">${escapeHtml(c.segment)}</span>
-          </div>
-
-          <div class="client-card__stats">
-            <div class="client-card__stat">
-              <strong>${escapeHtml(formatCompactPLN(s.monthSales))}</strong>
-              <small>ten miesiąc</small>
-            </div>
-            <div class="client-card__stat">
-              <strong>${s.openDeals.length ? escapeHtml(formatCompactPLN(s.openDealsValue)) : '—'}</strong>
-              <small>oferty (${s.openDeals.length})</small>
-            </div>
-            <div class="client-card__stat">
-              <strong class="${s.isStale ? 'text-warning' : ''}">${escapeHtml(contactLabel(s))}</strong>
-              <small>ostatni kontakt</small>
-            </div>
-          </div>
-
-          ${s.nextVisit
-            ? `<p class="small text-accent">${icon('calendar', 'icon icon--sm')} Wizyta: <strong>${escapeHtml(formatDateShort(s.nextVisit.date))} ${escapeHtml(s.nextVisit.time)}</strong></p>`
-            : `<p class="small muted truncate">${c.contactPerson ? `${icon('user', 'icon icon--sm')} ${escapeHtml(c.contactPerson)}` : 'Brak zaplanowanej wizyty'}</p>`}
-
-          <div class="client-card__foot">
-            <div class="btn-row" style="gap:6px">
-              <button type="button" class="btn btn--sm btn--soft" data-act="visit" data-id="${c.id}">${icon('route')} Wizyta</button>
-              ${c.phone ? `<a class="icon-btn icon-btn--bordered" style="width:32px;height:32px" href="${escapeHtml(telHref(c.phone))}" aria-label="Zadzwoń: ${escapeHtml(c.name)}">${icon('phone', 'icon icon--sm')}</a>` : ''}
-            </div>
-            <button type="button" class="btn btn--sm btn--ghost" data-act="open" data-id="${c.id}">Karta klienta ${icon('arrow-right')}</button>
-          </div>
-        </article>`).join('')}
+              </tr>`;
+          }).join('')}
+        </tbody>
+      </table>
     </div>`;
+
+  const mobileCards = `
+    <div class="clients-cards">
+      ${list.map(({ c, s }) => {
+        const addr = clientAddress(c);
+        const status = CLIENT_STATUSES[c.status] || { label: c.status, tone: 'outline' };
+        const metaVals = c.meta ? Object.values(c.meta).filter(Boolean).slice(0, 2) : [];
+        return `
+          <article class="card client-card" data-open-client="${c.id}">
+            <div class="client-card__head">
+              <span class="avatar">${escapeHtml(initials(c.name))}</span>
+              <div style="flex:1;min-width:0">
+                <div class="strong truncate">${escapeHtml(c.name)}</div>
+                <div class="tiny muted truncate">${escapeHtml(c.city || '—')}${c.industry ? ` · ${escapeHtml(c.industry)}` : ''}</div>
+              </div>
+              <span class="seg-badge seg-${escapeHtml(c.segment)}">${escapeHtml(c.segment)}</span>
+            </div>
+            <div class="btn-row" style="gap:5px">
+              <span class="badge badge--${status.tone}">${status.label}</span>
+              ${s.auditScore != null ? `<span class="badge badge--${scoreTone(s.auditScore)}">Audyt ${s.auditScore}%</span>` : ''}
+              ${s.isStale ? '<span class="badge badge--danger">Wymaga kontaktu</span>' : ''}
+              ${metaVals.map((v) => `<span class="badge">${escapeHtml(v)}</span>`).join('')}
+            </div>
+            <div style="display:flex;justify-content:space-between;font-size:12px;color:var(--muted)">
+              <span>M-c: <strong class="num" style="color:var(--text)">${escapeHtml(formatCompactPLN(s.monthSales))}</strong></span>
+              <span>${s.nextVisit ? `Wizyta: ${escapeHtml(formatDateShort(s.nextVisit.date))}` : (s.daysSinceContact != null ? `Kontakt ${s.daysSinceContact}d temu` : 'Brak kontaktu')}</span>
+            </div>
+            <div class="btn-row no-print" data-stop style="padding-top:4px;border-top:1px solid var(--border)">
+              ${c.phone ? `<a class="btn btn--sm btn--secondary" href="${escapeHtml(telHref(c.phone))}">${icon('phone')} Zadzwoń</a>` : ''}
+              <a class="btn btn--sm btn--soft" href="#/audyt?clientId=${encodeURIComponent(c.id)}">${icon('audit')} Audyt</a>
+              ${addr ? `<a class="btn btn--sm btn--ghost" href="${escapeHtml(mapsUrl(addr))}" target="_blank" rel="noopener noreferrer">${icon('nav')}</a>` : ''}
+              <button type="button" class="btn btn--sm btn--ghost" style="margin-left:auto" data-act="visit" data-id="${c.id}">${icon('plus')} Wizyta</button>
+            </div>
+          </article>`;
+      }).join('')}
+    </div>`;
+
+  wrap.innerHTML = desktopTable + mobileCards;
 }
 
 export function renderClients(root, params = {}) {
-  if (params.filter) ui.filter = params.filter;
-  const cities = [...new Set(getState().clients.map((c) => c.city).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pl'));
-  const staleCount = getState().clients.filter((c) => getClientStats(c.id).isStale).length;
+  const dom = getActiveDomain();
+  if (params.stale === '1') ui.staleOnly = true;
 
   root.innerHTML = `
     <div class="view-enter view-stack">
-      <div class="view-toolbar">
-        <div class="view-toolbar__group" style="flex:1;min-width:min(100%,320px)">
+      <div class="view-toolbar no-print">
+        <div class="view-toolbar__group" style="flex:1;min-width:min(100%,300px)">
           <div class="search-input-wrap">
             ${icon('search')}
-            <input type="search" class="input" id="clients-search" placeholder="Szukaj: firma, miasto, NIP, osoba…" value="${escapeHtml(ui.q)}" aria-label="Szukaj klientów">
+            <input type="search" class="input" id="clients-search" placeholder="Szukaj nazwy, miasta, NIP, terminala, osoby…" value="${escapeHtml(ui.q)}" aria-label="Szukaj w bazie">
           </div>
-          <select class="select" id="clients-city" aria-label="Filtruj po mieście" style="width:auto;min-height:38px">
-            <option value="all">Wszystkie miasta</option>
-            ${cities.map((city) => `<option value="${escapeHtml(city)}" ${ui.city === city ? 'selected' : ''}>${escapeHtml(city)}</option>`).join('')}
-          </select>
-          <select class="select" id="clients-sort" aria-label="Sortuj klientów" style="width:auto;min-height:38px">
-            <option value="stale" ${ui.sort === 'stale' ? 'selected' : ''}>Wymagający kontaktu</option>
-            <option value="sales" ${ui.sort === 'sales' ? 'selected' : ''}>Największa sprzedaż</option>
-            <option value="segment" ${ui.sort === 'segment' ? 'selected' : ''}>Segment A → C</option>
-            <option value="name" ${ui.sort === 'name' ? 'selected' : ''}>Nazwa A–Z</option>
+          <select class="select" id="clients-sort" aria-label="Sortuj" style="width:auto;min-height:38px">
+            <option value="sales" ${ui.sort === 'sales' ? 'selected' : ''}>Sortuj: sprzedaż (m-c)</option>
+            <option value="audit" ${ui.sort === 'audit' ? 'selected' : ''}>Sortuj: najniższy audyt</option>
+            <option value="contact" ${ui.sort === 'contact' ? 'selected' : ''}>Sortuj: najdłużej bez kontaktu</option>
+            <option value="segment" ${ui.sort === 'segment' ? 'selected' : ''}>Sortuj: segment A–C</option>
+            <option value="name" ${ui.sort === 'name' ? 'selected' : ''}>Sortuj: nazwa A–Z</option>
           </select>
         </div>
-        <div class="view-toolbar__group no-print">
-          <div class="segmented" role="group" aria-label="Widok listy klientów">
-            <button type="button" data-view="cards" aria-selected="${ui.view === 'cards'}">Karty</button>
-            <button type="button" data-view="table" aria-selected="${ui.view === 'table'}">Tabela</button>
-          </div>
-          <button type="button" class="btn btn--secondary" data-act="csv">${icon('download')} CSV</button>
-          <button type="button" class="btn btn--primary" data-act="new-client">${icon('plus')} Nowy klient</button>
+        <div class="view-toolbar__group">
+          <span class="small muted" id="clients-count"></span>
+          <button type="button" class="btn btn--secondary btn--sm" data-act="csv">${icon('download')} CSV</button>
+          <button type="button" class="btn btn--primary" data-act="add-client">${icon('plus')} Nowy</button>
         </div>
       </div>
 
-      <div class="view-toolbar">
-        <div class="view-toolbar__group" style="overflow-x:auto;flex-wrap:nowrap;padding-bottom:2px">
-          ${FILTERS.map((f) => `
-            <button type="button" class="chip" data-filter="${f.id}" aria-pressed="${ui.filter === f.id}">
-              ${escapeHtml(f.label)} <span class="count tiny" style="opacity:.75">0</span>
-            </button>`).join('')}
-        </div>
-        <span class="small muted" id="clients-count"></span>
+      <div class="view-toolbar__group no-print" style="overflow-x:auto;flex-wrap:nowrap">
+        ${['all', 'A', 'B', 'C'].map((seg) => `<button type="button" class="chip" data-seg="${seg}" aria-pressed="${ui.segment === seg}">${seg === 'all' ? 'Wszystkie seg.' : `Segment ${seg}`}</button>`).join('')}
+        ${['all', 'active', 'prospect', 'dormant'].map((st) => `<button type="button" class="chip" data-status="${st}" aria-pressed="${ui.status === st}">${st === 'all' ? 'Każdy status' : CLIENT_STATUSES[st].label}</button>`).join('')}
+        <button type="button" class="chip" data-stale-chip aria-pressed="${ui.staleOnly}">Wymagają kontaktu</button>
+        <button type="button" class="chip" data-low-audit aria-pressed="${ui.lowAuditOnly}">Audyt &lt;85%</button>
       </div>
 
-      ${staleCount ? `
-        <div class="notice notice--warn no-print">
-          ${icon('alert')}
-          <div><strong>${staleCount} ${staleCount === 1 ? 'klient wymaga' : 'klienci wymagają'} kontaktu</strong> — minął zalecany odstęp dla ich segmentu i nie mają zaplanowanej wizyty. <button type="button" class="text-warning strong" style="background:none;border:0;padding:0;text-decoration:underline;font:inherit" data-filter-jump="stale">Pokaż tylko ich</button></div>
-        </div>` : ''}
-
-      <div id="clients-list"></div>
+      <div id="clients-results"></div>
     </div>`;
 
   renderList(root);
 
   const search = root.querySelector('#clients-search');
-  const onSearch = debounce(() => {
+  search.addEventListener('input', debounce(() => {
     ui.q = search.value;
     renderList(root);
-  }, 120);
-  search.addEventListener('input', onSearch);
+  }, 120));
 
-  root.querySelector('#clients-city').addEventListener('change', (e) => {
-    ui.city = e.target.value;
-    renderList(root);
-  });
   root.querySelector('#clients-sort').addEventListener('change', (e) => {
     ui.sort = e.target.value;
     renderList(root);
   });
 
   root.onclick = (e) => {
-    const viewBtn = e.target.closest('[data-view]');
-    if (viewBtn) {
-      ui.view = viewBtn.dataset.view;
-      root.querySelectorAll('[data-view]').forEach((b) => b.setAttribute('aria-selected', String(b === viewBtn)));
+    const segBtn = e.target.closest('[data-seg]');
+    if (segBtn) {
+      ui.segment = segBtn.dataset.seg;
+      root.querySelectorAll('[data-seg]').forEach((b) => b.setAttribute('aria-pressed', String(b === segBtn)));
       renderList(root);
       return;
     }
-    const jump = e.target.closest('[data-filter-jump]');
-    if (jump) {
-      ui.filter = jump.dataset.filterJump;
+    const stBtn = e.target.closest('[data-status]');
+    if (stBtn) {
+      ui.status = stBtn.dataset.status;
+      root.querySelectorAll('[data-status]').forEach((b) => b.setAttribute('aria-pressed', String(b === stBtn)));
       renderList(root);
       return;
     }
-    const filterBtn = e.target.closest('[data-filter]');
-    if (filterBtn) {
-      ui.filter = filterBtn.dataset.filter;
+    if (e.target.closest('[data-stale-chip]')) {
+      ui.staleOnly = !ui.staleOnly;
+      e.target.closest('[data-stale-chip]').setAttribute('aria-pressed', String(ui.staleOnly));
+      renderList(root);
+      return;
+    }
+    if (e.target.closest('[data-low-audit]')) {
+      ui.lowAuditOnly = !ui.lowAuditOnly;
+      e.target.closest('[data-low-audit]').setAttribute('aria-pressed', String(ui.lowAuditOnly));
       renderList(root);
       return;
     }
     const actBtn = e.target.closest('[data-act]');
-    if (!actBtn) return;
-    const { act, id } = actBtn.dataset;
-    if (act === 'open') openClientDetail(id);
-    else if (act === 'visit') openVisitForm(null, { clientId: id });
-    else if (act === 'new-client') openClientForm();
-    else if (act === 'clear-filters') {
-      ui.q = '';
-      ui.filter = 'all';
-      ui.city = 'all';
-      renderClients(root);
-    } else if (act === 'csv') {
-      const rows = filteredClients().map(({ c, s }) => [
-        c.name, c.nip || '', c.segment, CLIENT_STATUSES[c.status]?.label || c.status,
-        c.industry || '', clientAddress(c), c.contactPerson || '', c.contactRole || '',
-        c.phone || '', c.email || '', s.lastContact || '', s.monthSales, s.totalSales, s.openDealsValue,
-      ]);
-      const csv = toCSV(
-        ['Nazwa firmy', 'NIP', 'Segment', 'Status', 'Branża', 'Adres', 'Osoba kontaktowa', 'Rola', 'Telefon', 'E-mail', 'Ostatni kontakt', 'Sprzedaż mies. netto', 'Sprzedaż łącznie netto', 'Otwarte oferty netto'],
-        rows,
-      );
-      downloadFile('klienci-b2b.csv', csv, 'text/csv;charset=utf-8');
-      showToast(`Wyeksportowano ${rows.length} klientów do CSV.`);
+    if (actBtn) {
+      const { act, id } = actBtn.dataset;
+      if (act === 'add-client') openClientForm();
+      else if (act === 'visit') openVisitForm(null, { clientId: id });
+      else if (act === 'clear-filters') {
+        ui.q = ''; ui.segment = 'all'; ui.status = 'all'; ui.staleOnly = false; ui.lowAuditOnly = false;
+        renderClients(root);
+      } else if (act === 'csv') {
+        const metaDefs = dom.metaFields || [];
+        const headers = ['Nazwa', 'NIP', 'Segment', 'Status', 'Typ/Branża', 'Miasto', 'Ulica', 'Kod', 'Osoba', 'Telefon', 'E-mail', 'Wynik audytu %', 'Sprzedaż m-c netto', ...metaDefs.map((m) => m.label)];
+        const rows = getFiltered().map(({ c, s }) => [
+          c.name, c.nip, c.segment, CLIENT_STATUSES[c.status]?.label || c.status, c.industry,
+          c.city, c.street, c.postal, c.contactPerson, c.phone, c.email,
+          s.auditScore ?? '', s.monthSales,
+          ...metaDefs.map((m) => c.meta?.[m.key] || ''),
+        ]);
+        downloadFile(`baza-${dom.id}.csv`, toCSV(headers, rows), 'text/csv;charset=utf-8');
+        showToast(`Wyeksportowano ${rows.length} rekordów do CSV.`);
+      }
+      return;
     }
+    if (e.target.closest('[data-stop]')) return;
+    const row = e.target.closest('[data-open-client]');
+    if (row) openClientDetail(row.dataset.openClient);
   };
-}
-
-export function refreshClients(root) {
-  renderClients(root, { filter: ui.filter });
 }

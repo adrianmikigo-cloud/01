@@ -1,22 +1,19 @@
 {
-  "name": "Handlowiec w Terenie — Pulpit Przedstawiciela B2B",
-  "short_name": "Handlowiec",
-  "description": "Mobilny pulpit przedstawiciela handlowego w terenie: plan trasy i wizyt, raporty ze spotkań, klienci B2B, lejek ofert, zamówienia, zadania i cele sprzedażowe.",
-  "lang": "pl",
-  "dir": "ltr",
+  "name": "Handlowiec PRO — Multi-branżowy Pulpit Przedstawiciela w Terenie",
+  "short_name": "Handlowiec PRO",
+  "description": "System SFA/CRM w terenie: 6 dziedzin (w tym Sieć PLUS · małe sklepy), trasa GPS, audyt POSM Perfect Store, katalog SKU, oferty PDF i kilometrówka 2026.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "orientation": "any",
-  "background_color": "#f4f6fb",
-  "theme_color": "#1d4ed8",
-  "categories": ["business", "productivity"],
+  "background_color": "#f3f6f4",
+  "theme_color": "#007a3b",
+  "lang": "pl",
   "icons": [
     {
       "src": "favicon.svg",
       "sizes": "any",
       "type": "image/svg+xml",
-      "purpose": "any"
+      "purpose": "any maskable"
     }
   ]
 }

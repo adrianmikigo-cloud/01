@@ -1,314 +1,378 @@
-/**
- * www34 — Test integracyjny pulpitu przedstawiciela handlowego (jsdom + natywne ESM)
- * Uruchomienie: cd www34 && npm install && npm test
- */
-import { JSDOM, VirtualConsole } from 'jsdom';
+/* ==========================================================================
+   www34 — Rozbudowany test integracyjny i audyt statyczny (jsdom, ESM)
+   Uruchomienie: cd www34 && npm install && npm test
+   ========================================================================== */
+
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import assert from 'node:assert/strict';
+import { JSDOM } from 'jsdom';
 
-const APP_DIR = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-let assertions = 0;
-const origAssert = assert.strictEqual;
-const countAssert = (...args) => { assertions += 1; return origAssert(...args); };
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
 
-// 0. Kontrole statyczne: bilans CSS i kompletność sprite'u ikon SVG
-const rawHtml = fs.readFileSync(path.join(APP_DIR, 'index.html'), 'utf8');
-for (const cssFile of ['tokens.css', 'base.css', 'app.css']) {
-  const css = fs.readFileSync(path.join(APP_DIR, 'css', cssFile), 'utf8').replace(/\/\*[\s\S]*?\*\//g, '');
-  countAssert(css.split('{').length, css.split('}').length, `Niezbalansowane nawiasy w ${cssFile}`);
-  assert(!/transition:\s*all\b/.test(css), `transition: all w ${cssFile}`);
-}
-const definedIcons = new Set([...rawHtml.matchAll(/<symbol id="(i-[a-z0-9-]+)"/g)].map((m) => m[1]));
-function collectIconRefs(dir) {
-  for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
-    const full = path.join(dir, entry.name);
-    if (entry.isDirectory()) collectIconRefs(full);
-    else if (entry.name.endsWith('.js')) {
-      const src = fs.readFileSync(full, 'utf8');
-      for (const m of src.matchAll(/icon\(\s*'([a-z0-9-]+)'/g)) countAssert(definedIcons.has(`i-${m[1]}`), true, `Brak ikony i-${m[1]} w ${entry.name}`);
-      for (const m of src.matchAll(/icon:\s*'([a-z0-9-]+)'/g)) countAssert(definedIcons.has(`i-${m[1]}`), true, `Brak ikony słownikowej i-${m[1]} w ${entry.name}`);
-    }
+let passed = 0;
+let failed = 0;
+const failures = [];
+
+function check(cond, msg) {
+  if (cond) {
+    passed += 1;
+  } else {
+    failed += 1;
+    failures.push(msg);
+    console.error(`  [FAIL] ${msg}`);
   }
 }
-collectIconRefs(path.join(APP_DIR, 'js'));
-for (const m of rawHtml.matchAll(/href="#(i-[a-z0-9-]+)"/g)) countAssert(definedIcons.has(m[1]), true);
 
-const html = rawHtml
-  .replace(/<script[^>]*><\/script>/g, '')
-  .replace(/<script[^>]*src="js\/app\.js"><\/script>/, '');
+function section(name) {
+  console.log(`\n▸ ${name}`);
+}
 
-const vc = new VirtualConsole();
-vc.on('jsdomError', (err) => {
-  if (!/Not implemented/.test(String(err.message))) {
-    console.error('JSDOM ERROR:', err.stack || err);
+const read = (rel) => fs.readFileSync(path.join(ROOT, rel), 'utf8');
+
+/* --------------------------------------------------------------------------
+   1. Audyt statyczny: pliki, ikony SVG, CSS, Service Worker, ścieżki względne
+   -------------------------------------------------------------------------- */
+section('1. Audyt statyczny (HTML, CSS, SVG sprite, SW, brak localhost)');
+
+const html = read('index.html');
+check(html.includes('lang="pl"'), 'index.html ma lang="pl"');
+check(html.includes('data-accent="plus"'), 'domyślny akcent to "plus"');
+check(html.includes('data-domain="plus-retail"'), 'domyślna dziedzina to "plus-retail"');
+check(html.includes('manifest.webmanifest'), 'podpięty manifest PWA');
+check(html.includes('js/early.js'), 'podpięty skrypt pre-paint early.js');
+
+const symbolIds = new Set([...html.matchAll(/<symbol\s+id="i-([^"]+)"/g)].map((m) => m[1]));
+check(symbolIds.size >= 60, `sprite SVG ma >= 60 symboli (jest ${symbolIds.size})`);
+
+const collectFiles = (dir, ext) => {
+  const out = [];
+  for (const entry of fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true })) {
+    const rel = path.join(dir, entry.name);
+    if (entry.isDirectory()) out.push(...collectFiles(rel, ext));
+    else if (entry.name.endsWith(ext)) out.push(rel);
   }
-});
+  return out;
+};
 
+const jsFiles = collectFiles('js', '.js');
+const cssFiles = collectFiles('css', '.css');
+
+// Sprawdzenie wszystkich ikon SVG w HTML i JS
+const htmlRefs = [...html.matchAll(/href="#i-([^"]+)"/g)].map((m) => m[1]);
+for (const ref of htmlRefs) {
+  check(symbolIds.has(ref), `HTML używa zdefiniowanej ikony #i-${ref}`);
+}
+
+for (const jf of jsFiles) {
+  const src = read(jf);
+  check(!/https?:\/\/(localhost|127\.0\.0\.1)/.test(src), `${jf}: brak hardcoded localhost`);
+  for (const m of src.matchAll(/\bicon\(\s*'([a-z0-9-]+)'/g)) {
+    check(symbolIds.has(m[1]), `${jf}: icon('${m[1]}') istnieje w sprite SVG`);
+  }
+}
+
+// Kontrola CSS: bilans nawiasów, brak transition: all, brak hardcoded localhost
+for (const cf of cssFiles) {
+  const src = read(cf);
+  const opens = (src.match(/\{/g) || []).length;
+  const closes = (src.match(/\}/g) || []).length;
+  check(opens === closes, `${cf}: zbalansowane nawiasy klamrowe (${opens} == ${closes})`);
+  check(!/transition\s*:[^;]*\ball\b/i.test(src), `${cf}: brak zakazanego transition: all`);
+  check(!/https?:\/\/(localhost|127\.0\.0\.1)/.test(src), `${cf}: brak hardcoded localhost`);
+}
+
+// Service Worker — wszystkie pliki w ASSETS istnieją w www34/
+const swSrc = read('sw.js');
+const swAssets = [...swSrc.matchAll(/'\.\/([^']*)'/g)].map((m) => m[1]).filter(Boolean);
+check(swAssets.length >= 20, `sw.js cachuje >= 20 zasobów (jest ${swAssets.length})`);
+for (const asset of swAssets) {
+  check(fs.existsSync(path.join(ROOT, asset)), `sw.js zasób istnieje: ./${asset}`);
+}
+
+// Manifest JSON poprawny
+const manifest = JSON.parse(read('manifest.webmanifest'));
+check(manifest.start_url === './' && manifest.scope === './', 'manifest ma względne start_url i scope');
+
+/* --------------------------------------------------------------------------
+   2. Środowisko jsdom + mocki
+   -------------------------------------------------------------------------- */
 const dom = new JSDOM(html, {
-  url: 'http://localhost:8000/www34/#/pulpit',
+  url: 'https://example.test/www34/#/pulpit',
   pretendToBeVisual: true,
-  virtualConsole: vc,
 });
 
-const { window } = dom;
-const storage = new Map();
-Object.defineProperty(window, 'localStorage', {
-  value: {
-    getItem: (k) => (storage.has(k) ? storage.get(k) : null),
-    setItem: (k, v) => storage.set(k, String(v)),
-    removeItem: (k) => storage.delete(k),
-    clear: () => storage.clear(),
-  },
-});
-
-window.matchMedia = (q) => ({
-  matches: false,
-  media: q,
-  addEventListener() {},
-  removeEventListener() {},
-  addListener() {},
-  removeListener() {},
-});
-window.HTMLElement.prototype.scrollIntoView = function () {};
-window.scrollTo = function () {};
-window.URL.createObjectURL = () => 'blob:test';
-window.URL.revokeObjectURL = () => {};
-if (!window.CSS) window.CSS = {};
-if (!window.CSS.escape) window.CSS.escape = (s) => String(s).replace(/[^a-zA-Z0-9_-]/g, '\\$&');
-
-for (const k of [
-  'window', 'document', 'localStorage', 'HTMLElement', 'Node', 'Element',
-  'FormData', 'CustomEvent', 'Event', 'KeyboardEvent', 'MouseEvent',
-  'requestAnimationFrame', 'cancelAnimationFrame', 'CSS', 'location', 'history', 'navigator',
-]) {
-  Object.defineProperty(globalThis, k, { value: window[k], configurable: true, writable: true });
-}
-globalThis.requestAnimationFrame = (fn) => setTimeout(fn, 0);
-globalThis.cancelAnimationFrame = (id) => clearTimeout(id);
-
-const errors = [];
-window.addEventListener('error', (e) => errors.push(e.error || e.message));
+const consoleErrors = [];
 const origErr = console.error;
-console.error = (...args) => { errors.push(args.join(' ')); origErr(...args); };
+console.error = (...args) => {
+  const msg = args.map(String).join(' ');
+  if (!msg.includes('[FAIL]')) consoleErrors.push(msg);
+  origErr(...args);
+};
 
-const sleep = (ms = 20) => new Promise((r) => setTimeout(r, ms));
-const store = await import(`file://${path.join(APP_DIR, 'js', 'store.js')}`);
-const utils = await import(`file://${path.join(APP_DIR, 'js', 'utils.js')}`);
-const forms = await import(`file://${path.join(APP_DIR, 'js', 'forms.js')}`);
-const modals = await import(`file://${path.join(APP_DIR, 'js', 'modals.js')}`);
-await import(`file://${path.join(APP_DIR, 'js', 'app.js')}`);
-await sleep(40);
+globalThis.window = dom.window;
+globalThis.document = dom.window.document;
+globalThis.localStorage = dom.window.localStorage;
+globalThis.location = dom.window.location;
+globalThis.history = dom.window.history;
+Object.defineProperty(globalThis, 'navigator', { value: dom.window.navigator, configurable: true });
+globalThis.HTMLElement = dom.window.HTMLElement;
+globalThis.Element = dom.window.Element;
+globalThis.Node = dom.window.Node;
+globalThis.Event = dom.window.Event;
+globalThis.CustomEvent = dom.window.CustomEvent;
+globalThis.KeyboardEvent = dom.window.KeyboardEvent;
+globalThis.FormData = dom.window.FormData;
+globalThis.URLSearchParams = dom.window.URLSearchParams;
+globalThis.requestAnimationFrame = (cb) => setTimeout(() => cb(Date.now()), 0);
+globalThis.cancelAnimationFrame = (id) => clearTimeout(id);
+globalThis.window.print = () => {};
+globalThis.window.scrollTo = () => {};
+globalThis.window.matchMedia = () => ({ matches: false, addEventListener() {}, removeEventListener() {} });
+dom.window.Element.prototype.scrollIntoView = () => {};
+globalThis.URL.createObjectURL = () => 'blob:mock';
+globalThis.URL.revokeObjectURL = () => {};
+
+// Uruchomienie early.js
+dom.window.eval(read('js/early.js'));
+check(!document.documentElement.classList.contains('no-js'), 'early.js usuwa klasę .no-js');
+check(document.documentElement.getAttribute('data-domain') === 'plus-retail', 'early.js ustawia domyślnie data-domain="plus-retail"');
+
+/* --------------------------------------------------------------------------
+   3. Import modułów ES (domains, utils, store, app)
+   -------------------------------------------------------------------------- */
+const domains = await import('../js/domains.js');
+const utils = await import('../js/utils.js');
+const store = await import('../js/store.js');
+const forms = await import('../js/forms.js');
+
+section('2. Testy jednostkowe 6 dziedzin i generatorów DEMO');
+check(domains.DOMAIN_LIST.length === 6, `dokładnie 6 dziedzin (jest ${domains.DOMAIN_LIST.length})`);
+for (const d of domains.DOMAIN_LIST) {
+  check(symbolIds.has(d.icon), `dziedzina ${d.id}: ikona '${d.icon}' istnieje w SVG sprite`);
+  const wSum = d.checklist.reduce((s, i) => s + i.weight, 0);
+  check(wSum === 100, `dziedzina ${d.id}: suma wag checklisty = 100 (jest ${wSum})`);
+  const seed = domains.createDomainSeedState(d.id);
+  check(seed.clients.length >= 3, `dziedzina ${d.id}: ma >= 3 klientów DEMO (${seed.clients.length})`);
+  check(seed.products.length >= 5, `dziedzina ${d.id}: ma >= 5 SKU DEMO (${seed.products.length})`);
+  check(seed.orders.length >= 6, `dziedzina ${d.id}: ma >= 6 zamówień DEMO z historią (${seed.orders.length})`);
+  check(seed.posmStock.length >= 2, `dziedzina ${d.id}: ma pozycje w bagażniku POSM (${seed.posmStock.length})`);
+  check(seed.clients.every((c) => typeof c.lat === 'number' && typeof c.lng === 'number'), `dziedzina ${d.id}: wszyscy klienci mają GPS`);
+}
+
+// Weryfikacja kluczowych danych Plus 2026
+const plusSeed = domains.createDomainSeedState('plus-retail');
+check(plusSeed.products.length >= 14, `plus-retail ma >= 14 SKU (${plusSeed.products.length})`);
+check(plusSeed.products.some((p) => /10 GB|1 zł/i.test(`${p.name} ${p.promoText} ${p.description}`)), 'plus-retail zawiera ofertę 1 zł = 1 dzień i 10 GB');
+check(plusSeed.products.some((p) => /Plush|Milion Giga/i.test(`${p.name} ${p.promoText}`)), 'plus-retail zawiera Plush Milion Giga');
+check(plusSeed.products.some((p) => /3G/i.test(`${p.name} ${p.description}`)), 'plus-retail zawiera wymianę 3G→LTE/5G');
+
+section('3. Testy utils.js (kilometrówka 2026, TSP, NIP, XSS, poprawiony .ics z Map)');
+check(utils.MILEAGE_RATES_2026.find((r) => r.id === 'car_over_900')?.rate === 1.15, 'stawka >900 cm³ = 1.15 zł/km');
+check(utils.MILEAGE_RATES_2026.find((r) => r.id === 'car_to_900')?.rate === 0.89, 'stawka <=900 cm³ = 0.89 zł/km');
+check(utils.MILEAGE_RATES_2026.find((r) => r.id === 'motorcycle')?.rate === 0.69, 'stawka motocykl = 0.69 zł/km');
+check(utils.MILEAGE_RATES_2026.find((r) => r.id === 'moped')?.rate === 0.42, 'stawka motorower = 0.42 zł/km');
+
+const modals = await import('../js/modals.js');
+const nipForm = document.createElement('form');
+nipForm.innerHTML = '<div class="field"><input name="nip" data-nip="true" value="5261040828"><span class="field__error"></span></div>';
+check(modals.validateForm(nipForm) === true, 'poprawny 10-cyfrowy NIP (5261040828) przechodzi walidację');
+nipForm.querySelector('input').value = '12345';
+check(modals.validateForm(nipForm) === false, 'zbyt krótki NIP jest odrzucany');
+check(!utils.escapeHtml('<img src=x onerror=alert(1)>').includes('<img'), 'escapeHtml blokuje wstrzyknięcie HTML');
+
+// Regresja błędu visitsToICS z Map!
+const testMap = new Map([['c1', { id: 'c1', name: 'Delikatesy Bursztyn', street: 'ul. Długa 10', postal: '80-827', city: 'Gdańsk', contactPerson: 'Jan Kowalski', phone: '500600700' }]]);
+const ics = utils.visitsToICS([{ id: 'v1', clientId: 'c1', date: utils.todayISO(), time: '10:00', durationMin: 30, purpose: 'Audyt POSM' }], testMap, 'Plus');
+check(ics.includes('Delikatesy Bursztyn'), 'visitsToICS poprawnie czyta nazwę klienta z ES Map');
+check(ics.includes('ul. Długa 10'), 'visitsToICS zawiera adres klienta z ES Map');
+check(ics.includes('BEGIN:VCALENDAR') && ics.includes('BEGIN:VALARM'), 'visitsToICS zwraca poprawny format iCalendar z alarmem');
+
+// Test optymalizatora trasy GPS (Nearest-Neighbor)
+const optMap = new Map([
+  ['far', { lat: 53.96, lng: 18.53 }], // Starogard
+  ['near', { lat: 54.36, lng: 18.63 }], // Gdańsk Wrzeszcz
+  ['mid', { lat: 54.26, lng: 18.64 }], // Pruszcz
+]);
+const optRes = utils.optimizeRouteOrder(
+  [{ id: '1', clientId: 'far' }, { id: '2', clientId: 'near' }, { id: '3', clientId: 'mid' }],
+  optMap,
+  { lat: 54.352, lng: 18.6466 },
+);
+check(optRes.ordered[0].clientId === 'near', 'TSP wybiera najpierw najbliższy punkt (Wrzeszcz)');
+check(optRes.ordered[1].clientId === 'mid', 'TSP wybiera jako drugi punkt pośredni (Pruszcz)');
+check(optRes.afterKm <= optRes.beforeKm, `TSP skraca lub zachowuje dystans (${optRes.beforeKm} -> ${optRes.afterKm} km)`);
+
+/* --------------------------------------------------------------------------
+   4. Uruchomienie pełnej aplikacji i render wszystkich 11 widoków
+   -------------------------------------------------------------------------- */
+section('4. Bootstrap app.js i render wszystkich 11 widoków');
+await import('../js/app.js');
 
 const main = document.getElementById('main-content');
-const today = utils.todayISO();
+check(main.innerHTML.trim().length > 1000, `pierwszy render #/pulpit bez hashchange (${main.innerHTML.length} znaków)`);
 
-function assertNoGarbage(where) {
-  const txt = main.textContent;
-  assert(!/\bNaN\b/.test(txt), `NaN widoczne w ${where}`);
-  assert(!/\bundefined\b/.test(txt), `undefined widoczne w ${where}`);
-  assert(!/\[object Object\]/.test(txt), `[object Object] w ${where}`);
+const waitTick = () => new Promise((r) => setTimeout(r, 15));
+const navigate = async (hash) => {
+  dom.window.location.hash = hash;
+  dom.window.dispatchEvent(new dom.window.HashChangeEvent('hashchange'));
+  await waitTick();
+};
+
+const routes = [
+  'pulpit', 'trasa', 'audyt', 'mapa', 'zadania',
+  'klienci', 'katalog', 'lejek', 'zamowienia', 'raporty', 'ustawienia',
+];
+
+for (const r of routes) {
+  await navigate(`#/${r}`);
+  check(main.innerHTML.trim().length > 200, `widok #/${r} wyrenderował treść (${main.innerHTML.length} znaków)`);
+  check(!main.textContent.includes('NaN'), `widok #/${r} nie zawiera NaN`);
+  check(!main.textContent.includes('undefined'), `widok #/${r} nie zawiera undefined`);
 }
 
-async function go(hash) {
-  if (window.location.hash === hash) {
-    window.dispatchEvent(new window.HashChangeEvent('hashchange'));
-  } else {
-    window.location.hash = hash;
-  }
-  await sleep(50);
-  assertNoGarbage(hash);
+/* --------------------------------------------------------------------------
+   5. Przełączanie dziedzin i niezależna persystencja localStorage
+   -------------------------------------------------------------------------- */
+section('5. Multi-dziedziny i niezależna persystencja localStorage');
+
+const xssName = 'Sklep <script>alert(1)</script> Test';
+const addedPlus = store.saveClient({ name: xssName, city: 'Gdańsk', segment: 'A', status: 'active' });
+await navigate('#/klienci');
+check(!main.querySelector('script'), 'brak wstrzykniętego <script> w tabeli klientów (XSS safe)');
+check(main.textContent.includes('Sklep <script>alert(1)</script> Test'), 'escapowana nazwa widoczna jako tekst');
+
+// Przełącz kolejno na każdą z pozostałych 5 dziedzin i sprawdź render pulpitu
+for (const d of domains.DOMAIN_LIST.filter((x) => x.id !== 'plus-retail')) {
+  store.switchDomain(d.id);
+  await navigate('#/pulpit');
+  check(document.documentElement.getAttribute('data-domain') === d.id, `data-domain ustawiony na ${d.id}`);
+  check(!store.getState().clients.some((c) => c.id === addedPlus.id), `dziedzina ${d.id} jest odizolowana od plus-retail`);
+  check(!main.textContent.includes('NaN'), `pulpit ${d.id} bez NaN`);
 }
 
-console.log('1. Pulpit — start i KPI');
-assert(main.textContent.includes('Dzisiejsza trasa'));
-const stats0 = store.getMonthStats();
-assert(stats0.sales > 0, 'Sprzedaż w miesiącu > 0');
-assert(stats0.target === 185000);
-assert.equal(store.getState().clients.length, 12);
+// Powrót do plus-retail — dodany klient musi być zachowany!
+store.switchDomain('plus-retail');
+check(store.getState().clients.some((c) => c.id === addedPlus.id), 'powrót do plus-retail zachowuje zapisanego klienta');
 
-console.log('2. Nawigacja po wszystkich 8 modułach');
-for (const r of ['trasa', 'klienci', 'lejek', 'zamowienia', 'zadania', 'raporty', 'ustawienia', 'pulpit']) {
-  await go(`#/${r}`);
-  assert.equal(document.getElementById('view-title').textContent.length > 0, true);
-  console.log(`   ✓ #/${r}`);
+/* --------------------------------------------------------------------------
+   6. Katalog SKU, koszyk z rabatem, zamówienie i podgląd oferty PDF A4
+   -------------------------------------------------------------------------- */
+section('6. Katalog SKU, koszyk, rabat, checkout i oferta PDF');
+
+const firstClient = store.getState().clients[0];
+const firstProd = store.getState().products.find((p) => p.priceNet > 0);
+store.setCartMeta({ clientId: firstClient.id, discountPct: 10, paymentDays: 14, note: 'Test PDF' });
+store.addToCart(firstProd.id, 4);
+const totals = store.computeCartTotals();
+check(totals.lines.length === 1, 'koszyk ma 1 pozycję');
+check(totals.discountAmount > 0, `naliczono rabat 10% (${totals.discountAmount} zł)`);
+check(totals.totalGross > totals.totalNet, 'kwota brutto > netto');
+
+// Otwórz podgląd PDF A4
+forms.openQuotePreviewModal({
+  type: 'OFERTA HANDLOWA',
+  number: 'OFE/TEST/001',
+  date: utils.todayISO(),
+  client: firstClient,
+  lines: totals.lines,
+  totalNet: totals.totalNet,
+  totalVat: totals.totalVat,
+  totalGross: totals.totalGross,
+});
+check(Boolean(document.querySelector('#printable-quote')), 'modal oferty PDF A4 (#printable-quote) wyrenderowany');
+document.querySelector('[data-modal-close]')?.click();
+
+const ordersBefore = store.getState().orders.length;
+const createdOrd = store.checkoutCartAsOrder();
+check(Boolean(createdOrd) && store.getState().orders.length === ordersBefore + 1, 'checkoutCartAsOrder tworzy nowe zamówienie');
+check(store.getCart().items.length === 0, 'koszyk wyczyszczony po checkout');
+
+/* --------------------------------------------------------------------------
+   7. Audyt Perfect Store, odejmowanie POSM z bagażnika, OOS → koszyk, konkurencja
+   -------------------------------------------------------------------------- */
+section('7. Audyt POSM, Perfect Store Score, OOS -> sugerowane zamówienie');
+
+const posmBefore = store.getState().posmStock[0];
+const startPosmQty = posmBefore.qty;
+const allChecks = Object.fromEntries(store.getActiveDomain().checklist.map((i) => [i.id, true]));
+const savedAudit = store.saveAudit({
+  clientId: firstClient.id,
+  checks: allChecks,
+  oosIds: [firstProd.id],
+  posmIssued: { [posmBefore.id]: 2 },
+  simActivations: 12,
+  competitorBrand: 'Orange',
+  competitorNote: 'Testowy stand przy kasie',
+  notes: 'Pełna zgodność ze standardem Plus',
+});
+check(savedAudit.score === 100, `zaznaczenie wszystkich pkt daje 100% (jest ${savedAudit.score}%)`);
+check(store.getState().posmStock[0].qty === Math.max(0, startPosmQty - 2), 'zapis audytu odejmuje wydane POSM z bagażnika');
+check(store.getState().competitors[0].brand === 'Orange', 'obserwacja konkurencji z audytu trafia do rejestru konkurencji');
+
+store.loadSuggestedOrderToCart(firstClient.id, savedAudit.oosIds);
+check(store.getCart().items.length === 1 && store.getCart().items[0].productId === firstProd.id, 'OOS z audytu ładuje sugerowane zamówienie do koszyka');
+store.clearCart();
+
+/* --------------------------------------------------------------------------
+   8. Mapa, auto-trasa, optymalizacja GPS i kilometrówka 2026
+   -------------------------------------------------------------------------- */
+section('8. Optymalizacja trasy GPS, auto-trasa i kilometrówka 2026');
+
+const futureDate = utils.addDays(utils.todayISO(), 10);
+const genCount = store.autoGenerateDayRoute(futureDate, 3);
+check(genCount === 3, `autoGenerateDayRoute dodało 3 przystanki (jest ${genCount})`);
+const optRun = store.applyOptimizedRoute(futureDate);
+check(optRun.changed === true, 'applyOptimizedRoute optymalizuje zaplanowane przystanki');
+
+const ex = store.saveExpense({ category: 'mileage', title: 'Test trasy 100 km', km: 100, ratePerKm: 1.15 });
+check(ex.amount === 115, `kilometrówka 100 km × 1,15 zł = 115 zł (jest ${ex.amount})`);
+const exSmall = store.saveExpense({ category: 'mileage', title: 'Małe auto 100 km', km: 100, ratePerKm: 0.89 });
+check(exSmall.amount === 89, `kilometrówka 100 km × 0,89 zł = 89 zł (jest ${exSmall.amount})`);
+
+/* --------------------------------------------------------------------------
+   9. Motywy (3), akcenty (6), gęstości (3) i kopia zapasowa JSON
+   -------------------------------------------------------------------------- */
+section('9. Wygląd (3 motywy × 6 akcentów × 3 gęstości) + eksport/import JSON');
+
+for (const th of ['light', 'dark', 'sun']) {
+  store.updateSettings({ theme: th });
+  check(document.documentElement.getAttribute('data-theme') === th, `motyw data-theme="${th}"`);
 }
-
-console.log('3. Trasa: check-in i raport z wizyty (zamówienie + oferta + follow-up)');
-await go('#/trasa');
-const planned = store.getVisitsByDate(today).find((v) => v.status === 'planned');
-assert(planned, 'Jest zaplanowana wizyta dziś');
-const startBtn = main.querySelector(`[data-act="start"][data-id="${planned.id}"]`);
-assert(startBtn, 'Przycisk Rozpocznij istnieje');
-startBtn.click();
-await sleep(30);
-assert.equal(store.getState().visits.find((v) => v.id === planned.id).status, 'in_progress');
-
-const reportBtn = main.querySelector(`[data-act="report"][data-id="${planned.id}"]`);
-reportBtn.click();
-await sleep(30);
-const rForm = document.querySelector('#report-form');
-assert(rForm, 'Formularz raportu otwarty');
-rForm.elements.summary.value = 'Test integracyjny: zamówiono folię i poproszono o wycenę etykiet.';
-rForm.elements.orderValue.value = '5000';
-rForm.elements.createOrder.checked = true;
-rForm.elements.createOrder.dispatchEvent(new window.Event('change'));
-// dodatkowo oferta
-rForm.elements.createDeal.checked = true;
-rForm.elements.createDeal.dispatchEvent(new window.Event('change'));
-rForm.elements.dealValue.value = '15000';
-rForm.elements.nextStep.value = 'Przesłać wycenę etykiet';
-rForm.elements.km.value = '24';
-rForm.dispatchEvent(new window.Event('submit', { bubbles: true, cancelable: true }));
-await sleep(40);
-const vAfter = store.getState().visits.find((v) => v.id === planned.id);
-assert.equal(vAfter.status, 'done');
-assert.equal(vAfter.km, 24);
-assert.equal(store.getMonthStats().sales, stats0.sales + 5000, 'Sprzedaż wzrosła o 5000');
-assert(store.getState().deals.some((d) => d.value === 15000 && d.clientId === planned.clientId), 'Utworzono szansę 15000');
-assert(store.getState().tasks.some((t) => t.title === 'Przesłać wycenę etykiet'), 'Utworzono follow-up');
-
-console.log('4. Klienci: walidacja pustego formularza + dodanie klienta z ochroną XSS');
-forms.openClientForm();
-await sleep(30);
-const cForm = document.querySelector('#client-form');
-cForm.dispatchEvent(new window.Event('submit', { bubbles: true, cancelable: true }));
-await sleep(20);
-assert(cForm.isConnected, 'Pusty formularz nie przechodzi walidacji');
-assert(cForm.querySelector('.field__error').textContent.length > 0, 'Komunikat błędu walidacji widoczny');
-
-cForm.elements.name.value = 'Test <img src=x onerror=alert(1)> Sp. z o.o.';
-cForm.elements.city.value = 'Tczew';
-cForm.elements.phone.value = '+48 500 100 200';
-cForm.elements.nip.value = '12345';
-cForm.elements.nip.dispatchEvent(new window.Event('blur'));
-assert(cForm.querySelector('#cf-nip').getAttribute('aria-invalid') === 'true', 'Błędny NIP odrzucony');
-cForm.elements.nip.value = '5921234567';
-cForm.dispatchEvent(new window.Event('submit', { bubbles: true, cancelable: true }));
-await sleep(40);
-const newClient = store.getState().clients[0];
-assert.equal(newClient.city, 'Tczew');
-assert.equal(document.querySelectorAll('#modal-root img[onerror]').length, 0, 'Brak wstrzykniętego HTML');
-
-await go('#/klienci');
-assert.equal(document.querySelector('#clients-list img[onerror]'), null, 'XSS wyescapowany na karcie klienta');
-assert(main.textContent.includes('Test <img src=x onerror=alert(1)>'), 'Nazwa wyświetlona jako tekst');
-
-console.log('5. Szczegóły klienta + notatka inline');
-forms.openClientDetail(newClient.id);
-await sleep(30);
-const noteForm = document.querySelector('#inline-note-form');
-assert(noteForm, 'Formularz notatki w szufladzie');
-noteForm.elements.text.value = 'Ustalono termin prezentacji próbek.';
-noteForm.elements.kind.value = 'call';
-noteForm.dispatchEvent(new window.Event('submit', { bubbles: true, cancelable: true }));
-await sleep(30);
-assert.equal(store.getClient(newClient.id).lastContactAt, today);
-assert.equal(store.getState().activities[0].type, 'call');
-modals.closeAllModals();
-
-console.log('6. Lejek: przeniesienie do Wygranej → propozycja zamówienia');
-await go('#/lejek');
-const openDeal = store.getState().deals.find((d) => !['won', 'lost'].includes(d.stage));
-store.moveDeal(openDeal.id, 'negotiation');
-await sleep(30);
-const nextStageBtn = main.querySelector(`[data-act="stage"][data-id="${openDeal.id}"][data-stage="won"]`);
-assert(nextStageBtn, 'Strzałka przeniesienia do Wygranej na karcie Kanban');
-nextStageBtn.click();
-await sleep(30);
-const wonBtn = document.querySelector('#won-add');
-assert(wonBtn, 'Modal wygranej szansy się pojawił');
-wonBtn.click();
-await sleep(30);
-const oForm = document.querySelector('#order-form');
-assert(oForm, 'Formularz zamówienia otwarty z danymi szansy');
-assert.equal(Number(oForm.elements.valueNet.value), openDeal.value);
-oForm.dispatchEvent(new window.Event('submit', { bubbles: true, cancelable: true }));
-await sleep(40);
-assert(store.getState().orders.some((o) => o.dealId === openDeal.id), 'Zamówienie z wygranej szansy zapisane');
-
-console.log('7. Zadania: szybkie dodanie i odhaczenie z zachowaniem stanu');
-await go('#/zadania');
-const qt = document.querySelector('#quick-task-form');
-qt.elements.title.value = 'Szybki telefon testowy';
-qt.elements.clientId.value = newClient.id;
-qt.dispatchEvent(new window.Event('submit', { bubbles: true, cancelable: true }));
-await sleep(30);
-const addedTask = store.getState().tasks[0];
-assert.equal(addedTask.title, 'Szybki telefon testowy');
-const chk = main.querySelector(`[data-act="toggle"][data-id="${addedTask.id}"]`);
-assert(chk, 'Checkbox zadania widoczny');
-chk.click();
-await sleep(30);
-assert.equal(store.getState().tasks.find((t) => t.id === addedTask.id).done, true);
-
-console.log('8. Zamówienia: zmiana statusu i eksport CSV/ICS');
-await go('#/zamowienia');
-const anyOrder = store.getState().orders.find((o) => o.date.startsWith(today.slice(0, 7)));
-const statusSel = main.querySelector(`[data-order-status="${anyOrder.id}"]`);
-assert(statusSel, 'Select statusu zamówienia');
-statusSel.value = 'completed';
-statusSel.dispatchEvent(new window.Event('change', { bubbles: true }));
-await sleep(30);
-assert.equal(store.getState().orders.find((o) => o.id === anyOrder.id).status, 'completed');
-
-const ics = utils.visitsToICS(store.getVisitsByDate(today), store.getClientsMap(), 'Test');
-assert(ics.startsWith('BEGIN:VCALENDAR') && ics.trim().endsWith('END:VCALENDAR'));
-assert(ics.includes('BEGIN:VALARM'));
-const csv = utils.toCSV(['A', 'B'], [['cena;netto', 'opis "x"']]);
-assert(csv.includes('"cena;netto"') && csv.includes('"opis ""x"""'));
-
-console.log('9. Ustawienia: motyw, akcent, kopia JSON, walidacja importu');
-await go('#/ustawienia');
-document.getElementById('theme-toggle').click();
-await sleep(30);
-assert.equal(document.documentElement.getAttribute('data-theme'), 'dark');
-const accentBtn = main.querySelector('[data-accent-opt="emerald"]');
-accentBtn.click();
-await sleep(30);
-assert.equal(document.documentElement.getAttribute('data-accent'), 'emerald');
-assert.equal(main.querySelector('[data-accent-opt="emerald"]').getAttribute('aria-pressed'), 'true', 'aria-pressed akcentu po rerenderze');
-assert.equal(main.querySelector('[data-theme-opt="dark"]').getAttribute('aria-pressed'), 'true', 'aria-pressed motywu po rerenderze');
+for (const ac of ['plus', 'cobalt', 'emerald', 'copper', 'violet', 'crimson']) {
+  store.updateSettings({ accent: ac });
+  check(document.documentElement.getAttribute('data-accent') === ac, `akcent data-accent="${ac}"`);
+}
+for (const dn of ['modern', 'compact', 'field']) {
+  store.updateSettings({ density: dn });
+  check(document.documentElement.getAttribute('data-density') === dn, `gęstość data-density="${dn}"`);
+}
 
 const backup = store.exportJSON();
-assert.throws(() => store.importJSON('{"foo":1}'), /struktury/);
-store.importJSON(backup);
-await sleep(30);
-assert.equal(store.getState().clients.length, 13);
-
-console.log('10. Paleta Ctrl+K i skrót N');
-document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'k', ctrlKey: true, bubbles: true }));
-await sleep(30);
-const pInput = document.querySelector('#palette-input');
-assert(pInput, 'Paleta otwarta');
-pInput.value = 'Tczew';
-pInput.dispatchEvent(new window.Event('input', { bubbles: true }));
-await sleep(20);
-assert(document.querySelectorAll('#palette-results .palette__item').length > 0, 'Wyniki w palecie dla Tczew');
-pInput.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Enter', bubbles: true, cancelable: true }));
-await sleep(50);
-assert(document.querySelector('#inline-note-form'), 'Enter w palecie otwiera szufladę klienta');
-document.dispatchEvent(new window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
-await sleep(30);
-assert.equal(modals.isModalOpen(), false, 'Esc zamyka szufladę');
-
-console.log('10b. Przesuwanie wizyt o identycznej godzinie + paleta do rekordu w innym module');
-const sameDay = utils.addDays(today, 7);
-const vA = store.saveVisit({ clientId: newClient.id, date: sameDay, time: '10:00', purpose: 'A' });
-const vB = store.saveVisit({ clientId: newClient.id, date: sameDay, time: '10:00', purpose: 'B' });
-store.moveVisit(vB.id, -1);
-const orderIds = store.getVisitsByDate(sameDay).map((v) => v.id);
-assert(orderIds.indexOf(vB.id) < orderIds.indexOf(vA.id), 'Wizyty o tej samej godzinie zamieniają się kolejnością');
-
-console.log('11. Czyszczenie bazy → puste stany bez błędów');
 store.clearAllData();
-await sleep(30);
-for (const r of ['pulpit', 'trasa', 'klienci', 'lejek', 'zamowienia', 'zadania', 'raporty']) {
-  await go(`#/${r}`);
-}
-store.resetDemo();
-await go('#/pulpit');
+check(store.getState().clients.length === 0, 'clearAllData czyści listę klientów');
+store.importJSON(backup);
+check(store.getState().clients.length >= 12, 'importJSON przywraca klientów z kopii zapasowej');
 
-assert.deepEqual(errors, [], `Błędy konsoli: ${errors.join('\n')}`);
-console.log(`\n✅ www34 — wszystkie testy zaliczone (11 scenariuszy + ${assertions} kontroli statycznych ikon/CSS, 0 błędów konsoli)`);
+// Modal wyboru dziedziny + paleta Ctrl+K
+forms.openDomainSwitcherModal();
+check(document.querySelectorAll('[data-pick-domain]').length === 6, 'modal wyboru dziedziny pokazuje 6 kart');
+document.querySelector('[data-modal-close]')?.click();
+
+document.dispatchEvent(new dom.window.KeyboardEvent('keydown', { key: 'k', ctrlKey: true, bubbles: true }));
+check(Boolean(document.querySelector('#palette-input')), 'skrót Ctrl+K otwiera paletę poleceń');
+document.dispatchEvent(new dom.window.KeyboardEvent('keydown', { key: 'Escape', bubbles: true }));
+check(!document.querySelector('#palette-input'), 'Escape zamyka paletę poleceń');
+
+/* --------------------------------------------------------------------------
+   Podsumowanie
+   -------------------------------------------------------------------------- */
+section('Podsumowanie');
+check(consoleErrors.length === 0, `zero błędów console.error (jest ${consoleErrors.length})`);
+if (consoleErrors.length) {
+  consoleErrors.forEach((e) => console.error('  console.error:', e));
+}
+
+console.log(`\nWynik: ${passed} PASS, ${failed} FAIL (łącznie ${passed + failed} asercji).`);
+process.exit(failed > 0 ? 1 : 0);

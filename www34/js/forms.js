@@ -3,15 +3,18 @@
    ========================================================================== */
 
 import {
-  STAGES, STAGE_LOST, OUTCOMES, TASK_TYPES, ORDER_STATUSES, CLIENT_STATUSES,
+  DOMAIN_LIST, EXPENSE_CATEGORIES, STAGES, STAGE_LOST, OUTCOMES, TASK_TYPES,
+  ORDER_STATUSES, CLIENT_STATUSES, THREAT_LEVELS,
   addClientNote, checkInVisit, clientAddress, completeVisit, deleteClient, deleteDeal,
-  deleteOrder, deleteTask, deleteVisit, getClient, getClientsMap,
-  getClientStats, getClientTimeline, getNextVisit, getState, saveClient,
-  saveDeal, saveOrder, saveTask, saveVisit, setVisitStatus, stageInfo,
+  deleteOrder, deleteProduct, deleteTask, deleteVisit, getActiveDomain, getClient,
+  getClientsMap, getClientStats, getClientTimeline, getDomainOverview, getNextVisit,
+  getProduct, getState, saveClient, saveCompetitor, saveDeal, saveExpense, saveOrder,
+  saveProduct, saveTask, saveVisit, setVisitStatus, stageInfo, switchDomain,
 } from './store.js';
 import {
-  addDays, addMinutesToHM, escapeHtml, formatCompactPLN, formatDateShort,
-  formatPLN, icon, initials, mapsUrl, telHref, todayISO,
+  MILEAGE_RATES_2026, addDays, addMinutesToHM, escapeHtml, formatCompactPLN,
+  formatDateShort, formatDec, formatPLN, icon, initials, mapsUrl, scoreTone,
+  telHref, todayISO,
 } from './utils.js';
 import {
   bindLiveValidation, closeAllModals, closeModal, confirmDialog,
@@ -31,14 +34,19 @@ export function clientOptionsHTML(selectedId = '', { allowEmpty = false, emptyLa
    -------------------------------------------------------------------------- */
 
 export function openQuickAdd() {
+  const dom = getActiveDomain();
   const next = getNextVisit();
   const actions = [
     { id: 'visit', icon: 'route', title: 'Wizyta w trasie', desc: 'Dodaj przystanek do planu dnia' },
-    { id: 'order', icon: 'orders', title: 'Zamówienie', desc: 'Zaksięguj sprzedaż netto u klienta' },
+    { id: 'audit', icon: 'audit', title: 'Audyt POSM / półki', desc: `Checklista ${dom.shortName} i braki OOS` },
+    { id: 'catalog', icon: 'cart', title: 'Zamówienie z katalogu', desc: 'Koszyk SKU, rabaty i oferta PDF' },
+    { id: 'order', icon: 'orders', title: 'Szybkie zamówienie', desc: 'Zaksięguj kwotę netto u klienta' },
     { id: 'task', icon: 'tasks', title: 'Zadanie / follow-up', desc: 'Telefon, e-mail lub ponowny kontakt' },
-    { id: 'client', icon: 'clients', title: 'Nowy klient B2B', desc: 'Firma, kontakt, segment i adres' },
+    { id: 'client', icon: 'clients', title: `Nowy: ${dom.terminology.clientSingular}`, desc: 'Nazwa, kontakt, segment i adres' },
     { id: 'deal', icon: 'pipeline', title: 'Oferta / szansa', desc: 'Dodaj wartość do lejka sprzedaży' },
-    { id: 'note', icon: 'note', title: 'Notatka / rozmowa', desc: 'Zapisz ustalenia przy karcie klienta' },
+    { id: 'expense', icon: 'car', title: 'Kilometrówka / koszt', desc: 'Przejazd 2026, parking, autostrada' },
+    { id: 'competitor', icon: 'eye', title: 'Wpis konkurencji', desc: 'Promocja, ekspozycja lub cena' },
+    { id: 'note', icon: 'note', title: 'Notatka / rozmowa', desc: 'Zapisz ustalenia przy karcie' },
   ];
   if (next) {
     const c = getClient(next.clientId);
@@ -46,13 +54,14 @@ export function openQuickAdd() {
       id: 'report',
       icon: 'check',
       title: next.status === 'in_progress' ? 'Zakończ bieżącą wizytę' : 'Rozpocznij następną wizytę',
-      desc: `${next.time} · ${c?.name || 'Klient'}`,
+      desc: `${next.time} · ${c?.name || dom.terminology.clientLabel}`,
     });
   }
 
   const entry = openModal({
     title: 'Szybkie dodanie',
-    subtitle: 'Najczęstsze akcje w pracy w terenie',
+    subtitle: `${dom.shortName} · najczęstsze akcje w terenie`,
+    size: 'lg',
     body: `
       <div class="quick-grid">
         ${actions.map((a) => `
@@ -67,10 +76,14 @@ export function openQuickAdd() {
           const act = btn.dataset.quick;
           closeModal(entry, true);
           if (act === 'visit') openVisitForm();
+          else if (act === 'audit') { location.hash = next ? `#/audyt?clientId=${encodeURIComponent(next.clientId)}` : '#/audyt'; }
+          else if (act === 'catalog') { location.hash = next ? `#/katalog?clientId=${encodeURIComponent(next.clientId)}` : '#/katalog'; }
           else if (act === 'order') openOrderForm(null, { clientId: next?.clientId });
           else if (act === 'task') openTaskForm();
           else if (act === 'client') openClientForm();
           else if (act === 'deal') openDealForm();
+          else if (act === 'expense') openExpenseForm();
+          else if (act === 'competitor') openCompetitorForm(null, { clientId: next?.clientId });
           else if (act === 'note') openNoteForm();
           else if (act === 'report' && next) {
             if (next.status === 'in_progress') openVisitReport(next.id);
@@ -87,25 +100,45 @@ export function openQuickAdd() {
    -------------------------------------------------------------------------- */
 
 export function openClientForm(clientId = null, onSaved = null) {
+  const dom = getActiveDomain();
   const c = clientId ? getClient(clientId) : null;
   const isEdit = Boolean(c);
+  const metaFieldsHTML = (dom.metaFields || []).map((mf) => {
+    const val = c?.meta?.[mf.key] || '';
+    if (mf.options) {
+      return `
+        <div class="field">
+          <label for="cf-meta-${escapeHtml(mf.key)}">${escapeHtml(mf.label)}</label>
+          <select class="select" id="cf-meta-${escapeHtml(mf.key)}" name="meta_${escapeHtml(mf.key)}">
+            <option value="">— Wybierz —</option>
+            ${mf.options.map((o) => `<option value="${escapeHtml(o)}" ${val === o ? 'selected' : ''}>${escapeHtml(o)}</option>`).join('')}
+          </select>
+        </div>`;
+    }
+    return `
+      <div class="field">
+        <label for="cf-meta-${escapeHtml(mf.key)}">${escapeHtml(mf.label)}</label>
+        <input class="input" id="cf-meta-${escapeHtml(mf.key)}" name="meta_${escapeHtml(mf.key)}" maxlength="80" value="${escapeHtml(val)}">
+      </div>`;
+  }).join('');
+
   const entry = openModal({
-    title: isEdit ? 'Edytuj klienta' : 'Nowy klient B2B',
-    subtitle: isEdit ? c.name : 'Dodaj firmę do bazy kontrahentów w Twoim regionie',
+    title: isEdit ? `Edytuj: ${dom.terminology.clientSingular}` : `Nowy: ${dom.terminology.clientSingular}`,
+    subtitle: isEdit ? c.name : `${dom.shortName} · baza w Twoim regionie`,
     size: 'lg',
     body: `
       <form id="client-form" class="form-grid" novalidate>
         <div class="field span-2">
-          <label for="cf-name">Nazwa firmy <span class="req">*</span></label>
-          <input class="input" id="cf-name" name="name" required maxlength="120" value="${escapeHtml(c?.name || '')}" placeholder="Np. Baltic Food Group Sp. z o.o." autofocus>
+          <label for="cf-name">Nazwa (${escapeHtml(dom.terminology.clientSingular)}) <span class="req">*</span></label>
+          <input class="input" id="cf-name" name="name" required maxlength="120" value="${escapeHtml(c?.name || '')}" placeholder="Np. Delikatesy Centrum / Baltic Pack" autofocus>
         </div>
         <div class="field">
           <label for="cf-nip">NIP</label>
           <input class="input mono" id="cf-nip" name="nip" data-nip="true" inputmode="numeric" maxlength="12" value="${escapeHtml(c?.nip || '')}" placeholder="10 cyfr">
         </div>
         <div class="field">
-          <label for="cf-industry">Branża</label>
-          <input class="input" id="cf-industry" name="industry" maxlength="80" value="${escapeHtml(c?.industry || '')}" placeholder="Np. HoReCa, produkcja, logistyka">
+          <label for="cf-industry">Typ / branża</label>
+          <input class="input" id="cf-industry" name="industry" maxlength="80" value="${escapeHtml(c?.industry || '')}" placeholder="Np. Sklep spożywczy, stacja, logistyka">
         </div>
         <div class="field">
           <label for="cf-segment">Segment potencjału</label>
@@ -119,13 +152,14 @@ export function openClientForm(clientId = null, onSaved = null) {
             ${Object.entries(CLIENT_STATUSES).map(([k, v]) => `<option value="${k}" ${(c?.status || 'prospect') === k ? 'selected' : ''}>${v.label}</option>`).join('')}
           </select>
         </div>
+        ${metaFieldsHTML}
         <div class="field">
           <label for="cf-contact">Osoba kontaktowa</label>
           <input class="input" id="cf-contact" name="contactPerson" maxlength="80" value="${escapeHtml(c?.contactPerson || '')}" placeholder="Imię i nazwisko">
         </div>
         <div class="field">
           <label for="cf-role">Rola / stanowisko</label>
-          <input class="input" id="cf-role" name="contactRole" maxlength="80" value="${escapeHtml(c?.contactRole || '')}" placeholder="Np. Kierownik Zakupów">
+          <input class="input" id="cf-role" name="contactRole" maxlength="80" value="${escapeHtml(c?.contactRole || '')}" placeholder="Np. Właściciel / Kierownik">
         </div>
         <div class="field">
           <label for="cf-phone">Telefon</label>
@@ -133,7 +167,7 @@ export function openClientForm(clientId = null, onSaved = null) {
         </div>
         <div class="field">
           <label for="cf-email">E-mail</label>
-          <input class="input" id="cf-email" name="email" type="email" maxlength="120" value="${escapeHtml(c?.email || '')}" placeholder="zakupy@firma.pl">
+          <input class="input" id="cf-email" name="email" type="email" maxlength="120" value="${escapeHtml(c?.email || '')}" placeholder="kontakt@firma.pl">
         </div>
         <div class="field span-2">
           <label for="cf-street">Ulica i numer</label>
@@ -149,12 +183,12 @@ export function openClientForm(clientId = null, onSaved = null) {
         </div>
         <div class="field span-2">
           <label for="cf-notes">Notatki handlowe</label>
-          <textarea class="textarea" id="cf-notes" name="notes" maxlength="1500" placeholder="Cykl zamówień, preferencje, obiekcje cenowe, ustalenia…">${escapeHtml(c?.notes || '')}</textarea>
+          <textarea class="textarea" id="cf-notes" name="notes" maxlength="1500" placeholder="Cykl zamówień, preferencje, ekspozycja, ustalenia…">${escapeHtml(c?.notes || '')}</textarea>
         </div>
       </form>`,
     footer: `
       <button type="button" class="btn btn--secondary" data-modal-close>Anuluj</button>
-      <button type="submit" form="client-form" class="btn btn--primary">${icon('check')} ${isEdit ? 'Zapisz zmiany' : 'Dodaj klienta'}</button>`,
+      <button type="submit" form="client-form" class="btn btn--primary">${icon('check')} ${isEdit ? 'Zapisz zmiany' : `Dodaj: ${dom.terminology.clientSingular}`}</button>`,
     onMount: (panel) => {
       const form = panel.querySelector('#client-form');
       bindLiveValidation(form);
@@ -162,11 +196,18 @@ export function openClientForm(clientId = null, onSaved = null) {
         e.preventDefault();
         if (!validateForm(form)) return;
         const fd = new FormData(form);
-        const data = Object.fromEntries(fd.entries());
-        data.nip = data.nip.replace(/[\s-]/g, '');
+        const raw = Object.fromEntries(fd.entries());
+        const meta = { ...(c?.meta || {}) };
+        const data = {};
+        Object.entries(raw).forEach(([k, v]) => {
+          if (k.startsWith('meta_')) meta[k.slice(5)] = String(v || '').trim();
+          else data[k] = v;
+        });
+        data.meta = meta;
+        data.nip = String(data.nip || '').replace(/[\s-]/g, '');
         const saved = saveClient(data, clientId);
         closeModal(entry);
-        showToast(isEdit ? 'Zapisano dane klienta.' : `Dodano klienta: ${saved.name}`);
+        showToast(isEdit ? 'Zapisano zmiany.' : `Dodano: ${saved.name}`);
         if (typeof onSaved === 'function') onSaved(saved);
       });
     },
@@ -290,10 +331,11 @@ export function openClientDetail(clientId, activeTab = 'timeline') {
 
         <div class="btn-row">
           ${phone ? `<a class="btn btn--sm btn--primary" href="${escapeHtml(telHref(phone))}">${icon('phone')} Zadzwoń</a>` : ''}
-          ${c.email ? `<a class="btn btn--sm btn--secondary" href="mailto:${escapeHtml(c.email)}">${icon('mail')} E-mail</a>` : ''}
           ${addr ? `<a class="btn btn--sm btn--secondary" href="${escapeHtml(mapsUrl(addr))}" target="_blank" rel="noopener noreferrer">${icon('nav')} Nawiguj</a>` : ''}
+          <button type="button" class="btn btn--sm btn--soft" data-c-act="audit">${icon('audit')} Audyt</button>
+          <button type="button" class="btn btn--sm btn--soft" data-c-act="catalog">${icon('cart')} Oferta</button>
           <button type="button" class="btn btn--sm btn--soft" data-c-act="visit">${icon('plus')} Wizyta</button>
-          <button type="button" class="btn btn--sm btn--soft" data-c-act="task">${icon('tasks')} Zadanie</button>
+          <button type="button" class="btn btn--sm btn--ghost" data-c-act="task">${icon('tasks')} Zadanie</button>
         </div>
 
         ${s.isStale ? `
@@ -306,11 +348,18 @@ export function openClientDetail(clientId, activeTab = 'timeline') {
             <div>Następna wizyta: <strong>${escapeHtml(formatDateShort(s.nextVisit.date))} o ${escapeHtml(s.nextVisit.time)}</strong> — ${escapeHtml(s.nextVisit.purpose || '')}</div>
           </div>` : ''}
 
-        <div class="detail-kv" style="grid-template-columns:repeat(3,minmax(0,1fr))">
-          <div class="detail-kv__item"><small>Sprzedaż w tym mies.</small><strong class="num">${escapeHtml(formatCompactPLN(s.monthSales))}</strong></div>
+        <div class="detail-kv" style="grid-template-columns:repeat(auto-fit,minmax(120px,1fr))">
+          <div class="detail-kv__item"><small>Sprzedaż (m-c)</small><strong class="num">${escapeHtml(formatCompactPLN(s.monthSales))}</strong></div>
           <div class="detail-kv__item"><small>Otwarte oferty</small><strong class="num">${escapeHtml(formatCompactPLN(s.openDealsValue))}</strong></div>
+          <div class="detail-kv__item"><small>Audyt POSM</small><strong class="num ${s.auditScore != null ? `text-${scoreTone(s.auditScore)}` : ''}">${s.auditScore != null ? `${s.auditScore}%` : 'Brak'}</strong></div>
           <div class="detail-kv__item"><small>Ostatni kontakt</small><strong>${escapeHtml(contactLabel)}</strong></div>
         </div>
+
+        ${(getActiveDomain().metaFields || []).some((mf) => c.meta?.[mf.key]) ? `
+          <div class="detail-kv">
+            ${(getActiveDomain().metaFields || []).filter((mf) => c.meta?.[mf.key]).map((mf) => `
+              <div class="detail-kv__item"><small>${escapeHtml(mf.label)}</small><strong>${escapeHtml(c.meta[mf.key])}</strong></div>`).join('')}
+          </div>` : ''}
 
         <div class="detail-kv">
           <div class="detail-kv__item"><small>Osoba kontaktowa</small><strong>${escapeHtml(c.contactPerson || '—')}${c.contactRole ? ` <span class="muted small">(${escapeHtml(c.contactRole)})</span>` : ''}</strong></div>
@@ -354,6 +403,8 @@ export function openClientDetail(clientId, activeTab = 'timeline') {
         else if (act === 'task') openTaskForm(null, { clientId }, after);
         else if (act === 'deal') openDealForm(null, { clientId }, after);
         else if (act === 'order') openOrderForm(null, { clientId }, after);
+        else if (act === 'audit') { closeAllModals(); location.hash = `#/audyt?clientId=${encodeURIComponent(clientId)}`; }
+        else if (act === 'catalog') { closeAllModals(); location.hash = `#/katalog?clientId=${encodeURIComponent(clientId)}`; }
       });
     });
 
@@ -882,6 +933,10 @@ export function openOrderForm(orderId = null, preset = {}, onSaved = null) {
           </select>
         </div>
         <div class="field span-2">
+          <label for="of-sim">${escapeHtml(getActiveDomain().unitMetric.label)} (${escapeHtml(getActiveDomain().unitMetric.unit)}) — opcjonalnie</label>
+          <input class="input num" type="number" id="of-sim" name="simUnits" min="0" step="1" value="${o?.simUnits ?? preset.simUnits ?? 0}" placeholder="0">
+        </div>
+        <div class="field span-2">
           <label for="of-deal">Powiązana szansa z lejka (opcjonalnie)</label>
           <select class="select" id="of-deal" name="dealId">${renderDealOptions(selectedClient, o?.dealId || preset.dealId)}</select>
         </div>
@@ -932,6 +987,7 @@ export function openOrderForm(orderId = null, preset = {}, onSaved = null) {
         const data = {
           clientId: fd.get('clientId'),
           valueNet: Number(fd.get('valueNet')),
+          simUnits: Math.max(0, Number(fd.get('simUnits')) || 0),
           date: fd.get('date'),
           status: fd.get('status'),
           source: fd.get('source'),
@@ -1119,3 +1175,467 @@ export function promptWonDealToOrder(dealId) {
     },
   });
 }
+
+/* --------------------------------------------------------------------------
+   Przełącznik dziedziny / branży (6 gotowych profili terenowych)
+   -------------------------------------------------------------------------- */
+
+const ACCENT_HEX = {
+  plus: '#007a3b',
+  cobalt: '#1d4ed8',
+  emerald: '#047857',
+  copper: '#c2410c',
+  violet: '#6d28d9',
+  crimson: '#be123c',
+};
+
+export function openDomainSwitcherModal() {
+  const current = getActiveDomain();
+  const entry = openModal({
+    title: 'Wybierz dziedzinę sprzedaży',
+    subtitle: 'Każda branża ma własny katalog SKU, checklistę audytu, punkty, KPI i osobną bazę w localStorage',
+    size: 'lg',
+    body: `
+      <div class="domain-grid">
+        ${DOMAIN_LIST.map((d) => {
+          const isCurrent = d.id === current.id;
+          const ov = getDomainOverview(d.id);
+          const hex = ACCENT_HEX[d.defaultAccent] || '#007a3b';
+          return `
+            <button type="button" class="domain-card ${isCurrent ? 'is-active' : ''}" data-pick-domain="${escapeHtml(d.id)}" style="--d-accent:${hex}">
+              <div class="domain-card__top">
+                <span class="domain-card__icon">${icon(d.icon)}</span>
+                <div class="btn-row" style="gap:5px">
+                  ${d.id === 'plus-retail' ? '<span class="badge badge--success" style="min-height:19px;font-size:9.5px">POLECANA</span>' : ''}
+                  ${isCurrent ? '<span class="badge badge--accent" style="min-height:19px;font-size:9.5px">Aktywna</span>' : ''}
+                </div>
+              </div>
+              <strong class="domain-card__name">${escapeHtml(d.shortName)}</strong>
+              <p class="domain-card__tag">${escapeHtml(d.tagline)}</p>
+              <p class="domain-card__desc">${escapeHtml(d.description)}</p>
+              <div class="domain-card__meta">
+                <span>${icon('clients', 'icon icon--sm')} ${ov.initialized ? `${ov.clients} poz. zapisanych` : 'Gotowe dane DEMO'}</span>
+                <span>${icon('audit', 'icon icon--sm')} ${d.checklist.length} pkt audytu</span>
+              </div>
+            </button>`;
+        }).join('')}
+      </div>
+      <div class="notice notice--accent" style="margin-top:14px">
+        ${icon('info')}
+        <div>Przełączenie dziedziny <strong>nie usuwa</strong> Twoich zmian — każda branża zapisuje się w osobnym kluczu <code class="mono">localStorage</code>.</div>
+      </div>`,
+    footer: `<button type="button" class="btn btn--secondary" data-modal-close>Zamknij</button>`,
+    onMount: (panel) => {
+      panel.querySelectorAll('[data-pick-domain]').forEach((btn) => {
+        btn.addEventListener('click', () => {
+          const id = btn.dataset.pickDomain;
+          closeModal(entry, true);
+          if (id === current.id) return;
+          switchDomain(id);
+          const nextDom = getActiveDomain();
+          showToast(`Przełączono dziedzinę: ${nextDom.shortName} (${nextDom.tagline})`);
+        });
+      });
+    },
+  });
+}
+
+/* --------------------------------------------------------------------------
+   Produkt / SKU w katalogu
+   -------------------------------------------------------------------------- */
+
+export function openProductForm(productId = null) {
+  const p = productId ? getProduct(productId) : null;
+  const isEdit = Boolean(p);
+  const entry = openModal({
+    title: isEdit ? `Edytuj ${p.sku}` : 'Nowy produkt (SKU)',
+    subtitle: `${getActiveDomain().shortName} · cennik i kalkulator ofert`,
+    size: 'lg',
+    body: `
+      <form id="product-form" class="form-grid" novalidate>
+        <div class="field span-2">
+          <label for="prf-name">Nazwa produktu <span class="req">*</span></label>
+          <input class="input" id="prf-name" name="name" required maxlength="140" value="${escapeHtml(p?.name || '')}" placeholder="Np. Starter Plus 5G 5 zł (50 GB / 5 dni)" autofocus>
+        </div>
+        <div class="field">
+          <label for="prf-sku">Kod SKU <span class="req">*</span></label>
+          <input class="input mono" id="prf-sku" name="sku" required maxlength="32" value="${escapeHtml(p?.sku || '')}" placeholder="PLS-STR-5G">
+        </div>
+        <div class="field">
+          <label for="prf-cat">Kategoria</label>
+          <input class="input" id="prf-cat" name="category" maxlength="60" value="${escapeHtml(p?.category || 'Startery')}">
+        </div>
+        <div class="field">
+          <label for="prf-price">Cena hurtowa netto (zł) <span class="req">*</span></label>
+          <input class="input num" type="number" id="prf-price" name="priceNet" min="0" step="0.01" required value="${p?.priceNet ?? 0}">
+        </div>
+        <div class="field">
+          <label for="prf-retail">Cena detaliczna (zł, opcj.)</label>
+          <input class="input num" type="number" id="prf-retail" name="retailPrice" min="0" step="0.01" value="${p?.retailPrice ?? 0}">
+        </div>
+        <div class="field">
+          <label for="prf-vat">Stawka VAT (%)</label>
+          <select class="select" id="prf-vat" name="vatRate">
+            ${[23, 8, 5, 0].map((v) => `<option value="${v}" ${(p?.vatRate ?? 23) === v ? 'selected' : ''}>${v}%</option>`).join('')}
+          </select>
+        </div>
+        <div class="field">
+          <label for="prf-unit">Jednostka</label>
+          <input class="input" id="prf-unit" name="unit" maxlength="20" value="${escapeHtml(p?.unit || 'szt.')}">
+        </div>
+        <div class="field">
+          <label for="prf-margin">Marża sklepu (%)</label>
+          <input class="input num" type="number" id="prf-margin" name="marginPct" min="0" max="100" step="0.1" value="${p?.marginPct ?? 18}">
+        </div>
+        <div class="field">
+          <label for="prf-bonus">Bonus PH za jedn. (zł)</label>
+          <input class="input num" type="number" id="prf-bonus" name="bonusPln" min="0" step="0.1" value="${p?.bonusPln ?? 0}">
+        </div>
+        <div class="field">
+          <label for="prf-sug">Sugerowana ilość zamówienia</label>
+          <input class="input num" type="number" id="prf-sug" name="suggestedQty" min="1" step="1" value="${p?.suggestedQty ?? 5}">
+        </div>
+        <div class="field">
+          <label for="prf-promo">Tekst promocji (opcj.)</label>
+          <input class="input" id="prf-promo" name="promoText" maxlength="100" value="${escapeHtml(p?.promoText || '')}" placeholder="Np. 1 zł = 1 dzień i 10 GB">
+        </div>
+        <div class="field span-2">
+          <label for="prf-desc">Opis / argumenty sprzedażowe</label>
+          <textarea class="textarea" id="prf-desc" name="description" style="min-height:66px" maxlength="320">${escapeHtml(p?.description || '')}</textarea>
+        </div>
+        <div class="span-2 btn-row" style="gap:16px">
+          <label class="checkbox-row"><input type="checkbox" name="isTop" ${p?.isTop ? 'checked' : ''}> TOP SKU</label>
+          <label class="checkbox-row"><input type="checkbox" name="isPromo" ${p?.isPromo ? 'checked' : ''}> Aktywna promocja</label>
+          <label class="checkbox-row"><input type="checkbox" name="isSim" ${p?.isSim ? 'checked' : ''}> Licz do celu sztuk (${escapeHtml(getActiveDomain().unitMetric.shortLabel)})</label>
+          <label class="checkbox-row"><input type="checkbox" name="isPosm" ${p?.isPosm ? 'checked' : ''}> Materiał POSM</label>
+        </div>
+      </form>`,
+    footer: `
+      ${isEdit ? `<button type="button" class="btn btn--danger btn--sm" id="prf-del">${icon('trash')} Usuń</button><span style="flex:1"></span>` : ''}
+      <button type="button" class="btn btn--secondary" data-modal-close>Anuluj</button>
+      <button type="submit" form="product-form" class="btn btn--primary">${icon('check')} ${isEdit ? 'Zapisz zmiany' : 'Dodaj produkt'}</button>`,
+    onMount: (panel) => {
+      const form = panel.querySelector('#product-form');
+      bindLiveValidation(form);
+      if (isEdit) {
+        panel.querySelector('#prf-del').addEventListener('click', async () => {
+          const ok = await confirmDialog({
+            title: 'Usunąć produkt z katalogu?',
+            message: `Usuniesz ${p.name} (${p.sku}).`,
+            confirmLabel: 'Usuń',
+            danger: true,
+          });
+          if (!ok) return;
+          deleteProduct(productId);
+          closeAllModals();
+          showToast('Usunięto produkt.');
+        });
+      }
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!validateForm(form)) return;
+        const fd = new FormData(form);
+        saveProduct({
+          name: String(fd.get('name') || '').trim(),
+          sku: String(fd.get('sku') || '').trim(),
+          category: String(fd.get('category') || 'Ogólne').trim(),
+          unit: String(fd.get('unit') || 'szt.').trim(),
+          priceNet: Number(fd.get('priceNet')),
+          retailPrice: Number(fd.get('retailPrice')),
+          vatRate: Number(fd.get('vatRate')),
+          marginPct: Number(fd.get('marginPct')),
+          bonusPln: Number(fd.get('bonusPln')),
+          suggestedQty: Number(fd.get('suggestedQty')),
+          promoText: String(fd.get('promoText') || '').trim(),
+          description: String(fd.get('description') || '').trim(),
+          isTop: form.elements.isTop.checked,
+          isPromo: form.elements.isPromo.checked,
+          isSim: form.elements.isSim.checked,
+          isPosm: form.elements.isPosm.checked,
+        }, productId);
+        closeModal(entry);
+        showToast(isEdit ? 'Zapisano produkt.' : 'Dodano produkt do katalogu.');
+      });
+    },
+  });
+}
+
+/* --------------------------------------------------------------------------
+   Kilometrówka 2026 i koszty delegacji
+   -------------------------------------------------------------------------- */
+
+export function openExpenseForm() {
+  const defaultRate = Number(getState().settings.mileageRate) || 1.15;
+  const entry = openModal({
+    title: 'Dodaj przejazd / wydatek',
+    subtitle: 'Ewidencja przebiegu (stawki RP 2026) i kosztów delegacji',
+    body: `
+      <form id="expense-form" class="form-grid" novalidate>
+        <div class="field">
+          <label for="ex-date">Data <span class="req">*</span></label>
+          <input class="input" type="date" id="ex-date" name="date" required value="${todayISO()}">
+        </div>
+        <div class="field">
+          <label for="ex-cat">Kategoria</label>
+          <select class="select" id="ex-cat" name="category">
+            ${Object.entries(EXPENSE_CATEGORIES).map(([k, v]) => `<option value="${k}">${escapeHtml(v.label)}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field span-2">
+          <label for="ex-title">Opis trasy / wydatku <span class="req">*</span></label>
+          <input class="input" id="ex-title" name="title" required maxlength="140" placeholder="Np. Gdańsk → Tczew → Starogard (4 wizyty)" autofocus>
+        </div>
+        <div class="field" id="ex-km-wrap">
+          <label for="ex-km">Liczba km <span class="req">*</span></label>
+          <input class="input num" type="number" id="ex-km" name="km" min="0" step="1" value="42">
+        </div>
+        <div class="field" id="ex-rate-wrap">
+          <label for="ex-rate">Stawka RP 2026 (zł/km)</label>
+          <select class="select" id="ex-rate" name="ratePerKm">
+            ${MILEAGE_RATES_2026.map((r) => `<option value="${r.rate}" ${r.rate === defaultRate ? 'selected' : ''}>${r.label} — ${formatDec(r.rate, 2)} zł</option>`).join('')}
+          </select>
+        </div>
+        <div class="field span-2" id="ex-amt-wrap" hidden>
+          <label for="ex-amt">Kwota brutto (PLN) <span class="req">*</span></label>
+          <input class="input num" type="number" id="ex-amt" name="amount" min="0" step="0.01" placeholder="0,00">
+        </div>
+        <div class="field span-2">
+          <label for="ex-notes">Uwagi / nr paragonu</label>
+          <input class="input" id="ex-notes" name="notes" maxlength="160" placeholder="Np. Cel: audyt POSM i dowóz starterów">
+        </div>
+      </form>
+      <div class="notice notice--accent" id="ex-preview" style="margin-top:12px"></div>`,
+    footer: `
+      <button type="button" class="btn btn--secondary" data-modal-close>Anuluj</button>
+      <button type="submit" form="expense-form" class="btn btn--primary">${icon('check')} Zapisz wpis</button>`,
+    onMount: (panel) => {
+      const form = panel.querySelector('#expense-form');
+      const catEl = form.elements.category;
+      const kmWrap = panel.querySelector('#ex-km-wrap');
+      const rateWrap = panel.querySelector('#ex-rate-wrap');
+      const amtWrap = panel.querySelector('#ex-amt-wrap');
+      const preview = panel.querySelector('#ex-preview');
+      const sync = () => {
+        const isMil = catEl.value === 'mileage';
+        kmWrap.hidden = !isMil;
+        rateWrap.hidden = !isMil;
+        amtWrap.hidden = isMil;
+        const km = Number(form.elements.km.value) || 0;
+        const rate = Number(form.elements.ratePerKm.value) || defaultRate;
+        const amt = isMil ? km * rate : (Number(form.elements.amount.value) || 0);
+        preview.innerHTML = `${icon('wallet')} <div>Do rozliczenia: <strong class="num">${escapeHtml(formatPLN(amt, true))}</strong>${isMil ? ` (${km} km × ${formatDec(rate, 2)} zł/km)` : ''}</div>`;
+      };
+      catEl.addEventListener('change', sync);
+      form.elements.km.addEventListener('input', sync);
+      form.elements.ratePerKm.addEventListener('change', sync);
+      form.elements.amount.addEventListener('input', sync);
+      sync();
+      bindLiveValidation(form);
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!validateForm(form)) return;
+        const fd = new FormData(form);
+        saveExpense({
+          date: fd.get('date'),
+          category: fd.get('category'),
+          title: String(fd.get('title') || '').trim(),
+          km: Number(fd.get('km')) || 0,
+          ratePerKm: Number(fd.get('ratePerKm')) || defaultRate,
+          amount: Number(fd.get('amount')) || 0,
+          notes: String(fd.get('notes') || '').trim(),
+        });
+        closeModal(entry);
+        showToast('Dodano wpis do ewidencji kosztów.');
+      });
+    },
+  });
+}
+
+/* --------------------------------------------------------------------------
+   Monitoring konkurencji
+   -------------------------------------------------------------------------- */
+
+export function openCompetitorForm(compId = null, preset = {}) {
+  const dom = getActiveDomain();
+  const entry = openModal({
+    title: 'Obserwacja konkurencji',
+    subtitle: `${dom.shortName} · ceny, promocje, POSM w terenie`,
+    body: `
+      <form id="comp-form" class="form-grid" novalidate>
+        <div class="field">
+          <label for="cmp-brand">Marka konkurencji <span class="req">*</span></label>
+          <select class="select" id="cmp-brand" name="brand" required>
+            ${dom.competitorBrands.map((b) => `<option value="${escapeHtml(b)}">${escapeHtml(b)}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field">
+          <label for="cmp-threat">Poziom zagrożenia</label>
+          <select class="select" id="cmp-threat" name="threat">
+            ${Object.entries(THREAT_LEVELS).map(([k, v]) => `<option value="${k}" ${k === 'med' ? 'selected' : ''}>${v.label}</option>`).join('')}
+          </select>
+        </div>
+        <div class="field span-2">
+          <label for="cmp-client">Punkt sprzedaży (opcjonalnie)</label>
+          <select class="select" id="cmp-client" name="clientId">${clientOptionsHTML(preset.clientId || '', { allowEmpty: true, emptyLabel: '— Obserwacja ogólna w regionie —' })}</select>
+        </div>
+        <div class="field span-2">
+          <label for="cmp-act">Aktywność / promocja <span class="req">*</span></label>
+          <input class="input" id="cmp-act" name="activity" required maxlength="180" placeholder="Np. Nowy stand przy kasie + bonus za rejestrację SIM" autofocus>
+        </div>
+        <div class="field">
+          <label for="cmp-price">Cena / warunki</label>
+          <input class="input" id="cmp-price" name="priceInfo" maxlength="80" placeholder="Np. 35 zł / 30 dni">
+        </div>
+        <div class="field">
+          <label for="cmp-date">Data</label>
+          <input class="input" type="date" id="cmp-date" name="date" value="${todayISO()}">
+        </div>
+        <div class="field span-2">
+          <label for="cmp-notes">Komentarz / kontrargument</label>
+          <textarea class="textarea" id="cmp-notes" name="notes" style="min-height:66px" maxlength="400"></textarea>
+        </div>
+      </form>`,
+    footer: `
+      <button type="button" class="btn btn--secondary" data-modal-close>Anuluj</button>
+      <button type="submit" form="comp-form" class="btn btn--primary">${icon('check')} Zapisz obserwację</button>`,
+    onMount: (panel) => {
+      const form = panel.querySelector('#comp-form');
+      bindLiveValidation(form);
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        if (!validateForm(form)) return;
+        const fd = new FormData(form);
+        saveCompetitor({
+          brand: fd.get('brand'),
+          threat: fd.get('threat'),
+          clientId: fd.get('clientId') || null,
+          activity: String(fd.get('activity') || '').trim(),
+          priceInfo: String(fd.get('priceInfo') || '').trim(),
+          date: fd.get('date') || todayISO(),
+          notes: String(fd.get('notes') || '').trim(),
+        }, compId);
+        closeModal(entry);
+        showToast('Dodano obserwację konkurencji.');
+      });
+    },
+  });
+}
+
+/* --------------------------------------------------------------------------
+   Podgląd i wydruk A4 / PDF oferty lub potwierdzenia zamówienia
+   -------------------------------------------------------------------------- */
+
+export function openQuotePreviewModal(doc) {
+  const s = getState().settings;
+  const dom = getActiveDomain();
+  const client = doc.client;
+  const lines = doc.lines || [];
+  const totalNet = Number(doc.totalNet) || 0;
+  const totalVat = doc.totalVat != null ? Number(doc.totalVat) : Math.round(totalNet * 0.23 * 100) / 100;
+  const totalGross = doc.totalGross != null ? Number(doc.totalGross) : Math.round((totalNet + totalVat) * 100) / 100;
+
+  openModal({
+    title: `${doc.type || 'OFERTA HANDLOWA'} · ${doc.number || ''}`,
+    subtitle: 'Gotowy szablon A4 — kliknij „Drukuj / Zapisz PDF”',
+    size: 'xl',
+    body: `
+      <div class="quote-sheet" id="printable-quote">
+        <div class="quote-sheet__head">
+          <div>
+            <div class="quote-sheet__brand">${escapeHtml(s.company || dom.name)}</div>
+            <div class="small muted">${escapeHtml(dom.tagline)}</div>
+            <div class="tiny muted" style="margin-top:6px">
+              Opiekun: <strong>${escapeHtml(s.repName)}</strong> · Region: ${escapeHtml(s.territory || '—')}
+            </div>
+          </div>
+          <div style="text-align:right">
+            <span class="badge badge--accent">${escapeHtml(doc.type || 'OFERTA HANDLOWA')}</span>
+            <div class="mono strong" style="font-size:16px;margin-top:4px">${escapeHtml(doc.number || '—')}</div>
+            <div class="tiny muted">Data wystawienia: ${escapeHtml(doc.date || todayISO())}</div>
+            ${doc.validUntil ? `<div class="tiny muted">Ważna do: ${escapeHtml(doc.validUntil)}</div>` : ''}
+          </div>
+        </div>
+
+        <div class="quote-sheet__parties">
+          <div class="quote-box">
+            <small class="tiny muted strong">NABYWCA / PUNKT SPRZEDAŻY</small>
+            <div class="strong" style="margin-top:4px">${escapeHtml(client?.name || 'Klient nie wybrany')}</div>
+            ${client ? `
+              <div class="small muted">${escapeHtml(clientAddress(client))}</div>
+              ${client.nip ? `<div class="tiny mono muted">NIP: ${escapeHtml(client.nip)}</div>` : ''}
+              ${client.contactPerson ? `<div class="tiny muted">Kontakt: ${escapeHtml(client.contactPerson)}${client.phone ? ` · ${escapeHtml(client.phone)}` : ''}</div>` : ''}` : ''}
+          </div>
+          <div class="quote-box">
+            <small class="tiny muted strong">WARUNKI HANDLOWE</small>
+            <div class="small" style="margin-top:4px">Termin płatności: <strong>${doc.paymentDays === 0 ? 'Gotówka / od razu' : `${doc.paymentDays || 14} dni`}</strong></div>
+            ${doc.discountPct ? `<div class="small text-success">Rabat globalny: <strong>−${doc.discountPct}%</strong></div>` : ''}
+            <div class="small">Waluta: <strong>PLN (złoty polski)</strong></div>
+          </div>
+        </div>
+
+        <table class="table quote-table">
+          <thead>
+            <tr>
+              <th>Lp.</th>
+              <th>SKU / Nazwa pozycji</th>
+              <th class="num-cell">Ilość</th>
+              <th class="num-cell">Cena netto</th>
+              <th class="num-cell">VAT</th>
+              <th class="num-cell">Wartość netto</th>
+              <th class="num-cell">Brutto</th>
+            </tr>
+          </thead>
+          <tbody>
+            ${lines.length ? lines.map((l, idx) => `
+              <tr>
+                <td class="num muted">${idx + 1}</td>
+                <td>
+                  <div class="strong small">${escapeHtml(l.name)}</div>
+                  <div class="tiny mono muted">${escapeHtml(l.sku || '')}</div>
+                </td>
+                <td class="num-cell">${l.qty} ${escapeHtml(l.unit || 'szt.')}</td>
+                <td class="num-cell">${escapeHtml(formatPLN(l.unitPrice, true))}</td>
+                <td class="num-cell">${l.vatRate ?? 23}%</td>
+                <td class="num-cell strong">${escapeHtml(formatPLN(l.lineNet, true))}</td>
+                <td class="num-cell">${escapeHtml(formatPLN(l.lineGross, true))}</td>
+              </tr>`).join('') : `
+              <tr>
+                <td class="num muted">1</td>
+                <td><div class="strong small">${escapeHtml(doc.note || 'Zamówienie zbiorcze')}</div></td>
+                <td class="num-cell">1 kpl.</td>
+                <td class="num-cell">${escapeHtml(formatPLN(totalNet, true))}</td>
+                <td class="num-cell">23%</td>
+                <td class="num-cell strong">${escapeHtml(formatPLN(totalNet, true))}</td>
+                <td class="num-cell">${escapeHtml(formatPLN(totalGross, true))}</td>
+              </tr>`}
+          </tbody>
+        </table>
+
+        <div class="quote-sheet__totals">
+          <div class="quote-sheet__row"><span>Razem netto</span><strong class="num">${escapeHtml(formatPLN(totalNet, true))}</strong></div>
+          <div class="quote-sheet__row"><span>Podatek VAT</span><span class="num">${escapeHtml(formatPLN(totalVat, true))}</span></div>
+          <div class="quote-sheet__row quote-sheet__row--grand"><span>DO ZAPŁATY BRUTTO</span><strong class="num">${escapeHtml(formatPLN(totalGross, true))}</strong></div>
+        </div>
+
+        ${doc.note ? `<div class="quote-sheet__note"><strong>Uwagi:</strong> ${escapeHtml(doc.note)}</div>` : ''}
+
+        <div class="quote-sheet__signs">
+          <div><div class="sign-line"></div><small class="tiny muted">Przedstawiciel: ${escapeHtml(s.repName)}</small></div>
+          <div><div class="sign-line"></div><small class="tiny muted">Akceptacja punktu / podpis i pieczęć</small></div>
+        </div>
+      </div>`,
+    footer: `
+      <button type="button" class="btn btn--secondary" data-modal-close>Zamknij</button>
+      <button type="button" class="btn btn--primary" id="quote-print-btn">${icon('printer')} Drukuj / Zapisz PDF</button>`,
+    onMount: (panel) => {
+      panel.querySelector('#quote-print-btn').addEventListener('click', () => {
+        document.body.classList.add('printing-quote');
+        const cleanup = () => document.body.classList.remove('printing-quote');
+        window.addEventListener('afterprint', cleanup, { once: true });
+        window.print();
+        setTimeout(cleanup, 1200);
+      });
+    },
+  });
+}
+

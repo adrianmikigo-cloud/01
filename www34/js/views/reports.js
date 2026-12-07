@@ -1,261 +1,248 @@
 /* ==========================================================================
-   www34 — Widok: Raporty i cele (konwersje, wyniki wizyt, top klienci)
+   www34 — Widok: Raporty, Perfect Store & Kilometrówka (v2)
    ========================================================================== */
 
 import {
-  OUTCOMES, STAGES, getClient, getMonthStats, getState,
+  OUTCOMES, STAGES, getActiveDomain, getAuditStats, getClient,
+  getMileageSummary, getMonthStats, getState,
 } from '../store.js';
-import { donutChart, funnelChart, salesBarChart } from '../charts.js';
+import { donutChart, funnelChart, salesBarChart, trendLineChart } from '../charts.js';
 import {
-  MONTHS_SHORT, addDays, addMonths, clamp, downloadFile, escapeHtml,
-  formatCompactPLN, formatMonthYear, formatPLN, formatPct, icon, monthKey,
-  startOfMonth, todayISO, toCSV, toISODate,
+  addMonthsKey, clamp, downloadFile, escapeHtml, formatCompactPLN,
+  formatDateShort, formatDec, formatMonthShort, formatMonthYear, formatPLN,
+  formatPct, icon, scoreTone, toCSV, todayISO,
 } from '../utils.js';
 import { openClientDetail } from '../forms.js';
 import { showToast } from '../modals.js';
 
-let period = 'month'; // month | prev_month | quarter | year
-
-function periodRange() {
-  const today = todayISO();
-  if (period === 'prev_month') {
-    const prev = addMonths(today, -1);
-    const start = startOfMonth(prev);
-    const nextStart = startOfMonth(addMonths(today, 0));
-    return { from: start, to: addDays(nextStart, -1), label: formatMonthYear(start) };
-  }
-  if (period === 'quarter') {
-    return { from: startOfMonth(addMonths(today, -2)), to: today, label: 'Ostatnie 3 miesiące' };
-  }
-  if (period === 'year') {
-    return { from: `${today.slice(0, 4)}-01-01`, to: today, label: `Rok ${today.slice(0, 4)}` };
-  }
-  return { from: startOfMonth(today), to: today, label: formatMonthYear(today) };
-}
-
 export function renderReports(root) {
   const state = getState();
-  const range = periodRange();
-  const inRange = (iso) => iso >= range.from && iso <= range.to;
-
-  const orders = state.orders.filter((o) => inRange(o.date) && o.status !== 'cancelled');
-  const sales = orders.reduce((s, o) => s + o.valueNet, 0);
-  const rate = (Number(state.settings.commissionRate) || 0) / 100;
-  const commission = sales * rate;
-
-  const visits = state.visits.filter((v) => inRange(v.date));
-  const doneVisits = visits.filter((v) => v.status === 'done');
-  const orderVisits = doneVisits.filter((v) => v.report?.outcome === 'order').length;
-  const conversion = doneVisits.length ? (orderVisits / doneVisits.length) * 100 : 0;
-  const kmSum = visits.reduce((s, v) => s + (Number(v.km) || 0), 0);
-
-  const wonDeals = state.deals.filter((d) => d.stage === 'won');
-  const lostDeals = state.deals.filter((d) => d.stage === 'lost');
-  const winRate = wonDeals.length + lostDeals.length ? (wonDeals.length / (wonDeals.length + lostDeals.length)) * 100 : 0;
-
-  const stats = getMonthStats();
+  const dom = getActiveDomain();
+  const today = todayISO();
+  const baseMk = today.slice(0, 7);
+  const stats = getMonthStats(today);
+  const auditStats = getAuditStats();
+  const mileage = getMileageSummary(today);
 
   // Seria 6 miesięcy
-  const chartData = Array.from({ length: 6 }, (_, i) => {
-    const d = addMonths(todayISO(), i - 5);
-    const st = getMonthStats(toISODate(d));
+  const months = [];
+  for (let i = -5; i <= 0; i += 1) {
+    const mk = addMonthsKey(baseMk, i);
+    const orders = state.orders.filter((o) => o.date.startsWith(mk) && o.status !== 'cancelled');
+    const value = orders.reduce((s, o) => s + (Number(o.valueNet) || 0), 0);
+    const units = orders.reduce((s, o) => s + (Number(o.simUnits) || 0), 0);
+    months.push({
+      mk,
+      label: formatMonthShort(mk),
+      fullLabel: formatMonthYear(`${mk}-01`),
+      value,
+      units,
+      target: state.settings.monthlyTarget,
+      isCurrent: i === 0,
+    });
+  }
+
+  // Wyniki wizyt w bieżącym miesiącu
+  const doneVisits = state.visits.filter((v) => v.status === 'done');
+  const outcomeColors = {
+    order: '#10b981', offer: '#8b5cf6', followup: '#0284c7', info: '#2563eb', no_interest: '#94a3b8',
+  };
+  const outcomeSegs = Object.entries(OUTCOMES).map(([k, def]) => ({
+    label: def.label,
+    value: doneVisits.filter((v) => v.report?.outcome === k).length,
+    color: outcomeColors[k] || '#64748b',
+  }));
+
+  // Lejek sprzedaży
+  const funnelData = STAGES.map((s) => {
+    const items = state.deals.filter((d) => d.stage === s.id);
     return {
-      label: MONTHS_SHORT[d.getMonth()],
-      fullLabel: formatMonthYear(toISODate(d)),
-      value: st.sales,
-      target: stats.target,
-      isCurrent: i === 5,
+      label: s.label,
+      color: s.color,
+      count: items.length,
+      value: items.reduce((acc, d) => acc + (Number(d.value) || 0), 0),
     };
   });
 
-  // Wyniki wizyt
-  const outcomeColors = {
-    order: '#10b981',
-    offer: '#8b5cf6',
-    followup: '#0ea5e9',
-    info: '#3b82f6',
-    no_interest: '#94a3b8',
-  };
-  const outcomeSegments = Object.entries(OUTCOMES).map(([key, o]) => ({
-    label: o.label,
-    value: doneVisits.filter((v) => v.report?.outcome === key).length,
-    color: outcomeColors[key],
-  }));
+  // Trend Perfect Store Score (ostatnie 8 audytów chronologicznie)
+  const auditTrend = [...state.audits]
+    .sort((a, b) => a.date.localeCompare(b.date))
+    .slice(-8)
+    .map((a) => ({
+      label: formatDateShort(a.date),
+      title: `${getClient(a.clientId)?.name || 'Punkt'} (${a.date})`,
+      value: Number(a.score) || 0,
+    }));
 
-  // Lejek (otwarte + wygrane)
-  const funnelStages = STAGES.map((s) => {
-    const list = state.deals.filter((d) => d.stage === s.id);
-    return { label: s.label, count: list.length, value: list.reduce((sum, d) => sum + d.value, 0), color: s.color };
-  });
-
-  // Top klienci w okresie
+  // TOP punkty sprzedaży wg bieżącego miesiąca
   const byClient = new Map();
-  orders.forEach((o) => {
-    byClient.set(o.clientId, (byClient.get(o.clientId) || 0) + o.valueNet);
-  });
+  state.orders
+    .filter((o) => o.date.startsWith(baseMk) && o.status !== 'cancelled')
+    .forEach((o) => {
+      const cur = byClient.get(o.clientId) || { val: 0, units: 0, cnt: 0 };
+      cur.val += Number(o.valueNet) || 0;
+      cur.units += Number(o.simUnits) || 0;
+      cur.cnt += 1;
+      byClient.set(o.clientId, cur);
+    });
   const topClients = [...byClient.entries()]
-    .map(([id, val]) => ({ client: getClient(id), val }))
+    .map(([id, d]) => ({ c: getClient(id), ...d }))
+    .filter((x) => x.c)
     .sort((a, b) => b.val - a.val)
-    .slice(0, 5);
-  const maxClientVal = topClients[0]?.val || 1;
+    .slice(0, 6);
+  const maxTopVal = topClients[0]?.val || 1;
 
-  // Źródła zamówień
-  const sourceDefs = [
-    { key: 'visit', label: 'Wizyta w terenie', color: '#2563eb' },
-    { key: 'phone', label: 'Telefon', color: '#0ea5e9' },
-    { key: 'email', label: 'E-mail', color: '#f59e0b' },
-    { key: 'offer', label: 'Wygrana oferta', color: '#10b981' },
-  ];
-  const sourceSegments = sourceDefs.map((s) => ({
-    label: s.label,
-    value: orders.filter((o) => (o.source || 'visit') === s.key).reduce((sum, o) => sum + o.valueNet, 0),
-    color: s.color,
+  // Wartość wg segmentów A / B / C
+  const segColors = { A: 'var(--accent)', B: '#0284c7', C: '#64748b' };
+  const segSales = ['A', 'B', 'C'].map((seg) => ({
+    label: `Segment ${seg}`,
+    value: Math.round(state.orders
+      .filter((o) => o.date.startsWith(baseMk) && o.status !== 'cancelled' && getClient(o.clientId)?.segment === seg)
+      .reduce((s, o) => s + (Number(o.valueNet) || 0), 0)),
+    color: segColors[seg],
   }));
 
   root.innerHTML = `
     <div class="view-enter view-stack">
-      <div class="view-toolbar">
-        <div class="segmented" role="tablist" aria-label="Okres raportu">
-          <button type="button" role="tab" data-period="month" aria-selected="${period === 'month'}">Ten miesiąc</button>
-          <button type="button" role="tab" data-period="prev_month" aria-selected="${period === 'prev_month'}">Poprzedni miesiąc</button>
-          <button type="button" role="tab" data-period="quarter" aria-selected="${period === 'quarter'}">Ostatnie 3 mies.</button>
-          <button type="button" role="tab" data-period="year" aria-selected="${period === 'year'}">Ten rok</button>
+      <div class="view-toolbar no-print">
+        <div>
+          <h2 style="font-size:17px;font-weight:800">Raport menedżerski · ${escapeHtml(formatMonthYear(today))}</h2>
+          <p class="small muted">${escapeHtml(dom.name)} · Opiekun: ${escapeHtml(state.settings.repName)} (${escapeHtml(state.settings.territory || '—')})</p>
         </div>
-        <button type="button" class="btn btn--secondary no-print" data-act="csv">${icon('download')} Eksport klientów z okresu (CSV)</button>
+        <div class="btn-row">
+          <button type="button" class="btn btn--secondary btn--sm" data-act="export-csv">${icon('download')} Eksport CSV</button>
+          <button type="button" class="btn btn--primary btn--sm" data-act="print">${icon('printer')} Drukuj / PDF</button>
+        </div>
       </div>
 
-      <p class="small muted">Podsumowanie dla okresu: <strong class="text-accent">${escapeHtml(range.label)}</strong> (${escapeHtml(range.from)} – ${escapeHtml(range.to)})</p>
-
-      <section class="grid-kpi" aria-label="Wyniki okresu">
-        <article class="card kpi">
-          <div class="kpi__top"><span class="kpi__label">Sprzedaż netto w okresie</span><span class="kpi__icon">${icon('trend')}</span></div>
-          <div class="kpi__value">${escapeHtml(formatCompactPLN(sales))}</div>
-          <div class="kpi__foot"><span>${orders.length} zamówień · śr. ${escapeHtml(formatCompactPLN(orders.length ? sales / orders.length : 0))}</span></div>
-        </article>
-        <article class="card kpi">
-          <div class="kpi__top"><span class="kpi__label">Prowizja w okresie</span><span class="kpi__icon kpi__icon--success">${icon('wallet')}</span></div>
-          <div class="kpi__value">${escapeHtml(formatPLN(commission))}</div>
-          <div class="kpi__foot"><span>Przy stawce ${escapeHtml(String(state.settings.commissionRate))}%</span></div>
-        </article>
-        <article class="card kpi">
-          <div class="kpi__top"><span class="kpi__label">Skuteczność wizyt</span><span class="kpi__icon kpi__icon--info">${icon('route')}</span></div>
-          <div class="kpi__value">${formatPct(conversion, 0)}</div>
-          <div class="kpi__foot"><span>${orderVisits} z zamówieniem / ${doneVisits.length} zakończonych</span><span>${kmSum} km</span></div>
-        </article>
-        <article class="card kpi">
-          <div class="kpi__top"><span class="kpi__label">Wygrane oferty</span><span class="kpi__icon kpi__icon--warning">${icon('target')}</span></div>
-          <div class="kpi__value">${formatPct(winRate, 0)}</div>
-          <div class="kpi__foot"><span>${wonDeals.length} wygrane · ${lostDeals.length} przegrane (łącznie)</span></div>
-        </article>
-      </section>
-
-      <section class="card" aria-labelledby="rep-sales-chart">
-        <div class="card__head">
-          <div>
-            <h2 class="card__title" id="rep-sales-chart">${icon('reports')} Dynamika sprzedaży — 6 miesięcy</h2>
-            <p class="card__subtitle">Porównanie z miesięcznym celem ${escapeHtml(formatPLN(stats.target))}</p>
-          </div>
-          <span class="badge badge--${stats.pct >= 100 ? 'success' : 'accent'}">Bieżący miesiąc: ${formatPct(stats.pct, 1)} celu</span>
+      <section class="grid-kpi">
+        <div class="card kpi">
+          <div class="kpi__label">Realizacja planu sprzedaży</div>
+          <div class="kpi__value">${formatPct(stats.pct, 0)}</div>
+          <div class="progress progress--sm"><span style="transform:scaleX(${clamp(stats.pct / 100, 0, 1).toFixed(3)})"></span></div>
+          <div class="kpi__foot"><span>${escapeHtml(formatPLN(stats.sales))}</span><span>cel ${escapeHtml(formatCompactPLN(stats.target))}</span></div>
         </div>
-        <div class="card__body">
-          ${salesBarChart(chartData, { height: 240 })}
+        <div class="card kpi">
+          <div class="kpi__label">${escapeHtml(dom.unitMetric.shortLabel)}</div>
+          <div class="kpi__value">${stats.simUnits} <small class="muted" style="font-size:14px">${escapeHtml(dom.unitMetric.unit)}</small></div>
+          <div class="progress progress--sm progress--success"><span style="transform:scaleX(${clamp(stats.unitPct / 100, 0, 1).toFixed(3)})"></span></div>
+          <div class="kpi__foot"><span>${formatPct(stats.unitPct, 0)} z ${stats.unitTarget}</span><span class="text-success">+${escapeHtml(formatPLN(stats.bonusEarnings))}</span></div>
+        </div>
+        <div class="card kpi">
+          <div class="kpi__label">Dystrybucja numeryczna</div>
+          <div class="kpi__value">${formatPct(stats.distributionPct, 0)}</div>
+          <div class="kpi__foot"><span>${stats.orderingClients} z ${stats.activeClients} akt. zamawia</span><span>Konw. wizyt: ${formatPct(stats.visitConversion, 0)}</span></div>
+        </div>
+        <div class="card kpi">
+          <div class="kpi__label">Śr. Perfect Store / km</div>
+          <div class="kpi__value ${auditStats.avgScore != null ? `text-${scoreTone(auditStats.avgScore)}` : ''}">${auditStats.avgScore != null ? formatPct(auditStats.avgScore, 0) : '—'}</div>
+          <div class="kpi__foot"><span>${mileage.totalKm} km · ${escapeHtml(formatPLN(mileage.mileageReimbursement))}</span><span>Koszty: ${escapeHtml(formatCompactPLN(mileage.totalCost))}</span></div>
         </div>
       </section>
 
       <div class="grid-reports">
-        <section class="card" aria-labelledby="rep-funnel">
+        <section class="card">
           <div class="card__head">
             <div>
-              <h2 class="card__title" id="rep-funnel">${icon('pipeline')} Przepływ szans w lejku</h2>
-              <p class="card__subtitle">Liczba szans i wartość netto na poszczególnych etapach</p>
+              <h3 class="card__title">${icon('reports')} Sprzedaż 6 miesięcy vs cel</h3>
+              <p class="card__subtitle">Wszystkie zamówienia netto (bez anulowanych)</p>
             </div>
           </div>
-          <div class="card__body">
-            ${funnelChart(funnelStages)}
-          </div>
+          <div class="card__body">${salesBarChart(months)}</div>
         </section>
 
-        <section class="card" aria-labelledby="rep-outcomes">
+        <section class="card">
           <div class="card__head">
             <div>
-              <h2 class="card__title" id="rep-outcomes">${icon('check')} Wyniki wizyt w okresie</h2>
-              <p class="card__subtitle">Co przynoszą spotkania w terenie</p>
+              <h3 class="card__title">${icon('route')} Wyniki wizyt w terenie</h3>
+              <p class="card__subtitle">Wszystkie zakończone wizyty (${doneVisits.length})</p>
             </div>
           </div>
-          <div class="card__body">
-            ${donutChart(outcomeSegments, { centerValue: String(doneVisits.length), centerLabel: 'wizyt' })}
-          </div>
+          <div class="card__body">${donutChart(outcomeSegs, { centerValue: String(doneVisits.length), centerLabel: 'wizyt' })}</div>
         </section>
       </div>
 
       <div class="grid-2">
-        <section class="card" aria-labelledby="rep-top">
+        <section class="card">
           <div class="card__head">
             <div>
-              <h2 class="card__title" id="rep-top">${icon('clients')} Top 5 klientów w okresie</h2>
-              <p class="card__subtitle">Największy udział w sprzedaży netto</p>
+              <h3 class="card__title">${icon('award')} Trend jakości audytów (Perfect Store)</h3>
+              <p class="card__subtitle">Próg wzorowy: 85% · śr. wynik: ${auditStats.avgScore != null ? formatPct(auditStats.avgScore, 1) : '—'}</p>
             </div>
           </div>
-          <div class="card__body">
-            ${topClients.length ? `
-              <div class="ranking-list">
-                ${topClients.map(({ client, val }, i) => `
-                  <div class="ranking-row">
-                    <span class="ranking-row__rank">${i + 1}.</span>
-                    <div style="min-width:0">
-                      <div style="display:flex;justify-content:space-between;gap:8px;font-size:12.5px">
-                        <button type="button" class="strong truncate" style="background:none;border:0;padding:0;text-align:left;color:inherit" data-client-id="${client?.id || ''}">${escapeHtml(client?.name || 'Klient usunięty')}</button>
-                        <span class="muted tiny">${sales ? formatPct((val / sales) * 100, 0) : '0%'}</span>
-                      </div>
-                      <div class="ranking-row__bar"><span style="width:${((val / maxClientVal) * 100).toFixed(1)}%"></span></div>
-                    </div>
-                    <span class="ranking-row__val">${escapeHtml(formatPLN(val))}</span>
-                  </div>`).join('')}
-              </div>` : `<div class="empty-state" style="padding:24px"><p>Brak sprzedaży w wybranym okresie.</p></div>`}
+          <div class="card__body">${trendLineChart(auditTrend, { maxY: 100, target: 85, unit: '%', color: 'var(--success)' })}</div>
+        </section>
+
+        <section class="card">
+          <div class="card__head">
+            <div>
+              <h3 class="card__title">${icon('pipeline')} Lejek sprzedaży wg etapów</h3>
+              <p class="card__subtitle">Otwarte: ${escapeHtml(formatPLN(stats.openPipeline))} (ważone: ${escapeHtml(formatPLN(stats.weightedPipeline))})</p>
+            </div>
+          </div>
+          <div class="card__body">${funnelChart(funnelData)}</div>
+        </section>
+      </div>
+
+      <div class="grid-reports">
+        <section class="card">
+          <div class="card__head">
+            <div>
+              <h3 class="card__title">${icon('clients')} TOP ${escapeHtml(dom.terminology.clientLabel.toLowerCase())} w bieżącym miesiącu</h3>
+            </div>
+          </div>
+          <div class="card__body stack" style="gap:11px">
+            ${topClients.length ? topClients.map((t, i) => `
+              <div>
+                <div style="display:flex;justify-content:space-between;gap:8px;font-size:12.5px;margin-bottom:4px">
+                  <button type="button" class="strong truncate" style="background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left" data-open-client="${t.c.id}">
+                    <span class="faint mono">${i + 1}.</span> ${escapeHtml(t.c.name)} <span class="tiny muted">(${escapeHtml(t.c.city || '')})</span>
+                  </button>
+                  <span class="num strong">${escapeHtml(formatPLN(t.val))}${t.units ? ` <small class="muted">· ${t.units} ${escapeHtml(dom.unitMetric.unit)}</small>` : ''}</span>
+                </div>
+                <div class="progress progress--sm"><span style="transform:scaleX(${(t.val / maxTopVal).toFixed(3)})"></span></div>
+              </div>`).join('') : '<p class="small muted">Brak zamówień w bieżącym miesiącu.</p>'}
           </div>
         </section>
 
-        <section class="card" aria-labelledby="rep-sources">
+        <section class="card">
           <div class="card__head">
-            <div>
-              <h2 class="card__title" id="rep-sources">${icon('phone')} Skąd przychodzą zamówienia</h2>
-              <p class="card__subtitle">Wartość netto wg kanału pozyskania</p>
-            </div>
+            <h3 class="card__title">${icon('wallet')} Sprzedaż wg segmentów A/B/C</h3>
           </div>
           <div class="card__body">
-            ${donutChart(sourceSegments, { centerValue: formatCompactPLN(sales).replace(' zł', ''), centerLabel: 'netto' })}
+            ${donutChart(segSales, { centerValue: formatCompactPLN(stats.sales).replace(' zł', ''), centerLabel: 'PLN netto' })}
           </div>
         </section>
       </div>
+
+      <section class="card">
+        <div class="card__head">
+          <h3 class="card__title">${icon('wallet')} Kalkulator wynagrodzenia zmiennego i zwrotów (${escapeHtml(formatMonthYear(today))})</h3>
+        </div>
+        <div class="card__body detail-kv" style="grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
+          <div class="detail-kv__item"><small>Prowizja (${formatDec(state.settings.commissionRate)}% od obrotu)</small><strong class="num text-success">${escapeHtml(formatPLN(stats.commission, true))}</strong></div>
+          <div class="detail-kv__item"><small>Bonusy (${stats.simUnits} × ${formatDec(state.settings.unitBonus, 2)} zł)</small><strong class="num text-accent">${escapeHtml(formatPLN(stats.bonusEarnings, true))}</strong></div>
+          <div class="detail-kv__item"><small>Razem zmienne (brutto/B2B)</small><strong class="num">${escapeHtml(formatPLN(stats.totalEarnings, true))}</strong></div>
+          <div class="detail-kv__item"><small>Zwrot kilometrówki (${mileage.totalKm} km × ${formatDec(mileage.rate, 2)} zł)</small><strong class="num">${escapeHtml(formatPLN(mileage.mileageReimbursement, true))}</strong></div>
+        </div>
+      </section>
     </div>`;
 
   root.onclick = (e) => {
-    const pBtn = e.target.closest('[data-period]');
-    if (pBtn) {
-      period = pBtn.dataset.period;
-      renderReports(root);
-      return;
-    }
-    const cBtn = e.target.closest('[data-client-id]');
-    if (cBtn && cBtn.dataset.clientId) {
-      openClientDetail(cBtn.dataset.clientId);
-      return;
-    }
-    const actBtn = e.target.closest('[data-act="csv"]');
-    if (actBtn) {
-      const rows = [...byClient.entries()]
-        .map(([id, val]) => {
-          const c = getClient(id);
-          const count = orders.filter((o) => o.clientId === id).length;
-          return [c?.name || 'Klient usunięty', c?.segment || '', c?.city || '', count, val, Math.round(val * rate * 100) / 100];
-        })
-        .sort((a, b) => b[4] - a[4]);
+    const cli = e.target.closest('[data-open-client]');
+    if (cli) { openClientDetail(cli.dataset.openClient); return; }
+    const act = e.target.closest('[data-act]')?.dataset.act;
+    if (act === 'print') window.print();
+    else if (act === 'export-csv') {
+      const rows = months.map((m) => [
+        m.mk, m.fullLabel, m.value, m.target, m.target ? Math.round((m.value / m.target) * 100) : 0, m.units,
+      ]);
       downloadFile(
-        `raport-klientow-${range.from}_${range.to}.csv`,
-        toCSV(['Klient', 'Segment', 'Miasto', 'Liczba zamówień', 'Sprzedaż netto PLN', 'Prowizja PLN'], rows),
+        `raport-6m-${dom.id}-${baseMk}.csv`,
+        toCSV(['Miesiąc', 'Nazwa', 'Sprzedaż netto PLN', 'Cel PLN', 'Realizacja %', dom.unitMetric.shortLabel], rows),
         'text/csv;charset=utf-8',
       );
-      showToast(`Pobrano raport CSV (${rows.length} klientów).`);
+      showToast('Wyeksportowano raport miesięczny do CSV.');
     }
   };
 }

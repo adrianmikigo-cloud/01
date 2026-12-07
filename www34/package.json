@@ -1,6 +1,6 @@
 {
-  "name": "handlowiec-w-terenie-www34",
-  "version": "1.0.0",
+  "name": "handlowiec-pro-www34",
+  "version": "2.0.0",
   "private": true,
   "description": "Handlowiec w Terenie — pulpit przedstawiciela handlowego B2B (czysty HTML/CSS/Vanilla JS ES modules, bez build-stepu)",
   "type": "module",

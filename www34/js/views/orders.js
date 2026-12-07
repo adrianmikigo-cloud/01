@@ -1,122 +1,124 @@
 /* ==========================================================================
-   www34 — Widok: Zamówienia i sprzedaż (realizacja celu, prowizja, historia)
+   www34 — Widok: Zamówienia i dokumenty (v2: jednostki branżowe + druk PDF)
    ========================================================================== */
 
 import {
-  ORDER_STATUSES, getClient, getMonthStats, getState, saveOrder,
+  ORDER_STATUSES, getActiveDomain, getClient, getMonthStats, getState, saveOrder,
 } from '../store.js';
-import { salesBarChart } from '../charts.js';
 import {
-  MONTHS_SHORT, addMonths, clamp, debounce, downloadFile, escapeHtml,
-  formatCompactPLN, formatDateShort, formatMonthYear, formatPLN, formatPct,
-  icon, monthKey, normalizeSearch, startOfMonth, todayISO, toCSV, toISODate,
+  addMonthsKey, debounce, downloadFile, escapeHtml, formatDateShort,
+  formatMonthYear, formatPLN, icon, monthKey, normalizeSearch, toCSV, todayISO,
 } from '../utils.js';
-import { openClientDetail, openOrderForm } from '../forms.js';
+import { openClientDetail, openOrderForm, openQuotePreviewModal } from '../forms.js';
 import { showToast } from '../modals.js';
 
+const SOURCES = { visit: 'Wizyta', phone: 'Telefon', email: 'E-mail', offer: 'Oferta' };
+
 const ui = {
-  month: startOfMonth(todayISO()),
-  q: '',
+  period: 'month', // month | prev | all
   status: 'all',
+  q: '',
 };
 
-const SOURCES = {
-  visit: 'Wizyta',
-  phone: 'Telefon',
-  email: 'E-mail',
-  offer: 'Oferta',
-};
-
-function chartSeries(endMonthISO) {
-  const target = Number(getState().settings.monthlyTarget) || 0;
-  const currentKey = monthKey(todayISO());
-  return Array.from({ length: 6 }, (_, i) => {
-    const d = addMonths(endMonthISO, i - 5);
-    const iso = toISODate(d);
-    const st = getMonthStats(iso);
-    return {
-      label: MONTHS_SHORT[d.getMonth()],
-      fullLabel: formatMonthYear(iso),
-      value: st.sales,
-      target,
-      isCurrent: monthKey(iso) === currentKey,
-    };
-  });
+function filteredOrders() {
+  const { orders } = getState();
+  const curMk = monthKey(todayISO());
+  const prevMk = addMonthsKey(curMk, -1);
+  const nq = normalizeSearch(ui.q);
+  return orders.filter((o) => {
+    if (ui.period === 'month' && !o.date.startsWith(curMk)) return false;
+    if (ui.period === 'prev' && !o.date.startsWith(prevMk)) return false;
+    if (ui.status !== 'all' && o.status !== ui.status) return false;
+    if (nq) {
+      const c = getClient(o.clientId);
+      const hay = normalizeSearch([o.number, c?.name || '', c?.city || '', o.note || ''].join(' '));
+      if (!hay.includes(nq)) return false;
+    }
+    return true;
+  }).sort((a, b) => b.date.localeCompare(a.date) || b.number.localeCompare(a.number));
 }
 
-function renderTable(root) {
-  const mk = monthKey(ui.month);
-  const nq = normalizeSearch(ui.q);
-  const rate = (Number(getState().settings.commissionRate) || 0) / 100;
-  const orders = getState().orders
-    .filter((o) => {
-      if (!o.date.startsWith(mk)) return false;
-      if (ui.status !== 'all' && o.status !== ui.status) return false;
-      if (nq) {
-        const c = getClient(o.clientId);
-        const hay = normalizeSearch([o.number, c?.name || '', o.note || ''].join(' '));
-        if (!hay.includes(nq)) return false;
-      }
-      return true;
-    })
-    .sort((a, b) => b.date.localeCompare(a.date) || b.number.localeCompare(a.number));
+function renderList(root) {
+  const dom = getActiveDomain();
+  const list = filteredOrders();
+  const active = list.filter((o) => o.status !== 'cancelled');
+  const sum = active.reduce((s, o) => s + (Number(o.valueNet) || 0), 0);
+  const sumUnits = active.reduce((s, o) => s + (Number(o.simUnits) || 0), 0);
+  const avg = active.length ? sum / active.length : 0;
 
-  const sum = orders.filter((o) => o.status !== 'cancelled').reduce((s, o) => s + o.valueNet, 0);
-  const container = root.querySelector('#orders-table-wrap');
-  const summary = root.querySelector('#orders-filter-summary');
-  if (summary) {
-    summary.textContent = `${orders.length} ${orders.length === 1 ? 'zamówienie' : 'zamówienia'} · suma netto: ${formatPLN(sum)}`;
-  }
+  const sEl = root.querySelector('#ord-sum');
+  const uEl = root.querySelector('#ord-units');
+  const aEl = root.querySelector('#ord-avg');
+  const cEl = root.querySelector('#ord-cnt');
+  if (sEl) sEl.textContent = formatPLN(sum);
+  if (uEl) uEl.textContent = `${sumUnits} ${dom.unitMetric.unit}`;
+  if (aEl) aEl.textContent = formatPLN(avg);
+  if (cEl) cEl.textContent = `${active.length} aktywnych`;
 
-  if (!orders.length) {
-    container.innerHTML = `
-      <div class="empty-state" style="padding:40px 16px">
+  const wrap = root.querySelector('#orders-wrap');
+  if (!wrap) return;
+  if (!list.length) {
+    wrap.innerHTML = `
+      <div class="card empty-state" style="padding:46px 20px">
         <div class="empty-state__icon">${icon('orders')}</div>
         <strong>Brak zamówień w tym widoku</strong>
-        <p>Zmień filtry lub dodaj pierwsze zamówienie dla miesiąca ${escapeHtml(formatMonthYear(ui.month))}.</p>
-        <button type="button" class="btn btn--primary btn--sm" data-act="new">${icon('plus')} Dodaj zamówienie</button>
+        <p>Dodaj zamówienie ręcznie lub złóż je z katalogu SKU z kalkulatorem rabatów.</p>
+        <div class="btn-row" style="justify-content:center">
+          <a href="#/katalog" class="btn btn--soft btn--sm">${icon('cart')} Z katalogu SKU</a>
+          <button type="button" class="btn btn--primary btn--sm" data-act="new">${icon('plus')} Szybkie zamówienie</button>
+        </div>
       </div>`;
     return;
   }
 
-  container.innerHTML = `
-    <div class="table-wrap">
+  wrap.innerHTML = `
+    <div class="card table-wrap">
       <table class="table">
         <thead>
           <tr>
             <th>Numer / data</th>
-            <th>Klient i asortyment</th>
-            <th>Źródło</th>
+            <th>${escapeHtml(dom.terminology.clientLabel)}</th>
+            <th>Źródło / uwagi</th>
+            <th class="num-cell">${escapeHtml(dom.unitMetric.unit)}</th>
             <th>Status</th>
             <th class="num-cell">Wartość netto</th>
-            <th class="num-cell">Prowizja</th>
-            <th><span class="sr-only">Akcje</span></th>
+            <th class="no-print"><span class="sr-only">Akcje</span></th>
           </tr>
         </thead>
         <tbody>
-          ${orders.map((o) => {
+          ${list.map((o) => {
             const c = getClient(o.clientId);
-            const st = ORDER_STATUSES[o.status] || ORDER_STATUSES.new;
+            const isCanc = o.status === 'cancelled';
             return `
-              <tr class="is-clickable" style="${o.status === 'cancelled' ? 'opacity:.6' : ''}">
+              <tr style="${isCanc ? 'opacity:.58' : ''}">
                 <td>
                   <div class="mono small strong">${escapeHtml(o.number)}</div>
                   <div class="tiny muted">${escapeHtml(formatDateShort(o.date))}</div>
                 </td>
                 <td>
-                  <button type="button" class="strong" style="background:none;border:0;padding:0;text-align:left;color:inherit" data-act="client" data-id="${o.clientId}">${escapeHtml(c?.name || 'Klient')}</button>
-                  ${o.note ? `<div class="small muted">${escapeHtml(o.note)}</div>` : ''}
+                  <button type="button" class="strong small" style="background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left" data-open-client="${o.clientId}">
+                    ${escapeHtml(c?.name || 'Punkt usunięty')}
+                  </button>
+                  <div class="tiny muted">${escapeHtml(c?.city || '')}</div>
                 </td>
-                <td><span class="badge">${escapeHtml(SOURCES[o.source] || o.source)}</span></td>
                 <td>
-                  <select class="select" data-order-status="${o.id}" aria-label="Status zamówienia ${escapeHtml(o.number)}" style="min-height:32px;padding:4px 8px;font-size:12px;width:auto;color:var(--${st.tone === 'outline' ? 'text' : st.tone})">
+                  <span class="badge" style="min-height:19px;font-size:10px">${SOURCES[o.source] || 'Inne'}</span>
+                  ${o.note ? `<div class="tiny muted truncate" style="max-width:220px;margin-top:2px" title="${escapeHtml(o.note)}">${escapeHtml(o.note)}</div>` : ''}
+                </td>
+                <td class="num-cell small">${o.simUnits ? `<strong>${o.simUnits}</strong>` : '<span class="faint">—</span>'}</td>
+                <td>
+                  <select class="select" data-status-order="${o.id}" aria-label="Status ${escapeHtml(o.number)}" style="min-height:28px;padding:2px 24px 2px 8px;font-size:11.5px;width:auto">
                     ${Object.entries(ORDER_STATUSES).map(([k, v]) => `<option value="${k}" ${o.status === k ? 'selected' : ''}>${v.label}</option>`).join('')}
                   </select>
                 </td>
-                <td class="num-cell strong">${escapeHtml(formatPLN(o.valueNet))}</td>
-                <td class="num-cell text-success">${o.status === 'cancelled' ? '—' : escapeHtml(formatPLN(o.valueNet * rate))}</td>
-                <td>
-                  <button type="button" class="btn btn--sm btn--ghost" data-act="edit" data-id="${o.id}">${icon('edit')} Edytuj</button>
+                <td class="num-cell strong ${isCanc ? 'muted' : ''}" style="${isCanc ? 'text-decoration:line-through' : ''}">
+                  ${escapeHtml(formatPLN(o.valueNet))}
+                </td>
+                <td class="no-print">
+                  <div class="btn-row" style="justify-content:flex-end;flex-wrap:nowrap;gap:3px">
+                    <button type="button" class="icon-btn" style="width:28px;height:28px" data-print-order="${o.id}" aria-label="Drukuj potwierdzenie PDF" title="Podgląd / drukuj PDF">${icon('printer', 'icon icon--sm')}</button>
+                    <button type="button" class="icon-btn" style="width:28px;height:28px" data-edit-order="${o.id}" aria-label="Edytuj zamówienie">${icon('edit', 'icon icon--sm')}</button>
+                  </div>
                 </td>
               </tr>`;
           }).join('')}
@@ -126,144 +128,110 @@ function renderTable(root) {
 }
 
 export function renderOrders(root) {
-  const stats = getMonthStats(ui.month);
-  const isCurrentMonth = monthKey(ui.month) === monthKey(todayISO());
-  const avg = stats.ordersCount ? stats.sales / stats.ordersCount : 0;
+  const dom = getActiveDomain();
+  const stats = getMonthStats();
+  const curLabel = formatMonthYear(todayISO()).split(' ')[0];
 
   root.innerHTML = `
     <div class="view-enter view-stack">
+      <section class="grid-kpi" style="grid-template-columns:repeat(auto-fit,minmax(175px,1fr))">
+        <div class="card kpi"><div class="kpi__label">Suma w widoku (netto)</div><div class="kpi__value" id="ord-sum">—</div><div class="kpi__foot"><span id="ord-cnt">—</span></div></div>
+        <div class="card kpi"><div class="kpi__label">${escapeHtml(dom.unitMetric.shortLabel)}</div><div class="kpi__value" id="ord-units">—</div><div class="kpi__foot"><span>Cel m-ca: ${stats.unitTarget} ${escapeHtml(dom.unitMetric.unit)}</span></div></div>
+        <div class="card kpi"><div class="kpi__label">Średni koszyk</div><div class="kpi__value" id="ord-avg">—</div><div class="kpi__foot"><span>Aktywne zamówienia</span></div></div>
+        <div class="card kpi"><div class="kpi__label">Prowizja + bonus (${escapeHtml(curLabel)})</div><div class="kpi__value text-success">${escapeHtml(formatPLN(stats.totalEarnings))}</div><div class="kpi__foot"><span>Prowizja ${getState().settings.commissionRate}%</span></div></div>
+      </section>
+
       <div class="view-toolbar no-print">
-        <div class="view-toolbar__group">
-          <div class="btn-row" style="gap:4px;flex-wrap:nowrap">
-            <button type="button" class="icon-btn icon-btn--bordered" data-act="prev-month" aria-label="Poprzedni miesiąc">${icon('chevron-left')}</button>
-            <strong style="min-width:145px;text-align:center;font-size:14px">${escapeHtml(formatMonthYear(ui.month))}</strong>
-            <button type="button" class="icon-btn icon-btn--bordered" data-act="next-month" aria-label="Następny miesiąc">${icon('chevron-right')}</button>
+        <div class="view-toolbar__group" style="flex:1;min-width:min(100%,300px)">
+          <div class="segmented" role="group" aria-label="Okres">
+            <button type="button" data-period="month" aria-selected="${ui.period === 'month'}">Ten mies.</button>
+            <button type="button" data-period="prev" aria-selected="${ui.period === 'prev'}">Poprzedni</button>
+            <button type="button" data-period="all" aria-selected="${ui.period === 'all'}">Wszystkie</button>
           </div>
-          ${!isCurrentMonth ? `<button type="button" class="btn btn--secondary btn--sm" data-act="this-month">Bieżący miesiąc</button>` : ''}
+          <div class="search-input-wrap" style="max-width:260px">
+            ${icon('search')}
+            <input type="search" class="input" id="ord-search" placeholder="Nr, klient, uwaga…" value="${escapeHtml(ui.q)}" aria-label="Szukaj zamówienia">
+          </div>
         </div>
-        <div class="btn-row">
-          <button type="button" class="btn btn--secondary" data-act="csv">${icon('download')} CSV miesiąca</button>
-          <button type="button" class="btn btn--primary" data-act="new">${icon('plus')} Nowe zamówienie</button>
+        <div class="view-toolbar__group">
+          <button type="button" class="btn btn--secondary btn--sm" data-act="csv">${icon('download')} CSV</button>
+          <a href="#/katalog" class="btn btn--soft btn--sm">${icon('cart')} Z katalogu</a>
+          <button type="button" class="btn btn--primary" data-act="new">${icon('plus')} Nowe</button>
         </div>
       </div>
 
-      <section class="grid-kpi" aria-label="Wyniki wybranego miesiąca">
-        <article class="card kpi">
-          <div class="kpi__top"><span class="kpi__label">Sprzedaż netto</span><span class="kpi__icon">${icon('trend')}</span></div>
-          <div class="kpi__value">${escapeHtml(formatPLN(stats.sales))}</div>
-          <div class="progress progress--sm" style="margin-top:10px"><span style="transform:scaleX(${clamp(stats.pct / 100, 0, 1).toFixed(3)})"></span></div>
-          <div class="kpi__foot"><span><strong class="text-accent">${formatPct(stats.pct, 1)}</strong> celu (${escapeHtml(formatCompactPLN(stats.target))})</span></div>
-        </article>
-        <article class="card kpi">
-          <div class="kpi__top"><span class="kpi__label">Szacowana prowizja</span><span class="kpi__icon kpi__icon--success">${icon('wallet')}</span></div>
-          <div class="kpi__value">${escapeHtml(formatPLN(stats.commission))}</div>
-          <div class="kpi__foot"><span>Stawka ${escapeHtml(String(getState().settings.commissionRate))}% od sprzedaży netto</span></div>
-        </article>
-        <article class="card kpi">
-          <div class="kpi__top"><span class="kpi__label">Liczba zamówień</span><span class="kpi__icon kpi__icon--info">${icon('orders')}</span></div>
-          <div class="kpi__value">${stats.ordersCount}</div>
-          <div class="kpi__foot"><span>Aktywne i zrealizowane (bez anulowanych)</span></div>
-        </article>
-        <article class="card kpi">
-          <div class="kpi__top"><span class="kpi__label">Średnia wartość koszyka</span><span class="kpi__icon kpi__icon--warning">${icon('briefcase')}</span></div>
-          <div class="kpi__value">${escapeHtml(formatCompactPLN(avg))}</div>
-          <div class="kpi__foot"><span>Na jedno zamówienie w tym miesiącu</span></div>
-        </article>
-      </section>
+      <div class="view-toolbar__group no-print">
+        <button type="button" class="chip" data-ost="all" aria-pressed="${ui.status === 'all'}">Wszystkie statusy</button>
+        ${Object.entries(ORDER_STATUSES).map(([k, v]) => `<button type="button" class="chip" data-ost="${k}" aria-pressed="${ui.status === k}">${v.label}</button>`).join('')}
+      </div>
 
-      <section class="card" aria-labelledby="orders-chart-title">
-        <div class="card__head">
-          <div>
-            <h2 class="card__title" id="orders-chart-title">${icon('reports')} Sprzedaż względem celu — ostatnie 6 miesięcy</h2>
-            <p class="card__subtitle">Przerywana linia pokazuje Twój miesięczny cel netto</p>
-          </div>
-        </div>
-        <div class="card__body">
-          ${salesBarChart(chartSeries(ui.month), { height: 215 })}
-        </div>
-      </section>
-
-      <section class="card" aria-labelledby="orders-list-title">
-        <div class="card__head" style="flex-wrap:wrap">
-          <div>
-            <h2 class="card__title" id="orders-list-title">${icon('orders')} Rejestr zamówień</h2>
-            <p class="card__subtitle" id="orders-filter-summary"></p>
-          </div>
-          <div class="view-toolbar__group no-print">
-            <div class="search-input-wrap" style="min-width:190px;flex:0 1 240px">
-              ${icon('search')}
-              <input type="search" class="input" id="orders-search" placeholder="Numer, klient, opis…" value="${escapeHtml(ui.q)}" aria-label="Szukaj zamówień">
-            </div>
-            <select class="select" id="orders-status" aria-label="Filtruj status" style="width:auto;min-height:38px">
-              <option value="all">Wszystkie statusy</option>
-              ${Object.entries(ORDER_STATUSES).map(([k, v]) => `<option value="${k}" ${ui.status === k ? 'selected' : ''}>${v.label}</option>`).join('')}
-            </select>
-          </div>
-        </div>
-        <div class="card__body card__body--flush" id="orders-table-wrap" style="border-radius:0 0 var(--r-lg) var(--r-lg);overflow:hidden"></div>
-      </section>
+      <div id="orders-wrap"></div>
     </div>`;
 
-  renderTable(root);
+  renderList(root);
 
-  const search = root.querySelector('#orders-search');
-  search.addEventListener('input', debounce(() => {
-    ui.q = search.value;
-    renderTable(root);
-  }, 120));
+  const search = root.querySelector('#ord-search');
+  search.addEventListener('input', debounce(() => { ui.q = search.value; renderList(root); }, 120));
 
-  root.querySelector('#orders-status').addEventListener('change', (e) => {
-    ui.status = e.target.value;
-    renderTable(root);
-  });
+  root.onchange = (e) => {
+    const sel = e.target.closest('[data-status-order]');
+    if (sel) {
+      saveOrder({ status: sel.value }, sel.dataset.statusOrder);
+      showToast(`Zmieniono status na: ${ORDER_STATUSES[sel.value]?.label || sel.value}`);
+    }
+  };
 
   root.onclick = (e) => {
-    const btn = e.target.closest('[data-act]');
-    if (!btn) return;
-    const { act, id } = btn.dataset;
-    if (act === 'prev-month') {
-      ui.month = toISODate(addMonths(ui.month, -1));
-      renderOrders(root);
-    } else if (act === 'next-month') {
-      ui.month = toISODate(addMonths(ui.month, 1));
-      renderOrders(root);
-    } else if (act === 'this-month') {
-      ui.month = startOfMonth(todayISO());
-      renderOrders(root);
-    } else if (act === 'new') {
-      openOrderForm(null, { date: ui.month });
-    } else if (act === 'edit') {
-      openOrderForm(id);
-    } else if (act === 'client') {
-      openClientDetail(id);
-    } else if (act === 'csv') {
-      const mk = monthKey(ui.month);
-      const rows = getState().orders
-        .filter((o) => o.date.startsWith(mk))
-        .map((o) => [
-          o.number, o.date, getClient(o.clientId)?.name || '', o.note || '',
-          SOURCES[o.source] || o.source, ORDER_STATUSES[o.status]?.label || o.status,
-          o.valueNet, o.status === 'cancelled' ? 0 : Math.round(o.valueNet * ((Number(getState().settings.commissionRate) || 0) / 100) * 100) / 100,
-        ]);
+    const pBtn = e.target.closest('[data-period]');
+    if (pBtn) {
+      ui.period = pBtn.dataset.period;
+      root.querySelectorAll('[data-period]').forEach((b) => b.setAttribute('aria-selected', String(b === pBtn)));
+      renderList(root);
+      return;
+    }
+    const stBtn = e.target.closest('[data-ost]');
+    if (stBtn) {
+      ui.status = stBtn.dataset.ost;
+      root.querySelectorAll('[data-ost]').forEach((b) => b.setAttribute('aria-pressed', String(b === stBtn)));
+      renderList(root);
+      return;
+    }
+    const openCli = e.target.closest('[data-open-client]');
+    if (openCli) { openClientDetail(openCli.dataset.openClient); return; }
+    const ed = e.target.closest('[data-edit-order]');
+    if (ed) { openOrderForm(ed.dataset.editOrder); return; }
+    const pr = e.target.closest('[data-print-order]');
+    if (pr) {
+      const o = getState().orders.find((x) => x.id === pr.dataset.printOrder);
+      if (!o) return;
+      openQuotePreviewModal({
+        type: 'POTWIERDZENIE ZAMÓWIENIA',
+        number: o.number,
+        date: o.date,
+        paymentDays: o.paymentDays ?? 14,
+        discountPct: o.discountPct || 0,
+        client: getClient(o.clientId),
+        note: o.note,
+        lines: o.items || [],
+        totalNet: o.valueNet,
+        totalGross: o.valueGross,
+      });
+      return;
+    }
+    const act = e.target.closest('[data-act]')?.dataset.act;
+    if (act === 'new') openOrderForm();
+    else if (act === 'csv') {
+      const rows = filteredOrders().map((o) => [
+        o.number, o.date, getClient(o.clientId)?.name || '', o.valueNet,
+        o.simUnits || 0, ORDER_STATUSES[o.status]?.label || o.status,
+        SOURCES[o.source] || o.source, o.note || '',
+      ]);
       downloadFile(
-        `zamowienia-${mk}.csv`,
-        toCSV(['Numer', 'Data', 'Klient', 'Opis', 'Źródło', 'Status', 'Netto PLN', 'Prowizja PLN'], rows),
+        `zamowienia-${dom.id}.csv`,
+        toCSV(['Numer', 'Data', dom.terminology.clientLabel, 'Wartość netto PLN', dom.unitMetric.shortLabel, 'Status', 'Źródło', 'Uwagi'], rows),
         'text/csv;charset=utf-8',
       );
       showToast(`Wyeksportowano ${rows.length} zamówień do CSV.`);
     }
   };
-
-  root.onchange = (e) => {
-    const sel = e.target.closest('[data-order-status]');
-    if (!sel) return;
-    const o = getState().orders.find((x) => x.id === sel.dataset.orderStatus);
-    if (!o) return;
-    saveOrder({ ...o, status: sel.value }, o.id);
-    showToast(`Zmieniono status ${o.number} na: ${ORDER_STATUSES[sel.value]?.label}`);
-  };
-}
-
-export function refreshOrders(root) {
-  renderOrders(root);
 }
