@@ -4,6 +4,7 @@ import { HEFTE } from '../data/hefte.js';
 import { SPRACHE_UNITS } from '../data/sprache.js';
 import { SCHREIBEN_UNITS } from '../data/schreiben.js';
 import { LESEN_TEXTS } from '../data/lesen.js';
+import { MATHE_UNITS } from '../data/mathe.js';
 import { FLASHCARDS } from '../data/fiszki.js';
 import { getState } from '../core/store.js';
 import { icons, escapeHtml, renderPlHint } from '../core/icons.js';
@@ -29,13 +30,18 @@ function getHeftProgress(id, st) {
     const target = 4;
     return { earned: count, total: target, pct: Math.min(100, Math.round((count / target) * 100)), label: `${count} gespeichert` };
   }
+  if (id === 'mathe') {
+    const total = MATHE_UNITS.length * 3;
+    const earned = MATHE_UNITS.reduce((sum, u) => sum + (st.units[u.id]?.stars || 0), 0);
+    return { earned, total, pct: Math.round((earned / total) * 100), label: `${earned}/${total} ★` };
+  }
   return { earned: 0, total: 1, pct: 0, label: '0%' };
 }
 
 function getGreeting(st) {
   const name = st.studentName ? `, ${escapeHtml(st.studentName)}` : '';
   const solved = st.stats.todaySolved || 0;
-  if (solved === 0) return `Hallo${name}! Bereit für Deutsch 4?`;
+  if (solved === 0) return `Hallo${name}! Bereit für Deutsch & Mathe 4?`;
   if (solved < st.settings.dailyGoal) return `Super Start${name}! Noch ${st.settings.dailyGoal - solved} bis zum Tagesziel!`;
   return `Klasse gemacht${name}! Tagesziel erreicht!`;
 }
@@ -59,11 +65,11 @@ export function renderHome() {
             <span>Grundschule · 4. Klasse · DE ↔ PL</span>
           </span>
           <h1 id="heroTitle" class="hero__title">
-            Lerne Deutsch <span>mit Fiete &amp; Lotta!</span>
+            Deutsch &amp; Mathe 4 <span>mit Fiete &amp; Lotta!</span>
           </h1>
           <p class="hero__desc">
-            Vier interaktive Themenhefte nach dem Konzept von <strong>Flex und Flora 4</strong> – auf drei Niveaustufen (I–III), mit Vorlesefunktion und polnischer Hilfe.
-            ${renderPlHint('Cztery interaktywne zeszyty tematyczne dopasowane do programu Flex und Flora 4: gramatyka, ortografia, dyktando z lektorem DE, czytanie, warsztat Haiku i fiszki poleceń.')}
+            Interaktive Themenhefte nach dem Konzept von <strong>Flex und Flora 4 (Deutsch)</strong> &amp; <strong>Flex und Flo 4 (Mathematik)</strong> – auf drei Niveaustufen (I–III), mit Vorlesefunktion und polnischer Hilfe.
+            ${renderPlHint('4 zeszyty z języka niemieckiego oraz pełny dział matematyki dla 4. klasy Grundschule: 108 zadań, dyktando TTS, Kopfrechnen-Blitz, tabela pozycyjna do 1 000 000 i fiszki DE↔PL.')}
           </p>
 
           <div class="hero__actions">
@@ -71,13 +77,13 @@ export function renderHome() {
               ${icons.spark(19)}
               <span>Los geht’s! · Szybka runda (5)</span>
             </button>
+            <a href="#mathe" class="btn btn--secondary btn--lg" style="border-color:var(--mathe-border);color:var(--mathe-dark)">
+              ${icons.mathe(19)}
+              <span>Mathematik 4 · NOWOŚĆ</span>
+            </a>
             <a href="#diktat" class="btn btn--secondary btn--lg">
               ${icons.speaker(19)}
               <span>Hör-Diktat (TTS)</span>
-            </a>
-            <a href="#fiszki" class="btn btn--secondary btn--lg">
-              ${icons.fiszki(18)}
-              <span>Polecenia DE↔PL</span>
             </a>
           </div>
 
@@ -169,6 +175,57 @@ export function renderHome() {
             `;
           }).join('')}
         </div>
+      </section>
+
+      <section aria-labelledby="matheHeading">
+        <div class="section-head">
+          <div>
+            <p class="section-head__eyebrow">Lernpaket Mathematik 4 · Flex und Flo Companion</p>
+            <h2 id="matheHeading" class="section-head__title">Mathematik 4 · Klasa 4 (NOWOŚĆ)</h2>
+          </div>
+          <span class="small muted">6 Themen (36 Aufgaben) + 3 interaktive Trainer</span>
+        </div>
+
+        ${(() => {
+          const mp = getHeftProgress('mathe', st);
+          return `
+            <div class="notebook-card notebook-card--wide math-grid-bg" data-heft="mathe" style="cursor:default">
+              <div class="notebook-card__top">
+                <span class="notebook-card__label">Mathe 4 · Bis 1 000 000</span>
+                <span class="notebook-card__icon">${icons.mathe(24)}</span>
+              </div>
+              <div class="row-between" style="align-items:flex-start;gap:1.25rem">
+                <div style="flex:1;min-width:240px">
+                  <h3 class="notebook-card__title" style="font-size:1.5rem">Mathematik 4 · Zahlen, Rechnen, Geometrie &amp; Größen</h3>
+                  <p class="notebook-card__sub">
+                    Zahlenraum bis 1 000 000, schriftliches Rechnen, Punkt vor Strich, Geometrie mit SVG-Skizzen, Sachrechnen, Brüche und Diagramme.
+                    ${renderPlHint('Pełny program matematyki 4. klasy z rysunkami SVG, klawiaturą numeryczną, lektorem niemieckich liczb oraz słowniczkiem pojęć matematycznych DE↔PL.')}
+                  </p>
+                  <div class="notebook-card__topics">
+                    <span class="topic-tag">Bis 1 000 000</span>
+                    <span class="topic-tag">+ / − schriftlich</span>
+                    <span class="topic-tag">· / : &amp; Punkt vor Strich</span>
+                    <span class="topic-tag">Geometrie &amp; Körper</span>
+                    <span class="topic-tag">Größen &amp; Sachrechnen</span>
+                    <span class="topic-tag">Brüche &amp; Daten</span>
+                  </div>
+                </div>
+                <div class="stack" style="gap:0.5rem;min-width:220px">
+                  <a href="#mathe" class="btn btn--primary">📘 Otwórz 6 tematów →</a>
+                  <a href="#mathe/blitz" class="btn btn--secondary btn--sm">⚡ Kopfrechnen-Blitz (${st.stats.kopfrechnenDone || 0})</a>
+                  <a href="#mathe/tafel" class="btn btn--secondary btn--sm">🔢 Stellenwerttafel (TTS)</a>
+                  <a href="#mathe/einheiten" class="btn btn--secondary btn--sm">📏 Einheiten-Rechner</a>
+                </div>
+              </div>
+              <div class="notebook-card__foot">
+                <div class="progress-bar" role="progressbar" aria-valuenow="${mp.pct}" aria-valuemin="0" aria-valuemax="100" aria-label="Postęp Mathematik 4">
+                  <div class="progress-bar__fill" style="width:${mp.pct}%"></div>
+                </div>
+                <span class="notebook-card__pct">${mp.label}</span>
+              </div>
+            </div>
+          `;
+        })()}
       </section>
 
       <section aria-labelledby="beilagenHeading">

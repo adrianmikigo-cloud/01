@@ -12,11 +12,13 @@ import {
 import { stopSpeaking } from './core/speech.js';
 import { SPRACHE_UNITS } from './data/sprache.js';
 import { SCHREIBEN_UNITS, DIKTAT_ITEMS } from './data/schreiben.js';
+import { MATHE_UNITS } from './data/mathe.js';
 import { renderHome } from './views/home.js';
 import { renderHeftView, getUnitsForHeft } from './views/heft.js';
 import { mountExerciseSession } from './views/exercise.js';
 import { mountLesenView } from './views/lesen.js';
 import { mountTexteView } from './views/texte.js';
+import { mountMatheView } from './views/mathe.js';
 import { mountFiszkiView } from './views/fiszki.js';
 import { mountPortfolioView } from './views/portfolio.js';
 
@@ -140,12 +142,13 @@ function startQuickRound() {
   const pool = [
     ...SPRACHE_UNITS.flatMap((u) => u.exercises.map((e) => ({ ...e, heft: 'sprache', unitTitle: u.titleDe }))),
     ...SCHREIBEN_UNITS.flatMap((u) => u.exercises.map((e) => ({ ...e, heft: 'schreiben', unitTitle: u.titleDe }))),
+    ...MATHE_UNITS.flatMap((u) => u.exercises.map((e) => ({ ...e, heft: 'mathe', unitTitle: u.titleDe }))),
   ];
   const picked = shuffle(pool).slice(0, 5);
   cleanupView = mountExerciseSession(mainEl, {
     heft: 'sprache',
     titleDe: 'Szybka runda · Schnell-Mix',
-    titlePl: '5 losowych zadań (Sprache & Schreiben)',
+    titlePl: '5 losowych zadań (Deutsch & Mathe)',
     items: picked,
     backHash: '#home',
     backLabel: 'Start',
@@ -165,19 +168,30 @@ function startDiagnoseSession({ scope = 'all', niveau = 'all', count = 8 }) {
       ? SPRACHE_UNITS
       : scope === 'schreiben'
         ? SCHREIBEN_UNITS
-        : [...SPRACHE_UNITS, ...SCHREIBEN_UNITS];
+        : scope === 'mathe'
+          ? MATHE_UNITS
+          : scope === 'deutsch'
+            ? [...SPRACHE_UNITS, ...SCHREIBEN_UNITS]
+            : [...SPRACHE_UNITS, ...SCHREIBEN_UNITS, ...MATHE_UNITS];
 
   let pool = units.flatMap((u) =>
-    u.exercises.map((e) => ({ ...e, heft: u.heft, unitId: u.id, unitTitle: u.titleDe, unitPl: u.titlePl }))
+    u.exercises.map((e) => ({ ...e, heft: u.heft || 'mathe', unitId: u.id, unitTitle: u.titleDe, unitPl: u.titlePl }))
   );
   if (niveau !== 'all') {
     pool = pool.filter((e) => e.niveau === Number(niveau));
   }
   const items = shuffle(pool).slice(0, Math.min(count, pool.length));
-  const label = `${scope === 'all' ? 'Alle Hefte' : scope === 'sprache' ? 'Sprache 4' : 'Schreiben 4'} · ${niveau === 'all' ? 'I–III' : 'Niveau ' + niveau}`;
+  const scopeLabel = {
+    all: 'Deutsch + Mathe',
+    deutsch: 'Deutsch 4',
+    mathe: 'Mathematik 4',
+    sprache: 'Sprache 4',
+    schreiben: 'Schreiben 4',
+  }[scope] || 'Deutsch + Mathe';
+  const label = `${scopeLabel} · ${niveau === 'all' ? 'I–III' : 'Niveau ' + niveau}`;
 
   cleanupView = mountExerciseSession(mainEl, {
-    heft: scope === 'schreiben' ? 'schreiben' : 'sprache',
+    heft: scope === 'schreiben' ? 'schreiben' : scope === 'mathe' ? 'mathe' : 'sprache',
     titleDe: 'Stoppschild: Diagnose-Check',
     titlePl: label,
     items,
@@ -187,7 +201,7 @@ function startDiagnoseSession({ scope = 'all', niveau = 'all', count = 8 }) {
     onConfetti: burstConfetti,
     onFinish: ({ correct, total, pct, results }) => {
       recordDiagnose({ label, correct, total, pct });
-      // Find missed units to give personalized Flex & Flora recommendation!
+      // Find missed units to give personalized Flex & Flora / Flo recommendation!
       const missedMap = new Map();
       results
         .filter((r) => !r.ok)
@@ -203,10 +217,11 @@ function startDiagnoseSession({ scope = 'all', niveau = 'all', count = 8 }) {
           <strong>📌 Empfehlung · Warto powtórzyć:</strong>
           <ul style="margin:0.45rem 0 0;padding-left:1.2rem">
             ${recs
-              .map(
-                (r) =>
-                  `<li><a href="#heft/${r.heft}" style="text-decoration:underline;font-weight:700;color:var(--sprache-dark)">${escapeHtml(r.title)}</a></li>`
-              )
+              .map((r) => {
+                const href = r.heft === 'mathe' ? '#mathe' : `#heft/${r.heft}`;
+                const col = r.heft === 'mathe' ? 'var(--mathe-dark)' : 'var(--sprache-dark)';
+                return `<li><a href="${href}" style="text-decoration:underline;font-weight:700;color:${col}">${escapeHtml(r.title)}</a></li>`;
+              })
               .join('')}
           </ul>
         </div>
@@ -304,6 +319,57 @@ function openDiktat(levelParam) {
   });
 }
 
+function openMathe(sub) {
+  setActiveNav('mathe');
+  const initialTab = ['blitz', 'tafel', 'einheiten'].includes(sub) ? sub : 'themen';
+  cleanupView = mountMatheView(mainEl, {
+    initialTab,
+    onToast: showToast,
+    onConfetti: burstConfetti,
+    onStartUnit: (unitId, niveauFilter = 'all') => {
+      if (unitId === '__MIX__') {
+        let pool = MATHE_UNITS.flatMap((u) => u.exercises.map((e) => ({ ...e, heft: 'mathe' })));
+        if (niveauFilter !== 'all') pool = pool.filter((e) => e.niveau === Number(niveauFilter));
+        unmountCurrent();
+        cleanupView = mountExerciseSession(mainEl, {
+          heft: 'mathe',
+          titleDe: 'Mathematik 4 · Mix',
+          titlePl: '6 mieszanych zadań z matematyki',
+          items: shuffle(pool).slice(0, 6),
+          backHash: '#mathe',
+          backLabel: 'Mathe 4',
+          onToast: showToast,
+          onConfetti: burstConfetti,
+        });
+        window.scrollTo({ top: 0, behavior: 'auto' });
+        return;
+      }
+      const unit = MATHE_UNITS.find((u) => u.id === unitId);
+      if (!unit) return;
+      const filtered =
+        niveauFilter === 'all' ? unit.exercises : unit.exercises.filter((e) => e.niveau === Number(niveauFilter));
+      unmountCurrent();
+      cleanupView = mountExerciseSession(mainEl, {
+        heft: 'mathe',
+        titleDe: `${unit.code}: ${unit.titleDe}`,
+        titlePl: unit.titlePl,
+        items: filtered.map((e) => ({ ...e, heft: 'mathe' })),
+        backHash: '#mathe',
+        backLabel: 'Mathe 4',
+        onToast: showToast,
+        onConfetti: burstConfetti,
+        onFinish: ({ correct, total }) => {
+          const res = recordUnitComplete(unit.id, correct, total);
+          return res.bonus > 0
+            ? `<p class="small mt-2" style="color:#825a00;font-weight:800">⭐ Nowy rekord! Bonus: +${res.bonus} ★!</p>`
+            : `<p class="small muted mt-2">Wynik zapisany w dziale Mathematik 4 i portfolio.</p>`;
+        },
+      });
+      window.scrollTo({ top: 0, behavior: 'auto' });
+    },
+  });
+}
+
 function route() {
   unmountCurrent();
   const raw = (window.location.hash || '#home').replace(/^#/, '');
@@ -319,10 +385,13 @@ function route() {
   } else if (section === 'texte') {
     setActiveNav('texte');
     cleanupView = mountTexteView(mainEl, { onToast: showToast, onConfetti: burstConfetti });
+  } else if (section === 'mathe') {
+    openMathe(sub);
   } else if (section === 'fiszki') {
     setActiveNav('fiszki');
-    const mode = sub === 'faecher' ? 'faecher' : sub === 'list' ? 'list' : 'cards';
-    cleanupView = mountFiszkiView(mainEl, { initialMode: mode, onToast: showToast });
+    const mode = sub === 'faecher' ? 'faecher' : sub === 'list' || sub === 'mathe' ? 'list' : 'cards';
+    const initialDeck = sub === 'mathe' ? 'mathe' : 'auftraege';
+    cleanupView = mountFiszkiView(mainEl, { initialMode: mode, initialDeck, onToast: showToast });
   } else if (section === 'portfolio') {
     setActiveNav('portfolio');
     const initialTab = sub === 'diagnose' ? 'diagnose' : 'portfolio';

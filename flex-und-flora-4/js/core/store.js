@@ -38,6 +38,7 @@ export function createDefaultState() {
       todayDate: todayKey(),
       todaySolved: 0,
       diktatDone: 0,
+      kopfrechnenDone: 0,
       diagnoseDone: 0,
     },
     // unitId -> { bestPct, stars (0-3), attempts, lastDone }
@@ -166,6 +167,15 @@ export function recordDiktatComplete(correct, total) {
   state.stats.diktatDone += 1;
   const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
   const bonus = pct >= 80 ? 5 : pct >= 50 ? 2 : 0;
+  state.stats.stars += bonus;
+  save();
+  return { pct, bonus };
+}
+
+export function recordKopfrechnenComplete(correct, total) {
+  state.stats.kopfrechnenDone = (state.stats.kopfrechnenDone || 0) + 1;
+  const pct = total > 0 ? Math.round((correct / total) * 100) : 0;
+  const bonus = pct >= 90 ? 5 : pct >= 70 ? 3 : pct >= 40 ? 1 : 0;
   state.stats.stars += bonus;
   save();
   return { pct, bonus };

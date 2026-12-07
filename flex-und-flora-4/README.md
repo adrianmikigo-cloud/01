@@ -1,8 +1,8 @@
-# Deutsch 4 · Lernstudio (Flex & Flora 4 DE ↔ PL)
+# Klasse 4 · Lernstudio — Deutsch & Mathe (DE ↔ PL)
 
-Interaktywna aplikacja i gra webowa do nauki języka niemieckiego dla **4. klasy Grundschule**, stworzona z myślą o polskojęzycznych uczniach i rodzicach w Niemczech. Zakres materiału jest dopasowany do 4 zeszytów tematycznych (*Themenhefte*) serii **Flex und Flora 4 Deutsch** oraz 3 poziomów trudności (*Niveaustufen I–III*).
+Interaktywna aplikacja i gra webowa do nauki **języka niemieckiego i matematyki dla 4. klasy Grundschule**, stworzona z myślą o polskojęzycznych uczniach i rodzicach w Niemczech. Zakres materiału jest dopasowany do 4 zeszytów tematycznych serii **Flex und Flora 4 Deutsch** oraz programu **Flex und Flo 4 Mathematik**, na 3 poziomach trudności (*Niveaustufen I–III*).
 
-> **Nota prawna:** wszystkie zadania, zdania, teksty do czytania, ilustracje (*Fiete & Lotta*) i przykłady w aplikacji są w 100% autorskie. Projekt jest niezależnym narzędziem pomocniczym i nie zawiera skanów ani treści chronionych prawem autorskim wydawnictwa Westermann / Diesterweg.
+> **Nota prawna:** wszystkie zadania, zdania, rysunki SVG, teksty do czytania, ilustracje (*Fiete & Lotta*) i przykłady w aplikacji są w 100% autorskie. Projekt jest niezależnym narzędziem pomocniczym i nie zawiera skanów ani treści chronionych prawem autorskim wydawnictwa Westermann / Diesterweg.
 
 ## Zawartość
 
@@ -12,8 +12,9 @@ Interaktywna aplikacja i gra webowa do nauki języka niemieckiego dla **4. klasy
 | **Heft 2: Richtig schreiben 4** | 6 działów (36 zadań): *ck/tz & podwójne spółgłoski*, *ie & nieme h*, *ä/äu ableiten & b/p, d/t, g/k*, *Großschreibung & -ung/-heit/-keit/-nis/-schaft/-tum*, *ß/ss, v/f, Th, Chs*, *ABC & dzielenie sylab* + **18 dyktand TTS (Hör-Diktat)**. |
 | **Heft 3: Lesen 4** | 5 autorskich tekstów z numeracją wierszy (*Zeilenzähler*), klikalnym słowniczkiem DE→PL i lektorem TTS: *Sachtext (Elbe)*, *Fabel*, *Leserätsel*, *Tabelle/Fahrplan*, *Klassenchat & Redewendungen*. |
 | **Heft 4: Texte schreiben 4** | Warsztat **Haiku (5–7–5)** z licznikiem sylab na żywo, *Fantasiegeschichte* z kołem sprawdzającym (*Überarbeitungskreis*), układanka kolejności *Anleitung*, *Bericht (6 W-Fragen)* i *E-Mail*. |
-| **Fiszki, Wörterliste & Fächer** | 66 dwujęzycznych fiszek 3D DE↔PL (w tym **polecenia z podręcznika**: *Umkreise! Stelle um! Leite ab!*) + wyszukiwalna *Wörterliste* + cyfrowy *Rechtschreib-Fächer*. |
-| **Diagnose & „Das kann ich jetzt!“** | Test *Stoppschild* z rekomendacjami działów do powtórki, lista samooceny, 9 odznak, dyplom do wydruku (`@media print`) oraz kopia zapasowa JSON. |
+| **Mathematik 4 (Flex & Flo)** | **6 działów (36 zadań z rysunkami SVG)**: *Zahlenraum bis 1 000 000*, *Addieren & Subtrahieren*, *Multiplizieren & Dividieren (Punkt vor Strich)*, *Geometrie & Körper*, *Sachrechnen & Größen*, *Brüche, Daten & Knobeln* + **3 interaktywne trenery**: *Kopfrechnen-Blitz* (nieskończony generator + klawiatura dotykowa + combo), *Stellenwerttafel* (`M–E` z lektorem DE i trybem wyzwania) oraz *Einheiten-Rechner*. |
+| **Fiszki, Wörterliste & Fächer** | **82** dwujęzyczne fiszki 3D DE↔PL (w tym **polecenia z podręcznika** i **16 pojęć matematycznych DE↔PL**) + wyszukiwalna *Wörterliste* + cyfrowy *Rechtschreib-Fächer*. |
+| **Diagnose & „Das kann ich jetzt!“** | Test *Stoppschild* (zakresy: Deutsch + Mathe, Deutsch, Mathematik 4, Sprache, Schreiben) z rekomendacjami działów do powtórki, lista samooceny (16 punktów), 11 odznak, dyplom do wydruku (`@media print`) oraz kopia zapasowa JSON. |
 
 ## Udogodnienia
 - Przełącznik trybu **DE + PL** / **Nur DE** (z dyskretnym przyciskiem `PL?` przy każdym zadaniu).

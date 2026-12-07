@@ -7,9 +7,9 @@ import { icons, escapeHtml, renderPlHint } from '../core/icons.js';
 import { speakGerman, stopSpeaking } from '../core/speech.js';
 import { playFlip, playCorrect } from '../core/sound.js';
 
-export function mountFiszkiView(container, { initialMode = 'cards', onToast }) {
+export function mountFiszkiView(container, { initialMode = 'cards', initialDeck = 'auftraege', onToast }) {
   let mode = initialMode; // 'cards' | 'list' | 'faecher'
-  let deck = 'auftraege'; // Default to the ultra-helpful textbook commands deck!
+  let deck = initialDeck; // Default to the ultra-helpful textbook commands deck!
   let onlyUnlearned = false;
   let cardIdx = 0;
   let flipped = false;

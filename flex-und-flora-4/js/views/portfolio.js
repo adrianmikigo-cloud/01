@@ -4,6 +4,7 @@ import { BADGES, SELF_CHECK_ITEMS } from '../data/hefte.js';
 import { SPRACHE_UNITS } from '../data/sprache.js';
 import { SCHREIBEN_UNITS } from '../data/schreiben.js';
 import { LESEN_TEXTS } from '../data/lesen.js';
+import { MATHE_UNITS } from '../data/mathe.js';
 import {
   getState,
   setStudentName,
@@ -25,6 +26,7 @@ export function mountPortfolioView(container, { initialTab = 'portfolio', onStar
     const unlockedCount = BADGES.filter((b) => b.check(st)).length;
     const spStars = SPRACHE_UNITS.reduce((s, u) => s + (st.units[u.id]?.stars || 0), 0);
     const rsStars = SCHREIBEN_UNITS.reduce((s, u) => s + (st.units[u.id]?.stars || 0), 0);
+    const maStars = MATHE_UNITS.reduce((s, u) => s + (st.units[u.id]?.stars || 0), 0);
     const lsDone = LESEN_TEXTS.filter((t) => st.reading[t.id]?.done).length;
     const checkedSelf = SELF_CHECK_ITEMS.filter((i) => st.selfCheck[i.id]).length;
     const acc = st.stats.solvedTotal > 0 ? Math.round((st.stats.correctTotal / st.stats.solvedTotal) * 100) : 0;
@@ -68,9 +70,11 @@ export function mountPortfolioView(container, { initialTab = 'portfolio', onStar
                   <div class="small" style="font-weight:800;margin-bottom:0.4rem">1. Zakres (Hefte):</div>
                   <div class="pill-tabs">
                     ${[
-                      { v: 'all', l: 'Alle (Sprache + Schreiben)' },
-                      { v: 'sprache', l: 'Heft 1: Sprache untersuchen' },
-                      { v: 'schreiben', l: 'Heft 2: Richtig schreiben' },
+                      { v: 'all', l: 'Alles (Deutsch + Mathe)' },
+                      { v: 'deutsch', l: 'Deutsch (Sprache + Schreiben)' },
+                      { v: 'mathe', l: 'Mathematik 4' },
+                      { v: 'sprache', l: 'Heft 1: Sprache' },
+                      { v: 'schreiben', l: 'Heft 2: Schreiben' },
                     ].map((x) => `<button type="button" class="btn btn--sm ${diagScope === x.v ? 'btn--primary' : 'btn--secondary'}" data-ds="${x.v}">${x.l}</button>`).join('')}
                   </div>
                 </div>
@@ -125,9 +129,9 @@ export function mountPortfolioView(container, { initialTab = 'portfolio', onStar
             <section class="cert-card" aria-label="Dyplom postępów">
               <div class="row-between">
                 <div>
-                  <p class="section-head__eyebrow">Deutsch 4 · Lernstudio Portfolio</p>
+                  <p class="section-head__eyebrow">Klasse 4 · Deutsch &amp; Mathe Portfolio</p>
                   <h2 style="font-size:1.75rem">„Das kann ich jetzt!“ Urkunde</h2>
-                  <p class="muted small">Klasa 4 Grundschule · Flex &amp; Flora 4 Companion</p>
+                  <p class="muted small">Klasa 4 Grundschule · Flex &amp; Flora / Flo 4 Companion</p>
                 </div>
                 <div class="no-print" style="min-width:210px">
                   <label class="small" style="font-weight:800" for="inpName">Name / Imię ucznia:</label>
@@ -157,6 +161,11 @@ export function mountPortfolioView(container, { initialTab = 'portfolio', onStar
                   <span class="small muted">Lesen &amp; Texte</span>
                   <strong style="font-family:var(--font-display);font-size:1.6rem;color:var(--lesen)">${lsDone}/${LESEN_TEXTS.length} · ${st.writings.length} ✍️</strong>
                   <span class="small muted">Teksty i prace własne</span>
+                </div>
+                <div class="beilage-card" style="box-shadow:none">
+                  <span class="small muted">Mathematik 4</span>
+                  <strong style="font-family:var(--font-display);font-size:1.6rem;color:var(--mathe)">${maStars} / ${MATHE_UNITS.length * 3} ★</strong>
+                  <span class="small muted">Blitz: ${st.stats.kopfrechnenDone || 0}</span>
                 </div>
               </div>
             </section>

@@ -35,6 +35,11 @@
   --texte-soft: #fff6e5;
   --texte-border: #f7d79d;
 
+  --mathe: #0d7a8c;
+  --mathe-dark: #085866;
+  --mathe-soft: #e6f7fa;
+  --mathe-border: #a3dce6;
+
   /* Accents & Status */
   --accent-plum: #6d3fd1;
   --accent-plum-soft: #f3eeff;
@@ -134,4 +139,11 @@ html[data-lang-mode='bilingual'] .pl-peek__btn {
   --theme-dark: var(--texte-dark);
   --theme-soft: var(--texte-soft);
   --theme-border: var(--texte-border);
+}
+
+[data-heft='mathe'] {
+  --theme: var(--mathe);
+  --theme-dark: var(--mathe-dark);
+  --theme-soft: var(--mathe-soft);
+  --theme-border: var(--mathe-border);
 }
