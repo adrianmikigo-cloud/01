@@ -1,0 +1,33 @@
+# Deutsch 4 · Lernstudio (Flex & Flora 4 DE ↔ PL)
+
+Interaktywna aplikacja i gra webowa do nauki języka niemieckiego dla **4. klasy Grundschule**, stworzona z myślą o polskojęzycznych uczniach i rodzicach w Niemczech. Zakres materiału jest dopasowany do 4 zeszytów tematycznych (*Themenhefte*) serii **Flex und Flora 4 Deutsch** oraz 3 poziomów trudności (*Niveaustufen I–III*).
+
+> **Nota prawna:** wszystkie zadania, zdania, teksty do czytania, ilustracje (*Fiete & Lotta*) i przykłady w aplikacji są w 100% autorskie. Projekt jest niezależnym narzędziem pomocniczym i nie zawiera skanów ani treści chronionych prawem autorskim wydawnictwa Westermann / Diesterweg.
+
+## Zawartość
+
+| Moduł | Opis |
+| --- | --- |
+| **Heft 1: Sprache untersuchen 4** | 6 działów (36 zadań): *Wortarten & Pronomen*, *Zeitformen*, *Satzglieder & Umstellprobe* (klocki do przestawiania!), *Wortfelder & Komposita*, *Satzarten & wörtliche Rede*, *Komma & Bindewörter*. |
+| **Heft 2: Richtig schreiben 4** | 6 działów (36 zadań): *ck/tz & podwójne spółgłoski*, *ie & nieme h*, *ä/äu ableiten & b/p, d/t, g/k*, *Großschreibung & -ung/-heit/-keit/-nis/-schaft/-tum*, *ß/ss, v/f, Th, Chs*, *ABC & dzielenie sylab* + **18 dyktand TTS (Hör-Diktat)**. |
+| **Heft 3: Lesen 4** | 5 autorskich tekstów z numeracją wierszy (*Zeilenzähler*), klikalnym słowniczkiem DE→PL i lektorem TTS: *Sachtext (Elbe)*, *Fabel*, *Leserätsel*, *Tabelle/Fahrplan*, *Klassenchat & Redewendungen*. |
+| **Heft 4: Texte schreiben 4** | Warsztat **Haiku (5–7–5)** z licznikiem sylab na żywo, *Fantasiegeschichte* z kołem sprawdzającym (*Überarbeitungskreis*), układanka kolejności *Anleitung*, *Bericht (6 W-Fragen)* i *E-Mail*. |
+| **Fiszki, Wörterliste & Fächer** | 66 dwujęzycznych fiszek 3D DE↔PL (w tym **polecenia z podręcznika**: *Umkreise! Stelle um! Leite ab!*) + wyszukiwalna *Wörterliste* + cyfrowy *Rechtschreib-Fächer*. |
+| **Diagnose & „Das kann ich jetzt!“** | Test *Stoppschild* z rekomendacjami działów do powtórki, lista samooceny, 9 odznak, dyplom do wydruku (`@media print`) oraz kopia zapasowa JSON. |
+
+## Udogodnienia
+- Przełącznik trybu **DE + PL** / **Nur DE** (z dyskretnym przyciskiem `PL?` przy każdym zadaniu).
+- Wbudowana klawiatura znaków **ä ö ü ß Ä Ö Ü** pod każdym polem tekstowym (wygodna na polskiej klawiaturze).
+- Czytanie na głos po niemiecku (`Web Speech API`, `de-DE`) w tempie normalnym i wolnym (*Langsam*).
+- Tryb **Aa+** (większa czcionka i szersze odstępy wspierające czytanie).
+- Zapisywanie postępów lokalnie w `localStorage` (zero backendu, działa w pełni statycznie na GitHub Pages).
+
+## Uruchomienie i testy
+
+```bash
+# test integralności danych i algorytmów (Node 22+)
+node tests/data-check.mjs
+
+# lokalny podgląd statyczny
+python3 -m http.server 8080 --bind 0.0.0.0
+```

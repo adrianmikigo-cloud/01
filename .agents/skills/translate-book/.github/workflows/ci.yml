@@ -1,0 +1,126 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+
+permissions:
+  contents: read
+
+# A new push to a pull request cancels that pull request's older run. Every other run gets a group of
+# its own: in a shared group a pending run is cancelled by the next one even without cancel-in-progress,
+# and no push to main should go untested.
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event_name == 'pull_request' && github.ref || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: ${{ matrix.name }}
+    # Runner labels are pinned, not *-latest: a new image changes the system tools the tests run
+    # against (Pandoc from apt on Linux; bash, zsh and the OS itself on macOS).
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          # Standard library only.
+          - name: Linux, Python 3.12
+            os: ubuntu-24.04
+            python: "3.12"
+            python-markdown: false
+          # Python 3.15 reaches the guard's checks that 3.12 does not (the built-in _interpreters module
+          # since 3.13, concurrent.interpreters since 3.14) and multiprocessing's forkserver default.
+          # python-markdown is installed here so that its fallback renderer is tested, and
+          # beautifulsoup4 so that the TOC builder users with it get is tested too.
+          - name: Linux, Python 3.15, python-markdown
+            os: ubuntu-24.04
+            python: "3.15"
+            python-markdown: true
+          # macOS: CoreFoundation's environment variable, spawn, the system's bash 3.2 and zsh.
+          # Standard library only.
+          - name: macOS, Python 3.15
+            os: macos-26
+            python: "3.15"
+            python-markdown: false
+          # The oldest supported Python, standard library only: the /usr/bin/python3 that Xcode's
+          # Command Line Tools install on macOS, which an agent's PATH often finds first.
+          - name: macOS, system Python
+            os: macos-26
+            python: system
+            python-markdown: false
+    env:
+      PYTHONPYCACHEPREFIX: .pycache
+      # Tests that need one of these fail, instead of skipping, when it is missing.
+      TRANSLATE_BOOK_REQUIRED_TOOLS: ${{ matrix.python-markdown && 'pandoc zsh python-markdown beautifulsoup4' || 'pandoc zsh' }}
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        if: matrix.python != 'system'
+        uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python }}
+
+      # The later steps run `python`; this puts one first on PATH that runs /usr/bin/python3.
+      - name: Use the system Python
+        if: matrix.python == 'system'
+        run: |
+          mkdir "$RUNNER_TEMP/system-python"
+          printf '#!/bin/sh\nexec /usr/bin/python3 "$@"\n' > "$RUNNER_TEMP/system-python/python"
+          chmod +x "$RUNNER_TEMP/system-python/python"
+          echo "$RUNNER_TEMP/system-python" >> "$GITHUB_PATH"
+
+      # Xcode 14 to 27 all install 3.9.6. If a new image moves on, this step says so, and the job and
+      # the docs that name 3.9 as the oldest supported Python are updated together.
+      - name: Show the system Python
+        if: matrix.python == 'system'
+        run: |
+          command -v python
+          python -c 'import sys; print(sys.executable, sys.version); assert sys.version_info[:2] == (3, 9), "not 3.9"'
+
+      # apt on ubuntu-24.04 installs Pandoc 3.1.3 and zsh 5.9.
+      - name: Install Pandoc and zsh
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends pandoc zsh
+
+      # The same upstream Pandoc version as Ubuntu's package on Linux (a different build of it), so the
+      # jobs do not differ by Pandoc release. Homebrew would install whatever version it has that day,
+      # and is slower. zsh comes with macOS.
+      - name: Install Pandoc
+        if: runner.os == 'macOS'
+        env:
+          PANDOC_VERSION: 3.1.3
+          PANDOC_SHA256: dd33afe7445cf5fb95add881bd11b9dea8e586d6fb30fc3274617b313207f87e
+        run: |
+          zip="$RUNNER_TEMP/pandoc.zip"
+          curl --fail --silent --show-error --location --retry 3 --output "$zip" \
+            "https://github.com/jgm/pandoc/releases/download/$PANDOC_VERSION/pandoc-$PANDOC_VERSION-arm64-macOS.zip"
+          echo "$PANDOC_SHA256  $zip" | shasum -a 256 -c -
+          unzip -q "$zip" -d "$RUNNER_TEMP"
+          echo "$RUNNER_TEMP/pandoc-$PANDOC_VERSION-arm64/bin" >> "$GITHUB_PATH"
+
+      - name: Show Pandoc and zsh
+        run: |
+          pandoc --version
+          zsh --version
+
+      - name: Install python-markdown and beautifulsoup4
+        if: matrix.python-markdown
+        run: |
+          python -m pip install --disable-pip-version-check markdown==3.11.4 beautifulsoup4==4.15.0
+          python -c 'import markdown; print("python-markdown", markdown.__version__)'
+          python -c 'import bs4; print("beautifulsoup4", bs4.__version__)'
+
+      - name: Verify Python sources compile
+        run: python -m compileall scripts tests
+
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -p 'test_*.py' -v

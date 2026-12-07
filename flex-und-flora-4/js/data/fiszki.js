@@ -1,0 +1,88 @@
+// 60+ dwujęzyczne fiszki DE ↔ PL dopasowane do Flex und Flora 4 Deutsch
+
+export const FLASHCARD_DECKS = [
+  { id: 'all', labelDe: 'Alle Karten', labelPl: 'Wszystkie' },
+  { id: 'auftraege', labelDe: 'Arbeitsaufträge', labelPl: 'Polecenia z książki!' },
+  { id: 'fachwoerter', labelDe: 'Fachwörter', labelPl: 'Terminy gramatyczne' },
+  { id: 'merkwoerter', labelDe: 'Merkwörter 4', labelPl: 'Trudna ortografia' },
+  { id: 'verben', labelDe: 'Starke Verben', labelPl: 'Czasy nieregularne' },
+  { id: 'redewendungen', labelDe: 'Redewendungen', labelPl: 'Powiedzenia' },
+];
+
+export const FLASHCARDS = [
+  // === ARBEITSAUFTRÄGE (Polecenia z Flex und Flora 4 — ogromna pomoc DE↔PL!) ===
+  { id: 'fc-a1', deck: 'auftraege', de: 'Umkreise!', pl: 'Zakreśl w kółko!', ex: 'Umkreise alle Nomen blau.' },
+  { id: 'fc-a2', deck: 'auftraege', de: 'Unterstreiche!', pl: 'Podkreśl!', ex: 'Unterstreiche das Prädikat rot.' },
+  { id: 'fc-a3', deck: 'auftraege', de: 'Verbinde!', pl: 'Połącz!', ex: 'Verbinde die passenden Wortteile.' },
+  { id: 'fc-a4', deck: 'auftraege', de: 'Ergänze!', pl: 'Uzupełnij!', ex: 'Ergänze die fehlenden Satzzeichen.' },
+  { id: 'fc-a5', deck: 'auftraege', de: 'Ordne zu!', pl: 'Przyporządkuj / dopasuj!', ex: 'Ordne die Wörter den Wortarten zu.' },
+  { id: 'fc-a6', deck: 'auftraege', de: 'Ordne nach dem ABC!', pl: 'Ułóż alfabetycznie!', ex: 'Ordne die Tiernamen nach dem ABC.' },
+  { id: 'fc-a7', deck: 'auftraege', de: 'Kreuze an!', pl: 'Zaznacz krzyżykiem!', ex: 'Kreuze die richtige Antwort an.' },
+  { id: 'fc-a8', deck: 'auftraege', de: 'Stelle um!', pl: 'Przestaw (części zdania)!', ex: 'Stelle den Satz dreimal um.' },
+  { id: 'fc-a9', deck: 'auftraege', de: 'Schreibe ab!', pl: 'Przepisz!', ex: 'Schreibe den Text fehlerfrei ab.' },
+  { id: 'fc-a10', deck: 'auftraege', de: 'Überprüfe / Kontrolliere!', pl: 'Sprawdź / skontroluj!', ex: 'Überprüfe deine Lösung mit der Wörterliste.' },
+  { id: 'fc-a11', deck: 'auftraege', de: 'Schlage nach!', pl: 'Sprawdź w słowniku!', ex: 'Schlage schwierige Wörter im Wörterbuch nach.' },
+  { id: 'fc-a12', deck: 'auftraege', de: 'Begründe!', pl: 'Uzasadnij (wyjaśnij dlaczego)!', ex: 'Begründe, warum man „Bäume“ mit äu schreibt.' },
+  { id: 'fc-a13', deck: 'auftraege', de: 'Leite ab!', pl: 'Wyprowadź od wyrazu pokrewnego!', ex: 'Leite ab: Häuser kommt von Haus.' },
+  { id: 'fc-a14', deck: 'auftraege', de: 'Verlängere!', pl: 'Wydłuż wyraz!', ex: 'Verlängere das Wort: Hund → Hunde.' },
+  { id: 'fc-a15', deck: 'auftraege', de: 'Überarbeite deinen Text!', pl: 'Popraw i ulepsz swój tekst!', ex: 'Überarbeite deinen Text mit einem Partnerkind.' },
+  { id: 'fc-a16', deck: 'auftraege', de: 'Markiere die Stolperstelle!', pl: 'Zaznacz trudne miejsce (pułapkę)!', ex: 'Markiere in „vielleicht“ das v und ie.' },
+
+  // === FACHWÖRTER (Beilage: Fachwörterliste Klasse 4) ===
+  { id: 'fc-f1', deck: 'fachwoerter', de: 'das Nomen (Substantiv)', pl: 'rzeczownik (zawsze wielką literą)', ex: 'der Baum, die Schule, das Glück' },
+  { id: 'fc-f2', deck: 'fachwoerter', de: 'das Verb', pl: 'czasownik', ex: 'laufen, lesen, entdecken' },
+  { id: 'fc-f3', deck: 'fachwoerter', de: 'das Adjektiv', pl: 'przymiotnik', ex: 'schnell, mutig, freundlich' },
+  { id: 'fc-f4', deck: 'fachwoerter', de: 'das Pronomen', pl: 'zaimek (zastępuje rzeczownik)', ex: 'ich, du, er, sie, es, ihm, ihr, sein' },
+  { id: 'fc-f5', deck: 'fachwoerter', de: 'der Artikel (Begleiter)', pl: 'rodzajnik (określony / nieokreślony)', ex: 'der, die, das / ein, eine' },
+  { id: 'fc-f6', deck: 'fachwoerter', de: 'das Subjekt', pl: 'podmiot (pytanie: Wer oder was?)', ex: 'Der Hund bellt laut.' },
+  { id: 'fc-f7', deck: 'fachwoerter', de: 'das Prädikat', pl: 'orzeczenie (czasownik na 2. miejscu!)', ex: 'Morgen fahren wir ans Meer.' },
+  { id: 'fc-f8', deck: 'fachwoerter', de: 'das Akkusativobjekt', pl: 'dopełnienie w bierniku (Wen oder was?)', ex: 'Mia liest ein Buch.' },
+  { id: 'fc-f9', deck: 'fachwoerter', de: 'das Dativobjekt', pl: 'dopełnienie w celowniku (Wem?)', ex: 'Ben hilft seinem Freund.' },
+  { id: 'fc-f10', deck: 'fachwoerter', de: 'die Umstellprobe', pl: 'próba przestawiania części zdania', ex: 'Heute scheint die Sonne. / Die Sonne scheint heute.' },
+  { id: 'fc-f11', deck: 'fachwoerter', de: 'das Kompositum', pl: 'wyraz złożony (ostatni człon daje rodzajnik)', ex: 'der Regen + der Schirm = der Regenschirm' },
+  { id: 'fc-f12', deck: 'fachwoerter', de: 'das Präsens', pl: 'czas teraźniejszy', ex: 'Ich schreibe eine Geschichte.' },
+  { id: 'fc-f13', deck: 'fachwoerter', de: 'das Präteritum', pl: 'czas przeszły pisany (1. Vergangenheit)', ex: 'Ich schrieb eine Geschichte.' },
+  { id: 'fc-f14', deck: 'fachwoerter', de: 'das Perfekt', pl: 'czas przeszły mówiony (2. Vergangenheit)', ex: 'Ich habe eine Geschichte geschrieben.' },
+  { id: 'fc-f15', deck: 'fachwoerter', de: 'das Futur', pl: 'czas przyszły', ex: 'Ich werde eine Geschichte schreiben.' },
+  { id: 'fc-f16', deck: 'fachwoerter', de: 'die wörtliche Rede', pl: 'mowa niezależna (dialog w cudzysłowie)', ex: 'Tom ruft: „Komm schnell her!“' },
+  { id: 'fc-f17', deck: 'fachwoerter', de: 'der Doppelpunkt (:)', pl: 'dwukropek', ex: 'Steht vor der wörtlichen Rede.' },
+  { id: 'fc-f18', deck: 'fachwoerter', de: 'die Anführungszeichen („“)', pl: 'cudzysłów (na dole otwórz, na górze zamknij)', ex: '„Hallo!“, ruft Lotta.' },
+  { id: 'fc-f19', deck: 'fachwoerter', de: 'das Bindewort (Konjunktion)', pl: 'spójnik', ex: 'weil, dass, aber, denn, wenn, obwohl' },
+  { id: 'fc-f20', deck: 'fachwoerter', de: 'die Nachsilbe (Suffix)', pl: 'przyrostek na końcu wyrazu', ex: '-ung, -heit, -keit, -nis, -schaft, -tum' },
+
+  // === MERKWÖRTER KLASSE 4 ===
+  { id: 'fc-m1', deck: 'merkwoerter', de: 'vielleicht', pl: 'być może / może', ex: 'Vielleicht scheint morgen die Sonne.' },
+  { id: 'fc-m2', deck: 'merkwoerter', de: 'plötzlich', pl: 'nagle', ex: 'Plötzlich öffnete sich die Tür.' },
+  { id: 'fc-m3', deck: 'merkwoerter', de: 'ziemlich', pl: 'dość / całkiem', ex: 'Der Rucksack ist ziemlich schwer.' },
+  { id: 'fc-m4', deck: 'merkwoerter', de: 'gefährlich', pl: 'niebezpieczny (od: die Gefahr)', ex: 'Dünnes Eis ist sehr gefährlich.' },
+  { id: 'fc-m5', deck: 'merkwoerter', de: 'eigentlich', pl: 'właściwie', ex: 'Eigentlich wollte ich heute lesen.' },
+  { id: 'fc-m6', deck: 'merkwoerter', de: 'natürlich', pl: 'oczywiście / naturalnie', ex: 'Natürlich helfe ich dir!' },
+  { id: 'fc-m7', deck: 'merkwoerter', de: 'obwohl', pl: 'chociaż / mimo że', ex: 'Wir gehen raus, obwohl es windig ist.' },
+  { id: 'fc-m8', deck: 'merkwoerter', de: 'deshalb', pl: 'dlatego', ex: 'Es regnet, deshalb nehme ich einen Schirm.' },
+  { id: 'fc-m9', deck: 'merkwoerter', de: 'das Geheimnis / die Geheimnisse', pl: 'tajemnica / tajemnice (s → ss!)', ex: 'Das ist unser kleines Geheimnis.' },
+  { id: 'fc-m10', deck: 'merkwoerter', de: 'die Mannschaft', pl: 'drużyna (podwójne n!)', ex: 'Unsere Mannschaft spielt fair.' },
+  { id: 'fc-m11', deck: 'merkwoerter', de: 'das Fahrrad', pl: 'rower (nieme h + d na końcu)', ex: 'Fiete fährt sicher mit dem Fahrrad.' },
+  { id: 'fc-m12', deck: 'merkwoerter', de: 'die Straße', pl: 'ulica (długie a → ß!)', ex: 'Schau links und rechts an der Straße!' },
+  { id: 'fc-m13', deck: 'merkwoerter', de: 'draußen', pl: 'na dworze / na zewnątrz (au → ß!)', ex: 'Draußen singen die Vögel.' },
+  { id: 'fc-m14', deck: 'merkwoerter', de: 'der Tiger / der Igel', pl: 'tygrys / jeż (tylko „i”, bez „e”!)', ex: 'Der Igel sucht Äpfel im Laub.' },
+
+  // === STARKE VERBEN (Präsens – Präteritum – Perfekt) ===
+  { id: 'fc-v1', deck: 'verben', de: 'gehen – ging – ist gegangen', pl: 'iść', ex: 'Gestern ging ich in die Bücherei.' },
+  { id: 'fc-v2', deck: 'verben', de: 'lesen – las – hat gelesen', pl: 'czytać', ex: 'Lotta las eine spannende Fabel.' },
+  { id: 'fc-v3', deck: 'verben', de: 'schreiben – schrieb – hat geschrieben', pl: 'pisać', ex: 'Er hat ein Haiku geschrieben.' },
+  { id: 'fc-v4', deck: 'verben', de: 'sprechen – sprach – hat gesprochen', pl: 'mówić / rozmawiać', ex: 'Sie sprach klar und deutlich.' },
+  { id: 'fc-v5', deck: 'verben', de: 'fahren – fuhr – ist gefahren', pl: 'jechać', ex: 'Wir fuhren mit der Fähre.' },
+  { id: 'fc-v6', deck: 'verben', de: 'sehen – sah – hat gesehen', pl: 'widzieć', ex: 'Hast du den Seehund gesehen?' },
+  { id: 'fc-v7', deck: 'verben', de: 'laufen – lief – ist gelaufen', pl: 'biec', ex: 'Der Hund lief über die Wiese.' },
+  { id: 'fc-v8', deck: 'verben', de: 'finden – fand – hat gefunden', pl: 'znaleźć', ex: 'Sie hat den Schlüssel gefunden.' },
+  { id: 'fc-v9', deck: 'verben', de: 'fliegen – flog – ist geflogen', pl: 'lecieć', ex: 'Die Elster flog zum Nest.' },
+  { id: 'fc-v10', deck: 'verben', de: 'nehmen – nahm – hat genommen', pl: 'wziąć / brać', ex: 'Tom nahm seinen Regenschirm mit.' },
+
+  // === REDEWENDUNGEN (Heft Lesen 4!) ===
+  { id: 'fc-r1', deck: 'redewendungen', de: 'die Daumen drücken', pl: 'trzymać kciuki (życzyć powodzenia)', ex: 'Ich drücke dir für den Test die Daumen!' },
+  { id: 'fc-r2', deck: 'redewendungen', de: 'Tomaten auf den Augen haben', pl: 'nie widzieć czegoś oczywistego', ex: 'Der Stift liegt direkt vor dir – hast du Tomaten auf den Augen?' },
+  { id: 'fc-r3', deck: 'redewendungen', de: 'Bärenhunger haben', pl: 'być strasznie głodnym (wilczy apetyt)', ex: 'Nach dem Sport habe ich Bärenhunger!' },
+  { id: 'fc-r4', deck: 'redewendungen', de: 'jemandem einen Bären aufbinden', pl: 'nabrać kogoś / opowiedzieć bajkę', ex: 'Das stimmt doch gar nicht – du bindest mir einen Bären auf!' },
+  { id: 'fc-r5', deck: 'redewendungen', de: 'ins Schwarze treffen', pl: 'trafić w dziesiątkę (mieć całkowitą rację)', ex: 'Mit dieser Antwort hast du ins Schwarze getroffen!' },
+  { id: 'fc-r6', deck: 'redewendungen', de: 'Schmetterlinge im Bauch haben', pl: 'mieć motyle w brzuchu', ex: 'Vor Aufregung hatte sie Schmetterlinge im Bauch.' },
+];
