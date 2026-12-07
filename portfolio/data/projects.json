@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-07T08:36:30.397Z",
+  "generatedAt": "2026-12-07T10:41:16.237Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 44,
-    "publishedCount": 44,
-    "unpublishedCount": 0,
+    "publishedCount": 43,
+    "unpublishedCount": 1,
     "thumbnailsCount": 44,
     "skippedDirectories": [
       {
@@ -1732,7 +1732,7 @@
       "folder": "nowe-projekty",
       "displayCode": "NOWE-PROJEKTY",
       "title": "Nowe projekty — katalog koncepcji",
-      "description": "Katalog 9 gotowych koncepcji stron i aplikacji: kreatywne studio, projekty firmowe, panel ERP, makieta czatu i generator treści.",
+      "description": "Katalog nowych koncepcji stron i aplikacji: studio kreatywne, projekty dla firm, ERP, chat i generator treści.",
       "url": "https://adrianmikigo-cloud.github.io/01/nowe-projekty/",
       "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/nowe-projekty",
       "thumbnail": "portfolio/thumbnails/nowe-projekty.webp",
@@ -1777,7 +1777,7 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "9 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "10 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -1875,25 +1875,30 @@
           ]
         },
         {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
           "name": "README.md",
           "type": "file",
           "sizeKB": 1
         }
       ],
       "stats": {
-        "htmlFiles": 9,
+        "htmlFiles": 10,
         "cssFiles": 1,
         "jsFiles": 1,
         "jsonFiles": 0,
-        "totalFiles": 14,
-        "totalSizeKB": 367,
-        "subpages": 9
+        "totalFiles": 15,
+        "totalSizeKB": 372,
+        "subpages": 10
       },
-      "status": "published",
-      "statusLabel": "Opublikowany",
-      "verifiedOnline": true,
-      "verificationMethod": "root-index-added",
-      "lastUpdated": "2026-12-04T20:10:17Z"
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-07T10:39:52Z"
     },
     {
       "folder": "open-knowledge-hub",
@@ -6862,7 +6867,7 @@
           "name": "js/",
           "type": "dir",
           "fileCount": 20,
-          "sizeKB": 498,
+          "sizeKB": 510,
           "children": [
             "app.js",
             "charts.js",
@@ -6878,7 +6883,7 @@
           "name": "tests/",
           "type": "dir",
           "fileCount": 1,
-          "sizeKB": 19,
+          "sizeKB": 22,
           "children": [
             "smoke.mjs"
           ]
@@ -6930,14 +6935,14 @@
         "jsFiles": 22,
         "jsonFiles": 1,
         "totalFiles": 32,
-        "totalSizeKB": 667,
+        "totalSizeKB": 681,
         "subpages": 1
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
-      "verificationMethod": "pages-build+source-tree",
-      "lastUpdated": "2026-12-07T08:06:38Z"
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-07T10:39:52Z"
     }
   ]
 }
