@@ -1,6 +1,6 @@
 # Plan trasy — Google Maps
 
-> Wygenerowano automatycznie: **2026-12-07T10:21:59.921Z**  
+> Wygenerowano automatycznie: **2026-12-07T10:23:46.048Z**  
 > Skan projektu: 732 plików → 497 rekordów adresowych → **24 unikalnych lokalizacji**
 > Pominięto 36 rekordów demonstracyjnych (fikcyjne dane).
 

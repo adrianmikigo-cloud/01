@@ -33,6 +33,7 @@ const DEFAULTS = {
   json: 'tools/route-planner/out/route.json',
   md: 'tools/route-planner/out/route.md',
   csv: 'tools/route-planner/out/route.csv',
+  html: 'tools/route-planner/index.html',
   demo: false, quiet: false,
 };
 
@@ -50,7 +51,8 @@ function parseArgs(argv) {
     else if (a === '--json') { args.json = next(); i += 1; }
     else if (a === '--md') { args.md = next(); i += 1; }
     else if (a === '--csv') { args.csv = next(); i += 1; }
-    else if (a === '--no-files') { args.json = null; args.md = null; args.csv = null; }
+    else if (a === '--html') { args.html = next(); i += 1; }
+    else if (a === '--no-files') { args.json = null; args.md = null; args.csv = null; args.html = null; }
     else if (a === '--demo') args.demo = true;
     else if (a === '--quiet') args.quiet = true;
   }
@@ -459,6 +461,11 @@ async function main() {
     fs.writeFileSync(path.resolve(PROJECT_ROOT, args.csv), toCsv(rows));
     if (!args.quiet) console.log(`[zapisano] ${args.csv}`);
   }
+  if (args.html) {
+    fs.mkdirSync(path.dirname(path.resolve(PROJECT_ROOT, args.html)), { recursive: true });
+    fs.writeFileSync(path.resolve(PROJECT_ROOT, args.html), renderHtml(report));
+    if (!args.quiet) console.log(`[zapisano] ${args.html}`);
+  }
   if (args.md) {
     fs.mkdirSync(path.dirname(path.resolve(PROJECT_ROOT, args.md)), { recursive: true });
     fs.writeFileSync(path.resolve(PROJECT_ROOT, args.md), renderMarkdown(report));
@@ -600,6 +607,178 @@ function renderMarkdown(report) {
   push('');
 
   return L.join('\n');
+}
+
+
+/* ------------------------------ strona HTML ------------------------------ */
+function esc(s) {
+  return String(s ?? '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
+}
+
+function renderHtml(report) {
+  const s = report.summary;
+  const cards = report.plans.map((plan) => {
+    const stops = plan.stops.map((stop) => `
+        <tr>
+          <td class="num">${stop.n}</td>
+          <td><strong>${esc(stop.address)}</strong><span class="city">${esc(stop.city)}</span></td>
+          <td class="num">${stop.km ?? '—'} km</td>
+          <td class="num">${stop.minutes != null ? `${stop.minutes} min` : '—'}</td>
+          <td><span class="tag ${stop.level === 'exact' && !stop.geocoded ? 'ok' : 'warn'}">${esc(levelLabel(stop))}</span></td>
+          <td><a href="${esc(stop.maps)}" target="_blank" rel="noopener">mapa ↗</a></td>
+        </tr>`).join('');
+
+    const links = plan.mainUrl
+      ? `<a class="btn primary" href="${esc(plan.mainUrl)}" target="_blank" rel="noopener">▶ Otwórz całą trasę</a>`
+      : `<p class="note">Trasa ma ${pointsLabel(plan.stops.length + 2)} — Google Maps przyjmuje maks. ${GMAPS_MAX_WAYPOINTS} waypointów. Użyj sekcji poniżej; są ciągłe.</p>`;
+
+    const sections = plan.sections.map((sec) => `
+        <a class="btn" href="${esc(sec.url)}" target="_blank" rel="noopener">sekcja ${plan.index}.${sec.index} — ${esc(sectionLabel(sec))}</a>`).join('');
+
+    const days = plan.days.map((day) => `
+        <tr>
+          <td>${plan.index}.${day.index}</td>
+          <td class="num">${day.count}</td>
+          <td class="num">${day.km} km</td>
+          <td class="num">${formatDuration(day.driveMinutes)}</td>
+          <td class="num">${formatDuration(day.totalMinutes)}</td>
+          <td>${day.sections.map((sec) => `<a href="${esc(sec.url)}" target="_blank" rel="noopener">cz. ${sec.index}</a>`).join(' · ')}</td>
+        </tr>`).join('');
+
+    return `
+      <section class="card">
+        <header>
+          <h2>Sekcja ${plan.index} — ${esc(plan.region)}</h2>
+          <p class="meta">${stopsLabel(plan.stops.length)} · ${plan.closed.km} km · ${formatDuration(plan.closed.driveMinutes)} jazdy</p>
+        </header>
+        <div class="actions">${links}</div>
+        <table>
+          <thead><tr><th>#</th><th>Adres</th><th>Odcinek</th><th>Czas</th><th>Pozycja</th><th></th></tr></thead>
+          <tbody>${stops}</tbody>
+        </table>
+        ${plan.sections.length > 1 ? `<h3>Linki sekcji</h3><div class="actions">${sections}</div>` : ''}
+        <h3>Plan dni</h3>
+        <table>
+          <thead><tr><th>Dzień</th><th>Przystanki</th><th>Km</th><th>Jazda</th><th>Jazda + obsługa</th><th>Linki</th></tr></thead>
+          <tbody>${days}</tbody>
+        </table>
+      </section>`;
+  }).join('');
+
+  const verify = report.locations.filter((l) => !l.verified || l.geocoded).map((l) => `
+      <li><strong>${esc(l.address || l.name)}</strong><span>${esc(l.geocodeNote || l.note || 'brak potwierdzonych współrzędnych')}</span><em>${esc((l.sources || [])[0] || '—')}</em></li>`).join('');
+
+  const stopsCsv = report.plans.flatMap((p) => p.stops.map((st) => ({
+    sekcja: p.index, lp: st.n, adres: st.address, miasto: st.city, km: st.km, mapa: st.maps,
+  })));
+
+  return `<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan trasy — Google Maps</title>
+<meta name="description" content="Automatyczny planer trasy: ${s.stops} przystanków, ${s.totalKm} km, ${s.sections} sekcje.">
+<style>
+  :root{--bg:#0b0f14;--card:#121922;--line:#22303d;--txt:#e8eef4;--dim:#93a4b5;--acc:#4da3ff;--warn:#f0b429;--ok:#3ecf8e}
+  @media (prefers-color-scheme:light){:root{--bg:#f6f8fa;--card:#fff;--line:#dde3ea;--txt:#0e1720;--dim:#5d6b7a}}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font:15px/1.55 ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .wrap{max-width:1080px;margin:0 auto;padding:32px 20px 64px}
+  h1{font-size:clamp(24px,4vw,38px);margin:0 0 8px;letter-spacing:-.02em}
+  h2{font-size:19px;margin:0}
+  h3{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:var(--dim);margin:24px 0 10px}
+  .lede{color:var(--dim);margin:0 0 24px}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:0 0 28px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+  .kpi b{display:block;font-size:22px;letter-spacing:-.01em}
+  .kpi span{color:var(--dim);font-size:12px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;margin:0 0 20px}
+  .card header{border-bottom:1px solid var(--line);padding-bottom:12px;margin-bottom:14px}
+  .meta{color:var(--dim);margin:6px 0 0;font-size:13px}
+  .actions{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+  .btn{display:inline-block;padding:9px 14px;border-radius:9px;border:1px solid var(--line);color:var(--txt);text-decoration:none;font-size:13px;font-weight:600}
+  .btn:hover{border-color:var(--acc)}
+  .btn.primary{background:var(--acc);border-color:var(--acc);color:#06121f}
+  table{width:100%;border-collapse:collapse;font-size:13.5px}
+  th,td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:600}
+  td.num{white-space:nowrap;font-variant-numeric:tabular-nums}
+  .city{display:block;color:var(--dim);font-size:12px}
+  .tag{display:inline-block;padding:2px 8px;border-radius:999px;font-size:11px;font-weight:700;white-space:nowrap}
+  .tag.ok{background:rgba(62,207,142,.14);color:var(--ok)}
+  .tag.warn{background:rgba(240,180,41,.14);color:var(--warn)}
+  .note{color:var(--dim);font-size:13px;margin:0}
+  a{color:var(--acc)}
+  ul.verify{list-style:none;padding:0;margin:0}
+  ul.verify li{border-bottom:1px solid var(--line);padding:10px 0;display:grid;gap:2px}
+  ul.verify span{color:var(--warn);font-size:13px}
+  ul.verify em{color:var(--dim);font-size:12px;font-style:normal}
+  details{margin-top:12px}
+  summary{cursor:pointer;color:var(--dim)}
+  footer{color:var(--dim);font-size:12px;border-top:1px solid var(--line);padding-top:16px;margin-top:8px}
+  .honest{border-left:3px solid var(--warn);padding-left:14px}
+  .honest li{margin:6px 0;color:var(--dim);font-size:13.5px}
+  @media print{body{background:#fff;color:#000}.btn,.tag{display:none}.card{break-inside:avoid;border-color:#ccc}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h1>Plan trasy — Google Maps</h1>
+  <p class="lede">Wygenerowano ${esc(report.generatedAt)} · skan ${report.scan.files} plików → ${report.scan.addressRecords} rekordów adresowych → ${s.locations} unikalnych lokalizacji${report.scan.ignoredDemo ? ` (pominięto ${report.scan.ignoredDemo} DEMO)` : ''}.</p>
+
+  <div class="kpis">
+    <div class="kpi"><b>${s.stops}</b><span>przystanków</span></div>
+    <div class="kpi"><b>${s.totalKm} km</b><span>pętla z powrotem do bazy</span></div>
+    <div class="kpi"><b>${formatDuration(s.totalDriveMinutes)}</b><span>jazdy przy ${report.options.speedKmh} km/h</span></div>
+    <div class="kpi"><b>${s.sections}</b><span>sekcje · ${s.mapsLinks} linki Maps</span></div>
+    <div class="kpi"><b>${s.toVerify}</b><span>adresy do weryfikacji</span></div>
+  </div>
+
+  <section class="card">
+    <header>
+      <h2>Start / baza</h2>
+      <p class="meta">${esc(report.base.label)}${report.base.lat != null ? ` · ${report.base.lat.toFixed(5)}, ${report.base.lng.toFixed(5)}` : ''}</p>
+    </header>
+    <p class="note">${report.base.assumed
+      ? 'W danych nie ma punktu startowego — baza wybrana automatycznie jako środek największego skupiska przystanków (mediana dystansu do 3 najbliższych sąsiadów).'
+      : 'Punkt startowy podany ręcznie (parametr <code>--start</code>).'}</p>
+    <h3>Warianty trasy</h3>
+    <table>
+      <thead><tr><th>Wariant</th><th>Dystans</th><th>Uwagi</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Pętla</strong> (wybrana)</td><td class="num">${s.totalKm} km</td><td>powrót do bazy, optymalizacja NN + 2-opt</td></tr>
+        <tr><td>Otwarta (bez powrotu)</td><td class="num">${s.openKm} km</td><td>gdy dzień kończy się w ostatnim punkcie</td></tr>
+        <tr><td>Kolejność źródłowa</td><td class="num">${s.sourceOrderKm} km</td><td>zysk z optymalizacji: ${Math.max(0, s.sourceOrderKm - s.totalKm)} km</td></tr>
+      </tbody>
+    </table>
+  </section>
+
+  ${cards}
+
+  <section class="card">
+    <header><h2>Adresy do ręcznej weryfikacji</h2><p class="meta">${s.toVerify} pozycji — niepełny adres lub przybliżona pozycja. Nie zostały pominięte.</p></header>
+    <ul class="verify">${verify}</ul>
+  </section>
+
+  <section class="card">
+    <h2>Czego nie da się offline</h2>
+    <ul class="honest">
+      <li>Geokodowanie (Google Geocoding API) było niemożliwe — współrzędne pochodzą wyłącznie z plików projektu.</li>
+      <li>Dystanse i czasy nie pochodzą z Google Directions — km to linia prosta × 1,26, czas = km / prędkość.</li>
+      <li>Linki <code>google.com/maps/dir/?api=1</code> działają w przeglądarce — tam Google przelicza realne drogi i ruch.</li>
+    </ul>
+  </section>
+
+  <details>
+    <summary>Dane w formacie CSV (do arkusza)</summary>
+    <pre style="overflow:auto;font-size:12px">${esc('sekcja;lp;adres;miasto;km;mapa\n' + stopsCsv.map((r) => [r.sekcja, r.lp, r.adres, r.miasto, r.km, r.mapa].join(';')).join('\n'))}</pre>
+  </details>
+
+  <footer>Wygenerowane przez <code>tools/route-planner/cli.mjs</code> · kolejność: NN + 2-opt (silnik www34/js/route-plan.js) · limit Google Maps: ${GMAPS_MAX_WAYPOINTS} waypointów.</footer>
+</div>
+</body>
+</html>`;
 }
 
 main().catch((err) => {
