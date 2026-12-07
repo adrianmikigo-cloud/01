@@ -2,7 +2,7 @@
    www34 — Service Worker (tryb offline PWA dla pracy przedstawiciela w terenie)
    ========================================================================== */
 
-const CACHE_NAME = 'handlowiec-pro-www34-v2';
+const CACHE_NAME = 'handlowiec-pro-www34-v3';
 const SHELL_ASSETS = [
   './',
   './index.html',

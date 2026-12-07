@@ -87,6 +87,7 @@ for (const cf of cssFiles) {
 const swSrc = read('sw.js');
 const swAssets = [...swSrc.matchAll(/'\.\/([^']*)'/g)].map((m) => m[1]).filter(Boolean);
 check(swAssets.length >= 20, `sw.js cachuje >= 20 zasobów (jest ${swAssets.length})`);
+check(swSrc.includes("handlowiec-pro-www34-v3"), 'zmiana planera podbija wersję cache Service Workera');
 for (const asset of swAssets) {
   check(fs.existsSync(path.join(ROOT, asset)), `sw.js zasób istnieje: ./${asset}`);
 }
@@ -204,6 +205,21 @@ check(optRes.ordered[0].clientId === 'near', 'TSP wybiera najpierw najbliższy p
 check(optRes.ordered[1].clientId === 'mid', 'TSP wybiera jako drugi punkt pośredni (Pruszcz)');
 check(optRes.afterKm <= optRes.beforeKm, `TSP skraca lub zachowuje dystans (${optRes.beforeKm} -> ${optRes.afterKm} km)`);
 
+const autoSlots = utils.buildAutoVisitSchedule(
+  ['Adres 1', '', 'Adres 2', 'Adres 3', 'Adres 4', 'Adres 5'],
+  { startTime: '09:00', durationMin: 45, travelBufferMin: 20 },
+);
+check(autoSlots.length === 5, 'planer pomija puste wiersze i tworzy 5 terminów');
+check(autoSlots.map((slot) => slot.time).join(',') === '09:00,10:05,11:10,12:15,13:20', 'planer automatycznie rozstawia wizyty z buforem dojazdu');
+check(autoSlots[4].endTime === '14:05', 'planer pokazuje godzinę zakończenia ostatniej wizyty');
+let scheduleOverflowRejected = false;
+try {
+  utils.buildAutoVisitSchedule(['Adres 1', 'Adres 2'], { startTime: '23:00', durationMin: 60, travelBufferMin: 20 });
+} catch (error) {
+  scheduleOverflowRejected = error instanceof RangeError;
+}
+check(scheduleOverflowRejected, 'planer odrzuca serię, która wykracza poza koniec dnia');
+
 /* --------------------------------------------------------------------------
    4. Uruchomienie pełnej aplikacji i render wszystkich 11 widoków
    -------------------------------------------------------------------------- */
@@ -230,6 +246,30 @@ for (const r of routes) {
   check(main.innerHTML.trim().length > 200, `widok #/${r} wyrenderował treść (${main.innerHTML.length} znaków)`);
   check(!main.textContent.includes('NaN'), `widok #/${r} nie zawiera NaN`);
   check(!main.textContent.includes('undefined'), `widok #/${r} nie zawiera undefined`);
+}
+
+section('4a. Planowanie serii adresów i automatyczne sloty');
+await navigate('#/trasa');
+main.querySelector('[data-act="bulk-plan"]')?.click();
+const bulkForm = document.querySelector('#bulk-route-form');
+check(Boolean(bulkForm), 'przycisk „Zaplanuj serię” otwiera planer adresów');
+if (bulkForm) {
+  const batchDate = utils.addDays(utils.todayISO(), 30);
+  bulkForm.elements.addresses.value = [1, 2, 3, 4, 5].map((n) => `Testowa ${n}, 00-00${n} Nowe Miasto`).join('\n');
+  bulkForm.elements.date.value = batchDate;
+  bulkForm.elements.startTime.value = '09:00';
+  bulkForm.dispatchEvent(new dom.window.Event('input', { bubbles: true }));
+  check(document.querySelector('#br-preview')?.textContent.includes('13:20'), 'podgląd pokazuje automatyczne terminy dla pięciu adresów');
+  bulkForm.dispatchEvent(new dom.window.Event('submit', { bubbles: true, cancelable: true }));
+  const plannedBatch = store.getVisitsByDate(batchDate);
+  check(plannedBatch.length === 5, `zapisano pięć przystanków (jest ${plannedBatch.length})`);
+  check(plannedBatch.map((visit) => visit.time).join(',') === '09:00,10:05,11:10,12:15,13:20', 'zapisane przystanki dostały kolejne automatyczne godziny');
+  check(plannedBatch.every((visit) => visit.address && !visit.clientId), 'ręcznie wklejone adresy są przechowane jako przystanki bez klienta');
+  await navigate('#/trasa');
+  const routeDate = main.querySelector('#route-date-pick');
+  routeDate.value = batchDate;
+  routeDate.dispatchEvent(new dom.window.Event('change', { bubbles: true }));
+  check(main.textContent.includes('Przystanek 1') && main.textContent.includes('Testowa 5'), 'widok trasy czytelnie pokazuje zapisane adresy niezależne od klienta');
 }
 
 /* --------------------------------------------------------------------------

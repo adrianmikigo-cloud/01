@@ -4,8 +4,8 @@
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 44,
-    "publishedCount": 42,
-    "unpublishedCount": 2,
+    "publishedCount": 44,
+    "unpublishedCount": 0,
     "thumbnailsCount": 44,
     "skippedDirectories": [
       {
@@ -1731,14 +1731,14 @@
     {
       "folder": "nowe-projekty",
       "displayCode": "NOWE-PROJEKTY",
-      "title": "ONE — przestrzeń na pomysły",
-      "description": "Koncepcja nowej minimalistycznej strony kreatywnego studia.",
+      "title": "Nowe projekty — katalog koncepcji",
+      "description": "Katalog 9 gotowych koncepcji stron i aplikacji: kreatywne studio, projekty firmowe, panel ERP, makieta czatu i generator treści.",
       "url": "https://adrianmikigo-cloud.github.io/01/nowe-projekty/",
       "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/nowe-projekty",
       "thumbnail": "portfolio/thumbnails/nowe-projekty.webp",
       "thumbnailFallback": "portfolio/thumbnails/nowe-projekty.jpg",
       "hasThumbnail": true,
-      "entryFile": "1/index.html",
+      "entryFile": "index.html",
       "redirectTarget": null,
       "technologies": [
         "HTML5",
@@ -1889,10 +1889,10 @@
         "totalSizeKB": 367,
         "subpages": 9
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "root-index-added",
       "lastUpdated": "2026-12-04T20:10:17Z"
     },
     {
@@ -6933,10 +6933,10 @@
         "totalSizeKB": 667,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "pages-build+source-tree",
       "lastUpdated": "2026-12-07T08:06:38Z"
     }
   ]

@@ -183,6 +183,43 @@ export function addMinutesToHM(hm, minutes) {
   return `${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}`;
 }
 
+/** Układa kolejne adresy w automatyczne sloty wizyt, bez zawijania po północy. */
+export function buildAutoVisitSchedule(addresses, {
+  startTime = '09:00', durationMin = 45, travelBufferMin = 20,
+} = {}) {
+  const stops = (Array.isArray(addresses) ? addresses : [])
+    .map((address) => String(address || '').trim())
+    .filter(Boolean);
+  if (!stops.length) throw new RangeError('Dodaj co najmniej jeden adres.');
+
+  const match = /^(\d{2}):(\d{2})$/.exec(String(startTime));
+  if (!match || Number(match[1]) > 23 || Number(match[2]) > 59) {
+    throw new RangeError('Podaj prawidłową godzinę rozpoczęcia.');
+  }
+  const duration = Number(durationMin);
+  const buffer = Number(travelBufferMin);
+  if (!Number.isInteger(duration) || duration < 15 || duration > 240) {
+    throw new RangeError('Czas wizyty musi wynosić 15–240 minut.');
+  }
+  if (!Number.isInteger(buffer) || buffer < 0 || buffer > 180) {
+    throw new RangeError('Przerwa na dojazd musi wynosić 0–180 minut.');
+  }
+
+  let cursor = Number(match[1]) * 60 + Number(match[2]);
+  return stops.map((address, index) => {
+    const end = cursor + duration;
+    if (end >= 24 * 60) throw new RangeError('Plan wykracza poza koniec dnia. Wybierz wcześniejszą godzinę lub krótsze wizyty.');
+    const time = `${String(Math.floor(cursor / 60)).padStart(2, '0')}:${String(cursor % 60).padStart(2, '0')}`;
+    const endTime = `${String(Math.floor(end / 60) % 24).padStart(2, '0')}:${String(end % 60).padStart(2, '0')}`;
+    const slot = { address, index, time, endTime, durationMin: duration };
+    cursor = end + buffer;
+    if (index < stops.length - 1 && cursor >= 24 * 60) {
+      throw new RangeError('Brakuje czasu na zaplanowanie wszystkich adresów w tym dniu.');
+    }
+    return slot;
+  });
+}
+
 export function escapeHtml(value) {
   return String(value ?? '')
     .replace(/&/g, '&amp;')
@@ -413,7 +450,7 @@ export function visitsToICS(visits, clientsById, repName = 'Przedstawiciel') {
   const lookup = (id) => (clientsById instanceof Map ? clientsById.get(id) : clientsById?.[id]);
   const events = visits.map((v) => {
     const c = lookup(v.clientId);
-    const summary = `Wizyta: ${c ? c.name : 'Klient'} — ${v.purpose || 'spotkanie handlowe'}`;
+    const summary = `Wizyta: ${c ? c.name : (v.stopName || 'Przystanek')} — ${v.purpose || 'spotkanie handlowe'}`;
     const location = v.address || (c ? [c.street, [c.postal, c.city].filter(Boolean).join(' ')].filter(Boolean).join(', ') : '');
     const descParts = [
       `Cel: ${v.purpose || '—'}`,

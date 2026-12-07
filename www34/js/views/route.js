@@ -12,7 +12,7 @@ import {
   formatDateShort, formatElapsed, formatPLN, icon, mapsUrl, scoreTone,
   telHref, todayISO, visitsToICS, weekdayShort,
 } from '../utils.js';
-import { openClientDetail, openVisitForm, openVisitReport } from '../forms.js';
+import { openBulkVisitPlanner, openClientDetail, openVisitForm, openVisitReport } from '../forms.js';
 import { showToast } from '../modals.js';
 
 const ui = {
@@ -76,6 +76,7 @@ export function renderRoute(root) {
         <div class="view-toolbar__group">
           <button type="button" class="btn btn--soft btn--sm" data-act="optimize" title="Ułóż najkrótszą kolejność GPS (Nearest-Neighbor)">${icon('spark')} Optymalizuj GPS</button>
           <button type="button" class="btn btn--secondary btn--sm" data-act="autogenerate" title="Dobierz priorytetowe punkty">${icon('route')} Auto-trasa</button>
+          <button type="button" class="btn btn--soft btn--sm" data-act="bulk-plan" title="Wklej kilka adresów — system przydzieli terminy">${icon('spark')} Zaplanuj serię</button>
           ${fullRouteHref ? `<a class="btn btn--secondary btn--sm" href="${escapeHtml(fullRouteHref)}" target="_blank" rel="noopener noreferrer">${icon('nav')} Mapy</a>` : ''}
           <button type="button" class="btn btn--secondary btn--sm" data-act="export-ics">${icon('calendar')} .ics</button>
           <button type="button" class="btn btn--primary" data-act="add-visit">${icon('plus')} Dodaj wizytę</button>
@@ -132,9 +133,9 @@ export function renderRoute(root) {
                         ${v.km ? `<span class="tiny muted">${icon('car', 'icon icon--sm')} ${v.km} km</span>` : ''}
                       </div>
                       <h3 class="stop-card__name">
-                        <button type="button" style="background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left" data-act="client" data-id="${v.clientId}">
-                          ${escapeHtml(c?.name || dom.terminology.clientLabel)}
-                        </button>
+                        ${c
+                          ? `<button type="button" style="background:none;border:0;padding:0;color:inherit;font:inherit;text-align:left" data-act="client" data-id="${escapeHtml(v.clientId)}">${escapeHtml(c.name)}</button>`
+                          : `<span>${escapeHtml(v.stopName || 'Przystanek')}</span>`}
                       </h3>
                       <p class="small muted">${icon('pin', 'icon icon--sm')} ${escapeHtml(addr || 'Brak adresu')}${c?.contactPerson ? ` · ${escapeHtml(c.contactPerson)}` : ''}</p>
                     </div>
@@ -160,8 +161,8 @@ export function renderRoute(root) {
                     ${isLive ? `<button type="button" class="btn btn--sm btn--success" data-act="report" data-id="${v.id}">${icon('check')} Zakończ i raportuj</button>` : ''}
                     ${isDone ? `<button type="button" class="btn btn--sm btn--secondary" data-act="report" data-id="${v.id}">${icon('edit')} Edytuj raport</button>` : ''}
                     ${isCancelled ? `<button type="button" class="btn btn--sm btn--secondary" data-act="restore" data-id="${v.id}">Przywróć</button>` : ''}
-                    ${!isCancelled ? `<a class="btn btn--sm btn--soft" href="#/audyt?clientId=${encodeURIComponent(v.clientId)}&visitId=${encodeURIComponent(v.id)}">${icon('audit')} Audyt</a>` : ''}
-                    ${!isCancelled ? `<a class="btn btn--sm btn--secondary" href="#/katalog?clientId=${encodeURIComponent(v.clientId)}">${icon('cart')} Oferta</a>` : ''}
+                    ${!isCancelled && c ? `<a class="btn btn--sm btn--soft" href="#/audyt?clientId=${encodeURIComponent(v.clientId)}&visitId=${encodeURIComponent(v.id)}">${icon('audit')} Audyt</a>` : ''}
+                    ${!isCancelled && c ? `<a class="btn btn--sm btn--secondary" href="#/katalog?clientId=${encodeURIComponent(v.clientId)}">${icon('cart')} Oferta</a>` : ''}
                     ${addr && !isCancelled ? `<a class="btn btn--sm btn--ghost" href="${escapeHtml(mapsUrl(addr))}" target="_blank" rel="noopener noreferrer">${icon('nav')} Nawiguj</a>` : ''}
                     ${c?.phone && !isCancelled ? `<a class="btn btn--sm btn--ghost" href="${escapeHtml(telHref(c.phone))}">${icon('phone')} Zadzwoń</a>` : ''}
                   </div>
@@ -198,6 +199,7 @@ export function renderRoute(root) {
     if (!btn) return;
     const { act, id } = btn.dataset;
     if (act === 'add-visit') openVisitForm(null, { date: ui.selectedDate });
+    else if (act === 'bulk-plan') openBulkVisitPlanner({ date: ui.selectedDate });
     else if (act === 'edit') openVisitForm(id);
     else if (act === 'client') openClientDetail(id);
     else if (act === 'up') moveVisit(id, -1);
