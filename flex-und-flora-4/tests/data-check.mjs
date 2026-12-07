@@ -6,23 +6,30 @@ import { fileURLToPath } from 'node:url';
 import { HEFTE, STRATEGIES, BADGES, SELF_CHECK_ITEMS } from '../js/data/hefte.js';
 import { SPRACHE_UNITS } from '../js/data/sprache.js';
 import { SCHREIBEN_UNITS, DIKTAT_ITEMS } from '../js/data/schreiben.js';
+import { MATHE_UNITS, UNIT_CONVERSIONS } from '../js/data/mathe.js';
 import { LESEN_TEXTS } from '../js/data/lesen.js';
 import { HAIKU_EXAMPLES, ANLEITUNG_CHALLENGE } from '../js/data/texte.js';
 import { FLASHCARD_DECKS, FLASHCARDS } from '../js/data/fiszki.js';
 import { countWordSyllables, countLineSyllables } from '../js/core/syllables.js';
 import { computeSpellingDiff, normalizeAnswer } from '../js/core/diff.js';
+import {
+  numberToGerman,
+  formatDeNumber,
+  normalizeMathAnswer,
+  generateKopfrechnen,
+} from '../js/core/math-utils.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
 
 // 1. Metadata sanity
-assert.equal(HEFTE.length, 4, 'Expected 4 Themenhefte');
+assert.equal(HEFTE.length, 4, 'Expected 4 Deutsch Themenhefte');
 assert.equal(STRATEGIES.length, 5, 'Expected 5 Rechtschreib-Fächer strategies');
-assert.ok(BADGES.length >= 8, 'Expected at least 8 badges');
-assert.equal(SELF_CHECK_ITEMS.length, 12, 'Expected 12 self-check items');
+assert.ok(BADGES.length >= 11, 'Expected at least 11 badges (incl. Mathe)');
+assert.equal(SELF_CHECK_ITEMS.length, 16, 'Expected 16 self-check items (12 Deutsch + 4 Mathe)');
 
-// 2. Units & Exercises integrity
-const allUnits = [...SPRACHE_UNITS, ...SCHREIBEN_UNITS];
+// 2. Units & Exercises integrity (Deutsch + Mathe)
+const allUnits = [...SPRACHE_UNITS, ...SCHREIBEN_UNITS, ...MATHE_UNITS];
 const seenUnitIds = new Set();
 const seenExIds = new Set();
 let totalExercises = 0;
@@ -135,6 +142,47 @@ assert.ok(diff.some((d) => d.type === 'bad' && d.ch === 's'));
 assert.equal(normalizeAnswer('  Brücke  '), 'Brücke');
 assert.equal(normalizeAnswer('  Brücke  ', { caseSensitive: false }), 'brücke');
 
+// 8. Mathematik 4 units, conversions & math-utils
+assert.equal(MATHE_UNITS.length, 6, 'Expected 6 Mathematik 4 units');
+assert.equal(UNIT_CONVERSIONS.length, 4, 'Expected 4 unit conversion categories');
+for (const cat of UNIT_CONVERSIONS) {
+  assert.ok(cat.units.some((u) => u.key === cat.defaultUnit), `Invalid defaultUnit in ${cat.id}`);
+  assert.ok(cat.units.every((u) => Number.isFinite(u.factor) && u.factor > 0), `Invalid factor in ${cat.id}`);
+}
+
+assert.equal(numberToGerman(0), 'null');
+assert.equal(numberToGerman(1), 'eins');
+assert.equal(numberToGerman(21), 'einundzwanzig');
+assert.equal(numberToGerman(105), 'einhundertfünf');
+assert.equal(numberToGerman(1000), 'eintausend');
+assert.equal(numberToGerman(1001), 'eintausendeins');
+assert.equal(numberToGerman(345208), 'dreihundertfünfundvierzigtausendzweihundertacht');
+assert.equal(numberToGerman(1000000), 'eine Million');
+
+assert.equal(formatDeNumber(345208), '345 208');
+assert.equal(formatDeNumber(1000000), '1 000 000');
+
+assert.equal(normalizeMathAnswer(' 12 500 '), '12500');
+assert.equal(normalizeMathAnswer('12.500'), '12500');
+assert.equal(normalizeMathAnswer('1.000.000'), '1000000');
+assert.equal(normalizeMathAnswer('3,50'), '3,50');
+
+for (const mode of ['addsub', 'mul', 'div', 'pvs', 'mix']) {
+  for (const lvl of [1, 2, 3]) {
+    const qs = generateKopfrechnen(mode, lvl, 10);
+    assert.equal(qs.length, 10, `Expected 10 questions for ${mode}/${lvl}`);
+    for (const q of qs) {
+      assert.ok(typeof q.expr === 'string' && q.expr.length > 0, `Empty expr in ${mode}/${lvl}`);
+      assert.ok(typeof q.tts === 'string' && q.tts.length > 0, `Empty tts in ${mode}/${lvl}`);
+      assert.ok(Number.isInteger(q.answer) && q.answer >= 0, `Non-integer or negative answer ${q.answer} for "${q.expr}"`);
+      assert.ok(typeof q.tip === 'string' && q.tip.length > 0, `Empty tip in ${mode}/${lvl}`);
+    }
+  }
+}
+
+const matheFlashcards = FLASHCARDS.filter((c) => c.deck === 'mathe');
+assert.ok(matheFlashcards.length >= 16, `Expected >= 16 math flashcards, got ${matheFlashcards.length}`);
+
 console.log(
-  `✓ ALL CHECKS PASSED: ${allUnits.length} units, ${totalExercises} exercises, ${DIKTAT_ITEMS.length} diktat items, ${LESEN_TEXTS.length} reading texts (${totalReadingQ} questions), ${FLASHCARDS.length} flashcards.`
+  `✓ ALL CHECKS PASSED: ${allUnits.length} units (${MATHE_UNITS.length} Mathe), ${totalExercises} exercises, ${DIKTAT_ITEMS.length} diktat items, ${LESEN_TEXTS.length} reading texts (${totalReadingQ} questions), ${FLASHCARDS.length} flashcards (${matheFlashcards.length} Mathe).`
 );

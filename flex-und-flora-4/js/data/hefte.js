@@ -159,6 +159,20 @@ export const BADGES = [
     check: (st) => st.diagnoseHistory.some((h) => h.pct >= 70),
   },
   {
+    id: 'mathe-pro',
+    titleDe: 'Rechen-Profi',
+    titlePl: 'Mistrz matematyki',
+    descPl: 'Ukończ min. 3 działy w Mathematik 4.',
+    check: (st) => Object.keys(st.units).filter((k) => k.startsWith('ma-') && st.units[k].stars >= 1).length >= 3,
+  },
+  {
+    id: 'kopfrechnen-blitz',
+    titleDe: 'Kopfrechnen-Blitz',
+    titlePl: 'Błyskawica obliczeń',
+    descPl: 'Ukończ przynajmniej jedną serię Kopfrechnen-Blitz.',
+    check: (st) => (st.stats.kopfrechnenDone || 0) >= 1,
+  },
+  {
     id: 'stars-50',
     titleDe: 'Goldene Schatzkiste',
     titlePl: 'Złota skrzynia (50 ★)',
@@ -180,4 +194,8 @@ export const SELF_CHECK_ITEMS = [
   { id: 'sc-10', heft: 'lesen', de: 'Ich kann Tabellen, Fabeln und digitale Nachrichten kritisch lesen.', pl: 'Potrafię czytać tabele, rozumieć morał bajki i sprawdzać wiadomości w sieci.' },
   { id: 'sc-11', heft: 'texte', de: 'Ich kann ein Haiku (5–7–5 Silben) und eine Anleitung schreiben.', pl: 'Potrafię napisać Haiku (5-7-5 sylab) oraz instrukcję krok po kroku.' },
   { id: 'sc-12', heft: 'texte', de: 'Ich überarbeite meine Texte mit dem Überarbeitungskreis.', pl: 'Sprawdzam i poprawiam swój tekst (wielkie litery, kropki, ciekawe czasowniki).' },
+  { id: 'sc-13', heft: 'mathe', de: 'Ich lese, schreibe und runde Zahlen bis 1 000 000 (Stellenwerttafel).', pl: 'Czytam, zapisuję i zaokrąglam liczby do 1 000 000 (tabela pozycyjna).' },
+  { id: 'sc-14', heft: 'mathe', de: 'Ich kann sicher addieren, subtrahieren, multiplizieren und dividieren (Punkt vor Strich).', pl: 'Dodaję, odejmuję, mnożę i dzielę oraz pamiętam o kolejności działań.' },
+  { id: 'sc-15', heft: 'mathe', de: 'Ich erkenne parallel, senkrecht (90°), Körper und berechne Umfang & Flächeninhalt.', pl: 'Rozpoznaję proste równoległe, prostopadłe, bryły oraz liczę obwód i pole.' },
+  { id: 'sc-16', heft: 'mathe', de: 'Ich rechne Größen um (km/m/cm, t/kg/g, l/ml, h/min) und verstehe einfache Brüche.', pl: 'Przeliczam jednostki miary, masy, pojemności i czasu oraz proste ułamki.' },
 ];

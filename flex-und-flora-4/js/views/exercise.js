@@ -4,9 +4,11 @@ import { icons, escapeHtml, renderNiveau, renderPlHint } from '../core/icons.js'
 import { speakGerman, stopSpeaking } from '../core/speech.js';
 import { playCorrect, playWrong, playFanfare } from '../core/sound.js';
 import { computeSpellingDiff, normalizeAnswer } from '../core/diff.js';
+import { normalizeMathAnswer } from '../core/math-utils.js';
 import { recordAnswer } from '../core/store.js';
 
 const UMLAUTS = ['ä', 'ö', 'ü', 'ß', 'Ä', 'Ö', 'Ü'];
+const NUM_KEYS = ['0', '1', '2', '3', '4', '5', '6', '7', '8', '9', ',', ':'];
 
 function formatSentence(raw) {
   const escaped = escapeHtml(raw || '');
@@ -119,6 +121,7 @@ export function mountExerciseSession(container, config) {
       bodyHtml = `
         <h2 class="quiz-prompt">${escapeHtml(item.promptDe)}</h2>
         ${renderPlHint(item.promptPl)}
+        ${item.svg ? `<div class="math-svg-box">${item.svg}</div>` : ''}
         ${item.sentence ? `
           <div class="quiz-sentence">
             <span>${formatSentence(item.sentence)}</span>
@@ -142,9 +145,11 @@ export function mountExerciseSession(container, config) {
         </div>
       `;
     } else if (item.type === 'input') {
+      const isNum = Boolean(item.numeric);
       bodyHtml = `
         <h2 class="quiz-prompt">${escapeHtml(item.promptDe)}</h2>
         ${renderPlHint(item.promptPl)}
+        ${item.svg ? `<div class="math-svg-box">${item.svg}</div>` : ''}
         ${item.sentence ? `
           <div class="quiz-sentence">
             <span>${formatSentence(item.sentence)}</span>
@@ -157,6 +162,7 @@ export function mountExerciseSession(container, config) {
             id="quizTextInput"
             class="answer-input"
             type="text"
+            ${isNum ? 'inputmode="decimal"' : ''}
             autocomplete="off"
             autocorrect="off"
             autocapitalize="off"
@@ -165,10 +171,20 @@ export function mountExerciseSession(container, config) {
             value="${escapeHtml(session.userAnswer)}"
             ${session.answered ? 'disabled' : ''}
           />
-          <div class="umlaut-bar" aria-label="Niemieckie znaki specjalne">
-            <span class="umlaut-bar__lbl">Zeichen DE:</span>
-            ${UMLAUTS.map((u) => `<button type="button" class="umlaut-key" data-umlaut="${u}" ${session.answered ? 'disabled' : ''}>${u}</button>`).join('')}
-          </div>
+          ${isNum
+            ? `
+              <div class="umlaut-bar" aria-label="Cyfry i znaki matematyczne">
+                <span class="umlaut-bar__lbl">Ziffern:</span>
+                ${NUM_KEYS.map((k) => `<button type="button" class="umlaut-key" data-umlaut="${k}" ${session.answered ? 'disabled' : ''}>${k}</button>`).join('')}
+                <button type="button" class="umlaut-key" data-backspace="1" aria-label="Usuń znak" ${session.answered ? 'disabled' : ''}>⌫</button>
+              </div>
+            `
+            : `
+              <div class="umlaut-bar" aria-label="Niemieckie znaki specjalne">
+                <span class="umlaut-bar__lbl">Zeichen DE:</span>
+                ${UMLAUTS.map((u) => `<button type="button" class="umlaut-key" data-umlaut="${u}" ${session.answered ? 'disabled' : ''}>${u}</button>`).join('')}
+              </div>
+            `}
         </div>
       `;
     } else if (item.type === 'tiles') {
@@ -205,7 +221,7 @@ export function mountExerciseSession(container, config) {
     let feedbackHtml = '';
     if (session.answered) {
       const target = item.type === 'diktat' ? item.text : item.type === 'tiles' ? item.answers[0] : item.answer;
-      const showDiff = !session.lastOk && (item.type === 'input' || item.type === 'diktat');
+      const showDiff = !session.lastOk && ((item.type === 'input' && !item.numeric) || item.type === 'diktat');
       feedbackHtml = `
         <div class="feedback ${session.lastOk ? 'feedback--ok' : 'feedback--err'}" role="alert">
           <div class="feedback__title">
@@ -243,7 +259,7 @@ export function mountExerciseSession(container, config) {
             <div class="small" style="font-weight:800;color:var(--ok)">✓ ${session.correct}</div>
           </div>
 
-          <div class="quiz-card">
+          <div class="quiz-card ${activeHeft === 'mathe' ? 'math-grid-bg' : ''}">
             <div class="quiz-card__meta">
               ${renderNiveau(item.niveau || 1)}
               ${item.strategy ? `<span class="strategy-chip">${icons.bulb(14)} ${escapeHtml(item.strategy)}</span>` : ''}
@@ -295,8 +311,14 @@ export function mountExerciseSession(container, config) {
       session.userAnswer = forcedValue;
       ok = forcedValue === item.answer;
     } else if (item.type === 'input') {
-      const cs = item.caseSensitive !== false;
-      ok = normalizeAnswer(session.userAnswer, { caseSensitive: cs }) === normalizeAnswer(item.answer, { caseSensitive: cs });
+      if (item.numeric) {
+        const got = normalizeMathAnswer(session.userAnswer);
+        const expectedList = Array.isArray(item.answers) ? item.answers : [item.answer];
+        ok = expectedList.some((ans) => normalizeMathAnswer(ans) === got);
+      } else {
+        const cs = item.caseSensitive !== false;
+        ok = normalizeAnswer(session.userAnswer, { caseSensitive: cs }) === normalizeAnswer(item.answer, { caseSensitive: cs });
+      }
     } else if (item.type === 'diktat') {
       // Exact German capitalization & umlauts matter! Allow forgiving trailing dot on single words.
       const got = normalizeAnswer(session.userAnswer, { caseSensitive: true });
@@ -407,6 +429,18 @@ export function mountExerciseSession(container, config) {
         session.userAnswer = target.value;
         target.focus();
         target.setSelectionRange(start + ch.length, start + ch.length);
+        const checkBtn = container.querySelector('#btnCheck');
+        if (checkBtn) checkBtn.disabled = !target.value.trim();
+      });
+    });
+
+    container.querySelectorAll('[data-backspace]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const target = container.querySelector('#quizTextInput');
+        if (!target) return;
+        target.value = target.value.slice(0, -1);
+        session.userAnswer = target.value;
+        target.focus();
         const checkBtn = container.querySelector('#btnCheck');
         if (checkBtn) checkBtn.disabled = !target.value.trim();
       });

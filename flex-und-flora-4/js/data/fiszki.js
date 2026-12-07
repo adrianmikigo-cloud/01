@@ -1,9 +1,10 @@
-// 60+ dwujęzyczne fiszki DE ↔ PL dopasowane do Flex und Flora 4 Deutsch
+// 80+ dwujęzyczne fiszki DE ↔ PL dopasowane do Flex und Flora 4 Deutsch & Flex und Flo 4 Mathematik
 
 export const FLASHCARD_DECKS = [
   { id: 'all', labelDe: 'Alle Karten', labelPl: 'Wszystkie' },
   { id: 'auftraege', labelDe: 'Arbeitsaufträge', labelPl: 'Polecenia z książki!' },
-  { id: 'fachwoerter', labelDe: 'Fachwörter', labelPl: 'Terminy gramatyczne' },
+  { id: 'mathe', labelDe: 'Mathe-Fachwörter', labelPl: 'Matematyka DE↔PL' },
+  { id: 'fachwoerter', labelDe: 'Fachwörter DE', labelPl: 'Terminy gramatyczne' },
   { id: 'merkwoerter', labelDe: 'Merkwörter 4', labelPl: 'Trudna ortografia' },
   { id: 'verben', labelDe: 'Starke Verben', labelPl: 'Czasy nieregularne' },
   { id: 'redewendungen', labelDe: 'Redewendungen', labelPl: 'Powiedzenia' },
@@ -85,4 +86,22 @@ export const FLASHCARDS = [
   { id: 'fc-r4', deck: 'redewendungen', de: 'jemandem einen Bären aufbinden', pl: 'nabrać kogoś / opowiedzieć bajkę', ex: 'Das stimmt doch gar nicht – du bindest mir einen Bären auf!' },
   { id: 'fc-r5', deck: 'redewendungen', de: 'ins Schwarze treffen', pl: 'trafić w dziesiątkę (mieć całkowitą rację)', ex: 'Mit dieser Antwort hast du ins Schwarze getroffen!' },
   { id: 'fc-r6', deck: 'redewendungen', de: 'Schmetterlinge im Bauch haben', pl: 'mieć motyle w brzuchu', ex: 'Vor Aufregung hatte sie Schmetterlinge im Bauch.' },
+
+  // === MATHE-FACHWÖRTER (Beilage: Fachwörter und Redemittel · Flex und Flo 4) ===
+  { id: 'fc-ma1', deck: 'mathe', de: 'addieren / die Summe', pl: 'dodawać / suma (+)', ex: 'Ich addiere 340 und 160. Die Summe ist 500.' },
+  { id: 'fc-ma2', deck: 'mathe', de: 'subtrahieren / die Differenz', pl: 'odejmować / różnica (−)', ex: 'Subtrahiere 80 von 250. Die Differenz ist 170.' },
+  { id: 'fc-ma3', deck: 'mathe', de: 'multiplizieren / das Produkt', pl: 'mnożyć / iloczyn (·)', ex: 'Multipliziere 6 mit 7. Das Produkt ist 42.' },
+  { id: 'fc-ma4', deck: 'mathe', de: 'dividieren / der Quotient', pl: 'dzielić / iloraz (:)', ex: 'Dividiere 56 durch 8. Der Quotient ist 7.' },
+  { id: 'fc-ma5', deck: 'mathe', de: 'der Rest', pl: 'reszta z dzielenia', ex: '29 : 4 = 7 Rest 1.' },
+  { id: 'fc-ma6', deck: 'mathe', de: 'die Stellenwerttafel', pl: 'tabela pozycyjna (M, HT, ZT, T, H, Z, E)', ex: 'Trage die Zahl 42 508 in die Stellenwerttafel ein.' },
+  { id: 'fc-ma7', deck: 'mathe', de: 'der Vorgänger / der Nachfolger', pl: 'poprzednik (−1) / następnik (+1)', ex: 'Der Vorgänger von 10 000 ist 9 999.' },
+  { id: 'fc-ma8', deck: 'mathe', de: 'runden / der Überschlag', pl: 'zaokrąglać / szacowanie wyniku', ex: 'Runde auf volle Tausender und mache den Überschlag!' },
+  { id: 'fc-ma9', deck: 'mathe', de: 'das Doppelte / die Hälfte', pl: 'podwojona liczba (·2) / połowa (:2)', ex: 'Das Doppelte von 350 ist 700, die Hälfte von 700 ist 350.' },
+  { id: 'fc-ma10', deck: 'mathe', de: 'parallel / senkrecht', pl: 'równoległy / prostopadły (kąt 90°)', ex: 'Die Linien g und h sind parallel zueinander.' },
+  { id: 'fc-ma11', deck: 'mathe', de: 'der rechte Winkel', pl: 'kąt prosty (90°)', ex: 'Prüfe den rechten Winkel mit dem Geodreieck!' },
+  { id: 'fc-ma12', deck: 'mathe', de: 'der Umfang / der Flächeninhalt', pl: 'obwód (dookoła) / pole powierzchni (wewnątrz)', ex: 'Der Umfang ist die Summe aller Seitenlängen.' },
+  { id: 'fc-ma13', deck: 'mathe', de: 'die Ecke / die Kante / die Fläche', pl: 'wierzchołek / krawędź / ściana bryły', ex: 'Ein Würfel hat 8 Ecken, 12 Kanten und 6 Flächen.' },
+  { id: 'fc-ma14', deck: 'mathe', de: 'der Bruch (Zähler / Nenner)', pl: 'ułamek (licznik / mianownik)', ex: 'Bei ¾ ist 3 der Zähler und 4 der Nenner.' },
+  { id: 'fc-ma15', deck: 'mathe', de: 'das Säulendiagramm', pl: 'wykres słupkowy', ex: 'Lies die Anzahl der Kinder im Säulendiagramm ab.' },
+  { id: 'fc-ma16', deck: 'mathe', de: 'Punkt vor Strich', pl: 'mnożenie i dzielenie przed dodawaniem i odejmowaniem', ex: '3 + 4 · 5 = 3 + 20 = 23 (erst mal, dann plus!).' },
 ];
