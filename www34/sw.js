@@ -13,6 +13,7 @@ const SHELL_ASSETS = [
   './css/app.css',
   './js/early.js',
   './js/utils.js',
+  './js/route-plan.js',
   './js/domains.js',
   './js/seed.js',
   './js/store.js',

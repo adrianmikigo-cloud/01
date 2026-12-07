@@ -1,0 +1,1048 @@
+{
+  "generatedAt": "2026-12-07T10:23:46.048Z",
+  "scan": {
+    "files": 732,
+    "addressRecords": 497,
+    "ignoredDemo": 36
+  },
+  "options": {
+    "project": null,
+    "region": null,
+    "speedKmh": 50,
+    "radiusKm": 40,
+    "includeDemo": false,
+    "maxWaypoints": 9
+  },
+  "base": {
+    "label": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+    "lat": 53.9663,
+    "lng": 18.5289,
+    "assumed": true,
+    "kind": "cluster",
+    "spreadKm": 0.2
+  },
+  "summary": {
+    "locations": 24,
+    "withGps": 23,
+    "toVerify": 6,
+    "regions": [
+      "Kociewie",
+      "Świecie"
+    ],
+    "sections": 2,
+    "stops": 23,
+    "totalKm": 362,
+    "totalDriveMinutes": 432,
+    "openKm": 253,
+    "sourceOrderKm": 549,
+    "mapsLinks": 4
+  },
+  "locations": [
+    {
+      "name": "Spektakl „Księżniczka na opak wywrócona” — Teatr MEDIUM",
+      "address": "al. Jana Pawła II 3, 83-200 Starogard Gdański",
+      "city": "Starogard Gdański",
+      "postal": "83-200",
+      "lat": 53.9659,
+      "lng": 18.5295,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www14",
+      "sources": [
+        "www14/js/starogard-scraped-data.js",
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.965900%2C18.529500"
+    },
+    {
+      "name": "Koncert z okazji Międzynarodowego Dnia Osób z Niepełnosprawnościami",
+      "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+      "city": "Starogard Gdański",
+      "postal": "83-200",
+      "lat": 53.9663,
+      "lng": 18.5289,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www14",
+      "sources": [
+        "www14/js/starogard-scraped-data.js",
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.966300%2C18.528900"
+    },
+    {
+      "name": "Filmowe soboty w Bibliotece na Rynku",
+      "address": "Rynek, 83-200 Starogard Gdański",
+      "city": "Starogard Gdański",
+      "postal": "83-200",
+      "lat": 53.9672,
+      "lng": 18.5258,
+      "level": "place",
+      "verified": true,
+      "note": "plac / rynek / park — pozycja przybliżona",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www14",
+      "sources": [
+        "www14/js/starogard-scraped-data.js",
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.967200%2C18.525800"
+    },
+    {
+      "name": "ODK: Warsztat z serii „Kreatywność łączy i inspiruje” — edycja grudniowa",
+      "address": "ul. Reymonta 1, 83-200 Starogard Gdański",
+      "city": "Starogard Gdański",
+      "postal": "83-200",
+      "lat": 53.9614,
+      "lng": 18.5198,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www14",
+      "sources": [
+        "www14/js/starogard-scraped-data.js",
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.961400%2C18.519800"
+    },
+    {
+      "name": "Kabaret Młodych Panów w Starogardzie Gdańskim",
+      "address": "ul. Olimpijczyków Starogardzkich 1, 83-200 Starogard Gdański",
+      "city": "Starogard Gdański",
+      "postal": "83-200",
+      "lat": 53.9726,
+      "lng": 18.5364,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www14",
+      "sources": [
+        "www14/js/starogard-scraped-data.js",
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.972600%2C18.536400"
+    },
+    {
+      "name": "XI Dobroczynny Bal Prezydencki Miasta Starogard Gdański",
+      "address": "ul. Skarszewska 5, 83-200 Starogard Gdański",
+      "city": "Starogard Gdański",
+      "postal": "83-200",
+      "lat": null,
+      "lng": null,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www14",
+      "sources": [
+        "www14/js/starogard-scraped-data.js"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=ul.%20Skarszewska%205%2C%2083-200%20Starogard%20Gda%C5%84ski"
+    },
+    {
+      "name": "Filmowe soboty w bibliotece – edycja grudniowa",
+      "address": "ul. Paderewskiego 1, 83-200 Starogard Gdański",
+      "city": "Starogard Gdański",
+      "postal": "83-200",
+      "lat": 53.9675,
+      "lng": 18.5249,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www14",
+      "sources": [
+        "www14/js/starogard-scraped-data.js",
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.967500%2C18.524900"
+    },
+    {
+      "name": "Obchody Narodowego Święta Niepodległości – Marsz ku Wolności w Starogardzie Gdańskim",
+      "address": "Park Miejski, 83-200 Starogard Gdański",
+      "city": "Starogard Gdański",
+      "postal": "83-200",
+      "lat": 53.9684,
+      "lng": 18.5298,
+      "level": "place",
+      "verified": true,
+      "note": "plac / rynek / park — pozycja przybliżona",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www14",
+      "sources": [
+        "www14/js/starogard-scraped-data.js",
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.968400%2C18.529800"
+    },
+    {
+      "name": "Festiwal Światła w Grodzisku Owidz",
+      "address": "ul. Rycerska 1, 83-211 Owidz",
+      "city": "Owidz",
+      "postal": "83-211",
+      "lat": 53.9417,
+      "lng": 18.5753,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.941700%2C18.575300"
+    },
+    {
+      "name": "„TAK POWSTAWAŁA NIEPODLEGŁA” – Wystawa w Izbie Regionalnej Ziemi Świeckiej",
+      "address": "ul. Kopernika 2, 86-100 Świecie",
+      "city": "Świecie",
+      "postal": "86-100",
+      "lat": 53.4095,
+      "lng": 18.4474,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Świecie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.409500%2C18.447400"
+    },
+    {
+      "name": "„ELEMENT” – Poruszający spektakl w Tczewie",
+      "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+      "city": "Tczew",
+      "postal": "83-110",
+      "lat": 54.0886,
+      "lng": 18.7963,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=54.088600%2C18.796300"
+    },
+    {
+      "name": "Wykład „Odbiór rewolucji kopernikańskiej przez ówczesny świat religii” w Tczewie",
+      "address": "ul. 30 Stycznia 4, 83-110 Tczew",
+      "city": "Tczew",
+      "postal": "83-110",
+      "lat": 54.0879,
+      "lng": 18.7972,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=54.087900%2C18.797200"
+    },
+    {
+      "name": "Mikołajki z Kiermaszem Świątecznym w Zblewie 2026",
+      "address": "ul. Główna 40, 83-210 Zblewo",
+      "city": "Zblewo",
+      "postal": "83-210",
+      "lat": 53.9333,
+      "lng": 18.3211,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.933300%2C18.321100"
+    },
+    {
+      "name": "Kiermasz Świąteczny w Kaliskach 2026",
+      "address": "ul. Długa, 83-260 Kaliska",
+      "city": "Kaliska",
+      "postal": "83-260",
+      "lat": 53.9022,
+      "lng": 18.2105,
+      "level": "street",
+      "verified": false,
+      "note": "ulica bez numeru domu",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.902200%2C18.210500"
+    },
+    {
+      "name": "Jarmark Bożonarodzeniowy w Tczewie 2026",
+      "address": "Plac Hallera, ul. Mickiewicza, ul. Krótka, 83-110 Tczew",
+      "city": "Tczew",
+      "postal": "83-110",
+      "lat": 54.0888,
+      "lng": 18.7985,
+      "level": "street",
+      "verified": false,
+      "note": "adres opisowy (kilka ulic w jednym polu) — do weryfikacji",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=54.088800%2C18.798500"
+    },
+    {
+      "name": "VIII Mikołajkowe Ogólnopolskie Mistrzostwa w Tańcu Nowoczesnym „Roztańczone Pomorze”",
+      "address": "ul. Tysiąclecia, 83-430 Stara Kiszewa",
+      "city": "Stara Kiszewa",
+      "postal": "83-430",
+      "lat": 53.9869,
+      "lng": 18.1656,
+      "level": "street",
+      "verified": false,
+      "note": "ulica bez numeru domu",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.986900%2C18.165600"
+    },
+    {
+      "name": "Mikołajki z Alpakami na Ranczu Zbyroza",
+      "address": "Osowo Leśne",
+      "city": "Osowo Leśne",
+      "postal": "",
+      "lat": 53.8511,
+      "lng": 18.3964,
+      "level": "locality",
+      "verified": false,
+      "note": "tylko miejscowość (bez ulicy i numeru)",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.851100%2C18.396400"
+    },
+    {
+      "name": "Gniewski Jarmark Mikołajkowy – Świąteczna atmosfera w Gniewie",
+      "address": "Plac Grunwaldzki, 83-140 Gniew",
+      "city": "Gniew",
+      "postal": "83-140",
+      "lat": 53.8354,
+      "lng": 18.8235,
+      "level": "place",
+      "verified": true,
+      "note": "plac / rynek / park — pozycja przybliżona",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.835400%2C18.823500"
+    },
+    {
+      "name": "Mikołajkowy Charytatywny Bieg i Marsz Nordic Walking w Bielawkach 2026",
+      "address": "83-130 Bielawki",
+      "city": "Bielawki",
+      "postal": "83-130",
+      "lat": 53.9478,
+      "lng": 18.6741,
+      "level": "street",
+      "verified": false,
+      "note": "ulica bez numeru domu",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.947800%2C18.674100"
+    },
+    {
+      "name": "Rozświetlenie Skarszewskiej Choinki 2026",
+      "address": "Plac Gen. Józefa Hallera, 83-250 Skarszewy",
+      "city": "Skarszewy",
+      "postal": "83-250",
+      "lat": 54.0695,
+      "lng": 18.4457,
+      "level": "place",
+      "verified": true,
+      "note": "plac / rynek / park — pozycja przybliżona",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=54.069500%2C18.445700"
+    },
+    {
+      "name": "Dzień Seniora – Spotkanie wigilijne w Swarożynie",
+      "address": "83-115 Swarożyn",
+      "city": "Swarożyn",
+      "postal": "83-115",
+      "lat": 54.0272,
+      "lng": 18.6594,
+      "level": "street",
+      "verified": false,
+      "note": "ulica bez numeru domu",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=54.027200%2C18.659400"
+    },
+    {
+      "name": "Orszak Trzech Króli 2027 w Pelplinie",
+      "address": "Plac Mariacki, 83-130 Pelplin",
+      "city": "Pelplin",
+      "postal": "83-130",
+      "lat": 53.9268,
+      "lng": 18.6974,
+      "level": "place",
+      "verified": true,
+      "note": "plac / rynek / park — pozycja przybliżona",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.926800%2C18.697400"
+    },
+    {
+      "name": "35. Finał WOŚP – Gramy razem w Pelplinie!",
+      "address": "ul. Kościuszki 2A, 83-130 Pelplin",
+      "city": "Pelplin",
+      "postal": "83-130",
+      "lat": 53.9255,
+      "lng": 18.7021,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.925500%2C18.702100"
+    },
+    {
+      "name": "Koncert The Postman – Autentyczny Koncert The Beatles na Zamku w Gniewie",
+      "address": "ul. Zamkowa 3, 83-140 Gniew",
+      "city": "Gniew",
+      "postal": "83-140",
+      "lat": 53.8342,
+      "lng": 18.8266,
+      "level": "exact",
+      "verified": true,
+      "note": "",
+      "geocoded": false,
+      "geocodeNote": "",
+      "region": "Kociewie",
+      "project": "www23",
+      "sources": [
+        "www23/data/events.json",
+        "www32/data/events.json"
+      ],
+      "maps": "https://www.google.com/maps/search/?api=1&query=53.834200%2C18.826600"
+    }
+  ],
+  "plans": [
+    {
+      "index": 1,
+      "region": "Kociewie",
+      "mainUrl": null,
+      "openUrl": null,
+      "closed": {
+        "km": 206,
+        "driveMinutes": 244,
+        "serviceMin": 660,
+        "totalMinutes": 904,
+        "stops": 22,
+        "pending": 0,
+        "closed": true,
+        "speedKmh": 50
+      },
+      "open": {
+        "km": 175,
+        "driveMinutes": 207,
+        "serviceMin": 660,
+        "totalMinutes": 867,
+        "stops": 22,
+        "pending": 0,
+        "closed": false,
+        "speedKmh": 50
+      },
+      "asListed": {
+        "km": 393,
+        "minutes": 469
+      },
+      "needsSplitting": true,
+      "sectionCost": 294,
+      "sections": [
+        {
+          "index": 1,
+          "stops": 10,
+          "stopFrom": 1,
+          "stopTo": 10,
+          "returnsToBase": false,
+          "url": "https://www.google.com/maps/dir/?api=1&origin=53.966300%2C18.528900&destination=53.902200%2C18.210500&waypoints=53.965900%2C18.529500%7C53.968400%2C18.529800%7C53.967500%2C18.524900%7C53.972600%2C18.536400%7C53.967200%2C18.525800%7C53.961400%2C18.519800%7C53.966300%2C18.528900%7C53.941700%2C18.575300%7C53.851100%2C18.396400&travelmode=driving",
+          "from": "53.966300,18.528900",
+          "to": "53.902200,18.210500"
+        },
+        {
+          "index": 2,
+          "stops": 10,
+          "stopFrom": 11,
+          "stopTo": 20,
+          "returnsToBase": false,
+          "url": "https://www.google.com/maps/dir/?api=1&origin=53.902200%2C18.210500&destination=53.925500%2C18.702100&waypoints=53.986900%2C18.165600%7C53.933300%2C18.321100%7C54.069500%2C18.445700%7C54.088600%2C18.796300%7C54.087900%2C18.797200%7C54.088800%2C18.798500%7C54.027200%2C18.659400%7C53.947800%2C18.674100%7C53.926800%2C18.697400&travelmode=driving",
+          "from": "53.902200,18.210500",
+          "to": "53.925500,18.702100"
+        },
+        {
+          "index": 3,
+          "stops": 2,
+          "stopFrom": 21,
+          "stopTo": 22,
+          "returnsToBase": true,
+          "url": "https://www.google.com/maps/dir/?api=1&origin=53.925500%2C18.702100&destination=53.966300%2C18.528900&waypoints=53.835400%2C18.823500%7C53.834200%2C18.826600&travelmode=driving",
+          "from": "53.925500,18.702100",
+          "to": "53.966300,18.528900"
+        }
+      ],
+      "days": [
+        {
+          "index": 1,
+          "count": 12,
+          "driveMinutes": 110,
+          "totalMinutes": 470,
+          "km": 93,
+          "url": null,
+          "sections": [
+            {
+              "index": 1,
+              "stops": 9,
+              "url": "https://www.google.com/maps/dir/?api=1&origin=53.966300%2C18.528900&destination=53.902200%2C18.210500&waypoints=53.965900%2C18.529500%7C53.968400%2C18.529800%7C53.967500%2C18.524900%7C53.972600%2C18.536400%7C53.967200%2C18.525800%7C53.961400%2C18.519800%7C53.966300%2C18.528900%7C53.941700%2C18.575300%7C53.851100%2C18.396400&travelmode=driving"
+            },
+            {
+              "index": 2,
+              "stops": 2,
+              "url": "https://www.google.com/maps/dir/?api=1&origin=53.902200%2C18.210500&destination=53.966300%2C18.528900&waypoints=53.986900%2C18.165600%7C53.933300%2C18.321100&travelmode=driving"
+            }
+          ]
+        },
+        {
+          "index": 2,
+          "count": 10,
+          "driveMinutes": 156,
+          "totalMinutes": 456,
+          "km": 131,
+          "url": null,
+          "sections": [
+            {
+              "index": 1,
+              "stops": 9,
+              "url": "https://www.google.com/maps/dir/?api=1&origin=53.966300%2C18.528900&destination=53.834200%2C18.826600&waypoints=54.069500%2C18.445700%7C54.088600%2C18.796300%7C54.087900%2C18.797200%7C54.088800%2C18.798500%7C54.027200%2C18.659400%7C53.947800%2C18.674100%7C53.926800%2C18.697400%7C53.925500%2C18.702100%7C53.835400%2C18.823500&travelmode=driving"
+            },
+            {
+              "index": 2,
+              "stops": 0,
+              "url": "https://www.google.com/maps/dir/?api=1&origin=53.834200%2C18.826600&destination=53.966300%2C18.528900&travelmode=driving"
+            }
+          ]
+        }
+      ],
+      "stops": [
+        {
+          "n": 1,
+          "name": "Spektakl „Księżniczka na opak wywrócona” — Teatr MEDIUM",
+          "address": "al. Jana Pawła II 3, 83-200 Starogard Gdański",
+          "city": "Starogard Gdański",
+          "postal": "83-200",
+          "lat": 53.9659,
+          "lng": 18.5295,
+          "km": 1,
+          "minutes": 1,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.965900%2C18.529500",
+          "project": "www14"
+        },
+        {
+          "n": 2,
+          "name": "Obchody Narodowego Święta Niepodległości – Marsz ku Wolności w Starogardzie Gdańskim",
+          "address": "Park Miejski, 83-200 Starogard Gdański",
+          "city": "Starogard Gdański",
+          "postal": "83-200",
+          "lat": 53.9684,
+          "lng": 18.5298,
+          "km": 1,
+          "minutes": 1,
+          "level": "place",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.968400%2C18.529800",
+          "project": "www14"
+        },
+        {
+          "n": 3,
+          "name": "Filmowe soboty w bibliotece – edycja grudniowa",
+          "address": "ul. Paderewskiego 1, 83-200 Starogard Gdański",
+          "city": "Starogard Gdański",
+          "postal": "83-200",
+          "lat": 53.9675,
+          "lng": 18.5249,
+          "km": 1,
+          "minutes": 1,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.967500%2C18.524900",
+          "project": "www14"
+        },
+        {
+          "n": 4,
+          "name": "Kabaret Młodych Panów w Starogardzie Gdańskim",
+          "address": "ul. Olimpijczyków Starogardzkich 1, 83-200 Starogard Gdański",
+          "city": "Starogard Gdański",
+          "postal": "83-200",
+          "lat": 53.9726,
+          "lng": 18.5364,
+          "km": 1,
+          "minutes": 1,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.972600%2C18.536400",
+          "project": "www14"
+        },
+        {
+          "n": 5,
+          "name": "Filmowe soboty w Bibliotece na Rynku",
+          "address": "Rynek, 83-200 Starogard Gdański",
+          "city": "Starogard Gdański",
+          "postal": "83-200",
+          "lat": 53.9672,
+          "lng": 18.5258,
+          "km": 1,
+          "minutes": 1,
+          "level": "place",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.967200%2C18.525800",
+          "project": "www14"
+        },
+        {
+          "n": 6,
+          "name": "ODK: Warsztat z serii „Kreatywność łączy i inspiruje” — edycja grudniowa",
+          "address": "ul. Reymonta 1, 83-200 Starogard Gdański",
+          "city": "Starogard Gdański",
+          "postal": "83-200",
+          "lat": 53.9614,
+          "lng": 18.5198,
+          "km": 1,
+          "minutes": 1,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.961400%2C18.519800",
+          "project": "www14"
+        },
+        {
+          "n": 7,
+          "name": "Koncert z okazji Międzynarodowego Dnia Osób z Niepełnosprawnościami",
+          "address": "al. Jana Pawła II 2, 83-200 Starogard Gdański",
+          "city": "Starogard Gdański",
+          "postal": "83-200",
+          "lat": 53.9663,
+          "lng": 18.5289,
+          "km": 1,
+          "minutes": 1,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.966300%2C18.528900",
+          "project": "www14"
+        },
+        {
+          "n": 8,
+          "name": "Festiwal Światła w Grodzisku Owidz",
+          "address": "ul. Rycerska 1, 83-211 Owidz",
+          "city": "Owidz",
+          "postal": "83-211",
+          "lat": 53.9417,
+          "lng": 18.5753,
+          "km": 5,
+          "minutes": 6,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.941700%2C18.575300",
+          "project": "www23"
+        },
+        {
+          "n": 9,
+          "name": "Mikołajki z Alpakami na Ranczu Zbyroza",
+          "address": "Osowo Leśne",
+          "city": "Osowo Leśne",
+          "postal": "",
+          "lat": 53.8511,
+          "lng": 18.3964,
+          "km": 19,
+          "minutes": 23,
+          "level": "locality",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.851100%2C18.396400",
+          "project": "www23"
+        },
+        {
+          "n": 10,
+          "name": "Kiermasz Świąteczny w Kaliskach 2026",
+          "address": "ul. Długa, 83-260 Kaliska",
+          "city": "Kaliska",
+          "postal": "83-260",
+          "lat": 53.9022,
+          "lng": 18.2105,
+          "km": 17,
+          "minutes": 20,
+          "level": "street",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.902200%2C18.210500",
+          "project": "www23"
+        },
+        {
+          "n": 11,
+          "name": "VIII Mikołajkowe Ogólnopolskie Mistrzostwa w Tańcu Nowoczesnym „Roztańczone Pomorze”",
+          "address": "ul. Tysiąclecia, 83-430 Stara Kiszewa",
+          "city": "Stara Kiszewa",
+          "postal": "83-430",
+          "lat": 53.9869,
+          "lng": 18.1656,
+          "km": 12,
+          "minutes": 14,
+          "level": "street",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.986900%2C18.165600",
+          "project": "www23"
+        },
+        {
+          "n": 12,
+          "name": "Mikołajki z Kiermaszem Świątecznym w Zblewie 2026",
+          "address": "ul. Główna 40, 83-210 Zblewo",
+          "city": "Zblewo",
+          "postal": "83-210",
+          "lat": 53.9333,
+          "lng": 18.3211,
+          "km": 15,
+          "minutes": 18,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.933300%2C18.321100",
+          "project": "www23"
+        },
+        {
+          "n": 13,
+          "name": "Rozświetlenie Skarszewskiej Choinki 2026",
+          "address": "Plac Gen. Józefa Hallera, 83-250 Skarszewy",
+          "city": "Skarszewy",
+          "postal": "83-250",
+          "lat": 54.0695,
+          "lng": 18.4457,
+          "km": 22,
+          "minutes": 26,
+          "level": "place",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=54.069500%2C18.445700",
+          "project": "www23"
+        },
+        {
+          "n": 14,
+          "name": "„ELEMENT” – Poruszający spektakl w Tczewie",
+          "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+          "city": "Tczew",
+          "postal": "83-110",
+          "lat": 54.0886,
+          "lng": 18.7963,
+          "km": 29,
+          "minutes": 35,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=54.088600%2C18.796300",
+          "project": "www23"
+        },
+        {
+          "n": 15,
+          "name": "Wykład „Odbiór rewolucji kopernikańskiej przez ówczesny świat religii” w Tczewie",
+          "address": "ul. 30 Stycznia 4, 83-110 Tczew",
+          "city": "Tczew",
+          "postal": "83-110",
+          "lat": 54.0879,
+          "lng": 18.7972,
+          "km": 1,
+          "minutes": 1,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=54.087900%2C18.797200",
+          "project": "www23"
+        },
+        {
+          "n": 16,
+          "name": "Jarmark Bożonarodzeniowy w Tczewie 2026",
+          "address": "Plac Hallera, ul. Mickiewicza, ul. Krótka, 83-110 Tczew",
+          "city": "Tczew",
+          "postal": "83-110",
+          "lat": 54.0888,
+          "lng": 18.7985,
+          "km": 1,
+          "minutes": 1,
+          "level": "street",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=54.088800%2C18.798500",
+          "project": "www23"
+        },
+        {
+          "n": 17,
+          "name": "Dzień Seniora – Spotkanie wigilijne w Swarożynie",
+          "address": "83-115 Swarożyn",
+          "city": "Swarożyn",
+          "postal": "83-115",
+          "lat": 54.0272,
+          "lng": 18.6594,
+          "km": 14,
+          "minutes": 17,
+          "level": "street",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=54.027200%2C18.659400",
+          "project": "www23"
+        },
+        {
+          "n": 18,
+          "name": "Mikołajkowy Charytatywny Bieg i Marsz Nordic Walking w Bielawkach 2026",
+          "address": "83-130 Bielawki",
+          "city": "Bielawki",
+          "postal": "83-130",
+          "lat": 53.9478,
+          "lng": 18.6741,
+          "km": 11,
+          "minutes": 13,
+          "level": "street",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.947800%2C18.674100",
+          "project": "www23"
+        },
+        {
+          "n": 19,
+          "name": "Orszak Trzech Króli 2027 w Pelplinie",
+          "address": "Plac Mariacki, 83-130 Pelplin",
+          "city": "Pelplin",
+          "postal": "83-130",
+          "lat": 53.9268,
+          "lng": 18.6974,
+          "km": 4,
+          "minutes": 5,
+          "level": "place",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.926800%2C18.697400",
+          "project": "www23"
+        },
+        {
+          "n": 20,
+          "name": "35. Finał WOŚP – Gramy razem w Pelplinie!",
+          "address": "ul. Kościuszki 2A, 83-130 Pelplin",
+          "city": "Pelplin",
+          "postal": "83-130",
+          "lat": 53.9255,
+          "lng": 18.7021,
+          "km": 1,
+          "minutes": 1,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.925500%2C18.702100",
+          "project": "www23"
+        },
+        {
+          "n": 21,
+          "name": "Gniewski Jarmark Mikołajkowy – Świąteczna atmosfera w Gniewie",
+          "address": "Plac Grunwaldzki, 83-140 Gniew",
+          "city": "Gniew",
+          "postal": "83-140",
+          "lat": 53.8354,
+          "lng": 18.8235,
+          "km": 16,
+          "minutes": 19,
+          "level": "place",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.835400%2C18.823500",
+          "project": "www23"
+        },
+        {
+          "n": 22,
+          "name": "Koncert The Postman – Autentyczny Koncert The Beatles na Zamku w Gniewie",
+          "address": "ul. Zamkowa 3, 83-140 Gniew",
+          "city": "Gniew",
+          "postal": "83-140",
+          "lat": 53.8342,
+          "lng": 18.8266,
+          "km": 1,
+          "minutes": 1,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.834200%2C18.826600",
+          "project": "www23"
+        }
+      ],
+      "pending": []
+    },
+    {
+      "index": 2,
+      "region": "Świecie",
+      "mainUrl": "https://www.google.com/maps/dir/?api=1&origin=53.966300%2C18.528900&destination=53.966300%2C18.528900&waypoints=53.409500%2C18.447400&travelmode=driving",
+      "openUrl": "https://www.google.com/maps/dir/?api=1&origin=53.966300%2C18.528900&destination=53.409500%2C18.447400&travelmode=driving",
+      "closed": {
+        "km": 156,
+        "driveMinutes": 188,
+        "serviceMin": 30,
+        "totalMinutes": 218,
+        "stops": 1,
+        "pending": 0,
+        "closed": true,
+        "speedKmh": 50
+      },
+      "open": {
+        "km": 78,
+        "driveMinutes": 94,
+        "serviceMin": 30,
+        "totalMinutes": 124,
+        "stops": 1,
+        "pending": 0,
+        "closed": false,
+        "speedKmh": 50
+      },
+      "asListed": {
+        "km": 156,
+        "minutes": 188
+      },
+      "needsSplitting": false,
+      "sectionCost": 156,
+      "sections": [
+        {
+          "index": 1,
+          "stops": 1,
+          "stopFrom": 1,
+          "stopTo": 1,
+          "returnsToBase": true,
+          "url": "https://www.google.com/maps/dir/?api=1&origin=53.966300%2C18.528900&destination=53.966300%2C18.528900&waypoints=53.409500%2C18.447400&travelmode=driving",
+          "from": "53.966300,18.528900",
+          "to": "53.966300,18.528900"
+        }
+      ],
+      "days": [
+        {
+          "index": 1,
+          "count": 1,
+          "driveMinutes": 188,
+          "totalMinutes": 218,
+          "km": 156,
+          "url": "https://www.google.com/maps/dir/?api=1&origin=53.966300%2C18.528900&destination=53.966300%2C18.528900&waypoints=53.409500%2C18.447400&travelmode=driving",
+          "sections": [
+            {
+              "index": 1,
+              "stops": 1,
+              "url": "https://www.google.com/maps/dir/?api=1&origin=53.966300%2C18.528900&destination=53.966300%2C18.528900&waypoints=53.409500%2C18.447400&travelmode=driving"
+            }
+          ]
+        }
+      ],
+      "stops": [
+        {
+          "n": 1,
+          "name": "„TAK POWSTAWAŁA NIEPODLEGŁA” – Wystawa w Izbie Regionalnej Ziemi Świeckiej",
+          "address": "ul. Kopernika 2, 86-100 Świecie",
+          "city": "Świecie",
+          "postal": "86-100",
+          "lat": 53.4095,
+          "lng": 18.4474,
+          "km": 78,
+          "minutes": 94,
+          "level": "exact",
+          "geocoded": false,
+          "maps": "https://www.google.com/maps/search/?api=1&query=53.409500%2C18.447400",
+          "project": "www23"
+        }
+      ],
+      "pending": []
+    }
+  ]
+}
