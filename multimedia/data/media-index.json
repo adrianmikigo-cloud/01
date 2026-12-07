@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-07T10:41:19.224Z",
+  "generatedAt": "2026-12-07T13:20:02.161Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1385,
-    "totalProjects": 181,
-    "totalBytes": 992090196,
-    "totalSizeFormatted": "946 MB",
+    "totalFiles": 1392,
+    "totalProjects": 182,
+    "totalBytes": 993150548,
+    "totalSizeFormatted": "947 MB",
     "excludedWwwCount": 27,
     "excludedWwwDirectories": [
       "www01",
@@ -1860,13 +1860,13 @@
       "WEBP"
     ],
     "categoryCounts": {
-      "PHOTOGRAPHY": 221,
-      "GRAPHIC DESIGN": 835,
+      "PHOTOGRAPHY": 224,
+      "GRAPHIC DESIGN": 838,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
       "ANIMATION": 2,
-      "LOGOS & BRANDING": 86,
+      "LOGOS & BRANDING": 87,
       "3D PROJECTS": 0,
       "DOCUMENTS": 92,
       "PRESENTATIONS": 7,
@@ -1874,20 +1874,20 @@
     },
     "formatCounts": {
       "PDF": 17,
-      "JPG": 231,
+      "JPG": 234,
       "MD": 34,
       "PNG": 304,
       "MP4": 77,
       "TXT": 58,
-      "WEBP": 483,
-      "SVG": 139,
+      "SVG": 140,
+      "WEBP": 486,
       "PSD": 4,
       "WAV": 26,
       "MP3": 12
     },
     "mediaTypeCounts": {
       "document": 109,
-      "image": 1157,
+      "image": 1164,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -2386,6 +2386,49 @@
         "m_81257790e182",
         "m_57ad67a6274b",
         "m_a9661129fade"
+      ]
+    },
+    {
+      "id": "proj_4abbb7f532",
+      "title": "FLEX-UND-FLORA-4 — assets",
+      "sourceDir": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/flex-und-flora-4/assets",
+      "description": "Katalog źródłowy flex-und-flora-4/assets — 7 plików (SVG, JPG, WEBP) o łącznym rozmiarze 1.0 MB.",
+      "fileCount": 7,
+      "totalBytes": 1060352,
+      "totalSizeFormatted": "1.0 MB",
+      "categories": [
+        "LOGOS & BRANDING",
+        "PHOTOGRAPHY",
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "LOGOS & BRANDING",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "SVG",
+        "JPG",
+        "WEBP"
+      ],
+      "lastModified": "2026-12-07T13:18:09Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_3e324320ef47.webp",
+      "coverMediaType": "image",
+      "coverExt": "jpg",
+      "coverAssetId": "m_3e324320ef47",
+      "assetIds": [
+        "m_361ec9ada50d",
+        "m_3e324320ef47",
+        "m_7b3d7c325b15",
+        "m_c2ab815c8318",
+        "m_60ae54420979",
+        "m_46b7c771f322",
+        "m_9c8d215ad934"
       ]
     },
     {
@@ -3583,7 +3626,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-07T10:40:46.708Z",
+      "lastModified": "2026-12-07T13:18:57.376Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -6291,7 +6334,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-07T10:40:47.287Z",
+      "lastModified": "2026-12-07T13:18:57.908Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -11693,6 +11736,227 @@
       ],
       "projectId": "proj_51f4a0a9a9",
       "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_361ec9ada50d",
+      "title": "favicon",
+      "fileName": "favicon.svg",
+      "relPath": "flex-und-flora-4/assets/favicon.svg",
+      "url": "../flex-und-flora-4/assets/favicon.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/assets/favicon.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/flex-und-flora-4/assets/favicon.svg",
+      "dirPath": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 848,
+      "sizeFormatted": "848 B",
+      "sha1": "ee6d017562d9",
+      "lastModified": "2026-12-07T13:18:09Z",
+      "thumbnail": "../flex-und-flora-4/assets/favicon.svg",
+      "thumbnailRepoPath": "flex-und-flora-4/assets/favicon.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 64,
+        "height": 64,
+        "isVector": true
+      },
+      "category": "LOGOS & BRANDING",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4abbb7f532",
+      "projectTitle": "FLEX-UND-FLORA-4 — assets"
+    },
+    {
+      "id": "m_3e324320ef47",
+      "title": "mascot duo",
+      "fileName": "mascot-duo.jpg",
+      "relPath": "flex-und-flora-4/assets/mascot-duo.jpg",
+      "url": "../flex-und-flora-4/assets/mascot-duo.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/assets/mascot-duo.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/flex-und-flora-4/assets/mascot-duo.jpg",
+      "dirPath": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 62842,
+      "sizeFormatted": "61 KB",
+      "sha1": "12f425de5b76",
+      "lastModified": "2026-12-07T13:18:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_3e324320ef47.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_3e324320ef47.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 720,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_4abbb7f532",
+      "projectTitle": "FLEX-UND-FLORA-4 — assets"
+    },
+    {
+      "id": "m_7b3d7c325b15",
+      "title": "mascot duo",
+      "fileName": "mascot-duo.webp",
+      "relPath": "flex-und-flora-4/assets/mascot-duo.webp",
+      "url": "../flex-und-flora-4/assets/mascot-duo.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/assets/mascot-duo.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/flex-und-flora-4/assets/mascot-duo.webp",
+      "dirPath": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 44814,
+      "sizeFormatted": "44 KB",
+      "sha1": "4a18a22a1831",
+      "lastModified": "2026-12-07T13:18:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_7b3d7c325b15.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_7b3d7c325b15.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 720,
+        "height": 720,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4abbb7f532",
+      "projectTitle": "FLEX-UND-FLORA-4 — assets"
+    },
+    {
+      "id": "m_c2ab815c8318",
+      "title": "reading elbe",
+      "fileName": "reading-elbe.jpg",
+      "relPath": "flex-und-flora-4/assets/reading-elbe.jpg",
+      "url": "../flex-und-flora-4/assets/reading-elbe.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/assets/reading-elbe.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/flex-und-flora-4/assets/reading-elbe.jpg",
+      "dirPath": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 173801,
+      "sizeFormatted": "170 KB",
+      "sha1": "e734c724756f",
+      "lastModified": "2026-12-07T13:18:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_c2ab815c8318.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_c2ab815c8318.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 670,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_4abbb7f532",
+      "projectTitle": "FLEX-UND-FLORA-4 — assets"
+    },
+    {
+      "id": "m_60ae54420979",
+      "title": "reading elbe",
+      "fileName": "reading-elbe.webp",
+      "relPath": "flex-und-flora-4/assets/reading-elbe.webp",
+      "url": "../flex-und-flora-4/assets/reading-elbe.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/assets/reading-elbe.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/flex-und-flora-4/assets/reading-elbe.webp",
+      "dirPath": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 144454,
+      "sizeFormatted": "141 KB",
+      "sha1": "684b6bab431a",
+      "lastModified": "2026-12-07T13:18:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_60ae54420979.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_60ae54420979.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 670,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4abbb7f532",
+      "projectTitle": "FLEX-UND-FLORA-4 — assets"
+    },
+    {
+      "id": "m_46b7c771f322",
+      "title": "reading fabel",
+      "fileName": "reading-fabel.jpg",
+      "relPath": "flex-und-flora-4/assets/reading-fabel.jpg",
+      "url": "../flex-und-flora-4/assets/reading-fabel.jpg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/assets/reading-fabel.jpg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/flex-und-flora-4/assets/reading-fabel.jpg",
+      "dirPath": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "ext": "jpg",
+      "mediaType": "image",
+      "sizeBytes": 322743,
+      "sizeFormatted": "315 KB",
+      "sha1": "dd5d0e56ee9f",
+      "lastModified": "2026-12-07T13:18:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_46b7c771f322.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_46b7c771f322.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 670,
+        "colorMode": "RGB"
+      },
+      "category": "PHOTOGRAPHY",
+      "filterGroups": [
+        "images"
+      ],
+      "projectId": "proj_4abbb7f532",
+      "projectTitle": "FLEX-UND-FLORA-4 — assets"
+    },
+    {
+      "id": "m_9c8d215ad934",
+      "title": "reading fabel",
+      "fileName": "reading-fabel.webp",
+      "relPath": "flex-und-flora-4/assets/reading-fabel.webp",
+      "url": "../flex-und-flora-4/assets/reading-fabel.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/assets/reading-fabel.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/flex-und-flora-4/assets/reading-fabel.webp",
+      "dirPath": "flex-und-flora-4/assets",
+      "rootFolder": "flex-und-flora-4",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 310850,
+      "sizeFormatted": "304 KB",
+      "sha1": "036ea9e6710b",
+      "lastModified": "2026-12-07T13:18:09Z",
+      "thumbnail": "../multimedia/thumbnails/m_9c8d215ad934.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_9c8d215ad934.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 670,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_4abbb7f532",
+      "projectTitle": "FLEX-UND-FLORA-4 — assets"
     },
     {
       "id": "m_0d8cc58083cd",
@@ -19201,7 +19465,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-07T10:40:46.707Z",
+      "lastModified": "2026-12-07T13:18:57.375Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -19361,7 +19625,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-07T10:40:46.708Z",
+      "lastModified": "2026-12-07T13:18:57.376Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -34517,7 +34781,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-07T10:40:47.287Z",
+      "lastModified": "2026-12-07T13:18:57.908Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
