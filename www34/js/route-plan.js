@@ -85,6 +85,33 @@ function clientLookup(clients) {
   return () => null;
 }
 
+/**
+ * Buduje listę punktów do optymalizacji. Współrzędne mogą być zapisane na
+ * wizycie (lat/lng), na kliencie albo w polu `coords` (np. import z CSV).
+ * Dzięki temu ten sam silnik obsługuje też dane spoza bazy klientów.
+ */
+function collectPlannedPoints(visits, lookup) {
+  const withPoints = [];
+  const withoutPoints = [];
+  visits.forEach((v) => {
+    const client = lookup(v.clientId);
+    const point = coordsOf(v, client) || normalizePoint(v.coords);
+    if (point) withPoints.push({ visit: v, point, __client: client });
+    else withoutPoints.push({ visit: v, point: null, __client: client });
+  });
+  return { withPoints, withoutPoints };
+}
+
+/** Pozwala przekazać do silnika zarówno `clientOf(visit)`, jak i `clientOf(id)`. */
+function resolveClient(clientOf, visit) {
+  if (typeof clientOf !== 'function' || !visit) return null;
+  const byVisit = clientOf(visit);
+  if (byVisit && typeof byVisit === 'object') return byVisit;
+  if (visit.clientId == null) return null;
+  const byId = clientOf(visit.clientId);
+  return byId && typeof byId === 'object' ? byId : null;
+}
+
 function coordsOf(visit, client) {
   const direct = normalizePoint(visit);
   if (direct) return direct;
@@ -390,11 +417,12 @@ export function countIssuesBySeverity(issues = []) {
 }
 
 /** Łączny dystans sekwencji przystanków (opcjonalnie z powrotem do bazy). */
-export function sequenceKm(sequence, clientOf, startPoint, returnToStart = false) {
+export function sequenceKm(sequence, clientOf, startPoint, returnToStart = false, preResolved = null) {
   let prev = normalizePoint(startPoint);
   let sum = 0;
-  sequence.forEach((visit) => {
-    const point = coordsOf(visit, clientOf(visit));
+  sequence.forEach((visit, idx) => {
+    const resolved = preResolved && preResolved[idx] ? preResolved[idx].point : null;
+    const point = resolved || coordsOf(visit, resolveClient(clientOf, visit)) || normalizePoint(visit.coords);
     if (point && prev) sum += roadKm(prev, point);
     else if (!point && Number(visit.km) > 0) sum += Number(visit.km);
     if (point) prev = point;
@@ -422,12 +450,12 @@ function nearestNeighbor(points, startPoint, returnToStart) {
     ordered.push(picked);
     prev = picked.point;
   }
-  return { ordered, km: sequenceKm(ordered.map((x) => x.visit), (v) => v.__client, startPoint, returnToStart) };
+  return { ordered, km: sequenceKm(ordered.map((x) => x.visit), (v) => v.__client, startPoint, returnToStart, ordered) };
 }
 
 function twoOpt(order, startPoint, returnToStart, maxPasses = 30) {
   const seq = [...order];
-  const dist = () => sequenceKm(seq.map((x) => x.visit), (v) => v.__client, startPoint, returnToStart);
+  const dist = () => sequenceKm(seq.map((x) => x.visit), (v) => v.__client, startPoint, returnToStart, seq);
   let bestKm = dist();
   let improved = true;
   let passes = 0;
@@ -441,7 +469,7 @@ function twoOpt(order, startPoint, returnToStart, maxPasses = 30) {
           ...seq.slice(i, k + 1).reverse(),
           ...seq.slice(k + 1),
         ];
-        const candidateKm = sequenceKm(candidate.map((x) => x.visit), (v) => v.__client, startPoint, returnToStart);
+        const candidateKm = sequenceKm(candidate.map((x) => x.visit), (v) => v.__client, startPoint, returnToStart, candidate);
         if (candidateKm + 0.01 < bestKm) {
           seq.splice(0, seq.length, ...candidate);
           bestKm = candidateKm;
@@ -480,21 +508,15 @@ export function planOptimizedOrder(visits = [], clients = new Map(), startCoords
     if (point) cursorPoint = point;
   });
 
-  const withPoints = [];
-  const withoutPoints = [];
-  movable.forEach((v) => {
-    const client = lookup(v.clientId);
-    const point = coordsOf(v, client);
-    if (point) withPoints.push({ visit: v, point, __client: client });
-    else withoutPoints.push({ visit: v, point: null, __client: client });
-  });
+  const { withPoints, withoutPoints } = collectPlannedPoints(movable, lookup);
 
   const nn = nearestNeighbor(withPoints, cursorPoint, false);
   const refined = withPoints.length >= 4 ? twoOpt(nn.ordered, cursorPoint, false) : nn;
   const movableOrder = [...refined.ordered.map((x) => x.visit), ...withoutPoints.map((x) => x.visit)];
 
   const ordered = [...fixed, ...movableOrder];
-  const afterKm = sequenceKm(ordered, lookup, startCoords, p.returnToStart);
+  const afterResolved = [...fixed.map((v) => ({ visit: v, point: coordsOf(v, lookup(v.clientId)) || normalizePoint(v.coords) })), ...refined.ordered, ...withoutPoints];
+  const afterKm = sequenceKm(ordered, lookup, startCoords, p.returnToStart, afterResolved);
 
   return {
     ordered,

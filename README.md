@@ -395,3 +395,23 @@ oraz — w module **Cinema studio** — dziesięć filmowych ujęć kamery wylic
 - **Przykładowy projekt:** Pałac Kultury i Nauki w Warszawie — jedno zdjęcie źródłowe (`warsaw-city-centre`) i 10 ujęć wokół niego.
 
 Katalog: `IMAGE-STUDIO/` · Build: `IMAGE-STUDIO/app/` · Wpis w katalogu portfolio generowany automatycznie.
+
+---
+
+## 🗺️ Planer trasy Google Maps — `tools/route-planner/`
+
+Narzędzie Node (zero zależności), które samo przeszukuje **cały projekt** w poszukiwaniu adresów
+(JSON, JS, HTML z JSON-LD), normalizuje je i łączy duplikaty, oznacza adresy niepełne
+(bez numeru, tylko miejscowość, kilka ulic w jednym polu) i układa najkrótszą kolejność przejazdu
+(NN + 2-opt z silnika `www34/js/route-plan.js`). Wynikiem jest raport z trasą, podsumowaniem,
+tabelą adresów i gotowymi linkami Google Maps — z automatycznym podziałem na sekcje po 9 waypointów.
+
+- **Start:** `node tools/route-planner/cli.mjs`
+- **Raport:** `tools/route-planner/out/route.md` (+ `.json`, `.csv`)
+- **Testy:** `node tools/route-planner/test.mjs` — 33 asercje
+- **Dane:** wyłącznie adresy i współrzędne znalezione w projektach; dane DEMO odrzucane (`--demo` je włącza)
+- **Uczciwie:** środowisko budujące raport nie ma dostępu do internetu, więc Google Geocoding/Directions
+  nie były używane — km to szacunek drogowy (linia prosta × 1,26), a czas = km / prędkość.
+  Linki `google.com/maps/dir/?api=1` działają w przeglądarce i tam Google przelicza realną trasę.
+
+Katalog: `tools/route-planner/` · Szczegóły: `tools/route-planner/README.md`

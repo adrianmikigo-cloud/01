@@ -1,0 +1,24 @@
+﻿Sekcja;Region;Lp;Adres;Miasto;Kod;GPS;Km odcinka;Poziom;Uwagi;Link Google Maps
+1;Kociewie;1;al. Jana Pawła II 3, 83-200 Starogard Gdański;Starogard Gdański;83-200;53.96590,18.52950;1;exact;OK;https://www.google.com/maps/search/?api=1&query=53.965900%2C18.529500
+1;Kociewie;2;Park Miejski, 83-200 Starogard Gdański;Starogard Gdański;83-200;53.96840,18.52980;1;place;OK;https://www.google.com/maps/search/?api=1&query=53.968400%2C18.529800
+1;Kociewie;3;ul. Paderewskiego 1, 83-200 Starogard Gdański;Starogard Gdański;83-200;53.96750,18.52490;1;exact;OK;https://www.google.com/maps/search/?api=1&query=53.967500%2C18.524900
+1;Kociewie;4;ul. Olimpijczyków Starogardzkich 1, 83-200 Starogard Gdański;Starogard Gdański;83-200;53.97260,18.53640;1;exact;OK;https://www.google.com/maps/search/?api=1&query=53.972600%2C18.536400
+1;Kociewie;5;Rynek, 83-200 Starogard Gdański;Starogard Gdański;83-200;53.96720,18.52580;1;place;OK;https://www.google.com/maps/search/?api=1&query=53.967200%2C18.525800
+1;Kociewie;6;ul. Reymonta 1, 83-200 Starogard Gdański;Starogard Gdański;83-200;53.96140,18.51980;1;exact;OK;https://www.google.com/maps/search/?api=1&query=53.961400%2C18.519800
+1;Kociewie;7;al. Jana Pawła II 2, 83-200 Starogard Gdański;Starogard Gdański;83-200;53.96630,18.52890;1;exact;OK;https://www.google.com/maps/search/?api=1&query=53.966300%2C18.528900
+1;Kociewie;8;ul. Rycerska 1, 83-211 Owidz;Owidz;83-211;53.94170,18.57530;5;exact;OK;https://www.google.com/maps/search/?api=1&query=53.941700%2C18.575300
+1;Kociewie;9;Osowo Leśne;Osowo Leśne;;53.85110,18.39640;19;locality;tylko miejscowość (bez ulicy i numeru);https://www.google.com/maps/search/?api=1&query=53.851100%2C18.396400
+1;Kociewie;10;ul. Długa, 83-260 Kaliska;Kaliska;83-260;53.90220,18.21050;17;street;ulica bez numeru domu;https://www.google.com/maps/search/?api=1&query=53.902200%2C18.210500
+1;Kociewie;11;ul. Tysiąclecia, 83-430 Stara Kiszewa;Stara Kiszewa;83-430;53.98690,18.16560;12;street;ulica bez numeru domu;https://www.google.com/maps/search/?api=1&query=53.986900%2C18.165600
+1;Kociewie;12;ul. Główna 40, 83-210 Zblewo;Zblewo;83-210;53.93330,18.32110;15;exact;OK;https://www.google.com/maps/search/?api=1&query=53.933300%2C18.321100
+1;Kociewie;13;Plac Gen. Józefa Hallera, 83-250 Skarszewy;Skarszewy;83-250;54.06950,18.44570;22;place;OK;https://www.google.com/maps/search/?api=1&query=54.069500%2C18.445700
+1;Kociewie;14;ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew;Tczew;83-110;54.08860,18.79630;29;exact;OK;https://www.google.com/maps/search/?api=1&query=54.088600%2C18.796300
+1;Kociewie;15;ul. 30 Stycznia 4, 83-110 Tczew;Tczew;83-110;54.08790,18.79720;1;exact;OK;https://www.google.com/maps/search/?api=1&query=54.087900%2C18.797200
+1;Kociewie;16;Plac Hallera, ul. Mickiewicza, ul. Krótka, 83-110 Tczew;Tczew;83-110;54.08880,18.79850;1;street;adres opisowy (kilka ulic w jednym polu) — do weryfikacji;https://www.google.com/maps/search/?api=1&query=54.088800%2C18.798500
+1;Kociewie;17;83-115 Swarożyn;Swarożyn;83-115;54.02720,18.65940;14;street;ulica bez numeru domu;https://www.google.com/maps/search/?api=1&query=54.027200%2C18.659400
+1;Kociewie;18;83-130 Bielawki;Bielawki;83-130;53.94780,18.67410;11;street;ulica bez numeru domu;https://www.google.com/maps/search/?api=1&query=53.947800%2C18.674100
+1;Kociewie;19;Plac Mariacki, 83-130 Pelplin;Pelplin;83-130;53.92680,18.69740;4;place;OK;https://www.google.com/maps/search/?api=1&query=53.926800%2C18.697400
+1;Kociewie;20;ul. Kościuszki 2A, 83-130 Pelplin;Pelplin;83-130;53.92550,18.70210;1;exact;OK;https://www.google.com/maps/search/?api=1&query=53.925500%2C18.702100
+1;Kociewie;21;Plac Grunwaldzki, 83-140 Gniew;Gniew;83-140;53.83540,18.82350;16;place;OK;https://www.google.com/maps/search/?api=1&query=53.835400%2C18.823500
+1;Kociewie;22;ul. Zamkowa 3, 83-140 Gniew;Gniew;83-140;53.83420,18.82660;1;exact;OK;https://www.google.com/maps/search/?api=1&query=53.834200%2C18.826600
+2;Świecie;1;ul. Kopernika 2, 86-100 Świecie;Świecie;86-100;53.40950,18.44740;78;exact;OK;https://www.google.com/maps/search/?api=1&query=53.409500%2C18.447400
