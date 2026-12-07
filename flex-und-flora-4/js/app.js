@@ -452,14 +452,19 @@ document.addEventListener('click', (e) => {
   } else if (act === 'set-ui-lang') {
     const val = actionEl.dataset.value;
     if (!LANGS.includes(val)) return;
-    setLang(val);
-    updateSettings({ uiLang: val });
-    if (manifestLink) manifestLink.href = `./manifest.${val}.webmanifest`;
-    showToast(t(val === 'pl' ? 'toast.uiPl' : val === 'de' ? 'toast.uiDe' : 'toast.uiEn'));
-    // Re-render static shell + current view in the new language
+    setLang(val); // fires onLangChange → static shell refresh
+    // Full visual switch first (shell + current view), persistence second —
+    // the UI must change even if storage is unavailable (private mode, iframe).
     applyStaticI18n();
     syncChrome();
     route();
+    if (manifestLink) manifestLink.href = `./manifest.${val}.webmanifest`;
+    try {
+      updateSettings({ uiLang: val });
+    } catch {
+      /* language still applies for this session */
+    }
+    showToast(t(val === 'pl' ? 'toast.uiPl' : val === 'de' ? 'toast.uiDe' : 'toast.uiEn'));
   } else if (act === 'toggle-font') {
     const cur = getState().settings.fontSize;
     const next = cur === 'large' ? 'normal' : 'large';
@@ -497,9 +502,18 @@ onLangChange(() => {
 
 // ——— PWA: register service worker (Phase 1) ———
 if ('serviceWorker' in navigator && location.protocol.startsWith('http')) {
+  const hadController = Boolean(navigator.serviceWorker.controller);
   window.addEventListener('load', () => {
-    navigator.serviceWorker.register('./sw.js').catch(() => {
-      /* offline mode unavailable — app still works online */
-    });
+    navigator.serviceWorker
+      .register('./sw.js')
+      .then((reg) => reg.update?.())
+      .catch(() => {
+        /* offline mode unavailable — app still works online */
+      });
+  });
+  // A fresh worker taking over means new assets: reload once so the running
+  // shell and the cache never disagree (skipped on the very first install).
+  navigator.serviceWorker.addEventListener('controllerchange', () => {
+    if (hadController) window.location.reload();
   });
 }

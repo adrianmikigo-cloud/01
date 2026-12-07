@@ -26,7 +26,7 @@ Interaktywna aplikacja i gra webowa do nauki **języka niemieckiego i matematyki
 
 ## Faza 1: PWA, CI i dostępność
 
-- **PWA:** trzy manifesty (`manifest.pl/de/en.webmanifest`, przełączane zgodnie z językiem interfejsu), ikony PNG 192/512 + *maskable* (generowane skryptem `tools/make-icons.py`) oraz `sw.js` (precache powłoki aplikacji, nawigacje z fallbackiem offline, assets cache-first).
+- **PWA:** trzy manifesty (`manifest.pl/de/en.webmanifest`, przełączane zgodnie z językiem interfejsu), ikony PNG 192/512 + *maskable* (generowane skryptem `tools/make-icons.py`) oraz `sw.js` (precache powłoki aplikacji; nawigacje **network-first** z fallbackiem offline; skrypty/style **network-first** z cache-offline; obrazy i manifesty cache-first).
 - **CI:** workflow `.github/workflows/flex-und-flora-test.yml` uruchamia przy push/PR cztery bramki: integralność danych, słownik i18n, PWA i audyt dostępności.
 - **Dostępność (WCAG 2.1 AA):** skip-link, landmarki, `aria-current` w nawigacji, `aria-pressed` na przełącznikach, etykiety `aria-label` dla kontrolek ikonowych, widoczny focus (`:focus-visible`), `prefers-reduced-motion`, kontrast tekstu ≥ 4.5:1 i elementów UI ≥ 3:1 (tokeny w `css/tokens.css`).
 
