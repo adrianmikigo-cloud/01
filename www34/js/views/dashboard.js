@@ -4,8 +4,8 @@
 
 import {
   bumpCampaign, checkInVisit, clientAddress, getActiveDomain, getClient,
-  getMonthStats, getNextVisit, getSmartVisitRecommendations, getState,
-  getTaskBuckets, getVisitsByDate, toggleTask,
+  getMonthStats, getNextVisit, getRoutePlan, getSmartVisitRecommendations,
+  getState, getTaskBuckets, getVisitsByDate, toggleTask,
 } from '../store.js';
 import { salesBarChart, sparklineChart } from '../charts.js';
 import {
@@ -55,6 +55,7 @@ export function renderDashboard(root) {
   const nextClient = next ? getClient(next.clientId) : null;
   const nextAddr = next ? (next.address || clientAddress(nextClient)) : '';
   const recs = getSmartVisitRecommendations(4);
+  const dayPlan = getRoutePlan(today);
   const series = monthlyHistorySeries(state, 6);
   const salesSpark = series.map((x) => x.value);
   const unitsSpark = series.map((x) => x.units);
@@ -237,6 +238,42 @@ export function renderDashboard(root) {
                   <a href="#/mapa" class="btn btn--soft btn--sm">${icon('map')} Otwórz mapę</a>
                 </div>
               </section>`}
+
+            <!-- Plan dnia z widoku trasy: harmonogram, dojazdy i diagnostyka -->
+            <section class="card route-mini">
+              <div class="card__head">
+                <div>
+                  <h3 class="card__title">${icon('route')} Plan dnia w trasie</h3>
+                  <p class="card__subtitle">
+                    ${dayPlan.stops.length
+                      ? `${dayPlan.totals.doneCount}/${dayPlan.totals.stops} przystanków · ${dayPlan.totals.totalKm} km · koniec ok. ${escapeHtml(dayPlan.totals.finishAt)}`
+                      : 'Brak przystanków na dziś'}
+                  </p>
+                </div>
+                <div class="btn-row" style="gap:6px">
+                  ${dayPlan.severities.danger || dayPlan.severities.warning
+                    ? `<span class="badge badge--${dayPlan.severities.danger ? 'danger' : 'warning'}">${icon('alert', 'icon icon--sm')} ${dayPlan.severities.danger + dayPlan.severities.warning} do poprawy</span>`
+                    : (dayPlan.stops.length ? `<span class="badge badge--success">${icon('check', 'icon icon--sm')} Plan spójny</span>` : '')}
+                  <a href="#/trasa" class="btn btn--ghost btn--sm">Otwórz trasę ${icon('arrow-right', 'icon icon--sm')}</a>
+                </div>
+              </div>
+              ${dayPlan.stops.length ? `
+                <div class="route-mini__list">
+                  ${dayPlan.stops.slice(0, 5).map((stop) => `
+                    <a class="route-mini__row" href="#/trasa">
+                      <span class="route-mini__time mono">${escapeHtml(stop.startAt)}</span>
+                      <span class="route-mini__node ${stop.status === 'done' ? 'is-done' : stop.status === 'in_progress' ? 'is-live' : ''}" aria-hidden="true"></span>
+                      <span class="route-mini__name truncate">${escapeHtml(stop.clientName)}</span>
+                      <span class="route-mini__km tiny muted">${stop.legKm != null ? `${stop.legKm} km` : '—'}</span>
+                      <span class="badge badge--${stop.status === 'done' ? 'success' : stop.status === 'in_progress' ? 'warning' : 'outline'}">${stop.status === 'done' ? 'OK' : stop.status === 'in_progress' ? 'LIVE' : 'plan'}</span>
+                    </a>`).join('')}
+                  ${dayPlan.stops.length > 5 ? `<a class="route-mini__more small" href="#/trasa">+${dayPlan.stops.length - 5} kolejnych przystanków →</a>` : ''}
+                </div>` : `
+                <div class="card__body">
+                  <p class="small muted" style="margin-bottom:10px">Zaplanuj dzień: godziny przyjazdu, dojazdy i kilometrówka policzą się automatycznie.</p>
+                  <a href="#/trasa" class="btn btn--primary btn--sm">${icon('spark')} Zaplanuj trasę</a>
+                </div>`}
+            </section>
 
             <!-- Wykres 6 miesięcy -->
             <section class="card">

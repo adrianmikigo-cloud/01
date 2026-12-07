@@ -8,9 +8,13 @@ import {
   createDomainSeedState, createEmptyDomainState, getDomain,
 } from './domains.js';
 import {
-  addDays, addMinutesToHM, diffDays, formatPLN, monthKey,
+  addDays, addMinutesToHM, diffDays, formatPLN, fromISODate, monthKey,
   optimizeRouteOrder, roadKm, todayISO, uid,
 } from './utils.js';
+import {
+  buildDayPlan, countIssuesBySeverity, detectPlanIssues, getPlanSettings,
+  hmToMin, minToHM, planOptimizedOrder,
+} from './route-plan.js';
 
 const LEGACY_KEY = 'www34.salesrep.v1';
 const ACTIVE_DOMAIN_KEY = 'www34.activeDomain.v2';
@@ -126,6 +130,13 @@ function normalizeState(s, fallbackDomainId = DEFAULT_DOMAIN_ID) {
     accent: dom.defaultAccent,
     density: 'modern',
     routeStartCity: dom.startCoords.city,
+    dayStart: '08:30',
+    dayEnd: '17:00',
+    avgSpeedKmh: 42,
+    gapMin: 0,
+    maxLegKm: 35,
+    returnToStart: true,
+    lateToleranceMin: 10,
     demoMode: false,
     ...s.settings,
   };
@@ -324,6 +335,37 @@ export function getNextVisit() {
   return state.visits
     .filter((v) => v.status === 'planned' && v.date >= today)
     .sort((a, b) => `${a.date}${a.time}`.localeCompare(`${b.date}${b.time}`))[0] || null;
+}
+
+/** Ustawienia planowania dnia (godziny pracy, prędkość, postoje, powrót). */
+export function getRouteSettings() {
+  return getPlanSettings(state.settings);
+}
+
+/**
+ * Pełny plan dnia trasy: harmonogram przystanków (przyjazd / start / koniec),
+ * sumy (km, dojazd, oczekiwanie, powrót do bazy) i diagnostyka problemów.
+ */
+export function getRoutePlan(dateISO, { ignorePlannedTime = false, includeCancelled = false } = {}) {
+  const planSettings = getRouteSettings();
+  const visits = getVisitsByDate(dateISO).filter((v) => includeCancelled || v.status !== 'cancelled');
+  const result = buildDayPlan({
+    visits,
+    clients: clientsMap,
+    startCoords: getActiveDomain().startCoords,
+    plan: planSettings,
+    mileageRate: Number(state.settings.mileageRate) || 1.15,
+    ignorePlannedTime,
+  });
+  const issues = detectPlanIssues(result);
+  return {
+    ...result,
+    date: dateISO,
+    settings: planSettings,
+    visits,
+    issues,
+    severities: countIssuesBySeverity(issues),
+  };
 }
 
 export function getLatestClientAudit(clientId) {
@@ -749,18 +791,48 @@ export function moveVisit(id, direction) {
 }
 
 export function applyOptimizedRoute(dateISO) {
-  const planned = getVisitsByDate(dateISO).filter((v) => v.status === 'planned');
+  const day = getVisitsByDate(dateISO).filter((v) => v.status !== 'cancelled');
+  const planned = day.filter((v) => v.status === 'planned');
   if (planned.length < 2) return { changed: false, beforeKm: 0, afterKm: 0, savedKm: 0 };
   const times = planned.map((v) => v.time);
-  const res = optimizeRouteOrder(planned, clientsMap, getActiveDomain().startCoords);
-  res.ordered.forEach((v, i) => {
-    v.time = times[i] || v.time;
-    v.order = i;
-    if (res.legsKm[i] != null) v.km = res.legsKm[i];
+  const startCoords = getActiveDomain().startCoords;
+  const settings = getRouteSettings();
+  const res = planOptimizedOrder(day, clientsMap, startCoords, settings, {
+    fixedIds: day.filter((v) => v.status !== 'planned').map((v) => v.id),
   });
+
+  const plannedInOrder = res.ordered.filter((v) => v.status === 'planned');
+  const sortedTimes = [...times].sort();
+  plannedInOrder.forEach((v, i) => {
+    v.time = sortedTimes[i] || v.time;
+  });
+  res.ordered.forEach((v, i) => { v.order = i; });
+
+  // Kilometrówka: odcinki liczone w nowej kolejności (z uwzględnieniem powrotu).
+  // Zakończonych wizyt nie ruszamy — mają już zapisany rzeczywisty przebieg.
+  const legs = routeLegsFor(res.ordered, clientsMap, startCoords, settings.returnToStart);
+  res.ordered.forEach((v, i) => {
+    if (v.status === 'planned' && typeof legs[i] === 'number') v.km = legs[i];
+  });
+
   logActivity('route', `Zoptymalizowano trasę na ${dateISO}: ${res.beforeKm} km → ${res.afterKm} km (oszczędność ${res.savedKm} km)`);
-  commit('visit:optimize', { dateISO, ...res });
-  return { changed: true, ...res };
+  commit('visit:optimize', {
+    dateISO, beforeKm: res.beforeKm, afterKm: res.afterKm, savedKm: res.savedKm,
+  });
+  return { changed: true, beforeKm: res.beforeKm, afterKm: res.afterKm, savedKm: res.savedKm };
+}
+
+function routeLegsFor(orderedVisits, clients, startCoords, returnToStart = false) {
+  let prev = startCoords && typeof startCoords.lat === 'number' ? { lat: startCoords.lat, lng: startCoords.lng } : null;
+  const legs = orderedVisits.map((v) => {
+    const c = clients instanceof Map ? clients.get(v.clientId) : clients?.[v.clientId];
+    const point = c && typeof c.lat === 'number' && typeof c.lng === 'number' ? { lat: c.lat, lng: c.lng } : null;
+    const km = point && prev ? roadKm(prev, point) : null;
+    if (point) prev = point;
+    return km;
+  });
+  if (returnToStart && prev && startCoords) legs.push(roadKm(prev, startCoords));
+  return legs;
 }
 
 export function autoGenerateDayRoute(dateISO, maxStops = 4) {
@@ -905,6 +977,134 @@ export function setVisitStatus(id, status) {
     v.report = null;
   }
   commit('visit:status', { id });
+}
+
+/* --------------------------------------------------------------------------
+   Akcje — plan dnia: kolejność, godziny, kopiowanie i porządki w trasie
+   -------------------------------------------------------------------------- */
+
+/** Zapisuje nową kolejność przystanków (tablicę ID) danego dnia. */
+export function reorderVisits(dateISO, orderedIds) {
+  const day = getVisitsByDate(dateISO);
+  const pos = new Map();
+  orderedIds.forEach((id, idx) => pos.set(id, idx));
+  day.forEach((v, idx) => {
+    v.order = pos.has(v.id) ? pos.get(v.id) : day.length + idx;
+  });
+  commit('visit:reorder', { dateISO });
+  return getVisitsByDate(dateISO);
+}
+
+/**
+ * Ustala harmonogram dnia: dla nieukończonych wizyt nadpisuje godzinę
+ * wyliczoną przez silnik planu (przyjazd + start), usuwając kolizje.
+ */
+export function syncDaySchedule(dateISO) {
+  const plan = getRoutePlan(dateISO, { ignorePlannedTime: true });
+  let changed = 0;
+  plan.stops.forEach((stop, idx) => {
+    const v = state.visits.find((x) => x.id === stop.visitId);
+    if (!v) return;
+    v.order = idx;
+    if (stop.isFixed) return;
+    const newTime = minToHM(stop.startMin);
+    if (v.time !== newTime) changed += 1;
+    v.time = newTime;
+    if (typeof stop.legKm === 'number') v.km = stop.legKm;
+  });
+  if (changed) {
+    logActivity('route', `Przeliczono godziny trasy na ${dateISO} (${changed} przystanków)`);
+    commit('visit:schedule', { dateISO, changed });
+  }
+  return { changed, plan: getRoutePlan(dateISO) };
+}
+
+/** Przesuwa wszystkie planowane wizyty dnia o wskazaną liczbę minut. */
+export function shiftDayTimes(dateISO, minutes) {
+  const delta = Math.round(Number(minutes) || 0);
+  if (!delta) return 0;
+  const targets = getVisitsByDate(dateISO).filter((v) => v.status === 'planned');
+  targets.forEach((v) => {
+    v.time = minToHM(hmToMin(v.time) + delta);
+  });
+  if (targets.length) {
+    logActivity('route', `Przesunięto trasę na ${dateISO} o ${delta} min`);
+    commit('visit:shift', { dateISO, minutes: delta });
+  }
+  return targets.length;
+}
+
+/** Usuwa z dnia wszystkie odwołane wizyty (porządki po zmianach planu). */
+export function pruneCancelledVisits(dateISO) {
+  const before = state.visits.length;
+  state.visits = state.visits.filter((v) => !(v.date === dateISO && v.status === 'cancelled'));
+  const removed = before - state.visits.length;
+  if (removed) {
+    logActivity('route', `Usunięto ${removed} odwołanych wizyt z ${dateISO}`);
+    commit('visit:prune', { dateISO, removed });
+  }
+  return removed;
+}
+
+/** Odwołuje wszystkie zaplanowane wizyty dnia (np. choroba / awaria auta). */
+export function cancelDayVisits(dateISO) {
+  const targets = getVisitsByDate(dateISO).filter((v) => v.status === 'planned');
+  targets.forEach((v) => {
+    v.status = 'cancelled';
+    v.report = null;
+  });
+  if (targets.length) {
+    logActivity('route', `Odwołano ${targets.length} wizyt na ${dateISO}`);
+    commit('visit:cancel-day', { dateISO, count: targets.length });
+  }
+  return targets.length;
+}
+
+/**
+ * Kopiuje plan dnia na inny dzień (domyślnie jutro). Godziny są zachowane,
+ * a odwołane wizyty pomijane. Zwraca liczbę skopiowanych przystanków.
+ */
+export function copyDayRoute(fromISO, toISO = addDays(fromISO, 1)) {
+  if (!fromISO || !toISO || fromISO === toISO) return 0;
+  const source = getVisitsByDate(fromISO).filter((v) => v.status !== 'cancelled');
+  if (!source.length) return 0;
+  const existingClientIds = new Set(getVisitsByDate(toISO).map((v) => v.clientId));
+  const now = new Date().toISOString();
+  let count = 0;
+  source.forEach((v, idx) => {
+    if (existingClientIds.has(v.clientId)) return;
+    state.visits.push({
+      ...v,
+      id: uid('vis'),
+      date: toISO,
+      status: 'planned',
+      checkInAt: null,
+      checkOutAt: null,
+      auditScore: null,
+      report: null,
+      order: idx,
+      createdAt: now,
+    });
+    count += 1;
+  });
+  if (count) {
+    logActivity('route', `Skopiowano trasę ${fromISO} → ${toISO} (${count} przystanków)`);
+    commit('visit:copy-day', { fromISO, toISO, count });
+  }
+  return count;
+}
+
+/** Najbliższy dzień z zaplanowanymi wizytami (pomija wskazany). */
+export function getNextDayWithVisits(fromISO, { exclude = null, direction = 1 } = {}) {
+  const start = fromISODate(fromISO || todayISO());
+  for (let i = 1; i <= 60; i += 1) {
+    const d = new Date(start.getTime());
+    d.setDate(d.getDate() + direction * i);
+    const iso = `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+    if (iso === exclude) continue;
+    if (state.visits.some((v) => v.date === iso && v.status !== 'cancelled')) return iso;
+  }
+  return null;
 }
 
 /* --------------------------------------------------------------------------

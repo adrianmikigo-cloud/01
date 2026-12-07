@@ -3485,3 +3485,557 @@
   }
 }
 
+
+/* ==========================================================================
+   TRASA v2.1 — plan dnia: day-pills, KPI, diagnostyka, tryb prowadzenia,
+   przystanek z dojazdem i arkusz wydruku dla kierowcy
+   ========================================================================== */
+
+.day-strip {
+  display: flex;
+  gap: 6px;
+  overflow-x: auto;
+  padding-bottom: 2px;
+  scrollbar-width: thin;
+}
+
+.day-pill {
+  flex: 0 0 auto;
+  min-width: 62px;
+  padding: 7px 9px 6px;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--surface);
+  text-align: center;
+  line-height: 1.1;
+  transition: background-color 150ms ease, border-color 150ms ease, color 150ms ease, transform 120ms var(--ease-out);
+}
+
+.day-pill:active {
+  transform: scale(0.96);
+}
+
+.day-pill__dow {
+  display: block;
+  font-size: 10px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+
+.day-pill__num {
+  display: block;
+  margin-top: 1px;
+  font-size: 17px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: var(--text);
+}
+
+.day-pill__meta {
+  display: block;
+  margin-top: 1px;
+  font-size: 10.5px;
+  font-variant-numeric: tabular-nums;
+  color: var(--faint);
+}
+
+.day-pill__warn {
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  margin-left: 2px;
+  border-radius: 50%;
+  background: var(--warning);
+  vertical-align: middle;
+}
+
+.day-pill.is-today {
+  border-color: var(--accent-border);
+  box-shadow: 0 0 0 2px var(--accent-ring);
+}
+
+.day-pill[aria-pressed="true"] {
+  background: var(--accent-gradient);
+  border-color: transparent;
+}
+
+.day-pill[aria-pressed="true"] .day-pill__dow,
+.day-pill[aria-pressed="true"] .day-pill__meta {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.day-pill[aria-pressed="true"] .day-pill__num {
+  color: #ffffff;
+}
+
+.day-pill[aria-pressed="true"] .day-pill__warn {
+  background: #fde68a;
+}
+
+/* Nagłówek dnia + KPI trasy */
+.route-day-head .route-summary {
+  margin-top: 14px;
+}
+
+.route-summary--wide {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.route-summary__item > div:first-child {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--r-sm);
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  flex: 0 0 auto;
+}
+
+.route-summary__item > div:first-child .icon {
+  width: 18px;
+  height: 18px;
+}
+
+.route-day-head__title {
+  font-size: 16px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.route-day-head__row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.route-view__cta {
+  flex-wrap: wrap;
+}
+
+.route-view .btn.is-pressed {
+  background: var(--accent);
+  border-color: transparent;
+  color: var(--on-accent);
+}
+
+/* Diagnostyka planu dnia */
+.plan-issues {
+  padding: 0;
+  overflow: hidden;
+}
+
+.plan-issues__summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 13px 18px;
+  cursor: pointer;
+  list-style: none;
+}
+
+.plan-issues__summary::-webkit-details-marker {
+  display: none;
+}
+
+.plan-issues__title {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.plan-issues__list {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 6px;
+}
+
+.plan-issue {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 10px 18px;
+  border-top: 1px solid var(--border);
+}
+
+.plan-issue__dot {
+  width: 9px;
+  height: 9px;
+  margin-top: 6px;
+  border-radius: 50%;
+  flex: 0 0 auto;
+  background: var(--muted);
+}
+
+.plan-issue--danger .plan-issue__dot { background: var(--danger); }
+.plan-issue--warning .plan-issue__dot { background: var(--warning); }
+.plan-issue--info .plan-issue__dot { background: var(--info); }
+
+.plan-issue__body {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1 1 auto;
+  min-width: 0;
+}
+
+.route-plan-ok__body {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.route-plan-ok .icon {
+  color: var(--success);
+  flex: 0 0 auto;
+}
+
+/* Pasek narzędzi dnia */
+.route-tools {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.route-tools .btn-row {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* Przystanek: odcinek i metadane */
+.route-stop__leg {
+  padding: 2px 6px;
+  border-radius: var(--r-pill);
+  background: var(--surface-3);
+  color: var(--muted);
+}
+
+.route-stop__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 14px;
+  margin-top: 5px;
+}
+
+.route-stop__meta > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.route-stop.is-active {
+  scroll-margin-top: calc(var(--topbar-h) + 12px);
+}
+
+.route-list--compact .stop-report,
+.route-list--compact .route-stop__meta {
+  display: none;
+}
+
+/* Tryb prowadzenia (duży następny przystanek) */
+.driving-card {
+  border-radius: var(--r-lg);
+  padding: 18px 20px 16px;
+  background: var(--accent-gradient);
+  color: #ffffff;
+  box-shadow: 0 16px 36px -18px var(--accent-ring);
+}
+
+.driving-card--empty {
+  background: var(--surface);
+  color: var(--text);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow-sm);
+}
+
+.driving-card--empty .card__body {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.driving-card__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11.5px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  opacity: 0.92;
+}
+
+.driving-card__main {
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.driving-card__time {
+  font-size: 34px;
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1;
+}
+
+.driving-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+}
+
+.driving-card__info strong {
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.driving-card__info span {
+  font-size: 13px;
+  opacity: 0.9;
+}
+
+.driving-card__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 16px;
+  margin-top: 12px;
+  font-size: 12.5px;
+}
+
+.driving-card__meta > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.driving-card__actions {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 8px;
+  margin-top: 14px;
+}
+
+.driving-card__actions .btn--primary {
+  background: #ffffff;
+  border-color: transparent;
+  color: var(--accent-strong);
+}
+
+.driving-card__actions .btn--success {
+  background: #ffffff;
+  border-color: transparent;
+  color: var(--success);
+}
+
+.driving-card__actions .btn--secondary {
+  background: rgba(255, 255, 255, 0.16);
+  border-color: rgba(255, 255, 255, 0.4);
+  color: #ffffff;
+}
+
+.driving-card__actions .btn--ghost,
+.driving-card__actions .btn--soft {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.driving-card__foot {
+  margin-top: 10px;
+  opacity: 0.85;
+}
+
+.driving-card .live-dot {
+  background: #ffffff;
+}
+
+/* Auto-plan i odwołane wizyty */
+.route-autoplan .card__body {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  flex-wrap: wrap;
+}
+
+.route-autoplan .card__body strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+}
+
+.route-cancelled .compact-row {
+  justify-content: space-between;
+}
+
+/* Arkusz wydruku trasy (tylko @media print) */
+.print-sheet {
+  display: none;
+}
+
+@media print {
+  body.printing-route .route-view > *:not(.print-sheet) {
+    display: none !important;
+  }
+
+  body.printing-route .print-sheet {
+    display: block;
+    color: #000000;
+  }
+
+  .print-sheet__head {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #0f172a;
+    margin-bottom: 12px;
+  }
+
+  .print-sheet__title {
+    display: block;
+    font-size: 15px;
+    letter-spacing: 0.02em;
+  }
+
+  .print-sheet__table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 10.5px;
+  }
+
+  .print-sheet__table th,
+  .print-sheet__table td {
+    padding: 6px 7px;
+    border: 1px solid #cbd5e1;
+    text-align: left;
+    vertical-align: top;
+  }
+
+  .print-sheet__table th {
+    background: #f1f5f9;
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.03em;
+  }
+
+  .print-sheet__foot {
+    display: flex;
+    justify-content: space-between;
+    gap: 16px;
+    margin-top: 16px;
+    font-size: 10px;
+  }
+}
+
+/* Responsywność trasy */
+@media (max-width: 1120px) {
+  .route-summary--wide {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .route-summary--wide {
+    grid-template-columns: 1fr;
+  }
+
+  .driving-card__time {
+    font-size: 28px;
+  }
+
+  .driving-card__main {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 4px;
+  }
+
+  .route-stop__meta {
+    gap: 3px 10px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .day-pill {
+    transition: none;
+  }
+}
+
+/* Mini-plan dnia na pulpicie */
+.route-mini__list {
+  display: grid;
+  padding-bottom: 6px;
+}
+
+.route-mini__row {
+  display: grid;
+  grid-template-columns: 52px 12px minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 18px;
+  border-top: 1px solid var(--border);
+  color: inherit;
+  text-decoration: none;
+  transition: background-color 140ms ease;
+}
+
+.route-mini__row:hover {
+  background: var(--surface-hover);
+}
+
+.route-mini__time {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--text-2);
+}
+
+.route-mini__node {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  border: 2px solid var(--border-strong);
+  background: var(--surface);
+}
+
+.route-mini__node.is-done {
+  background: var(--success);
+  border-color: var(--success);
+}
+
+.route-mini__node.is-live {
+  background: var(--warning);
+  border-color: var(--warning);
+  box-shadow: 0 0 0 3px var(--warning-bg);
+}
+
+.route-mini__name {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.route-mini__km {
+  font-variant-numeric: tabular-nums;
+}
+
+.route-mini__more {
+  padding: 9px 18px;
+  border-top: 1px solid var(--border);
+  color: var(--accent-text);
+  font-weight: 700;
+  text-decoration: none;
+}

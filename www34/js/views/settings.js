@@ -169,6 +169,55 @@ export function renderSettings(root) {
         </div>
       </section>
 
+      <!-- Planowanie dnia w trasie -->
+      <section class="card">
+        <div class="card__head">
+          <div>
+            <h2 class="card__title">${icon('route')} Planowanie dnia w trasie</h2>
+            <p class="card__subtitle">Godziny pracy i tempo przejazdów sterują harmonogramem na widoku <a href="#/trasa">Trasa i wizyty</a> (przyjazdy, kolizje, powrót do bazy)</p>
+          </div>
+        </div>
+        <div class="card__body">
+          <form id="route-plan-form" class="form-grid" novalidate>
+            <div class="field">
+              <label for="st-days">Początek dnia <span class="req">*</span></label>
+              <input class="input" type="time" id="st-days" name="dayStart" required value="${escapeHtml(s.dayStart || '08:30')}">
+            </div>
+            <div class="field">
+              <label for="st-daye">Koniec dnia (plan) <span class="req">*</span></label>
+              <input class="input" type="time" id="st-daye" name="dayEnd" required value="${escapeHtml(s.dayEnd || '17:00')}">
+            </div>
+            <div class="field">
+              <label for="st-speed">Średnia prędkość przejazdów (km/h)</label>
+              <input class="input num" type="number" id="st-speed" name="avgSpeedKmh" min="10" max="120" step="1" value="${Number(s.avgSpeedKmh) || 42}">
+              <p class="field__hint">Miasto ≈ 30–35, trasa mieszana ≈ 45–55 km/h.</p>
+            </div>
+            <div class="field">
+              <label for="st-gap">Bufor między spotkaniami (min)</label>
+              <input class="input num" type="number" id="st-gap" name="gapMin" min="0" max="120" step="5" value="${Number(s.gapMin) || 0}">
+            </div>
+            <div class="field">
+              <label for="st-maxleg">Maksymalny odcinek bez przerwy (km)</label>
+              <input class="input num" type="number" id="st-maxleg" name="maxLegKm" min="5" max="400" step="5" value="${Number(s.maxLegKm) || 35}">
+              <p class="field__hint">Dłuższe przejazdy trafią do diagnostyki planu.</p>
+            </div>
+            <div class="field">
+              <label for="st-tolerance">Tolerancja spóźnienia (min)</label>
+              <input class="input num" type="number" id="st-tolerance" name="lateToleranceMin" min="0" max="120" step="5" value="${Number(s.lateToleranceMin) ?? 10}">
+            </div>
+            <div class="field span-2">
+              <label class="checkbox-row" for="st-return">
+                <input type="checkbox" id="st-return" name="returnToStart" ${s.returnToStart === false ? '' : 'checked'}>
+                <span>Doliczaj powrót do bazy (miasto startowe) do kilometrówki i czasu dnia</span>
+              </label>
+            </div>
+            <div class="span-2" style="display:flex;justify-content:flex-end">
+              <button type="submit" class="btn btn--primary">${icon('check')} Zapisz plan dnia</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
       <!-- Kopia zapasowa i reset -->
       <section class="card">
         <div class="card__head">
@@ -217,6 +266,29 @@ export function renderSettings(root) {
       mileageRate: Number(fd.get('mileageRate')) || 1.15,
     });
     showToast('Zapisano ustawienia profilu.');
+  });
+
+  const planForm = root.querySelector('#route-plan-form');
+  planForm?.addEventListener('submit', (e) => {
+    e.preventDefault();
+    if (!validateForm(planForm)) return;
+    const fd = new FormData(planForm);
+    const dayStart = String(fd.get('dayStart') || '');
+    const dayEnd = String(fd.get('dayEnd') || '');
+    if (dayStart >= dayEnd) {
+      showToast('Koniec dnia musi być później niż początek.', 'error');
+      return;
+    }
+    updateSettings({
+      dayStart,
+      dayEnd,
+      avgSpeedKmh: Math.min(120, Math.max(10, Number(fd.get('avgSpeedKmh')) || 42)),
+      gapMin: Math.min(120, Math.max(0, Number(fd.get('gapMin')) || 0)),
+      maxLegKm: Math.min(400, Math.max(5, Number(fd.get('maxLegKm')) || 35)),
+      lateToleranceMin: Math.min(120, Math.max(0, Number(fd.get('lateToleranceMin')) || 0)),
+      returnToStart: fd.get('returnToStart') === 'on',
+    });
+    showToast('Zapisano ustawienia planu dnia.');
   });
 
   root.querySelector('#import-json-input').addEventListener('change', async (e) => {
