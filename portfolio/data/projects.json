@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T23:47:30.081Z",
+  "generatedAt": "2026-12-08T00:01:09.553Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -530,7 +530,7 @@
         {
           "name": "sw.js",
           "type": "file",
-          "sizeKB": 3
+          "sizeKB": 4
         }
       ],
       "stats": {
@@ -539,14 +539,14 @@
         "jsFiles": 29,
         "jsonFiles": 0,
         "totalFiles": 48,
-        "totalSizeKB": 1557,
+        "totalSizeKB": 1559,
         "subpages": 1
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-07T23:22:53Z"
+      "lastUpdated": "2026-12-07T23:58:45Z"
     },
     {
       "folder": "FLOW-JOGA-MOTYWACJA",
