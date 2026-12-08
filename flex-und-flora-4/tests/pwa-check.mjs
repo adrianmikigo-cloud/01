@@ -52,7 +52,9 @@ if (!/theme-color/.test(html)) bad('index.html: theme-color meta missing');
 
 // ——— app.js registers the service worker ———
 const app = fs.readFileSync(rel('./js/app.js'), 'utf8');
-if (!/navigator\.serviceWorker\.register\('\.\/sw\.js'\)/.test(app)) bad('app.js: service worker registration missing');
+if (!/navigator\.serviceWorker[\s\S]{0,120}?\.register\('\.\/sw\.js'\)/.test(app))
+  bad('app.js: service worker registration missing');
+if (!/controllerchange/.test(app)) bad('app.js: controllerchange reload hardening missing');
 
 console.log(fail ? '[pwa-check] FAILED' : '[pwa-check] manifests + service worker + wiring OK (pl/de/en)');
 process.exit(fail);

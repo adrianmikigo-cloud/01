@@ -1,7 +1,11 @@
 /* ==========================================================================
    Deutsch 4 · Lernstudio — Service Worker (Faza 1: PWA / offline)
-   Strategy: precache app shell at install; navigations fall back to the cached
-   index.html; same-origin static assets are served cache-first with runtime fill.
+   Strategy:
+     - precache app shell at install,
+     - navigations: network first, offline fallback to cached index.html,
+     - scripts/styles: network first (deploys land immediately) + cache put,
+       offline fallback from cache,
+     - other same-origin assets (images, manifests, icons): cache first.
    ========================================================================== */
 const CACHE_NAME = 'deutsch4-lernstudio-v1';
 
@@ -86,7 +90,24 @@ self.addEventListener('fetch', (event) => {
     return;
   }
 
-  // Static assets: cache first, refresh the cache in the background.
+  // Scripts & styles: network first so a deploy never leaves a stale bundle
+  // behind; the cache copy keeps offline mode working.
+  if (event.request.destination === 'script' || event.request.destination === 'style') {
+    event.respondWith(
+      fetch(event.request)
+        .then((response) => {
+          if (response && response.status === 200) {
+            const clone = response.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put(event.request, clone));
+          }
+          return response;
+        })
+        .catch(() => caches.match(event.request))
+    );
+    return;
+  }
+
+  // Images, manifests, icons: cache first, fill the cache in the background.
   event.respondWith(
     caches.match(event.request).then((cached) => {
       if (cached) return cached;
