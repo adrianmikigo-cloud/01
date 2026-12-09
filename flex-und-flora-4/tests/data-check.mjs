@@ -21,6 +21,8 @@ import {
 import {
   createMathMissionQuestions,
   createNumberLineRound,
+  createTravelChallenge,
+  parseEuroCents,
   scoreNumberLinePlacement,
 } from '../js/core/mini-games.js';
 
@@ -239,6 +241,26 @@ for (let i = 0; i < 6; i += 1) {
   assert.equal(scoreNumberLinePlacement(Number.NaN, line.target, line.max), 0, 'Invalid placement earns no points');
 }
 assert.equal(scoreNumberLinePlacement(0, 1_000_000, 1_000_000), 0, 'Very inaccurate placement earns no points');
+
+// 10. Family fare game practises both the calculation and the full answer sentence.
+for (let run = 0; run < 100; run += 1) {
+  const travel = createTravelChallenge();
+  assert.ok(travel.familySize >= 2 && travel.familySize <= 5, 'Family size must stay in the intended range');
+  assert.equal(travel.roundTripCents, travel.familySize * travel.fareCents * 2, 'Round trip must count all passengers and both directions');
+  assert.equal(parseEuroCents(travel.roundTripText), travel.roundTripCents, 'Formatted family total must parse back to cents');
+  assert.ok(travel.amountOptions.includes(travel.roundTripText), 'Amount choices must include the correct total');
+  assert.equal(new Set(travel.amountOptions).size, 4, 'Amount choices must be unique');
+  assert.ok(travel.sentenceOptions.includes(travel.answerSentence), 'Sentence choices must include the complete correct sentence');
+  assert.equal(new Set(travel.sentenceOptions).size, 4, 'Sentence choices must be unique');
+}
+assert.equal(parseEuroCents('124,00 €'), 12_400, 'Euro parser accepts German decimal comma and currency sign');
+assert.equal(parseEuroCents('1.234,50 €'), 123_450, 'Euro parser accepts grouped thousands');
+assert.equal(parseEuroCents('124.50'), 12_450, 'Euro parser accepts decimal point');
+assert.equal(parseEuroCents('8,5'), 850, 'Euro parser pads a single decimal digit');
+assert.ok(Number.isNaN(parseEuroCents('keine Zahl')), 'Euro parser rejects non-numeric input');
+assert.ok(Number.isNaN(parseEuroCents('1e2')), 'Euro parser rejects scientific notation');
+assert.ok(Number.isNaN(parseEuroCents('-1,00')), 'Euro parser rejects negative fares');
+assert.ok(Number.isNaN(parseEuroCents('12,345')), 'Euro parser rejects more than two decimal digits');
 
 const matheFlashcards = FLASHCARDS.filter((c) => c.deck === 'mathe');
 assert.ok(matheFlashcards.length >= 16, `Expected >= 16 math flashcards, got ${matheFlashcards.length}`);

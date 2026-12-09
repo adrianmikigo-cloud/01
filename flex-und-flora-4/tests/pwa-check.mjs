@@ -59,5 +59,12 @@ if (!/navigator\.serviceWorker[\s\S]{0,120}?\.register\('\.\/sw\.js'\)/.test(app
   bad('app.js: service worker registration missing');
 if (!/controllerchange/.test(app)) bad('app.js: controllerchange reload hardening missing');
 
+// ——— new mini-game is reachable from both the hub and a direct hash route ———
+const gameHub = fs.readFileSync(rel('./js/views/spiele.js'), 'utf8');
+if (!/mountFahrkartenFox/.test(gameHub) || !/data-game="travel"/.test(gameHub))
+  bad('spiele.js: Fahrkarten-Fuchs is not wired into the game hub');
+if (!/initialGame:\s*\[[^\]]*'travel'/.test(app))
+  bad('app.js: direct #spiele/travel route is not allowed');
+
 console.log(fail ? '[pwa-check] FAILED' : '[pwa-check] manifests + service worker + wiring OK (pl/de/en)');
 process.exit(fail);

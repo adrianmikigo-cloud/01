@@ -2506,6 +2506,25 @@
   font-variant-numeric: tabular-nums;
 }
 .line-slider-value output { color: var(--mathe-dark); font-size: 1.1rem; font-weight: 900; }
+.travel-answer-form { max-width: 34rem; margin: 1.1rem auto 0; text-align: left; }
+.travel-answer-field { position: relative; margin-top: 0.35rem; }
+.travel-answer-field .answer-input { padding-right: 3.25rem; }
+.travel-answer-field > span {
+  position: absolute;
+  top: 50%;
+  right: 1rem;
+  transform: translateY(-50%);
+  color: var(--ink-secondary);
+  font-weight: 900;
+  pointer-events: none;
+}
+.travel-sentence-heading {
+  margin: 1.2rem 0 0.6rem;
+  color: var(--mathe-dark);
+  font-family: var(--font-display);
+  font-size: 1.08rem;
+}
+.travel-sentence-option { text-align: left; font-size: 0.92rem; line-height: 1.4; }
 
 /* ==================== AVATAR PICKER ==================== */
 .modal-dialog--wide { max-width: 640px; }

@@ -58,6 +58,76 @@ function formatEuro(cents) {
   return `${formatDeNumber(euros)},${remainder} €`;
 }
 
+export function parseEuroCents(raw) {
+  let value = String(raw ?? '').trim().replace(/[€\s]/g, '');
+  if (!value) return Number.NaN;
+
+  // Accept German grouping/decimals (1.234,50), plain decimal comma,
+  // decimal point, or ungrouped whole euros. Reject malformed money values
+  // instead of letting Number() accept inputs such as scientific notation.
+  if (value.includes(',') && value.includes('.')) {
+    if (!/^\d{1,3}(?:\.\d{3})+,\d{1,2}$/.test(value)) return Number.NaN;
+    value = value.replace(/\./g, '');
+  }
+
+  let separator = '';
+  if (value.includes(',')) {
+    if (!/^\d+(?:,\d{1,2})?$/.test(value)) return Number.NaN;
+    separator = ',';
+  } else if (value.includes('.')) {
+    if (/^\d{1,3}(?:\.\d{3})+$/.test(value)) value = value.replace(/\./g, '');
+    else if (/^\d+\.\d{1,2}$/.test(value)) separator = '.';
+    else return Number.NaN;
+  } else if (!/^\d+$/.test(value)) {
+    return Number.NaN;
+  }
+
+  const [eurosText, centsText = ''] = separator ? value.split(separator) : [value, ''];
+  const cents = Number(eurosText) * 100 + Number(centsText.padEnd(2, '0') || 0);
+  return Number.isSafeInteger(cents) ? cents : Number.NaN;
+}
+
+/** Build a two-step word problem that explicitly practises the German answer sentence. */
+export function createTravelChallenge() {
+  const familySize = randInt(2, 5);
+  const fareCents = randInt(7, 35) * 50;
+  const oneWayTotalCents = familySize * fareCents;
+  const roundTripCents = oneWayTotalCents * 2;
+  const fareText = formatEuro(fareCents);
+  const oneWayTotalText = formatEuro(oneWayTotalCents);
+  const roundTripText = formatEuro(roundTripCents);
+  const answerSentence = `Die Familie bezahlt insgesamt ${roundTripText}.`;
+  const amountOptions = makeOptions(roundTripText, [
+    oneWayTotalText,
+    formatEuro(roundTripCents - fareCents),
+    formatEuro(roundTripCents + fareCents),
+  ]).options;
+  const sentenceOptions = shuffle([
+    answerSentence,
+    `Die Familie bezahlt für eine Fahrt insgesamt ${oneWayTotalText}.`,
+    `Jede Person bezahlt für Hin- und Rückfahrt ${formatEuro(fareCents * 2)}.`,
+    `Die Familie bezahlt für Hin- und Rückfahrt insgesamt ${formatEuro(roundTripCents - fareCents)}.`,
+  ]);
+
+  return {
+    familySize,
+    fareCents,
+    fareText,
+    oneWayTotalCents,
+    oneWayTotalText,
+    roundTripCents,
+    roundTripText,
+    amountOptions,
+    answerSentence,
+    sentenceOptions,
+    promptDe: `Eine Familie mit ${familySize} Personen fährt mit dem Zug. Eine Hin- oder Rückfahrt kostet pro Person ${fareText}. Wie viel kosten Hin- und Rückfahrt für alle zusammen?`,
+    promptPl: `Rodzina ${familySize}-osobowa jedzie pociągiem. Jeden przejazd kosztuje ${fareText} od osoby. Oblicz koszt tam i z powrotem, a potem wybierz pełne zdanie z odpowiedzią.`,
+    expression: `${familySize} Personen · ${fareText} · 2 Fahrten`,
+    explainDe: `Eine Fahrt für die Familie: ${familySize} · ${fareText} = ${oneWayTotalText}. Hin und zurück: ${oneWayTotalText} · 2 = ${roundTripText}. Antwortsatz: „${answerSentence}“`,
+    explainPl: `W jedną stronę: ${familySize} · ${fareText} = ${oneWayTotalText}. Tam i z powrotem: ${oneWayTotalText} · 2 = ${roundTripText}. Odpowiedź pełnym zdaniem: „Rodzina zapłaci łącznie ${roundTripText}.“`,
+  };
+}
+
 function buildQuestion(topic, topicPl, promptDe, promptPl, expression, answer, wrongAnswers, explainDe, explainPl) {
   const choiceSet = makeOptions(answer, wrongAnswers);
   return {
@@ -114,15 +184,7 @@ export function createMathMissionQuestions() {
   const millionStart = randInt(100, 900) * 1_000;
   const millionGap = 1_000_000 - millionStart;
 
-  const familySize = randInt(2, 5);
-  const fareCents = randInt(7, 35) * 50;
-  const roundTripCents = familySize * fareCents * 2;
-  const familyAnswer = formatEuro(roundTripCents);
-  const familyWrong = [
-    formatEuro(roundTripCents / 2),
-    formatEuro(roundTripCents - fareCents),
-    formatEuro(roundTripCents + fareCents),
-  ];
+  const travel = createTravelChallenge();
 
   const questions = [
     buildQuestion(
@@ -181,12 +243,8 @@ export function createMathMissionQuestions() {
     ),
     buildQuestion(
       'Hin- und Rückfahrt', 'Przejazd tam i z powrotem',
-      `Eine Familie mit ${familySize} Personen fährt mit dem Zug. Eine Fahrt kostet pro Person ${formatEuro(fareCents)}. Wie viel kosten Hin- und Rückfahrt zusammen?`,
-      `Rodzina ${familySize}-osobowa jedzie pociągiem. Jeden przejazd kosztuje ${formatEuro(fareCents)} od osoby. Ile kosztują bilety tam i z powrotem?`,
-      `${familySize} Personen · ${formatEuro(fareCents)} · 2 Fahrten`, familyAnswer,
-      familyWrong,
-      `Hin: ${familySize} · ${formatEuro(fareCents)} = ${formatEuro(familySize * fareCents)}. Hin und zurück: ${familyAnswer}. Antwortsatz: „Die Familie bezahlt insgesamt ${familyAnswer}.“`,
-      `W jedną stronę: ${familySize} · ${formatEuro(fareCents)} = ${formatEuro(familySize * fareCents)}. Tam i z powrotem: ${familyAnswer}. Odpowiedź pełnym zdaniem: „Rodzina zapłaci łącznie ${familyAnswer}.“`
+      travel.promptDe, travel.promptPl, travel.expression, travel.roundTripText,
+      travel.amountOptions, travel.explainDe, travel.explainPl
     ),
   ];
 

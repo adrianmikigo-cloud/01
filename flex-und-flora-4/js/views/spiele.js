@@ -1,7 +1,8 @@
-// Mini-games hub: vocabulary practice plus two new maths games tied to the current test topics.
+// Mini-games hub: vocabulary practice plus three maths games tied to the current test topics.
 //  - Memory and Wort-Schnapp: practise German ↔ Polish vocabulary.
 //  - Million Mission: one dynamic question for each of the seven Elternbrief topics.
 //  - Number Line Rally: place targets interactively from 10,000 to 1,000,000.
+//  - Fahrkarten-Fuchs: calculate a round trip and choose a complete German answer sentence.
 
 import { FLASHCARDS } from '../data/fiszki.js';
 import { getState, addPoints, getLevel } from '../core/store.js';
@@ -9,7 +10,7 @@ import { icons, escapeHtml } from '../core/icons.js';
 import { speakGerman } from '../core/speech.js';
 import { t } from '../core/i18n.js';
 import { getAvatarSvg } from '../core/avatars.js';
-import { mountMathMission, mountNumberLineRally } from './math-games.js';
+import { mountFahrkartenFox, mountMathMission, mountNumberLineRally } from './math-games.js';
 
 const shuffle = (arr) => {
   const a = [...arr];
@@ -22,7 +23,7 @@ const shuffle = (arr) => {
 
 export function mountSpieleView(container, opts = {}) {
   const { onToast, onConfetti, onPickAvatar, initialGame = 'list' } = opts;
-  let current = ['memory', 'snap', 'mission', 'line'].includes(initialGame) ? initialGame : 'list';
+  let current = ['memory', 'snap', 'mission', 'line', 'travel'].includes(initialGame) ? initialGame : 'list';
   let activeGameCleanup = null;
   let timers = [];
 
@@ -89,6 +90,13 @@ export function mountSpieleView(container, opts = {}) {
         onBack: backToList,
         onConfetti,
       });
+    } else if (current === 'travel') {
+      activeGameCleanup = mountFahrkartenFox(container, {
+        shell,
+        onBack: backToList,
+        onConfetti,
+        onToast,
+      });
     } else renderList();
   }
 
@@ -123,6 +131,12 @@ export function mountSpieleView(container, opts = {}) {
           <span class="game-card__icon" aria-hidden="true">📍</span>
           <h3>${escapeHtml(t('spiele.lineTitle'))}</h3>
           <p class="muted small">${escapeHtml(t('spiele.lineDesc'))}</p>
+          <span class="btn btn--primary btn--sm mt-2">${escapeHtml(t('spiele.play'))} ${icons.arrowRight(15)}</span>
+        </button>
+        <button type="button" class="game-card game-card--math" data-game="travel">
+          <span class="game-card__icon" aria-hidden="true">🦊</span>
+          <h3>${escapeHtml(t('spiele.travelTitle'))}</h3>
+          <p class="muted small">${escapeHtml(t('spiele.travelDesc'))}</p>
           <span class="btn btn--primary btn--sm mt-2">${escapeHtml(t('spiele.play'))} ${icons.arrowRight(15)}</span>
         </button>
       </div>

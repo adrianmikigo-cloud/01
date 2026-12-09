@@ -6,6 +6,8 @@ import { formatDeNumber } from '../core/math-utils.js';
 import {
   createMathMissionQuestions,
   createNumberLineRound,
+  createTravelChallenge,
+  parseEuroCents,
   scoreNumberLinePlacement,
 } from '../core/mini-games.js';
 import { t } from '../core/i18n.js';
@@ -241,6 +243,156 @@ export function mountNumberLineRally(container, { shell, onBack, onConfetti }) {
       renderRound();
     });
     container.querySelector('#btnLineHome')?.addEventListener('click', onBack);
+  }
+
+  renderRound();
+  return () => {};
+}
+
+export function mountFahrkartenFox(container, { shell, onBack, onConfetti, onToast }) {
+  const ROUNDS = 5;
+  let roundIndex = 0;
+  let amountsCorrect = 0;
+  let sentencesCorrect = 0;
+  let totalPoints = 0;
+  let challenge = createTravelChallenge();
+  let stage = 'amount';
+  let amountResult = null;
+  let sentenceResult = null;
+
+  function renderRound() {
+    if (roundIndex >= ROUNDS) return renderSummary();
+    const isAmountStage = stage === 'amount';
+    const completedSteps = roundIndex * 2 + (stage === 'sentence' ? (sentenceResult ? 2 : 1) : 0);
+    const totalSteps = ROUNDS * 2;
+
+    container.innerHTML = shell(`
+      <button type="button" class="btn btn--secondary btn--sm" id="btnTravelBack">${icons.arrowLeft(15)} <span>${escapeHtml(t('spiele.back'))}</span></button>
+      <div class="row-between mt-2">
+        <span class="strategy-chip">${escapeHtml(t('spiele.round', { N: roundIndex + 1, M: ROUNDS }))}</span>
+        <span class="strategy-chip">${escapeHtml(t('spiele.pointsEarned', { N: totalPoints }))}</span>
+      </div>
+      <div class="game-progress" role="progressbar" aria-valuenow="${completedSteps}" aria-valuemin="0" aria-valuemax="${totalSteps}" aria-label="${escapeHtml(t('spiele.travelProgress'))}">
+        <span style="width:${Math.round((completedSteps / totalSteps) * 100)}%"></span>
+      </div>
+      <section class="snap-card mission-card travel-game-card" aria-labelledby="travelQuestion">
+        <div class="row-between" style="justify-content:center;gap:.5rem;flex-wrap:wrap">
+          <span class="strategy-chip">${escapeHtml(t('spiele.travelStep', { N: isAmountStage ? 1 : 2 }))}</span>
+          <span class="strategy-chip">${escapeHtml(t('spiele.travelTopic'))}</span>
+        </div>
+        <h2 id="travelQuestion" class="mission-card__question" lang="de">${escapeHtml(challenge.promptDe)}</h2>
+        ${renderPlHint(challenge.promptPl)}
+        <div class="mission-card__expression" lang="de">${escapeHtml(challenge.expression)}</div>
+        ${isAmountStage ? `
+          <form id="travelAmountForm" class="travel-answer-form">
+            <label class="line-slider-label" for="travelAmount">${escapeHtml(t('spiele.travelAmountLabel'))}</label>
+            <div class="travel-answer-field">
+              <input id="travelAmount" class="answer-input travel-amount-input" name="amount" type="text" inputmode="decimal" autocomplete="off" required placeholder="${escapeHtml(t('spiele.travelAmountPlaceholder'))}" aria-describedby="travelAmountHint">
+              <span aria-hidden="true">€</span>
+            </div>
+            <p id="travelAmountHint" class="small muted">${escapeHtml(t('spiele.travelAmountHint'))}</p>
+            <button type="submit" class="btn btn--primary btn--lg mt-2">${icons.check(17)} <span>${escapeHtml(t('spiele.travelAmountCheck'))}</span></button>
+          </form>
+        ` : `
+          <div class="feedback ${amountResult.ok ? 'feedback--ok' : 'feedback--err'} mt-2" role="status" aria-live="polite">
+            <p>${escapeHtml(amountResult.ok ? t('spiele.travelAmountCorrect') : t('spiele.travelAmountReveal', { A: challenge.roundTripText }))}</p>
+          </div>
+          <h3 class="travel-sentence-heading">${escapeHtml(t('spiele.travelSentencePrompt'))}</h3>
+          <div class="options-grid options-grid--single" role="group" aria-label="${escapeHtml(t('spiele.travelSentenceChoices'))}">
+            ${challenge.sentenceOptions.map((sentence, optionIndex) => {
+              const isCorrect = sentenceResult && sentence === challenge.answerSentence;
+              const isWrong = sentenceResult && optionIndex === sentenceResult.choiceIndex && !sentenceResult.ok;
+              return `<button type="button" class="opt-btn travel-sentence-option ${isCorrect ? 'is-correct' : ''} ${isWrong ? 'is-wrong' : ''}" lang="de" data-travel-sentence="${optionIndex}" ${sentenceResult ? 'disabled' : ''}>${escapeHtml(sentence)}</button>`;
+            }).join('')}
+          </div>
+          ${sentenceResult ? `
+            <div class="feedback ${sentenceResult.ok ? 'feedback--ok' : 'feedback--err'} mt-2" role="status" aria-live="polite">
+              <div class="feedback__title">${escapeHtml(sentenceResult.ok ? t('spiele.travelSentenceCorrect') : t('spiele.travelSentenceRevealLabel'))}</div>
+              ${sentenceResult.ok ? '' : `<p class="mt-1" lang="de">${escapeHtml(challenge.answerSentence)}</p>`}
+              <p class="mt-1" lang="de">${escapeHtml(challenge.explainDe)}</p>
+              ${renderPlHint(challenge.explainPl)}
+            </div>
+            <button type="button" class="btn btn--primary btn--lg mt-2" id="btnTravelNext">${escapeHtml(t('spiele.next'))} ${icons.arrowRight(17)}</button>
+          ` : ''}
+        `}
+      </section>
+    `);
+
+    container.querySelector('#btnTravelBack')?.addEventListener('click', onBack);
+    container.querySelector('#travelAmountForm')?.addEventListener('submit', submitAmount);
+    container.querySelectorAll('[data-travel-sentence]').forEach((button) => {
+      button.addEventListener('click', () => chooseSentence(Number(button.dataset.travelSentence)));
+    });
+    container.querySelector('#btnTravelNext')?.addEventListener('click', nextRound);
+  }
+
+  function submitAmount(event) {
+    event.preventDefault();
+    if (amountResult) return;
+    const raw = container.querySelector('#travelAmount')?.value || '';
+    const enteredCents = parseEuroCents(raw);
+    const ok = enteredCents === challenge.roundTripCents;
+    amountResult = { ok };
+    if (ok) {
+      amountsCorrect += 1;
+      totalPoints += 10;
+      addPoints(10);
+      onToast?.(t('spiele.pointsEarned', { N: 10 }), 'ok');
+    }
+    stage = 'sentence';
+    renderRound();
+  }
+
+  function chooseSentence(choiceIndex) {
+    if (sentenceResult) return;
+    const selected = challenge.sentenceOptions[choiceIndex];
+    const ok = selected === challenge.answerSentence;
+    sentenceResult = { ok, choiceIndex };
+    if (ok) {
+      sentencesCorrect += 1;
+      totalPoints += 10;
+      addPoints(10);
+      onToast?.(t('spiele.pointsEarned', { N: 10 }), 'ok');
+    }
+    renderRound();
+  }
+
+  function nextRound() {
+    roundIndex += 1;
+    if (roundIndex >= ROUNDS) return renderSummary();
+    challenge = createTravelChallenge();
+    stage = 'amount';
+    amountResult = null;
+    sentenceResult = null;
+    renderRound();
+  }
+
+  function renderSummary() {
+    if (totalPoints >= 80) onConfetti?.();
+    container.innerHTML = shell(`
+      <div class="card summary-card">
+        <span class="game-card__icon" aria-hidden="true">🦊</span>
+        <h2>${escapeHtml(t('spiele.win'))}</h2>
+        <p class="muted">${escapeHtml(t('spiele.travelSummary', { A: amountsCorrect, S: sentencesCorrect, M: ROUNDS, P: totalPoints, T: ROUNDS * 20 }))}</p>
+        <div class="row mt-3" style="justify-content:center;flex-wrap:wrap">
+          <button type="button" class="btn btn--primary" id="btnTravelAgain">${icons.rotate(17)} <span>${escapeHtml(t('spiele.again'))}</span></button>
+          <a href="#mathe" class="btn btn--secondary">${icons.mathe(17)} <span>${escapeHtml(t('spiele.reviewMath'))}</span></a>
+          <button type="button" class="btn btn--secondary" id="btnTravelHome">${escapeHtml(t('spiele.back'))}</button>
+        </div>
+      </div>
+    `);
+    container.querySelector('#btnTravelAgain')?.addEventListener('click', () => {
+      roundIndex = 0;
+      amountsCorrect = 0;
+      sentencesCorrect = 0;
+      totalPoints = 0;
+      challenge = createTravelChallenge();
+      stage = 'amount';
+      amountResult = null;
+      sentenceResult = null;
+      renderRound();
+    });
+    container.querySelector('#btnTravelHome')?.addEventListener('click', onBack);
   }
 
   renderRound();
