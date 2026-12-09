@@ -2196,3 +2196,206 @@
   .leporello { grid-template-columns: 1fr; }
   .brand__sub { display: none; }
 }
+
+/* ==================== PUNKTE & AVATAR (Header) ==================== */
+.stat-pill--points {
+  background: var(--star-soft);
+  border-color: var(--star);
+  color: var(--star);
+  font-weight: 800;
+  gap: 0.3rem;
+}
+.stat-pill--points .stat-pill__icon { color: #d9a200; }
+.stat-pill__lvl {
+  font-size: 0.72rem;
+  font-weight: 800;
+  background: #fff;
+  border: 1.5px solid var(--star);
+  border-radius: var(--r-pill);
+  padding: 0 0.4rem;
+  margin-left: 0.1rem;
+}
+.avatar-btn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--border-strong);
+  background: var(--bg-mascot);
+  padding: 2px;
+  cursor: pointer;
+  transition: transform 0.15s var(--ease), box-shadow 0.15s var(--ease);
+  box-shadow: 0 2px 0 var(--border);
+  flex-shrink: 0;
+}
+.avatar-btn:hover,
+.avatar-btn:focus-visible {
+  transform: translateY(-1px) scale(1.04);
+  box-shadow: 0 4px 0 var(--border-strong);
+  outline: none;
+}
+.avatar-btn:focus-visible { box-shadow: 0 0 0 3px var(--accent-plum-soft), 0 4px 0 var(--border-strong); }
+.avatar-svg { width: 100%; height: 100%; display: block; border-radius: 50%; }
+
+/* ==================== MINI GRY / SPIELE ==================== */
+.spiele-hero {
+  display: flex;
+  align-items: center;
+  gap: 1.1rem;
+  background: linear-gradient(135deg, var(--mathe-soft), var(--accent-plum-soft));
+  border: 1.5px solid var(--mathe-border);
+  border-radius: var(--r-lg);
+  padding: 1.1rem 1.25rem;
+  box-shadow: var(--shadow-card);
+}
+.avatar-hero {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  border: 3px solid #fff;
+  background: var(--bg-surface);
+  padding: 4px;
+  cursor: pointer;
+  flex-shrink: 0;
+  box-shadow: 0 4px 0 var(--mathe-border);
+  transition: transform 0.15s var(--ease);
+}
+.avatar-hero:hover,
+.avatar-hero:focus-visible { transform: scale(1.05) rotate(-3deg); outline: none; }
+.avatar-hero:focus-visible { box-shadow: 0 0 0 3px var(--accent-plum-soft), 0 4px 0 var(--mathe-border); }
+.spiele-hero__title { font-family: var(--font-display); font-size: 1.5rem; font-weight: 700; margin: 0; }
+.spiele-hero__stats { margin-top: 0.5rem; }
+
+.games-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.1rem;
+  margin-top: 1rem;
+}
+.game-card {
+  text-align: left;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 1.25rem;
+  cursor: pointer;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.15s var(--ease), box-shadow 0.15s var(--ease);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+.game-card:hover,
+.game-card:focus-visible {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-card-hover);
+  outline: none;
+}
+.game-card__icon {
+  font-size: 2rem;
+  line-height: 1;
+  margin-bottom: 0.3rem;
+}
+.game-card h3 { font-family: var(--font-display); font-size: 1.15rem; margin: 0; }
+.game-card .btn { align-self: flex-start; }
+
+.memory-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 0.7rem;
+  margin-top: 1rem;
+}
+.memory-card {
+  aspect-ratio: 1 / 1;
+  border: 2px solid var(--border-strong);
+  border-radius: var(--r-md);
+  background: var(--mathe-soft);
+  color: var(--mathe-dark);
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.92rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 0.4rem;
+  transition: transform 0.12s var(--ease), background 0.12s var(--ease);
+  box-shadow: 0 3px 0 var(--border);
+}
+.memory-card:hover:not(:disabled),
+.memory-card:focus-visible { transform: translateY(-2px); outline: none; }
+.memory-card.is-flipped { background: var(--bg-surface); }
+.memory-card.is-done {
+  background: var(--ok-soft);
+  border-color: var(--ok);
+  color: var(--ok);
+  cursor: default;
+  opacity: 0.85;
+}
+
+.snap-card {
+  margin-top: 1rem;
+  background: var(--bg-surface);
+  border: 1.5px solid var(--border);
+  border-radius: var(--r-lg);
+  padding: 1.25rem;
+  box-shadow: var(--shadow-card);
+  text-align: center;
+}
+.snap-word {
+  font-family: var(--font-display);
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: var(--mathe-dark);
+  margin-bottom: 0.4rem;
+}
+.snap-time {
+  height: 12px;
+  border-radius: var(--r-pill);
+  background: var(--bg-subtle);
+  overflow: hidden;
+  margin: 0.5rem 0 0.2rem;
+  border: 1px solid var(--border);
+}
+.snap-time__bar {
+  height: 100%;
+  width: 100%;
+  background: linear-gradient(90deg, var(--ok), #7fd6a0);
+  transition: width 0.1s linear;
+}
+
+/* ==================== AVATAR PICKER ==================== */
+.modal-dialog--wide { max-width: 640px; }
+.avatar-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.8rem;
+  margin-top: 1rem;
+}
+.avatar-opt {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.7rem 0.5rem;
+  background: var(--bg-subtle);
+  border: 2px solid var(--border);
+  border-radius: var(--r-md);
+  cursor: pointer;
+  transition: transform 0.12s var(--ease), border-color 0.12s var(--ease);
+}
+.avatar-opt:hover,
+.avatar-opt:focus-visible { transform: translateY(-2px); outline: none; }
+.avatar-opt .avatar-svg { width: 64px; height: 64px; }
+.avatar-opt.is-active {
+  border-color: var(--accent-plum);
+  background: var(--accent-plum-soft);
+  box-shadow: 0 0 0 2px var(--accent-plum);
+}
+.avatar-opt__name { font-weight: 700; font-size: 0.85rem; }
+
+@media (max-width: 560px) {
+  .memory-grid { grid-template-columns: repeat(3, 1fr); }
+  .spiele-hero { flex-direction: column; text-align: center; }
+  .spiele-hero__stats { justify-content: center; }
+}

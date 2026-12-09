@@ -52,6 +52,7 @@
           <a class="topnav__link" href="#lesen" data-nav="lesen" data-i18n="nav.lesen">Lesen</a>
           <a class="topnav__link" href="#texte" data-nav="texte" data-i18n="nav.texte">Texte</a>
           <a class="topnav__link" href="#mathe" data-nav="mathe" data-i18n="nav.mathe">Mathe</a>
+          <a class="topnav__link" href="#spiele" data-nav="spiele" data-i18n="nav.spiele">Mini gry</a>
           <a class="topnav__link" href="#fiszki" data-nav="fiszki" data-i18n="nav.fiszki">Fiszki</a>
           <a class="topnav__link" href="#portfolio" data-nav="portfolio" data-i18n="nav.test">Test</a>
         </nav>
@@ -124,6 +125,13 @@
             data-i18n-aria="shell.soundAria"
           ></button>
 
+          <span class="stat-pill stat-pill--points" data-i18n-title="punkte.title" title="Punkte">
+            <span class="stat-pill__icon" aria-hidden="true">🪙</span>
+            <span id="headerPoints">0</span>
+            <span class="stat-pill__lvl">L<span id="headerLevel">1</span></span>
+          </span>
+          <button type="button" class="avatar-btn" id="headerAvatar" data-i18n-title="avatar.title" aria-label="Avatar"></button>
+
           <a href="#portfolio" class="stat-pill stat-pill--stars" data-nav="portfolio" data-i18n-title="shell.starsTitle">
             <span class="stat-pill__icon" aria-hidden="true">★</span>
             <span id="headerStars">0</span>
@@ -182,6 +190,10 @@
       <a class="mobile-nav__item" href="#mathe" data-nav="mathe">
         <span class="mobile-nav__icon" data-icon="mathe"></span>
         <span data-i18n="nav.mathe">Mathe</span>
+      </a>
+      <a class="mobile-nav__item" href="#spiele" data-nav="spiele">
+        <span class="mobile-nav__icon">🎮</span>
+        <span data-i18n="nav.spiele">Mini gry</span>
       </a>
       <a class="mobile-nav__item" href="#fiszki" data-nav="fiszki">
         <span class="mobile-nav__icon" data-icon="fiszki"></span>

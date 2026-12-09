@@ -335,7 +335,7 @@ export function mountLesenView(container, { onToast, onConfetti }) {
         const chosen = q.options[optIdx];
         answers[qId] = chosen;
         const ok = chosen === q.answer;
-        recordAnswer(ok);
+        recordAnswer(ok, { points: 10 });
         if (ok) playCorrect();
         else playWrong();
 

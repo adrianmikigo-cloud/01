@@ -341,7 +341,7 @@ export function mountExerciseSession(container, config) {
       playWrong();
     }
     session.results.push({ item, ok });
-    recordAnswer(ok);
+    recordAnswer(ok, { points: 5 + (item.niveau || 1) * 5 });
     render();
   }
 

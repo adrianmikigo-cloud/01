@@ -479,7 +479,7 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
       blitzCombo = 0;
       playWrong();
     }
-    recordAnswer(ok);
+    recordAnswer(ok, { points: ok ? 8 : 0 });
     render();
   }
 
