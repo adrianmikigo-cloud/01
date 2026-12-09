@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T00:01:09.553Z",
+  "generatedAt": "2026-12-09T13:37:00.646Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -406,7 +406,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 4 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 5 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -462,7 +462,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 3,
-          "sizeKB": 50,
+          "sizeKB": 55,
           "children": [
             "app.css",
             "base.css",
@@ -472,8 +472,8 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 24,
-          "sizeKB": 416,
+          "fileCount": 26,
+          "sizeKB": 449,
           "children": [
             "app.js",
             "core",
@@ -505,7 +505,7 @@
         {
           "name": "index.html",
           "type": "file",
-          "sizeKB": 9
+          "sizeKB": 10
         },
         {
           "name": "manifest.de.webmanifest",
@@ -536,17 +536,17 @@
       "stats": {
         "htmlFiles": 1,
         "cssFiles": 3,
-        "jsFiles": 29,
+        "jsFiles": 31,
         "jsonFiles": 0,
-        "totalFiles": 48,
-        "totalSizeKB": 1559,
+        "totalFiles": 50,
+        "totalSizeKB": 1598,
         "subpages": 1
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-07T23:58:45Z"
+      "lastUpdated": "2026-12-09T13:32:11Z"
     },
     {
       "folder": "FLOW-JOGA-MOTYWACJA",
