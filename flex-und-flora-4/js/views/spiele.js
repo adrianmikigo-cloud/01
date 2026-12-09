@@ -1,14 +1,15 @@
-// Mini-Games view: cute avatar companion + points, two quick games built from
-// the Flex und Flora / Flo 4 vocabulary flashcards (DE ↔ PL).
-//  - Memory „Paare finden": match a German word with its Polish translation.
-//  - Wort-Schnapp „Schnell denken": pick the right PL translation before time runs out.
+// Mini-games hub: vocabulary practice plus two new maths games tied to the current test topics.
+//  - Memory and Wort-Schnapp: practise German ↔ Polish vocabulary.
+//  - Million Mission: one dynamic question for each of the seven Elternbrief topics.
+//  - Number Line Rally: place targets interactively from 10,000 to 1,000,000.
 
 import { FLASHCARDS } from '../data/fiszki.js';
 import { getState, addPoints, getLevel } from '../core/store.js';
 import { icons, escapeHtml } from '../core/icons.js';
 import { speakGerman } from '../core/speech.js';
-import { t, getLang } from '../core/i18n.js';
-import { getAvatarSvg, getAvatarName } from '../core/avatars.js';
+import { t } from '../core/i18n.js';
+import { getAvatarSvg } from '../core/avatars.js';
+import { mountMathMission, mountNumberLineRally } from './math-games.js';
 
 const shuffle = (arr) => {
   const a = [...arr];
@@ -20,8 +21,9 @@ const shuffle = (arr) => {
 };
 
 export function mountSpieleView(container, opts = {}) {
-  const { onToast, onConfetti, onPickAvatar } = opts;
-  let current = 'list';
+  const { onToast, onConfetti, onPickAvatar, initialGame = 'list' } = opts;
+  let current = ['memory', 'snap', 'mission', 'line'].includes(initialGame) ? initialGame : 'list';
+  let activeGameCleanup = null;
   let timers = [];
 
   const inARow = (fn, ms) => {
@@ -70,9 +72,29 @@ export function mountSpieleView(container, opts = {}) {
   }
 
   function render() {
+    activeGameCleanup?.();
+    activeGameCleanup = null;
     if (current === 'memory') renderMemory();
     else if (current === 'snap') renderSnap();
-    else renderList();
+    else if (current === 'mission') {
+      activeGameCleanup = mountMathMission(container, {
+        shell,
+        onBack: backToList,
+        onConfetti,
+        onToast,
+      });
+    } else if (current === 'line') {
+      activeGameCleanup = mountNumberLineRally(container, {
+        shell,
+        onBack: backToList,
+        onConfetti,
+      });
+    } else renderList();
+  }
+
+  function backToList() {
+    current = 'list';
+    render();
   }
 
   function renderList() {
@@ -89,6 +111,18 @@ export function mountSpieleView(container, opts = {}) {
           <span class="game-card__icon">⚡</span>
           <h3>${escapeHtml(t('spiele.snapTitle'))}</h3>
           <p class="muted small">${escapeHtml(t('spiele.snapDesc'))}</p>
+          <span class="btn btn--primary btn--sm mt-2">${escapeHtml(t('spiele.play'))} ${icons.arrowRight(15)}</span>
+        </button>
+        <button type="button" class="game-card game-card--math" data-game="mission">
+          <span class="game-card__icon" aria-hidden="true">🧭</span>
+          <h3>${escapeHtml(t('spiele.missionTitle'))}</h3>
+          <p class="muted small">${escapeHtml(t('spiele.missionDesc'))}</p>
+          <span class="btn btn--primary btn--sm mt-2">${escapeHtml(t('spiele.play'))} ${icons.arrowRight(15)}</span>
+        </button>
+        <button type="button" class="game-card game-card--math" data-game="line">
+          <span class="game-card__icon" aria-hidden="true">📍</span>
+          <h3>${escapeHtml(t('spiele.lineTitle'))}</h3>
+          <p class="muted small">${escapeHtml(t('spiele.lineDesc'))}</p>
           <span class="btn btn--primary btn--sm mt-2">${escapeHtml(t('spiele.play'))} ${icons.arrowRight(15)}</span>
         </button>
       </div>
@@ -375,5 +409,7 @@ export function mountSpieleView(container, opts = {}) {
 
   return () => {
     stopTimers();
+    activeGameCleanup?.();
+    activeGameCleanup = null;
   };
 }

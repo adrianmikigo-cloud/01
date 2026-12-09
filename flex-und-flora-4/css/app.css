@@ -2364,6 +2364,149 @@
   transition: width 0.1s linear;
 }
 
+.game-card--math { border-color: var(--mathe-border); }
+.game-card--math:focus-visible { box-shadow: 0 0 0 3px var(--mathe-soft), var(--shadow-card-hover); }
+.game-progress {
+  height: 10px;
+  max-width: 860px;
+  margin: 0.8rem auto 0;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--r-pill);
+  background: var(--bg-subtle);
+}
+.game-progress > span {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background: linear-gradient(90deg, var(--mathe), #58c39a);
+  transition: width 0.2s var(--ease);
+}
+.mission-card,
+.line-game-card { max-width: 860px; margin-inline: auto; }
+.mission-card__question {
+  margin: 1rem auto 0.4rem;
+  max-width: 42rem;
+  color: var(--mathe-dark);
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 3vw, 1.65rem);
+  line-height: 1.35;
+  text-align: center;
+}
+.mission-card__expression {
+  margin: 1rem auto;
+  padding: 0.85rem 1rem;
+  max-width: 42rem;
+  overflow-wrap: anywhere;
+  border: 1px solid var(--mathe-border);
+  border-radius: var(--r-md);
+  background: var(--mathe-soft);
+  color: var(--mathe-dark);
+  font-family: var(--font-display);
+  font-size: clamp(1.05rem, 3vw, 1.4rem);
+  font-weight: 800;
+  text-align: center;
+}
+.line-game-card { text-align: left; }
+.line-game-card .mission-card__question { text-align: center; }
+.numberline {
+  margin: 1.1rem 0 0.45rem;
+  padding: 0.6rem 0.4rem 0.2rem;
+  border: 1px solid var(--border);
+  border-radius: var(--r-md);
+  background: var(--bg-subtle);
+}
+.numberline__rail {
+  position: relative;
+  height: 4.25rem;
+  margin: 0 0.15rem;
+}
+.numberline__rail::before {
+  position: absolute;
+  top: 1.25rem;
+  right: 0;
+  left: 0;
+  height: 0.48rem;
+  border-radius: var(--r-pill);
+  background: var(--mathe-border);
+  content: '';
+}
+.numberline__tick {
+  position: absolute;
+  z-index: 1;
+  top: 0.95rem;
+  height: 2.9rem;
+  transform: translateX(-50%);
+}
+.numberline__tick--start { transform: none; }
+.numberline__tick--end { transform: translateX(-100%); }
+.numberline__tick i {
+  display: block;
+  width: 2px;
+  height: 1.05rem;
+  margin: 0 auto;
+  background: var(--mathe-dark);
+}
+.numberline__tick small {
+  position: absolute;
+  top: 1.35rem;
+  left: 50%;
+  transform: translateX(-50%);
+  color: var(--ink-secondary);
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+.numberline__tick--start small { left: 0; transform: none; }
+.numberline__tick--end small { right: 0; left: auto; transform: none; }
+.numberline__marker {
+  position: absolute;
+  z-index: 2;
+  top: 0.96rem;
+  width: 1.05rem;
+  height: 1.05rem;
+  transform: translateX(-50%);
+  border: 3px solid var(--bg-surface);
+  border-radius: 50%;
+  box-shadow: 0 1px 4px rgb(0 0 0 / 22%);
+}
+.numberline__marker--guess { background: var(--accent-plum); }
+.numberline__marker--target { background: var(--ok); }
+.line-legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.25rem;
+  color: var(--ink-secondary);
+  font-size: 0.8rem;
+}
+.line-legend > span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.line-legend__dot { width: 0.65rem; height: 0.65rem; border-radius: 50%; }
+.line-legend__dot--guess { background: var(--accent-plum); }
+.line-legend__dot--target { background: var(--ok); }
+.line-slider-label { display: block; margin-top: 1rem; font-weight: 800; }
+.numberline-slider {
+  display: block;
+  width: 100%;
+  min-height: 2.6rem;
+  margin: 0.35rem 0 0;
+  accent-color: var(--accent-plum);
+  cursor: pointer;
+  touch-action: pan-y;
+}
+.numberline-slider:focus-visible { outline: 3px solid var(--accent-plum); outline-offset: 3px; }
+.numberline-slider:disabled { cursor: default; opacity: 0.75; }
+.line-slider-value {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.6rem;
+  align-items: baseline;
+  color: var(--ink-muted);
+  font-size: 0.78rem;
+  font-variant-numeric: tabular-nums;
+}
+.line-slider-value output { color: var(--mathe-dark); font-size: 1.1rem; font-weight: 900; }
+
 /* ==================== AVATAR PICKER ==================== */
 .modal-dialog--wide { max-width: 640px; }
 .avatar-grid {

@@ -18,6 +18,11 @@ import {
   normalizeMathAnswer,
   generateKopfrechnen,
 } from '../js/core/math-utils.js';
+import {
+  createMathMissionQuestions,
+  createNumberLineRound,
+  scoreNumberLinePlacement,
+} from '../js/core/mini-games.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(__dirname, '..');
@@ -179,6 +184,61 @@ for (const mode of ['addsub', 'mul', 'div', 'pvs', 'mix']) {
     }
   }
 }
+
+// 9. Replayable mini-games cover all seven current math-test topics.
+const expectedMissionTopics = new Set([
+  'Zahlen benennen', 'Zahlen zerlegen', 'Stufenzahlen', 'Nachbartausender',
+  'Rechenstrich', 'Ergänzen bis 1 000 000', 'Hin- und Rückfahrt',
+]);
+for (let run = 0; run < 25; run += 1) {
+  const mission = createMathMissionQuestions();
+  assert.equal(mission.length, 7, 'Math Mission must contain seven rounds');
+  assert.deepEqual(new Set(mission.map((q) => q.topic)), expectedMissionTopics, 'Math Mission must cover each Elternbrief topic once');
+  for (const q of mission) {
+    assert.ok(q.promptDe && q.promptPl && q.expression && q.explainDe && q.explainPl, `Incomplete mission question: ${q.topic}`);
+    assert.equal(q.options.length, 4, `Expected four choices for ${q.topic}`);
+    assert.equal(new Set(q.options).size, 4, `Duplicate choices for ${q.topic}`);
+    assert.ok(q.options.includes(q.answer), `Correct option missing for ${q.topic}`);
+
+    const deInt = (value) => Number(String(value).replace(/\s/g, ''));
+    if (q.topic === 'Zahlen zerlegen') {
+      const [whole, expanded] = q.answer.split(' = ');
+      const sum = expanded.split(' + ').map(deInt).reduce((total, part) => total + part, 0);
+      assert.equal(sum, deInt(whole), 'Place-value decomposition must sum to the displayed number');
+    } else if (q.topic === 'Stufenzahlen') {
+      const match = q.expression.match(/^([\d ]+) ([·:]) ([\d ]+) = \?$/);
+      assert.ok(match, 'Stufenzahlen expression must be parseable');
+      const [, left, operator, right] = match;
+      const expected = operator === '·' ? deInt(left) * deInt(right) : deInt(left) / deInt(right);
+      assert.equal(deInt(q.answer), expected, 'Stufenzahlen answer must match its operation');
+    } else if (q.topic === 'Nachbartausender') {
+      const value = deInt(q.promptDe.match(/von ([\d ]+)\?/)[1]);
+      const [lower, upper] = q.answer.split(' und ').map(deInt);
+      assert.ok(lower <= value && value < upper && upper - lower === 1_000, 'Neighboring thousands must bracket the number');
+    } else if (q.topic === 'Rechenstrich') {
+      const value = deInt(q.promptDe.match(/liegt ([\d ]+)\?$/)[1]);
+      const [lower, upper] = q.answer.split('–').map(deInt);
+      assert.ok(lower <= value && value <= upper && upper > lower, 'Number-line interval must contain the target');
+    } else if (q.topic === 'Ergänzen bis 1 000 000') {
+      const start = deInt(q.expression.match(/^([\d ]+) \+/)[1]);
+      assert.equal(start + deInt(q.answer), 1_000_000, 'Complement task must add up to one million');
+    } else if (q.topic === 'Hin- und Rückfahrt') {
+      const [, persons, fare] = q.expression.match(/^(\d+) Personen · ([\d,]+) € · 2 Fahrten$/);
+      const fareCents = Math.round(Number(fare.replace(',', '.')) * 100);
+      const answerCents = Math.round(Number(q.answer.replace(/\s/g, '').replace('€', '').replace(',', '.')) * 100);
+      assert.equal(answerCents, Number(persons) * fareCents * 2, 'Round-trip fare must count every passenger and both directions');
+    }
+  }
+}
+for (let i = 0; i < 6; i += 1) {
+  const line = createNumberLineRound(i);
+  assert.ok([10_000, 100_000, 1_000_000].includes(line.max), `Unexpected number-line maximum ${line.max}`);
+  assert.ok(line.target > 0 && line.target < line.max, 'Number-line target must be inside the scale');
+  assert.equal(line.target % (line.max / 1_000), 0, 'Number-line target must align with slider precision');
+  assert.equal(scoreNumberLinePlacement(line.target, line.target, line.max), 30, 'Exact placement earns maximum points');
+  assert.equal(scoreNumberLinePlacement(Number.NaN, line.target, line.max), 0, 'Invalid placement earns no points');
+}
+assert.equal(scoreNumberLinePlacement(0, 1_000_000, 1_000_000), 0, 'Very inaccurate placement earns no points');
 
 const matheFlashcards = FLASHCARDS.filter((c) => c.deck === 'mathe');
 assert.ok(matheFlashcards.length >= 16, `Expected >= 16 math flashcards, got ${matheFlashcards.length}`);

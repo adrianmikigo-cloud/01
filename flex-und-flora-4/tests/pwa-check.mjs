@@ -42,6 +42,9 @@ else {
   for (const a of assets) {
     if (!fs.existsSync(rel(a))) bad(`sw.js: precached asset missing: ${a}`);
   }
+  for (const gameAsset of ['./js/core/mini-games.js', './js/views/math-games.js', './js/views/spiele.js']) {
+    if (!assets.includes(gameAsset)) bad(`sw.js: mini-game asset is not precached: ${gameAsset}`);
+  }
   console.log(`[pwa-check] sw.js precaches ${assets.length} assets (all present)`);
 }
 

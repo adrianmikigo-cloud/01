@@ -467,7 +467,7 @@ function route() {
   } else if (section === 'spiele') {
     setActiveNav('spiele');
     cleanupView = mountSpieleView(mainEl, {
-      initialGame: sub === 'memory' || sub === 'snap' ? sub : 'list',
+      initialGame: ['memory', 'snap', 'mission', 'line'].includes(sub) ? sub : 'list',
       onToast: showToast,
       onConfetti: burstConfetti,
       onPickAvatar: openAvatarPicker,
