@@ -1,5 +1,5 @@
 // Mathematik 4 view (orientiert an Flex und Flo 4):
-// 4 sub-tabs: Themen (6 Einheiten), Kopfrechnen-Blitz (infinite trainer), Stellenwerttafel (to 1 000 000 + DE TTS), Einheiten-Rechner
+// 4 sub-tabs: Themen (7 Einheiten inkl. Prüfung/Mathearbeit), Kopfrechnen-Blitz (infinite trainer), Stellenwerttafel (to 1 000 000 + DE TTS), Einheiten-Rechner
 
 import { MATHE_UNITS, UNIT_CONVERSIONS } from '../data/mathe.js';
 import { numberToGerman, formatDeNumber, generateKopfrechnen } from '../core/math-utils.js';
@@ -146,6 +146,17 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
           </section>
         `
         : ''}
+
+      <div class="diktat-banner" style="border-color:var(--mathe-border);background:linear-gradient(135deg,#fff6ec,#fdeede)">
+        <div>
+          <h3>📨 Mathearbeit · 15. Dezember</h3>
+          <p class="muted small mt-1">NEU: die 7 Themen aus dem Elternbrief von G. Heise als <strong>Powtórka do testu</strong> – mit Übungen zu jedem Punkt (Nazywanie liczb, Stufenzahlen, Nachbartausender, Rechenstrich, Antwortsatz …).</p>
+        </div>
+        <div class="row">
+          <button type="button" class="btn btn--soft btn--sm" data-mrule="ma-7">${icons.bulb(15)} <span>Elternbrief</span></button>
+          <button type="button" class="btn btn--primary btn--sm" data-start-munit="ma-7"><span>Üben</span> ${icons.arrowRight(15)}</button>
+        </div>
+      </div>
 
       <div class="units-grid">
         ${MATHE_UNITS.map((u) => {
@@ -468,7 +479,7 @@ export function mountMatheView(container, { initialTab = 'themen', onStartUnit, 
       blitzCombo = 0;
       playWrong();
     }
-    recordAnswer(ok);
+    recordAnswer(ok, { points: ok ? 8 : 0 });
     render();
   }
 

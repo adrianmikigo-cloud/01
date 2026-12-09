@@ -8,9 +8,12 @@ import {
   recordUnitComplete,
   recordDiktatComplete,
   recordDiagnose,
+  setAvatar,
+  getLevel,
 } from './core/store.js';
 import { t, LANGS, getLang, setLang, initI18n, applyStaticI18n, onLangChange } from './core/i18n.js';
 import { stopSpeaking } from './core/speech.js';
+import { AVATARS, getAvatarSvg, getAvatarName } from './core/avatars.js';
 import { SPRACHE_UNITS } from './data/sprache.js';
 import { SCHREIBEN_UNITS, DIKTAT_ITEMS } from './data/schreiben.js';
 import { MATHE_UNITS } from './data/mathe.js';
@@ -20,11 +23,15 @@ import { mountExerciseSession } from './views/exercise.js';
 import { mountLesenView } from './views/lesen.js';
 import { mountTexteView } from './views/texte.js';
 import { mountMatheView } from './views/mathe.js';
+import { mountSpieleView } from './views/spiele.js';
 import { mountFiszkiView } from './views/fiszki.js';
 import { mountPortfolioView } from './views/portfolio.js';
 
 const mainEl = document.getElementById('mainContent');
 const headerStarsEl = document.getElementById('headerStars');
+const headerPointsEl = document.getElementById('headerPoints');
+const headerLevelEl = document.getElementById('headerLevel');
+const headerAvatarEl = document.getElementById('headerAvatar');
 const toastStackEl = document.getElementById('toastStack');
 const modalRootEl = document.getElementById('modalRoot');
 const confettiLayerEl = document.getElementById('confettiLayer');
@@ -105,10 +112,60 @@ function openConfirmModal({ title, body, confirmLabel = 'OK', onOk }) {
   );
 }
 
+function openAvatarPicker() {
+  const grid = AVATARS.map((a) => {
+    const active = a.id === getState().avatarId;
+    return `
+      <button type="button" class="avatar-opt ${active ? 'is-active' : ''}" data-avatar="${a.id}" aria-pressed="${active}" title="${escapeHtml(getAvatarName(a.id, 'de'))}">
+        ${a.svg}
+        <span class="avatar-opt__name">${escapeHtml(getAvatarName(a.id, getLang()))}</span>
+      </button>`;
+  }).join('');
+
+  modalRootEl.innerHTML = `
+    <div class="modal-dialog modal-dialog--wide" role="dialog" aria-modal="true" aria-labelledby="avatarModalTitle">
+      <h2 id="avatarModalTitle">${escapeHtml(t('avatar.pick'))}</h2>
+      <div class="avatar-grid">${grid}</div>
+      <div class="row mt-3" style="justify-content:flex-end">
+        <button type="button" class="btn btn--primary" id="avatarDone">${escapeHtml(t('avatar.save'))}</button>
+      </div>
+    </div>`;
+  modalRootEl.hidden = false;
+
+  const close = () => {
+    modalRootEl.hidden = true;
+    modalRootEl.innerHTML = '';
+  };
+  modalRootEl.querySelector('#avatarDone').addEventListener('click', close);
+  modalRootEl.addEventListener(
+    'click',
+    (e) => {
+      if (e.target === modalRootEl) close();
+    },
+    { once: true }
+  );
+  modalRootEl.querySelectorAll('[data-avatar]').forEach((b) => {
+    b.addEventListener('click', () => {
+      setAvatar(b.dataset.avatar);
+      showToast(t('avatar.changed', { N: getAvatarName(b.dataset.avatar, getLang()) }), 'ok');
+      modalRootEl.querySelectorAll('.avatar-opt').forEach((x) => {
+        const on = x.dataset.avatar === b.dataset.avatar;
+        x.classList.toggle('is-active', on);
+        x.setAttribute('aria-pressed', String(on));
+      });
+    });
+  });
+}
+
 function syncChrome(st = getState()) {
   document.documentElement.dataset.langMode = st.settings.langMode;
   document.documentElement.dataset.fontSize = st.settings.fontSize;
   headerStarsEl.textContent = String(st.stats.stars || 0);
+
+  const pts = st.stats.points || 0;
+  if (headerPointsEl) headerPointsEl.textContent = String(pts);
+  if (headerLevelEl) headerLevelEl.textContent = String(getLevel(pts));
+  if (headerAvatarEl) headerAvatarEl.innerHTML = getAvatarSvg(st.avatarId);
 
   document.querySelectorAll('[data-action="set-lang"]').forEach((btn) => {
     const active = btn.dataset.value === st.settings.langMode;
@@ -407,6 +464,15 @@ function route() {
     cleanupView = mountTexteView(mainEl, { onToast: showToast, onConfetti: burstConfetti });
   } else if (section === 'mathe') {
     openMathe(sub);
+  } else if (section === 'spiele') {
+    setActiveNav('spiele');
+    cleanupView = mountSpieleView(mainEl, {
+      initialGame: sub === 'memory' || sub === 'snap' ? sub : 'list',
+      onToast: showToast,
+      onConfetti: burstConfetti,
+      onPickAvatar: openAvatarPicker,
+    });
+    window.scrollTo({ top: 0, behavior: 'auto' });
   } else if (section === 'fiszki') {
     setActiveNav('fiszki');
     const mode = sub === 'faecher' ? 'faecher' : sub === 'list' || sub === 'mathe' ? 'list' : 'cards';
@@ -480,6 +546,9 @@ document.addEventListener('click', (e) => {
     startQuickRound();
   }
 });
+
+// Header avatar button opens the animal picker
+headerAvatarEl?.addEventListener('click', () => openAvatarPicker());
 
 // Escape closes modal
 window.addEventListener('keydown', (e) => {

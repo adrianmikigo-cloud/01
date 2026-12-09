@@ -256,6 +256,12 @@ export function renderHome() {
             <span class="beilage-card__title">${t('home.portfolioTitle')}</span>
             <span class="beilage-card__desc">${escapeHtml(t('home.portfolioDesc'))}</span>
           </a>
+
+          <a href="#spiele" class="beilage-card" data-nav="spiele">
+            <span class="beilage-card__icon" style="background:#eafaf0;color:#1c8556">🎮</span>
+            <span class="beilage-card__title">${t('home.gamesTitle')}</span>
+            <span class="beilage-card__desc">${escapeHtml(t('home.gamesDesc'))}</span>
+          </a>
         </div>
       </section>
     </div>

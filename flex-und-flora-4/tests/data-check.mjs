@@ -143,7 +143,7 @@ assert.equal(normalizeAnswer('  Brücke  '), 'Brücke');
 assert.equal(normalizeAnswer('  Brücke  ', { caseSensitive: false }), 'brücke');
 
 // 8. Mathematik 4 units, conversions & math-utils
-assert.equal(MATHE_UNITS.length, 6, 'Expected 6 Mathematik 4 units');
+assert.equal(MATHE_UNITS.length, 7, 'Expected 7 Mathematik 4 units (6 Themen + Prüfung/Mathearbeit)');
 assert.equal(UNIT_CONVERSIONS.length, 4, 'Expected 4 unit conversion categories');
 for (const cat of UNIT_CONVERSIONS) {
   assert.ok(cat.units.some((u) => u.key === cat.defaultUnit), `Invalid defaultUnit in ${cat.id}`);

@@ -25,6 +25,7 @@ export function createDefaultState() {
   return {
     version: 1,
     studentName: '',
+    avatarId: 'fuchs',
     settings: {
       langMode: 'bilingual', // 'bilingual' | 'de' — widoczność polskich podpowiedzi treści
       uiLang: 'pl',          // 'pl' | 'de' | 'en' — język interfejsu (menu, przyciski, komunikaty)
@@ -34,6 +35,7 @@ export function createDefaultState() {
     },
     stats: {
       stars: 0,
+      points: 0,
       solvedTotal: 0,
       correctTotal: 0,
       streak: 0,
@@ -68,11 +70,16 @@ function loadState() {
     if (!raw) return createDefaultState();
     const parsed = JSON.parse(raw);
     const base = createDefaultState();
+    const baseStats = { ...base.stats, ...(parsed.stats || {}) };
     const merged = {
       ...base,
       ...parsed,
+      avatarId: parsed.avatarId || base.avatarId || 'fuchs',
       settings: { ...base.settings, ...(parsed.settings || {}) },
-      stats: { ...base.stats, ...(parsed.stats || {}) },
+      stats: {
+        ...baseStats,
+        points: parsed.stats?.points ?? baseStats.points ?? 0,
+      },
       units: { ...(parsed.units || {}) },
       reading: { ...(parsed.reading || {}) },
       flashcards: { ...(parsed.flashcards || {}) },
@@ -140,14 +147,32 @@ function touchActivity(count = 1) {
   state.stats.todaySolved += count;
 }
 
-export function recordAnswer(isCorrect) {
+export function recordAnswer(isCorrect, opts = {}) {
   touchActivity(1);
   state.stats.solvedTotal += 1;
   if (isCorrect) {
     state.stats.correctTotal += 1;
     state.stats.stars += 1;
+    const pts = opts && typeof opts.points === 'number' ? opts.points : 10;
+    state.stats.points = (state.stats.points || 0) + pts;
   }
   save();
+}
+
+export function addPoints(n) {
+  if (!Number.isFinite(n)) return;
+  state.stats.points = (state.stats.points || 0) + n;
+  save();
+}
+
+export function setAvatar(id) {
+  if (!id) return;
+  state.avatarId = String(id);
+  save();
+}
+
+export function getLevel(points = state.stats.points || 0) {
+  return 1 + Math.floor(points / 100);
 }
 
 export function recordUnitComplete(unitId, correct, total) {
