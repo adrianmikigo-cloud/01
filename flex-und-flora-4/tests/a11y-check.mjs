@@ -35,7 +35,13 @@ const css = ['css/base.css', 'css/app.css', 'css/tokens.css'].map(read).join('\n
 if (!/:focus-visible/.test(css)) bad('CSS: :focus-visible styles missing');
 if (!/prefers-reduced-motion/.test(css)) bad('CSS: prefers-reduced-motion not honoured');
 
-// ——— 3. contrast ———
+// ——— 3. keyboard and screen-reader support for interactive mini-games ———
+const mathGames = read('js/views/math-games.js');
+if (!/for="lineGuess"/.test(mathGames)) bad('Math mini-game: number-line slider needs a visible label');
+if (!/aria-live="polite"/.test(mathGames)) bad('Math mini-game: changing values and feedback need polite announcements');
+if (!/role="progressbar"/.test(mathGames)) bad('Math mini-game: round progress needs an accessible progressbar');
+
+// ——— 4. contrast ———
 const tokens = {};
 for (const m of read('css/tokens.css').matchAll(/--([a-z0-9-]+):\s*(#[0-9a-f]{6})/gi)) {
   tokens[m[1]] = m[2];
@@ -73,7 +79,7 @@ for (const [fg, bg] of [['star', 'bg-desk'], ['star', 'star-soft'], ['border-str
   if (r < 3) bad(`contrast (UI) ${fg} on ${bg} = ${r.toFixed(2)}:1 (< 3:1)`);
 }
 
-// ——— 4. images rendered from JS carry alt text ———
+// ——— 5. images rendered from JS carry alt text ———
 const jsFiles = [];
 (function walk(dir) {
   for (const e of fs.readdirSync(dir, { withFileTypes: true })) {

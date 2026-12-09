@@ -7,7 +7,7 @@
        offline fallback from cache,
      - other same-origin assets (images, manifests, icons): cache first.
    ========================================================================== */
-const CACHE_NAME = 'deutsch4-lernstudio-v1';
+const CACHE_NAME = 'deutsch4-lernstudio-v2';
 
 const CORE_ASSETS = [
     "./index.html",
@@ -18,10 +18,12 @@ const CORE_ASSETS = [
     "./css/base.css",
     "./css/tokens.css",
     "./js/app.js",
+    "./js/core/avatars.js",
     "./js/core/diff.js",
     "./js/core/i18n.js",
     "./js/core/icons.js",
     "./js/core/math-utils.js",
+    "./js/core/mini-games.js",
     "./js/core/sound.js",
     "./js/core/speech.js",
     "./js/core/store.js",
@@ -39,7 +41,9 @@ const CORE_ASSETS = [
     "./js/views/home.js",
     "./js/views/lesen.js",
     "./js/views/mathe.js",
+    "./js/views/math-games.js",
     "./js/views/portfolio.js",
+    "./js/views/spiele.js",
     "./js/views/texte.js",
     "./assets/favicon.svg",
     "./assets/icon-192.png",
