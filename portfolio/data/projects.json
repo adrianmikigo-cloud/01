@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:00:08.559Z",
+  "generatedAt": "2026-12-09T15:37:15.780Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -462,7 +462,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 3,
-          "sizeKB": 59,
+          "sizeKB": 60,
           "children": [
             "app.css",
             "base.css",
@@ -473,7 +473,7 @@
           "name": "js/",
           "type": "dir",
           "fileCount": 28,
-          "sizeKB": 477,
+          "sizeKB": 490,
           "children": [
             "app.js",
             "core",
@@ -484,13 +484,14 @@
         {
           "name": "tests/",
           "type": "dir",
-          "fileCount": 4,
-          "sizeKB": 24,
+          "fileCount": 5,
+          "sizeKB": 30,
           "children": [
             "a11y-check.mjs",
             "data-check.mjs",
             "i18n-check.mjs",
-            "pwa-check.mjs"
+            "pwa-check.mjs",
+            "travel-game-check.mjs"
           ]
         },
         {
@@ -525,7 +526,7 @@
         {
           "name": "README.md",
           "type": "file",
-          "sizeKB": 5
+          "sizeKB": 6
         },
         {
           "name": "sw.js",
@@ -536,17 +537,17 @@
       "stats": {
         "htmlFiles": 1,
         "cssFiles": 3,
-        "jsFiles": 33,
+        "jsFiles": 34,
         "jsonFiles": 0,
-        "totalFiles": 52,
-        "totalSizeKB": 1635,
+        "totalFiles": 53,
+        "totalSizeKB": 1656,
         "subpages": 1
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-09T14:57:30Z"
+      "lastUpdated": "2026-12-09T15:34:35Z"
     },
     {
       "folder": "FLOW-JOGA-MOTYWACJA",
