@@ -7,7 +7,7 @@
        offline fallback from cache,
      - other same-origin assets (images, manifests, icons): cache first.
    ========================================================================== */
-const CACHE_NAME = 'deutsch4-lernstudio-v2';
+const CACHE_NAME = 'deutsch4-lernstudio-v3';
 
 const CORE_ASSETS = [
     "./index.html",

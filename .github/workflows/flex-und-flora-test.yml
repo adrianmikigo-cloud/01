@@ -30,6 +30,10 @@ jobs:
         working-directory: flex-und-flora-4
         run: node tests/data-check.mjs
 
+      - name: Fahrkarten-Fuchs gameplay flow and scoring
+        working-directory: flex-und-flora-4
+        run: node tests/travel-game-check.mjs
+
       - name: i18n dictionary (PL/DE/EN completeness, no missing keys)
         working-directory: flex-und-flora-4
         run: node tests/i18n-check.mjs

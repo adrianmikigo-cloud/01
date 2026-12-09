@@ -38,6 +38,7 @@ if (!/prefers-reduced-motion/.test(css)) bad('CSS: prefers-reduced-motion not ho
 // ——— 3. keyboard and screen-reader support for interactive mini-games ———
 const mathGames = read('js/views/math-games.js');
 if (!/for="lineGuess"/.test(mathGames)) bad('Math mini-game: number-line slider needs a visible label');
+if (!/for="travelAmount"/.test(mathGames)) bad('Travel mini-game: euro amount field needs a visible label');
 if (!/aria-live="polite"/.test(mathGames)) bad('Math mini-game: changing values and feedback need polite announcements');
 if (!/role="progressbar"/.test(mathGames)) bad('Math mini-game: round progress needs an accessible progressbar');
 
