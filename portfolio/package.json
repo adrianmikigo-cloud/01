@@ -6,12 +6,13 @@
   "description": "Automatyczny skaner projektów WWW i generator miniaturek 16:9 dla adrianmikigo-cloud/01",
   "scripts": {
     "scan": "node ./scripts/scan-projects.js",
+    "audit": "python3 ./scripts/audit-projects.py",
     "thumbnails": "node ./scripts/capture-thumbnails.js",
     "update": "node ./scripts/capture-thumbnails.js"
   },
   "devDependencies": {
-    "@sparticuz/chromium": "^133.0.0",
-    "puppeteer-core": "^24.0.0",
-    "sharp": "^0.33.5"
+    "@sparticuz/chromium": "^158.0.1",
+    "puppeteer-core": "^26.1.0",
+    "sharp": "^0.35.6"
   }
 }

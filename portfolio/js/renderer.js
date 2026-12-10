@@ -114,6 +114,15 @@ export function renderProjectsGallery(projects, totalCount, callbacks) {
       const isEager = index < 4;
       const loadingAttr = isEager ? 'eager' : 'lazy';
       const statusMod = escapeHtml(proj.status || 'published');
+      const audit = callbacks.auditByFolder?.get(proj.folder);
+      const auditStatus = escapeHtml(audit?.status || 'pending');
+      const auditHtml = audit
+        ? `<div class="project-card__audit" data-audit-status="${auditStatus}">
+            <span class="audit-score audit-score--${auditStatus}">${Number(audit.score) || 0}<span>/100</span></span>
+            <span class="audit-summary"><strong>${escapeHtml(audit.statusLabel || 'Audyt statyczny')}</strong><small>Kontrola kodu · ${escapeHtml(formatDatePL(audit.generatedAt))}</small></span>
+            <a class="audit-report-link" href="./portfolio/audit-report.html?project=${encodeURIComponent(proj.folder)}">Raport</a>
+          </div>`
+        : `<div class="project-card__audit project-card__audit--pending"><span class="audit-summary"><strong>Audyt oczekuje</strong><small>Raport statyczny nie jest dostępny</small></span></div>`;
       const masonryMod =
         index % 3 === 0
           ? 'project-card--featured project-card--tall'
@@ -191,6 +200,8 @@ export function renderProjectsGallery(projects, totalCount, callbacks) {
             <span>/${escapeHtml(proj.folder)}/ · ${proj.features?.length || 0} wykrytych funkcji</span>
             <span>${escapeHtml(formatDatePL(proj.lastUpdated))}</span>
           </div>
+
+          ${auditHtml}
 
           <h3 class="project-card__title">${escapeHtml(proj.title)}</h3>
           <p class="project-card__desc">${escapeHtml(proj.description)}</p>

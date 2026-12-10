@@ -1,0 +1,2352 @@
+{
+  "generatedAt": "2026-12-10T17:51:19+00:00",
+  "scope": "Static source audit only. Known development bootstrap pages (app.html, vite-entry.html, and the LLGames/llg01 source root) are excluded from public-page checks. No browser rendering, live URL checks, Lighthouse, or production Pages verification.",
+  "scoring": "100-point heuristic: SEO 20, accessibility 20, integrity 30, responsiveness 15, performance 10, security indicators 5. A low score is a triage aid, not a certification.",
+  "repository": "adrianmikigo-cloud/01",
+  "summary": {
+    "projectsAudited": 45,
+    "averageScore": 87,
+    "passed": 35,
+    "needsAttention": 8,
+    "needsRepair": 2,
+    "openFindings": 134
+  },
+  "projects": [
+    {
+      "folder": "anna-mikulewicz-website",
+      "title": "LAZZA · Irakischer Kebab & Falafel in Hamburg-Heimfeld",
+      "url": "https://adrianmikigo-cloud.github.io/01/anna-mikulewicz-website/",
+      "score": 98,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:11+00:00",
+      "entryFile": "anna-mikulewicz-website/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 4,
+        "javascriptFilesChecked": 11,
+        "jsonFilesChecked": 5,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "a11y-landmark",
+          "severity": "low",
+          "file": "anna-mikulewicz-website/index.html",
+          "summary": "Nie wykryto elementu main w stronach HTML projektu.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=anna-mikulewicz-website"
+    },
+    {
+      "folder": "CINEMATIC_ANIMATIONS_10_SHOTS",
+      "title": "Warsaw City Centre — Kompletna Strona Projektu (10 Animacji + Style 4K)",
+      "url": "https://adrianmikigo-cloud.github.io/01/CINEMATIC_ANIMATIONS_10_SHOTS/",
+      "score": 63,
+      "status": "attention",
+      "statusLabel": "Wymaga uwagi",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:11+00:00",
+      "entryFile": "CINEMATIC_ANIMATIONS_10_SHOTS/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 0,
+        "javascriptFilesChecked": 0,
+        "jsonFilesChecked": 2,
+        "images": 6,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-description",
+          "severity": "low",
+          "file": "CINEMATIC_ANIMATIONS_10_SHOTS/index.html",
+          "summary": "Brak meta description na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "CINEMATIC_ANIMATIONS_10_SHOTS/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "CINEMATIC_ANIMATIONS_10_SHOTS/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "CINEMATIC_ANIMATIONS_10_SHOTS/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-focus",
+          "severity": "medium",
+          "file": "CSS",
+          "summary": "Nie wykryto jawnego stylu :focus-visible w arkuszach projektu.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-motion",
+          "severity": "low",
+          "file": "CSS",
+          "summary": "Nie wykryto reguły prefers-reduced-motion.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-landmark",
+          "severity": "low",
+          "file": "CINEMATIC_ANIMATIONS_10_SHOTS/index.html",
+          "summary": "Nie wykryto elementu main w stronach HTML projektu.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=CINEMATIC_ANIMATIONS_10_SHOTS"
+    },
+    {
+      "folder": "flex-und-flora-4",
+      "title": "Deutsch & Mathe 4 · Lernstudio (Flex & Flora / Flo 4 DE ↔ PL)",
+      "url": "https://adrianmikigo-cloud.github.io/01/flex-und-flora-4/",
+      "score": 91,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:11+00:00",
+      "entryFile": "flex-und-flora-4/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 3,
+        "javascriptFilesChecked": 34,
+        "jsonFilesChecked": 0,
+        "images": 1,
+        "imagesMissingAlt": 0,
+        "controls": 2,
+        "controlsWithLabels": 2,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "flex-und-flora-4/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "flex-und-flora-4/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "flex-und-flora-4/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=flex-und-flora-4"
+    },
+    {
+      "folder": "FLOW-JOGA-MOTYWACJA",
+      "title": "FLOW – JOGA, UWAŻNOŚĆ I MOTYWACJA WEWNĘTRZNA",
+      "url": "https://adrianmikigo-cloud.github.io/01/FLOW-JOGA-MOTYWACJA/",
+      "score": 65,
+      "status": "attention",
+      "statusLabel": "Wymaga uwagi",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:11+00:00",
+      "entryFile": "FLOW-JOGA-MOTYWACJA/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 5,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 0,
+        "javascriptFilesChecked": 3,
+        "jsonFilesChecked": 0,
+        "images": 9,
+        "imagesMissingAlt": 0,
+        "controls": 19,
+        "controlsWithLabels": 18,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-description",
+          "severity": "low",
+          "file": "FLOW-JOGA-MOTYWACJA/index.html",
+          "summary": "Brak meta description na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "FLOW-JOGA-MOTYWACJA/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "FLOW-JOGA-MOTYWACJA/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "FLOW-JOGA-MOTYWACJA/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-control-label",
+          "severity": "medium",
+          "file": "FLOW-JOGA-MOTYWACJA/index.html",
+          "summary": "Etykiety wykryto przy 18 z 19 kontrolek.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-focus",
+          "severity": "medium",
+          "file": "CSS",
+          "summary": "Nie wykryto jawnego stylu :focus-visible w arkuszach projektu.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-motion",
+          "severity": "low",
+          "file": "CSS",
+          "summary": "Nie wykryto reguły prefers-reduced-motion.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=FLOW-JOGA-MOTYWACJA"
+    },
+    {
+      "folder": "FLOW-MOTYWACJA-WEWNETRZNA",
+      "title": "W strefie przepływu (flow) — Kompletny Projekt Edukacyjny",
+      "url": "https://adrianmikigo-cloud.github.io/01/FLOW-MOTYWACJA-WEWNETRZNA/",
+      "score": 69,
+      "status": "attention",
+      "statusLabel": "Wymaga uwagi",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:11+00:00",
+      "entryFile": "FLOW-MOTYWACJA-WEWNETRZNA/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 4,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 0,
+        "javascriptFilesChecked": 0,
+        "jsonFilesChecked": 0,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 12,
+        "controlsWithLabels": 12,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-description",
+          "severity": "low",
+          "file": "FLOW-MOTYWACJA-WEWNETRZNA/index.html",
+          "summary": "Brak meta description na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "FLOW-MOTYWACJA-WEWNETRZNA/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "FLOW-MOTYWACJA-WEWNETRZNA/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "FLOW-MOTYWACJA-WEWNETRZNA/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-focus",
+          "severity": "medium",
+          "file": "CSS",
+          "summary": "Nie wykryto jawnego stylu :focus-visible w arkuszach projektu.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-motion",
+          "severity": "low",
+          "file": "CSS",
+          "summary": "Nie wykryto reguły prefers-reduced-motion.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=FLOW-MOTYWACJA-WEWNETRZNA"
+    },
+    {
+      "folder": "g001",
+      "title": "PRECIZION music — Kompletny System Identyfikacji, Kolekcja & Kampania 360° (g001)",
+      "url": "https://adrianmikigo-cloud.github.io/01/g001/",
+      "score": 64,
+      "status": "risk",
+      "statusLabel": "Wymaga naprawy",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:11+00:00",
+      "entryFile": "g001/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 1,
+        "javascriptFilesChecked": 0,
+        "jsonFilesChecked": 1,
+        "images": 43,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 1,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-description",
+          "severity": "low",
+          "file": "g001/index.html",
+          "summary": "Brak meta description na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "g001/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "g001/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "g001/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-focus",
+          "severity": "medium",
+          "file": "CSS",
+          "summary": "Nie wykryto jawnego stylu :focus-visible w arkuszach projektu.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-motion",
+          "severity": "low",
+          "file": "CSS",
+          "summary": "Nie wykryto reguły prefers-reduced-motion.",
+          "status": "open"
+        },
+        {
+          "code": "broken-local-reference",
+          "severity": "high",
+          "file": "g001/index.html",
+          "summary": "Nie znaleziono lokalnego celu (file not found): 00_POBIERZ_CALY_PAKIET_PRECIZION_g001.zip",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=g001"
+    },
+    {
+      "folder": "GRAFIKA INTERFEJSU 01",
+      "title": "Little World Adventure — Biblioteka Assetów 2D & Strona Promocyjna",
+      "url": "https://adrianmikigo-cloud.github.io/01/GRAFIKA INTERFEJSU 01/",
+      "score": 65,
+      "status": "attention",
+      "statusLabel": "Wymaga uwagi",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:11+00:00",
+      "entryFile": "GRAFIKA INTERFEJSU 01/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 0,
+        "javascriptFilesChecked": 0,
+        "jsonFilesChecked": 0,
+        "images": 39,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-description",
+          "severity": "low",
+          "file": "GRAFIKA INTERFEJSU 01/index.html",
+          "summary": "Brak meta description na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "GRAFIKA INTERFEJSU 01/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "GRAFIKA INTERFEJSU 01/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "GRAFIKA INTERFEJSU 01/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-focus",
+          "severity": "medium",
+          "file": "CSS",
+          "summary": "Nie wykryto jawnego stylu :focus-visible w arkuszach projektu.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-motion",
+          "severity": "low",
+          "file": "CSS",
+          "summary": "Nie wykryto reguły prefers-reduced-motion.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=GRAFIKA INTERFEJSU 01"
+    },
+    {
+      "folder": "IMAGE-STUDIO",
+      "title": "Image Studio — one photo, four styles, ten camera shots",
+      "url": "https://adrianmikigo-cloud.github.io/01/IMAGE-STUDIO/",
+      "score": 87,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:12+00:00",
+      "entryFile": "IMAGE-STUDIO/index.html",
+      "excludedDevelopmentFiles": [
+        "IMAGE-STUDIO/app.html"
+      ],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 1,
+        "cssFiles": 3,
+        "javascriptFilesChecked": 4,
+        "jsonFilesChecked": 7,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-description",
+          "severity": "low",
+          "file": "IMAGE-STUDIO/index.html",
+          "summary": "Brak meta description na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "IMAGE-STUDIO/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "IMAGE-STUDIO/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-focus",
+          "severity": "medium",
+          "file": "CSS",
+          "summary": "Nie wykryto jawnego stylu :focus-visible w arkuszach projektu.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-landmark",
+          "severity": "low",
+          "file": "IMAGE-STUDIO/index.html",
+          "summary": "Nie wykryto elementu main w stronach HTML projektu.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=IMAGE-STUDIO"
+    },
+    {
+      "folder": "LLGames",
+      "title": "LLGames — Słoneczne Wzgórze · zabawa w przeglądarce",
+      "url": "https://adrianmikigo-cloud.github.io/01/LLGames/",
+      "score": 95,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:12+00:00",
+      "entryFile": "LLGames/index.html",
+      "excludedDevelopmentFiles": [
+        "LLGames/llg01/index.html",
+        "LLGames/llg04/vite-entry.html"
+      ],
+      "metrics": {
+        "htmlPages": 5,
+        "excludedDevelopmentTemplates": 2,
+        "cssFiles": 3,
+        "javascriptFilesChecked": 11,
+        "jsonFilesChecked": 27,
+        "images": 16,
+        "imagesMissingAlt": 0,
+        "controls": 13,
+        "controlsWithLabels": 13,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "LLGames/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=LLGames"
+    },
+    {
+      "folder": "LokiStudio",
+      "title": "LokiStudio — Kreatywna przestrzeń robocza",
+      "url": "https://adrianmikigo-cloud.github.io/01/LokiStudio/",
+      "score": 93,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:12+00:00",
+      "entryFile": "LokiStudio/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 17,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 4,
+        "javascriptFilesChecked": 6,
+        "jsonFilesChecked": 4,
+        "images": 182,
+        "imagesMissingAlt": 0,
+        "controls": 88,
+        "controlsWithLabels": 88,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "LokiStudio/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "LokiStudio/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=LokiStudio"
+    },
+    {
+      "folder": "m001",
+      "title": "PRECIZION — W otchłani pustki | Oficjalny teledysk (Full HD)",
+      "url": "https://adrianmikigo-cloud.github.io/01/m001/",
+      "score": 75,
+      "status": "attention",
+      "statusLabel": "Wymaga uwagi",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:12+00:00",
+      "entryFile": "m001/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 0,
+        "javascriptFilesChecked": 0,
+        "jsonFilesChecked": 0,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "m001/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-focus",
+          "severity": "medium",
+          "file": "CSS",
+          "summary": "Nie wykryto jawnego stylu :focus-visible w arkuszach projektu.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-motion",
+          "severity": "low",
+          "file": "CSS",
+          "summary": "Nie wykryto reguły prefers-reduced-motion.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=m001"
+    },
+    {
+      "folder": "nowe-projekty",
+      "title": "Nowe projekty — katalog koncepcji",
+      "url": "https://adrianmikigo-cloud.github.io/01/nowe-projekty/",
+      "score": 91,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:12+00:00",
+      "entryFile": "nowe-projekty/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 10,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 1,
+        "javascriptFilesChecked": 1,
+        "jsonFilesChecked": 0,
+        "images": 5,
+        "imagesMissingAlt": 0,
+        "controls": 36,
+        "controlsWithLabels": 36,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "nowe-projekty/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "nowe-projekty/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "nowe-projekty/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=nowe-projekty"
+    },
+    {
+      "folder": "open-knowledge-hub",
+      "title": "Open Knowledge Hub · Dashboard",
+      "url": "https://adrianmikigo-cloud.github.io/01/open-knowledge-hub/",
+      "score": 93,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "open-knowledge-hub/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 1,
+        "javascriptFilesChecked": 30,
+        "jsonFilesChecked": 4,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 1,
+        "controlsWithLabels": 1,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "open-knowledge-hub/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "open-knowledge-hub/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=open-knowledge-hub"
+    },
+    {
+      "folder": "PRIME_MMA_LUKASZ_BIELON",
+      "title": "Łukasz „Lukas” Bielon — character research i reference sheets | PRIME MMA",
+      "url": "https://adrianmikigo-cloud.github.io/01/PRIME_MMA_LUKASZ_BIELON/",
+      "score": 96,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "PRIME_MMA_LUKASZ_BIELON/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 1,
+        "javascriptFilesChecked": 2,
+        "jsonFilesChecked": 3,
+        "images": 4,
+        "imagesMissingAlt": 0,
+        "controls": 5,
+        "controlsWithLabels": 5,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "PRIME_MMA_LUKASZ_BIELON/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=PRIME_MMA_LUKASZ_BIELON"
+    },
+    {
+      "folder": "rolka-bielon",
+      "title": "ROLKA — BielonS001 | 9:16, napisy ASS, 1080×1920",
+      "url": "https://adrianmikigo-cloud.github.io/01/rolka-bielon/",
+      "score": 73,
+      "status": "attention",
+      "statusLabel": "Wymaga uwagi",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "rolka-bielon/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 0,
+        "javascriptFilesChecked": 0,
+        "jsonFilesChecked": 0,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "rolka-bielon/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-focus",
+          "severity": "medium",
+          "file": "CSS",
+          "summary": "Nie wykryto jawnego stylu :focus-visible w arkuszach projektu.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-motion",
+          "severity": "low",
+          "file": "CSS",
+          "summary": "Nie wykryto reguły prefers-reduced-motion.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-landmark",
+          "severity": "low",
+          "file": "rolka-bielon/index.html",
+          "summary": "Nie wykryto elementu main w stronach HTML projektu.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=rolka-bielon"
+    },
+    {
+      "folder": "rolka-bielon-s002",
+      "title": "ROLKA 002 — BielonS002 | 9:16, napisy góra+dół, 1080×1920",
+      "url": "https://adrianmikigo-cloud.github.io/01/rolka-bielon-s002/",
+      "score": 73,
+      "status": "attention",
+      "statusLabel": "Wymaga uwagi",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "rolka-bielon-s002/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 0,
+        "javascriptFilesChecked": 0,
+        "jsonFilesChecked": 0,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "rolka-bielon-s002/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-focus",
+          "severity": "medium",
+          "file": "CSS",
+          "summary": "Nie wykryto jawnego stylu :focus-visible w arkuszach projektu.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-motion",
+          "severity": "low",
+          "file": "CSS",
+          "summary": "Nie wykryto reguły prefers-reduced-motion.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-landmark",
+          "severity": "low",
+          "file": "rolka-bielon-s002/index.html",
+          "summary": "Nie wykryto elementu main w stronach HTML projektu.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=rolka-bielon-s002"
+    },
+    {
+      "folder": "ujecia",
+      "title": "W OTCHŁANI PUSTKI — 50 ujęć | Portfolio wideo",
+      "url": "https://adrianmikigo-cloud.github.io/01/ujecia/",
+      "score": 94,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "ujecia/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 1,
+        "javascriptFilesChecked": 3,
+        "jsonFilesChecked": 2,
+        "images": 2,
+        "imagesMissingAlt": 0,
+        "controls": 15,
+        "controlsWithLabels": 15,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "ujecia/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=ujecia"
+    },
+    {
+      "folder": "WARSAW-FIVE",
+      "title": "WARSAW FIVE — Animated Series · Visual Development",
+      "url": "https://adrianmikigo-cloud.github.io/01/WARSAW-FIVE/",
+      "score": 98,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "WARSAW-FIVE/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 7,
+        "jsonFilesChecked": 4,
+        "images": 10,
+        "imagesMissingAlt": 0,
+        "controls": 5,
+        "controlsWithLabels": 5,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [],
+      "reportUrl": "./portfolio/audit-report.html?project=WARSAW-FIVE"
+    },
+    {
+      "folder": "www01",
+      "title": "Reksio Team – Siła, charakter, determinacja | Klub sportowy trenera Rekowskiego",
+      "url": "https://adrianmikigo-cloud.github.io/01/www01/",
+      "score": 89,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "www01/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 1,
+        "javascriptFilesChecked": 1,
+        "jsonFilesChecked": 0,
+        "images": 8,
+        "imagesMissingAlt": 0,
+        "controls": 13,
+        "controlsWithLabels": 13,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www01/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www01/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www01/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www01"
+    },
+    {
+      "folder": "www02",
+      "title": "Reksio Team — Siła, charakter, determinacja | Klub sportowy Warszawa",
+      "url": "https://adrianmikigo-cloud.github.io/01/www02/",
+      "score": 91,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "www02/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 1,
+        "javascriptFilesChecked": 1,
+        "jsonFilesChecked": 0,
+        "images": 8,
+        "imagesMissingAlt": 0,
+        "controls": 30,
+        "controlsWithLabels": 30,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www02/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www02/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www02/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www02"
+    },
+    {
+      "folder": "www03",
+      "title": "REKSIO FIGHT TEAM — Boks · Kickboxing · Kettlebell | Skarszewy & Starogard Gdański",
+      "url": "https://adrianmikigo-cloud.github.io/01/www03/",
+      "score": 89,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "www03/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 1,
+        "javascriptFilesChecked": 1,
+        "jsonFilesChecked": 0,
+        "images": 42,
+        "imagesMissingAlt": 0,
+        "controls": 30,
+        "controlsWithLabels": 30,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www03/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www03/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www03/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www03"
+    },
+    {
+      "folder": "www04",
+      "title": "Anna Mikulewicz — Personal Portfolio · Digital Business Card · CV",
+      "url": "https://adrianmikigo-cloud.github.io/01/www04/",
+      "score": 96,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "www04/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 4,
+        "jsonFilesChecked": 0,
+        "images": 6,
+        "imagesMissingAlt": 0,
+        "controls": 7,
+        "controlsWithLabels": 7,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www04/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www04"
+    },
+    {
+      "folder": "www05",
+      "title": "Anna Mikulewicz — Psychologia · Spotkania · Natura · Joga i Uważność",
+      "url": "https://adrianmikigo-cloud.github.io/01/www05/",
+      "score": 94,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:13+00:00",
+      "entryFile": "www05/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 4,
+        "jsonFilesChecked": 0,
+        "images": 10,
+        "imagesMissingAlt": 0,
+        "controls": 12,
+        "controlsWithLabels": 12,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www05/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www05"
+    },
+    {
+      "folder": "www06",
+      "title": "Anna Mikulewicz — Psychologia · Spotkania · Natura · Joga (Architektura 0px)",
+      "url": "https://adrianmikigo-cloud.github.io/01/www06/",
+      "score": 94,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:14+00:00",
+      "entryFile": "www06/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 4,
+        "jsonFilesChecked": 0,
+        "images": 8,
+        "imagesMissingAlt": 0,
+        "controls": 11,
+        "controlsWithLabels": 11,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www06/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www06"
+    },
+    {
+      "folder": "www07",
+      "title": "Anna Mikulewicz — Ekspozycja Fotograficzna · Psychologia · Natura · Joga",
+      "url": "https://adrianmikigo-cloud.github.io/01/www07/",
+      "score": 94,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:14+00:00",
+      "entryFile": "www07/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 4,
+        "jsonFilesChecked": 0,
+        "images": 12,
+        "imagesMissingAlt": 0,
+        "controls": 11,
+        "controlsWithLabels": 11,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www07/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www07"
+    },
+    {
+      "folder": "www08",
+      "title": "Biblioteka Łagodnej Jogi i Ćwiczeń Regulacji — Anna Mikulewicz",
+      "url": "https://adrianmikigo-cloud.github.io/01/www08/",
+      "score": 87,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:14+00:00",
+      "entryFile": "www08/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 3,
+        "jsonFilesChecked": 0,
+        "images": 2,
+        "imagesMissingAlt": 0,
+        "controls": 11,
+        "controlsWithLabels": 11,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-description",
+          "severity": "low",
+          "file": "www08/index.html",
+          "summary": "Brak meta description na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www08/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www08/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www08/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www08/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www08"
+    },
+    {
+      "folder": "www09",
+      "title": "Atlas & Kompendium Jogi — 30 Pozycji, Miniatury i Encyklopedia A–Ż (www09)",
+      "url": "https://adrianmikigo-cloud.github.io/01/www09/",
+      "score": 83,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:14+00:00",
+      "entryFile": "www09/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 3,
+        "jsonFilesChecked": 0,
+        "images": 5,
+        "imagesMissingAlt": 0,
+        "controls": 20,
+        "controlsWithLabels": 20,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-description",
+          "severity": "low",
+          "file": "www09/index.html",
+          "summary": "Brak meta description na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www09/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www09/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www09/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www09/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www09"
+    },
+    {
+      "folder": "www11",
+      "title": "EVENTO — Kalendarz Wydarzeń w Polsce | Koncerty, Teatr, Festiwale, Sport",
+      "url": "https://adrianmikigo-cloud.github.io/01/www11/",
+      "score": 94,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:14+00:00",
+      "entryFile": "www11/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 9,
+        "jsonFilesChecked": 0,
+        "images": 1,
+        "imagesMissingAlt": 0,
+        "controls": 38,
+        "controlsWithLabels": 38,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www11/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www11"
+    },
+    {
+      "folder": "www13",
+      "title": "KINETIC / 13 — Atelier Motion Design, Światła i Interakcji",
+      "url": "https://adrianmikigo-cloud.github.io/01/www13/",
+      "score": 93,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:14+00:00",
+      "entryFile": "www13/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 3,
+        "javascriptFilesChecked": 8,
+        "jsonFilesChecked": 0,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "controls": 20,
+        "controlsWithLabels": 20,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www13/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www13/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www13/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www13"
+    },
+    {
+      "folder": "www14",
+      "title": "EVENTO — Kalendarz Wydarzeń w Polsce | Koncerty, Teatr, Festiwale, Sport",
+      "url": "https://adrianmikigo-cloud.github.io/01/www14/",
+      "score": 94,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:14+00:00",
+      "entryFile": "www14/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 10,
+        "jsonFilesChecked": 0,
+        "images": 1,
+        "imagesMissingAlt": 0,
+        "controls": 48,
+        "controlsWithLabels": 48,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www14/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www14"
+    },
+    {
+      "folder": "www15",
+      "title": "OKAZJA LOKALNIE — Portal lokalnych promocji, wyprzedaży i okazji w Twojej okolicy",
+      "url": "https://adrianmikigo-cloud.github.io/01/www15/",
+      "score": 91,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:15+00:00",
+      "entryFile": "www15/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 3,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 14,
+        "jsonFilesChecked": 0,
+        "images": 3,
+        "imagesMissingAlt": 0,
+        "controls": 39,
+        "controlsWithLabels": 39,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www15/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www15/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www15/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www15"
+    },
+    {
+      "folder": "www16",
+      "title": "AETHER / 16 — Spatial Motion Design & Interactive Engineering Studio",
+      "url": "https://adrianmikigo-cloud.github.io/01/www16/",
+      "score": 88,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:15+00:00",
+      "entryFile": "www16/index.html",
+      "excludedDevelopmentFiles": [
+        "www16/app.html"
+      ],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 1,
+        "cssFiles": 4,
+        "javascriptFilesChecked": 14,
+        "jsonFilesChecked": 2,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www16/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www16/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www16/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www16/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-landmark",
+          "severity": "low",
+          "file": "www16/index.html",
+          "summary": "Nie wykryto elementu main w stronach HTML projektu.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www16"
+    },
+    {
+      "folder": "www17",
+      "title": "PriceRadar.pl — Polska porównywarka cen, historii i świeżości ofert",
+      "url": "https://adrianmikigo-cloud.github.io/01/www17/",
+      "score": 86,
+      "status": "attention",
+      "statusLabel": "Wymaga uwagi",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:15+00:00",
+      "entryFile": "www17/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 2,
+        "jsonFilesChecked": 4,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 1
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www17/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www17/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www17/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www17/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-landmark",
+          "severity": "low",
+          "file": "www17/index.html",
+          "summary": "Nie wykryto elementu main w stronach HTML projektu.",
+          "status": "open"
+        },
+        {
+          "code": "secret-pattern-review",
+          "severity": "review",
+          "file": "www17/tests/e2e/liveServerE2E.ts",
+          "summary": "Dopasowanie reguły credential-assignment; treść została pominięta i wymaga ręcznej weryfikacji.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www17"
+    },
+    {
+      "folder": "www18",
+      "title": "KociewieTeraz.pl — Wydarzenia: Starogard Gdański, Okolice i Kociewie",
+      "url": "https://adrianmikigo-cloud.github.io/01/www18/",
+      "score": 84,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:15+00:00",
+      "entryFile": "www18/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 4,
+        "jsonFilesChecked": 0,
+        "images": 2,
+        "imagesMissingAlt": 0,
+        "controls": 7,
+        "controlsWithLabels": 7,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www18/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www18/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www18/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www18/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www18"
+    },
+    {
+      "folder": "www19",
+      "title": "KOCIEWIE TERAZ · LIVE (www19) — Starogard Gdański, Okolice i Kociewie",
+      "url": "https://adrianmikigo-cloud.github.io/01/www19/",
+      "score": 84,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:15+00:00",
+      "entryFile": "www19/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 3,
+        "javascriptFilesChecked": 5,
+        "jsonFilesChecked": 0,
+        "images": 2,
+        "imagesMissingAlt": 0,
+        "controls": 10,
+        "controlsWithLabels": 10,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www19/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www19/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www19/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www19/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www19"
+    },
+    {
+      "folder": "www20",
+      "title": "KociewieTeraz.pl — Kalendarz i Wydarzenia: Starogard Gdański, Okolice i Kociewie",
+      "url": "https://adrianmikigo-cloud.github.io/01/www20/",
+      "score": 84,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:16+00:00",
+      "entryFile": "www20/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 4,
+        "jsonFilesChecked": 0,
+        "images": 2,
+        "imagesMissingAlt": 0,
+        "controls": 7,
+        "controlsWithLabels": 7,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www20/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-title",
+          "severity": "low",
+          "file": "www20/index.html",
+          "summary": "Brak meta og:title na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www20/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www20/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www20"
+    },
+    {
+      "folder": "www21",
+      "title": "KOCIEWIE ARENA & EVENTS — NOWOCZESNY PORTAL WYDARZEŃ SPORTOWYCH I KULTURALNYCH",
+      "url": "https://adrianmikigo-cloud.github.io/01/www21/",
+      "score": 87,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:16+00:00",
+      "entryFile": "www21/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 45,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 5,
+        "jsonFilesChecked": 0,
+        "images": 49,
+        "imagesMissingAlt": 0,
+        "controls": 4,
+        "controlsWithLabels": 4,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www21/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www21/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www21"
+    },
+    {
+      "folder": "www22",
+      "title": "KOCIEWIE PULSE · NOWOCZESNY PORTAL WYDARZEŃ, SPORTU I KULTURY 2026",
+      "url": "https://adrianmikigo-cloud.github.io/01/www22/",
+      "score": 92,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:16+00:00",
+      "entryFile": "www22/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 45,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 2,
+        "javascriptFilesChecked": 5,
+        "jsonFilesChecked": 0,
+        "images": 523,
+        "imagesMissingAlt": 0,
+        "controls": 219,
+        "controlsWithLabels": 219,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www22/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www22"
+    },
+    {
+      "folder": "www23",
+      "title": "WYDARZENIA KOCIEWIE – Kalendarz wydarzeń: Starogard Gdański, Tczew, Pelplin, Gniew, Owidz",
+      "url": "https://adrianmikigo-cloud.github.io/01/www23/",
+      "score": 99,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:17+00:00",
+      "entryFile": "www23/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 80,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 7,
+        "javascriptFilesChecked": 14,
+        "jsonFilesChecked": 5,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [],
+      "reportUrl": "./portfolio/audit-report.html?project=www23"
+    },
+    {
+      "folder": "www28",
+      "title": "PRECIZION2026 — oficjalna strona twórcy · utwory, Shorts i projekty",
+      "url": "https://adrianmikigo-cloud.github.io/01/www28/",
+      "score": 100,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:17+00:00",
+      "entryFile": "www28/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 3,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 6,
+        "javascriptFilesChecked": 26,
+        "jsonFilesChecked": 3,
+        "images": 4,
+        "imagesMissingAlt": 0,
+        "controls": 10,
+        "controlsWithLabels": 10,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [],
+      "reportUrl": "./portfolio/audit-report.html?project=www28"
+    },
+    {
+      "folder": "www30",
+      "title": "BETBOARD — Bukmacherka, Analiza Sportowa i Zarządzanie Kapitałem",
+      "url": "https://adrianmikigo-cloud.github.io/01/www30/",
+      "score": 79,
+      "status": "risk",
+      "statusLabel": "Wymaga naprawy",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:18+00:00",
+      "entryFile": "www30/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 2,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 4,
+        "javascriptFilesChecked": 14,
+        "jsonFilesChecked": 1,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 25,
+        "controlsWithLabels": 25,
+        "brokenLocalReferences": 4,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www30/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www30/index.html",
+          "summary": "Strona wejściowa ma 9 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-focus",
+          "severity": "medium",
+          "file": "CSS",
+          "summary": "Nie wykryto jawnego stylu :focus-visible w arkuszach projektu.",
+          "status": "open"
+        },
+        {
+          "code": "broken-local-reference",
+          "severity": "high",
+          "file": "www30/index.html",
+          "summary": "Nie znaleziono lokalnego celu (file not found): polityka-prywatnosci.html",
+          "status": "open"
+        },
+        {
+          "code": "broken-local-reference",
+          "severity": "high",
+          "file": "www30/index.html",
+          "summary": "Nie znaleziono lokalnego celu (file not found): regulamin.html",
+          "status": "open"
+        },
+        {
+          "code": "broken-local-reference",
+          "severity": "high",
+          "file": "www30/index.html",
+          "summary": "Nie znaleziono lokalnego celu (file not found): kontakt.html",
+          "status": "open"
+        },
+        {
+          "code": "broken-local-reference",
+          "severity": "high",
+          "file": "www30/index.html",
+          "summary": "Nie znaleziono lokalnego celu (file not found): ryzyk.html",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www30"
+    },
+    {
+      "folder": "www31",
+      "title": "REKSIO FIGHT TEAM — Boks · Kickboxing PZKb · Kettlebell | Skarszewy & Starogard Gdański",
+      "url": "https://adrianmikigo-cloud.github.io/01/www31/",
+      "score": 91,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:18+00:00",
+      "entryFile": "www31/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 4,
+        "javascriptFilesChecked": 9,
+        "jsonFilesChecked": 0,
+        "images": 2,
+        "imagesMissingAlt": 0,
+        "controls": 5,
+        "controlsWithLabels": 5,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www31/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www31/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www31"
+    },
+    {
+      "folder": "www32",
+      "title": "KOCIEWIE LIVE — wydarzenia w Kociewiu: koncerty, festiwale, teatr, sport",
+      "url": "https://adrianmikigo-cloud.github.io/01/www32/",
+      "score": 100,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:19+00:00",
+      "entryFile": "www32/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 78,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 10,
+        "javascriptFilesChecked": 37,
+        "jsonFilesChecked": 6,
+        "images": 0,
+        "imagesMissingAlt": 0,
+        "controls": 0,
+        "controlsWithLabels": 0,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [],
+      "reportUrl": "./portfolio/audit-report.html?project=www32"
+    },
+    {
+      "folder": "www33",
+      "title": "REKSIO FIGHT TEAM — Boks · Kickboxing PZKb · Kettlebell | Skarszewy & Starogard Gdański",
+      "url": "https://adrianmikigo-cloud.github.io/01/www33/",
+      "score": 91,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:19+00:00",
+      "entryFile": "www33/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 4,
+        "javascriptFilesChecked": 9,
+        "jsonFilesChecked": 0,
+        "images": 2,
+        "imagesMissingAlt": 0,
+        "controls": 5,
+        "controlsWithLabels": 5,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www33/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "heading-h1",
+          "severity": "low",
+          "file": "www33/index.html",
+          "summary": "Strona wejściowa ma 0 nagłówków h1; oczekiwano jednego.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www33"
+    },
+    {
+      "folder": "www34",
+      "title": "Handlowiec PRO — Multi-branżowy Pulpit Przedstawiciela w Terenie (www34)",
+      "url": "https://adrianmikigo-cloud.github.io/01/www34/",
+      "score": 91,
+      "status": "ok",
+      "statusLabel": "Kontrola statyczna OK",
+      "auditType": "static-source",
+      "generatedAt": "2026-12-10T17:51:19+00:00",
+      "entryFile": "www34/index.html",
+      "excludedDevelopmentFiles": [],
+      "metrics": {
+        "htmlPages": 1,
+        "excludedDevelopmentTemplates": 0,
+        "cssFiles": 3,
+        "javascriptFilesChecked": 22,
+        "jsonFilesChecked": 2,
+        "images": 1,
+        "imagesMissingAlt": 0,
+        "controls": 2,
+        "controlsWithLabels": 1,
+        "brokenLocalReferences": 0,
+        "invalidJsonFiles": 0,
+        "cssDelimiterErrors": 0,
+        "javascriptSyntaxErrors": 0,
+        "secretPatternCandidates": 0
+      },
+      "findings": [
+        {
+          "code": "seo-canonical",
+          "severity": "low",
+          "file": "www34/index.html",
+          "summary": "Brak link rel=canonical na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "seo-og-image",
+          "severity": "low",
+          "file": "www34/index.html",
+          "summary": "Brak meta og:image na stronie wejściowej.",
+          "status": "open"
+        },
+        {
+          "code": "a11y-control-label",
+          "severity": "medium",
+          "file": "www34/index.html",
+          "summary": "Etykiety wykryto przy 1 z 2 kontrolek.",
+          "status": "open"
+        }
+      ],
+      "reportUrl": "./portfolio/audit-report.html?project=www34"
+    }
+  ]
+}
