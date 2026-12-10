@@ -21,10 +21,12 @@
   <link rel="stylesheet" href="css/style.css" />
   <link rel="stylesheet" href="css/picker.css" />
   <link rel="stylesheet" href="css/lab.css" />
+  <link rel="stylesheet" href="css/effects.css" />
 </head>
 <body>
   <!-- Pasek postępu przewijania (GPU scaleX) -->
   <div id="k-scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <div id="k-grain-overlay" class="grain-overlay" aria-hidden="true"></div>
 
   <!-- Kurtyna płynnych przejść między podstronami -->
   <div id="k-page-transition" class="page-transition-curtain" aria-hidden="true"></div>
@@ -454,6 +456,22 @@
       <section class="lab-group" aria-labelledby="lab-motion-heading">
         <div class="lab-group__heading"><span class="lab-step">03</span><div><h3 id="lab-motion-heading">Profil animacji</h3><p>Ruch zaprojektowany z myślą o komforcie.</p></div></div>
         <div id="lab-motion-options" class="lab-motion-list" role="group" aria-label="Wybierz profil animacji"></div>
+      </section>
+
+      <section class="lab-group" aria-labelledby="lab-effects-heading">
+        <div class="lab-group__heading"><span class="lab-step">04</span><div><h3 id="lab-effects-heading">Efekty wizualne</h3><p>Włączaj osobno światło, głębię i tekstury.</p></div></div>
+        <div class="lab-effect-list" role="group" aria-label="Przełącz efekty wizualne">
+          <button type="button" class="lab-effect-toggle" data-effect-toggle="spotlight" role="switch" aria-checked="true"><span><strong>Świetlny kursor</strong><small>Poświata podąża za kursorem</small></span><i aria-hidden="true"></i></button>
+          <button type="button" class="lab-effect-toggle" data-effect-toggle="parallax" role="switch" aria-checked="true"><span><strong>Paralaksa głębi</strong><small>Kadry reagują na przewijanie</small></span><i aria-hidden="true"></i></button>
+          <button type="button" class="lab-effect-toggle" data-effect-toggle="grain" role="switch" aria-checked="false"><span><strong>Filmowe ziarno</strong><small>Subtelna tekstura na całym obrazie</small></span><i aria-hidden="true"></i></button>
+          <button type="button" class="lab-effect-toggle" data-effect-toggle="aurora" role="switch" aria-checked="false"><span><strong>Żywa zorza</strong><small>Powolny, kolorowy gradient w hero</small></span><i aria-hidden="true"></i></button>
+          <button type="button" class="lab-effect-toggle" data-effect-toggle="transitions" role="switch" aria-checked="true"><span><strong>Kurtyna przejścia</strong><small>Kinowe przejście między podstronami</small></span><i aria-hidden="true"></i></button>
+        </div>
+        <label class="lab-intensity" for="lab-intensity">
+          <span><strong>Moc efektów</strong><output id="lab-intensity-value" for="lab-intensity">65%</output></span>
+          <input id="lab-intensity" data-lab-intensity type="range" min="0" max="100" step="1" value="65" />
+          <small>Wpływa na intensywność światła, paralaksy i tekstur.</small>
+        </label>
       </section>
     </div>
 

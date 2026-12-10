@@ -31,12 +31,14 @@ const MOTIONS = [
   { id: 'quiet', name: 'Spokojny', note: 'Ograniczone ruchy i ozdobniki', icon: '—' }
 ];
 
-const DEFAULTS = { layout: 'atelier', palette: 'cyber-cyan', motion: 'cinematic' };
+const EFFECT_KEYS = ['spotlight', 'parallax', 'grain', 'aurora', 'transitions'];
+const DEFAULT_EFFECTS = { spotlight: true, parallax: true, grain: false, aurora: false, transitions: true };
+const DEFAULTS = { layout: 'atelier', palette: 'cyber-cyan', motion: 'cinematic', effects: DEFAULT_EFFECTS, intensity: 65 };
 const html = document.documentElement;
 const dialog = document.getElementById('motion-lab');
 const backdrop = document.getElementById('motion-lab-backdrop');
 const status = document.getElementById('lab-live-status');
-const opener = document.querySelector('[data-lab-open]');
+const openers = document.querySelectorAll('[data-lab-open]');
 const layoutsHost = document.getElementById('lab-layout-options');
 const palettesHost = document.getElementById('lab-palette-options');
 const motionsHost = document.getElementById('lab-motion-options');
@@ -59,10 +61,20 @@ function validOr(value, options, fallback) {
 function readInitialState() {
   const saved = safeReadStorage();
   const params = new URLSearchParams(location.search);
+  const savedEffects = saved.effects && typeof saved.effects === 'object' ? saved.effects : DEFAULT_EFFECTS;
+  const enabledEffects = params.has('effects')
+    ? new Set(params.get('effects').split(',').filter((key) => EFFECT_KEYS.includes(key)))
+    : null;
+  const rawIntensity = Number(params.get('intensity') ?? saved.intensity ?? DEFAULTS.intensity);
   return {
     layout: validOr(params.get('layout') || saved.layout, LAYOUTS, DEFAULTS.layout),
     palette: validOr(params.get('palette') || saved.palette, PALETTES, DEFAULTS.palette),
-    motion: validOr(params.get('motion') || saved.motion, MOTIONS, DEFAULTS.motion)
+    motion: validOr(params.get('motion') || saved.motion, MOTIONS, DEFAULTS.motion),
+    effects: Object.fromEntries(EFFECT_KEYS.map((key) => [
+      key,
+      enabledEffects ? enabledEffects.has(key) : Boolean(savedEffects[key] ?? DEFAULT_EFFECTS[key])
+    ])),
+    intensity: Number.isFinite(rawIntensity) ? Math.min(100, Math.max(0, Math.round(rawIntensity))) : DEFAULTS.intensity
   };
 }
 
@@ -100,14 +112,36 @@ function writeShareableUrl() {
   url.searchParams.set('layout', state.layout);
   url.searchParams.set('palette', state.palette);
   url.searchParams.set('motion', state.motion);
+  url.searchParams.set('effects', EFFECT_KEYS.filter((key) => state.effects[key]).join(','));
+  url.searchParams.set('intensity', String(state.intensity));
   history.replaceState(null, '', url);
 }
 
 function applyState({ announce = false, persist = true } = {}) {
   const motionChanged = html.dataset.motion !== state.motion;
+  const effectsSignature = EFFECT_KEYS.map((key) => `${key}:${state.effects[key] ? 1 : 0}`).join('|');
+  const previousEffectsSignature = html.dataset.effects || '';
+  const previousIntensity = Number(html.dataset.intensity);
   html.dataset.layout = state.layout;
   html.dataset.palette = state.palette;
   html.dataset.motion = state.motion;
+  html.dataset.effects = effectsSignature;
+  html.dataset.effectSpotlight = state.effects.spotlight ? 'on' : 'off';
+  html.dataset.effectParallax = state.effects.parallax ? 'on' : 'off';
+  html.dataset.effectGrain = state.effects.grain ? 'on' : 'off';
+  html.dataset.effectAurora = state.effects.aurora ? 'on' : 'off';
+  html.dataset.effectTransitions = state.effects.transitions ? 'on' : 'off';
+  html.dataset.intensity = String(state.intensity);
+  const intensity = state.intensity / 100;
+  html.style.setProperty('--fx-intensity', intensity.toFixed(2));
+  html.style.setProperty('--fx-grain-opacity', state.effects.grain ? (intensity * 0.12).toFixed(3) : '0');
+  html.style.setProperty('--fx-aurora-opacity', state.effects.aurora ? (intensity * 0.4).toFixed(3) : '0');
+  html.style.setProperty('--fx-spotlight-opacity', (intensity * 0.85).toFixed(3));
+  const spotlight = document.getElementById('k-ambient-spotlight');
+  if (spotlight) spotlight.style.opacity = state.effects.spotlight ? (intensity * 0.85).toFixed(3) : '0';
+  if (previousEffectsSignature && (previousEffectsSignature !== effectsSignature || previousIntensity !== state.intensity)) {
+    document.dispatchEvent(new CustomEvent('kinetic:effects-change', { detail: { ...state.effects, intensity: state.intensity } }));
+  }
   const badge = document.getElementById('active-variant-badge');
   const badgePrefix = badge?.textContent.split(' · ')[0];
   const paletteLabel = PALETTES.find((item) => item.id === state.palette)?.name;
@@ -125,6 +159,13 @@ function applyState({ announce = false, persist = true } = {}) {
   document.querySelectorAll('[data-motion-option]').forEach((button) => {
     button.setAttribute('aria-pressed', button.dataset.motionOption === state.motion ? 'true' : 'false');
   });
+  document.querySelectorAll('[data-effect-toggle]').forEach((button) => {
+    button.setAttribute('aria-checked', state.effects[button.dataset.effectToggle] ? 'true' : 'false');
+  });
+  const intensityInput = document.getElementById('lab-intensity');
+  const intensityOutput = document.getElementById('lab-intensity-value');
+  if (intensityInput) intensityInput.value = String(state.intensity);
+  if (intensityOutput) intensityOutput.value = `${state.intensity}%`;
 
   if (persist) {
     try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch { /* prywatne okno */ }
@@ -135,7 +176,8 @@ function applyState({ announce = false, persist = true } = {}) {
     const layout = LAYOUTS.find((item) => item.id === state.layout)?.name;
     const palette = PALETTES.find((item) => item.id === state.palette)?.name;
     const motion = MOTIONS.find((item) => item.id === state.motion)?.name;
-    status.textContent = `Podgląd: ${layout} · ${palette} · ${motion}. Link z wyborem jest gotowy do skopiowania.`;
+    const enabledCount = EFFECT_KEYS.filter((key) => state.effects[key]).length;
+    status.textContent = `Podgląd: ${layout} · ${palette} · ${motion} · ${enabledCount} efektów, moc ${state.intensity}%. Link jest gotowy do skopiowania.`;
   }
 }
 
@@ -176,19 +218,24 @@ function handleOptionClick(event) {
   if (button.dataset.layoutOption) state.layout = button.dataset.layoutOption;
   if (button.dataset.paletteOption) state.palette = button.dataset.paletteOption;
   if (button.dataset.motionOption) state.motion = button.dataset.motionOption;
+  if (button.dataset.effectToggle) {
+    const key = button.dataset.effectToggle;
+    if (EFFECT_KEYS.includes(key)) state.effects[key] = !state.effects[key];
+  }
   applyState({ announce: true });
 }
 
 function resetLab() {
-  state = { ...DEFAULTS };
+  state = { ...DEFAULTS, effects: { ...DEFAULT_EFFECTS } };
   applyState({ announce: true });
 }
 
 async function copyShareUrl() {
   if (!status) return;
+  writeShareableUrl();
   try {
     await navigator.clipboard.writeText(location.href);
-    status.textContent = 'Link z wybranym układem, paletą i ruchem został skopiowany.';
+    status.textContent = 'Skopiowano link z układem, paletą, animacją, efektami i mocą.';
   } catch {
     status.textContent = 'Nie udało się skopiować automatycznie — skopiuj adres z paska przeglądarki.';
   }
@@ -215,7 +262,12 @@ applyState({ persist: false });
 layoutsHost?.addEventListener('click', handleOptionClick);
 palettesHost?.addEventListener('click', handleOptionClick);
 motionsHost?.addEventListener('click', handleOptionClick);
+dialog?.querySelector('.lab-effect-list')?.addEventListener('click', handleOptionClick);
 openers.forEach((button) => button.addEventListener('click', openLab));
+dialog?.querySelector('[data-lab-intensity]')?.addEventListener('input', (event) => {
+  state.intensity = Number(event.target.value);
+  applyState({ announce: true });
+});
 dialog?.querySelector('[data-lab-close]')?.addEventListener('click', closeLab);
 backdrop?.addEventListener('click', closeLab);
 dialog?.querySelector('[data-lab-reset]')?.addEventListener('click', resetLab);

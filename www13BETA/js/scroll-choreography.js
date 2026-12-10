@@ -273,14 +273,20 @@ export function initScrollChoreography() {
     document.body.setAttribute('data-active-section', currentSectionId);
 
     if (!reduced) {
-      // Parallax obrazów widocznych w oknie
-      for (const el of parallaxItems) {
-        const rect = el.getBoundingClientRect();
-        if (rect.bottom < -120 || rect.top > vh + 120) continue;
-        const speed = Number(el.getAttribute('data-parallax')) || 0.12;
-        const centerOffset = rect.top + rect.height * 0.5 - vh * 0.5;
-        const y = -centerOffset * speed;
-        el.style.transform = `translate3d(0, ${y.toFixed(1)}px, 0) scale(1.1)`;
+      // Parallax images may be disabled or tuned live from Motion Lab.
+      if (document.documentElement.dataset.effectParallax !== 'off') {
+        const intensity = Number(document.documentElement.dataset.intensity ?? 65) / 100;
+        const parallaxFactor = intensity;
+        for (const el of parallaxItems) {
+          const rect = el.getBoundingClientRect();
+          if (rect.bottom < -120 || rect.top > vh + 120) continue;
+          const speed = (Number(el.getAttribute('data-parallax')) || 0.12) * parallaxFactor;
+          const centerOffset = rect.top + rect.height * 0.5 - vh * 0.5;
+          const y = -centerOffset * speed;
+          el.style.transform = `translate3d(0, ${y.toFixed(1)}px, 0) scale(1.1)`;
+        }
+      } else {
+        parallaxItems.forEach((el) => { el.style.transform = ''; });
       }
 
       // Nagłówki reagujące na przewijanie (opposing horizontal drift)

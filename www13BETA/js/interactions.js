@@ -312,22 +312,27 @@ export function initPageTransitions() {
     const href = link.getAttribute('href');
     if (!href || href.startsWith('#')) return;
 
-    e.preventDefault();
-    if (prefersReducedMotion()) {
-      window.location.href = href;
-      return;
-    }
-
-    // Przekaż aktualny wariant stylistyczny w parametrze URL
-    const currentVariant = document.documentElement.getAttribute('data-variant') || 'dark-future';
     const targetUrl = new URL(href, window.location.href);
-    if (!targetUrl.searchParams.has('variant')) {
-      targetUrl.searchParams.set('variant', currentVariant);
-    }
+    if (targetUrl.origin !== window.location.origin) return;
     const html = document.documentElement;
+    const currentVariant = html.getAttribute('data-variant') || 'dark-future';
+    if (!targetUrl.searchParams.has('variant')) targetUrl.searchParams.set('variant', currentVariant);
     for (const key of ['layout', 'palette', 'motion']) {
       const value = html.dataset[key];
       if (value && !targetUrl.searchParams.has(key)) targetUrl.searchParams.set(key, value);
+    }
+    const enabledEffects = (html.dataset.effects || '').split('|')
+      .filter((entry) => entry.endsWith(':1'))
+      .map((entry) => entry.split(':')[0]);
+    if (!targetUrl.searchParams.has('effects')) targetUrl.searchParams.set('effects', enabledEffects.join(','));
+    if (html.dataset.intensity && !targetUrl.searchParams.has('intensity')) {
+      targetUrl.searchParams.set('intensity', html.dataset.intensity);
+    }
+
+    e.preventDefault();
+    if (prefersReducedMotion() || html.dataset.effectTransitions === 'off') {
+      window.location.href = targetUrl.toString();
+      return;
     }
 
     curtain.classList.remove('is-entered');

@@ -7,7 +7,9 @@ The stable `www13/` site is left unchanged. This beta copy adds a live design la
 - 8 responsive layout presets: Atelier, Kino, Editorial, Bento, Masonry, Galeria, Immersive, Minimal.
 - 8 palettes: Cyber Cyan, Ivory/Vermilion, Obsidian Gold, Arctic Silver, Amber Midnight, Acid Graphite, Ultraviolet, Jade Copper.
 - 6 motion profiles: Kinowy, Sprężysty, Dryf, Świetlny, Cząsteczki, Spokojny.
-- A shareable URL (`layout`, `palette`, `motion` query parameters), saved preferences, reset, keyboard shortcut **L**, Escape-to-close and focus restoration.
+- Independent visual-effect switches: cursor spotlight, scroll parallax, film grain, animated aurora and page-transition curtain.
+- A shared intensity slider that tunes the live spotlight, parallax, grain and aurora effects; reduced-motion preferences remain respected.
+- Shareable URLs (`layout`, `palette`, `motion`, `effects`, `intensity` query parameters), saved preferences, reset, keyboard shortcut **L**, Escape-to-close and focus restoration.
 - A `noindex` directive so the experimental duplicate does not compete with the stable page in search results.
 
 ## Validation
