@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T19:31:02.956Z",
+  "generatedAt": "2026-12-10T20:40:33.270Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 46,
-    "publishedCount": 45,
-    "unpublishedCount": 1,
+    "publishedCount": 46,
+    "unpublishedCount": 0,
     "thumbnailsCount": 46,
     "skippedDirectories": [
       {
@@ -4409,7 +4409,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 18 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 19 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -4458,9 +4458,10 @@
         {
           "name": "css/",
           "type": "dir",
-          "fileCount": 4,
-          "sizeKB": 61,
+          "fileCount": 5,
+          "sizeKB": 65,
           "children": [
+            "effects.css",
             "lab.css",
             "picker.css",
             "style.css",
@@ -4471,7 +4472,7 @@
           "name": "js/",
           "type": "dir",
           "fileCount": 9,
-          "sizeKB": 74,
+          "sizeKB": 79,
           "children": [
             "app.js",
             "cursor-magnetic.js",
@@ -4486,7 +4487,7 @@
         {
           "name": "index.html",
           "type": "file",
-          "sizeKB": 23
+          "sizeKB": 25
         },
         {
           "name": "README.md",
@@ -4496,23 +4497,23 @@
         {
           "name": "work.html",
           "type": "file",
-          "sizeKB": 3
+          "sizeKB": 4
         }
       ],
       "stats": {
         "htmlFiles": 2,
-        "cssFiles": 4,
+        "cssFiles": 5,
         "jsFiles": 9,
         "jsonFiles": 0,
-        "totalFiles": 34,
-        "totalSizeKB": 4627,
+        "totalFiles": 35,
+        "totalSizeKB": 4638,
         "subpages": 2
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
-      "lastUpdated": "2026-12-10T19:29:50Z"
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-10T20:39:33Z"
     },
     {
       "folder": "www14",
