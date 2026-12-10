@@ -206,3 +206,10 @@
 @media (prefers-reduced-motion: reduce) {
   .home-slider__photo img, .home-slider__style, .home-slider__dot { transition: none; }
 }
+.home-slider__feed-list { display: flex; flex-wrap: wrap; gap: 0.45rem; }
+.home-slider__feed { padding: 0.52rem 0.85rem; border: 1px solid var(--border); border-radius: 999px; background: transparent; color: var(--text-soft); font-size: 0.8rem; font-weight: 700; cursor: pointer; transition: color 180ms ease, background 180ms ease, border-color 180ms ease; }
+.home-slider__feed[aria-pressed='true'] { border-color: var(--accent); background: var(--accent); color: var(--on-accent, #fff); }
+.home-slider__control:disabled, .home-slider__autoplay:disabled { opacity: 0.45; cursor: not-allowed; }
+.home-slider__empty { display: grid; place-content: center; gap: 0.4rem; min-height: 280px; padding: 2rem; background: var(--surface); color: var(--text); text-align: center; }
+.home-slider__empty span { color: var(--text-muted); font-size: 0.9rem; }
+@media (max-width: 520px) { .home-slider__feed-list { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.25rem; } .home-slider__feed { white-space: nowrap; } }

@@ -52,8 +52,9 @@ i `Alt+T` (następny motyw), reset w panelu. Ustawienia zapisują się w `localS
 (`kl_layout_v1`, `kl_theme_v1`) i są aplikowane przed pierwszym malowaniem.
 
 Domyślna strona główna **Slider Showcase** pozwala przełączać trzy kompozycje slidera:
-Panorama, Plakat i Karty; wybrany wariant zapisuje się lokalnie w przeglądarce.
-Karuzela ma strzałki, kropki, pauzę/wznowienie i respektuje ustawienie ograniczenia ruchu.
+Panorama, Plakat i Karty. Można też filtrować karuzelę: Polecane, Weekend, Bezpłatne i Rodzinne.
+Wybory zapisują się lokalnie w przeglądarce. Karuzela ma strzałki, kropki, pauzę/wznowienie,
+obsługuje gesty dotykowe i klawiaturę oraz respektuje ustawienie ograniczenia ruchu.
 
 Układy: Slider Showcase, Event Premium, Modern City, Dark Nightlife, Editorial Magazine,
 Immersive Cinematic, Local Community, Minimal Pro, Dynamic Discovery.

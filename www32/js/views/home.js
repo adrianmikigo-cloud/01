@@ -154,6 +154,22 @@ const HOME_SLIDER_STYLES = [
   { id: 'cards', label: 'Karty', note: 'Lżejszy, magazynowy układ' },
 ];
 const HOME_SLIDER_KEY = 'kl_home_slider_style_v1';
+const HOME_SLIDER_FEEDS = [
+  { id: 'featured', label: 'Polecane' },
+  { id: 'weekend', label: 'Weekend' },
+  { id: 'free', label: 'Bezpłatne' },
+  { id: 'family', label: 'Rodzinne' },
+];
+const HOME_SLIDER_FEED_KEY = 'kl_home_slider_feed_v1';
+
+function getHomeSliderFeed() {
+  try {
+    const saved = localStorage.getItem(HOME_SLIDER_FEED_KEY);
+    return HOME_SLIDER_FEEDS.some((feed) => feed.id === saved) ? saved : 'featured';
+  } catch {
+    return 'featured';
+  }
+}
 
 function getHomeSliderStyle() {
   try {
@@ -164,10 +180,17 @@ function getHomeSliderStyle() {
   }
 }
 
-function homeSliderSlides(ctx) {
+function homeSliderSlides(ctx, feed = 'featured') {
+  const upcoming = upcomingEvents(24).filter((event) => !event.isDraft && event.status !== 'cancelled');
+  const candidates = {
+    featured: [...ctx.featured, ...ctx.upcoming, ...upcoming],
+    weekend: weekendEvents(todayISO(), 24),
+    free: upcoming.filter((event) => event.isFree === true),
+    family: upcoming.filter((event) => event.familyFriendly),
+  }[feed] || upcoming;
   const seen = new Set();
-  return [...ctx.featured, ...ctx.upcoming, ...upcomingEvents(12)]
-    .filter((event) => event && event.status !== 'cancelled' && ['upcoming', 'ongoing'].includes(event.phase))
+  return candidates
+    .filter((event) => event && !event.isDraft && event.status !== 'cancelled' && ['upcoming', 'ongoing'].includes(event.phase))
     .filter((event) => {
       if (seen.has(event.slug)) return false;
       seen.add(event.slug);
@@ -196,7 +219,9 @@ function homeSliderSlide(event, style, index) {
 }
 
 function sliderHeroMarkup(ctx) {
-  const slides = homeSliderSlides(ctx);
+  const feed = getHomeSliderFeed();
+  const slides = homeSliderSlides(ctx, feed);
+  const feeds = HOME_SLIDER_FEEDS.map((item) => `<button class="home-slider__feed" type="button" data-slider-feed="${item.id}" aria-pressed="${item.id === feed}">${esc(item.label)}</button>`).join('');
   const styles = HOME_SLIDER_STYLES.map((style) => `<button class="home-slider__style" type="button" data-slider-style-choice="${style.id}" aria-pressed="${style.id === getHomeSliderStyle()}" aria-label="Wybierz slider ${esc(style.label)}"><strong>${esc(style.label)}</strong><span>${esc(style.note)}</span></button>`).join('');
   return `<section class="home-slider-hero" aria-labelledby="heroTitle">
     <div class="container home-slider-hero__inner">
@@ -207,13 +232,14 @@ function sliderHeroMarkup(ctx) {
         ${searchBar({ variant: 'hero', id: 'heroSearch' })}
         ${quickChips()}
       </div>
-      ${slides.length ? `<div class="home-slider" data-home-slider data-slider-style="${getHomeSliderStyle()}" aria-label="Wyróżnione wydarzenia">
+      <div class="home-slider" data-home-slider data-slider-style="${getHomeSliderStyle()}" data-slider-feed="${feed}" aria-label="Wyróżnione wydarzenia">
+        <div class="home-slider__feed-list" role="group" aria-label="Wybierz wydarzenia do przeglądania">${feeds}</div>
         <div class="home-slider__toolbar"><div class="home-slider__style-list" role="group" aria-label="Wybierz wygląd slidera">${styles}</div>
-          <div class="home-slider__controls"><button class="home-slider__control" type="button" data-slider-prev aria-label="Poprzednie wydarzenie">${icon('arrow-left')}</button><span class="home-slider__counter" data-slider-counter aria-live="polite">01 / ${String(slides.length).padStart(2, '0')}</span><button class="home-slider__control" type="button" data-slider-next aria-label="Następne wydarzenie">${icon('arrow-right')}</button><button class="home-slider__autoplay" type="button" data-slider-autoplay aria-pressed="true">Ⅱ <span>Wstrzymaj</span></button></div>
+          <div class="home-slider__controls"><button class="home-slider__control" type="button" data-slider-prev aria-label="Poprzednie wydarzenie">${icon('arrow-left')}</button><span class="home-slider__counter" data-slider-counter aria-live="polite">${slides.length ? `01 / ${String(slides.length).padStart(2, '0')}` : '00 / 00'}</span><button class="home-slider__control" type="button" data-slider-next aria-label="Następne wydarzenie">${icon('arrow-right')}</button><button class="home-slider__autoplay" type="button" data-slider-autoplay aria-pressed="true">Ⅱ <span>Wstrzymaj</span></button></div>
         </div>
         <div class="home-slider__stage" data-slider-stage aria-live="off"></div>
         <div class="home-slider__footer"><div class="home-slider__dots" data-slider-dots role="group" aria-label="Wybierz wydarzenie"></div><span class="home-slider__hint">Slider zmienia się automatycznie · możesz też użyć strzałek</span></div>
-      </div>` : `<div class="home-slider home-slider--empty"><p>Przygotowujemy następne wydarzenia. Wróć wkrótce albo skorzystaj z wyszukiwarki.</p></div>`}
+      </div>
       <div class="home-slider-hero__stats">${statsMarkup(ctx.stats)}</div>
     </div>
   </section>`;
@@ -222,7 +248,8 @@ function sliderHeroMarkup(ctx) {
 function mountHomeSlider(root, ctx) {
   const slider = root.querySelector('[data-home-slider]');
   if (!slider) return () => {};
-  const slides = homeSliderSlides(ctx);
+  let feed = getHomeSliderFeed();
+  let slides = homeSliderSlides(ctx, feed);
   const stage = slider.querySelector('[data-slider-stage]');
   const counter = slider.querySelector('[data-slider-counter]');
   const dots = slider.querySelector('[data-slider-dots]');
@@ -230,29 +257,55 @@ function mountHomeSlider(root, ctx) {
   let style = getHomeSliderStyle();
   let current = 0;
   let playing = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  let hovered = false;
+  let focused = false;
   let timer = null;
 
   const stopTimer = () => { if (timer) window.clearInterval(timer); timer = null; };
   const startTimer = () => {
     stopTimer();
-    if (playing && slides.length > 1) timer = window.setInterval(() => { if (!document.hidden) show(current + 1); }, 6500);
+    if (playing && !hovered && !focused && !document.hidden && slides.length > 1) timer = window.setInterval(() => { if (!document.hidden) show(current + 1); }, 6500);
   };
   const paint = () => {
     slider.dataset.sliderStyle = style;
+    slider.dataset.sliderFeed = feed;
+    slider.setAttribute('aria-label', `Wydarzenia: ${HOME_SLIDER_FEEDS.find((item) => item.id === feed)?.label || 'Polecane'}`);
     slider.querySelectorAll('[data-slider-style-choice]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.sliderStyleChoice === style)));
-    stage.innerHTML = homeSliderSlide(slides[current], style, current);
-    counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
-    dots.innerHTML = slides.map((event, index) => `<button type="button" class="home-slider__dot" data-slider-dot="${index}" aria-label="Pokaż wydarzenie ${index + 1}: ${esc(event.title)}" aria-current="${index === current ? 'true' : 'false'}"></button>`).join('');
+    slider.querySelectorAll('[data-slider-feed]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.sliderFeed === feed)));
+    if (slides.length) {
+      stage.innerHTML = homeSliderSlide(slides[current], style, current);
+      dots.innerHTML = slides.map((event, index) => `<button type="button" class="home-slider__dot" data-slider-dot="${index}" aria-label="Pokaż wydarzenie ${index + 1}: ${esc(event.title)}" aria-current="${index === current ? 'true' : 'false'}"></button>`).join('');
+      counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+      counter.setAttribute('aria-label', `Slajd ${current + 1} z ${slides.length}: ${slides[current].title}`);
+    } else {
+      stage.innerHTML = `<div class="home-slider__empty"><strong>W tym zestawie nie ma nadchodzących wydarzeń.</strong><span>Wybierz inną kategorię albo sprawdź wszystkie propozycje.</span></div>`;
+      dots.replaceChildren();
+      counter.textContent = '00 / 00';
+    }
+    slider.querySelectorAll('[data-slider-prev], [data-slider-next], [data-slider-dot], [data-slider-autoplay]').forEach((button) => { button.disabled = !slides.length; });
     autoButton.setAttribute('aria-pressed', String(playing));
     autoButton.innerHTML = playing ? 'Ⅱ <span>Wstrzymaj</span>' : '▶ <span>Odtwarzaj</span>';
     refreshReveals(stage);
   };
-  const show = (index) => { current = (index + slides.length) % slides.length; paint(); };
+  const show = (index) => {
+    if (!slides.length) return;
+    const restoreDotFocus = document.activeElement?.matches?.('[data-slider-dot]');
+    current = (index + slides.length) % slides.length;
+    paint();
+    if (restoreDotFocus) slider.querySelector(`[data-slider-dot="${current}"]`)?.focus({ preventScroll: true });
+  };
 
   slider.addEventListener('click', (event) => {
     const target = event.target instanceof Element ? event.target.closest('button') : null;
     if (!target) return;
-    if (target.matches('[data-slider-style-choice]')) {
+    if (target.matches('[data-slider-feed]')) {
+      feed = target.dataset.sliderFeed;
+      slides = homeSliderSlides(ctx, feed);
+      current = 0;
+      try { localStorage.setItem(HOME_SLIDER_FEED_KEY, feed); } catch { /* preferencja opcjonalna */ }
+      paint();
+      startTimer();
+    } else if (target.matches('[data-slider-style-choice]')) {
       style = target.dataset.sliderStyleChoice;
       try { localStorage.setItem(HOME_SLIDER_KEY, style); } catch { /* preferencja opcjonalna */ }
       paint();
@@ -261,10 +314,12 @@ function mountHomeSlider(root, ctx) {
     else if (target.matches('[data-slider-dot]')) show(Number(target.dataset.sliderDot));
     else if (target.matches('[data-slider-autoplay]')) { playing = !playing; paint(); startTimer(); }
   });
-  slider.addEventListener('mouseenter', stopTimer);
-  slider.addEventListener('mouseleave', startTimer);
-  slider.addEventListener('focusin', stopTimer);
-  slider.addEventListener('focusout', (event) => { if (!slider.contains(event.relatedTarget)) startTimer(); });
+  slider.addEventListener('mouseenter', () => { hovered = true; stopTimer(); });
+  slider.addEventListener('mouseleave', () => { hovered = false; startTimer(); });
+  slider.addEventListener('focusin', () => { focused = true; stopTimer(); });
+  slider.addEventListener('focusout', (event) => {
+    if (!slider.contains(event.relatedTarget)) { focused = false; startTimer(); }
+  });
   slider.addEventListener('keydown', (event) => {
     if (event.key === 'ArrowLeft') { event.preventDefault(); show(current - 1); }
     if (event.key === 'ArrowRight') { event.preventDefault(); show(current + 1); }
