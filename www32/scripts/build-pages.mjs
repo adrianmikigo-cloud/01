@@ -127,6 +127,7 @@ const pageTemplate = (event) => {
   <link rel="stylesheet" href="../css/layouts.css">
   <link rel="stylesheet" href="../css/pages.css">
   <link rel="stylesheet" href="../css/responsive.css">
+  <link rel="stylesheet" href="../css/features.css">
   <link rel="stylesheet" href="../assets/vendor/leaflet/leaflet.css">
   <script type="application/ld+json">${JSON.stringify(eventSchema(event))}</script>
   <script>document.documentElement.classList.add('js');</script>
@@ -220,19 +221,25 @@ await writeFile(
   path.join(root, 'manifest.webmanifest'),
   `${JSON.stringify(
     {
+      id: './',
       name: site.name,
       short_name: site.shortName || site.name,
       description: site.description,
-      lang: 'pl',
+      lang: 'pl-PL',
       dir: 'ltr',
       start_url: './',
       scope: './',
       display: 'standalone',
+      display_override: ['standalone', 'minimal-ui'],
       background_color: '#0b0e16',
       theme_color: '#0b0e16',
       categories: ['events', 'travel', 'lifestyle'],
       icons: [
-        { src: 'assets/icons/favicon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any' },
+        { src: 'assets/icons/favicon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' },
+      ],
+      shortcuts: [
+        { name: 'Planer weekendowy', short_name: 'Plan weekend', url: './index.html#/planer', icons: [{ src: 'assets/icons/favicon.svg', sizes: 'any', type: 'image/svg+xml' }] },
+        { name: 'Ulubione wydarzenia', short_name: 'Ulubione', url: './index.html#/wydarzenia?ulubione=1', icons: [{ src: 'assets/icons/favicon.svg', sizes: 'any', type: 'image/svg+xml' }] },
       ],
     },
     null,

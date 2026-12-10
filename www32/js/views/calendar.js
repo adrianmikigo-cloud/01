@@ -51,6 +51,7 @@ export function render(root, ctx) {
       breadcrumbs: [{ label: 'Start', route: '/' }, { label: 'Kalendarz', route: '/kalendarz' }],
       actions: `<button type="button" class="btn btn--outline btn--sm" data-cal-jump="today">Dziś</button>
         <button type="button" class="btn btn--outline btn--sm" data-cal-jump="weekend">Weekend</button>
+        <a class="btn btn--primary btn--sm" href="${link('/planer')}">${icon('calendar-plus')} Ułóż weekend</a>
         <a class="btn btn--ghost btn--sm" href="${link('/wydarzenia')}">Lista z filtrami ${icon('arrow-right')}</a>`,
     })}
     <div class="container">
