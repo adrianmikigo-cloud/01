@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T21:16:51.750Z",
+  "generatedAt": "2026-12-10T22:48:59.534Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -6773,7 +6773,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 80 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 82 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -6841,17 +6841,17 @@
         {
           "name": "css/",
           "type": "dir",
-          "fileCount": 10,
-          "sizeKB": 229,
+          "fileCount": 11,
+          "sizeKB": 234,
           "children": [
             "base.css",
             "calendar.css",
             "components.css",
+            "features.css",
             "fonts.css",
             "layouts.css",
             "map.css",
-            "pages.css",
-            "responsive.css"
+            "pages.css"
           ]
         },
         {
@@ -6880,8 +6880,8 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 34,
-          "sizeKB": 296,
+          "fileCount": 40,
+          "sizeKB": 336,
           "children": [
             "app.js",
             "components",
@@ -6892,19 +6892,20 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 3,
-          "sizeKB": 21,
+          "fileCount": 4,
+          "sizeKB": 25,
           "children": [
             "build-pages.mjs",
             "check-data.mjs",
-            "migrate-legacy.mjs"
+            "migrate-legacy.mjs",
+            "test-features.mjs"
           ]
         },
         {
           "name": "wydarzenia/",
           "type": "dir",
           "fileCount": 76,
-          "sizeKB": 534,
+          "sizeKB": 538,
           "children": [
             "20-urodziny-kulturalni-czarna-woda-2026.html",
             "34-bieg-kociewski-z-polpharma-starogard-2026.html",
@@ -6945,22 +6946,27 @@
           "name": "sitemap.xml",
           "type": "file",
           "sizeKB": 35
+        },
+        {
+          "name": "sw.js",
+          "type": "file",
+          "sizeKB": 5
         }
       ],
       "stats": {
         "htmlFiles": 78,
-        "cssFiles": 11,
-        "jsFiles": 39,
+        "cssFiles": 12,
+        "jsFiles": 47,
         "jsonFiles": 6,
-        "totalFiles": 280,
-        "totalSizeKB": 18906,
+        "totalFiles": 289,
+        "totalSizeKB": 18965,
         "subpages": 78
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-01T23:58:20Z"
+      "lastUpdated": "2026-12-10T22:47:48Z"
     },
     {
       "folder": "www33",
