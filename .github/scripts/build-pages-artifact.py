@@ -105,24 +105,10 @@ def candidates_for(path: str, content: str) -> list[str]:
     return candidates
 
 
-def resolve_reference(owner: str, raw: str, available: set[str]) -> str | None:
-    value = unquote(raw.strip().strip("\"'"))
-    if not value or value.startswith(("#", "//", "data:", "mailto:", "tel:", "javascript:", "blob:")):
-        return None
-    parsed = urlsplit(value)
-    if parsed.scheme or parsed.netloc:
-        return None
-    pathname = parsed.path
-    if not pathname or "${" in pathname or "{" in pathname or "}" in pathname:
-        return None
-
-    if pathname.startswith("/"):
-        candidate = PurePosixPath(pathname.lstrip("/"))
-    else:
-        candidate = PurePosixPath(owner).parent / pathname
-    normalized = str(candidate)
+def normalize_site_path(base_dir: str, pathname: str) -> str | None:
+    candidate = PurePosixPath(pathname.lstrip("/")) if pathname.startswith("/") else PurePosixPath(base_dir.lstrip("/")) / pathname
     parts: list[str] = []
-    for part in PurePosixPath(normalized).parts:
+    for part in candidate.parts:
         if part in ("", "."):
             continue
         if part == "..":
@@ -131,16 +117,46 @@ def resolve_reference(owner: str, raw: str, available: set[str]) -> str | None:
             parts.pop()
         else:
             parts.append(part)
-    normalized = "/".join(parts)
+    return "/".join(parts)
 
-    if normalized in available:
-        return normalized
-    if not PurePosixPath(normalized).suffix:
-        for suffix in ("/index.html", "/index.htm"):
-            candidate_path = normalized.rstrip("/") + suffix
-            if candidate_path in available:
-                return candidate_path
-    return None
+
+def resolve_references(owner: str, raw: str, available: set[str], document_base: str | None = None) -> list[str]:
+    value = unquote(raw.strip().strip("\"'"))
+    if not value or value.startswith(("#", "//", "data:", "mailto:", "tel:", "javascript:", "blob:")):
+        return []
+    parsed = urlsplit(value)
+    if parsed.scheme or parsed.netloc:
+        return []
+    pathname = parsed.path
+    if not pathname or "${" in pathname or "{" in pathname or "}" in pathname:
+        return []
+
+    bases = ["/"] if pathname.startswith("/") else [str(PurePosixPath(owner).parent)]
+    # JavaScript strings often hold URLs assigned to DOM nodes at runtime; those paths
+    # can resolve against the HTML document URL rather than the module file's directory.
+    document_relative_extensions = {
+        ".json", ".png", ".jpg", ".jpeg", ".webp", ".gif", ".avif", ".ico", ".svg",
+    }
+    if (
+        document_base
+        and not pathname.startswith("/")
+        and document_base not in bases
+        and PurePosixPath(pathname).suffix.lower() in document_relative_extensions
+    ):
+        bases.append(document_base)
+
+    resolved: list[str] = []
+    for base in bases:
+        normalized = normalize_site_path(base, pathname)
+        if normalized is None:
+            continue
+        candidates = [normalized]
+        if not PurePosixPath(normalized).suffix:
+            candidates.extend(normalized.rstrip("/") + suffix for suffix in ("/index.html", "/index.htm"))
+        for candidate in candidates:
+            if candidate in available and candidate not in resolved:
+                resolved.append(candidate)
+    return resolved
 
 
 def main() -> int:
@@ -166,22 +182,68 @@ def main() -> int:
     entries.update(path for path in (".nojekyll", "404.html", "robots.txt", "sitemap.xml") if path in available)
 
     included = set(entries)
-    queue = list(entries)
+    # Keep the legacy /www13/ tree complete and byte-for-byte as tracked in Git.
+    included.update(path for path in available if path.startswith("www13/"))
+    queue = [(path, str(PurePosixPath(path).parent)) for path in entries]
+    processed: set[tuple[str, str]] = set()
     missing: set[tuple[str, str]] = set()
+
+    # The multimedia manifest stores URLs relative to multimedia/index.html. Its generated
+    # original-media links are rewritten to raw GitHub below; retain its local thumbnails here.
+    multimedia_index = source / "multimedia/data/media-index.json"
+    if "multimedia/index.html" in entries and multimedia_index.is_file():
+        try:
+            media_data = json.loads(multimedia_index.read_text(encoding="utf-8"))
+            for item in media_data.get("items", []):
+                thumb_path = item.get("thumbnailRepoPath")
+                if thumb_path in available:
+                    included.add(thumb_path)
+        except (OSError, json.JSONDecodeError):
+            pass
+
+    # Portfolio thumbnail strings in projects.json are repo-root paths consumed at runtime
+    # by the root landing page. Include both preferred and fallback images when present.
+    portfolio_data = source / "portfolio/data/projects.json"
+    if portfolio_data.is_file():
+        try:
+            project_data = json.loads(portfolio_data.read_text(encoding="utf-8"))
+            for project in project_data.get("projects", []):
+                for key in ("thumbnail", "thumbnailFallback"):
+                    thumb_path = project.get(key)
+                    if isinstance(thumb_path, str):
+                        normalized = normalize_site_path("/", thumb_path)
+                        if normalized in available:
+                            included.add(normalized)
+        except (OSError, json.JSONDecodeError):
+            pass
+
     while queue:
-        owner = queue.pop()
+        owner, document_base = queue.pop()
+        context = (owner, document_base)
+        if context in processed:
+            continue
+        processed.add(context)
         source_file = source / owner
         try:
             content = source_file.read_text(encoding="utf-8", errors="replace")
         except OSError:
             continue
+
+        # Original media URLs from this generated index are externalized after copying;
+        # scanning them as local dependencies would pull nearly a gigabyte into Pages.
+        if owner == "multimedia/data/media-index.json":
+            continue
+
+        suffix = PurePosixPath(owner).suffix.lower()
+        runtime_base = document_base if suffix in {".js", ".mjs", ".cjs", ".jsx", ".ts", ".tsx"} else None
         for raw in candidates_for(owner, content):
-            resolved = resolve_reference(owner, raw, available)
-            if resolved:
-                if resolved not in included:
+            resolved_paths = resolve_references(owner, raw, available, runtime_base)
+            if resolved_paths:
+                for resolved in resolved_paths:
                     included.add(resolved)
                     if is_text_path(resolved):
-                        queue.append(resolved)
+                        next_base = str(PurePosixPath(resolved).parent) if PurePosixPath(resolved).suffix.lower() in {".html", ".htm", ".xhtml"} else document_base
+                        queue.append((resolved, next_base))
             elif not raw.startswith(("#", "//", "http:", "https:", "data:", "mailto:", "tel:", "javascript:")):
                 parsed = urlsplit(raw)
                 if PurePosixPath(unquote(parsed.path)).suffix.lower() in KNOWN_ASSET_EXTENSIONS:
