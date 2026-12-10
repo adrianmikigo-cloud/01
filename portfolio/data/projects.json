@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-10T18:06:45.585Z",
+  "generatedAt": "2026-12-10T19:31:02.956Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 45,
+    "totalDetected": 46,
     "publishedCount": 45,
-    "unpublishedCount": 0,
-    "thumbnailsCount": 45,
+    "unpublishedCount": 1,
+    "thumbnailsCount": 46,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -4376,6 +4376,143 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-11-29T19:17:10Z"
+    },
+    {
+      "folder": "www13BETA",
+      "displayCode": "WWW13BETA",
+      "title": "KINETIC / 13 — Atelier Motion Design, Światła i Interakcji",
+      "description": "KINETIC / 13 — interaktywna ekspozycja Motion Design oparta na fizyce sprężyn, maskach clip-path, sticky scroll storytellingu i 3 wariantach stylistycznych (Dark Future, Creative Studio, Premium Motion).",
+      "url": "https://adrianmikigo-cloud.github.io/01/www13BETA/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www13BETA",
+      "thumbnail": "portfolio/thumbnails/www13BETA.webp",
+      "thumbnailFallback": "portfolio/thumbnails/www13BETA.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Formularze kontaktowe",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 18 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Formularze kontaktowe",
+          "evidence": "Formularz kontaktowy HTML z obsługą zdarzeń i walidacją pól w JS"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 18,
+          "sizeKB": 4464,
+          "children": [
+            "favicon.svg",
+            "images"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 61,
+          "children": [
+            "lab.css",
+            "picker.css",
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 9,
+          "sizeKB": 74,
+          "children": [
+            "app.js",
+            "cursor-magnetic.js",
+            "interactions.js",
+            "motion-lab.js",
+            "scroll-choreography.js",
+            "spring-engine.js",
+            "studio-data.js",
+            "variant-picker.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 23
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "work.html",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 4,
+        "jsFiles": 9,
+        "jsonFiles": 0,
+        "totalFiles": 34,
+        "totalSizeKB": 4627,
+        "subpages": 2
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-10T19:29:50Z"
     },
     {
       "folder": "www14",
