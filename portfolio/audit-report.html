@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="pl" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="Wyniki automatycznego audytu statycznego projektów WWW w repozytorium." />
+  <title>Raporty audytu — Web Design Portfolio</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/favicon.svg" />
+  <link rel="stylesheet" href="./css/themes.css" />
+  <link rel="stylesheet" href="./css/base.css" />
+  <link rel="stylesheet" href="./css/components.css" />
+  <link rel="stylesheet" href="./css/audit-report.css" />
+  <script src="./js/theme-init.js"></script>
+  <script type="module" src="./js/audit-report.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#auditContent">Przejdź do raportu</a>
+  <header class="audit-header">
+    <a class="audit-back" href="../">← Portfolio projektów</a>
+    <span class="audit-header__label">KONTROLA JAKOŚCI · STATYCZNY AUDYT KODU</span>
+  </header>
+
+  <main class="audit-page" id="auditContent">
+    <section class="audit-intro" aria-labelledby="auditTitle">
+      <p class="hero__eyebrow">AUTOMATYCZNY PRZEGLĄD ŹRÓDEŁ</p>
+      <h1 id="auditTitle">Raporty audytu projektów</h1>
+      <p class="audit-intro__copy">Wyniki pochodzą z kontroli plików HTML, CSS, JavaScript i JSON w repozytorium. Nie są testem działania strony online ani certyfikatem dostępności lub bezpieczeństwa.</p>
+      <p class="audit-updated" id="auditUpdated" role="status" aria-live="polite">Ładowanie raportu…</p>
+    </section>
+
+    <section class="audit-summary" id="auditSummary" aria-label="Podsumowanie audytów"></section>
+    <section class="audit-results" id="auditResults" aria-label="Wyniki audytów">
+      <p class="audit-loading">Pobieranie danych audytu…</p>
+    </section>
+  </main>
+</body>
+</html>

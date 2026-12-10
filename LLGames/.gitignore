@@ -1,4 +1,6 @@
 node_modules/
 node_modules
 package-lock.json
+# The published llg01 build uses npm ci in its deployment workflow.
+!llg01/package-lock.json
 .DS_Store

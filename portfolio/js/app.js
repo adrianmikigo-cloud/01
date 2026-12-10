@@ -52,6 +52,9 @@ function initFooterYear(generatedAt) {
 
 async function bootstrap() {
   initMobileNav();
+  const auditRequest = fetch('./portfolio/data/audit-report.json', { cache: 'no-cache' })
+    .then((response) => response.ok ? response.json() : null)
+    .catch(() => null);
 
   let payload;
   try {
@@ -66,7 +69,10 @@ async function bootstrap() {
     return;
   }
 
+  // The project catalogue remains usable when the independent report cannot be loaded.
+  const auditPayload = await auditRequest;
   const projects = payload.projects || [];
+  const auditByFolder = new Map((auditPayload?.projects || []).map((entry) => [entry.folder, entry]));
   const summary = payload.summary || {
     totalDetected: projects.length,
     publishedCount: projects.filter((p) => p.status === 'published').length,
@@ -111,6 +117,7 @@ async function bootstrap() {
     renderProjectsGallery(filtered, projects.length, {
       onQuickPreview: (folder, triggerEl) => modalController.openQuickPreview(folder, triggerEl),
       onThumbPreview: (folder, triggerEl) => modalController.openThumbPreview(folder, triggerEl),
+      auditByFolder,
     });
   };
 
