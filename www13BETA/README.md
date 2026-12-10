@@ -9,7 +9,10 @@ The stable `www13/` site is left unchanged. This beta copy adds a live design la
 - 6 motion profiles: Kinowy, Sprężysty, Dryf, Świetlny, Cząsteczki, Spokojny.
 - Independent visual-effect switches: cursor spotlight, scroll parallax, film grain, animated aurora and page-transition curtain.
 - A shared intensity slider that tunes the live spotlight, parallax, grain and aurora effects; reduced-motion preferences remain respected.
-- Shareable URLs (`layout`, `palette`, `motion`, `effects`, `intensity` query parameters), saved preferences, reset, keyboard shortcut **L**, Escape-to-close and focus restoration.
+- Visual testing tools: A/B baseline/effects toggle, responsive iframe previews at desktop/tablet/mobile CSS widths, randomize, replay and four presets.
+- Accessibility checks: simulate reduced motion, preview high contrast, and inspect live WCAG contrast ratios for main, secondary and accent tokens.
+- An optional requestAnimationFrame FPS estimate (starts only when enabled and pauses when the tab is hidden).
+- Shareable URLs (`layout`, `palette`, `motion`, `effects`, `intensity`, `ab`, `reduce`, `contrast` query parameters), saved preferences, reset, keyboard shortcut **L**, Escape-to-close and focus restoration.
 - A `noindex` directive so the experimental duplicate does not compete with the stable page in search results.
 
 ## Validation

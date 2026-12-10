@@ -191,6 +191,12 @@ document.addEventListener('kinetic:effects-change', () => {
   if (appBootstrapped) window.dispatchEvent(new Event('scroll'));
 });
 
+document.addEventListener('kinetic:accessibility-change', () => {
+  if (!appBootstrapped) return;
+  initScrollChoreography();
+  initCursorAndMagnetics();
+});
+
 function bootstrap() {
   renderWorksGrid();
   renderHorizontalReel();
