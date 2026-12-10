@@ -318,7 +318,7 @@ export function initPageTransitions() {
     const currentVariant = html.getAttribute('data-variant') || 'dark-future';
     if (!targetUrl.searchParams.has('variant')) targetUrl.searchParams.set('variant', currentVariant);
     for (const key of ['layout', 'palette', 'motion']) {
-      const value = html.dataset[key];
+      const value = key === 'motion' ? (html.dataset.selectedMotion || html.dataset.motion) : html.dataset[key];
       if (value && !targetUrl.searchParams.has(key)) targetUrl.searchParams.set(key, value);
     }
     const enabledEffects = (html.dataset.effects || '').split('|')
@@ -328,6 +328,11 @@ export function initPageTransitions() {
     if (html.dataset.intensity && !targetUrl.searchParams.has('intensity')) {
       targetUrl.searchParams.set('intensity', html.dataset.intensity);
     }
+    if (html.dataset.abMode && !targetUrl.searchParams.has('ab')) targetUrl.searchParams.set('ab', html.dataset.abMode);
+    if (!targetUrl.searchParams.has('reduce')) {
+      targetUrl.searchParams.set('reduce', html.dataset.previewReducedMotion === 'on' ? '1' : '0');
+    }
+    if (!targetUrl.searchParams.has('contrast')) targetUrl.searchParams.set('contrast', html.dataset.contrast || 'normal');
 
     e.preventDefault();
     if (prefersReducedMotion() || html.dataset.effectTransitions === 'off') {
@@ -509,6 +514,8 @@ export function initAmbientParticles(canvasId = 'k-particles-canvas') {
   );
   io.observe(canvas);
   document.addEventListener('kinetic:motion-change', syncLoop);
+  document.addEventListener('kinetic:accessibility-change', syncLoop);
+  document.addEventListener('kinetic:effects-change', syncLoop);
   window.addEventListener('resize', resize, { passive: true });
 }
 

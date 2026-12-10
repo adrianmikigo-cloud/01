@@ -473,6 +473,34 @@
           <small>Wpływa na intensywność światła, paralaksy i tekstur.</small>
         </label>
       </section>
+
+      <section class="lab-group" aria-labelledby="lab-tools-heading">
+        <div class="lab-group__heading"><span class="lab-step">05</span><div><h3 id="lab-tools-heading">Tester i presety</h3><p>Porównuj, losuj i sprawdzaj warianty na różnych ekranach.</p></div></div>
+        <div class="lab-tool-actions">
+          <button type="button" class="lab-tool-button" data-lab-compare aria-pressed="false">A/B · porównaj efekty</button>
+          <button type="button" class="lab-tool-button" data-lab-random>Losuj zestaw</button>
+          <button type="button" class="lab-tool-button" data-lab-replay>Odtwórz wejście</button>
+          <button type="button" class="lab-tool-button" data-lab-device-open>Podgląd urządzeń</button>
+        </div>
+        <div class="lab-presets" role="group" aria-label="Gotowe presety">
+          <span class="lab-subheading">Gotowe presety</span>
+          <button type="button" class="lab-preset" data-lab-preset="cinematic">Filmowy</button>
+          <button type="button" class="lab-preset" data-lab-preset="neon">Neon</button>
+          <button type="button" class="lab-preset" data-lab-preset="editorial">Editorial</button>
+          <button type="button" class="lab-preset" data-lab-preset="accessible">Dostępny</button>
+        </div>
+        <div class="lab-accessibility-tools">
+          <span class="lab-subheading">Test dostępności</span>
+          <button type="button" class="lab-effect-toggle" data-a11y-toggle="reducedMotion" role="switch" aria-checked="false"><span><strong>Symuluj ograniczony ruch</strong><small>Sprawdź wariant bez intensywnych animacji</small></span><i aria-hidden="true"></i></button>
+          <button type="button" class="lab-effect-toggle" data-a11y-toggle="highContrast" role="switch" aria-checked="false"><span><strong>Wysoki kontrast</strong><small>Wyraźniejsze teksty, obramowania i fokus</small></span><i aria-hidden="true"></i></button>
+          <p id="lab-contrast-readout" class="lab-contrast-readout" aria-live="polite">Kontrast tekstu: obliczanie…</p>
+        </div>
+        <div class="lab-fps-row">
+          <button type="button" class="lab-tool-button" data-lab-fps aria-pressed="false">Włącz pomiar FPS</button>
+          <output id="lab-fps-value" class="lab-fps-value" aria-live="polite">— FPS</output>
+          <small class="lab-fps-note">Szacunkowa częstotliwość klatek requestAnimationFrame; nie zastępuje profilera GPU.</small>
+        </div>
+      </section>
     </div>
 
     <div class="motion-lab__bottom">
@@ -483,6 +511,25 @@
       </div>
     </div>
   </aside>
+
+  <div id="lab-device-preview-backdrop" class="lab-device-preview-backdrop" hidden>
+    <section id="lab-device-preview" class="lab-device-preview" role="dialog" aria-modal="true" aria-labelledby="lab-device-preview-title" aria-hidden="true" inert>
+      <header class="lab-device-preview__header">
+        <div><span class="motion-lab__eyebrow">KINETIC / 13 · RESPONSIVE CHECK</span><h2 id="lab-device-preview-title">Podgląd urządzenia</h2></div>
+        <div class="lab-device-preview__actions">
+          <button type="button" class="lab-device-choice" data-device-size="desktop">Desktop</button>
+          <button type="button" class="lab-device-choice" data-device-size="tablet">Tablet</button>
+          <button type="button" class="lab-device-choice" data-device-size="mobile">Telefon</button>
+          <button type="button" class="lab-device-choice" data-device-refresh>Odśwież</button>
+          <button type="button" class="motion-lab__close" data-device-close aria-label="Zamknij podgląd urządzenia">×</button>
+        </div>
+      </header>
+      <div class="lab-device-preview__stage" id="lab-device-stage">
+        <div class="lab-device-preview__frame" id="lab-device-frame-wrap"><iframe id="lab-device-iframe" title="Responsywny podgląd strony KINETIC / 13" loading="lazy"></iframe></div>
+      </div>
+      <p class="lab-device-preview__note" id="lab-device-dimensions">Desktop · 1440 × 900 CSS px</p>
+    </section>
+  </div>
 
   <!-- Prototype picker: zachowane 3 oryginalne światy + wejście do Motion Lab -->
   <nav class="proto-picker" aria-label="Warianty stylistyczne i laboratorium">
