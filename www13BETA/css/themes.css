@@ -1,0 +1,138 @@
+/**
+ * KINETIC / 13 — 3 Warianty Stylistyczne (Design Worlds)
+ * 1. DARK FUTURE    — domyślny: ciemny, futurystyczny, mocne światła plazmowe
+ * 2. CREATIVE STUDIO — nowoczesny editorial design, monumentalny szeryf, galeryjna biel
+ * 3. PREMIUM MOTION — obsydianowy minimalizm, szampańskie złoto, jedwabiste przejścia
+ */
+
+:root,
+[data-variant="dark-future"] {
+  --font-display: 'Syne', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --bg-base: #04060c;
+  --bg-alt: #080c17;
+  --bg-card: rgba(13, 18, 34, 0.72);
+  --bg-card-solid: #0d1222;
+  --bg-glass: rgba(8, 12, 24, 0.76);
+
+  --text-main: #f4f7ff;
+  --text-soft: #9aa7c7;
+  --text-dim: #5e6a8a;
+  --text-on-accent: #03060d;
+
+  --accent: #00f0ff;
+  --accent-2: #8b5cf6;
+  --accent-glow: rgba(0, 240, 255, 0.34);
+  --accent-gradient: linear-gradient(135deg, #00f0ff 0%, #8b5cf6 100%);
+
+  --border-hairline: rgba(140, 175, 255, 0.13);
+  --border-bright: rgba(0, 240, 255, 0.38);
+
+  --spotlight-fill: radial-gradient(
+    circle,
+    rgba(0, 240, 255, 0.13) 0%,
+    rgba(139, 92, 246, 0.07) 38%,
+    transparent 70%
+  );
+  --glare-fill: radial-gradient(
+    circle,
+    rgba(0, 240, 255, 0.24) 0%,
+    transparent 65%
+  );
+
+  --radius-card: 22px;
+  --radius-frame: 28px;
+  --shadow-elevated: 0 28px 70px -20px rgba(0, 0, 0, 0.85), 0 0 40px -18px rgba(0, 240, 255, 0.25);
+}
+
+/* ==========================================================================
+   WARIANT 2: CREATIVE STUDIO — nowoczesny editorial design, duża typografia
+   ========================================================================== */
+[data-variant="creative-studio"] {
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --bg-base: #f3efe6;
+  --bg-alt: #e8e2d5;
+  --bg-card: rgba(255, 252, 246, 0.86);
+  --bg-card-solid: #fcfaf5;
+  --bg-glass: rgba(243, 239, 230, 0.84);
+
+  --text-main: #111114;
+  --text-soft: #464440;
+  --text-dim: #7a766e;
+  --text-on-accent: #ffffff;
+
+  --accent: #e03e26;
+  --accent-2: #111114;
+  --accent-glow: rgba(224, 62, 38, 0.22);
+  --accent-gradient: linear-gradient(135deg, #e03e26 0%, #ff6b4a 100%);
+
+  --border-hairline: rgba(17, 17, 20, 0.12);
+  --border-bright: rgba(224, 62, 38, 0.48);
+
+  --spotlight-fill: radial-gradient(
+    circle,
+    rgba(224, 62, 38, 0.1) 0%,
+    rgba(17, 17, 20, 0.03) 42%,
+    transparent 70%
+  );
+  --glare-fill: radial-gradient(
+    circle,
+    rgba(255, 255, 255, 0.55) 0%,
+    transparent 65%
+  );
+
+  --radius-card: 12px;
+  --radius-frame: 16px;
+  --shadow-elevated: 0 24px 56px -22px rgba(17, 17, 20, 0.18);
+}
+
+/* ==========================================================================
+   WARIANT 3: PREMIUM MOTION — elegancki minimalizm, fotografie, subtelne złoto
+   ========================================================================== */
+[data-variant="premium-motion"] {
+  --font-display: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+
+  --bg-base: #0a0908;
+  --bg-alt: #12100e;
+  --bg-card: rgba(23, 20, 18, 0.78);
+  --bg-card-solid: #171412;
+  --bg-glass: rgba(12, 11, 10, 0.82);
+
+  --text-main: #f6f2eb;
+  --text-soft: #b8afa2;
+  --text-dim: #787066;
+  --text-on-accent: #0d0b09;
+
+  --accent: #e4c997;
+  --accent-2: #c49b63;
+  --accent-glow: rgba(228, 201, 151, 0.24);
+  --accent-gradient: linear-gradient(135deg, #f0dbb3 0%, #c49b63 100%);
+
+  --border-hairline: rgba(246, 242, 235, 0.09);
+  --border-bright: rgba(228, 201, 151, 0.42);
+
+  --spotlight-fill: radial-gradient(
+    circle,
+    rgba(228, 201, 151, 0.11) 0%,
+    transparent 68%
+  );
+  --glare-fill: radial-gradient(
+    circle,
+    rgba(240, 219, 179, 0.22) 0%,
+    transparent 65%
+  );
+
+  --radius-card: 18px;
+  --radius-frame: 24px;
+  --shadow-elevated: 0 30px 72px -20px rgba(0, 0, 0, 0.88);
+}
