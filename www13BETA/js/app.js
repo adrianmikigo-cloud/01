@@ -187,6 +187,10 @@ document.addEventListener('kinetic:motion-change', () => {
   initCursorAndMagnetics();
 });
 
+document.addEventListener('kinetic:effects-change', () => {
+  if (appBootstrapped) window.dispatchEvent(new Event('scroll'));
+});
+
 function bootstrap() {
   renderWorksGrid();
   renderHorizontalReel();

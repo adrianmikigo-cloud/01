@@ -281,6 +281,14 @@ p {
     border-radius: 50%;
     background: var(--spotlight-fill);
     z-index: 1;
+    opacity: var(--fx-spotlight-opacity, .62);
+    transition: opacity 180ms var(--ease-out);
+  }
+
+  html.has-custom-cursor[data-effect-spotlight="off"] .cursor-dot,
+  html.has-custom-cursor[data-effect-spotlight="off"] .cursor-ring,
+  html.has-custom-cursor[data-effect-spotlight="off"] .ambient-spotlight {
+    display: none !important;
   }
 }
 

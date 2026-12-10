@@ -1,0 +1,146 @@
+/* Optional motion-lab effects: intensity is written as CSS variables by motion-lab.js. */
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 180;
+  pointer-events: none;
+  opacity: var(--fx-grain-opacity, 0);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.46'/%3E%3C/svg%3E");
+  background-size: 180px 180px;
+  mix-blend-mode: soft-light;
+  transition: opacity 240ms ease;
+}
+
+.hero-section::after {
+  content: "";
+  position: absolute;
+  inset: -22%;
+  z-index: 1;
+  pointer-events: none;
+  opacity: var(--fx-aurora-opacity, 0);
+  background:
+    radial-gradient(ellipse at 28% 46%, var(--accent-glow), transparent 34%),
+    radial-gradient(ellipse at 76% 32%, var(--accent-glow), transparent 31%),
+    radial-gradient(ellipse at 67% 82%, var(--accent-glow), transparent 28%);
+  filter: blur(34px) saturate(1.25);
+  transform: translate3d(-2%, 1%, 0) scale(1.04);
+  transition: opacity 300ms ease;
+  will-change: transform;
+}
+
+html[data-effect-aurora="on"] .hero-section::after {
+  animation: lab-aurora-drift 18s ease-in-out infinite alternate;
+}
+
+html[data-effect-aurora="on"][data-intensity="0"] .hero-section::after {
+  animation: none;
+}
+
+@keyframes lab-aurora-drift {
+  from { transform: translate3d(-2%, 1%, 0) scale(1.04) rotate(-2deg); }
+  to { transform: translate3d(2%, -1%, 0) scale(1.12) rotate(2deg); }
+}
+
+html[data-effect-transitions="off"] #k-page-transition {
+  display: none;
+}
+
+.lab-effect-list {
+  display: grid;
+  gap: 7px;
+}
+
+.lab-effect-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  width: 100%;
+  min-height: 54px;
+  padding: 9px 12px;
+  border: 1px solid var(--border-hairline);
+  border-radius: 12px;
+  color: var(--text-main);
+  text-align: left;
+  background: var(--bg-card);
+  cursor: pointer;
+  transition: border-color 180ms ease, background-color 180ms ease;
+}
+
+.lab-effect-toggle:hover,
+.lab-effect-toggle:focus-visible {
+  border-color: var(--border-bright);
+}
+
+.lab-effect-toggle:focus-visible,
+.lab-intensity input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.lab-effect-toggle strong,
+.lab-effect-toggle small {
+  display: block;
+}
+
+.lab-effect-toggle strong { font-size: .8rem; }
+.lab-effect-toggle small { margin-top: 3px; color: var(--text-soft); font-size: .68rem; }
+
+.lab-effect-toggle > i {
+  position: relative;
+  flex: 0 0 40px;
+  width: 40px;
+  height: 23px;
+  border: 1px solid var(--border-hairline);
+  border-radius: 999px;
+  background: var(--bg-base);
+  transition: background-color 180ms ease, border-color 180ms ease;
+}
+
+.lab-effect-toggle > i::after {
+  content: "";
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 15px;
+  height: 15px;
+  border-radius: 50%;
+  background: var(--text-soft);
+  transition: transform 180ms cubic-bezier(.2,.8,.2,1), background-color 180ms ease;
+}
+
+.lab-effect-toggle[aria-checked="true"] > i {
+  border-color: var(--accent);
+  background: var(--accent-glow);
+}
+
+.lab-effect-toggle[aria-checked="true"] > i::after {
+  transform: translateX(17px);
+  background: var(--accent);
+  box-shadow: 0 0 12px var(--accent-glow);
+}
+
+.lab-intensity {
+  display: grid;
+  gap: 8px;
+  margin-top: 18px;
+}
+
+.lab-intensity > span {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: .78rem;
+}
+
+.lab-intensity output { color: var(--accent); font-family: var(--font-mono); }
+.lab-intensity input { width: 100%; accent-color: var(--accent); cursor: pointer; }
+.lab-intensity small { color: var(--text-soft); font-size: .68rem; line-height: 1.45; }
+
+@media (prefers-reduced-motion: reduce) {
+  .grain-overlay { transition: none; }
+  html[data-effect-aurora="on"] .hero-section::after { animation: none; }
+  .lab-effect-toggle,
+  .lab-effect-toggle > i,
+  .lab-effect-toggle > i::after { transition: none; }
+}
