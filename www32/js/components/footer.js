@@ -79,6 +79,9 @@ export function renderFooter(state) {
           <li><a href="${link('/o-portalu')}">O portalu${icon('arrow-right')}</a></li>
           <li><a href="${link('/zrodla')}">Źródła danych${icon('arrow-right')}</a></li>
           <li><a href="${link('/kontakt')}">Kontakt i zgłoszenia${icon('arrow-right')}</a></li>
+          <li><a href="${link('/zglos-wydarzenie')}">Zgłoś wydarzenie${icon('arrow-right')}</a></li>
+          <li><a href="${link('/planer')}">Planer weekendowy${icon('arrow-right')}</a></li>
+          <li><a href="${link('/powiadomienia')}">Przypomnienia${icon('arrow-right')}</a></li>
           <li><a href="${link('/admin')}">Panel redakcyjny${icon('arrow-right')}</a></li>
           <li><a href="${esc(state.config?.repoUrl || 'https://github.com/adrianmikigo-cloud/01')}" target="_blank" rel="noopener noreferrer">Repozytorium${icon('github')}</a></li>
         </ul>

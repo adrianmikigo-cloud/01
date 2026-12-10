@@ -6,7 +6,8 @@
  */
 
 import { loadData, getState, getConfig, baseEvents } from './core/data.js';
-import { applyPreferences, getLayout, getTheme, toggleFavorite } from './core/store.js';
+import { applyPreferences, getLayout, getTheme, toggleFavorite, toggleWeekendPlan, getWeekendPlan, removeReminder } from './core/store.js';
+import { notifyDueReminders } from './core/notifications.js';
 import { parseRoute, onRoute, startRouter, link, navigate, scrollTop } from './core/router.js';
 import { initGlobalMotion, refreshReveals } from './core/motion.js';
 import { renderHeader, updateFavoritesBadge, openDrawer, closeDrawer } from './components/header.js';
@@ -27,6 +28,9 @@ import * as about from './views/about.js';
 import * as contact from './views/contact.js';
 import * as sources from './views/sources.js';
 import * as admin from './views/admin.js';
+import * as planner from './views/planner.js';
+import * as notifications from './views/notifications.js';
+import * as submission from './views/submission.js';
 import * as notfound from './views/notfound.js';
 
 const ROUTES = [
@@ -45,11 +49,41 @@ const ROUTES = [
   { pattern: /^kontakt$/, view: contact, name: 'contact' },
   { pattern: /^zrodla$/, view: sources, name: 'sources' },
   { pattern: /^admin$/, view: admin, name: 'admin' },
+  { pattern: /^planer$/, view: planner, name: 'planner' },
+  { pattern: /^powiadomienia$/, view: notifications, name: 'notifications' },
+  { pattern: /^zglos-wydarzenie$/, view: submission, name: 'submission' },
 ];
 
 const PRELOADED_ID = window.__PRELOADED_EVENT_ID__ || null;
 let disposeView = null;
 let lastPath = null;
+let pwaRegistration = null;
+let deferredInstallPrompt = null;
+
+async function registerOfflineSupport() {
+  if (!('serviceWorker' in navigator)) return;
+  try {
+    pwaRegistration = await navigator.serviceWorker.register(new URL('../sw.js', import.meta.url));
+    await navigator.serviceWorker.ready;
+    await notifyDueReminders(pwaRegistration);
+  } catch (error) {
+    console.warn('[KOCIEWIE LIVE] Tryb offline nie został uruchomiony:', error);
+  }
+}
+
+window.addEventListener('beforeinstallprompt', (event) => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+  document.querySelectorAll('[data-install-app]').forEach((button) => {
+    button.hidden = false;
+    button.innerHTML = 'Zainstaluj aplikację';
+  });
+});
+
+window.addEventListener('appinstalled', () => {
+  deferredInstallPrompt = null;
+  document.querySelectorAll('[data-install-app]').forEach((button) => { button.hidden = true; });
+});
 
 function resolveRoute(route) {
   if (PRELOADED_ID && (!route.path || route.path === '')) {
@@ -152,10 +186,57 @@ function initGlobalHandlers() {
     const button = event.target.closest('[data-fav]');
     if (!button) return;
     event.preventDefault();
-    const active = toggleFavorite(button.dataset.fav);
+    const ids = toggleFavorite(button.dataset.fav);
+    const active = ids.includes(button.dataset.fav);
+    if (!active) removeReminder(button.dataset.fav);
     updateFavoritesBadge();
+    document.querySelectorAll('[data-fav]').forEach((item) => {
+      if (item.dataset.fav === button.dataset.fav) item.setAttribute('aria-pressed', String(active));
+    });
     toast(active ? 'Dodano do ulubionych.' : 'Usunięto z ulubionych.');
   });
+
+  document.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-plan]');
+    if (!button) return;
+    event.preventDefault();
+    const ids = toggleWeekendPlan(button.dataset.plan);
+    const active = ids.includes(button.dataset.plan);
+    toast(active ? 'Dodano do planu weekendowego.' : 'Usunięto z planu weekendowego.');
+  });
+
+  window.addEventListener('kl:weekend-plan', () => {
+    const planned = new Set(getWeekendPlan());
+    document.querySelectorAll('[data-plan]').forEach((button) => {
+      const active = planned.has(button.dataset.plan);
+      button.setAttribute('aria-pressed', String(active));
+      button.setAttribute('aria-label', `${active ? 'Usuń z planu weekendowego' : 'Dodaj do planu weekendowego'}: ${button.dataset.plan}`);
+      button.title = active ? 'W planie weekendowym' : 'Dodaj do planu weekendowego';
+      const label = button.querySelector('[data-plan-label]');
+      if (label) label.textContent = active ? 'W planie weekendowym' : 'Dodaj do planu weekendowego';
+      button.classList.toggle('btn--primary', active);
+      button.classList.toggle('btn--outline', !active);
+    });
+  });
+
+  document.addEventListener('click', async (event) => {
+    const button = event.target.closest('[data-install-app]');
+    if (!button) return;
+    if (deferredInstallPrompt) {
+      await deferredInstallPrompt.prompt();
+      await deferredInstallPrompt.userChoice;
+      deferredInstallPrompt = null;
+      return;
+    }
+    toast('Na iPhonie/iPadzie wybierz Udostępnij → Dodaj do ekranu początkowego. Na komputerze sprawdź ikonę instalacji w pasku adresu.');
+  });
+
+  // Browser notifications are evaluated while the app is active and when it regains focus.
+  window.addEventListener('focus', () => notifyDueReminders(pwaRegistration));
+  document.addEventListener('visibilitychange', () => {
+    if (!document.hidden) notifyDueReminders(pwaRegistration);
+  });
+  window.setInterval(() => notifyDueReminders(pwaRegistration), 60_000);
 
   // Menu mobilne.
   document.addEventListener('click', (event) => {
@@ -235,6 +316,7 @@ async function boot() {
 
   document.documentElement.dataset.initial = 'done';
   updateFavoritesBadge();
+  registerOfflineSupport();
   window.__KOCIEWIE_READY__ = { events: baseEvents().length, site: getConfig().name };
 }
 

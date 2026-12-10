@@ -25,7 +25,9 @@ import { eventCard, picture } from '../components/cards.js';
 import { shareButtons, initShare } from '../components/share.js';
 import { initGallery } from '../components/lightbox.js';
 import { createEventMap } from '../components/map.js';
-import { getFavorites } from '../core/store.js';
+import { getFavorites, getWeekendPlan } from '../core/store.js';
+import { downloadEventsICS, googleCalendarUrl } from '../core/calendar-export.js';
+import { freshnessInfo } from '../core/freshness.js';
 import { refreshReveals } from '../core/motion.js';
 import { render as renderNotFound } from './notfound.js';
 
@@ -127,6 +129,8 @@ function mapSection(event, config) {
 function asideMarkup(event, config) {
   const location = locationById(event.locationId);
   const isFav = getFavorites().includes(event.slug);
+  const planned = getWeekendPlan().includes(event.slug);
+  const freshness = freshnessInfo(event);
   const dateLine =
     event.endDate && event.endDate !== event.startDate
       ? formatDateRange(event.startDate, event.endDate)
@@ -154,7 +158,10 @@ function asideMarkup(event, config) {
         <a class="btn btn--outline" href="${link('/kontakt', { temat: event.slug })}">${icon('mail')} Zgłoś poprawkę</a>
       </div>
       ${shareButtons(event)}
-      <p class="detail-note">Stan na ${formatDate(event.verifiedAt)}. Dane pochodzą z: ${esc(event.sourceName)}.</p>
+      <div class="detail-freshness detail-freshness--${freshness.state}" title="${esc(freshness.title)}">
+        ${icon(freshness.state === 'stale' ? 'alert' : 'check')} <strong>${esc(freshness.label)}</strong>
+        <span>Źródło: <a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceName)} ${icon('external')}</a></span>
+      </div>
     </div>
     <div class="detail-card">
       <h3>${icon('info')} Informacje praktyczne</h3>
@@ -187,7 +194,13 @@ function asideMarkup(event, config) {
       <button type="button" class="btn ${isFav ? 'btn--primary' : 'btn--outline'} btn--block" data-fav="${esc(event.slug)}" aria-pressed="${isFav}">
         ${icon('heart')} <span data-fav-label>${isFav ? 'W ulubionych' : 'Dodaj do ulubionych'}</span>
       </button>
-      <p class="detail-note">Ulubione zapisują się tylko w tej przeglądarce (localStorage).</p>
+      <button type="button" class="btn ${planned ? 'btn--primary' : 'btn--outline'} btn--block" data-plan="${esc(event.slug)}" aria-pressed="${planned}">${icon(planned ? 'calendar-x' : 'calendar-plus')} <span data-plan-label>${planned ? 'W planie weekendowym' : 'Dodaj do planu weekendowego'}</span></button>
+      <div class="feature-actions">
+        <button class="btn btn--outline btn--sm" type="button" data-download-event-ics>${icon('download')} Pobierz .ics</button>
+        <a class="btn btn--ghost btn--sm" href="${esc(googleCalendarUrl(event))}" target="_blank" rel="noopener noreferrer">${icon('calendar-plus')} Google Calendar</a>
+      </div>
+      <a class="btn btn--ghost btn--block" href="${link('/powiadomienia')}">${icon('bell')} Przypomnij mi o ulubionych</a>
+      <p class="detail-note">Ulubione i plan zapisują się tylko w tej przeglądarce (localStorage).</p>
     </div>
   </aside>`;
 }
@@ -334,6 +347,10 @@ export function render(root, ctx) {
 
   methods.cleanup.push(initShare(root));
   methods.cleanup.push(initGallery(root));
+  const exportButton = root.querySelector('[data-download-event-ics]');
+  const exportEvent = () => downloadEventsICS([event], `${event.slug}.ics`);
+  exportButton?.addEventListener('click', exportEvent);
+  methods.cleanup.push(() => exportButton?.removeEventListener('click', exportEvent));
 
   const mapEl = root.querySelector('#eventMap');
   let mapApi = null;

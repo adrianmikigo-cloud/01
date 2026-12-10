@@ -132,6 +132,9 @@ function standardHeader(nav, currentPath, { cta = null, subnav = false } = {}) {
 
 function drawerMarkup(nav, currentPath) {
   const extras = [
+    { path: 'planer', label: 'Planer weekendowy' },
+    { path: 'powiadomienia', label: 'Przypomnienia' },
+    { path: 'zglos-wydarzenie', label: 'Zgłoś wydarzenie' },
     { path: 'zrodla', label: 'Źródła danych' },
     { path: 'admin', label: 'Panel redakcyjny' },
   ];
@@ -152,6 +155,9 @@ function drawerMarkup(nav, currentPath) {
     <div class="mobile-drawer__foot">
       <button type="button" class="btn btn--outline btn--block" data-open-design>${icon('sliders')} Wygląd portalu (8×7)</button>
       <a class="btn btn--ghost btn--block" href="${link('/wydarzenia', { ulubione: '1' })}">${icon('heart')} Moje ulubione</a>
+      <a class="btn btn--outline btn--block" href="${link('/planer')}">${icon('calendar-plus')} Ułóż weekend</a>
+      <a class="btn btn--ghost btn--block" href="${link('/powiadomienia')}">${icon('clock')} Przypomnienia</a>
+      <button class="btn btn--ghost btn--block" type="button" data-install-app>${icon('download')} Instalacja / tryb offline</button>
       <div class="mobile-drawer__actions">
         <a class="btn btn--primary" href="${link('/wydarzenia')}">Przeglądaj</a>
         <a class="btn btn--outline" href="${link('/kontakt')}">Kontakt</a>
@@ -173,8 +179,8 @@ export function renderHeader(state, route) {
     inner = discoveryHeader(nav, currentPath);
   } else {
     const ctaByLayout = {
-      'modern-city': { label: 'Zgłoś wydarzenie', href: link('/kontakt', { temat: 'wydarzenie' }) },
-      'local-community': { label: 'Zgłoś wydarzenie', href: link('/kontakt', { temat: 'wydarzenie' }) },
+      'modern-city': { label: 'Zgłoś wydarzenie', href: link('/zglos-wydarzenie') },
+      'local-community': { label: 'Zgłoś wydarzenie', href: link('/zglos-wydarzenie') },
       'event-premium': { label: 'Kalendarz', href: link('/kalendarz') },
       'dark-nightlife': { label: 'Weekend', href: link('/wydarzenia', { data: 'weekend' }) },
     };

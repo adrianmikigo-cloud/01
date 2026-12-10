@@ -70,6 +70,9 @@ const KEYS = {
   drafts: 'kl_drafts_v1',
   newsletter: 'kl_newsletter_v1',
   nearby: 'kl_nearby_v1',
+  weekendPlan: 'kl_weekend_plan_v1',
+  reminders: 'kl_reminders_v1',
+  submissions: 'kl_event_submissions_v1',
 };
 
 function read(key, fallback) {
@@ -222,6 +225,68 @@ export function getNearbyLocation() {
 export function setNearbyLocation(locationId) {
   write(KEYS.nearby, locationId);
   emit('kl:nearby', { locationId });
+}
+
+/* — Plan weekendowy — */
+export function getWeekendPlan() {
+  const stored = read(KEYS.weekendPlan, []);
+  return Array.isArray(stored) ? [...new Set(stored.filter((id) => typeof id === 'string'))] : [];
+}
+
+export function toggleWeekendPlan(id) {
+  const plan = getWeekendPlan();
+  const next = plan.includes(id) ? plan.filter((item) => item !== id) : [...plan, id];
+  write(KEYS.weekendPlan, next);
+  emit('kl:weekend-plan', { ids: next });
+  return next;
+}
+
+export function clearWeekendPlan() {
+  write(KEYS.weekendPlan, []);
+  emit('kl:weekend-plan', { ids: [] });
+}
+
+/* — Przypomnienia w tej przeglądarce — */
+export function getReminders() {
+  const stored = read(KEYS.reminders, {});
+  return stored && typeof stored === 'object' && !Array.isArray(stored) ? stored : {};
+}
+
+export function saveReminder(id, reminder) {
+  const reminders = getReminders();
+  reminders[id] = reminder;
+  const saved = write(KEYS.reminders, reminders);
+  emit('kl:reminders', { reminders });
+  return saved;
+}
+
+export function removeReminder(id) {
+  const reminders = getReminders();
+  delete reminders[id];
+  write(KEYS.reminders, reminders);
+  emit('kl:reminders', { reminders });
+  return reminders;
+}
+
+/* — Zgłoszenia wydarzeń oczekujące na wysłanie do redakcji — */
+export function getSubmissions() {
+  const stored = read(KEYS.submissions, []);
+  return Array.isArray(stored) ? stored : [];
+}
+
+export function saveSubmission(submission) {
+  const submissions = getSubmissions();
+  submissions.unshift(submission);
+  const saved = write(KEYS.submissions, submissions.slice(0, 50));
+  emit('kl:submissions', { submissions: getSubmissions() });
+  return saved;
+}
+
+export function removeSubmission(id) {
+  const submissions = getSubmissions().filter((item) => item.id !== id);
+  write(KEYS.submissions, submissions);
+  emit('kl:submissions', { submissions });
+  return submissions;
 }
 
 export const STORAGE_KEYS = KEYS;

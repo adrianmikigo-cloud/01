@@ -17,7 +17,8 @@ import {
   phaseLabel,
   formatDistance,
 } from '../core/format.js';
-import { isFavorite } from '../core/store.js';
+import { isFavorite, getWeekendPlan } from '../core/store.js';
+import { freshnessInfo } from '../core/freshness.js';
 
 const root = () => assetRoot();
 
@@ -53,9 +54,18 @@ function dateBadge(event) {
   return `<span class="event-card__date-badge"><b>${dayNumber(event.startDate)}</b><span>${monthShort(event.startDate)}</span></span>`;
 }
 
-function favButton(event, extraClass = '') {
+function cardActions(event, extraClass = '') {
   const active = isFavorite(event.slug);
-  return `<button type="button" class="event-card__fav ${extraClass}" data-fav="${esc(event.slug)}" aria-pressed="${active}" aria-label="${active ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}: ${esc(event.title)}">${icon('heart')}</button>`;
+  const planned = getWeekendPlan().includes(event.slug);
+  return `<div class="event-card__actions ${extraClass}">
+    <button type="button" class="event-card__plan" data-plan="${esc(event.slug)}" aria-pressed="${planned}" aria-label="${planned ? 'Usuń z planu weekendowego' : 'Dodaj do planu weekendowego'}: ${esc(event.title)}" title="${planned ? 'W planie weekendowym' : 'Dodaj do planu weekendowego'}">${icon(planned ? 'calendar-x' : 'calendar-plus')}</button>
+    <button type="button" class="event-card__fav" data-fav="${esc(event.slug)}" aria-pressed="${active}" aria-label="${active ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}: ${esc(event.title)}">${icon('heart')}</button>
+  </div>`;
+}
+
+function freshnessLine(event) {
+  const freshness = freshnessInfo(event);
+  return `<span class="event-card__freshness event-card__freshness--${freshness.state}" title="${esc(freshness.title)}">${icon(freshness.state === 'stale' ? 'alert' : 'check')} ${esc(freshness.label)}</span>`;
 }
 
 function categoryTag(event) {
@@ -110,6 +120,7 @@ export function eventCard(event, options = {}) {
     <h3 class="event-card__title"><a href="${url}">${esc(event.title)}</a></h3>
     ${showExcerpt ? `<p class="event-card__excerpt">${esc(truncate(event.shortDescription, 150))}</p>` : ''}
     ${metaLine(event)}
+    ${freshnessLine(event)}
     <div class="event-card__footer">
       <span class="event-card__price ${isFree ? 'event-card__price--free' : ''}">${esc(price)}</span>
       <span class="event-card__place">${esc(distance !== null ? `${event.city} · ${formatDistance(distance)}` : event.venue || event.city)}</span>
@@ -123,7 +134,7 @@ export function eventCard(event, options = {}) {
       </div>
       <div class="event-card__body">
         ${commonBody}
-        ${favButton(event)}
+        ${cardActions(event)}
       </div>
     </article>`;
   }
@@ -133,7 +144,7 @@ export function eventCard(event, options = {}) {
     <div class="event-card__body">
       ${commonBody}
     </div>
-    ${favButton(event)}
+    ${cardActions(event)}
   </article>`;
 }
 
