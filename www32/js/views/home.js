@@ -69,6 +69,7 @@ const CARD_VARIANT = {
   'local-community': 'community',
   'minimal-pro': 'minimal',
   'dynamic-discovery': 'discovery',
+  'slider-showcase': 'discovery',
 };
 
 const SECTION_ORDER = {
@@ -80,6 +81,7 @@ const SECTION_ORDER = {
   'local-community': ['today', 'upcoming', 'categories', 'featured', 'nearby', 'weekend', 'locations', 'news', 'map', 'newsletter'],
   'minimal-pro': ['upcoming', 'today', 'featured', 'categories', 'locations', 'nearby', 'weekend', 'news', 'map', 'newsletter'],
   'dynamic-discovery': ['carousel', 'today', 'categories', 'featured', 'upcoming', 'nearby', 'weekend', 'map', 'locations', 'news', 'newsletter'],
+  'slider-showcase': ['featured', 'today', 'weekend', 'categories', 'upcoming', 'nearby', 'map', 'locations', 'news', 'newsletter'],
 };
 
 function quickChips() {
@@ -146,6 +148,144 @@ function postersMarkup() {
   </div>`;
 }
 
+const HOME_SLIDER_STYLES = [
+  { id: 'panorama', label: 'Panorama', note: 'Pełnoekranowe zdjęcie' },
+  { id: 'poster', label: 'Plakat', note: 'Wydarzenie na pierwszym planie' },
+  { id: 'cards', label: 'Karty', note: 'Lżejszy, magazynowy układ' },
+];
+const HOME_SLIDER_KEY = 'kl_home_slider_style_v1';
+
+function getHomeSliderStyle() {
+  try {
+    const saved = localStorage.getItem(HOME_SLIDER_KEY);
+    return HOME_SLIDER_STYLES.some((style) => style.id === saved) ? saved : 'panorama';
+  } catch {
+    return 'panorama';
+  }
+}
+
+function homeSliderSlides(ctx) {
+  const seen = new Set();
+  return [...ctx.featured, ...ctx.upcoming, ...upcomingEvents(12)]
+    .filter((event) => event && event.status !== 'cancelled' && ['upcoming', 'ongoing'].includes(event.phase))
+    .filter((event) => {
+      if (seen.has(event.slug)) return false;
+      seen.add(event.slug);
+      return true;
+    })
+    .slice(0, 8);
+}
+
+function homeSliderSlide(event, style, index) {
+  const location = [event.city, event.venue].filter(Boolean).join(' · ');
+  const label = `${event.categoryMeta?.label || 'Wydarzenie'} · ${relativeDayLabel(event.startDate)}`;
+  const photo = picture(event.image, `${event.title} — ${event.city}`, {
+    eager: index === 0,
+    sizes: style === 'cards' ? '(max-width: 760px) 90vw, 72vw' : '100vw',
+  });
+  return `<article class="home-slider__slide home-slider__slide--${style}" aria-roledescription="slajd" aria-label="${index + 1}. ${esc(event.title)}">
+    <div class="home-slider__photo">${photo}</div>
+    <div class="home-slider__copy">
+      <span class="home-slider__eyebrow">${esc(label)}</span>
+      <h2><a href="${href(`/wydarzenie/${event.slug}`)}">${esc(event.title)}</a></h2>
+      <p>${esc(event.shortDescription || location)}</p>
+      <div class="home-slider__meta"><span>${icon('map-pin')} ${esc(location || event.city)}</span><span>${icon('calendar')} ${esc(formatDate(event.startDate, 'long'))}${event.startTime ? ` · ${esc(formatTime(event.startTime))}` : ''}</span></div>
+      <div class="home-slider__actions"><a class="btn btn--primary" href="${href(`/wydarzenie/${event.slug}`)}">Szczegóły wydarzenia ${icon('arrow-right')}</a><span class="home-slider__price">${esc(priceLabel(event))}</span></div>
+    </div>
+  </article>`;
+}
+
+function sliderHeroMarkup(ctx) {
+  const slides = homeSliderSlides(ctx);
+  const styles = HOME_SLIDER_STYLES.map((style) => `<button class="home-slider__style" type="button" data-slider-style-choice="${style.id}" aria-pressed="${style.id === getHomeSliderStyle()}" aria-label="Wybierz slider ${esc(style.label)}"><strong>${esc(style.label)}</strong><span>${esc(style.note)}</span></button>`).join('');
+  return `<section class="home-slider-hero" aria-labelledby="heroTitle">
+    <div class="container home-slider-hero__inner">
+      <div class="home-slider-hero__intro">
+        <span class="eyebrow">Kociewie · ${ctx.stats.upcoming} wydarzeń · ${esc(formatDate(todayISO(), 'long'))}</span>
+        <h1 id="heroTitle">Wybierz swój następny<br><span>dzień na Kociewiu</span></h1>
+        <p>Koncerty, spotkania i rodzinne wyjścia. Przeglądaj wydarzenia w swoim tempie — przełącz układ slidera jednym kliknięciem.</p>
+        ${searchBar({ variant: 'hero', id: 'heroSearch' })}
+        ${quickChips()}
+      </div>
+      ${slides.length ? `<div class="home-slider" data-home-slider data-slider-style="${getHomeSliderStyle()}" aria-label="Wyróżnione wydarzenia">
+        <div class="home-slider__toolbar"><div class="home-slider__style-list" role="group" aria-label="Wybierz wygląd slidera">${styles}</div>
+          <div class="home-slider__controls"><button class="home-slider__control" type="button" data-slider-prev aria-label="Poprzednie wydarzenie">${icon('arrow-left')}</button><span class="home-slider__counter" data-slider-counter aria-live="polite">01 / ${String(slides.length).padStart(2, '0')}</span><button class="home-slider__control" type="button" data-slider-next aria-label="Następne wydarzenie">${icon('arrow-right')}</button><button class="home-slider__autoplay" type="button" data-slider-autoplay aria-pressed="true">Ⅱ <span>Wstrzymaj</span></button></div>
+        </div>
+        <div class="home-slider__stage" data-slider-stage aria-live="off"></div>
+        <div class="home-slider__footer"><div class="home-slider__dots" data-slider-dots role="group" aria-label="Wybierz wydarzenie"></div><span class="home-slider__hint">Slider zmienia się automatycznie · możesz też użyć strzałek</span></div>
+      </div>` : `<div class="home-slider home-slider--empty"><p>Przygotowujemy następne wydarzenia. Wróć wkrótce albo skorzystaj z wyszukiwarki.</p></div>`}
+      <div class="home-slider-hero__stats">${statsMarkup(ctx.stats)}</div>
+    </div>
+  </section>`;
+}
+
+function mountHomeSlider(root, ctx) {
+  const slider = root.querySelector('[data-home-slider]');
+  if (!slider) return () => {};
+  const slides = homeSliderSlides(ctx);
+  const stage = slider.querySelector('[data-slider-stage]');
+  const counter = slider.querySelector('[data-slider-counter]');
+  const dots = slider.querySelector('[data-slider-dots]');
+  const autoButton = slider.querySelector('[data-slider-autoplay]');
+  let style = getHomeSliderStyle();
+  let current = 0;
+  let playing = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  let timer = null;
+
+  const stopTimer = () => { if (timer) window.clearInterval(timer); timer = null; };
+  const startTimer = () => {
+    stopTimer();
+    if (playing && slides.length > 1) timer = window.setInterval(() => { if (!document.hidden) show(current + 1); }, 6500);
+  };
+  const paint = () => {
+    slider.dataset.sliderStyle = style;
+    slider.querySelectorAll('[data-slider-style-choice]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.sliderStyleChoice === style)));
+    stage.innerHTML = homeSliderSlide(slides[current], style, current);
+    counter.textContent = `${String(current + 1).padStart(2, '0')} / ${String(slides.length).padStart(2, '0')}`;
+    dots.innerHTML = slides.map((event, index) => `<button type="button" class="home-slider__dot" data-slider-dot="${index}" aria-label="Pokaż wydarzenie ${index + 1}: ${esc(event.title)}" aria-current="${index === current ? 'true' : 'false'}"></button>`).join('');
+    autoButton.setAttribute('aria-pressed', String(playing));
+    autoButton.innerHTML = playing ? 'Ⅱ <span>Wstrzymaj</span>' : '▶ <span>Odtwarzaj</span>';
+    refreshReveals(stage);
+  };
+  const show = (index) => { current = (index + slides.length) % slides.length; paint(); };
+
+  slider.addEventListener('click', (event) => {
+    const target = event.target instanceof Element ? event.target.closest('button') : null;
+    if (!target) return;
+    if (target.matches('[data-slider-style-choice]')) {
+      style = target.dataset.sliderStyleChoice;
+      try { localStorage.setItem(HOME_SLIDER_KEY, style); } catch { /* preferencja opcjonalna */ }
+      paint();
+    } else if (target.matches('[data-slider-prev]')) show(current - 1);
+    else if (target.matches('[data-slider-next]')) show(current + 1);
+    else if (target.matches('[data-slider-dot]')) show(Number(target.dataset.sliderDot));
+    else if (target.matches('[data-slider-autoplay]')) { playing = !playing; paint(); startTimer(); }
+  });
+  slider.addEventListener('mouseenter', stopTimer);
+  slider.addEventListener('mouseleave', startTimer);
+  slider.addEventListener('focusin', stopTimer);
+  slider.addEventListener('focusout', (event) => { if (!slider.contains(event.relatedTarget)) startTimer(); });
+  slider.addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') { event.preventDefault(); show(current - 1); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); show(current + 1); }
+  });
+  let pointerStart = null;
+  stage.addEventListener('pointerdown', (event) => { pointerStart = [event.clientX, event.clientY]; });
+  stage.addEventListener('pointerup', (event) => {
+    if (!pointerStart) return;
+    const [startX, startY] = pointerStart;
+    pointerStart = null;
+    const dx = event.clientX - startX;
+    const dy = event.clientY - startY;
+    if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) show(current + (dx < 0 ? 1 : -1));
+  });
+  stage.addEventListener('pointercancel', () => { pointerStart = null; });
+  document.addEventListener('visibilitychange', startTimer);
+  paint();
+  startTimer();
+  return () => { stopTimer(); document.removeEventListener('visibilitychange', startTimer); };
+}
+
 function heroMarkup(layout, ctx) {
   const { stats, featured, today } = ctx;
   const heroEvent = featured[0];
@@ -153,6 +293,9 @@ function heroMarkup(layout, ctx) {
   const dateLabel = formatDate(todayISO(), 'long');
 
   switch (layout) {
+    case 'slider-showcase':
+      return sliderHeroMarkup(ctx);
+
     case 'modern-city':
       return `<section class="hero hero--city" aria-labelledby="heroTitle">
         <div class="container hero__inner hero__inner--city">
@@ -791,6 +934,7 @@ export function render(root, ctx) {
     <div class="home-feed" id="home-feed">${sections}</div>
   </div>`;
 
+  const sliderCleanup = layout === 'slider-showcase' ? mountHomeSlider(root, data) : () => {};
   const site = getConfig();
   setDocumentMeta({
     title: `${site.name} — wydarzenia w Kociewiu: koncerty, festiwale, teatr, sport`,
@@ -829,5 +973,6 @@ export function render(root, ctx) {
 
   return () => {
     if (mapApi) mapApi.destroy();
+    sliderCleanup();
   };
 }

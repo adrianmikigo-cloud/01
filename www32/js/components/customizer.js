@@ -1,5 +1,5 @@
 /**
- * KOCIEWIE LIVE — panel wyglądu: 8 układów × 7 motywów.
+ * KOCIEWIE LIVE — panel wyglądu: 9 układów × 7 motywów.
  * Miniatury układów są rysowane jako lekkie wireframe SVG (nie zrzuty ekranu),
  * a wybór zapisuje się natychmiast w localStorage. Panel jest dostępny
  * z dyskretnego przycisku w prawym dolnym rogu oraz z menu mobilnego.
@@ -147,6 +147,22 @@ const THUMBS = {
     <rect x="6" y="89" width="40" height="3" ${ink(0.25)}/>
     <rect x="120" y="89" width="34" height="3" ${ink(0.25)}/>
   `),
+  'slider-showcase': frame(`
+    <rect x="0" y="0" width="160" height="100" ${alt}/>
+    <rect x="0" y="0" width="160" height="12" ${surface}/>
+    <rect x="8" y="4" width="28" height="4" ${ink(0.35)}/>
+    <rect x="42" y="4" width="20" height="4" ${accentSoft}/>
+    <rect x="66" y="4" width="20" height="4" ${accentSoft}/>
+    <rect x="90" y="4" width="20" height="4" ${accentSoft}/>
+    <rect x="8" y="18" width="64" height="22" ${ink(0.7)}/>
+    <rect x="8" y="44" width="58" height="4" ${ink(0.25)}/>
+    <rect x="8" y="52" width="46" height="4" ${ink(0.25)}/>
+    <rect x="8" y="60" width="40" height="7" rx="3" ${accent}/>
+    <rect x="82" y="17" width="70" height="54" rx="4" style="fill:var(--text);opacity:.7"/>
+    <rect x="8" y="78" width="144" height="14" rx="3" ${surface}/>
+    <rect x="14" y="83" width="42" height="3" ${line}/>
+    <rect x="62" y="83" width="42" height="3" ${line}/>
+  `),
   'dynamic-discovery': frame(`
     <rect x="0" y="0" width="160" height="14" ${surface}/>
     <rect x="6" y="4" width="12" height="6" rx="3" ${accent}/>
@@ -201,7 +217,7 @@ function themeOptions() {
 export function renderCustomizer() {
   const layout = LAYOUTS.find((item) => item.id === getLayout());
   const theme = THEMES.find((item) => item.id === getTheme());
-  return `<button type="button" class="design-fab" id="designFab" aria-haspopup="dialog" aria-controls="designPanel" aria-expanded="false" aria-label="Otwórz panel wyglądu: 8 układów i 7 motywów">
+  return `<button type="button" class="design-fab" id="designFab" aria-haspopup="dialog" aria-controls="designPanel" aria-expanded="false" aria-label="Otwórz panel wyglądu: 9 układów i 7 motywów">
       ${icon('sliders')}
       <span class="design-fab__label">Wygląd · ${esc(layout?.short || '')} / ${esc(theme?.name || '')}</span>
     </button>
@@ -209,7 +225,7 @@ export function renderCustomizer() {
       <div class="design-panel__head">
         <div>
           <span class="eyebrow eyebrow--plain">Studio wyglądu</span>
-          <h2 id="designTitle">8 układów × 7 motywów</h2>
+          <h2 id="designTitle">9 układów × 7 motywów</h2>
           <p>Personalizujesz wyłącznie wygląd — dane wydarzeń pozostają te same.</p>
         </div>
         <button type="button" class="icon-btn" data-close-design aria-label="Zamknij panel wyglądu">${icon('close')}</button>
@@ -230,9 +246,9 @@ export function renderCustomizer() {
           <div class="theme-grid" role="group" aria-label="Wybierz motyw">${themeOptions()}</div>
         </section>
         <div class="design-panel__foot">
-          <button type="button" class="btn btn--outline btn--block" data-reset-design ${isDefaultPreferences() ? 'disabled' : ''}>${icon('refresh')} Przywróć domyślne (Event Premium · Midnight)</button>
+          <button type="button" class="btn btn--outline btn--block" data-reset-design ${isDefaultPreferences() ? 'disabled' : ''}>${icon('refresh')} Przywróć domyślne (Slider Showcase · Midnight)</button>
           <p class="design-panel__status">${icon('check')} Preferencje zapisują się automatycznie w tej przeglądarce (localStorage).</p>
-          <p class="design-panel__status">${icon('info')} Skróty: <kbd>Alt</kbd> + <kbd>1–8</kbd> zmiana układu, <kbd>Alt</kbd> + <kbd>T</kbd> następny motyw.</p>
+          <p class="design-panel__status">${icon('info')} Skróty: <kbd>Alt</kbd> + <kbd>1–9</kbd> zmiana układu, <kbd>Alt</kbd> + <kbd>T</kbd> następny motyw.</p>
         </div>
       </div>
     </div>`;
@@ -360,7 +376,7 @@ export function initCustomizer({ onLayoutChange } = {}) {
   document.addEventListener('keydown', (event) => {
     if (!event.altKey || event.ctrlKey || event.metaKey) return;
     const key = event.key;
-    if (/^[1-8]$/.test(key)) {
+    if (/^[1-9]$/.test(key)) {
       const layout = LAYOUTS[Number(key) - 1];
       if (layout) {
         event.preventDefault();

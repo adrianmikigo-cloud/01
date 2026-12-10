@@ -1,6 +1,6 @@
 /**
  * KOCIEWIE LIVE — karty wydarzeń, wiersze agendy, kafle kategorii i miejscowości.
- * Wszystkie 8 układów korzysta z tych samych danych, ale z innym wariantem karty.
+ * Wszystkie układy korzystają z tych samych danych, ale z innym wariantem karty.
  */
 
 import { icon } from '../core/icons.js';
