@@ -13,6 +13,7 @@ export const LAYOUTS = [
   { id: 'local-community', name: 'Local Community', short: 'Community', note: 'Ciepło i rodzinnie' },
   { id: 'minimal-pro', name: 'Minimal Pro', short: 'Minimal', note: 'Powietrze i cienkie linie' },
   { id: 'dynamic-discovery', name: 'Dynamic Discovery', short: 'Discovery', note: 'Platforma odkrywania' },
+  { id: 'slider-showcase', name: 'Slider Showcase', short: 'Slider', note: 'Nowa strona główna ze sliderem i wyborem stylu' },
 ];
 
 export const THEMES = [
@@ -60,7 +61,7 @@ export const THEMES = [
   },
 ];
 
-export const DEFAULT_LAYOUT = 'event-premium';
+export const DEFAULT_LAYOUT = 'slider-showcase';
 export const DEFAULT_THEME = 'midnight';
 
 const KEYS = {

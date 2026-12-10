@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="pl" data-layout="event-premium" data-theme="midnight">
+<html lang="pl" data-layout="slider-showcase" data-theme="midnight">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -31,9 +31,9 @@
       try {
         var layout = localStorage.getItem('kl_layout_v1');
         var theme = localStorage.getItem('kl_theme_v1');
-        var layouts = ['event-premium', 'modern-city', 'dark-nightlife', 'editorial-magazine', 'immersive-cinematic', 'local-community', 'minimal-pro', 'dynamic-discovery'];
+        var layouts = ['event-premium', 'modern-city', 'dark-nightlife', 'editorial-magazine', 'immersive-cinematic', 'local-community', 'minimal-pro', 'dynamic-discovery', 'slider-showcase'];
         var themes = ['midnight', 'sunset', 'forest', 'royal', 'light-premium', 'neon', 'warm-editorial'];
-        if (layouts.indexOf(layout) === -1) layout = 'event-premium';
+        if (layouts.indexOf(layout) === -1) layout = 'slider-showcase';
         if (themes.indexOf(theme) === -1) theme = 'midnight';
         document.documentElement.setAttribute('data-layout', layout);
         document.documentElement.setAttribute('data-theme', theme);

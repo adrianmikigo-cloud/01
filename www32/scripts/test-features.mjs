@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { buildEventsICS, googleCalendarUrl } from '../js/core/calendar-export.js';
 import { reminderTimestamp } from '../js/core/notifications.js';
 import { freshnessInfo } from '../js/core/freshness.js';
-import { clearWeekendPlan, getReminders, getSubmissions, getWeekendPlan, removeReminder, removeSubmission, saveReminder, saveSubmission, toggleWeekendPlan } from '../js/core/store.js';
+import { clearWeekendPlan, DEFAULT_LAYOUT, getReminders, getSubmissions, getWeekendPlan, LAYOUTS, removeReminder, removeSubmission, saveReminder, saveSubmission, toggleWeekendPlan } from '../js/core/store.js';
 
 globalThis.localStorage = (() => {
   const values = new Map();
@@ -45,6 +45,9 @@ assert.equal(freshnessInfo({ verifiedAt: '2026-12-09' }, '2026-12-10').state, 'f
 assert.equal(freshnessInfo({ verifiedAt: '2026-10-01' }, '2026-12-10').state, 'stale');
 assert.equal(freshnessInfo({}, '2026-12-10').state, 'unknown');
 
+assert.equal(DEFAULT_LAYOUT, 'slider-showcase');
+assert.ok(LAYOUTS.some(({ id }) => id === 'slider-showcase'));
+assert.equal(LAYOUTS.length, 9);
 assert.deepEqual(toggleWeekendPlan('event-a'), ['event-a']);
 assert.deepEqual(toggleWeekendPlan('event-b'), ['event-a', 'event-b']);
 assert.deepEqual(toggleWeekendPlan('event-a'), ['event-b']);

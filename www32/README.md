@@ -45,13 +45,17 @@ www32/
     └── build-pages.mjs        # statyczne karty, sitemap, robots, manifest
 ```
 
-## 8 układów × 7 motywów
+## 9 układów × 7 motywów
 
-Przełączanie: przycisk **Wygląd** w prawym dolnym rogu, skróty `Alt+1…8` (układ)
+Przełączanie: przycisk **Wygląd** w prawym dolnym rogu, skróty `Alt+1…9` (układ)
 i `Alt+T` (następny motyw), reset w panelu. Ustawienia zapisują się w `localStorage`
 (`kl_layout_v1`, `kl_theme_v1`) i są aplikowane przed pierwszym malowaniem.
 
-Układy: Event Premium, Modern City, Dark Nightlife, Editorial Magazine,
+Domyślna strona główna **Slider Showcase** pozwala przełączać trzy kompozycje slidera:
+Panorama, Plakat i Karty; wybrany wariant zapisuje się lokalnie w przeglądarce.
+Karuzela ma strzałki, kropki, pauzę/wznowienie i respektuje ustawienie ograniczenia ruchu.
+
+Układy: Slider Showcase, Event Premium, Modern City, Dark Nightlife, Editorial Magazine,
 Immersive Cinematic, Local Community, Minimal Pro, Dynamic Discovery.
 Motywy: Midnight, Sunset, Forest, Royal, Light Premium, Neon, Warm Editorial.
 

@@ -153,7 +153,7 @@ function drawerMarkup(nav, currentPath) {
       ${extras.map(linkItem).join('')}
     </ul>
     <div class="mobile-drawer__foot">
-      <button type="button" class="btn btn--outline btn--block" data-open-design>${icon('sliders')} Wygląd portalu (8×7)</button>
+      <button type="button" class="btn btn--outline btn--block" data-open-design>${icon('sliders')} Wygląd portalu (9×7)</button>
       <a class="btn btn--ghost btn--block" href="${link('/wydarzenia', { ulubione: '1' })}">${icon('heart')} Moje ulubione</a>
       <a class="btn btn--outline btn--block" href="${link('/planer')}">${icon('calendar-plus')} Ułóż weekend</a>
       <a class="btn btn--ghost btn--block" href="${link('/powiadomienia')}">${icon('clock')} Przypomnienia</a>

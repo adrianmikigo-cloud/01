@@ -74,7 +74,7 @@ export function render(root, ctx) {
         </article>
         <article class="feature-card">
           <span class="feature-card__icon">${icon('layers')}</span>
-          <h3>8 układów, 7 motywów</h3>
+          <h3>9 układów, 7 motywów</h3>
           <p>Ten sam zestaw wydarzeń można oglądać w ośmiu kompozycjach i siedmiu paletach. Ustawienie zapisuje się w przeglądarce i nie wymaga przeładowania.</p>
         </article>
         <article class="feature-card">
