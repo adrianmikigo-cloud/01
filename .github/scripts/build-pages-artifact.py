@@ -184,6 +184,15 @@ def main() -> int:
     included = set(entries)
     # Keep the legacy /www13/ tree complete and byte-for-byte as tracked in Git.
     included.update(path for path in available if path.startswith("www13/"))
+    # www32 renders event imagery from JSON at runtime, where paths are relative to its
+    # page rather than the JSON file. Include its image directories as a complete set.
+    if "www32/index.html" in entries:
+        for prefix in (
+            "www32/assets/images/",
+            "www32/assets/posters/",
+            "www32/assets/vendor/leaflet/images/",
+        ):
+            included.update(path for path in available if path.startswith(prefix))
     queue = [(path, str(PurePosixPath(path).parent)) for path in entries]
     processed: set[tuple[str, str]] = set()
     missing: set[tuple[str, str]] = set()
