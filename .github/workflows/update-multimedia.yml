@@ -7,6 +7,8 @@ on:
     paths-ignore:
       - 'www*/**'
       - 'portfolio/**'
+      - 'skills/**'
+      - '.github/**'
       - 'multimedia/data/**'
       - 'multimedia/thumbnails/**'
       - 'index.html'

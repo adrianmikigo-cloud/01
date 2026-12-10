@@ -7,6 +7,8 @@ Otwarty pakiet skilli (Agent Skills / `SKILL.md`) do budowy, wdrażania i audytu
 | Skill | Opis |
 | --- | --- |
 | [`strony-www`](strony-www/SKILL.md) | Budowa stron www od zera: stack, sekcje one-page, design system, animacje (Intersection Observer), RWD, walidacja formularzy |
+| [`motion-design`](motion-design/SKILL.md) | Celowe animacje, choreografia, springs, reduced motion, dostępność i wydajność ruchu |
+| [`browser-visual-testing`](browser-visual-testing/SKILL.md) | Ręczne i automatyczne testy przeglądarkowe, scenariusze interakcji, viewporty, regresja wizualna |
 | [`web-deploy`](web-deploy/SKILL.md) | Wdrażanie na GitHub Pages i Vercel: krok po kroku, diagnoza 404/403, domeny, weryfikacja po publikacji |
 | [`web-quality`](web-quality/SKILL.md) | Audyt przed publikacją: HTML/CSS/JS, dostępność, wydajność, SEO, RWD — gotowe skrypty testowe |
 | [`program-nauczania`](program-nauczania/SKILL.md) | Oficjalne programy nauczania: KMK Bildungsstandards, Lehrpläne/Bildungspläne landów, polska podstawa programowa — zakres materiału, metryka źródła, cytowanie |

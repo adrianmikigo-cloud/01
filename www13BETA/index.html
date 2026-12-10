@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pl" data-variant="dark-future">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KINETIC / 13 — Atelier Motion Design, Światła i Interakcji</title>
+  <meta
+    name="description"
+    content="KINETIC / 13 — interaktywna ekspozycja Motion Design oparta na fizyce sprężyn, maskach clip-path, sticky scroll storytellingu i 3 wariantach stylistycznych (Dark Future, Creative Studio, Premium Motion)."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/picker.css" />
+  <link rel="stylesheet" href="css/lab.css" />
+</head>
+<body>
+  <!-- Pasek postępu przewijania (GPU scaleX) -->
+  <div id="k-scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+
+  <!-- Kurtyna płynnych przejść między podstronami -->
+  <div id="k-page-transition" class="page-transition-curtain" aria-hidden="true"></div>
+
+  <!-- Efektowne, nieblokujące Intro -->
+  <div id="k-intro-curtain" class="intro-curtain" aria-hidden="true">
+    <div class="intro-curtain__inner">
+      <svg class="intro-logo-svg" viewBox="0 0 64 64" fill="none">
+        <circle cx="32" cy="32" r="22" stroke="#00F0FF" stroke-width="2" />
+        <ellipse cx="32" cy="32" rx="22" ry="9" transform="rotate(-32 32 32)" stroke="#FFFFFF" stroke-width="1.8" />
+      </svg>
+      <span class="intro-pct"><span id="k-intro-pct">00</span>% · KINETIC / 13</span>
+    </div>
+  </div>
+
+  <!-- Custom Cursor + Ambient Spotlight (aktywne wyłącznie na komputerach) -->
+  <div id="k-cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="k-cursor-ring" class="cursor-ring" aria-hidden="true">
+    <span id="k-cursor-label" class="cursor-ring__label"></span>
+  </div>
+  <div id="k-ambient-spotlight" class="ambient-spotlight" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header id="k-header" class="k-header">
+    <div class="container k-header__inner">
+      <a href="#hero" class="k-logo" data-magnetic="0.18">
+        <span class="k-logo__orb" aria-hidden="true"></span>
+        <span data-magnetic-inner>KINETIC / 13</span>
+      </a>
+
+      <nav class="k-nav" aria-label="Nawigacja sekcji">
+        <a href="#hero" class="k-nav__link is-active" data-nav-section="hero">Start</a>
+        <a href="#about" class="k-nav__link" data-nav-section="about">Manifest</a>
+        <a href="#works" class="k-nav__link" data-nav-section="works">Dzieła</a>
+        <a href="#experience" class="k-nav__link" data-nav-section="experience">Doświadczenie</a>
+        <a href="#highlights" class="k-nav__link" data-nav-section="highlights">Liczby</a>
+        <a href="#contact" class="k-nav__link" data-nav-section="contact">Kontakt</a>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:10px;">
+        <button type="button" class="btn-pill" data-open-contact data-magnetic="0.28">
+          <span data-magnetic-inner>Rozpocznij projekt</span>
+        </button>
+
+        <button
+          type="button"
+          id="k-menu-toggle"
+          class="k-menu-btn"
+          aria-expanded="false"
+          aria-controls="k-mobile-drawer"
+          aria-label="Menu nawigacji"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="8" x2="20" y2="8" />
+            <line x1="4" y1="16" x2="20" y2="16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Szuflada mobilna -->
+  <aside id="k-mobile-drawer" class="k-mobile-drawer" aria-label="Menu mobilne">
+    <div class="k-mobile-drawer__links">
+      <a href="#hero">01 · Start</a>
+      <a href="#about">02 · Manifest i Style</a>
+      <a href="#works">03 · Dzieła i Kadr</a>
+      <a href="#experience">04 · Doświadczenie</a>
+      <a href="#highlights">05 · Parametry</a>
+      <a href="#contact">06 · Kontakt</a>
+    </div>
+    <button type="button" class="btn-pill" data-open-contact>Napisz do studia</button>
+  </aside>
+
+  <main>
+    <!-- ===================================================================
+         01. HERO — DUŻY NAGŁÓWEK, ZDJĘCIE Z MASKĄ, WEJŚCIE SŁOWO PO SŁOWIE
+         =================================================================== -->
+    <section id="hero" class="hero-section">
+      <canvas id="k-particles-canvas" class="particles-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="active-variant-badge">Dark Future · Cyber Cyan & Electric Violet</span>
+          </div>
+
+          <h1 class="hero-title" data-split="words">
+            Ruch nadaje światłu ciężar i sens
+          </h1>
+
+          <p class="hero-sub">
+            Projektujemy żywe przestrzenie cyfrowe, w których typografia, fotografia i fizyka sprężyn reagują na każdy gest użytkownika.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#works" class="btn-pill" data-magnetic="0.3">
+              <span data-magnetic-inner>Odkryj ekspozycję ↓</span>
+            </a>
+            <a href="work.html?id=01" class="btn-pill btn-pill--ghost" data-page-link data-magnetic="0.24">
+              <span data-magnetic-inner>Studium przypadku ↗</span>
+            </a>
+            <button type="button" class="btn-pill btn-pill--ghost" data-lab-open aria-haspopup="dialog" aria-controls="motion-lab">
+              Eksperymentuj z wyglądem
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual-stage">
+          <div class="hero-visual-mask" data-cursor="open" data-open-lightbox="01">
+            <img
+              id="hero-main-img"
+              src="assets/images/future-corridor-blue.jpg"
+              alt="Przestrzeń świetlna KINETIC / 13"
+              data-parallax="0.1"
+              width="1400"
+              height="1640"
+              fetchpriority="high"
+            />
+          </div>
+
+          <div class="hero-floating-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>120 FPS · SPRING PHYSICS · GPU COMPOSITE</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nagłówki reagujące na scroll (opposing drift) -->
+    <div class="kinetic-ribbon" aria-hidden="true">
+      <div class="kinetic-ribbon__line" data-scroll-drift="1">
+        <strong>MOTION DESIGN</strong> · FIZYKA SPRĘŻYN · MASKI CLIP-PATH · INTERAKCJA 1:1
+      </div>
+      <div class="kinetic-ribbon__line" data-scroll-drift="-1">
+        ŚWIATŁO I PRZESTRZEŃ · <strong>KINETIC / 13</strong> · ZERO OPÓŹNIEŃ · PŁYNNOŚĆ
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         02. ABOUT / MANIFEST + PODGLĄD 3 WARIANTÓW STYLISTYCZNYCH
+         =================================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media" data-reveal="mask">
+            <img
+              id="about-lead-img"
+              src="assets/images/hero-liquid-metal.jpg"
+              alt="Płynna forma metaliczna"
+              data-parallax="0.11"
+              loading="lazy"
+              width="1200"
+              height="1380"
+            />
+          </div>
+
+          <div class="about-copy" data-reveal="right">
+            <span class="eyebrow">02 · Filozofia ruchu</span>
+            <h2 class="about-title" data-split="words">
+              Mniej słów. Więcej odczuwalnej obecności.
+            </h2>
+            <p class="about-lead">
+              Odrzucamy mechaniczne przejścia na rzecz
+              <span class="dynamic-underline-phrase">
+                naturalnej bezwładności i precyzyjnych krzywych
+                <span class="dynamic-underline-bar" data-scroll-underline aria-hidden="true"></span>
+              </span>
+              — tak, aby interfejs zachowywał się jak fizyczna materia pod dłonią.
+            </p>
+          </div>
+        </div>
+
+        <!-- Podgląd 3 wariantów stylistycznych (Dark Future / Creative Studio / Premium Motion) -->
+        <div class="variants-showcase" data-reveal="up">
+          <div class="variants-showcase-head">
+            <div>
+              <span class="eyebrow">Trzy światy wizualne</span>
+              <h3>Przełącz estetykę jednym kliknięciem lub klawiszami 1 · 2 · 3</h3>
+            </div>
+          </div>
+          <div id="variants-preview-grid" class="variants-preview-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         03. GALLERY / FEATURES — DUPLICATED CLIP-PATH TABS + 3D TILT + HORIZONTAL REEL
+         =================================================================== -->
+    <section id="works" class="section">
+      <div class="container">
+        <div class="section-top-bar">
+          <div>
+            <span class="eyebrow">03 · Wybrane realizacje</span>
+            <h2 class="section-heading" data-split="words">Kadry w ciągłym ruchu</h2>
+          </div>
+
+          <!-- Emil Kowalski Duplicated Clip-Path Tab Indicator -->
+          <div class="clip-tabs" data-clip-tabs role="tablist" aria-label="Filtruj realizacje">
+            <div class="clip-tabs__list">
+              <button type="button" class="clip-tabs__btn" data-tab-filter="all" role="tab" aria-selected="true">Wszystkie</button>
+              <button type="button" class="clip-tabs__btn" data-tab-filter="swiatlo" role="tab" aria-selected="false">Światło</button>
+              <button type="button" class="clip-tabs__btn" data-tab-filter="architektura" role="tab" aria-selected="false">Architektura</button>
+              <button type="button" class="clip-tabs__btn" data-tab-filter="ruch" role="tab" aria-selected="false">Ruch</button>
+            </div>
+            <!-- Zduplikowana warstwa aktywna przycinana przez clip-path -->
+            <div class="clip-tabs__overlay" data-clip-tabs-overlay aria-hidden="true">
+              <span class="clip-tabs__btn">Wszystkie</span>
+              <span class="clip-tabs__btn">Światło</span>
+              <span class="clip-tabs__btn">Architektura</span>
+              <span class="clip-tabs__btn">Ruch</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="works-grid" class="works-grid"></div>
+      </div>
+    </section>
+
+    <!-- Smooth Horizontal Scrolling Showcase -->
+    <section id="horizontal-stage" class="horizontal-stage" aria-label="Sekwencja pozioma">
+      <div class="horizontal-sticky">
+        <div class="container horizontal-head">
+          <div>
+            <span class="eyebrow">Taśma przestrzeni</span>
+            <h3>Przewijaj w dół, by płynąć przez kadr</h3>
+          </div>
+          <div class="horizontal-progress" aria-hidden="true">
+            <div id="horizontal-progress-fill" class="horizontal-progress__fill"></div>
+          </div>
+        </div>
+        <div id="horizontal-track" class="horizontal-track"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         04. EXPERIENCE — STICKY SCROLL STORYTELLING (4 ROZDZIAŁY)
+         =================================================================== -->
+    <section id="experience">
+      <div id="story-stage" class="story-stage">
+        <div class="story-sticky">
+          <div class="container story-grid">
+            <div class="story-left">
+              <div id="story-copy-wrap" class="story-copy-wrap">
+                <span id="story-kicker" class="eyebrow">Rozdział I · Reakcja</span>
+                <h2 id="story-title" class="story-title">
+                  Zero opóźnienia między myślą a ruchem.
+                </h2>
+                <p id="story-body" class="story-body">
+                  Każdy przycisk, karta i kursor odpowiada natychmiast — zanim palec opuści powierzchnię szkła.
+                </p>
+              </div>
+              <div id="story-steps-host" class="story-steps" aria-label="Rozdziały opowieści"></div>
+            </div>
+
+            <div class="story-visual-box">
+              <div id="story-frames-host"></div>
+              <!-- Animowany wektor SVG sprzężony ze scrollem -->
+              <div class="story-orb-badge" aria-hidden="true">
+                <svg id="story-svg-orb" class="story-orb-svg" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4" />
+                  <ellipse cx="32" cy="32" rx="22" ry="9" stroke="currentColor" stroke-width="1.6" />
+                  <ellipse cx="32" cy="32" rx="9" ry="22" stroke="currentColor" stroke-width="1.6" />
+                  <circle cx="32" cy="32" r="3" fill="currentColor" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         05. HIGHLIGHTS — ANIMOWANE LICZBY + HOLD-TO-CONFIRM PULSE LAB
+         =================================================================== -->
+    <section id="highlights" class="section">
+      <div class="container">
+        <div class="section-top-bar">
+          <div>
+            <span class="eyebrow">05 · Inżynieria płynności</span>
+            <h2 class="section-heading" data-split="words">Precyzja mierzona w milisekundach</h2>
+          </div>
+        </div>
+
+        <div class="highlights-bento">
+          <div class="metric-tile" data-reveal="up" style="--stagger-ms:0ms">
+            <span class="metric-tile__num" data-count-to="120" data-count-suffix=" Hz">120 Hz</span>
+            <span class="metric-tile__label">Budżet klatki 8,3 ms pod ekrany ProMotion</span>
+          </div>
+
+          <div class="metric-tile" data-reveal="up" style="--stagger-ms:55ms">
+            <span class="metric-tile__num" data-count-to="0.16" data-count-decimals="2" data-count-suffix=" s">0.16 s</span>
+            <span class="metric-tile__label">Natychmiastowa odpowiedź na dotyk (:active)</span>
+          </div>
+
+          <div class="metric-tile" data-reveal="up" style="--stagger-ms:95ms">
+            <span class="metric-tile__num" data-count-to="3" data-count-suffix=" światy">3 światy</span>
+            <span class="metric-tile__label">Dark Future, Creative Studio i Premium Motion</span>
+          </div>
+
+          <div class="metric-tile" data-reveal="up" style="--stagger-ms:125ms">
+            <span class="metric-tile__num" data-count-to="100" data-count-suffix="% GPU">100% GPU</span>
+            <span class="metric-tile__label">Animacje oparte o transform, opacity i clip-path</span>
+          </div>
+        </div>
+
+        <!-- Mikrointerakcja asymetryczna Hold-to-Confirm (Emil Kowalski Recipe) -->
+        <div class="pulse-lab-card" data-reveal="up">
+          <div id="k-pulse-burst" class="pulse-burst" aria-hidden="true"></div>
+          <div>
+            <span class="eyebrow">Mikrointerakcja asymetryczna</span>
+            <h3>Przytrzymaj przycisk, aby naładować i wyzwolić falę świetlną</h3>
+          </div>
+
+          <button type="button" id="k-hold-pulse-btn" class="hold-btn">
+            <span>Przytrzymaj, by wyzwolić impuls</span>
+            <span class="hold-btn__fill" aria-hidden="true">Wyzwalam impuls...</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         06. CONTACT / FINALE
+         =================================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="finale-card" data-reveal="up">
+          <span class="eyebrow">06 · Finał</span>
+          <h2 class="finale-title" data-split="words">
+            Poruszmy wspólną przestrzeń
+          </h2>
+          <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:14px;">
+            <button type="button" class="btn-pill" data-open-contact data-magnetic="0.32">
+              <span data-magnetic-inner>Otwórz formularz studia</span>
+            </button>
+            <a href="work.html?id=03" class="btn-pill btn-pill--ghost" data-page-link data-magnetic="0.24">
+              <span data-magnetic-inner>Zobacz studium Ciekły Chrom ↗</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="k-footer">
+    <div class="container k-footer__inner">
+      <span>© <span data-year>2026</span> KINETIC / 13 BETA — Laboratorium Motion Design (`www13BETA/`).</span>
+      <span>Przełącznik wariantów na dole ekranu: klawisze <strong>1 · 2 · 3</strong>, <strong>← / →</strong> oraz <strong>R</strong> (powtórz wejście).</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX Z GESTEM DRAG-TO-DISMISS -->
+  <div id="k-lightbox" class="k-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Podgląd fotografii">
+    <div id="k-lightbox-card" class="k-lightbox-card">
+      <div class="k-lightbox__top">
+        <span id="k-lightbox-counter">01 / 06</span>
+        <span>Przeciągnij w dół lub naciśnij ESC, aby zamknąć · ← / → zmienia kadr</span>
+        <button type="button" class="btn-pill btn-pill--ghost" data-lb-close style="min-height:34px;padding:4px 14px;">Zamknij</button>
+      </div>
+      <div class="k-lightbox__media">
+        <img id="k-lightbox-img" src="assets/images/future-corridor-amber.jpg" alt="" />
+      </div>
+      <div class="k-lightbox__bottom">
+        <div>
+          <strong id="k-lightbox-title">Horyzont Fotonowy</strong>
+          <div id="k-lightbox-role" style="font-size:0.82rem;color:var(--text-soft);"></div>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button type="button" class="btn-pill btn-pill--ghost" data-lb-prev style="min-height:38px;padding:6px 14px;" aria-label="Poprzedni kadr">←</button>
+          <button type="button" class="btn-pill btn-pill--ghost" data-lb-next style="min-height:38px;padding:6px 14px;" aria-label="Następny kadr">→</button>
+          <a id="k-lightbox-case-link" href="work.html?id=01" class="btn-pill" data-page-link style="min-height:38px;padding:6px 16px;">Pełne studium ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL KONTAKTU -->
+  <div id="k-contact-modal" class="k-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="contact-modal-heading">
+    <div class="k-contact-sheet">
+      <div style="display:flex;align-items:center;justify-content:space-between;gap:12px;">
+        <h3 id="contact-modal-heading">Rozpocznij rozmowę</h3>
+        <button type="button" class="btn-pill btn-pill--ghost" data-close-contact style="min-height:36px;padding:6px 14px;">✕</button>
+      </div>
+      <form id="k-contact-form" class="k-form" novalidate>
+        <div class="k-field">
+          <label for="cf-name">Imię / Studio</label>
+          <input id="cf-name" type="text" class="k-input" placeholder="Twoje imię" required />
+        </div>
+        <div class="k-field">
+          <label for="cf-email">Adres e-mail</label>
+          <input id="cf-email" type="email" class="k-input" placeholder="kontakt@domena.pl" required />
+        </div>
+        <div class="k-field">
+          <label for="cf-msg">Kierunek projektu</label>
+          <textarea id="cf-msg" rows="3" class="k-input" placeholder="Opisz krótko ideę..."></textarea>
+        </div>
+        <button type="submit" class="btn-pill">Wyślij wiadomość pokazową</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Motion Lab: konfigurator podglądowy bez zmiany bazowej strony www13 -->
+  <div id="motion-lab-backdrop" class="motion-lab-backdrop" hidden></div>
+  <aside id="motion-lab" class="motion-lab" role="dialog" aria-modal="true" aria-labelledby="motion-lab-title" aria-hidden="true" inert>
+    <div class="motion-lab__top">
+      <div>
+        <span class="motion-lab__eyebrow">KINETIC / 13 · BETA</span>
+        <h2 id="motion-lab-title">Laboratorium stylu</h2>
+        <p>Wybierz układ, kolor i zachowanie ruchu. Zmiany podglądasz od razu.</p>
+      </div>
+      <button type="button" class="motion-lab__close" data-lab-close aria-label="Zamknij laboratorium">×</button>
+    </div>
+
+    <div class="motion-lab__scroll">
+      <section class="lab-group" aria-labelledby="lab-layout-heading">
+        <div class="lab-group__heading"><span class="lab-step">01</span><div><h3 id="lab-layout-heading">Układ strony</h3><p>Osiem kompozycji, jedna treść.</p></div></div>
+        <div id="lab-layout-options" class="lab-layout-grid" role="group" aria-label="Wybierz układ strony"></div>
+      </section>
+
+      <section class="lab-group" aria-labelledby="lab-palette-heading">
+        <div class="lab-group__heading"><span class="lab-step">02</span><div><h3 id="lab-palette-heading">Paleta kolorów</h3><p>Kolory zmieniają się na żywo.</p></div></div>
+        <div id="lab-palette-options" class="lab-palette-grid" role="group" aria-label="Wybierz paletę kolorów"></div>
+      </section>
+
+      <section class="lab-group" aria-labelledby="lab-motion-heading">
+        <div class="lab-group__heading"><span class="lab-step">03</span><div><h3 id="lab-motion-heading">Profil animacji</h3><p>Ruch zaprojektowany z myślą o komforcie.</p></div></div>
+        <div id="lab-motion-options" class="lab-motion-list" role="group" aria-label="Wybierz profil animacji"></div>
+      </section>
+    </div>
+
+    <div class="motion-lab__bottom">
+      <p id="lab-live-status" class="lab-live-status" role="status" aria-live="polite">Wybierz ustawienia — konfiguracja zapisze się w tym urządzeniu.</p>
+      <div class="lab-bottom-actions">
+        <button type="button" class="lab-copy" data-lab-copy>Skopiuj link</button>
+        <button type="button" class="lab-reset" data-lab-reset>Przywróć domyślne</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Prototype picker: zachowane 3 oryginalne światy + wejście do Motion Lab -->
+  <nav class="proto-picker" aria-label="Warianty stylistyczne i laboratorium">
+    <span class="proto-picker-highlight" aria-hidden="true"></span>
+    <button class="proto-picker-item" data-active aria-current="true">Dark Future</button>
+    <button class="proto-picker-item">Creative Studio</button>
+    <button class="proto-picker-item">Premium Motion</button>
+    <span class="proto-picker-divider" aria-hidden="true"></span>
+    <button class="proto-picker-item proto-picker-replay" aria-label="Powtórz animację wejścia (klawisz R)" title="Powtórz animację wejścia (R)">↻</button>
+    <button class="proto-picker-item lab-open-button" type="button" data-lab-open aria-haspopup="dialog" aria-controls="motion-lab">LAB</button>
+  </nav>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/motion-lab.js"></script>
+</body>
+</html>
