@@ -307,6 +307,21 @@
       </div>
     </section>
 
+    <section id="audio-visualizer" class="section" aria-labelledby="audio-visualizer-title">
+      <div class="container">
+        <div class="audio-visualizer" data-audio-visualizer>
+          <div class="audio-visualizer__copy">
+            <span class="eyebrow">Music Studio · Eksperyment 01</span>
+            <h2 id="audio-visualizer-title" class="section-heading">Ślad dźwięku</h2>
+            <p>Bas rozszerza pierścień, a fala w środku pokazuje przebieg sygnału. Dźwięk powstaje w przeglądarce i startuje dopiero po kliknięciu.</p>
+            <button type="button" class="btn-pill">Odtwórz próbkę</button>
+            <p class="audio-visualizer__status" role="status">Gotowe do odtworzenia.</p>
+          </div>
+          <canvas aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </section>
+
     <!-- ===================================================================
          05. MOTION PLAYGROUND — NOWE STUDIA ANIMACJI
          =================================================================== -->
@@ -573,5 +588,6 @@
 
   <script type="module" src="js/app.js"></script>
   <script type="module" src="js/motion-lab.js"></script>
+  <script type="module" src="js/audio-visualizer.js"></script>
 </body>
 </html>

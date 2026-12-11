@@ -66,6 +66,7 @@ function initWorkPage() {
             <p>
               ${work.summary} Zbliżenie pokazuje drugi wycinek tej samej kompozycji.
             </p>
+            ${work.category === 'music' ? '<a class="btn-pill" href="index.html#audio-visualizer" data-page-link>Wypróbuj wizualizator ↗</a>' : ''}
           </div>
           <div class="case-duo-media" data-reveal="mask">
             <img src="${work.detailImage}" alt="${work.title} — detal" data-parallax="0.08" width="1200" height="840" />
