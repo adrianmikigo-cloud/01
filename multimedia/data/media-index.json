@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T18:06:52.154Z",
+  "generatedAt": "2026-12-11T01:01:49.598Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7,7 +7,7 @@
     "totalProjects": 182,
     "totalBytes": 993165773,
     "totalSizeFormatted": "947 MB",
-    "excludedWwwCount": 27,
+    "excludedWwwCount": 28,
     "excludedWwwDirectories": [
       "www01",
       "www02",
@@ -20,6 +20,7 @@
       "www09",
       "www11",
       "www13",
+      "www13BETA",
       "www14",
       "www15",
       "www16",
@@ -3630,7 +3631,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-10T18:06:09.342Z",
+      "lastModified": "2026-12-11T01:01:20.741Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -6338,7 +6339,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-10T18:06:09.839Z",
+      "lastModified": "2026-12-11T01:01:21.254Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -19565,7 +19566,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-10T18:06:09.342Z",
+      "lastModified": "2026-12-11T01:01:20.741Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -19725,7 +19726,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-10T18:06:09.342Z",
+      "lastModified": "2026-12-11T01:01:20.741Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -34881,7 +34882,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-10T18:06:09.839Z",
+      "lastModified": "2026-12-11T01:01:21.254Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
