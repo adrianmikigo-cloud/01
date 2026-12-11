@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:10:25.869Z",
+  "generatedAt": "2026-12-11T15:14:24.637Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -2632,12 +2632,13 @@
         "Interaktywne elementy",
         "Przełącznik motywów i układów",
         "Zapisywanie danych",
+        "Odtwarzacz multimediów i sesji",
         "Podstrony i SEO Open Graph"
       ],
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 26 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 27 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -2668,6 +2669,10 @@
           "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
         },
         {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        },
+        {
           "name": "Podstrony i SEO Open Graph",
           "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
         }
@@ -2687,7 +2692,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 5,
-          "sizeKB": 86,
+          "sizeKB": 87,
           "children": [
             "effects.css",
             "lab.css",
@@ -2699,17 +2704,17 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 10,
-          "sizeKB": 105,
+          "fileCount": 11,
+          "sizeKB": 112,
           "children": [
             "app.js",
+            "audio-visualizer.js",
             "cursor-magnetic.js",
             "interactions.js",
             "menu-settings.js",
             "motion-lab.js",
             "scroll-choreography.js",
-            "spring-engine.js",
-            "studio-data.js"
+            "spring-engine.js"
           ]
         },
         {
@@ -2731,17 +2736,17 @@
       "stats": {
         "htmlFiles": 2,
         "cssFiles": 5,
-        "jsFiles": 10,
+        "jsFiles": 11,
         "jsonFiles": 0,
-        "totalFiles": 29,
-        "totalSizeKB": 271,
+        "totalFiles": 30,
+        "totalSizeKB": 279,
         "subpages": 2
       },
       "status": "unpublished",
       "statusLabel": "Niedostępny online",
       "verifiedOnline": false,
       "verificationMethod": "http-404",
-      "lastUpdated": "2026-12-11T15:09:30Z"
+      "lastUpdated": "2026-12-11T15:13:22Z"
     },
     {
       "folder": "ujecia",
