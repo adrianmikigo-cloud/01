@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:20:15.451Z",
+  "generatedAt": "2026-12-11T16:19:39.976Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -2692,7 +2692,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 5,
-          "sizeKB": 87,
+          "sizeKB": 88,
           "children": [
             "effects.css",
             "lab.css",
@@ -2704,23 +2704,23 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 11,
-          "sizeKB": 112,
+          "fileCount": 12,
+          "sizeKB": 117,
           "children": [
             "app.js",
+            "audio-effects.js",
             "audio-visualizer.js",
             "cursor-magnetic.js",
             "interactions.js",
             "menu-settings.js",
             "motion-lab.js",
-            "scroll-choreography.js",
-            "spring-engine.js"
+            "scroll-choreography.js"
           ]
         },
         {
           "name": "index.html",
           "type": "file",
-          "sizeKB": 33
+          "sizeKB": 34
         },
         {
           "name": "README.md",
@@ -2736,17 +2736,17 @@
       "stats": {
         "htmlFiles": 2,
         "cssFiles": 5,
-        "jsFiles": 11,
+        "jsFiles": 12,
         "jsonFiles": 0,
-        "totalFiles": 30,
-        "totalSizeKB": 279,
+        "totalFiles": 31,
+        "totalSizeKB": 286,
         "subpages": 2
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-11T15:13:22Z"
+      "lastUpdated": "2026-12-11T16:18:26Z"
     },
     {
       "folder": "ujecia",
