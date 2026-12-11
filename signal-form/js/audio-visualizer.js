@@ -1,3 +1,4 @@
+import { audioEffects, drawAudioEffect } from './audio-effects.js';
 import { prefersReducedMotion } from './spring-engine.js';
 
 // Four bars of synthesized kick, bass and percussion; no audio asset required.
@@ -29,6 +30,9 @@ const panel = document.querySelector('[data-audio-visualizer]');
 if (panel) {
   const button = panel.querySelector('button');
   const status = panel.querySelector('[role="status"]');
+  const effect = panel.querySelector('select');
+  const description = panel.querySelector('[data-effect-description]');
+  let mode = effect.value;
   const canvas = panel.querySelector('canvas');
   const pen = canvas.getContext('2d');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -54,6 +58,14 @@ if (panel) {
     const x = width / 2, y = height / 2;
     const radius = Math.min(width, height) * (.26 + .045 * bass);
     pen.clearRect(0, 0, width, height);
+    if (mode !== 'pulse') {
+      drawAudioEffect(mode, {
+        pen, width, height, accent, secondary, bass,
+        band: (t) => active ? spectrum[1 + Math.floor(t * t * 205)] / 255 : 0,
+        sample: (t) => active ? (wave[Math.floor(t * (wave.length - 1))] - 128) / 128 : 0
+      });
+      return;
+    }
     for (let ring = 1; ring <= 4; ring++) {
       pen.beginPath();
       pen.globalAlpha = .11 + ring * .025;
@@ -124,6 +136,12 @@ if (panel) {
   new MutationObserver(sync).observe(document.documentElement, {
     attributes: true,
     attributeFilter: ['data-variant', 'data-palette', 'data-motion', 'data-preview-reduced-motion']
+  });
+
+  effect.addEventListener('change', () => {
+    mode = effect.value;
+    description.textContent = audioEffects[mode] || 'Ślad dźwięku — bas rozszerza pierścień, a fala w środku pokazuje przebieg sygnału.';
+    sync();
   });
 
   button.addEventListener('click', async () => {

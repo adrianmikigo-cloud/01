@@ -1866,3 +1866,7 @@ html:is([data-menu-style="underline"], [data-menu-style="plain"]) .k-nav .is-act
   background:radial-gradient(ellipse at center, var(--accent-glow), transparent 72%), var(--bg-base);
 }
 @media (max-width:700px) { .audio-visualizer { grid-template-columns:1fr; } }
+.audio-visualizer__effects { display:grid; gap:6px; max-width:24rem; margin:16px 0; }
+.audio-visualizer__effects label { font-size:.85rem; font-weight:600; }
+.audio-visualizer__effects select { padding:10px 12px; min-height:44px; border:1px solid var(--border-hairline); border-radius:10px; background:var(--bg-base); color:var(--text-main); font:inherit; }
+.audio-visualizer__effects select:focus-visible { outline:2px solid var(--accent); outline-offset:3px; }
