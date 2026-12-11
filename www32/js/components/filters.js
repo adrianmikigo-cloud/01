@@ -87,6 +87,7 @@ export function filtersPanel(params = {}, { mobile = false } = {}) {
       <span class="filter-group__label">Dodatkowe</span>
       <label class="checkbox"><input type="checkbox" data-filter="rodzinne" ${params.rodzinne === '1' ? 'checked' : ''}> Wydarzenia rodzinne</label>
       <label class="checkbox"><input type="checkbox" data-filter="ulubione" ${params.ulubione === '1' ? 'checked' : ''}> Tylko moje ulubione</label>
+      <label class="checkbox"><input type="checkbox" data-filter="aktualne" ${params.aktualne === '1' ? 'checked' : ''}> Sprawdzone w ciągu 30 dni</label>
     </div>
 
     ${mobile ? `<div class="filters__actions">
@@ -109,6 +110,7 @@ export function activeFiltersBar(params) {
   if (params.cena) chips.push(`<span class="active-filters__pill">Cena: ${params.cena === 'free' ? 'bezpłatne' : 'płatne'}<button type="button" data-remove-filter="cena" aria-label="Usuń filtr ceny">${icon('close')}</button></span>`);
   if (params.rodzinne === '1') chips.push(`<span class="active-filters__pill">Rodzinne<button type="button" data-remove-filter="rodzinne" aria-label="Usuń filtr rodzinny">${icon('close')}</button></span>`);
   if (params.ulubione === '1') chips.push(`<span class="active-filters__pill">Ulubione<button type="button" data-remove-filter="ulubione" aria-label="Usuń filtr ulubionych">${icon('close')}</button></span>`);
+  if (params.aktualne === '1') chips.push(`<span class="active-filters__pill">Sprawdzone ≤30 dni<button type="button" data-remove-filter="aktualne" aria-label="Usuń filtr świeżości weryfikacji">${icon('close')}</button></span>`);
   if (params.od || params.do) chips.push(`<span class="active-filters__pill">${esc(params.od || '…')} – ${esc(params.do || '…')}<button type="button" data-remove-filter="od" aria-label="Usuń zakres dat">${icon('close')}</button></span>`);
   return chips.length ? `<div class="active-filters">${chips.join('')}</div>` : '';
 }

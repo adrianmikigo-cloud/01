@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import { buildEventsICS, googleCalendarUrl } from '../js/core/calendar-export.js';
 import { findEventDuplicates } from '../js/core/duplicates.js';
+import { getSavedSearches, removeSearchPreset, saveSearchPreset } from '../js/core/saved-searches.js';
+import { sortEvents } from '../js/core/data.js';
 import { reminderTimestamp } from '../js/core/notifications.js';
 import { freshnessInfo } from '../js/core/freshness.js';
 import { clearWeekendPlan, DEFAULT_LAYOUT, getReminders, getSubmissions, getWeekendPlan, LAYOUTS, removeReminder, removeSubmission, saveReminder, saveSubmission, toggleWeekendPlan } from '../js/core/store.js';
@@ -18,6 +20,17 @@ const duplicateRecords = [
 assert.deepEqual(findEventDuplicates({ title: 'festyn swiateczny', startDate: '2027-12-12', sourceUrl: 'https://example.org/new' }, duplicateRecords).map((event) => event.slug), ['festyn-publiczny']);
 assert.deepEqual(findEventDuplicates({ title: 'Inna nazwa', startDate: '2027-12-13', sourceUrl: 'https://example.org/inny/?ref=feed' }, duplicateRecords).map((event) => event.slug), ['inny-dzien']);
 assert.deepEqual(findEventDuplicates({ title: 'Brak daty', sourceUrl: 'https://example.org/new' }, duplicateRecords), []);
+
+const savedPreset = saveSearchPreset('  Bezpłatne koncerty  ', { q: 'koncert', cena: 'free', nieznany: 'ignored' });
+assert.equal(savedPreset.ok, true);
+assert.deepEqual(getSavedSearches()[0].params, { q: 'koncert', cena: 'free' });
+assert.equal(saveSearchPreset('bezpłatne koncerty', { q: 'teatr' }).replaced, true);
+assert.equal(getSavedSearches().length, 1);
+for (let index = 0; index < 7; index += 1) assert.equal(saveSearchPreset(`Zestaw ${index}`, {}).ok, true);
+assert.equal(saveSearchPreset('Nadmiar', {}).reason, 'limit');
+assert.equal(removeSearchPreset(getSavedSearches()[0].id), true);
+assert.equal(getSavedSearches().length, 7);
+assert.deepEqual(sortEvents([{ slug: 'older', verifiedAt: '2026-01-01', startDate: '2027-01-02' }, { slug: 'newer', verifiedAt: '2026-02-01', startDate: '2027-01-03' }], 'zweryfikowane').map((event) => event.slug), ['newer', 'older']);
 
 const allDay = {
   slug: 'jarmark-pl',

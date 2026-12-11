@@ -15,6 +15,7 @@ import {
   haversineKm,
 } from './format.js';
 import { getFavorites, getDrafts } from './store.js';
+import { freshnessInfo } from './freshness.js';
 import { assetRoot } from './dom.js';
 
 const state = {
@@ -179,6 +180,8 @@ export function sortEvents(items, sort = 'najblizsze', archive = false) {
   switch (sort) {
     case 'dodane':
       return copy.sort((a, b) => String(b.publishedAt || '').localeCompare(String(a.publishedAt || '')));
+    case 'zweryfikowane':
+      return copy.sort((a, b) => String(b.verifiedAt || '').localeCompare(String(a.verifiedAt || '')) || String(a.startDate).localeCompare(String(b.startDate)));
     case 'polecane':
       return copy.sort(
         (a, b) =>
@@ -256,6 +259,7 @@ export function queryEvents(params = {}, options = {}) {
     if (params.cena === 'paid' && event.isFree === true) return false;
     if (params.rodzinne === '1' && !event.familyFriendly) return false;
     if (params.ulubione === '1' && !favorites.includes(event.slug)) return false;
+    if (params.aktualne === '1' && !['fresh', 'recent'].includes(freshnessInfo(event, today).state)) return false;
     if (range && !overlaps(event, range)) return false;
     if (q && !event.searchText.includes(q)) return false;
     return true;
@@ -407,6 +411,7 @@ export function filterSummary(params) {
   if (params.cena === 'paid') parts.push('Płatne');
   if (params.rodzinne === '1') parts.push('Rodzinne');
   if (params.ulubione === '1') parts.push('Moje ulubione');
+  if (params.aktualne === '1') parts.push('Sprawdzone w ciągu 30 dni');
   return parts;
 }
 
@@ -419,6 +424,7 @@ export function hasActiveFilters(params) {
       params.cena ||
       params.rodzinne ||
       params.ulubione ||
+      params.aktualne ||
       params.od ||
       params.do,
   );
