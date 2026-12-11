@@ -1,5 +1,5 @@
 /**
- * KOCIEWIE LIVE — panel wyglądu: 9 układów × 7 motywów.
+ * KOCIEWIE LIVE — panel wyglądu: 10 układów × 7 motywów.
  * Miniatury układów są rysowane jako lekkie wireframe SVG (nie zrzuty ekranu),
  * a wybór zapisuje się natychmiast w localStorage. Panel jest dostępny
  * z dyskretnego przycisku w prawym dolnym rogu oraz z menu mobilnego.
@@ -163,6 +163,17 @@ const THUMBS = {
     <rect x="14" y="83" width="42" height="3" ${line}/>
     <rect x="62" y="83" width="42" height="3" ${line}/>
   `),
+  'slider-center-stage': frame(`
+    <rect x="0" y="0" width="160" height="100" ${alt}/>
+    <rect x="0" y="0" width="160" height="12" ${surface}/>
+    <rect x="8" y="4" width="26" height="4" ${ink(0.35)}/>
+    <rect x="52" y="18" width="56" height="6" ${ink(0.7)}/>
+    <rect x="60" y="28" width="40" height="3" ${ink(0.25)}/>
+    <rect x="12" y="38" width="136" height="42" rx="4" style="fill:var(--text);opacity:.72"/>
+    <rect x="62" y="53" width="36" height="5" ${surface}/>
+    <rect x="70" y="62" width="20" height="4" rx="2" ${accent}/>
+    <rect x="42" y="86" width="76" height="5" rx="2" ${accentSoft}/>
+  `),
   'dynamic-discovery': frame(`
     <rect x="0" y="0" width="160" height="14" ${surface}/>
     <rect x="6" y="4" width="12" height="6" rx="3" ${accent}/>
@@ -190,7 +201,7 @@ function layoutOptions() {
   return LAYOUTS.map(
     (layout, index) => `<button type="button" class="layout-option" data-layout-option="${layout.id}" aria-pressed="${layout.id === current}">
       <span class="layout-option__thumb">${THUMBS[layout.id] || THUMBS[DEFAULT_LAYOUT]}</span>
-      <span class="layout-option__name"><span class="layout-option__index">0${index + 1}</span>${esc(layout.name)}<span class="layout-option__check">${icon('check')}</span></span>
+      <span class="layout-option__name"><span class="layout-option__index">${String(index + 1).padStart(2, '0')}</span>${esc(layout.name)}<span class="layout-option__check">${icon('check')}</span></span>
     </button>`,
   ).join('');
 }
@@ -217,7 +228,7 @@ function themeOptions() {
 export function renderCustomizer() {
   const layout = LAYOUTS.find((item) => item.id === getLayout());
   const theme = THEMES.find((item) => item.id === getTheme());
-  return `<button type="button" class="design-fab" id="designFab" aria-haspopup="dialog" aria-controls="designPanel" aria-expanded="false" aria-label="Otwórz panel wyglądu: 9 układów i 7 motywów">
+  return `<button type="button" class="design-fab" id="designFab" aria-haspopup="dialog" aria-controls="designPanel" aria-expanded="false" aria-label="Otwórz panel wyglądu: 10 układów i 7 motywów">
       ${icon('sliders')}
       <span class="design-fab__label">Wygląd · ${esc(layout?.short || '')} / ${esc(theme?.name || '')}</span>
     </button>
@@ -225,7 +236,7 @@ export function renderCustomizer() {
       <div class="design-panel__head">
         <div>
           <span class="eyebrow eyebrow--plain">Studio wyglądu</span>
-          <h2 id="designTitle">9 układów × 7 motywów</h2>
+          <h2 id="designTitle">10 układów × 7 motywów</h2>
           <p>Personalizujesz wyłącznie wygląd — dane wydarzeń pozostają te same.</p>
         </div>
         <button type="button" class="icon-btn" data-close-design aria-label="Zamknij panel wyglądu">${icon('close')}</button>
@@ -248,7 +259,7 @@ export function renderCustomizer() {
         <div class="design-panel__foot">
           <button type="button" class="btn btn--outline btn--block" data-reset-design ${isDefaultPreferences() ? 'disabled' : ''}>${icon('refresh')} Przywróć domyślne (Slider Showcase · Midnight)</button>
           <p class="design-panel__status">${icon('check')} Preferencje zapisują się automatycznie w tej przeglądarce (localStorage).</p>
-          <p class="design-panel__status">${icon('info')} Skróty: <kbd>Alt</kbd> + <kbd>1–9</kbd> zmiana układu, <kbd>Alt</kbd> + <kbd>T</kbd> następny motyw.</p>
+          <p class="design-panel__status">${icon('info')} Skróty: <kbd>Alt</kbd> + <kbd>1–9</kbd> układy 1–9, <kbd>Alt</kbd> + <kbd>0</kbd> ostatni układ, <kbd>Alt</kbd> + <kbd>T</kbd> następny motyw.</p>
         </div>
       </div>
     </div>`;
@@ -376,8 +387,8 @@ export function initCustomizer({ onLayoutChange } = {}) {
   document.addEventListener('keydown', (event) => {
     if (!event.altKey || event.ctrlKey || event.metaKey) return;
     const key = event.key;
-    if (/^[1-9]$/.test(key)) {
-      const layout = LAYOUTS[Number(key) - 1];
+    if (/^[0-9]$/.test(key)) {
+      const layout = LAYOUTS[key === '0' ? 9 : Number(key) - 1];
       if (layout) {
         event.preventDefault();
         setLayout(layout.id);

@@ -74,8 +74,8 @@ export function render(root, ctx) {
         </article>
         <article class="feature-card">
           <span class="feature-card__icon">${icon('layers')}</span>
-          <h3>9 układów, 7 motywów</h3>
-          <p>Ten sam zestaw wydarzeń można oglądać w ośmiu kompozycjach i siedmiu paletach. Ustawienie zapisuje się w przeglądarce i nie wymaga przeładowania.</p>
+          <h3>10 układów, 7 motywów</h3>
+          <p>Ten sam zestaw wydarzeń można oglądać w dziesięciu kompozycjach i siedmiu paletach. Dwa układy mają slider z pięcioma stylami, w tym nową, wyśrodkowaną scenę. Ustawienie zapisuje się w przeglądarce.</p>
         </article>
         <article class="feature-card">
           <span class="feature-card__icon">${icon('map')}</span>
