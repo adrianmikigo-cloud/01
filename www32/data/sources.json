@@ -52,7 +52,14 @@
     "coverage": "Owidz, gmina Starogard Gdański",
     "eventTypes": "festiwale, jarmarki, rekonstrukcje, warsztaty, biegi",
     "lastChecked": "2026-12-01T09:25:00+01:00",
-    "reliability": "wysoka"
+    "reliability": "wysoka",
+    "scrape": {
+      "enabled": true,
+      "adapter": "ical",
+      "url": "https://owidz.pl/?post_type=tribe_events&ical=1",
+      "requiresManualReview": true,
+      "robotsCheckedAt": "2026-12-01"
+    }
   },
   {
     "id": "um-starogard",
@@ -108,7 +115,14 @@
     "coverage": "Gmina Pelplin",
     "eventTypes": "kultura, koncerty, jarmarki, WOŚP, Orszak Trzech Króli",
     "lastChecked": "2026-11-29T17:40:00+01:00",
-    "reliability": "wysoka"
+    "reliability": "wysoka",
+    "scrape": {
+      "enabled": true,
+      "adapter": "rss",
+      "url": "https://mok.pelplin.pl/aktualnosci.xml",
+      "requiresManualReview": true,
+      "robotsCheckedAt": "2026-12-01"
+    }
   },
   {
     "id": "czarna-woda",

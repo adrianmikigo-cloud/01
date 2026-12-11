@@ -17,3 +17,6 @@ node_modules/
 
 # Kopia źródła w katalogu zadania (oryginał jest w BielonS001/)
 /BielonS002/*_source.mp4
+
+# Niezatwierdzone kandydatury z kanałów RSS/iCal (lokalna kolejka redakcyjna)
+/www32/data/scrape-inbox/

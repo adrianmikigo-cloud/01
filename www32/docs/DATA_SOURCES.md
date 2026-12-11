@@ -54,6 +54,10 @@ i są oznaczone jako źródło pośrednie (`ograniczone-zrodla-zewnetrzne`).
 
 ## Ograniczenia
 
-- Dane to migawka z 2026-12-01, bez automatycznej synchronizacji.
+- Dane główne są migawką; scraper zbiera wyłącznie kanały jawnie skonfigurowane w `sources.json` (obecnie iCal Owidz i RSS MOK Pelplin).
+- Uruchom `node www32/scripts/scrape-feeds.mjs` albo ogranicz pobranie do źródła: `--source owidz` / `--source mok-pelplin`.
+- Kandydaci zapisują się do `www32/data/scrape-inbox/latest.json`, katalog jest ignorowany przez Git i nie trafia do Pages. Każdy wpis ma status `pending`; wymagane są kontrola daty, miejsca, źródła i ewentualna deduplikacja przed ręcznym przeniesieniem do `events.json`.
+- Scraper sprawdza `robots.txt`, ogranicza zapytania do HTTPS i hosta danego źródła, ma timeout oraz limit odpowiedzi 4 MiB. Nie omija WAF, nie pobiera stron blokujących automatyczny dostęp i nie publikuje danych automatycznie.
+- Parsery można testować offline: `node www32/scripts/test-scrape-feeds.mjs`.
 - Panel redakcyjny zapisuje szkice w `localStorage` — nie publikuje ich.
 - Publikacja wymaga uprawnień do repozytorium GitHub; w kodzie nie ma żadnych sekretów.
