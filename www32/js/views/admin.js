@@ -179,10 +179,14 @@ export function render(root, ctx) {
             <div class="section-head__text">
               <span class="eyebrow">Zbieranie kandydatów</span>
               <h2 id="scraperTitle">Zbieraj kandydatów z RSS i iCalendar</h2>
-              <p>Na stronie statycznej pobieranie uruchamia się lokalnie w repozytorium — przeglądarka nie odpytuje obcych serwisów. Scraper respektuje robots.txt, pobiera tylko skonfigurowane kanały Owidza i MOK Pelplin, a wyniki zapisuje jako niepubliczne szkice do ręcznego sprawdzenia.</p>
-              <pre><code>node www32/scripts/scrape-feeds.mjs
-node www32/scripts/scrape-feeds.mjs --source owidz</code></pre>
-              <p>Wynik trafia do <code>www32/data/scrape-inbox/latest.json</code> (plik lokalny, ignorowany przez Git). Kandydaci nie są publikowani automatycznie.</p>
+              <p>Nie masz lokalnego terminala? Uruchom scraper z poziomu GitHuba. Pobiera tylko skonfigurowane kanały Owidza i MOK Pelplin, respektuje robots.txt i nie publikuje kandydatów automatycznie.</p>
+              <div class="scrape-github-run">
+                <a class="btn btn--primary" href="${esc(`${repoUrl}/actions/workflows/scrape-feeds.yml`)}" target="_blank" rel="noopener noreferrer">${icon('github')} Otwórz scraper w GitHub Actions ${icon('external')}</a>
+                <ol><li>Kliknij <strong>Run workflow</strong> i wybierz źródło.</li><li>Po zakończeniu otwórz artefakt <code>scrape-inbox-latest</code> i pobierz ZIP.</li><li>Rozpakuj <code>latest.json</code>, a następnie wczytaj go w <a href="${link('/moderacja')}">widoku moderacji</a>.</li></ol>
+              </div>
+              <details class="scrape-local-run"><summary>Alternatywnie: uruchom lokalnie</summary><pre><code>node www32/scripts/scrape-feeds.mjs
+node www32/scripts/scrape-feeds.mjs --source owidz</code></pre><p>Wynik trafia do <code>www32/data/scrape-inbox/latest.json</code>.</p></details>
+              <p>Decyzje i import działają w tej przeglądarce. Scraper działa w osobnym, ręcznie uruchamianym zadaniu GitHub Actions.</p>
             </div>
           </div>
         </section>
