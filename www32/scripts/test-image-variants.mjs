@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { picture } from '../js/components/cards.js';
+import { categoryTile, picture } from '../js/components/cards.js';
 
 const image = {
   jpg: 'assets/images/jpg/starogard-rynek-ratusz.jpg',
@@ -31,4 +31,26 @@ const subpage = picture(image, 'Rynek i ratusz');
 assert.match(subpage, /srcset="\.\.\/assets\/thumbs\/images\/jpg\/starogard-rynek-ratusz\.jpg 512w/);
 assert.match(subpage, /src="\.\.\/assets\/images\/jpg\/starogard-rynek-ratusz\.jpg"/);
 
+// Okładki kategorii (keyframe panorama) — bez tekstu, etykieta pozostaje w HTML.
+const category = {
+  id: 'kultura',
+  name: 'KULTURA',
+  label: 'Kultura',
+  icon: 'landmark',
+  color: '#8b5cf6',
+  cover: 'assets/covers/kultura/kultura-cover.webp',
+};
+const tile = categoryTile(category, 19);
+assert.match(tile, /class="cat-tile"/);
+assert.match(tile, /<span class="cat-tile__media" aria-hidden="true"><picture>/);
+assert.match(tile, /<source type="image\/avif" srcset="[^"]*assets\/covers\/kultura\/kultura-cover\.avif">/);
+assert.match(tile, /<img src="[^"]*assets\/covers\/kultura\/kultura-cover\.webp" alt=""/);
+assert.match(tile, /aria-hidden="true"[^>]*><picture>/);
+assert.doesNotMatch(tile, /assets\/covers\/kultura\/kultura-keyframe-label/);
+
+// Bez pola cover użyty jest domyślny wzorzec ścieżki.
+const fallback = categoryTile({ ...category, cover: undefined }, 0);
+assert.match(fallback, /assets\/covers\/kultura\/kultura-cover\.webp/);
+
 console.log('OK: picture() łączy miniatury, wersję większą i oryginał (srcset + sizes).');
+console.log('OK: kafel kategorii zawiera okładkę keyframe z WebP/AVIF (bez tekstu w obrazie).');

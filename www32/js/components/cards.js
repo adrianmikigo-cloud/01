@@ -221,8 +221,24 @@ export function miniEvent(event, { withTime = true, dot = true } = {}) {
   </a>`;
 }
 
+/**
+ * Okładka kategorii (keyframe panorama) jako <picture> z WebP i AVIF.
+ * Ścieżka pochodzi z pola `cover` w data/categories.json; na stronach
+ * podstron używany jest prefiks ../ przez assetRoot().
+ */
+function categoryCover(category) {
+  const cover = category.cover || `assets/covers/${category.id}/${category.id}-cover.webp`;
+  const base = String(cover).replace(/\.webp$/, '');
+  const prefix = root();
+  return `<picture>
+    <source type="image/avif" srcset="${esc(prefix + base + '.avif')}">
+    <img src="${esc(prefix + base + '.webp')}" alt="" loading="lazy" decoding="async" sizes="(max-width: 640px) 46vw, 20vw">
+  </picture>`;
+}
+
 export function categoryTile(category, count = 0) {
   return `<a class="cat-tile" href="${href(`/wydarzenia?kategoria=${encodeURIComponent(category.id)}`)}" style="--cat-color:${esc(category.color)}">
+    <span class="cat-tile__media" aria-hidden="true">${categoryCover(category)}</span>
     <span class="cat-tile__icon">${icon(category.icon)}</span>
     <span class="cat-tile__name">${esc(category.label || category.name)}</span>
     <span class="cat-tile__count">${count} ${count === 1 ? 'wydarzenie' : 'wydarzeń'}</span>

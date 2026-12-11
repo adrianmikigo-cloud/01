@@ -5,7 +5,7 @@
  * Kod wyjścia 1 = znaleziono błędy blokujące publikację.
  */
 
-import { readFile } from 'node:fs/promises';
+import { access, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -28,6 +28,22 @@ const locIds = new Set(locations.map((location) => location.id));
 const sourceNames = new Set(sources.map((source) => source.name));
 const normaliseName = (value = '') => String(value).toLowerCase().replace(/\(.*?\)/g, '').replace(/[^a-z0-9ąćęłńóśźż]+/g, ' ').trim();
 const sourceNamesNormalised = [...sourceNames].map(normaliseName);
+for (const [index, category] of categories.entries()) {
+  if (category.cover) {
+    const where = `categories[${index}] (${category.id})`;
+    const cover = category.cover;
+    if (!cover.startsWith('assets/covers/')) {
+      errors.push(`${where}: cover musi zaczynać się od assets/covers/`);
+    } else {
+      try {
+        await access(path.join(root, cover));
+      } catch {
+        errors.push(`${where}: brak pliku okładki ${cover}`);
+      }
+    }
+  }
+}
+
 const ids = new Set();
 const slugs = new Set();
 const isoDate = /^\d{4}-\d{2}-\d{2}$/;
