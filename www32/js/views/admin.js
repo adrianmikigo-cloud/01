@@ -66,11 +66,91 @@ function draftCard(draft) {
   </article>`;
 }
 
+const SCRAPE_REVIEW_KEY = 'kl_scrape_review_v1';
+const SCRAPE_FILTERS = [
+  { id: 'pending', label: 'Do sprawdzenia' },
+  { id: 'approved', label: 'Zaakceptowane' },
+  { id: 'rejected', label: 'Odrzucone' },
+  { id: 'all', label: 'Wszystkie' },
+];
+
+function loadScrapeQueue() {
+  try {
+    const parsed = JSON.parse(localStorage.getItem(SCRAPE_REVIEW_KEY) || '[]');
+    if (!Array.isArray(parsed)) return [];
+    const safe = normaliseScrapeQueue({ candidates: parsed });
+    return safe.map((candidate, index) => ({
+      ...candidate,
+      reviewStatus: ['pending', 'approved', 'rejected'].includes(parsed[index]?.reviewStatus) ? parsed[index].reviewStatus : 'pending',
+    }));
+  } catch { return []; }
+}
+
+function saveScrapeQueue(candidates) {
+  try { localStorage.setItem(SCRAPE_REVIEW_KEY, JSON.stringify(candidates.slice(0, 500))); return true; }
+  catch { return false; }
+}
+
+function normaliseScrapeQueue(payload) {
+  if (!payload || !Array.isArray(payload.candidates)) throw new Error('W pliku nie ma tablicy candidates.');
+  return payload.candidates.slice(0, 500).map((item, index) => {
+    if (!item || typeof item !== 'object') throw new Error(`Kandydat ${index + 1} ma nieprawidłowy format.`);
+    const candidateId = String(item.candidateId || '').trim();
+    const title = String(item.title || '').trim();
+    let sourceUrl = '';
+    try {
+      const parsed = new URL(String(item.sourceUrl || ''));
+      if (parsed.protocol === 'https:') sourceUrl = parsed.href;
+    } catch { /* wymagany link HTTPS do ogłoszenia */ }
+    if (!candidateId || !title || !sourceUrl) throw new Error(`Kandydat ${index + 1} wymaga identyfikatora, tytułu i linku HTTPS.`);
+    return {
+      candidateId,
+      title: title.slice(0, 300),
+      sourceId: String(item.sourceId || '').slice(0, 100),
+      sourceName: String(item.sourceName || 'Nieznane źródło').slice(0, 180),
+      sourceUrl,
+      description: String(item.description || '').slice(0, 1600),
+      startDate: String(item.startDate || '').slice(0, 40),
+      startTime: String(item.startTime || '').slice(0, 20),
+      endDate: String(item.endDate || '').slice(0, 40),
+      endTime: String(item.endTime || '').slice(0, 20),
+      publishedAt: String(item.publishedAt || '').slice(0, 50),
+      venue: String(item.venue || '').slice(0, 240),
+      missing: Array.isArray(item.missing) ? item.missing.slice(0, 20).map((value) => String(value).slice(0, 80)) : [],
+      isDemo: item.isDemo === true,
+      reviewStatus: 'pending',
+    };
+  });
+}
+
+function scrapeReviewCard(candidate) {
+  const labels = { pending: 'Do sprawdzenia', approved: 'Zaakceptowane', rejected: 'Odrzucone' };
+  const date = [candidate.startDate, candidate.startTime].filter(Boolean).join(' · ');
+  return `<article class="scrape-review-card" data-review-card>
+    <div class="scrape-review-card__top">
+      <span class="scrape-review-status scrape-review-status--${candidate.reviewStatus}">${labels[candidate.reviewStatus] || labels.pending}</span>
+      ${candidate.isDemo ? '<span class="scrape-demo-badge">TRYB TESTOWY · DANE FIKCYJNE</span>' : ''}
+      ${date ? `<time>${esc(date)}</time>` : '<span class="scrape-missing-date">Brak daty wydarzenia</span>'}
+    </div>
+    <h3>${esc(candidate.title)}</h3>
+    <p class="scrape-review-card__source">${esc(candidate.sourceName)}${candidate.venue ? ` · ${esc(candidate.venue)}` : ''}</p>
+    ${candidate.description ? `<p class="scrape-review-card__description">${esc(candidate.description)}</p>` : ''}
+    ${candidate.missing.length ? `<p class="scrape-review-card__missing">Do uzupełnienia: ${candidate.missing.map(esc).join(' · ')}</p>` : ''}
+    <div class="scrape-review-card__actions">
+      <a class="btn btn--ghost btn--sm" href="${esc(candidate.sourceUrl)}" target="_blank" rel="noopener noreferrer">Otwórz źródło ${icon('external')}</a>
+      <button class="btn btn--outline btn--sm" type="button" data-review-candidate="${esc(candidate.candidateId)}" data-review-action="approved">${icon('check')} Akceptuj do redakcji</button>
+      <button class="btn btn--ghost btn--sm" type="button" data-review-candidate="${esc(candidate.candidateId)}" data-review-action="rejected">${icon('close')} Odrzuć</button>
+    </div>
+  </article>`;
+}
+
 export function render(root, ctx) {
   const config = getConfig();
   const repoUrl = config.repoUrl || '';
   const health = healthChecks();
   const drafts = getDrafts();
+  let scrapeCandidates = loadScrapeQueue();
+  let scrapeFilter = 'pending';
   const page = document.createElement('div');
   page.className = 'view view--admin';
   root.replaceChildren(page);
@@ -104,6 +184,34 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre>
               <p>Wynik trafia do <code>www32/data/scrape-inbox/latest.json</code> (plik lokalny, ignorowany przez Git). Kandydaci nie są publikowani automatycznie.</p>
             </div>
           </div>
+        </section>
+
+        <section class="admin-section" aria-labelledby="scrapeReviewTitle">
+          <div class="section-head section-head--compact">
+            <div class="section-head__text">
+              <span class="eyebrow">Kolejka · lokalnie w tej przeglądarce</span>
+              <h2 id="scrapeReviewTitle">Przegląd kandydatów</h2>
+              <p>Zaakceptowanie oznacza „przekaż do dalszej redakcji”, nie publikację. Zaimportowane teksty są traktowane jako niezweryfikowane.</p>
+            </div>
+          </div>
+          <div class="scrape-import" data-scrape-drop>
+            <div class="scrape-import__icon">${icon('upload')}</div>
+            <div><strong>Wczytaj plik latest.json</strong><p>Upuść plik z kolejką albo wybierz go z urządzenia. Wczytanie nie wysyła danych na serwer.</p></div>
+            <label class="btn btn--outline btn--sm">Wybierz plik<input class="visually-hidden" type="file" accept="application/json,.json" data-scrape-file aria-label="Wybierz plik JSON kolejki scrapera"></label>
+          </div>
+          <div class="scrape-review-toolbar">
+            <div class="scrape-review-filters" role="group" aria-label="Filtruj kolejkę kandydatów">
+              ${SCRAPE_FILTERS.map((filter) => `<button type="button" class="scrape-filter" data-scrape-filter="${filter.id}" aria-pressed="${filter.id === scrapeFilter}">${esc(filter.label)} <b data-scrape-count="${filter.id}">${filter.id === 'all' ? scrapeCandidates.length : scrapeCandidates.filter((item) => item.reviewStatus === filter.id).length}</b></button>`).join('')}
+            </div>
+            <div class="scrape-review-toolbar__actions">
+              <button class="btn btn--outline btn--sm" type="button" data-export-approved ${scrapeCandidates.some((item) => item.reviewStatus === 'approved' && !item.isDemo) ? '' : 'disabled'}>${icon('download')} Eksport zaakceptowanych</button>
+              <button class="btn btn--ghost btn--sm" type="button" data-load-scrape-demo>${icon('sparkles')} Dane testowe</button>
+            </div>
+          </div>
+          <div class="scrape-review-list" data-scrape-review-list aria-live="polite">
+            ${scrapeCandidates.filter((item) => scrapeFilter === 'all' || item.reviewStatus === scrapeFilter).map(scrapeReviewCard).join('') || '<div class="scrape-review-empty"><strong>Brak kandydatów w tym widoku</strong><span>Wczytaj kolejkę albo dodaj fikcyjne dane testowe. Decyzje zostają zapisane tylko lokalnie.</span></div>'}
+          </div>
+          <p class="detail-note">Statusy zapisują się w localStorage tej przeglądarki. Eksport nie dodaje wydarzeń do <code>events.json</code>.</p>
         </section>
 
         <section class="admin-section" aria-labelledby="newEventTitle">
@@ -205,7 +313,7 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre>
           <ul class="admin-limits">
             <li>Nie publikuje zmian samodzielnie — wymaga commita do repozytorium.</li>
             <li>Nie wysyła e-maili, nie ma bazy użytkowników ani haseł.</li>
-            <li>Nie pobiera danych ze źródeł w czasie rzeczywistym. Odświeżanie to ręczna migracja/uzupełnienie.</li>
+            <li>Nie synchronizuje bazy live. Scraper uruchamiasz ręcznie, a każdy wynik przechodzi przez lokalną kolejkę i redakcję.</li>
             <li>Nie generuje nowych plików statycznych wydarzeń — robi to skrypt <code>scripts/build-pages.mjs</code> przy publikacji.</li>
             <li>Nie zastępuje weryfikacji prawnej (prawa do zdjęć, RODO).</li>
           </ul>
@@ -263,6 +371,71 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre>
       if (actions) actions.innerHTML = `<button class="btn btn--outline btn--sm" type="button" data-export-drafts>${icon('download')} Eksportuj wszystkie</button>`;
     }
   };
+
+  const refreshScrapeReview = () => {
+    for (const filter of SCRAPE_FILTERS) {
+      const count = filter.id === 'all' ? scrapeCandidates.length : scrapeCandidates.filter((item) => item.reviewStatus === filter.id).length;
+      const countNode = page.querySelector(`[data-scrape-count="${filter.id}"]`);
+      if (countNode) countNode.textContent = count;
+      page.querySelector(`[data-scrape-filter="${filter.id}"]`)?.setAttribute('aria-pressed', String(scrapeFilter === filter.id));
+    }
+    const visible = scrapeCandidates.filter((item) => scrapeFilter === 'all' || item.reviewStatus === scrapeFilter);
+    page.querySelector('[data-scrape-review-list]').innerHTML = visible.map(scrapeReviewCard).join('') || '<div class="scrape-review-empty"><strong>Brak kandydatów w tym widoku</strong><span>Wczytaj kolejkę albo dodaj fikcyjne dane testowe. Decyzje zostają zapisane tylko lokalnie.</span></div>';
+    page.querySelector('[data-export-approved]').disabled = !scrapeCandidates.some((item) => item.reviewStatus === 'approved' && !item.isDemo);
+    refreshReveals(page.querySelector('[data-scrape-review-list]'));
+  };
+
+  const mergeScrapeQueue = (incoming) => {
+    const existing = new Map(scrapeCandidates.map((item) => [item.candidateId, item]));
+    for (const candidate of incoming) {
+      const previous = existing.get(candidate.candidateId);
+      existing.set(candidate.candidateId, { ...candidate, reviewStatus: previous?.reviewStatus || 'pending' });
+    }
+    scrapeCandidates = [...existing.values()].slice(-500);
+    const saved = saveScrapeQueue(scrapeCandidates);
+    refreshScrapeReview();
+    toast(saved ? `Wczytano kolejkę. Kandydatów: ${scrapeCandidates.length}.` : 'Kolejkę wczytano, ale przeglądarka nie pozwoliła zapisać jej lokalnie.', { type: saved ? 'success' : 'error' });
+  };
+
+  const demoCandidates = () => [
+    {
+      candidateId: 'demo:pelplin-warsztaty-ceramiczne', sourceId: 'demo', sourceName: '[PRÓBA] Fikcyjne źródło testowe',
+      title: '[TEST] Warsztaty ceramiczne w Pelplinie', description: 'To przykładowy, fikcyjny rekord do sprawdzenia panelu. Nie jest prawdziwym wydarzeniem.',
+      sourceUrl: 'https://example.org/test/warsztaty-ceramiczne', startDate: '2027-02-14', startTime: '12:00',
+      venue: 'Miejsce przykładowe', missing: ['kategoria', 'zdjęcie', 'organizator'], isDemo: true, reviewStatus: 'pending',
+    },
+    {
+      candidateId: 'demo:owidz-koncert', sourceId: 'demo', sourceName: '[PRÓBA] Fikcyjne źródło testowe',
+      title: '[TEST] Koncert zimowy w Owidzu', description: 'Drugi fikcyjny rekord do testowania akceptacji i odrzucania kandydatów.',
+      sourceUrl: 'https://example.org/test/koncert-zimowy', startDate: '', startTime: '',
+      venue: '', missing: ['data', 'miejsce', 'kategoria', 'zdjęcie'], isDemo: true, reviewStatus: 'pending',
+    },
+  ];
+
+  const readScrapeFile = async (file) => {
+    if (!file) return;
+    if (file.size > 5 * 1024 * 1024) { toast('Plik kolejki przekracza limit 5 MiB.', { type: 'error' }); return; }
+    try {
+      const payload = JSON.parse(await file.text());
+      mergeScrapeQueue(normaliseScrapeQueue(payload));
+    } catch (error) {
+      toast(`Nie udało się wczytać kolejki: ${error.message}`, { type: 'error' });
+    }
+  };
+
+  const scrapeFileInput = page.querySelector('[data-scrape-file]');
+  scrapeFileInput.addEventListener('change', () => {
+    readScrapeFile(scrapeFileInput.files?.[0]);
+    scrapeFileInput.value = '';
+  });
+  const dropZone = page.querySelector('[data-scrape-drop]');
+  dropZone.addEventListener('dragover', (event) => { event.preventDefault(); dropZone.classList.add('is-dragging'); });
+  dropZone.addEventListener('dragleave', (event) => { if (!dropZone.contains(event.relatedTarget)) dropZone.classList.remove('is-dragging'); });
+  dropZone.addEventListener('drop', (event) => {
+    event.preventDefault();
+    dropZone.classList.remove('is-dragging');
+    readScrapeFile(event.dataTransfer?.files?.[0]);
+  });
 
   form.addEventListener('submit', (event) => {
     event.preventDefault();
@@ -345,6 +518,40 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre>
   });
 
   page.addEventListener('click', async (event) => {
+    const reviewButton = event.target.closest('[data-review-candidate]');
+    if (reviewButton) {
+      const item = scrapeCandidates.find((candidate) => candidate.candidateId === reviewButton.dataset.reviewCandidate);
+      if (!item) return;
+      item.reviewStatus = reviewButton.dataset.reviewAction === 'approved' ? 'approved' : 'rejected';
+      saveScrapeQueue(scrapeCandidates);
+      refreshScrapeReview();
+      toast(item.isDemo ? 'Zapisano decyzję dla fikcyjnego przykładu testowego.' : 'Decyzja zapisana lokalnie; to nie publikuje wydarzenia.');
+      return;
+    }
+
+    const filterButton = event.target.closest('[data-scrape-filter]');
+    if (filterButton) {
+      scrapeFilter = filterButton.dataset.scrapeFilter;
+      refreshScrapeReview();
+      return;
+    }
+
+    if (event.target.closest('[data-load-scrape-demo]')) {
+      mergeScrapeQueue(demoCandidates());
+      return;
+    }
+
+    if (event.target.closest('[data-export-approved]')) {
+      const accepted = scrapeCandidates.filter((item) => item.reviewStatus === 'approved' && !item.isDemo);
+      if (!accepted.length) {
+        toast('Brak zaakceptowanych kandydatów produkcyjnych do eksportu.', { type: 'error' });
+        return;
+      }
+      downloadFile('kociewie-kandydaci-do-redakcji.json', JSON.stringify({ exportedAt: new Date().toISOString(), reviewRequired: true, candidates: accepted }, null, 2), 'application/json');
+      toast(`Wyeksportowano ${accepted.length} kandydatów do dalszej redakcji.`);
+      return;
+    }
+
     const copyButton = event.target.closest('[data-copy-draft]');
     if (copyButton) {
       const slug = copyButton.dataset.copyDraft;
