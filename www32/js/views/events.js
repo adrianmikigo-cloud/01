@@ -46,7 +46,7 @@ function sanitize(params) {
   if (clean.cena && !['free', 'paid'].includes(clean.cena)) delete clean.cena;
   if (clean.rodzinne && clean.rodzinne !== '1') delete clean.rodzinne;
   if (clean.ulubione && clean.ulubione !== '1') delete clean.ulubione;
-  if (clean.widok && !['siatka', 'lista'].includes(clean.widok)) delete clean.widok;
+  if (clean.widok && !['siatka', 'lista', 'czas'].includes(clean.widok)) delete clean.widok;
   if (clean.data && !DATE_PRESETS.some((preset) => preset.id === clean.data)) delete clean.data;
   if (clean.data !== 'custom') {
     delete clean.od;
@@ -57,6 +57,23 @@ function sanitize(params) {
     delete clean.do;
   }
   return clean;
+}
+
+function timelineMarkup(items, shown) {
+  const chronological = [...items].sort((a, b) => `${a.startDate}T${a.startTime || '00:00'}`.localeCompare(`${b.startDate}T${b.startTime || '00:00'}`));
+  const visible = chronological.slice(0, shown);
+  const groups = new Map();
+  visible.forEach((event) => {
+    const day = event.startDate || 'unknown';
+    if (!groups.has(day)) groups.set(day, []);
+    groups.get(day).push(event);
+  });
+  return `<div class="events-timeline" aria-label="Wydarzenia uporządkowane według dnia">
+    ${[...groups.entries()].map(([day, events]) => `<section class="events-timeline__day" aria-labelledby="timeline-${day}">
+      <header class="events-timeline__date" id="timeline-${day}"><span>${day === 'unknown' ? 'Termin niepodany' : esc(formatDate(day, 'long'))}</span><b>${events.length}</b></header>
+      <div class="events-timeline__items">${events.map((event) => eventRow(event)).join('')}</div>
+    </section>`).join('')}
+  </div>`;
 }
 
 function resultsMarkup(items, params, shown) {
@@ -74,10 +91,13 @@ function resultsMarkup(items, params, shown) {
   }
 
   const visible = items.slice(0, shown);
+  const isTimeline = params.widok === 'czas';
   const isList = params.widok === 'lista';
-  const cards = isList
-    ? `<div class="card-list card-list--results">${visible.map((event) => eventRow(event)).join('')}</div>`
-    : `<div class="card-grid card-grid--3 results-grid">${visible.map((event, index) => eventCard(event, { eager: index < 3 })).join('')}</div>`;
+  const cards = isTimeline
+    ? timelineMarkup(items, shown)
+    : isList
+      ? `<div class="card-list card-list--results">${visible.map((event) => eventRow(event)).join('')}</div>`
+      : `<div class="card-grid card-grid--3 results-grid">${visible.map((event, index) => eventCard(event, { eager: index < 3 })).join('')}</div>`;
 
   const more = items.length > visible.length
     ? `<div class="results-more"><button class="btn btn--outline" type="button" data-load-more>Pokaż więcej (${items.length - visible.length}) ${icon('chevron-down')}</button></div>`
@@ -128,8 +148,9 @@ function toolbar(params, total, shown) {
       <button class="btn btn--ghost btn--sm" type="button" data-copy-results aria-label="Skopiuj link do tych wyników">${icon('link')} Link</button>
       <button class="btn btn--ghost btn--sm" type="button" data-export-results ${total ? '' : 'disabled'} aria-label="Pobierz pasujące wydarzenia jako plik ICS">${icon('calendar-plus')} ICS</button>
       <div class="segmented" role="group" aria-label="Widok wyników">
-        <button type="button" class="segmented__btn ${params.widok !== 'lista' ? 'is-active' : ''}" data-view-toggle="siatka" aria-pressed="${params.widok !== 'lista'}">${icon('grid')}<span class="sr-only">Siatka</span></button>
-        <button type="button" class="segmented__btn ${params.widok === 'lista' ? 'is-active' : ''}" data-view-toggle="lista" aria-pressed="${params.widok === 'lista'}">${icon('list')}<span class="sr-only">Lista</span></button>
+        <button type="button" class="segmented__btn ${!params.widok || params.widok === 'siatka' ? 'is-active' : ''}" data-view-toggle="siatka" aria-pressed="${!params.widok || params.widok === 'siatka'}" aria-label="Widok siatki">${icon('grid')}<span class="sr-only">Siatka</span></button>
+        <button type="button" class="segmented__btn ${params.widok === 'lista' ? 'is-active' : ''}" data-view-toggle="lista" aria-pressed="${params.widok === 'lista'}" aria-label="Widok listy">${icon('list')}<span class="sr-only">Lista</span></button>
+        <button type="button" class="segmented__btn ${params.widok === 'czas' ? 'is-active' : ''}" data-view-toggle="czas" aria-pressed="${params.widok === 'czas'}" aria-label="Widok osi czasu">${icon('clock')}<span class="sr-only">Oś czasu</span></button>
       </div>
       <label class="sort-control">
         <span class="sr-only">Sortowanie</span>
@@ -154,7 +175,8 @@ function resultsArea(params, shown) {
 }
 
 export function render(root, ctx) {
-  const params = sanitize({ sort: 'najblizsze', ...ctx.params });
+  const routeParams = ctx.params instanceof URLSearchParams ? Object.fromEntries(ctx.params.entries()) : (ctx.params || {});
+  const params = sanitize({ sort: 'najblizsze', ...routeParams });
   let shown = PAGE_SIZE;
   const result = queryEvents(params);
 
@@ -347,7 +369,8 @@ export function render(root, ctx) {
     }
 
     if (target.matches('[data-view-toggle]')) {
-      apply({ widok: target.dataset.viewToggle === 'lista' ? 'lista' : '' }, { reset: false });
+      const view = target.dataset.viewToggle;
+      apply({ widok: view === 'siatka' ? '' : view }, { reset: false });
       return;
     }
 
