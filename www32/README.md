@@ -135,7 +135,7 @@ Kafle kategorii mają własne okładki `keyframe panorama` w `assets/covers/`
 
 ## Testy wykonane
 
-- 56 kombinacji układ × motyw (DOM/jsdom): hero, nagłówek, karty, stopka.
+- 70 kombinacji układ × motyw (DOM/jsdom): hero, nagłówek, karty, stopka.
 - 300 renderów tras układów + wszystkie 76 kart, 16 kategorii, 15 miejscowości,
   9 aktualności.
 - Interakcje: filtry, sortowanie, widok lista/siatka, „pokaż więcej”, kalendarz

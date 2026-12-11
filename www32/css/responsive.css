@@ -488,6 +488,14 @@
   .cal-cell__count {
     forced-color-adjust: none;
   }
+
+  /* Gradientowy tekst: w trybie wymuszonych kolorów przywróć widoczny tekst. */
+  .hero__accent,
+  .home-slider-hero__intro h1 span {
+    background-image: none;
+    color: CanvasText;
+    -webkit-text-fill-color: currentColor;
+  }
 }
 
 /* — Wydruk — */

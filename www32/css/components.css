@@ -7,7 +7,7 @@
    Przyciski
    -------------------------------------------------------------------------- */
 .btn {
-  --btn-bg: var(--accent);
+  --btn-bg: linear-gradient(135deg, var(--accent), var(--accent-3));
   --btn-fg: var(--on-accent);
   --btn-border: transparent;
   display: inline-flex;
@@ -44,12 +44,11 @@
 
 @media (hover: hover) and (pointer: fine) {
   .btn:hover {
-    background: var(--accent-hover);
+    background: linear-gradient(135deg, var(--accent-hover), color-mix(in srgb, var(--accent-hover) 70%, var(--accent-3)));
   }
 }
 
 .btn--primary {
-  --btn-bg: var(--accent);
   --btn-fg: var(--on-accent);
   box-shadow: 0 8px 24px -12px var(--accent);
 }
@@ -534,6 +533,7 @@
   color: var(--header-text);
   background: var(--header-bg);
   border-bottom: 1px solid var(--header-border);
+  border-image: var(--rainbow) 1;
   backdrop-filter: blur(var(--header-blur));
   -webkit-backdrop-filter: blur(var(--header-blur));
 }
@@ -614,6 +614,13 @@
   padding: 0;
 }
 
+.main-nav li:nth-child(6n + 1) { --nav-c: var(--accent); }
+.main-nav li:nth-child(6n + 2) { --nav-c: var(--accent-2); }
+.main-nav li:nth-child(6n + 3) { --nav-c: var(--accent-3); }
+.main-nav li:nth-child(6n + 4) { --nav-c: var(--success); }
+.main-nav li:nth-child(6n + 5) { --nav-c: var(--warning); }
+.main-nav li:nth-child(6n + 6) { --nav-c: var(--danger); }
+
 .main-nav a {
   position: relative;
   display: inline-flex;
@@ -629,7 +636,8 @@
 }
 
 .main-nav a[aria-current='page'] {
-  color: var(--header-text);
+  color: color-mix(in srgb, var(--nav-c, var(--accent)) 76%, var(--text));
+  background: color-mix(in srgb, var(--nav-c, var(--accent)) 12%, transparent);
 }
 
 .main-nav a[aria-current='page']::after {
@@ -640,13 +648,13 @@
   bottom: 0.1rem;
   height: 2px;
   border-radius: 2px;
-  background: var(--accent);
+  background: var(--nav-c, var(--accent));
 }
 
 @media (hover: hover) and (pointer: fine) {
-  .main-nav a:hover {
-    color: var(--accent);
-    background: var(--accent-soft);
+  .main-nav li a:hover {
+    color: color-mix(in srgb, var(--nav-c, var(--accent)) 76%, var(--text));
+    background: color-mix(in srgb, var(--nav-c, var(--accent)) 14%, transparent);
   }
 }
 
@@ -749,16 +757,25 @@
   white-space: nowrap;
 }
 
+.header-subnav a svg {
+  width: 15px;
+  height: 15px;
+  flex: none;
+  color: var(--cat-color, currentColor);
+  opacity: 0.9;
+}
+
 @media (hover: hover) and (pointer: fine) {
   .header-subnav a:hover {
     color: var(--text);
-    background: var(--accent-soft);
+    background: color-mix(in srgb, var(--cat-color, var(--accent)) 16%, transparent);
   }
 }
 
 /* — Masthead (magazyn) — */
 .masthead {
   border-bottom: 1px solid var(--header-border);
+  border-image: var(--rainbow) 1;
   background: var(--header-bg);
   backdrop-filter: blur(var(--header-blur));
 }
@@ -862,7 +879,8 @@
   width: min(92vw, 380px);
   z-index: 1100;
   background: var(--bg);
-  border-left: 1px solid var(--border);
+  border-left: 2px solid var(--border);
+  border-image: var(--rainbow-v) 1;
   padding: 1rem 1.1rem 2rem;
   display: flex;
   flex-direction: column;
@@ -907,6 +925,13 @@
   margin: 0;
 }
 
+.mobile-drawer__nav li:nth-child(6n + 1) { --nav-c: var(--accent); }
+.mobile-drawer__nav li:nth-child(6n + 2) { --nav-c: var(--accent-2); }
+.mobile-drawer__nav li:nth-child(6n + 3) { --nav-c: var(--accent-3); }
+.mobile-drawer__nav li:nth-child(6n + 4) { --nav-c: var(--success); }
+.mobile-drawer__nav li:nth-child(6n + 5) { --nav-c: var(--warning); }
+.mobile-drawer__nav li:nth-child(6n + 6) { --nav-c: var(--danger); }
+
 .mobile-drawer__nav a {
   display: flex;
   align-items: center;
@@ -919,6 +944,9 @@
   font-weight: var(--display-weight);
   text-transform: var(--display-transform);
   border-bottom: 1px solid var(--border);
+  transition:
+    color var(--dur-2) var(--ease-out),
+    background-color var(--dur-2) var(--ease-out);
 }
 
 .mobile-drawer__nav a svg {
@@ -927,8 +955,20 @@
   color: var(--text-muted);
 }
 
+.mobile-drawer__nav a:hover svg,
+.mobile-drawer__nav a[aria-current='page'] svg {
+  color: var(--nav-c, var(--accent));
+}
+
+.mobile-drawer__nav a:hover {
+  color: color-mix(in srgb, var(--nav-c, var(--accent)) 76%, var(--text));
+  background: color-mix(in srgb, var(--nav-c, var(--accent)) 14%, transparent);
+}
+
 .mobile-drawer__nav a[aria-current='page'] {
-  color: var(--accent);
+  color: color-mix(in srgb, var(--nav-c, var(--accent)) 76%, var(--text));
+  background: color-mix(in srgb, var(--nav-c, var(--accent)) 12%, transparent);
+  box-shadow: inset 3px 0 0 var(--nav-c, var(--accent));
 }
 
 .mobile-drawer__foot {
@@ -1998,8 +2038,8 @@
   gap: 0.5rem;
   padding: 0.7rem 0.95rem;
   border-radius: var(--radius-pill);
-  background: var(--text);
-  color: var(--text-invert);
+  background: linear-gradient(135deg, var(--accent), var(--accent-3));
+  color: var(--on-accent);
   font-size: var(--text-xs);
   font-weight: 700;
   box-shadow: var(--shadow-lg);
@@ -2041,7 +2081,8 @@
   display: flex;
   flex-direction: column;
   background: var(--bg);
-  border-left: 1px solid var(--border);
+  border-left: 2px solid var(--border);
+  border-image: var(--rainbow-v) 1;
   box-shadow: var(--shadow-lg);
   transform: translateX(102%);
   visibility: hidden;
@@ -2060,7 +2101,8 @@
   justify-content: space-between;
   gap: 1rem;
   padding: 1.1rem 1.15rem;
-  border-bottom: 1px solid var(--border);
+  border-bottom: 2px solid var(--border);
+  border-image: var(--rainbow) 1;
 }
 
 .design-panel__head h2 {
@@ -2414,7 +2456,8 @@
   margin-top: var(--section-space);
   background: var(--bg-deep);
   color: var(--text-invert);
-  border-top: 1px solid var(--border);
+  border-top: 3px solid var(--border);
+  border-image: var(--rainbow) 1;
 }
 
 .site-footer a {

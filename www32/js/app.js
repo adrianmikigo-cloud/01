@@ -172,6 +172,7 @@ function renderRoute(rawRoute, { resetScroll = true } = {}) {
   document.body.dataset.route = route.path || 'home';
   document.body.dataset.routeName = matched?.entry.name || 'notfound';
   document.body.dataset.view = matched?.entry.name === 'home' ? 'home' : 'page';
+  document.documentElement.dataset.view = matched?.entry.name === 'home' ? 'home' : 'page';
 
   if (resetScroll || lastPath !== route.path) {
     scrollTop(document.documentElement.dataset.initial ? 'auto' : 'auto');
