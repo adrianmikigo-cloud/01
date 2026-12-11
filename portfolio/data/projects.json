@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:07:10.488Z",
+  "generatedAt": "2026-12-11T06:18:25.524Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -6847,7 +6847,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 11,
-          "sizeKB": 259,
+          "sizeKB": 260,
           "children": [
             "base.css",
             "calendar.css",
@@ -6885,8 +6885,8 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 40,
-          "sizeKB": 379,
+          "fileCount": 41,
+          "sizeKB": 384,
           "children": [
             "app.js",
             "components",
@@ -6898,7 +6898,7 @@
           "name": "scripts/",
           "type": "dir",
           "fileCount": 6,
-          "sizeKB": 45,
+          "sizeKB": 46,
           "children": [
             "build-pages.mjs",
             "check-data.mjs",
@@ -6942,7 +6942,7 @@
         {
           "name": "README.md",
           "type": "file",
-          "sizeKB": 6
+          "sizeKB": 7
         },
         {
           "name": "robots.txt",
@@ -6963,17 +6963,17 @@
       "stats": {
         "htmlFiles": 78,
         "cssFiles": 12,
-        "jsFiles": 49,
+        "jsFiles": 50,
         "jsonFiles": 6,
-        "totalFiles": 291,
-        "totalSizeKB": 19055,
+        "totalFiles": 292,
+        "totalSizeKB": 19063,
         "subpages": 78
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-11T06:06:06Z"
+      "lastUpdated": "2026-12-11T06:17:14Z"
     },
     {
       "folder": "www33",
