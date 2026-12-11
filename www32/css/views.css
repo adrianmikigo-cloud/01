@@ -459,7 +459,7 @@
 
 .cat-slide {
   position: relative;
-  flex: 0 0 clamp(2.25rem, 38vw, 4.25rem);
+  flex: 0 0 clamp(16rem, 38vw, 26rem);
   aspect-ratio: 8 / 3;
   overflow: hidden;
   border-radius: var(--cat-radius, var(--radius-md));
@@ -507,6 +507,11 @@
   .cat-slide:hover {
     transform: translateY(-2px);
     border-color: color-mix(in srgb, var(--cat-color) 55%, var(--border));
+  }
+}
+@media (max-width: 640px) {
+  .cat-slide {
+    flex-basis: 82vw;
   }
 }
 
