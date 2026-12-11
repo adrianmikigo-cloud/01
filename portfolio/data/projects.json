@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T20:47:25.837Z",
+  "generatedAt": "2026-12-11T21:06:35.496Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7100,7 +7100,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 96 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 97 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -7300,7 +7300,7 @@
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-11T20:45:59Z"
+      "lastUpdated": "2026-12-11T21:04:19Z"
     },
     {
       "folder": "www33",
