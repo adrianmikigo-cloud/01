@@ -1,3 +1,4 @@
+import { initMenuSettings } from './menu-settings.js';
 import { playIntroSequence } from './scroll-choreography.js';
 
 const STORAGE_KEY = 'kinetic13_beta_lab_v1';
@@ -483,6 +484,7 @@ function handleOptionClick(event) {
 }
 
 function resetLab() {
+  resetMenuSettings();
   state = { ...DEFAULTS, effects: { ...DEFAULT_EFFECTS }, accessibility: { ...DEFAULTS.accessibility } };
   applyState({ announce: true });
 }
@@ -540,6 +542,7 @@ resumeMotion?.addEventListener('click', () => {
   replayButtons[0]?.focus({ preventScroll: true });
 });
 
+const resetMenuSettings = initMenuSettings();
 renderOptions();
 applyState({ persist: false });
 layoutsHost?.addEventListener('click', handleOptionClick);

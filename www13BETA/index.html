@@ -518,8 +518,22 @@
         </label>
       </section>
 
+      <section class="lab-group" data-menu-settings aria-labelledby="lab-menu-heading">
+        <div class="lab-group__heading"><span class="lab-step">05</span><div><h3 id="lab-menu-heading">Ustawienia menu</h3><p>Zmień wygląd nawigacji niezależnie od układu strony.</p></div></div>
+        <div class="lab-menu-controls">
+          <label for="lab-menu-style">Styl nawigacji</label>
+          <select id="lab-menu-style" data-menu-style-select>
+            <option value="pill">Pigułki</option>
+            <option value="underline">Podkreślenie</option>
+            <option value="plain">Proste linki</option>
+          </select>
+          <label><input type="checkbox" data-menu-compact> Kompaktowe odstępy</label>
+          <button type="button" class="btn-pill btn-pill--ghost" data-menu-reset>Przywróć domyślne menu</button>
+        </div>
+      </section>
+
       <section class="lab-group" aria-labelledby="lab-tools-heading">
-        <div class="lab-group__heading"><span class="lab-step">05</span><div><h3 id="lab-tools-heading">Tester i presety</h3><p>Porównuj, losuj i sprawdzaj warianty na różnych ekranach.</p></div></div>
+        <div class="lab-group__heading"><span class="lab-step">06</span><div><h3 id="lab-tools-heading">Tester i presety</h3><p>Porównuj, losuj i sprawdzaj warianty na różnych ekranach.</p></div></div>
         <div class="lab-tool-actions">
           <button type="button" class="lab-tool-button" data-lab-compare aria-pressed="false">A/B · porównaj efekty</button>
           <button type="button" class="lab-tool-button" data-lab-random>Losuj zestaw</button>

@@ -251,3 +251,9 @@ html[data-preview-reduced-motion="on"] .layout-slider__image.is-changing { anima
 [data-motion-resume][hidden] { display:none; }
 .motion-demo__replay:disabled { cursor:default; opacity:.55; }
 html[data-preview-reduced-motion="on"] .motion-demo.is-replaying .motion-demo__visual::after { animation:none; }
+
+/* Menu settings are independent from the page layout. */
+.lab-menu-controls { display:grid; gap:10px; }
+.lab-menu-controls select { width:100%; padding:9px; border:1px solid var(--border-hairline); border-radius:8px; background:var(--bg-base); color:var(--text-main); font:inherit; }
+.lab-menu-controls input { accent-color:var(--accent); }
+.lab-menu-controls button { justify-self:start; }

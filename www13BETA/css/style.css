@@ -1822,3 +1822,16 @@ p {
     filter: none !important;
   }
 }
+
+/* Navigation preferences from Motion Lab */
+:is([data-menu-style="underline"], [data-menu-style="plain"]) .k-nav {
+  background:transparent; border-color:transparent; backdrop-filter:none; -webkit-backdrop-filter:none;
+}
+html:is([data-menu-style="underline"], [data-menu-style="plain"]) .k-nav .is-active { background:transparent; }
+[data-menu-style="underline"] :is(.k-nav__link, .k-mobile-drawer__links a) {
+  text-decoration:underline; text-underline-offset:.35em; text-decoration-color:var(--accent);
+}
+[data-menu-style="plain"] .k-nav__link.is-active { color:var(--accent); }
+[data-menu-density="compact"] .k-nav { gap:2px; }
+[data-menu-density="compact"] .k-nav__link { padding-inline:8px; }
+[data-menu-density="compact"] .k-mobile-drawer__links { gap:8px; }
