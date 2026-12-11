@@ -344,3 +344,7 @@ body[data-route='moderacja'] .scrape-review-toolbar { position: sticky; top: var
 .scrape-local-run { margin-top: 0.55rem; color: var(--text-muted); font-size: 0.82rem; }
 .scrape-local-run summary { width: fit-content; cursor: pointer; font-weight: 700; }
 .scrape-local-run pre { margin-top: 0.6rem; }
+.results-nearby-toggle { white-space: nowrap; }
+.results-nearby-toggle svg { width: 15px; height: 15px; }
+.results-nearby-toggle[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
+.results-nearby-toggle:disabled { opacity: 0.7; cursor: wait; }
