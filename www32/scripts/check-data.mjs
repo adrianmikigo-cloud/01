@@ -83,6 +83,16 @@ for (const location of locations) {
 
 for (const source of sources) {
   if (!/^https?:\/\//.test(source.url || '')) errors.push(`sources: ${source.id} bez poprawnego url`);
+  if (source.scrape?.enabled) {
+    let feedUrl;
+    let sourceUrl;
+    try { feedUrl = new URL(source.scrape.url); sourceUrl = new URL(source.url); } catch { /* raport poniżej */ }
+    if (!['rss', 'ical'].includes(source.scrape.adapter)) errors.push(`sources: ${source.id} ma nieobsługiwany adapter scrape`);
+    if (!feedUrl || feedUrl.protocol !== 'https:' || !sourceUrl || sourceUrl.protocol !== 'https:' || feedUrl.hostname !== sourceUrl.hostname) {
+      errors.push(`sources: ${source.id} kanał scrape musi być HTTPS na hoście źródła`);
+    }
+    if (source.scrape.requiresManualReview !== true) errors.push(`sources: ${source.id} scraping musi wymagać ręcznej weryfikacji`);
+  }
 }
 
 const future = events.filter((event) => event.startDate >= new Date().toISOString().slice(0, 10));

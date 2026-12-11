@@ -93,6 +93,19 @@ export function render(root, ctx) {
           </div>
         </div>
 
+        <section class="admin-section" aria-labelledby="scraperTitle">
+          <div class="section-head section-head--compact">
+            <div class="section-head__text">
+              <span class="eyebrow">Zbieranie kandydatów</span>
+              <h2 id="scraperTitle">Zbieraj kandydatów z RSS i iCalendar</h2>
+              <p>Na stronie statycznej pobieranie uruchamia się lokalnie w repozytorium — przeglądarka nie odpytuje obcych serwisów. Scraper respektuje robots.txt, pobiera tylko skonfigurowane kanały Owidza i MOK Pelplin, a wyniki zapisuje jako niepubliczne szkice do ręcznego sprawdzenia.</p>
+              <pre><code>node www32/scripts/scrape-feeds.mjs
+node www32/scripts/scrape-feeds.mjs --source owidz</code></pre>
+              <p>Wynik trafia do <code>www32/data/scrape-inbox/latest.json</code> (plik lokalny, ignorowany przez Git). Kandydaci nie są publikowani automatycznie.</p>
+            </div>
+          </div>
+        </section>
+
         <section class="admin-section" aria-labelledby="newEventTitle">
           <div class="section-head section-head--compact">
             <div class="section-head__text">

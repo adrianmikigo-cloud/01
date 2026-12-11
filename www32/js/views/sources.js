@@ -28,6 +28,7 @@ function sourceCard(source) {
       <div><dt>Zasięg</dt><dd>${esc(source.coverage || source.city || '—')}</dd></div>
       <div><dt>Typy wydarzeń</dt><dd>${esc(source.eventTypes || '—')}</dd></div>
       <div><dt>Metoda</dt><dd>${esc(source.method || '—')}</dd></div>
+      <div><dt>Zbieranie kandydatów</dt><dd>${source.scrape?.enabled ? `${source.scrape.adapter === 'ical' ? 'iCalendar' : 'RSS'} · do ręcznej weryfikacji` : 'ręcznie / monitoring'}</dd></div>
       <div><dt>Ostatnia kontrola</dt><dd>${formatDate(source.lastChecked || source.lastVerified || '')}</dd></div>
       <div><dt>Wiarygodność</dt><dd><span class="reliability ${reliability.cls}">${reliability.label}</span></dd></div>
       <div><dt>Robots.txt</dt><dd>${esc(source.robotsTxtStatus || '—')}</dd></div>
@@ -70,6 +71,7 @@ export function render(root, ctx) {
           <li><strong>Źródło pośrednie:</strong> regionalny kalendarz (kociewie24.eu), gdy strona organizatora blokuje automatyczny dostęp. Oznaczamy to w danych.</li>
           <li><strong>Brak danych:</strong> jeśli organizator nie podaje godziny, ceny lub adresu, pole zostaje puste, a interfejs pokazuje „Sprawdź u organizatora”.</li>
           <li><strong>Zdjęcia:</strong> korzystamy z plakatów i zdjęć udostępnionych publicznie przez organizatorów oraz archiwum regionalnego; podpisujemy źródło.</li>
+          <li><strong>Automatyczne zbieranie:</strong> kanały iCal i RSS dostarczają kandydatów do prywatnej kolejki redakcyjnej; scraper nie publikuje wydarzeń samodzielnie.</li>
           <li><strong>Archiwizacja:</strong> wydarzenia przeszłe zostają w bazie ze statusem <code>past</code> i nie pojawiają się w kalendarzu bieżącym.</li>
           <li><strong>Poprawki:</strong> zgłoszenia przyjmujemy przez <a href="${link('/kontakt')}">formularz kontaktowy</a> lub GitHub Issues.</li>
         </ul>
@@ -103,8 +105,8 @@ export function render(root, ctx) {
       <aside class="callout">
         <div>
           <span class="eyebrow">Aktualizacja</span>
-          <h2>Baza jest migawką, nie live-feedem</h2>
-          <p>Dane pochodzą z migracji z ${esc(getConfig().dataUpdatedAt || '2026-12-01')}. Portal nie odświeża źródeł automatycznie — nie udajemy synchronizacji w czasie rzeczywistym. Proces ręcznej aktualizacji opisujemy krok po kroku.</p>
+          <h2>Nowe wpisy trafiają do kolejki redakcyjnej</h2>
+          <p>RSS i iCalendar można pobrać skryptem do prywatnej kolejki kandydatów. Redakcja sprawdza każde wydarzenie przed publikacją; baza witryny nie jest synchronizowana na żywo.</p>
         </div>
         <a class="btn btn--primary" href="${link('/admin')}">Instrukcja edycji ${icon('arrow-right')}</a>
       </aside>
