@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T16:19:39.976Z",
+  "generatedAt": "2026-12-11T17:08:11.320Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 47,
+    "totalDetected": 49,
     "publishedCount": 47,
-    "unpublishedCount": 0,
-    "thumbnailsCount": 47,
+    "unpublishedCount": 2,
+    "thumbnailsCount": 49,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -222,6 +222,96 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-02T17:57:50Z"
+    },
+    {
+      "folder": "audio-creative-studio",
+      "displayCode": "AUDIO-CREATIVE-STUDIO",
+      "title": "Ślad dźwięku — Creative Studio",
+      "description": "Studio audio: wizualizator, plakaty i krótkie teledyski generowane w przeglądarce.",
+      "url": "https://adrianmikigo-cloud.github.io/01/audio-creative-studio/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/audio-creative-studio",
+      "thumbnail": "portfolio/thumbnails/audio-creative-studio.webp",
+      "thumbnailFallback": "portfolio/thumbnails/audio-creative-studio.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Animacje",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Odtwarzacz multimediów i sesji"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 2 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        }
+      ],
+      "structure": [
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 3,
+          "sizeKB": 21,
+          "children": [
+            "audio-effects.js",
+            "audio-visualizer.js",
+            "generators.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "style.css",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 3,
+        "jsonFiles": 0,
+        "totalFiles": 6,
+        "totalSizeKB": 30,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-11T17:07:02Z"
     },
     {
       "folder": "CINEMATIC_ANIMATIONS_10_SHOTS",
@@ -2747,6 +2837,95 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-11T16:18:26Z"
+    },
+    {
+      "folder": "slad-dzwieku",
+      "displayCode": "SLAD-DZWIEKU",
+      "title": "Ślad dźwięku — Audio Lab",
+      "description": "Ślad dźwięku: niezależny wizualizator audio z dziesięcioma efektami i wbudowaną próbką.",
+      "url": "https://adrianmikigo-cloud.github.io/01/slad-dzwieku/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/slad-dzwieku",
+      "thumbnail": "portfolio/thumbnails/slad-dzwieku.webp",
+      "thumbnailFallback": "portfolio/thumbnails/slad-dzwieku.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Animacje",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Odtwarzacz multimediów i sesji"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 1 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        }
+      ],
+      "structure": [
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 2,
+          "sizeKB": 12,
+          "children": [
+            "audio-effects.js",
+            "audio-visualizer.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "style.css",
+          "type": "file",
+          "sizeKB": 2
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 2,
+        "jsonFiles": 0,
+        "totalFiles": 5,
+        "totalSizeKB": 17,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-11T17:07:02Z"
     },
     {
       "folder": "ujecia",
@@ -6921,7 +7100,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 94 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 95 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -6976,24 +7155,24 @@
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 477,
-          "sizeKB": 45879,
+          "fileCount": 572,
+          "sizeKB": 54083,
           "children": [
             "IMAGE_VARIANTS.md",
+            "covers",
             "fonts",
             "icons",
             "images",
             "large",
             "panorama",
-            "posters",
-            "thumbs"
+            "posters"
           ]
         },
         {
           "name": "css/",
           "type": "dir",
           "fileCount": 11,
-          "sizeKB": 261,
+          "sizeKB": 262,
           "children": [
             "base.css",
             "calendar.css",
@@ -7009,7 +7188,7 @@
           "name": "data/",
           "type": "dir",
           "fileCount": 6,
-          "sizeKB": 195,
+          "sizeKB": 196,
           "children": [
             "categories.json",
             "config.json",
@@ -7032,7 +7211,7 @@
           "name": "js/",
           "type": "dir",
           "fileCount": 42,
-          "sizeKB": 394,
+          "sizeKB": 395,
           "children": [
             "app.js",
             "components",
@@ -7043,17 +7222,17 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 10,
-          "sizeKB": 59,
+          "fileCount": 11,
+          "sizeKB": 68,
           "children": [
+            "build-category-covers.py",
             "build-icons.mjs",
             "build-pages.mjs",
             "build-variants.py",
             "check-data.mjs",
             "check-variants.mjs",
             "migrate-legacy.mjs",
-            "scrape-feeds.mjs",
-            "test-features.mjs"
+            "scrape-feeds.mjs"
           ]
         },
         {
@@ -7113,15 +7292,15 @@
         "cssFiles": 12,
         "jsFiles": 54,
         "jsonFiles": 6,
-        "totalFiles": 630,
-        "totalSizeKB": 47402,
+        "totalFiles": 726,
+        "totalSizeKB": 55617,
         "subpages": 78
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-11T15:18:06Z"
+      "lastUpdated": "2026-12-11T16:18:38Z"
     },
     {
       "folder": "www33",
