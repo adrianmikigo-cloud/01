@@ -314,3 +314,12 @@
   .scrape-review-toolbar { align-items: stretch; flex-direction: column; }
   .scrape-review-toolbar__actions { justify-content: flex-start; }
 }
+
+/* Dedykowana trasa kolejki moderacji scrapera. */
+body[data-route='moderacja'] .admin-main > .admin-warning,
+body[data-route='moderacja'] .admin-main > .admin-section:not([aria-labelledby='scraperTitle']):not([aria-labelledby='scrapeReviewTitle']),
+body[data-route='moderacja'] .admin-aside { display: none; }
+body[data-route='moderacja'] .admin-layout { grid-template-columns: minmax(0, 1fr); }
+body[data-route='moderacja'] .admin-main { max-width: 1100px; margin-inline: auto; }
+body[data-route='moderacja'] .scrape-review-toolbar { position: sticky; top: var(--nav-height); z-index: 10; padding: 0.65rem; border: 1px solid var(--border); border-radius: 1rem; background: color-mix(in srgb, var(--bg) 90%, transparent); backdrop-filter: blur(14px); }
+@media (max-width: 720px) { body[data-route='moderacja'] .scrape-review-toolbar { position: static; } }

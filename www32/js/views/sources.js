@@ -55,7 +55,7 @@ export function render(root, ctx) {
       title: 'Skąd pochodzą wydarzenia',
       lead: 'Katalog źródeł, z których korzysta portal: instytucje kultury, gminy, organizatorzy i regionalne kalendarze. Każdy rekord wydarzenia wskazuje jedno źródło główne.',
       count: { value: list.length, label: 'źródeł' },
-      actions: `<a class="btn btn--outline btn--sm" href="${link('/admin')}">Jak aktualizować dane ${icon('arrow-right')}</a>`,
+      actions: `<a class="btn btn--primary btn--sm" href="${link('/moderacja')}">${icon('check')} Przegląd kandydatów</a><a class="btn btn--outline btn--sm" href="${link('/admin')}">Jak aktualizować dane ${icon('arrow-right')}</a>`,
     })}
     <div class="container">
       <div class="sources-summary">

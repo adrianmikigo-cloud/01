@@ -145,6 +145,7 @@ function scrapeReviewCard(candidate) {
 }
 
 export function render(root, ctx) {
+  const moderationOnly = ctx?.path === 'moderacja';
   const config = getConfig();
   const repoUrl = config.repoUrl || '';
   const health = healthChecks();
@@ -152,15 +153,15 @@ export function render(root, ctx) {
   let scrapeCandidates = loadScrapeQueue();
   let scrapeFilter = 'pending';
   const page = document.createElement('div');
-  page.className = 'view view--admin';
+  page.className = `view view--admin${moderationOnly ? ' view--scrape-moderation' : ''}`;
   root.replaceChildren(page);
 
   page.innerHTML = `
     ${pageHead({
-      eyebrow: 'Redakcja · wersja statyczna',
-      title: 'Dodawanie i edycja wydarzeń',
-      lead: 'Portal nie ma backendu ani logowania. Nowe wydarzenie przygotowujesz jako szkic lokalny, kopiujesz JSON i wklejasz go do pliku data/events.json w repozytorium. Poniżej pełny, uczciwy opis procesu i ograniczeń.',
-      breadcrumbs: [{ label: 'Start', route: '/' }, { label: 'Admin', route: '/admin' }],
+      eyebrow: moderationOnly ? 'Moderacja · kolejka lokalna' : 'Redakcja · wersja statyczna',
+      title: moderationOnly ? 'Weryfikacja kandydatów' : 'Dodawanie i edycja wydarzeń',
+      lead: moderationOnly ? 'Przeglądaj kandydatów z kanałów RSS/iCalendar, oznaczaj do dalszej redakcji lub odrzucaj. Decyzje są lokalne w tej przeglądarce i niczego nie publikują.' : 'Portal nie ma backendu ani logowania. Nowe wydarzenie przygotowujesz jako szkic lokalny, kopiujesz JSON i wklejasz go do pliku data/events.json w repozytorium. Poniżej pełny, uczciwy opis procesu i ograniczeń.',
+      breadcrumbs: moderationOnly ? [{ label: 'Start', route: '/' }, { label: 'Moderacja scrapera', route: '/moderacja' }] : [{ label: 'Start', route: '/' }, { label: 'Admin', route: '/admin' }],
       count: { value: health.total, label: 'rekordów w bazie' },
     })}
     <div class="container admin-layout">
@@ -193,6 +194,7 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre>
               <h2 id="scrapeReviewTitle">Przegląd kandydatów</h2>
               <p>Zaakceptowanie oznacza „przekaż do dalszej redakcji”, nie publikację. Zaimportowane teksty są traktowane jako niezweryfikowane.</p>
             </div>
+            <div class="section-head__actions"><a class="btn btn--outline btn--sm" href="${link('/moderacja')}">${icon('arrow-right')} Otwórz osobny widok</a></div>
           </div>
           <div class="scrape-import" data-scrape-drop>
             <div class="scrape-import__icon">${icon('upload')}</div>
@@ -593,9 +595,9 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre>
   });
 
   setDocumentMeta({
-    title: 'Panel redakcyjny — KOCIEWIE LIVE',
-    description: 'Statyczny workflow dodawania wydarzeń: szkic lokalny, eksport JSON, walidacja i publikacja przez GitHub Pages. Bez backendu i bez danych logowania w kodzie.',
-    canonical: `${getSiteUrl()}index.html#/admin`,
+    title: moderationOnly ? 'Moderacja scrapera — KOCIEWIE LIVE' : 'Panel redakcyjny — KOCIEWIE LIVE',
+    description: moderationOnly ? 'Lokalny przegląd kandydatów wydarzeń z RSS i iCalendar. Weryfikacja i decyzje w przeglądarce, bez automatycznej publikacji.' : 'Statyczny workflow dodawania wydarzeń: szkic lokalny, eksport JSON, walidacja i publikacja przez GitHub Pages. Bez backendu i bez danych logowania w kodzie.',
+    canonical: `${getSiteUrl()}index.html#/${moderationOnly ? 'moderacja' : 'admin'}`,
   });
   refreshReveals(page);
   return undefined;
