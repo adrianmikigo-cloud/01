@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:06:35.496Z",
+  "generatedAt": "2026-12-11T21:28:30.588Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7156,7 +7156,7 @@
           "name": "assets/",
           "type": "dir",
           "fileCount": 572,
-          "sizeKB": 54404,
+          "sizeKB": 50603,
           "children": [
             "IMAGE_VARIANTS.md",
             "covers",
@@ -7222,17 +7222,17 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 11,
-          "sizeKB": 69,
+          "fileCount": 12,
+          "sizeKB": 72,
           "children": [
+            "build-category-art.py",
             "build-category-covers.py",
             "build-icons.mjs",
             "build-pages.mjs",
             "build-variants.py",
             "check-data.mjs",
             "check-variants.mjs",
-            "migrate-legacy.mjs",
-            "scrape-feeds.mjs"
+            "migrate-legacy.mjs"
           ]
         },
         {
@@ -7292,15 +7292,15 @@
         "cssFiles": 12,
         "jsFiles": 54,
         "jsonFiles": 6,
-        "totalFiles": 726,
-        "totalSizeKB": 55942,
+        "totalFiles": 727,
+        "totalSizeKB": 52145,
         "subpages": 78
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-11T21:04:19Z"
+      "lastUpdated": "2026-12-11T21:27:07Z"
     },
     {
       "folder": "www33",
