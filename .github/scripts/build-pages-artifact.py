@@ -188,7 +188,8 @@ def main() -> int:
     # page rather than the JSON file. Include its image directories as a complete set.
     # The generated responsive variants live under thumbs/, large/ and panorama/; their
     # paths are assembled in js/components/cards.js at runtime, so string scanning cannot
-    # discover them and they must be carried over explicitly.
+    # discover them and they must be carried over explicitly. The icons directory is added
+    # as a whole because favicon-16/32/48.png are referenced only from favicon.ico.
     if "www32/index.html" in entries:
         for prefix in (
             "www32/assets/images/",
@@ -196,6 +197,7 @@ def main() -> int:
             "www32/assets/thumbs/",
             "www32/assets/large/",
             "www32/assets/panorama/",
+            "www32/assets/icons/",
             "www32/assets/vendor/leaflet/images/",
         ):
             included.update(path for path in available if path.startswith(prefix))
