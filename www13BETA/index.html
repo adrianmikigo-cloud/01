@@ -62,6 +62,7 @@
         <a href="#about" class="k-nav__link" data-nav-section="about">Manifest</a>
         <a href="#works" class="k-nav__link" data-nav-section="works">Dzieła</a>
         <a href="#experience" class="k-nav__link" data-nav-section="experience">Doświadczenie</a>
+        <a href="#motion-showcase" class="k-nav__link" data-nav-section="motion-showcase">Motion Lab</a>
         <a href="#highlights" class="k-nav__link" data-nav-section="highlights">Liczby</a>
         <a href="#contact" class="k-nav__link" data-nav-section="contact">Kontakt</a>
       </nav>
@@ -95,8 +96,9 @@
       <a href="#about">02 · Manifest i Style</a>
       <a href="#works">03 · Dzieła i Kadr</a>
       <a href="#experience">04 · Doświadczenie</a>
-      <a href="#highlights">05 · Parametry</a>
-      <a href="#contact">06 · Kontakt</a>
+      <a href="#motion-showcase">05 · Motion Lab</a>
+      <a href="#highlights">06 · Parametry</a>
+      <a href="#contact">07 · Kontakt</a>
     </div>
     <button type="button" class="btn-pill" data-open-contact>Napisz do studia</button>
   </aside>
@@ -301,13 +303,51 @@
     </section>
 
     <!-- ===================================================================
-         05. HIGHLIGHTS — ANIMOWANE LICZBY + HOLD-TO-CONFIRM PULSE LAB
+         05. MOTION PLAYGROUND — NOWE STUDIA ANIMACJI
+         =================================================================== -->
+    <section id="motion-showcase" class="motion-showcase section" aria-labelledby="motion-showcase-title">
+      <div class="container">
+        <div class="motion-showcase__intro">
+          <div>
+            <span class="eyebrow">05 · Motion playground</span>
+            <h2 id="motion-showcase-title" class="section-heading">Ruch, który można poczuć</h2>
+            <p>Trzy miniaturowe studia animacji. Zmieniaj tempo i obserwuj, jak ten sam gest buduje inny nastrój.</p>
+          </div>
+          <label class="motion-tempo-control" for="showcase-tempo">
+            <span><strong>Tempo animacji</strong><output data-tempo-value for="showcase-tempo">100%</output></span>
+            <input id="showcase-tempo" data-motion-tempo type="range" min="50" max="150" step="5" value="100" aria-label="Tempo animacji od 50 do 150 procent">
+            <small>50% spokojnie <span aria-hidden="true">·</span> 150% dynamicznie</small>
+          </label>
+        </div>
+        <div class="motion-demo-grid">
+          <article class="motion-demo motion-demo--orbit" data-demo-card>
+            <div class="motion-demo__visual" aria-hidden="true"><span class="demo-orbit"><i></i><b></b></span><span class="demo-core"></span><span class="demo-crosshair"></span></div>
+            <div class="motion-demo__copy"><span class="motion-demo__index">STUDY 01 / ORBIT</span><h3>Orbita światła</h3><p>Orbitalny układ sprężynowy z miękkim śladem.</p></div>
+            <button type="button" class="motion-demo__replay" data-showcase-replay>Odtwórz impuls <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="motion-demo motion-demo--ribbon" data-demo-card>
+            <div class="motion-demo__visual" aria-hidden="true"><span class="demo-ribbon demo-ribbon--one"></span><span class="demo-ribbon demo-ribbon--two"></span><span class="demo-ribbon demo-ribbon--three"></span><span class="demo-ribbon-glint"></span></div>
+            <div class="motion-demo__copy"><span class="motion-demo__index">STUDY 02 / SILK</span><h3>Jedwabny przepływ</h3><p>Wstęgi światła przecinają kadr z różnym opóźnieniem.</p></div>
+            <button type="button" class="motion-demo__replay" data-showcase-replay>Odtwórz impuls <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="motion-demo motion-demo--pulse" data-demo-card>
+            <div class="motion-demo__visual" aria-hidden="true"><span class="demo-pulse-ring"></span><span class="demo-pulse-ring"></span><span class="demo-pulse-ring"></span><span class="demo-pulse-core"></span><span class="demo-pulse-scan"></span></div>
+            <div class="motion-demo__copy"><span class="motion-demo__index">STUDY 03 / RESONANCE</span><h3>Rezonans</h3><p>Warstwowa fala rozchodzi się od punktu dotyku.</p></div>
+            <button type="button" class="motion-demo__replay" data-showcase-replay>Odtwórz impuls <span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+        <p class="motion-showcase__note"><span class="pulse-dot" aria-hidden="true"></span> Animacje są dekoracyjne i automatycznie wyciszane przy ustawieniu „ogranicz ruch”.</p>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         06. HIGHLIGHTS — ANIMOWANE LICZBY + HOLD-TO-CONFIRM PULSE LAB
          =================================================================== -->
     <section id="highlights" class="section">
       <div class="container">
         <div class="section-top-bar">
           <div>
-            <span class="eyebrow">05 · Inżynieria płynności</span>
+            <span class="eyebrow">06 · Inżynieria płynności</span>
             <h2 class="section-heading" data-split="words">Precyzja mierzona w milisekundach</h2>
           </div>
         </div>
@@ -356,7 +396,7 @@
     <section id="contact" class="section">
       <div class="container">
         <div class="finale-card" data-reveal="up">
-          <span class="eyebrow">06 · Finał</span>
+          <span class="eyebrow">07 · Finał</span>
           <h2 class="finale-title" data-split="words">
             Poruszmy wspólną przestrzeń
           </h2>
@@ -446,6 +486,7 @@
       <section class="lab-group" aria-labelledby="lab-layout-heading">
         <div class="lab-group__heading"><span class="lab-step">01</span><div><h3 id="lab-layout-heading">Układ strony</h3><p>Osiem kompozycji, jedna treść.</p></div></div>
         <div id="lab-layout-options" class="lab-layout-grid" role="group" aria-label="Wybierz układ strony"></div>
+        <label class="lab-layout-slider" for="lab-layout-slider"><span><strong>Przeglądaj układy</strong><output id="lab-layout-value" for="lab-layout-slider">Atelier · 1 / 8</output></span><input id="lab-layout-slider" data-layout-slider type="range" min="0" max="7" step="1" value="0" aria-label="Wybierz układ suwakiem"></label>
       </section>
 
       <section class="lab-group" aria-labelledby="lab-palette-heading">
@@ -456,6 +497,7 @@
       <section class="lab-group" aria-labelledby="lab-motion-heading">
         <div class="lab-group__heading"><span class="lab-step">03</span><div><h3 id="lab-motion-heading">Profil animacji</h3><p>Ruch zaprojektowany z myślą o komforcie.</p></div></div>
         <div id="lab-motion-options" class="lab-motion-list" role="group" aria-label="Wybierz profil animacji"></div>
+        <label class="lab-intensity lab-tempo-slider" for="lab-motion-tempo"><span><strong>Tempo animacji</strong><output data-tempo-value for="lab-motion-tempo">100%</output></span><input id="lab-motion-tempo" data-motion-tempo type="range" min="50" max="150" step="5" value="100" aria-label="Tempo animacji od 50 do 150 procent"><small>Wspólne tempo dla podglądów ruchu.</small></label>
       </section>
 
       <section class="lab-group" aria-labelledby="lab-effects-heading">
