@@ -213,3 +213,6 @@
 .home-slider__empty { display: grid; place-content: center; gap: 0.4rem; min-height: 280px; padding: 2rem; background: var(--surface); color: var(--text); text-align: center; }
 .home-slider__empty span { color: var(--text-muted); font-size: 0.9rem; }
 @media (max-width: 520px) { .home-slider__feed-list { flex-wrap: nowrap; overflow-x: auto; padding-bottom: 0.25rem; } .home-slider__feed { white-space: nowrap; } }
+.home-slider__location { display: inline-flex; align-items: center; gap: 0.6rem; max-width: 100%; color: var(--text-muted); font-size: 0.78rem; }
+.home-slider__location .select { min-width: 210px; min-height: 42px; padding-block: 0.45rem; }
+@media (max-width: 600px) { .home-slider__location { align-items: flex-start; flex-direction: column; gap: 0.35rem; width: 100%; } .home-slider__location .select { width: 100%; } }
