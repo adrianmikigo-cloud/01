@@ -247,3 +247,7 @@ html[data-layout="slider"] .layout-slider-showcase { display:block; animation:sl
   .layout-slider__image.is-changing { animation:none; }
 }
 html[data-preview-reduced-motion="on"] .layout-slider__image.is-changing { animation:none; }
+
+[data-motion-resume][hidden] { display:none; }
+.motion-demo__replay:disabled { cursor:default; opacity:.55; }
+html[data-preview-reduced-motion="on"] .motion-demo.is-replaying .motion-demo__visual::after { animation:none; }

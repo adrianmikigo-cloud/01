@@ -79,7 +79,8 @@ let state = readInitialState();
 
 function safeReadStorage() {
   try {
-    return JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+    return saved && typeof saved === 'object' ? saved : {};
   } catch {
     return {};
   }
@@ -109,7 +110,8 @@ function readInitialState() {
     ])),
     intensity: Number.isFinite(rawIntensity) ? Math.min(100, Math.max(0, Math.round(rawIntensity))) : DEFAULTS.intensity,
     tempo: Number.isFinite(rawTempo) ? Math.min(150, Math.max(50, Math.round(rawTempo / 5) * 5)) : DEFAULTS.tempo,
-    compare: params.has('ab') ? (params.get('ab') === 'before' ? 'before' : 'after') : (saved.compare === 'before' ? 'before' : 'after'),
+    // Widok bazowy A/B jest podglądem, nie trwałą preferencją.
+    compare: params.get('ab') === 'before' ? 'before' : 'after',
     accessibility: {
       reducedMotion: params.has('reduce') ? params.get('reduce') === '1' : Boolean(savedAccessibility.reducedMotion),
       highContrast: params.has('contrast') ? params.get('contrast') === 'high' : Boolean(savedAccessibility.highContrast)
@@ -284,11 +286,13 @@ function applyState({ announce = false, persist = true } = {}) {
     compareButton.setAttribute('aria-pressed', state.compare === 'before' ? 'true' : 'false');
     compareButton.textContent = state.compare === 'before' ? 'A/B · pokaż B (efekty)' : 'A/B · pokaż A (bazowy)';
   }
+  syncMotionAvailability();
   updateContrastReadout();
   syncDevicePreviewControls();
 
   if (persist) {
-    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch { /* prywatne okno */ }
+    const { compare, ...preferences } = state;
+    try { localStorage.setItem(STORAGE_KEY, JSON.stringify(preferences)); } catch { /* prywatne okno */ }
     writeShareableUrl();
   }
 
@@ -510,6 +514,32 @@ function trapFocus(event) {
   }
 }
 
+const systemReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+const motionNote = document.querySelector('[data-motion-note]');
+const resumeMotion = document.querySelector('[data-motion-resume]');
+const replayButtons = document.querySelectorAll('[data-showcase-replay]');
+
+function syncMotionAvailability() {
+  const systemReduced = systemReducedMotion.matches;
+  const pausedInLab = state.compare === 'before' || state.motion === 'quiet' || state.accessibility.reducedMotion;
+  if (motionNote) motionNote.textContent = systemReduced
+    ? 'Animacje są ograniczone przez ustawienie systemowe „Ogranicz ruch”.'
+    : pausedInLab ? 'Animacje są wstrzymane przez ustawienia Motion Lab.'
+    : 'Animacje są dekoracyjne i respektują systemowe ustawienie „Ogranicz ruch”.';
+  if (resumeMotion) resumeMotion.hidden = systemReduced || !pausedInLab;
+  replayButtons.forEach((button) => { button.disabled = systemReduced || pausedInLab; });
+}
+
+systemReducedMotion.addEventListener('change', syncMotionAvailability);
+resumeMotion?.addEventListener('click', () => {
+  if (systemReducedMotion.matches) return;
+  state.compare = 'after';
+  if (state.motion === 'quiet') state.motion = DEFAULTS.motion;
+  state.accessibility.reducedMotion = false;
+  applyState({ announce: true });
+  replayButtons[0]?.focus({ preventScroll: true });
+});
+
 renderOptions();
 applyState({ persist: false });
 layoutsHost?.addEventListener('click', handleOptionClick);
@@ -559,7 +589,7 @@ deviceBackdrop?.addEventListener('click', (event) => {
 window.addEventListener('resize', () => {
   if (!deviceBackdrop?.hidden) setDevicePreview(selectedDevice, { reload: false });
 }, { passive: true });
-document.querySelectorAll('[data-showcase-replay]').forEach((button) => button.addEventListener('click', () => {
+replayButtons.forEach((button) => button.addEventListener('click', () => {
   const card = button.closest('[data-demo-card]');
   if (!card) return;
   card.classList.remove('is-replaying');
