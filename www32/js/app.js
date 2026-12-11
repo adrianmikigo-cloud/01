@@ -49,6 +49,7 @@ const ROUTES = [
   { pattern: /^kontakt$/, view: contact, name: 'contact' },
   { pattern: /^zrodla$/, view: sources, name: 'sources' },
   { pattern: /^admin$/, view: admin, name: 'admin' },
+  { pattern: /^moderacja$/, view: admin, name: 'scrape-review' },
   { pattern: /^planer$/, view: planner, name: 'planner' },
   { pattern: /^powiadomienia$/, view: notifications, name: 'notifications' },
   { pattern: /^zglos-wydarzenie$/, view: submission, name: 'submission' },

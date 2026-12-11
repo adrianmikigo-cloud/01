@@ -79,7 +79,8 @@ Motywy: Midnight, Sunset, Forest, Royal, Light Premium, Neon, Warm Editorial.
 | `#/kategorie`, `#/kategoria/<id>` | katalog i kategoria |
 | `#/miejscowosci`, `#/miejscowosc/<id>` | miejscowości |
 | `#/aktualnosci`, `#/aktualnosci/<id>` | aktualności |
-| `#/o-portalu`, `#/kontakt`, `#/zrodla`, `#/admin` | strony informacyjne |
+| `#/o-portalu`, `#/kontakt`, `#/zrodla`, `#/admin` | strony informacyjne i panel redakcyjny |
+| `#/moderacja` | osobny widok kolejki kandydatów scrapera (localStorage) |
 
 ## Dodawanie wydarzeń
 
