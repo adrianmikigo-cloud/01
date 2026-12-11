@@ -1,0 +1,80 @@
+name: Scrape event feeds
+
+on:
+  workflow_dispatch:
+    inputs:
+      source:
+        description: Kanał do pobrania
+        required: true
+        default: all
+        type: choice
+        options:
+          - all
+          - owidz
+          - mok-pelplin
+
+permissions:
+  contents: read
+
+jobs:
+  scrape:
+    name: Pobierz kolejkę do moderacji
+    runs-on: ubuntu-latest
+    env:
+      SCRAPE_OUT: ${{ runner.temp }}/scrape-inbox/latest.json
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Configure Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Fetch configured RSS/iCalendar feeds
+        id: scrape
+        continue-on-error: true
+        shell: bash
+        env:
+          SOURCE: ${{ inputs.source }}
+        run: |
+          mkdir -p "$(dirname "$SCRAPE_OUT")"
+          if [[ "$SOURCE" == "all" ]]; then
+            node www32/scripts/scrape-feeds.mjs --out "$SCRAPE_OUT"
+          else
+            node www32/scripts/scrape-feeds.mjs --source "$SOURCE" --out "$SCRAPE_OUT"
+          fi
+
+      - name: Keep a downloadable result even when a feed fails
+        if: always()
+        shell: bash
+        run: |
+          if [[ ! -s "$SCRAPE_OUT" ]]; then
+            mkdir -p "$(dirname "$SCRAPE_OUT")"
+            printf '{"generatedAt":"%s","reviewRequired":true,"autoPublish":false,"runs":[],"candidates":[],"error":"Scraper did not produce a result; inspect the workflow log."}\n' "$(date -u +%FT%TZ)" > "$SCRAPE_OUT"
+          fi
+          node --input-type=module - "$SCRAPE_OUT" <<'NODE'
+          import { readFile } from 'node:fs/promises';
+          const result = JSON.parse(await readFile(process.argv[2], 'utf8'));
+          const summary = [
+            '## Kolejka scrapera',
+            `- Kandydaci: **${result.candidates?.length || 0}**`,
+            `- Kanały: **${result.runs?.length || 0}**`,
+            '- Wynik nie jest publikowany; zaimportuj `latest.json` do widoku moderacji.',
+          ].join('\n');
+          console.log(summary);
+          await import('node:fs/promises').then(({ appendFile }) => appendFile(process.env.GITHUB_STEP_SUMMARY, `${summary}\n`));
+          NODE
+
+      - name: Upload latest.json
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: scrape-inbox-latest
+          path: ${{ runner.temp }}/scrape-inbox/latest.json
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Fail the run if any configured feed could not be read
+        if: steps.scrape.outcome == 'failure'
+        run: exit 1

@@ -337,3 +337,10 @@ body[data-route='moderacja'] .scrape-review-toolbar { position: sticky; top: var
   .events-timeline__date { position: static; }
   .events-timeline__items { margin-left: 0.6rem; }
 }
+
+.scrape-github-run { display: grid; justify-items: start; gap: 0.6rem; margin-block: 0.8rem; }
+.scrape-github-run ol { display: grid; gap: 0.3rem; margin: 0; padding-left: 1.3rem; color: var(--text-soft); font-size: 0.84rem; }
+.scrape-github-run a:not(.btn) { color: var(--accent); font-weight: 700; }
+.scrape-local-run { margin-top: 0.55rem; color: var(--text-muted); font-size: 0.82rem; }
+.scrape-local-run summary { width: fit-content; cursor: pointer; font-weight: 700; }
+.scrape-local-run pre { margin-top: 0.6rem; }
