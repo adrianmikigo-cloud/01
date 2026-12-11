@@ -17,6 +17,8 @@ import {
 } from '../core/data.js';
 import { formatDate, countEvents } from '../core/format.js';
 import { eventCard, eventRow } from '../components/cards.js';
+import { downloadEventsICS } from '../core/calendar-export.js';
+import { toast } from '../components/toast.js';
 import { filtersPanel, activeFiltersBar, summaryText, DATE_PRESETS } from '../components/filters.js';
 import { searchBar } from '../components/searchbar.js';
 import { pageHead } from '../components/pagehead.js';
@@ -93,11 +95,38 @@ function heading(params, total) {
   });
 }
 
-function toolbar(params, total) {
+function activeFilterCount(params) {
+  return ['q', 'kategoria', 'miejscowosc', 'data', 'cena', 'rodzinne', 'ulubione'].filter((key) => Boolean(params[key])).length;
+}
+
+function eventWord(count) {
+  const lastTwo = count % 100;
+  const last = count % 10;
+  if (count === 1) return 'wydarzenie';
+  if (last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14)) return 'wydarzenia';
+  return 'wydarzeń';
+}
+
+function quickFilterButton(id, label, active, iconName) {
+  return `<button class="results-quick-filter" type="button" data-quick-filter="${id}" aria-pressed="${active}">${icon(iconName)}<span>${label}</span></button>`;
+}
+
+function toolbar(params, total, shown) {
+  const visible = Math.min(total, shown);
+  const filters = activeFilterCount(params);
   return `<div class="results-bar" data-results-bar>
-    <p class="results-bar__count"><strong>${total}</strong> ${total === 1 ? 'wynik' : 'wyników'} ${params.data === 'archiwum' ? 'w archiwum' : ''}</p>
+    <p class="results-bar__count"><strong>${visible === 0 ? 0 : 1}–${visible}</strong> z <strong>${total}</strong> ${eventWord(total)} ${params.data === 'archiwum' ? 'w archiwum' : ''}</p>
+    <div class="results-bar__quick" role="group" aria-label="Szybkie filtry">
+      ${quickFilterButton('today', 'Dziś', params.data === 'today', 'sun')}
+      ${quickFilterButton('weekend', 'Weekend', params.data === 'weekend', 'calendar-days')}
+      ${quickFilterButton('free', 'Bezpłatne', params.cena === 'free', 'ticket')}
+      ${quickFilterButton('family', 'Rodzinne', params.rodzinne === '1', 'users')}
+      ${quickFilterButton('favorites', 'Ulubione', params.ulubione === '1', 'heart')}
+    </div>
     <div class="results-bar__actions">
-      <button class="btn btn--outline btn--sm filters-open" type="button" data-open-filters>${icon('filter')} Filtry</button>
+      <button class="btn btn--outline btn--sm filters-open" type="button" data-open-filters>${icon('filter')} Filtry${filters ? ` <span class="results-filter-count">${filters}</span>` : ''}</button>
+      <button class="btn btn--ghost btn--sm" type="button" data-copy-results aria-label="Skopiuj link do tych wyników">${icon('link')} Link</button>
+      <button class="btn btn--ghost btn--sm" type="button" data-export-results ${total ? '' : 'disabled'} aria-label="Pobierz pasujące wydarzenia jako plik ICS">${icon('calendar-plus')} ICS</button>
       <div class="segmented" role="group" aria-label="Widok wyników">
         <button type="button" class="segmented__btn ${params.widok !== 'lista' ? 'is-active' : ''}" data-view-toggle="siatka" aria-pressed="${params.widok !== 'lista'}">${icon('grid')}<span class="sr-only">Siatka</span></button>
         <button type="button" class="segmented__btn ${params.widok === 'lista' ? 'is-active' : ''}" data-view-toggle="lista" aria-pressed="${params.widok === 'lista'}">${icon('list')}<span class="sr-only">Lista</span></button>
@@ -118,9 +147,9 @@ function toolbar(params, total) {
 function resultsArea(params, shown) {
   const result = queryEvents(params);
   return `<div class="results" data-results>
-    ${toolbar(params, result.total)}
+    ${toolbar(params, result.total, shown)}
     ${activeFiltersBar(params)}
-    <div data-results-content>${resultsMarkup(result.items, params, shown)}</div>
+    <div data-results-content tabindex="-1">${resultsMarkup(result.items, params, shown)}</div>
   </div>`;
 }
 
@@ -167,18 +196,28 @@ export function render(root, ctx) {
     const scrollY = window.scrollY;
     const active = document.activeElement;
     const focusKey = keepFocus && active?.dataset?.filter ? active.dataset.filter : null;
+    const actionFocus = active?.matches?.('[data-quick-filter]')
+      ? `[data-quick-filter="${active.dataset.quickFilter}"]`
+      : active?.matches?.('[data-view-toggle]')
+        ? `[data-view-toggle="${active.dataset.viewToggle}"]`
+        : active?.matches?.('[data-sort]') ? '[data-sort]' : '';
+    const wasLoadMore = active?.matches?.('[data-load-more]') || false;
     const target = queryEvents(state.params);
     area.outerHTML = resultsArea(state.params, state.shown);
     if (focusKey) {
       const field = page.querySelector(`[data-results] [data-filter="${focusKey}"]`);
       field?.focus();
       field?.setSelectionRange?.(field.value.length, field.value.length);
+    } else if (actionFocus) {
+      page.querySelector(`[data-results] ${actionFocus}`)?.focus({ preventScroll: true });
+    } else if (wasLoadMore) {
+      (page.querySelector('[data-results-content] [data-load-more]') || page.querySelector('[data-results-content]'))?.focus({ preventScroll: true });
     }
     const deskPanel = page.querySelector('.listing__aside .filters');
     const mobilePanel = page.querySelector('.filters-drawer .filters');
     syncPanels([deskPanel, mobilePanel].filter(Boolean), state.params);
     refreshReveals(page);
-    if (target.total && shown === PAGE_SIZE) window.scrollTo({ top: scrollY });
+    if (target.total && state.shown === PAGE_SIZE) window.scrollTo({ top: scrollY });
   };
 
   const apply = (patch, options = {}) => {
@@ -252,6 +291,44 @@ export function render(root, ctx) {
     const target = event.target.closest('button, a');
     if (!target || !page.contains(target)) return;
 
+    if (target.matches('[data-quick-filter]')) {
+      const kind = target.dataset.quickFilter;
+      if (kind === 'today' || kind === 'weekend') {
+        const value = state.params.data === kind ? '' : kind;
+        apply({ data: value, od: '', do: '' });
+      } else if (kind === 'free') apply({ cena: state.params.cena === 'free' ? '' : 'free' });
+      else if (kind === 'family') apply({ rodzinne: state.params.rodzinne === '1' ? '' : '1' });
+      else if (kind === 'favorites') apply({ ulubione: state.params.ulubione === '1' ? '' : '1' });
+      return;
+    }
+
+    if (target.matches('[data-copy-results]')) {
+      const url = `${location.origin}${location.pathname}${buildHash('/wydarzenia', state.params)}`;
+      const fallbackCopy = () => {
+        const input = document.createElement('textarea');
+        input.value = url;
+        input.style.position = 'fixed';
+        input.style.opacity = '0';
+        document.body.append(input);
+        input.select();
+        let copied = false;
+        try { copied = document.execCommand('copy'); } catch { copied = false; }
+        input.remove();
+        if (copied) toast('Link do wyników skopiowany.');
+        else toast('Nie udało się skopiować linku.', { type: 'error' });
+      };
+      if (navigator.clipboard?.writeText) navigator.clipboard.writeText(url).then(() => toast('Link do wyników skopiowany.'), fallbackCopy);
+      else fallbackCopy();
+      return;
+    }
+
+    if (target.matches('[data-export-results]')) {
+      const matches = queryEvents(state.params).items;
+      if (downloadEventsICS(matches, 'kociewie-live-wyniki.ics')) toast(`Pobrano ${matches.length} wydarzeń do kalendarza.`);
+      else toast('Brak wydarzeń do wyeksportowania.', { type: 'error' });
+      return;
+    }
+
     if (target.matches('[data-date-preset]')) {
       const preset = target.dataset.datePreset;
       apply({ data: preset === 'dowolna' ? '' : preset, od: '', do: '' });
@@ -276,13 +353,7 @@ export function render(root, ctx) {
 
     if (target.matches('[data-load-more]')) {
       state.shown += PAGE_SIZE;
-      const button = page.querySelector('[data-load-more]');
-      const content = page.querySelector('[data-results-content]');
-      if (content) {
-        const res = queryEvents(state.params);
-        content.innerHTML = resultsMarkup(res.items, state.params, state.shown);
-        refreshReveals(content);
-      }
+      renderResults();
       return;
     }
 
