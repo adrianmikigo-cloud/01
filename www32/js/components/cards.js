@@ -245,6 +245,33 @@ export function categoryTile(category, count = 0) {
   </a>`;
 }
 
+/*
+ * Wariant „slajdowy” okładki: kadr z napisem spalonym w obrazie.
+ * Powstaje z pola `cover` przez zamianę wariantu `-cover` → `-cover-label`.
+ */
+function labelCoverPath(category) {
+  const cover = String(category.cover || '');
+  const base = cover.replace(/\.webp$/, '');
+  if (base) return `${base}-label.webp`;
+  return `assets/covers/${category.id}/${category.id}-cover-label.webp`;
+}
+
+export function categorySlide(category, count = 0) {
+  const cover = labelCoverPath(category);
+  const base = cover.replace(/\.webp$/, '');
+  const prefix = root();
+  const total = Number(count) || 0;
+  const name = category.label || category.name;
+  const meta = `${total} ${total === 1 ? 'wydarzenie' : 'wydarzeń'}`;
+  return `<a class="cat-slide" href="${href(`/wydarzenia?kategoria=${encodeURIComponent(category.id)}`)}" style="--cat-color:${esc(category.color)}" aria-label="${esc(`${name}, ${meta}`)}">
+    <span class="cat-slide__media" aria-hidden="true"><picture>
+      <source type="image/avif" srcset="${esc(prefix + base + '.avif')}">
+      <img src="${esc(prefix + cover)}" alt="" loading="lazy" decoding="async" sizes="(max-width: 640px) 88vw, 40vw">
+    </picture></span>
+    <span class="cat-slide__count">${esc(meta)}</span>
+  </a>`;
+}
+
 export function locationTile(location, count = 0) {
   return `<a class="location-tile" href="${href(`/wydarzenia?miejscowosc=${encodeURIComponent(location.id)}`)}">
     ${picture(location.image, `${location.name} — Kociewie`, { sizes: '(max-width: 640px) 46vw, 20vw' })}

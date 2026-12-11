@@ -37,7 +37,7 @@ import {
   eventsOn,
 } from '../core/data.js';
 import { getNearbyLocation, setNearbyLocation, getFavorites, getWeekendPlan } from '../core/store.js';
-import { eventCard, eventRow, categoryTile, locationTile, newsCard, picture } from '../components/cards.js';
+import { eventCard, eventRow, categoryTile, categorySlide, locationTile, newsCard, picture } from '../components/cards.js';
 import { searchBar } from '../components/searchbar.js';
 import { createEventMap, mapTeaserMarkup } from '../components/map.js';
 import { toast } from '../components/toast.js';
@@ -833,7 +833,7 @@ export function sectionCategories(ctx) {
         actions: `<a class="btn btn--outline btn--sm" href="${link('/kategorie')}">Wszystkie kategorie ${icon('arrow-right')}</a>`,
         id: 'categoriesTitle',
       })}
-      <div class="cat-tiles">${list.map((category) => categoryTile(category, counts[category.id] || 0)).join('')}</div>
+      <div class="cat-slides">${list.map((category) => categorySlide(category, counts[category.id] || 0)).join('')}</div>
     </div>
   </section>`;
 }
