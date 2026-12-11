@@ -10,7 +10,8 @@ const LAYOUTS = [
   { id: 'masonry', name: 'Masonry', note: 'Galeria o różnych proporcjach', preview: 'masonry' },
   { id: 'gallery', name: 'Galeria', note: 'Duże kadry, mniej interfejsu', preview: 'gallery' },
   { id: 'immersive', name: 'Immersive', note: 'Szerokie obrazy i rozdziały', preview: 'immersive' },
-  { id: 'minimal', name: 'Minimal', note: 'Węższy rytm i więcej oddechu', preview: 'minimal' }
+  { id: 'minimal', name: 'Minimal', note: 'Węższy rytm i więcej oddechu', preview: 'minimal' },
+  { id: 'slider', name: 'Slider', note: 'Pełnoekranowa galeria · 10 kadrów do wyboru', preview: 'slider' }
 ];
 
 const PALETTES = [
@@ -118,6 +119,8 @@ function readInitialState() {
 
 function renderOptions() {
   if (layoutsHost) {
+    const layoutSlider = document.querySelector('[data-layout-slider]');
+    if (layoutSlider) layoutSlider.max = String(LAYOUTS.length - 1);
     layoutsHost.innerHTML = LAYOUTS.map((item) => `
       <button class="lab-layout-option" type="button" data-layout-option="${item.id}" aria-pressed="false" title="${item.note}">
         <span class="lab-layout-preview lab-layout-preview--${item.preview}" aria-hidden="true"><i></i><i></i><i></i><i></i></span>

@@ -35,7 +35,10 @@ export function initClipPathWorkTabs(onAfterFilter) {
     });
     updateClipForButton(btn);
 
-    const cards = [...grid.querySelectorAll('[data-work-cat]')];
+    const cards = [
+      ...grid.querySelectorAll('[data-work-cat]'),
+      ...document.querySelectorAll('#layout-slider-showcase [data-work-cat]')
+    ];
     cards.forEach((card) => {
       const cCat = card.getAttribute('data-work-cat');
       const visible = cat === 'all' || cCat === cat;
@@ -50,6 +53,7 @@ export function initClipPathWorkTabs(onAfterFilter) {
       }
     });
 
+    document.dispatchEvent(new CustomEvent('kinetic:work-filter', { detail: { category: cat } }));
     if (typeof onAfterFilter === 'function') onAfterFilter();
   };
 

@@ -144,6 +144,19 @@ export const HORIZONTAL_REEL = [
   }
 ];
 
+export const LAYOUT_SLIDES = [
+  { title: 'Horyzont Fotonowy', category: 'Światło', filter: 'swiatlo', caption: 'Świetlny tunel zamknięty w chłodnym, błękitnym kadrze.', image: 'assets/images/future-corridor-blue.jpg' },
+  { title: 'Monolit i Cień', category: 'Architektura', filter: 'architektura', caption: 'Rytm kolumn i ostre światło zapisane w surowym kamieniu.', image: 'assets/images/arch-colonnade-shadow.jpg' },
+  { title: 'Ciekły Chrom', category: 'Ruch', filter: 'ruch', caption: 'Płynna, lustrzana materia zatrzymana w półobrocie.', image: 'assets/images/chrome-sculpture.jpg' },
+  { title: 'Pryzmat Widma', category: 'Światło', filter: 'swiatlo', caption: 'Kryształ rozdziela światło na ostre, kolorowe refleksy.', image: 'assets/images/prism-crystal-dark.jpg' },
+  { title: 'Łuk Powietrza', category: 'Architektura', filter: 'architektura', caption: 'Miękka krzywizna muzeum rozcina błękitne niebo.', image: 'assets/images/studio-curved-sky.jpg' },
+  { title: 'Złota Trajektoria', category: 'Ruch', filter: 'ruch', caption: 'Jedwab i ciało zapisują energię jednego gestu.', image: 'assets/images/motion-silk-leap.jpg' },
+  { title: 'Zorza Korytarza', category: 'Światło', filter: 'swiatlo', caption: 'Ciepły bursztynowy blask prowadzi wzrok w głąb przestrzeni.', image: 'assets/images/future-corridor-amber.jpg' },
+  { title: 'Geometria Światłocienia', category: 'Architektura', filter: 'architektura', caption: 'Czyste płaszczyzny spotykają się na granicy cienia.', image: 'assets/images/arch-geometry-white.jpg' },
+  { title: 'Ciemnia Minimalizmu', category: 'Przestrzeń', filter: 'architektura', caption: 'Cisza architektury i pojedynczy punkt światła.', image: 'assets/images/luxury-dark-interior.jpg' },
+  { title: 'Promień w Ruchu', category: 'Ruch', filter: 'ruch', caption: 'Złote promienie rozchodzą się jak ślad po impulsie.', image: 'assets/images/motion-golden-rays.jpg' }
+];
+
 export const STORY_CHAPTERS = [
   {
     step: '01',
