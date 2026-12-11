@@ -53,9 +53,10 @@ i `Alt+T` (następny motyw), reset w panelu. Ustawienia zapisują się w `localS
 
 Domyślna strona główna **Slider Showcase** pozwala przełączać trzy kompozycje slidera:
 Panorama, Plakat i Karty. Można filtrować karuzelę: Polecane, Weekend, Bezpłatne i Rodzinne,
-a także wybrać miejscowość. Wybory zapisują się lokalnie w przeglądarce. Karuzela ma strzałki,
-kropki, pauzę/wznowienie, obsługuje gesty dotykowe i klawiaturę oraz respektuje ustawienie
-ograniczenia ruchu.
+a także wybrać miejscowość. Slider pokazuje pełne liczniki i świeżość danych; z poziomu slajdu można dodać wydarzenie do
+ulubionych lub planu, udostępnić je albo pobrać plik ICS. Filtry, styl, tempo i stan autoplay
+zapisują się lokalnie. Karuzela ma reset, strzałki, kropki, pauzę/wznowienie, obsługuje gesty
+dotykowe i klawiaturę oraz respektuje ustawienie ograniczenia ruchu.
 
 Układy: Slider Showcase, Event Premium, Modern City, Dark Nightlife, Editorial Magazine,
 Immersive Cinematic, Local Community, Minimal Pro, Dynamic Discovery.

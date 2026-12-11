@@ -216,3 +216,27 @@
 .home-slider__location { display: inline-flex; align-items: center; gap: 0.6rem; max-width: 100%; color: var(--text-muted); font-size: 0.78rem; }
 .home-slider__location .select { min-width: 210px; min-height: 42px; padding-block: 0.45rem; }
 @media (max-width: 600px) { .home-slider__location { align-items: flex-start; flex-direction: column; gap: 0.35rem; width: 100%; } .home-slider__location .select { width: 100%; } }
+.home-slider__feed { display: inline-flex; align-items: center; gap: 0.45rem; }
+.home-slider__feed b { display: grid; place-items: center; min-width: 1.25rem; height: 1.25rem; padding-inline: 0.2rem; border-radius: 999px; background: color-mix(in srgb, var(--text) 8%, transparent); color: inherit; font-size: 0.66rem; }
+.home-slider__feed[aria-pressed='true'] b { background: color-mix(in srgb, white 22%, transparent); }
+.home-slider__filterbar { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 0.7rem; }
+.home-slider__place-tools { display: flex; align-items: center; flex-wrap: wrap; gap: 0.55rem; }
+.home-slider__reset { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 40px; padding: 0 0.75rem; border: 1px solid var(--border); border-radius: 999px; background: transparent; color: var(--text-soft); font-size: 0.75rem; cursor: pointer; }
+.home-slider__reset svg { width: 15px; height: 15px; }
+.home-slider__reset:disabled { opacity: 0.45; cursor: not-allowed; }
+.home-slider__result-count { margin: -0.35rem 0 0; color: var(--text-muted); font-size: 0.78rem; }
+.home-slider__speed select { min-height: 40px; padding: 0.45rem 0.65rem; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--text); font: inherit; font-size: 0.75rem; }
+.home-slider__quick-actions { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-top: 0.25rem; }
+.home-slider__quick-action { display: inline-flex; align-items: center; gap: 0.35rem; min-height: 36px; padding: 0.35rem 0.65rem; border: 1px solid rgb(255 255 255 / 32%); border-radius: 999px; background: rgb(0 0 0 / 25%); color: inherit; font: inherit; font-size: 0.74rem; cursor: pointer; backdrop-filter: blur(8px); }
+.home-slider__quick-action svg { width: 15px; height: 15px; }
+.home-slider__quick-action[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--on-accent, #fff); }
+.home-slider__slide--poster .home-slider__quick-action, .home-slider__slide--cards .home-slider__quick-action { border-color: var(--border); background: var(--surface); color: var(--text-soft); }
+.home-slider__slide--poster .home-slider__quick-action[aria-pressed='true'], .home-slider__slide--cards .home-slider__quick-action[aria-pressed='true'] { background: var(--accent); border-color: var(--accent); color: var(--on-accent, #fff); }
+.home-slider__freshness { display: inline-flex; align-items: center; gap: 0.35rem; margin: -0.2rem 0 0; color: rgb(255 255 255 / 78%); font-size: 0.72rem; }
+.home-slider__freshness svg { width: 14px; height: 14px; }
+.home-slider__freshness[data-state='stale'] { color: #ffd166; }
+.home-slider__freshness[data-state='unknown'] { color: rgb(255 255 255 / 64%); }
+.home-slider__slide--poster .home-slider__freshness, .home-slider__slide--cards .home-slider__freshness { color: var(--text-muted); }
+.home-slider__slide--poster .home-slider__freshness[data-state='stale'], .home-slider__slide--cards .home-slider__freshness[data-state='stale'] { color: #9a5c00; }
+@media (max-width: 760px) { .home-slider__filterbar { align-items: stretch; } .home-slider__place-tools { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; width: 100%; } .home-slider__place-tools .home-slider__location { width: auto; } .home-slider__reset { white-space: nowrap; } .home-slider__speed select { padding-inline: 0.45rem; } }
+@media (max-width: 460px) { .home-slider__place-tools { grid-template-columns: 1fr; } .home-slider__reset { justify-content: center; } .home-slider__controls { flex-wrap: wrap; } .home-slider__quick-action { min-height: 34px; padding-inline: 0.5rem; } }

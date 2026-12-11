@@ -1,6 +1,6 @@
 /**
  * KOCIEWIE LIVE — nagłówek i nawigacja mobilna.
- * Osiem układów korzysta z różnych kompozycji nagłówka (transparentny,
+ * Dziewięć układów korzysta z różnych kompozycji nagłówka (transparentny,
  * kompaktowy, masthead, ticker, wyszukiwarka w pasku).
  */
 
