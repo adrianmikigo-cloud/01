@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T01:00:33.147Z",
+  "generatedAt": "2026-12-11T01:01:33.051Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -6872,7 +6872,7 @@
           "name": "docs/",
           "type": "dir",
           "fileCount": 1,
-          "sizeKB": 3,
+          "sizeKB": 4,
           "children": [
             "DATA_SOURCES.md"
           ]
@@ -6881,7 +6881,7 @@
           "name": "js/",
           "type": "dir",
           "fileCount": 40,
-          "sizeKB": 362,
+          "sizeKB": 363,
           "children": [
             "app.js",
             "components",
@@ -6892,13 +6892,15 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 4,
-          "sizeKB": 25,
+          "fileCount": 6,
+          "sizeKB": 45,
           "children": [
             "build-pages.mjs",
             "check-data.mjs",
             "migrate-legacy.mjs",
-            "test-features.mjs"
+            "scrape-feeds.mjs",
+            "test-features.mjs",
+            "test-scrape-feeds.mjs"
           ]
         },
         {
@@ -6956,17 +6958,17 @@
       "stats": {
         "htmlFiles": 78,
         "cssFiles": 12,
-        "jsFiles": 47,
+        "jsFiles": 49,
         "jsonFiles": 6,
-        "totalFiles": 289,
-        "totalSizeKB": 19010,
+        "totalFiles": 291,
+        "totalSizeKB": 19032,
         "subpages": 78
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-11T00:46:32Z"
+      "lastUpdated": "2026-12-11T01:00:37Z"
     },
     {
       "folder": "www33",
