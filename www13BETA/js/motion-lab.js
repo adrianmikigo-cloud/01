@@ -37,7 +37,7 @@ const EFFECT_KEYS = ['spotlight', 'parallax', 'grain', 'aurora', 'transitions'];
 const DEFAULT_EFFECTS = { spotlight: true, parallax: true, grain: false, aurora: false, transitions: true };
 const DEFAULTS = {
   layout: 'atelier', palette: 'cyber-cyan', motion: 'cinematic',
-  effects: DEFAULT_EFFECTS, intensity: 65, compare: 'after',
+  effects: DEFAULT_EFFECTS, intensity: 65, tempo: 100, compare: 'after',
   accessibility: { reducedMotion: false, highContrast: false }
 };
 const PRESETS = {
@@ -96,6 +96,7 @@ function readInitialState() {
     ? new Set(params.get('effects').split(',').filter((key) => EFFECT_KEYS.includes(key)))
     : null;
   const rawIntensity = Number(params.get('intensity') ?? saved.intensity ?? DEFAULTS.intensity);
+  const rawTempo = Number(params.get('tempo') ?? saved.tempo ?? DEFAULTS.tempo);
   const savedAccessibility = saved.accessibility && typeof saved.accessibility === 'object' ? saved.accessibility : {};
   return {
     layout: validOr(params.get('layout') || saved.layout, LAYOUTS, DEFAULTS.layout),
@@ -106,6 +107,7 @@ function readInitialState() {
       enabledEffects ? enabledEffects.has(key) : Boolean(savedEffects[key] ?? DEFAULT_EFFECTS[key])
     ])),
     intensity: Number.isFinite(rawIntensity) ? Math.min(100, Math.max(0, Math.round(rawIntensity))) : DEFAULTS.intensity,
+    tempo: Number.isFinite(rawTempo) ? Math.min(150, Math.max(50, Math.round(rawTempo / 5) * 5)) : DEFAULTS.tempo,
     compare: params.has('ab') ? (params.get('ab') === 'before' ? 'before' : 'after') : (saved.compare === 'before' ? 'before' : 'after'),
     accessibility: {
       reducedMotion: params.has('reduce') ? params.get('reduce') === '1' : Boolean(savedAccessibility.reducedMotion),
@@ -150,6 +152,7 @@ function buildShareableUrl(base = location.href) {
   url.searchParams.set('motion', state.motion);
   url.searchParams.set('effects', EFFECT_KEYS.filter((key) => state.effects[key]).join(','));
   url.searchParams.set('intensity', String(state.intensity));
+  url.searchParams.set('tempo', String(state.tempo));
   url.searchParams.set('ab', state.compare);
   url.searchParams.set('reduce', state.accessibility.reducedMotion ? '1' : '0');
   url.searchParams.set('contrast', state.accessibility.highContrast ? 'high' : 'normal');
@@ -224,6 +227,8 @@ function applyState({ announce = false, persist = true } = {}) {
   html.dataset.effectAurora = state.effects.aurora ? 'on' : 'off';
   html.dataset.effectTransitions = state.effects.transitions ? 'on' : 'off';
   html.dataset.intensity = String(state.intensity);
+  html.dataset.tempo = String(state.tempo);
+  html.style.setProperty('--motion-tempo', (state.tempo / 100).toFixed(2));
   const intensity = state.intensity / 100;
   html.style.setProperty('--fx-intensity', intensity.toFixed(2));
   html.style.setProperty('--fx-grain-opacity', state.effects.grain ? (intensity * 0.12).toFixed(3) : '0');
@@ -261,6 +266,13 @@ function applyState({ announce = false, persist = true } = {}) {
   const intensityOutput = document.getElementById('lab-intensity-value');
   if (intensityInput) intensityInput.value = String(state.intensity);
   if (intensityOutput) intensityOutput.value = `${state.intensity}%`;
+  document.querySelectorAll('[data-motion-tempo]').forEach((input) => { input.value = String(state.tempo); });
+  document.querySelectorAll('[data-tempo-value]').forEach((output) => { output.value = `${state.tempo}%`; });
+  const layoutIndex = LAYOUTS.findIndex((item) => item.id === state.layout);
+  const layoutSlider = document.querySelector('[data-layout-slider]');
+  const layoutOutput = document.getElementById('lab-layout-value');
+  if (layoutSlider) layoutSlider.value = String(Math.max(0, layoutIndex));
+  if (layoutOutput) layoutOutput.value = `${LAYOUTS[Math.max(0, layoutIndex)].name} · ${layoutIndex + 1} / ${LAYOUTS.length}`;
   document.querySelectorAll('[data-a11y-toggle]').forEach((button) => {
     button.setAttribute('aria-checked', state.accessibility[button.dataset.a11yToggle] ? 'true' : 'false');
   });
@@ -282,7 +294,7 @@ function applyState({ announce = false, persist = true } = {}) {
     const palette = PALETTES.find((item) => item.id === state.palette)?.name;
     const motion = MOTIONS.find((item) => item.id === state.motion)?.name;
     const enabledCount = EFFECT_KEYS.filter((key) => state.effects[key]).length;
-    status.textContent = `Podgląd: ${layout} · ${palette} · ${motion} · ${enabledCount} efektów, moc ${state.intensity}%. Link jest gotowy do skopiowania.`;
+    status.textContent = `Podgląd: ${layout} · ${palette} · ${motion} · ${enabledCount} efektów, moc ${state.intensity}%, tempo ${state.tempo}%. Link jest gotowy do skopiowania.`;
   }
 }
 
@@ -473,7 +485,7 @@ async function copyShareUrl() {
   writeShareableUrl();
   try {
     await navigator.clipboard.writeText(location.href);
-    status.textContent = 'Skopiowano link z układem, paletą, animacją, efektami i mocą.';
+    status.textContent = 'Skopiowano link z układem, paletą, animacją, efektami, mocą i tempem.';
   } catch {
     status.textContent = 'Nie udało się skopiować automatycznie — skopiuj adres z paska przeglądarki.';
   }
@@ -521,6 +533,14 @@ dialog?.querySelector('[data-lab-intensity]')?.addEventListener('input', (event)
   state.intensity = Number(event.target.value);
   applyState({ announce: true });
 });
+document.querySelectorAll('[data-motion-tempo]').forEach((input) => input.addEventListener('input', (event) => {
+  state.tempo = Number(event.target.value);
+  applyState({ announce: true });
+}));
+dialog?.querySelector('[data-layout-slider]')?.addEventListener('input', (event) => {
+  const layout = LAYOUTS[Number(event.target.value)];
+  if (layout) { state.layout = layout.id; applyState({ announce: true }); }
+});
 dialog?.querySelector('[data-lab-close]')?.addEventListener('click', closeLab);
 backdrop?.addEventListener('click', closeLab);
 dialog?.querySelector('[data-lab-reset]')?.addEventListener('click', resetLab);
@@ -536,6 +556,14 @@ deviceBackdrop?.addEventListener('click', (event) => {
 window.addEventListener('resize', () => {
   if (!deviceBackdrop?.hidden) setDevicePreview(selectedDevice, { reload: false });
 }, { passive: true });
+document.querySelectorAll('[data-showcase-replay]').forEach((button) => button.addEventListener('click', () => {
+  const card = button.closest('[data-demo-card]');
+  if (!card) return;
+  card.classList.remove('is-replaying');
+  void card.offsetWidth;
+  card.classList.add('is-replaying');
+  window.setTimeout(() => card.classList.remove('is-replaying'), 1100);
+}));
 document.addEventListener('visibilitychange', () => {
   if (!fpsEnabled) return;
   if (document.hidden) {
