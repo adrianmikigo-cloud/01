@@ -6,7 +6,8 @@
     "color": "#f97316",
     "description": "Koncerty gwiazd, recitale autorskie, filharmonia i widowiska wokalno-instrumentalne na scenach Kociewia.",
     "group": "Muzyka i scena",
-    "label": "Koncerty"
+    "label": "Koncerty",
+    "cover": "assets/covers/koncerty/koncerty-cover.webp"
   },
   {
     "id": "muzyka",
@@ -15,7 +16,8 @@
     "color": "#ec4899",
     "description": "Orkiestry dęte, wieczory poezji śpiewanej, jam sessions, chóry i spotkania muzyczne.",
     "group": "Muzyka i scena",
-    "label": "Muzyka"
+    "label": "Muzyka",
+    "cover": "assets/covers/muzyka/muzyka-cover.webp"
   },
   {
     "id": "festyny",
@@ -24,7 +26,8 @@
     "color": "#eab308",
     "description": "Święta miast, dożynki gminne, plenerowe biesiady, rozświetlenia choinek i festyny sołeckie.",
     "group": "Miasto i świętowanie",
-    "label": "Festyny"
+    "label": "Festyny",
+    "cover": "assets/covers/festyny/festyny-cover.webp"
   },
   {
     "id": "kultura",
@@ -33,7 +36,8 @@
     "color": "#8b5cf6",
     "description": "Wieczory autorskie, stand-up, przeglądy twórczości, bale charytatywne i seanse biblioteczne.",
     "group": "Kultura i sztuka",
-    "label": "Kultura"
+    "label": "Kultura",
+    "cover": "assets/covers/kultura/kultura-cover.webp"
   },
   {
     "id": "sport",
@@ -42,7 +46,8 @@
     "color": "#10b981",
     "description": "Biegi uliczne i przełajowe, mecze ligowe SKS Kociewskie Diabły, rajdy MTB i marsze Nordic Walking.",
     "group": "Sport i rekreacja",
-    "label": "Sport"
+    "label": "Sport",
+    "cover": "assets/covers/sport/sport-cover.webp"
   },
   {
     "id": "turnieje",
@@ -51,7 +56,8 @@
     "color": "#06b6d4",
     "description": "Turnieje tenisa stołowego, szachowe mistrzostwa, zawody karate, tańca i memoriały sportowe.",
     "group": "Sport i rekreacja",
-    "label": "Turnieje"
+    "label": "Turnieje",
+    "cover": "assets/covers/turnieje/turnieje-cover.webp"
   },
   {
     "id": "wystawy",
@@ -60,7 +66,8 @@
     "color": "#a855f7",
     "description": "Wernisaże malarstwa, fotografii i ekspozycje regionalne w galeriach oraz muzeach Kociewia.",
     "group": "Kultura i sztuka",
-    "label": "Wystawy"
+    "label": "Wystawy",
+    "cover": "assets/covers/wystawy/wystawy-cover.webp"
   },
   {
     "id": "teatr",
@@ -69,7 +76,8 @@
     "color": "#ef4444",
     "description": "Spektakle dramatyczne i komediowe w Sali „Sokół” SCK, CKiS w Tczewie oraz na scenach ODK.",
     "group": "Kultura i sztuka",
-    "label": "Teatr"
+    "label": "Teatr",
+    "cover": "assets/covers/teatr/teatr-cover.webp"
   },
   {
     "id": "dla-dzieci",
@@ -78,7 +86,8 @@
     "color": "#38bdf8",
     "description": "Mikołajki, poranki filmowe przyjazne sensorycznie, teatr młodego widza i koncerty familijne.",
     "group": "Rodzina",
-    "label": "Dla dzieci"
+    "label": "Dla dzieci",
+    "cover": "assets/covers/dla-dzieci/dla-dzieci-cover.webp"
   },
   {
     "id": "warsztaty",
@@ -87,7 +96,8 @@
     "color": "#f59e0b",
     "description": "Kreatywne pracownie rękodzieła, malowania, ceramiki, haftu kociewskiego i rzemiosła.",
     "group": "Rodzina",
-    "label": "Warsztaty"
+    "label": "Warsztaty",
+    "cover": "assets/covers/warsztaty/warsztaty-cover.webp"
   },
   {
     "id": "edukacja",
@@ -96,7 +106,8 @@
     "color": "#3b82f6",
     "description": "Wykłady popularnonaukowe, prelekcje w bibliotekach, konkursy szkolne i quizy wiedzy.",
     "group": "Wiedza i społeczność",
-    "label": "Edukacja"
+    "label": "Edukacja",
+    "cover": "assets/covers/edukacja/edukacja-cover.webp"
   },
   {
     "id": "turystyka",
@@ -105,7 +116,8 @@
     "color": "#14b8a6",
     "description": "Spływy kajakowe Wdą i Wierzycą, nocne marsze na orientację i wyprawy po Borach Tucholskich.",
     "group": "Sport i rekreacja",
-    "label": "Turystyka"
+    "label": "Turystyka",
+    "cover": "assets/covers/turystyka/turystyka-cover.webp"
   },
   {
     "id": "historia",
@@ -114,7 +126,8 @@
     "color": "#b45309",
     "description": "Inscenizacje rycerskie na Zamku w Gniewie, rekonstrukcje słowiańskie w Owidzu i obchody rocznicowe.",
     "group": "Kultura i sztuka",
-    "label": "Historia"
+    "label": "Historia",
+    "cover": "assets/covers/historia/historia-cover.webp"
   },
   {
     "id": "jarmarki",
@@ -123,7 +136,8 @@
     "color": "#e11d48",
     "description": "Jarmarki bożonarodzeniowe, cysterskie i mikołajkowe z regionalnym rękodziełem oraz kuchnią Kociewia.",
     "group": "Miasto i świętowanie",
-    "label": "Jarmarki"
+    "label": "Jarmarki",
+    "cover": "assets/covers/jarmarki/jarmarki-cover.webp"
   },
   {
     "id": "imprezy-rodzinne",
@@ -132,7 +146,8 @@
     "color": "#22c55e",
     "description": "Pikniki wielopokoleniowe, spotkania z alpakami, zloty charytatywne i rodzinne świętowanie.",
     "group": "Rodzina",
-    "label": "Imprezy rodzinne"
+    "label": "Imprezy rodzinne",
+    "cover": "assets/covers/imprezy-rodzinne/imprezy-rodzinne-cover.webp"
   },
   {
     "id": "inne",
@@ -141,6 +156,7 @@
     "color": "#64748b",
     "description": "Akcje charytatywne, zbiórki krwi, finały WOŚP i inicjatywy społeczne mieszkańców regionu.",
     "group": "Wiedza i społeczność",
-    "label": "Inne"
+    "label": "Inne",
+    "cover": "assets/covers/inne/inne-cover.webp"
   }
 ]

@@ -117,6 +117,11 @@ nietknięte. Regeneracja: `python3 scripts/build-variants.py`. Szczegóły:
 Pakiet ikon PNG/ICO (`assets/icons/`) uzupełnia `favicon.svg`; generuje go
 `scripts/build-icons.mjs` (wymaga `sharp`).
 
+Kafle kategorii mają własne okładki `keyframe panorama` w `assets/covers/`
+(2–3 kadry zdjęć wydarzeń + nazwa kategorii). Generuje je
+`scripts/build-category-covers.py`; kafel podbiera wariant bez tekstu
+(`*-cover.webp`) i nakłada etykietę HTML.
+
 ## Ograniczenia (świadome)
 
 - Brak backendu: brak logowania, publikacji z panelu, wysyłki maili.
