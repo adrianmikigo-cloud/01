@@ -59,8 +59,7 @@ ulubionych lub planu, udostępnić je albo pobrać plik ICS. Filtry, styl, tempo
 zapisują się lokalnie. Karuzela ma reset, strzałki, kropki, pauzę/wznowienie, obsługuje gesty
 dotykowe i klawiaturę oraz respektuje ustawienie ograniczenia ruchu.
 
-Lista wydarzeń ma szybkie filtry „Dziś”, „Weekend”, „Bezpłatne”, „Rodzinne” i „Ulubione”,
-licznik aktywnych filtrów, kopiowanie aktualnego linku oraz eksport pasujących wyników do ICS.
+Lista wydarzeń ma trzy widoki: siatkę kart, kompaktową listę i chronologiczną oś czasu z grupowaniem po dniach. Ma też szybkie filtry „Dziś”, „Weekend”, „Bezpłatne”, „Rodzinne” i „Ulubione”, licznik aktywnych filtrów, kopiowanie aktualnego linku oraz eksport pasujących wyników do ICS.
 Licznik pokazuje zakres wyników, a fokus pozostaje przy przycisku po załadowaniu kolejnych kart.
 
 Układy: Slider Showcase, Slider Center Stage, Event Premium, Modern City, Dark Nightlife, Editorial Magazine,
