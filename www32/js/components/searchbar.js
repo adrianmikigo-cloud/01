@@ -2,7 +2,19 @@
 
 import { icon } from '../core/icons.js';
 import { esc } from '../core/dom.js';
-import { categories, locations } from '../core/data.js';
+import { categories, locations, allEvents } from '../core/data.js';
+
+function searchSuggestions() {
+  const values = new Map();
+  allEvents().forEach((event) => {
+    [event.title, event.organizer, event.venue, event.city].forEach((value) => {
+      const label = String(value || '').trim();
+      const key = label.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+      if (label.length > 2 && !values.has(key)) values.set(key, label);
+    });
+  });
+  return [...values.values()].slice(0, 48);
+}
 
 /**
  * @param {{value?: string, category?: string, location?: string, variant?: string, id?: string, label?: string}} [options]
@@ -36,7 +48,7 @@ export function searchBar(options = {}) {
     <label class="searchbar__field" for="${esc(id)}">
       ${icon('search')}
       <span class="visually-hidden">${esc(label)}</span>
-      <input id="${esc(id)}" type="search" name="q" value="${esc(value)}" placeholder="Koncert, warsztaty, jarmark, miejsce…" autocomplete="off">
+      <input id="${esc(id)}" type="search" name="q" value="${esc(value)}" placeholder="Koncert, warsztaty, jarmark, miejsce…" autocomplete="off" list="${esc(id)}-suggestions">
     </label>
     <span class="searchbar__divider" aria-hidden="true"></span>
     <label class="visually-hidden" for="${esc(id)}-cat">Kategoria</label>
@@ -51,6 +63,7 @@ export function searchBar(options = {}) {
         ${locationOptions}
       </select>` : ''}
     <button class="btn btn--primary" type="submit">${icon('search')} Szukaj</button>
+    <datalist id="${esc(id)}-suggestions">${searchSuggestions().map((item) => `<option value="${esc(item)}"></option>`).join('')}</datalist>
   </form>`;
 }
 

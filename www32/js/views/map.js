@@ -10,6 +10,7 @@ import { refreshReveals } from '../core/motion.js';
 import { pageHead } from '../components/pagehead.js';
 
 const hasCoords = (event) => Number.isFinite(event.lat) && Number.isFinite(event.lng);
+const fold = (value = '') => String(value).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').toLowerCase();
 
 function sanitize(params) {
   return {
@@ -25,8 +26,8 @@ function matches(event, params) {
   if (params.kategoria && !(event.categories || []).some((c) => c.id === params.kategoria)) return false;
   if (params.miejscowosc && event.locationId !== params.miejscowosc) return false;
   if (params.q) {
-    const needle = params.q.toLowerCase();
-    const haystack = `${event.title} ${event.city} ${event.venue} ${event.shortDescription}`.toLowerCase();
+    const needle = fold(params.q);
+    const haystack = event.searchText || fold(`${event.title} ${event.city} ${event.venue} ${event.organizer} ${event.sourceName} ${event.shortDescription}`);
     if (!haystack.includes(needle)) return false;
   }
   return true;

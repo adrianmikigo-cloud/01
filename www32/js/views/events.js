@@ -23,6 +23,7 @@ import { filtersPanel, activeFiltersBar, summaryText, DATE_PRESETS } from '../co
 import { searchBar } from '../components/searchbar.js';
 import { pageHead } from '../components/pagehead.js';
 import { refreshReveals } from '../core/motion.js';
+import { getSavedSearches, saveSearchPreset, removeSearchPreset } from '../core/saved-searches.js';
 
 const PAGE_SIZE = 18;
 const SORTS = [
@@ -30,9 +31,10 @@ const SORTS = [
   { id: 'dodane', label: 'Najnowsze' },
   { id: 'polecane', label: 'Polecane' },
   { id: 'alfabetycznie', label: 'A–Z' },
+  { id: 'zweryfikowane', label: 'Ostatnio sprawdzone' },
 ];
 
-const VALID_KEYS = ['q', 'kategoria', 'miejscowosc', 'data', 'od', 'do', 'cena', 'rodzinne', 'ulubione', 'sort', 'widok'];
+const VALID_KEYS = ['q', 'kategoria', 'miejscowosc', 'data', 'od', 'do', 'cena', 'rodzinne', 'ulubione', 'aktualne', 'sort', 'widok'];
 
 function sanitize(params) {
   const clean = {};
@@ -46,6 +48,7 @@ function sanitize(params) {
   if (clean.cena && !['free', 'paid'].includes(clean.cena)) delete clean.cena;
   if (clean.rodzinne && clean.rodzinne !== '1') delete clean.rodzinne;
   if (clean.ulubione && clean.ulubione !== '1') delete clean.ulubione;
+  if (clean.aktualne && clean.aktualne !== '1') delete clean.aktualne;
   if (clean.widok && !['siatka', 'lista', 'czas'].includes(clean.widok)) delete clean.widok;
   if (clean.data && !DATE_PRESETS.some((preset) => preset.id === clean.data)) delete clean.data;
   if (clean.data !== 'custom') {
@@ -126,7 +129,7 @@ function heading(params, total) {
 }
 
 function activeFilterCount(params) {
-  return ['q', 'kategoria', 'miejscowosc', 'data', 'cena', 'rodzinne', 'ulubione'].filter((key) => Boolean(params[key])).length;
+  return ['q', 'kategoria', 'miejscowosc', 'data', 'cena', 'rodzinne', 'ulubione', 'aktualne'].filter((key) => Boolean(params[key])).length;
 }
 
 function eventWord(count) {
@@ -148,10 +151,14 @@ function toolbar(params, total, shown, nearbyActive = false) {
     <p class="results-bar__count"><strong>${visible === 0 ? 0 : 1}–${visible}</strong> z <strong>${total}</strong> ${eventWord(total)} ${params.data === 'archiwum' ? 'w archiwum' : ''}${nearbyActive ? ' · najbliżej Twojej lokalizacji' : ''}</p>
     <div class="results-bar__quick" role="group" aria-label="Szybkie filtry">
       ${quickFilterButton('today', 'Dziś', params.data === 'today', 'sun')}
+      ${quickFilterButton('tomorrow', 'Jutro', params.data === 'tomorrow', 'clock')}
+      ${quickFilterButton('week', '7 dni', params.data === 'week', 'calendar-days')}
+      ${quickFilterButton('month', 'Ten miesiąc', params.data === 'month', 'calendar')}
       ${quickFilterButton('weekend', 'Weekend', params.data === 'weekend', 'calendar-days')}
       ${quickFilterButton('free', 'Bezpłatne', params.cena === 'free', 'ticket')}
       ${quickFilterButton('family', 'Rodzinne', params.rodzinne === '1', 'users')}
       ${quickFilterButton('favorites', 'Ulubione', params.ulubione === '1', 'heart')}
+      ${quickFilterButton('verified', 'Sprawdzone ≤30 dni', params.aktualne === '1', 'check-circle')}
     </div>
     <div class="results-bar__actions">
       <button class="btn btn--outline btn--sm filters-open" type="button" data-open-filters>${icon('filter')} Filtry${filters ? ` <span class="results-filter-count">${filters}</span>` : ''}</button>
@@ -176,6 +183,21 @@ function toolbar(params, total, shown, nearbyActive = false) {
   </div>`;
 }
 
+function savedSearchesMarkup() {
+  const presets = getSavedSearches();
+  return `<details class="results-saved-searches" data-saved-searches>
+    <summary>${icon('bookmark')} Zapisane filtry <span>${presets.length}</span></summary>
+    <form class="results-saved-searches__form" data-save-search>
+      <label class="sr-only" for="savedSearchName">Nazwa zestawu filtrów</label>
+      <input class="input" id="savedSearchName" name="name" maxlength="40" required placeholder="np. Bezpłatne koncerty w Tczewie">
+      <button class="btn btn--outline btn--sm" type="submit">${icon('save')} Zapisz obecne</button>
+    </form>
+    <div class="results-saved-searches__list" aria-live="polite">
+      ${presets.length ? presets.map((preset) => `<div class="results-saved-searches__item"><button class="btn btn--ghost btn--sm" type="button" data-load-saved-search="${esc(preset.id)}">${icon('filter')} ${esc(preset.name)}</button><button class="icon-btn" type="button" data-delete-saved-search="${esc(preset.id)}" aria-label="Usuń zapisane wyszukiwanie: ${esc(preset.name)}">${icon('trash')}</button></div>`).join('') : '<p class="muted">Zapisane zestawy są prywatne i dostępne tylko w tej przeglądarce.</p>'}
+    </div>
+  </details>`;
+}
+
 function resultsArea(params, shown, origin = null) {
   const result = queryEvents(params);
   const items = origin
@@ -184,6 +206,7 @@ function resultsArea(params, shown, origin = null) {
     : result.items;
   return `<div class="results" data-results>
     ${toolbar(params, result.total, shown, Boolean(origin))}
+    ${savedSearchesMarkup()}
     ${activeFiltersBar(params)}
     <div data-results-content tabindex="-1">${resultsMarkup(items, params, shown, Boolean(origin))}</div>
   </div>`;
@@ -235,17 +258,19 @@ export function render(root, ctx) {
     const scrollY = window.scrollY;
     const active = document.activeElement;
     const focusKey = keepFocus && active?.dataset?.filter ? active.dataset.filter : null;
+    const focusPanel = active?.closest('.filters-drawer') ? '.filters-drawer' : '.listing__aside';
     const actionFocus = active?.matches?.('[data-quick-filter]')
       ? `[data-quick-filter="${active.dataset.quickFilter}"]`
       : active?.matches?.('[data-view-toggle]')
         ? `[data-view-toggle="${active.dataset.viewToggle}"]`
-        : active?.matches?.('[data-sort]') ? '[data-sort]'
+        : active?.matches?.('[data-load-saved-search]') ? `[data-load-saved-search="${active.dataset.loadSavedSearch}"]`
+          : active?.matches?.('[data-sort]') ? '[data-sort]'
           : active?.matches?.('[data-sort-nearby]') ? '[data-sort-nearby]' : '';
     const wasLoadMore = active?.matches?.('[data-load-more]') || false;
     const target = queryEvents(state.params);
     area.outerHTML = resultsArea(state.params, state.shown, nearbyOrigin);
     if (focusKey) {
-      const field = page.querySelector(`[data-results] [data-filter="${focusKey}"]`);
+      const field = page.querySelector(`${focusPanel} [data-filter="${focusKey}"]`);
       field?.focus();
       field?.setSelectionRange?.(field.value.length, field.value.length);
     } else if (actionFocus) {
@@ -331,14 +356,31 @@ export function render(root, ctx) {
     const target = event.target.closest('button, a');
     if (!target || !page.contains(target)) return;
 
+    if (target.matches('[data-load-saved-search]')) {
+      const preset = getSavedSearches().find((item) => item.id === target.dataset.loadSavedSearch);
+      if (!preset) return;
+      apply({ q: '', kategoria: '', miejscowosc: '', data: '', od: '', do: '', cena: '', rodzinne: '', ulubione: '', aktualne: '', sort: 'najblizsze', ...preset.params });
+      toast(`Wczytano filtry: ${preset.name}`);
+      return;
+    }
+
+    if (target.matches('[data-delete-saved-search]')) {
+      const success = removeSearchPreset(target.dataset.deleteSavedSearch);
+      renderResults();
+      page.querySelector('.results-saved-searches > summary')?.focus({ preventScroll: true });
+      toast(success ? 'Usunięto zapisany zestaw filtrów.' : 'Nie udało się usunąć zestawu filtrów.', { type: success ? 'success' : 'error' });
+      return;
+    }
+
     if (target.matches('[data-quick-filter]')) {
       const kind = target.dataset.quickFilter;
-      if (kind === 'today' || kind === 'weekend') {
+      if (['today', 'tomorrow', 'weekend', 'week', 'month'].includes(kind)) {
         const value = state.params.data === kind ? '' : kind;
         apply({ data: value, od: '', do: '' });
       } else if (kind === 'free') apply({ cena: state.params.cena === 'free' ? '' : 'free' });
       else if (kind === 'family') apply({ rodzinne: state.params.rodzinne === '1' ? '' : '1' });
       else if (kind === 'favorites') apply({ ulubione: state.params.ulubione === '1' ? '' : '1' });
+      else if (kind === 'verified') apply({ aktualne: state.params.aktualne === '1' ? '' : '1' });
       return;
     }
 
@@ -455,6 +497,24 @@ export function render(root, ctx) {
 
   });
 
+  page.addEventListener('submit', (event) => {
+    const form = event.target.closest('[data-save-search]');
+    if (!form) return;
+    event.preventDefault();
+    const name = String(new FormData(form).get('name') || '').trim();
+    const result = saveSearchPreset(name, state.params);
+    if (!result.ok) {
+      const message = result.reason === 'limit' ? 'Możesz zapisać maksymalnie 8 zestawów. Usuń jeden, aby dodać kolejny.' : result.reason === 'storage' ? 'Przeglądarka nie pozwoliła zapisać zestawu lokalnie.' : 'Wpisz nazwę zestawu filtrów.';
+      toast(message, { type: 'error' });
+      return;
+    }
+    renderResults();
+    const details = page.querySelector('[data-saved-searches]');
+    if (details) details.open = true;
+    page.querySelector('#savedSearchName')?.focus({ preventScroll: true });
+    toast(result.replaced ? `Zaktualizowano zapis: ${result.preset.name}` : `Zapisano filtry: ${result.preset.name}`);
+  });
+
   let debounce = null;
   const onSearchInput = (event) => {
     const field = event.target.closest('[data-filter="q"]');
@@ -491,7 +551,9 @@ export function render(root, ctx) {
   });
 
   const scrim = page.querySelector('[data-filters-scrim]');
+  let filterTrigger = null;
   const openFilters = () => {
+    filterTrigger = document.activeElement;
     const drawer = page.querySelector('#filtersDrawer');
     drawer?.classList.add('is-open');
     drawer?.setAttribute('aria-hidden', 'false');
@@ -503,17 +565,39 @@ export function render(root, ctx) {
   };
   const closeFilters = () => {
     const drawer = page.querySelector('#filtersDrawer');
+    const wasOpen = drawer?.classList.contains('is-open');
     drawer?.classList.remove('is-open');
     drawer?.setAttribute('aria-hidden', 'true');
     const scrimEl = page.querySelector('[data-filters-scrim]');
     scrimEl?.setAttribute('hidden', '');
     scrimEl?.classList.remove('is-visible');
     document.body.classList.remove('no-scroll');
+    if (wasOpen) {
+      const trigger = filterTrigger?.isConnected ? filterTrigger : page.querySelector('[data-open-filters]');
+      trigger?.focus({ preventScroll: true });
+    }
   };
   scrim?.addEventListener('click', closeFilters);
 
   const onKey = (event) => {
-    if (event.key === 'Escape') closeFilters();
+    const drawer = page.querySelector('#filtersDrawer');
+    if (event.key === 'Escape' && drawer?.classList.contains('is-open')) {
+      closeFilters();
+      return;
+    }
+    if (event.key !== 'Tab' || !drawer?.classList.contains('is-open')) return;
+    const focusable = [...drawer.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')]
+      .filter((element) => !element.hidden && element.getAttribute('aria-hidden') !== 'true');
+    if (!focusable.length) { event.preventDefault(); return; }
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+    if (event.shiftKey && (document.activeElement === first || !drawer.contains(document.activeElement))) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && (document.activeElement === last || !drawer.contains(document.activeElement))) {
+      event.preventDefault();
+      first.focus();
+    }
   };
   document.addEventListener('keydown', onKey);
 

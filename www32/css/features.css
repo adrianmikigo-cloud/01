@@ -356,3 +356,18 @@ body[data-route='moderacja'] .scrape-review-toolbar { position: sticky; top: var
 .scrape-duplicate-hint ul { display: grid; gap: 0.2rem; margin: 0; padding-left: 1.2rem; }
 .scrape-duplicate-hint a { color: var(--accent); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
 .scrape-duplicate-hint > span { font-size: 0.75rem; }
+
+/* Lokalne zapisane zestawy filtrów. */
+.results-saved-searches { margin-block: 0.55rem; padding: 0.55rem 0.75rem; border: 1px solid var(--border); border-radius: 0.8rem; background: var(--surface); }
+.results-saved-searches > summary { display: flex; width: fit-content; align-items: center; gap: 0.4rem; color: var(--text-soft); font-size: 0.8rem; font-weight: 750; cursor: pointer; }
+.results-saved-searches > summary svg { width: 1rem; height: 1rem; }
+.results-saved-searches > summary span { display: grid; place-items: center; min-width: 1.3rem; min-height: 1.3rem; padding-inline: 0.25rem; border-radius: 999px; background: var(--surface-2); font-size: 0.68rem; }
+.results-saved-searches__form { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-block: 0.65rem; }
+.results-saved-searches__form .input { flex: 1 1 15rem; min-width: 0; min-height: 38px; }
+.results-saved-searches__list { display: grid; gap: 0.35rem; }
+.results-saved-searches__list > .muted { margin: 0; font-size: 0.78rem; }
+.results-saved-searches__item { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem; }
+.results-saved-searches__item > button:first-child { justify-content: flex-start; max-width: min(100%, 26rem); }
+.results-saved-searches__item .icon-btn { width: 36px; height: 36px; }
+.results-saved-searches__item .icon-btn svg { width: 15px; height: 15px; }
+@media (max-width: 560px) { .results-saved-searches__form .btn { flex: 1 1 100%; } }
