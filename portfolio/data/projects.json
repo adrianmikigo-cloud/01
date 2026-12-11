@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T14:40:59.027Z",
+  "generatedAt": "2026-12-11T14:59:47.100Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -4464,7 +4464,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 5,
-          "sizeKB": 85,
+          "sizeKB": 86,
           "children": [
             "effects.css",
             "lab.css",
@@ -4476,17 +4476,17 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 9,
-          "sizeKB": 103,
+          "fileCount": 10,
+          "sizeKB": 105,
           "children": [
             "app.js",
             "cursor-magnetic.js",
             "interactions.js",
+            "menu-settings.js",
             "motion-lab.js",
             "scroll-choreography.js",
             "spring-engine.js",
-            "studio-data.js",
-            "variant-picker.js"
+            "studio-data.js"
           ]
         },
         {
@@ -4508,17 +4508,17 @@
       "stats": {
         "htmlFiles": 2,
         "cssFiles": 5,
-        "jsFiles": 9,
+        "jsFiles": 10,
         "jsonFiles": 0,
-        "totalFiles": 35,
-        "totalSizeKB": 4691,
+        "totalFiles": 36,
+        "totalSizeKB": 4695,
         "subpages": 2
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-11T14:40:04Z"
+      "lastUpdated": "2026-12-11T14:58:13Z"
     },
     {
       "folder": "www14",
