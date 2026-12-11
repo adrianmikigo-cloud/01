@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T21:28:30.588Z",
+  "generatedAt": "2026-12-11T22:00:46.770Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7156,7 +7156,7 @@
           "name": "assets/",
           "type": "dir",
           "fileCount": 572,
-          "sizeKB": 50603,
+          "sizeKB": 54588,
           "children": [
             "IMAGE_VARIANTS.md",
             "covers",
@@ -7293,14 +7293,14 @@
         "jsFiles": 54,
         "jsonFiles": 6,
         "totalFiles": 727,
-        "totalSizeKB": 52145,
+        "totalSizeKB": 56130,
         "subpages": 78
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-11T21:27:07Z"
+      "lastUpdated": "2026-12-11T21:59:14Z"
     },
     {
       "folder": "www33",
