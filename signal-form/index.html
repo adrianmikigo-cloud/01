@@ -313,7 +313,22 @@
           <div class="audio-visualizer__copy">
             <span class="eyebrow">Music Studio · Eksperyment 01</span>
             <h2 id="audio-visualizer-title" class="section-heading">Ślad dźwięku</h2>
-            <p>Bas rozszerza pierścień, a fala w środku pokazuje przebieg sygnału. Dźwięk powstaje w przeglądarce i startuje dopiero po kliknięciu.</p>
+            <p id="audio-effect-description" data-effect-description>Ślad dźwięku — bas rozszerza pierścień, a fala w środku pokazuje przebieg sygnału.</p>
+            <div class="audio-visualizer__effects">
+              <label for="audio-effect">Efekt wizualny</label>
+              <select id="audio-effect" aria-describedby="audio-effect-description">
+                <option value="pulse">Ślad dźwięku</option>
+                <option value="spectrum">Widmo</option>
+                <option value="waveform">Fala</option>
+                <option value="rings">Rezonans</option>
+                <option value="ribbons">Wstęgi</option>
+                <option value="particles">Konstelacja</option>
+                <option value="tunnel">Tunel</option>
+                <option value="terrain">Krajobraz</option>
+                <option value="matrix">Matryca</option>
+                <option value="orbitals">Orbity</option>
+              </select>
+            </div>
             <button type="button" class="btn-pill">Odtwórz próbkę</button>
             <p class="audio-visualizer__status" role="status">Gotowe do odtworzenia.</p>
           </div>
