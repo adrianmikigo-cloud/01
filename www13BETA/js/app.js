@@ -6,7 +6,8 @@ import {
   STYLE_VARIANTS,
   STUDIO_WORKS,
   HORIZONTAL_REEL,
-  STORY_CHAPTERS
+  STORY_CHAPTERS,
+  LAYOUT_SLIDES
 } from './studio-data.js';
 import { initCursorAndMagnetics } from './cursor-magnetic.js';
 import {
@@ -81,6 +82,82 @@ function renderWorksGrid() {
       </article>
     `
   ).join('');
+}
+
+function renderLayoutSlider() {
+  const host = document.getElementById('layout-slider-showcase');
+  if (!host) return;
+  host.innerHTML = `
+    <div class="layout-slider__main" role="region" aria-roledescription="karuzela" aria-label="Dziesięć wybranych kadrów">
+      <div class="layout-slider__visual">
+        <img class="layout-slider__image" data-slider-image src="${LAYOUT_SLIDES[0].image}" alt="${LAYOUT_SLIDES[0].title}" width="1500" height="950" />
+        <span class="layout-slider__counter" data-slider-counter aria-live="polite">01 <i>/</i> ${String(LAYOUT_SLIDES.length).padStart(2, '0')}</span>
+        <div class="layout-slider__arrows">
+          <button type="button" data-slider-prev aria-label="Poprzedni kadr">←</button>
+          <button type="button" data-slider-next aria-label="Następny kadr">→</button>
+        </div>
+        <div class="layout-slider__copy" aria-live="polite" aria-atomic="true">
+          <span data-slider-category>${LAYOUT_SLIDES[0].category} · KADR 01</span>
+          <h3 data-slider-title>${LAYOUT_SLIDES[0].title}</h3>
+          <p data-slider-caption>${LAYOUT_SLIDES[0].caption}</p>
+        </div>
+      </div>
+      <div class="layout-slider__thumbs" role="group" aria-label="Wybierz jeden z dziesięciu kadrów">
+        ${LAYOUT_SLIDES.map((slide, index) => `
+          <button type="button" class="layout-slider__thumb ${index === 0 ? 'is-active' : ''}" data-slider-to="${index}" data-work-cat="${slide.filter}" aria-pressed="${index === 0 ? 'true' : 'false'}" aria-label="Kadr ${index + 1}: ${slide.title}">
+            <img src="${slide.image}" alt="" loading="lazy" width="180" height="120" />
+            <span>${String(index + 1).padStart(2, '0')}</span>
+          </button>
+        `).join('')}
+      </div>
+    </div>`;
+
+  let activeIndex = 0;
+  const image = host.querySelector('[data-slider-image]');
+  const counter = host.querySelector('[data-slider-counter]');
+  const title = host.querySelector('[data-slider-title]');
+  const category = host.querySelector('[data-slider-category]');
+  const caption = host.querySelector('[data-slider-caption]');
+  const thumbs = [...host.querySelectorAll('[data-slider-to]')];
+  const selectSlide = (nextIndex) => {
+    const available = thumbs.map((button, index) => button.hidden ? -1 : index).filter((index) => index >= 0);
+    if (!available.length) return;
+    const availablePosition = available.indexOf(nextIndex);
+    if (availablePosition >= 0) activeIndex = nextIndex;
+    else {
+      const activePosition = Math.max(0, available.indexOf(activeIndex));
+      const step = nextIndex > activeIndex ? 1 : -1;
+      activeIndex = available[(activePosition + step + available.length) % available.length];
+    }
+    const slide = LAYOUT_SLIDES[activeIndex];
+    image.classList.remove('is-changing');
+    void image.offsetWidth;
+    image.src = slide.image;
+    image.alt = slide.title;
+    image.classList.add('is-changing');
+    counter.innerHTML = `${String(activeIndex + 1).padStart(2, '0')} <i>/</i> ${String(LAYOUT_SLIDES.length).padStart(2, '0')}`;
+    title.textContent = slide.title;
+    category.textContent = `${slide.category} · KADR ${String(activeIndex + 1).padStart(2, '0')}`;
+    caption.textContent = slide.caption;
+    thumbs.forEach((button, index) => {
+      const selected = index === activeIndex;
+      button.classList.toggle('is-active', selected);
+      button.setAttribute('aria-pressed', selected ? 'true' : 'false');
+    });
+    thumbs[activeIndex].scrollIntoView({ behavior: document.documentElement.dataset.previewReducedMotion === 'on' || window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth', block: 'nearest', inline: 'nearest' });
+  };
+  document.addEventListener('kinetic:work-filter', (event) => {
+    const categoryFilter = event.detail?.category || 'all';
+    thumbs.forEach((button) => { button.hidden = categoryFilter !== 'all' && button.dataset.workCat !== categoryFilter; });
+    if (thumbs[activeIndex]?.hidden) selectSlide(thumbs.findIndex((button) => !button.hidden));
+  });
+  host.querySelector('[data-slider-prev]').addEventListener('click', () => selectSlide(activeIndex - 1));
+  host.querySelector('[data-slider-next]').addEventListener('click', () => selectSlide(activeIndex + 1));
+  thumbs.forEach((button) => button.addEventListener('click', () => selectSlide(Number(button.dataset.sliderTo))));
+  host.querySelector('.layout-slider__main').addEventListener('keydown', (event) => {
+    if (event.key === 'ArrowLeft') { event.preventDefault(); selectSlide(activeIndex - 1); }
+    if (event.key === 'ArrowRight') { event.preventDefault(); selectSlide(activeIndex + 1); }
+  });
 }
 
 function renderHorizontalReel() {
@@ -199,6 +276,7 @@ document.addEventListener('kinetic:accessibility-change', () => {
 
 function bootstrap() {
   renderWorksGrid();
+  renderLayoutSlider();
   renderHorizontalReel();
   renderStoryStage();
   renderVariantPreviewCards();
