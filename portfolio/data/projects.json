@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T14:59:47.100Z",
+  "generatedAt": "2026-12-11T15:10:25.869Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 46,
+    "totalDetected": 47,
     "publishedCount": 46,
-    "unpublishedCount": 0,
-    "thumbnailsCount": 46,
+    "unpublishedCount": 1,
+    "thumbnailsCount": 47,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -2604,6 +2604,144 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-03T00:07:53Z"
+    },
+    {
+      "folder": "signal-form",
+      "displayCode": "SIGNAL-FORM",
+      "title": "SIGNAL / FORM — Technologia, dźwięk i obraz",
+      "description": "SIGNAL / FORM — koncepcyjna prezentacja marki łączącej IT, sprzęt, oprogramowanie, dźwięk i animację.",
+      "url": "https://adrianmikigo-cloud.github.io/01/signal-form/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/signal-form",
+      "thumbnail": "portfolio/thumbnails/signal-form.webp",
+      "thumbnailFallback": "portfolio/thumbnails/signal-form.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Filtrowanie",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 26 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Filtrowanie",
+          "evidence": "Wielokryterialne filtrowanie kategorii i tagów bez przeładowania"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "2 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 11,
+          "sizeKB": 43,
+          "children": [
+            "favicon.svg",
+            "images"
+          ]
+        },
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 5,
+          "sizeKB": 86,
+          "children": [
+            "effects.css",
+            "lab.css",
+            "picker.css",
+            "style.css",
+            "themes.css"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 10,
+          "sizeKB": 105,
+          "children": [
+            "app.js",
+            "cursor-magnetic.js",
+            "interactions.js",
+            "menu-settings.js",
+            "motion-lab.js",
+            "scroll-choreography.js",
+            "spring-engine.js",
+            "studio-data.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 33
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
+          "name": "work.html",
+          "type": "file",
+          "sizeKB": 3
+        }
+      ],
+      "stats": {
+        "htmlFiles": 2,
+        "cssFiles": 5,
+        "jsFiles": 10,
+        "jsonFiles": 0,
+        "totalFiles": 29,
+        "totalSizeKB": 271,
+        "subpages": 2
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-11T15:09:30Z"
     },
     {
       "folder": "ujecia",
