@@ -1,4 +1,4 @@
-const VERSION = 'kl-www32-v2';
+const VERSION = 'kl-www32-v3';
 const CORE_CACHE = `${VERSION}-core`;
 const DATA_CACHE = `${VERSION}-data`;
 const IMAGE_CACHE = `${VERSION}-images`;

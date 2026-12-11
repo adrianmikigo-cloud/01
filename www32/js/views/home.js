@@ -36,11 +36,13 @@ import {
   allEvents,
   eventsOn,
 } from '../core/data.js';
-import { getNearbyLocation, setNearbyLocation } from '../core/store.js';
+import { getNearbyLocation, setNearbyLocation, getFavorites, getWeekendPlan } from '../core/store.js';
 import { eventCard, eventRow, categoryTile, locationTile, newsCard, picture } from '../components/cards.js';
 import { searchBar } from '../components/searchbar.js';
 import { createEventMap, mapTeaserMarkup } from '../components/map.js';
 import { toast } from '../components/toast.js';
+import { initShare } from '../components/share.js';
+import { freshnessInfo } from '../core/freshness.js';
 import { refreshReveals } from '../core/motion.js';
 
 const HERO_IMAGES = [
@@ -162,6 +164,9 @@ const HOME_SLIDER_FEEDS = [
 ];
 const HOME_SLIDER_FEED_KEY = 'kl_home_slider_feed_v1';
 const HOME_SLIDER_LOCATION_KEY = 'kl_home_slider_location_v1';
+const HOME_SLIDER_AUTOPLAY_KEY = 'kl_home_slider_autoplay_v1';
+const HOME_SLIDER_SPEED_KEY = 'kl_home_slider_speed_v1';
+const HOME_SLIDER_SPEEDS = [5, 7, 10];
 
 function getHomeSliderLocation() {
   try {
@@ -170,6 +175,24 @@ function getHomeSliderLocation() {
   } catch {
     return 'all';
   }
+}
+
+function getHomeSliderSpeed() {
+  try {
+    const saved = Number(localStorage.getItem(HOME_SLIDER_SPEED_KEY));
+    return HOME_SLIDER_SPEEDS.includes(saved) ? saved : 7;
+  } catch {
+    return 7;
+  }
+}
+
+function getHomeSliderAutoplay() {
+  try {
+    const saved = localStorage.getItem(HOME_SLIDER_AUTOPLAY_KEY);
+    if (saved === '1') return true;
+    if (saved === '0') return false;
+  } catch { /* respect browser default below */ }
+  return !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
 }
 
 function getHomeSliderFeed() {
@@ -190,7 +213,7 @@ function getHomeSliderStyle() {
   }
 }
 
-function homeSliderSlides(ctx, feed = 'featured', locationId = 'all') {
+function homeSliderSlides(ctx, feed = 'featured', locationId = 'all', limit = 8) {
   const upcoming = upcomingEvents(24).filter((event) => !event.isDraft && event.status !== 'cancelled');
   const candidates = {
     featured: [...ctx.featured, ...ctx.upcoming, ...upcoming],
@@ -199,20 +222,31 @@ function homeSliderSlides(ctx, feed = 'featured', locationId = 'all') {
     family: upcoming.filter((event) => event.familyFriendly),
   }[feed] || upcoming;
   const seen = new Set();
-  return candidates
+  const matching = candidates
     .filter((event) => event && !event.isDraft && event.status !== 'cancelled' && ['upcoming', 'ongoing'].includes(event.phase))
     .filter((event) => locationId === 'all' || event.locationId === locationId)
     .filter((event) => {
       if (seen.has(event.slug)) return false;
       seen.add(event.slug);
       return true;
-    })
-    .slice(0, 8);
+    });
+  return limit ? matching.slice(0, limit) : matching;
+}
+
+function eventCountLabel(count) {
+  const lastTwo = count % 100;
+  const last = count % 10;
+  if (count === 1) return 'wydarzenie';
+  if (last >= 2 && last <= 4 && (lastTwo < 12 || lastTwo > 14)) return 'wydarzenia';
+  return 'wydarzeń';
 }
 
 function homeSliderSlide(event, style, index) {
   const location = [event.city, event.venue].filter(Boolean).join(' · ');
   const label = `${event.categoryMeta?.label || 'Wydarzenie'} · ${relativeDayLabel(event.startDate)}`;
+  const favorite = getFavorites().includes(event.slug);
+  const planned = getWeekendPlan().includes(event.slug);
+  const freshness = freshnessInfo(event);
   const photo = picture(event.image, `${event.title} — ${event.city}`, {
     eager: index === 0,
     sizes: style === 'cards' ? '(max-width: 760px) 90vw, 72vw' : '100vw',
@@ -224,7 +258,14 @@ function homeSliderSlide(event, style, index) {
       <h2><a href="${href(`/wydarzenie/${event.slug}`)}">${esc(event.title)}</a></h2>
       <p>${esc(event.shortDescription || location)}</p>
       <div class="home-slider__meta"><span>${icon('map-pin')} ${esc(location || event.city)}</span><span>${icon('calendar')} ${esc(formatDate(event.startDate, 'long'))}${event.startTime ? ` · ${esc(formatTime(event.startTime))}` : ''}</span></div>
+      <p class="home-slider__freshness" data-state="${freshness.state}">${icon('clock')} ${esc(freshness.label)}</p>
       <div class="home-slider__actions"><a class="btn btn--primary" href="${href(`/wydarzenie/${event.slug}`)}">Szczegóły wydarzenia ${icon('arrow-right')}</a><span class="home-slider__price">${esc(priceLabel(event))}</span></div>
+      <div class="home-slider__quick-actions">
+        <button class="home-slider__quick-action" type="button" data-fav="${esc(event.slug)}" aria-pressed="${favorite}" aria-label="${favorite ? 'Usuń z ulubionych' : 'Dodaj do ulubionych'}: ${esc(event.title)}">${icon('heart')}<span>${favorite ? 'Zapisano' : 'Ulubione'}</span></button>
+        <button class="home-slider__quick-action" type="button" data-plan="${esc(event.slug)}" aria-pressed="${planned}" aria-label="${planned ? 'Usuń z planu weekendowego' : 'Dodaj do planu weekendowego'}: ${esc(event.title)}">${icon('calendar-plus')}<span>${planned ? 'W planie' : 'Do planu'}</span></button>
+        <button class="home-slider__quick-action" type="button" data-share="native" data-share-slug="${esc(event.slug)}" aria-label="Udostępnij: ${esc(event.title)}">${icon('share')}<span>Udostępnij</span></button>
+        <button class="home-slider__quick-action" type="button" data-share="ics" data-share-slug="${esc(event.slug)}" aria-label="Pobierz do kalendarza: ${esc(event.title)}">${icon('calendar')}<span>.ics</span></button>
+      </div>
     </div>
   </article>`;
 }
@@ -232,8 +273,14 @@ function homeSliderSlide(event, style, index) {
 function sliderHeroMarkup(ctx) {
   const feed = getHomeSliderFeed();
   const locationId = getHomeSliderLocation();
+  const speed = getHomeSliderSpeed();
+  const autoplay = getHomeSliderAutoplay();
   const slides = homeSliderSlides(ctx, feed, locationId);
-  const feeds = HOME_SLIDER_FEEDS.map((item) => `<button class="home-slider__feed" type="button" data-slider-feed="${item.id}" aria-pressed="${item.id === feed}">${esc(item.label)}</button>`).join('');
+  const total = homeSliderSlides(ctx, feed, locationId, 0).length;
+  const feeds = HOME_SLIDER_FEEDS.map((item) => {
+    const count = homeSliderSlides(ctx, item.id, locationId, 0).length;
+    return `<button class="home-slider__feed" type="button" data-slider-feed="${item.id}" aria-pressed="${item.id === feed}" aria-label="${esc(item.label)}: ${count} wydarzeń"><span>${esc(item.label)}</span><b>${count}</b></button>`;
+  }).join('');
   const places = `<option value="all" ${locationId === 'all' ? 'selected' : ''}>Całe Kociewie</option>${locations().map((location) => `<option value="${esc(location.id)}" ${location.id === locationId ? 'selected' : ''}>${esc(location.name)}</option>`).join('')}`;
   const styles = HOME_SLIDER_STYLES.map((style) => `<button class="home-slider__style" type="button" data-slider-style-choice="${style.id}" aria-pressed="${style.id === getHomeSliderStyle()}" aria-label="Wybierz slider ${esc(style.label)}"><strong>${esc(style.label)}</strong><span>${esc(style.note)}</span></button>`).join('');
   return `<section class="home-slider-hero" aria-labelledby="heroTitle">
@@ -246,10 +293,12 @@ function sliderHeroMarkup(ctx) {
         ${quickChips()}
       </div>
       <div class="home-slider" data-home-slider data-slider-style="${getHomeSliderStyle()}" data-slider-feed="${feed}" data-slider-location-id="${esc(locationId)}" aria-label="Wyróżnione wydarzenia">
-        <div class="home-slider__feed-list" role="group" aria-label="Wybierz wydarzenia do przeglądania">${feeds}</div>
-        <label class="home-slider__location"><span>Miejscowość</span><select class="select" data-slider-location>${places}</select></label>
+        <div class="home-slider__filterbar"><div class="home-slider__feed-list" role="group" aria-label="Wybierz wydarzenia do przeglądania">${feeds}</div>
+          <div class="home-slider__place-tools"><label class="home-slider__location"><span>Miejscowość</span><select class="select" data-slider-location>${places}</select></label><button class="home-slider__reset" type="button" data-slider-reset ${feed === 'featured' && locationId === 'all' ? 'disabled' : ''}>${icon('refresh')} Wyczyść filtry</button></div>
+        </div>
+        <p class="home-slider__result-count" data-slider-result-count aria-live="polite">${slides.length < total ? `Pokazuję ${slides.length} z ${total} ${eventCountLabel(total)}` : `${total} ${eventCountLabel(total)}`} · ${esc(locations().find((item) => item.id === locationId)?.name || 'Całe Kociewie')}</p>
         <div class="home-slider__toolbar"><div class="home-slider__style-list" role="group" aria-label="Wybierz wygląd slidera">${styles}</div>
-          <div class="home-slider__controls"><button class="home-slider__control" type="button" data-slider-prev aria-label="Poprzednie wydarzenie">${icon('arrow-left')}</button><span class="home-slider__counter" data-slider-counter aria-live="polite">${slides.length ? `01 / ${String(slides.length).padStart(2, '0')}` : '00 / 00'}</span><button class="home-slider__control" type="button" data-slider-next aria-label="Następne wydarzenie">${icon('arrow-right')}</button><button class="home-slider__autoplay" type="button" data-slider-autoplay aria-pressed="true">Ⅱ <span>Wstrzymaj</span></button></div>
+          <div class="home-slider__controls"><button class="home-slider__control" type="button" data-slider-prev aria-label="Poprzednie wydarzenie">${icon('arrow-left')}</button><span class="home-slider__counter" data-slider-counter aria-live="polite">${slides.length ? `01 / ${String(slides.length).padStart(2, '0')}` : '00 / 00'}</span><button class="home-slider__control" type="button" data-slider-next aria-label="Następne wydarzenie">${icon('arrow-right')}</button><label class="home-slider__speed"><span class="visually-hidden">Tempo slidera</span><select data-slider-speed aria-label="Czas między slajdami">${HOME_SLIDER_SPEEDS.map((seconds) => `<option value="${seconds}" ${seconds === speed ? 'selected' : ''}>${seconds} s</option>`).join('')}</select></label><button class="home-slider__autoplay" type="button" data-slider-autoplay aria-pressed="${autoplay}">${autoplay ? 'Ⅱ <span>Wstrzymaj</span>' : '▶ <span>Odtwarzaj</span>'}</button></div>
         </div>
         <div class="home-slider__stage" data-slider-stage aria-live="off"></div>
         <div class="home-slider__footer"><div class="home-slider__dots" data-slider-dots role="group" aria-label="Wybierz wydarzenie"></div><span class="home-slider__hint">Slider zmienia się automatycznie · możesz też użyć strzałek</span></div>
@@ -265,14 +314,19 @@ function mountHomeSlider(root, ctx) {
   let feed = getHomeSliderFeed();
   let locationId = getHomeSliderLocation();
   let slides = homeSliderSlides(ctx, feed, locationId);
+  let total = homeSliderSlides(ctx, feed, locationId, 0).length;
   const stage = slider.querySelector('[data-slider-stage]');
   const counter = slider.querySelector('[data-slider-counter]');
   const dots = slider.querySelector('[data-slider-dots]');
   const autoButton = slider.querySelector('[data-slider-autoplay]');
   const locationSelect = slider.querySelector('[data-slider-location]');
+  const speedSelect = slider.querySelector('[data-slider-speed]');
+  const resultCount = slider.querySelector('[data-slider-result-count]');
+  const resetButton = slider.querySelector('[data-slider-reset]');
   let style = getHomeSliderStyle();
   let current = 0;
-  let playing = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  let playing = getHomeSliderAutoplay();
+  let speed = getHomeSliderSpeed();
   let hovered = false;
   let focused = false;
   let timer = null;
@@ -280,7 +334,7 @@ function mountHomeSlider(root, ctx) {
   const stopTimer = () => { if (timer) window.clearInterval(timer); timer = null; };
   const startTimer = () => {
     stopTimer();
-    if (playing && !hovered && !focused && !document.hidden && slides.length > 1) timer = window.setInterval(() => { if (!document.hidden) show(current + 1); }, 6500);
+    if (playing && !hovered && !focused && !document.hidden && slides.length > 1) timer = window.setInterval(() => { if (!document.hidden) show(current + 1); }, speed * 1000);
   };
   const paint = () => {
     slider.dataset.sliderStyle = style;
@@ -288,8 +342,16 @@ function mountHomeSlider(root, ctx) {
     slider.dataset.sliderLocationId = locationId;
     slider.setAttribute('aria-label', `Wydarzenia: ${HOME_SLIDER_FEEDS.find((item) => item.id === feed)?.label || 'Polecane'} · ${locations().find((item) => item.id === locationId)?.name || 'Całe Kociewie'}`);
     locationSelect.value = locationId;
+    speedSelect.value = String(speed);
     slider.querySelectorAll('[data-slider-style-choice]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.sliderStyleChoice === style)));
-    slider.querySelectorAll('[data-slider-feed]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.sliderFeed === feed)));
+    slider.querySelectorAll('[data-slider-feed]').forEach((button) => {
+      const count = homeSliderSlides(ctx, button.dataset.sliderFeed, locationId, 0).length;
+      button.setAttribute('aria-pressed', String(button.dataset.sliderFeed === feed));
+      button.setAttribute('aria-label', `${HOME_SLIDER_FEEDS.find((item) => item.id === button.dataset.sliderFeed)?.label}: ${count} wydarzeń`);
+      button.querySelector('b').textContent = count;
+    });
+    resetButton.disabled = feed === 'featured' && locationId === 'all';
+    resultCount.textContent = `${slides.length < total ? `Pokazuję ${slides.length} z ${total} ${eventCountLabel(total)}` : `${total} ${eventCountLabel(total)}`} · ${locations().find((item) => item.id === locationId)?.name || 'Całe Kociewie'}`;
     if (slides.length) {
       stage.innerHTML = homeSliderSlide(slides[current], style, current);
       dots.innerHTML = slides.map((event, index) => `<button type="button" class="home-slider__dot" data-slider-dot="${index}" aria-label="Pokaż wydarzenie ${index + 1}: ${esc(event.title)}" aria-current="${index === current ? 'true' : 'false'}"></button>`).join('');
@@ -319,8 +381,18 @@ function mountHomeSlider(root, ctx) {
     if (target.matches('[data-slider-feed]')) {
       feed = target.dataset.sliderFeed;
       slides = homeSliderSlides(ctx, feed, locationId);
+      total = homeSliderSlides(ctx, feed, locationId, 0).length;
       current = 0;
       try { localStorage.setItem(HOME_SLIDER_FEED_KEY, feed); } catch { /* preferencja opcjonalna */ }
+      paint();
+      startTimer();
+    } else if (target.matches('[data-slider-reset]')) {
+      feed = 'featured';
+      locationId = 'all';
+      slides = homeSliderSlides(ctx, feed, locationId);
+      total = homeSliderSlides(ctx, feed, locationId, 0).length;
+      current = 0;
+      try { localStorage.setItem(HOME_SLIDER_FEED_KEY, feed); localStorage.setItem(HOME_SLIDER_LOCATION_KEY, locationId); } catch { /* preferencje opcjonalne */ }
       paint();
       startTimer();
     } else if (target.matches('[data-slider-style-choice]')) {
@@ -330,14 +402,26 @@ function mountHomeSlider(root, ctx) {
     } else if (target.matches('[data-slider-prev]')) show(current - 1);
     else if (target.matches('[data-slider-next]')) show(current + 1);
     else if (target.matches('[data-slider-dot]')) show(Number(target.dataset.sliderDot));
-    else if (target.matches('[data-slider-autoplay]')) { playing = !playing; paint(); startTimer(); }
+    else if (target.matches('[data-slider-autoplay]')) {
+      playing = !playing;
+      try { localStorage.setItem(HOME_SLIDER_AUTOPLAY_KEY, playing ? '1' : '0'); } catch { /* preferencja opcjonalna */ }
+      paint();
+      startTimer();
+    }
   });
   slider.addEventListener('change', (event) => {
-    if (!event.target.matches('[data-slider-location]')) return;
-    locationId = event.target.value;
-    slides = homeSliderSlides(ctx, feed, locationId);
-    current = 0;
-    try { localStorage.setItem(HOME_SLIDER_LOCATION_KEY, locationId); } catch { /* preferencja opcjonalna */ }
+    if (event.target.matches('[data-slider-location]')) {
+      locationId = event.target.value;
+      slides = homeSliderSlides(ctx, feed, locationId);
+      total = homeSliderSlides(ctx, feed, locationId, 0).length;
+      current = 0;
+      try { localStorage.setItem(HOME_SLIDER_LOCATION_KEY, locationId); } catch { /* preferencja opcjonalna */ }
+    } else if (event.target.matches('[data-slider-speed]')) {
+      const requested = Number(event.target.value);
+      if (!HOME_SLIDER_SPEEDS.includes(requested)) return;
+      speed = requested;
+      try { localStorage.setItem(HOME_SLIDER_SPEED_KEY, String(speed)); } catch { /* preferencja opcjonalna */ }
+    } else return;
     paint();
     startTimer();
   });
@@ -362,10 +446,26 @@ function mountHomeSlider(root, ctx) {
     if (Math.abs(dx) > 48 && Math.abs(dx) > Math.abs(dy)) show(current + (dx < 0 ? 1 : -1));
   });
   stage.addEventListener('pointercancel', () => { pointerStart = null; });
+  const refreshSavedState = () => {
+    const active = document.activeElement;
+    const kind = active?.matches?.('[data-fav]') ? 'data-fav' : active?.matches?.('[data-plan]') ? 'data-plan' : '';
+    const slug = kind ? active.getAttribute(kind) : '';
+    paint();
+    if (kind && slug) {
+      [...slider.querySelectorAll(`[${kind}]`)].find((button) => button.getAttribute(kind) === slug)?.focus({ preventScroll: true });
+    }
+  };
   document.addEventListener('visibilitychange', startTimer);
+  window.addEventListener('kl:favorites', refreshSavedState);
+  window.addEventListener('kl:weekend-plan', refreshSavedState);
   paint();
   startTimer();
-  return () => { stopTimer(); document.removeEventListener('visibilitychange', startTimer); };
+  return () => {
+    stopTimer();
+    document.removeEventListener('visibilitychange', startTimer);
+    window.removeEventListener('kl:favorites', refreshSavedState);
+    window.removeEventListener('kl:weekend-plan', refreshSavedState);
+  };
 }
 
 function heroMarkup(layout, ctx) {
@@ -1017,6 +1117,7 @@ export function render(root, ctx) {
   </div>`;
 
   const sliderCleanup = layout === 'slider-showcase' ? mountHomeSlider(root, data) : () => {};
+  const shareCleanup = layout === 'slider-showcase' ? initShare(root) : () => {};
   const site = getConfig();
   setDocumentMeta({
     title: `${site.name} — wydarzenia w Kociewiu: koncerty, festiwale, teatr, sport`,
@@ -1056,5 +1157,6 @@ export function render(root, ctx) {
   return () => {
     if (mapApi) mapApi.destroy();
     sliderCleanup();
+    shareCleanup();
   };
 }
