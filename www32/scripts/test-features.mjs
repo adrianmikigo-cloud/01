@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import { buildEventsICS, googleCalendarUrl } from '../js/core/calendar-export.js';
+import { findEventDuplicates } from '../js/core/duplicates.js';
 import { reminderTimestamp } from '../js/core/notifications.js';
 import { freshnessInfo } from '../js/core/freshness.js';
 import { clearWeekendPlan, DEFAULT_LAYOUT, getReminders, getSubmissions, getWeekendPlan, LAYOUTS, removeReminder, removeSubmission, saveReminder, saveSubmission, toggleWeekendPlan } from '../js/core/store.js';
@@ -9,6 +10,14 @@ globalThis.localStorage = (() => {
   return { getItem: (key) => values.get(key) ?? null, setItem: (key, value) => values.set(key, String(value)) };
 })();
 globalThis.window = { dispatchEvent: () => true };
+
+const duplicateRecords = [
+  { slug: 'festyn-publiczny', title: 'Festyn Świąteczny', startDate: '2027-12-12', sourceUrl: 'https://example.org/festyn?utm_source=feed', city: 'Pelplin' },
+  { slug: 'inny-dzien', title: 'Festyn Świąteczny', startDate: '2027-12-13', sourceUrl: 'https://example.org/inny', city: 'Pelplin' },
+];
+assert.deepEqual(findEventDuplicates({ title: 'festyn swiateczny', startDate: '2027-12-12', sourceUrl: 'https://example.org/new' }, duplicateRecords).map((event) => event.slug), ['festyn-publiczny']);
+assert.deepEqual(findEventDuplicates({ title: 'Inna nazwa', startDate: '2027-12-13', sourceUrl: 'https://example.org/inny/?ref=feed' }, duplicateRecords).map((event) => event.slug), ['inny-dzien']);
+assert.deepEqual(findEventDuplicates({ title: 'Brak daty', sourceUrl: 'https://example.org/new' }, duplicateRecords), []);
 
 const allDay = {
   slug: 'jarmark-pl',

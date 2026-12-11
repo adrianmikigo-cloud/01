@@ -344,3 +344,15 @@ body[data-route='moderacja'] .scrape-review-toolbar { position: sticky; top: var
 .scrape-local-run { margin-top: 0.55rem; color: var(--text-muted); font-size: 0.82rem; }
 .scrape-local-run summary { width: fit-content; cursor: pointer; font-weight: 700; }
 .scrape-local-run pre { margin-top: 0.6rem; }
+.results-nearby-toggle { white-space: nowrap; }
+.results-nearby-toggle svg { width: 15px; height: 15px; }
+.results-nearby-toggle[aria-pressed='true'] { border-color: var(--accent); color: var(--accent); }
+.results-nearby-toggle:disabled { opacity: 0.7; cursor: wait; }
+
+/* Podpowiedzi potencjalnych duplikatów — informacja, nie automatyczna decyzja. */
+.scrape-duplicate-hint { display: grid; gap: 0.35rem; padding: 0.7rem 0.85rem; border: 1px solid color-mix(in srgb, #d88a16 45%, var(--border)); border-radius: 0.75rem; background: color-mix(in srgb, #d88a16 8%, var(--surface)); color: var(--text-soft); font-size: 0.82rem; }
+.scrape-duplicate-hint > strong { display: flex; align-items: center; gap: 0.4rem; color: var(--text); }
+.scrape-duplicate-hint > strong svg { width: 1rem; height: 1rem; color: #b8750b; }
+.scrape-duplicate-hint ul { display: grid; gap: 0.2rem; margin: 0; padding-left: 1.2rem; }
+.scrape-duplicate-hint a { color: var(--accent); font-weight: 700; text-decoration-thickness: 1px; text-underline-offset: 0.15em; }
+.scrape-duplicate-hint > span { font-size: 0.75rem; }

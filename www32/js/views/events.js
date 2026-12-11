@@ -59,6 +59,16 @@ function sanitize(params) {
   return clean;
 }
 
+function distanceKm(origin, event) {
+  if (!Number.isFinite(event.lat) || !Number.isFinite(event.lng)) return null;
+  const radians = (value) => value * Math.PI / 180;
+  const latDelta = radians(event.lat - origin.lat);
+  const lngDelta = radians(event.lng - origin.lng);
+  const rawA = Math.sin(latDelta / 2) ** 2 + Math.cos(radians(origin.lat)) * Math.cos(radians(event.lat)) * Math.sin(lngDelta / 2) ** 2;
+  const a = Math.min(1, Math.max(0, rawA));
+  return 6371.0088 * 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
+}
+
 function timelineMarkup(items, shown) {
   const chronological = [...items].sort((a, b) => `${a.startDate}T${a.startTime || '00:00'}`.localeCompare(`${b.startDate}T${b.startTime || '00:00'}`));
   const visible = chronological.slice(0, shown);
@@ -71,12 +81,12 @@ function timelineMarkup(items, shown) {
   return `<div class="events-timeline" aria-label="Wydarzenia uporządkowane według dnia">
     ${[...groups.entries()].map(([day, events]) => `<section class="events-timeline__day" aria-labelledby="timeline-${day}">
       <header class="events-timeline__date" id="timeline-${day}"><span>${day === 'unknown' ? 'Termin niepodany' : esc(formatDate(day, 'long'))}</span><b>${events.length}</b></header>
-      <div class="events-timeline__items">${events.map((event) => eventRow(event)).join('')}</div>
+      <div class="events-timeline__items">${events.map((event) => eventRow(event, { distance: event.distanceFromUserKm ?? null })).join('')}</div>
     </section>`).join('')}
   </div>`;
 }
 
-function resultsMarkup(items, params, shown) {
+function resultsMarkup(items, params, shown, nearbyActive = false) {
   if (!items.length) {
     return `<div class="empty-state">
       <span class="empty-state__icon">${icon('search')}</span>
@@ -91,13 +101,13 @@ function resultsMarkup(items, params, shown) {
   }
 
   const visible = items.slice(0, shown);
-  const isTimeline = params.widok === 'czas';
-  const isList = params.widok === 'lista';
+  const isTimeline = !nearbyActive && params.widok === 'czas';
+  const isList = nearbyActive || params.widok === 'lista';
   const cards = isTimeline
     ? timelineMarkup(items, shown)
     : isList
-      ? `<div class="card-list card-list--results">${visible.map((event) => eventRow(event)).join('')}</div>`
-      : `<div class="card-grid card-grid--3 results-grid">${visible.map((event, index) => eventCard(event, { eager: index < 3 })).join('')}</div>`;
+      ? `<div class="card-list card-list--results">${visible.map((event) => eventRow(event, { distance: event.distanceFromUserKm ?? null })).join('')}</div>`
+      : `<div class="card-grid card-grid--3 results-grid">${visible.map((event, index) => eventCard(event, { eager: index < 3, distance: event.distanceFromUserKm ?? null })).join('')}</div>`;
 
   const more = items.length > visible.length
     ? `<div class="results-more"><button class="btn btn--outline" type="button" data-load-more>Pokaż więcej (${items.length - visible.length}) ${icon('chevron-down')}</button></div>`
@@ -131,11 +141,11 @@ function quickFilterButton(id, label, active, iconName) {
   return `<button class="results-quick-filter" type="button" data-quick-filter="${id}" aria-pressed="${active}">${icon(iconName)}<span>${label}</span></button>`;
 }
 
-function toolbar(params, total, shown) {
+function toolbar(params, total, shown, nearbyActive = false) {
   const visible = Math.min(total, shown);
   const filters = activeFilterCount(params);
   return `<div class="results-bar" data-results-bar>
-    <p class="results-bar__count"><strong>${visible === 0 ? 0 : 1}–${visible}</strong> z <strong>${total}</strong> ${eventWord(total)} ${params.data === 'archiwum' ? 'w archiwum' : ''}</p>
+    <p class="results-bar__count"><strong>${visible === 0 ? 0 : 1}–${visible}</strong> z <strong>${total}</strong> ${eventWord(total)} ${params.data === 'archiwum' ? 'w archiwum' : ''}${nearbyActive ? ' · najbliżej Twojej lokalizacji' : ''}</p>
     <div class="results-bar__quick" role="group" aria-label="Szybkie filtry">
       ${quickFilterButton('today', 'Dziś', params.data === 'today', 'sun')}
       ${quickFilterButton('weekend', 'Weekend', params.data === 'weekend', 'calendar-days')}
@@ -148,10 +158,11 @@ function toolbar(params, total, shown) {
       <button class="btn btn--ghost btn--sm" type="button" data-copy-results aria-label="Skopiuj link do tych wyników">${icon('link')} Link</button>
       <button class="btn btn--ghost btn--sm" type="button" data-export-results ${total ? '' : 'disabled'} aria-label="Pobierz pasujące wydarzenia jako plik ICS">${icon('calendar-plus')} ICS</button>
       <div class="segmented" role="group" aria-label="Widok wyników">
-        <button type="button" class="segmented__btn ${!params.widok || params.widok === 'siatka' ? 'is-active' : ''}" data-view-toggle="siatka" aria-pressed="${!params.widok || params.widok === 'siatka'}" aria-label="Widok siatki">${icon('grid')}<span class="sr-only">Siatka</span></button>
-        <button type="button" class="segmented__btn ${params.widok === 'lista' ? 'is-active' : ''}" data-view-toggle="lista" aria-pressed="${params.widok === 'lista'}" aria-label="Widok listy">${icon('list')}<span class="sr-only">Lista</span></button>
-        <button type="button" class="segmented__btn ${params.widok === 'czas' ? 'is-active' : ''}" data-view-toggle="czas" aria-pressed="${params.widok === 'czas'}" aria-label="Widok osi czasu">${icon('clock')}<span class="sr-only">Oś czasu</span></button>
+        <button type="button" class="segmented__btn ${!nearbyActive && (!params.widok || params.widok === 'siatka') ? 'is-active' : ''}" data-view-toggle="siatka" aria-pressed="${!nearbyActive && (!params.widok || params.widok === 'siatka')}" aria-label="Widok siatki">${icon('grid')}<span class="sr-only">Siatka</span></button>
+        <button type="button" class="segmented__btn ${nearbyActive || params.widok === 'lista' ? 'is-active' : ''}" data-view-toggle="lista" aria-pressed="${nearbyActive || params.widok === 'lista'}" aria-label="Widok listy">${icon('list')}<span class="sr-only">Lista</span></button>
+        <button type="button" class="segmented__btn ${!nearbyActive && params.widok === 'czas' ? 'is-active' : ''}" data-view-toggle="czas" aria-pressed="${!nearbyActive && params.widok === 'czas'}" aria-label="Widok osi czasu">${icon('clock')}<span class="sr-only">Oś czasu</span></button>
       </div>
+      <button type="button" class="btn ${nearbyActive ? 'btn--outline' : 'btn--ghost'} btn--sm results-nearby-toggle" data-sort-nearby aria-pressed="${nearbyActive}" aria-label="${nearbyActive ? 'Wyłącz sortowanie według odległości' : 'Posortuj wydarzenia według odległości od Ciebie'}">${icon('navigation')} <span>${nearbyActive ? 'Wyłącz blisko mnie' : 'Blisko mnie'}</span></button>
       <label class="sort-control">
         <span class="sr-only">Sortowanie</span>
         ${icon('sort')}
@@ -165,12 +176,16 @@ function toolbar(params, total, shown) {
   </div>`;
 }
 
-function resultsArea(params, shown) {
+function resultsArea(params, shown, origin = null) {
   const result = queryEvents(params);
+  const items = origin
+    ? result.items.map((event) => ({ ...event, distanceFromUserKm: distanceKm(origin, event) }))
+      .sort((a, b) => (a.distanceFromUserKm ?? Infinity) - (b.distanceFromUserKm ?? Infinity))
+    : result.items;
   return `<div class="results" data-results>
-    ${toolbar(params, result.total, shown)}
+    ${toolbar(params, result.total, shown, Boolean(origin))}
     ${activeFiltersBar(params)}
-    <div data-results-content tabindex="-1">${resultsMarkup(result.items, params, shown)}</div>
+    <div data-results-content tabindex="-1">${resultsMarkup(items, params, shown, Boolean(origin))}</div>
   </div>`;
 }
 
@@ -206,6 +221,8 @@ export function render(root, ctx) {
   </div>`;
 
   const page = root.querySelector('.view--events');
+  let nearbyOrigin = null;
+  let disposed = false;
   let state = { params, shown };
 
   const refreshURL = (next) => {
@@ -222,10 +239,11 @@ export function render(root, ctx) {
       ? `[data-quick-filter="${active.dataset.quickFilter}"]`
       : active?.matches?.('[data-view-toggle]')
         ? `[data-view-toggle="${active.dataset.viewToggle}"]`
-        : active?.matches?.('[data-sort]') ? '[data-sort]' : '';
+        : active?.matches?.('[data-sort]') ? '[data-sort]'
+          : active?.matches?.('[data-sort-nearby]') ? '[data-sort-nearby]' : '';
     const wasLoadMore = active?.matches?.('[data-load-more]') || false;
     const target = queryEvents(state.params);
-    area.outerHTML = resultsArea(state.params, state.shown);
+    area.outerHTML = resultsArea(state.params, state.shown, nearbyOrigin);
     if (focusKey) {
       const field = page.querySelector(`[data-results] [data-filter="${focusKey}"]`);
       field?.focus();
@@ -368,7 +386,41 @@ export function render(root, ctx) {
       return;
     }
 
+    if (target.matches('[data-sort-nearby]')) {
+      if (nearbyOrigin) {
+        nearbyOrigin = null;
+        renderResults({ keepFocus: true });
+        toast('Sortowanie według odległości wyłączone.');
+        return;
+      }
+      if (!navigator.geolocation) {
+        toast('Ta przeglądarka nie udostępnia lokalizacji.', { type: 'error' });
+        return;
+      }
+      target.disabled = true;
+      target.querySelector('span')?.replaceChildren(document.createTextNode('Ustalam lokalizację…'));
+      navigator.geolocation.getCurrentPosition(
+        (position) => {
+          if (disposed) return;
+          nearbyOrigin = { lat: position.coords.latitude, lng: position.coords.longitude };
+          renderResults({ keepFocus: true });
+          toast('Posortowano według odległości. Twoja lokalizacja nie jest zapisywana ani wysyłana.');
+        },
+        (error) => {
+          if (disposed) return;
+          const message = error?.code === 1
+            ? 'Zezwól przeglądarce na lokalizację, aby sortować wydarzenia blisko Ciebie.'
+            : 'Nie udało się ustalić lokalizacji. Sprawdź ustawienia urządzenia i spróbuj ponownie.';
+          toast(message, { type: 'error' });
+          renderResults({ keepFocus: true });
+        },
+        { enableHighAccuracy: false, timeout: 10000, maximumAge: 300000 },
+      );
+      return;
+    }
+
     if (target.matches('[data-view-toggle]')) {
+      nearbyOrigin = null;
       const view = target.dataset.viewToggle;
       apply({ widok: view === 'siatka' ? '' : view }, { reset: false });
       return;
@@ -421,6 +473,7 @@ export function render(root, ctx) {
     if (!field || !page.contains(field)) return;
 
     if (field.matches('[data-sort]')) {
+      nearbyOrigin = null;
       apply({ sort: field.value });
       return;
     }
@@ -485,6 +538,7 @@ export function render(root, ctx) {
   }
 
   return () => {
+    disposed = true;
     document.removeEventListener('keydown', onKey);
     document.removeEventListener('kl:favorites', onFavoritesChange);
     document.body.classList.remove('no-scroll');
