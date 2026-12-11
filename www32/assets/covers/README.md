@@ -1,15 +1,20 @@
 # Okładki kategorii — „keyframe panorama”
 
 Obrazy zastępujące samą ikę w kafelach kategorii. Dla każdej z 16 kategorii
-w `data/categories.json` powstają warianty złożone z rzeczywistych zdjęć
-wydarzeń przypisanych do tej kategorii.
+w `data/categories.json` istnieją dwa zestawy wariantów:
+
+- `*-cover` i `*-cover-label` — kompozycje nałożone na **wygenerowane
+  ilustracje** (grafika tematyczna dla danej nazwy kategorii),
+- `*-keyframe-label` — nadal kompozycja z **rzeczywistych zdjęć** wydarzeń
+  (3 kadry w rzędzie + pas z nazwą); warianty te nie są już używane przez
+  kafle, pozostają jako alternatywa dla banerów.
 
 ## Warianty
 
 | Prefiks pliku | Zawartość | Zastosowanie |
 | --- | --- | --- |
 | `*-keyframe-label.webp/.avif` | 2–3 panoramiczne kadry (klatki) obok siebie + ciemny pas z nazwą kategorii i liczniką | gotowy obraz, np. jako podkład kafla lub baner kategorii |
-| `*-cover-label.webp/.avif` | pojedynczy kadr pełnoekranowy (1600×600) z gradientem i napisem | mniejszy wariant z tekstem |
+| `*-cover-label.webp/.avif` | kadr 1600×600 z ciemnym gradientem i napisem kategorii (16:9) | karta „slajdowa” na stronie głównej (`categorySlide()`) |
 | `*-cover.webp/.avif` | pojedynczy kadr pełnoekranowy bez tekstu | podkład pod etykietę nakładaną przez HTML/CSS (elastyczny motyw, dostępny tekst alternatywny) |
 
 Przykład: `assets/covers/kultura/kultura-keyframe-label.webp` (90 KB),
@@ -28,6 +33,20 @@ Przykład: `assets/covers/kultura/kultura-keyframe-label.webp` (90 KB),
   (`bory-tucholskie-kociewie-las.jpg`), więc dostaje warianty `*-cover-label`
   i `*-cover` zamiast zestawu klatek.
 
+## Ilustracje
+
+`*-cover` i `*-cover-label` komponuje `scripts/build-category-art.py`. W
+katalogu źródłowym (`<katalog>/`) leży jeden plik PNG na kategorię, nazwany
+identyfikatorem (`kultura.png`, `teatr.png`, …). Skrypt:
+
+1. przycina ilustrację do kadru 1600×600 (środek, bez powiększania),
+2. zapisuje wariant bez tekstu (`*-cover`),
+3. nakłada gradient ciemniejący od góry do dołu i dodaje napis
+   (`KATEGORIA`, nazwa kategorii, `KOCIEWIE LIVE`) → `*-cover-label`.
+
+Napis jest renderowany w Oswald, 56 px przy szerokości 1600 px — na karcie
+16:9 o szerokości ok. 416 px daje to ok. 15 px, czyli czytelny rozmiar.
+
 ## Formaty i wagi
 
 - WebP, quality 78 — 65–150 KB na obraz.
@@ -38,11 +57,15 @@ Przykład: `assets/covers/kultura/kultura-keyframe-label.webp` (90 KB),
 
 ```bash
 cd www32
+# warianty z ilustracji (*-cover, *-cover-label)
+python3 scripts/build-category-art.py /sciezka/do/plikow/png
+# warianty keyframe ze zdjęć (*-keyframe-label)
 python3 scripts/build-category-covers.py
 ```
 
-Skrypt czyta `data/categories.json` i `data/events.json`, zapisuje do
-`assets/covers/<kategoria>/`. Po zmianie danych wystarczy go powtórzyć.
+`build-category-art.py` czyta tylko PNG-y i `data/categories.json`; nie
+dotyka zdjęć wydarzeń. `build-category-covers.py` nadal czyta
+`data/events.json` i dotyczy wyłącznie wariantów keyframe.
 
 ## Integracja
 
