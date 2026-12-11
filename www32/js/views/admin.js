@@ -13,6 +13,7 @@ import { toast } from '../components/toast.js';
 import { refreshReveals } from '../core/motion.js';
 import { getDrafts, saveDraft, removeDraft, clearDrafts } from '../core/store.js';
 import { downloadFile, todayISO, slugify } from '../core/format.js';
+import { findEventDuplicates } from '../core/duplicates.js';
 
 function healthChecks() {
   const events = allEvents();
@@ -126,6 +127,10 @@ function normaliseScrapeQueue(payload) {
 function scrapeReviewCard(candidate) {
   const labels = { pending: 'Do sprawdzenia', approved: 'Zaakceptowane', rejected: 'Odrzucone' };
   const date = [candidate.startDate, candidate.startTime].filter(Boolean).join(' · ');
+  const possibleDuplicates = candidate.isDemo ? [] : findEventDuplicates(candidate, allEvents());
+  const duplicateNotice = possibleDuplicates.length
+    ? `<div class="scrape-duplicate-hint" role="note"><strong>${icon('alert')} Możliwy duplikat — sprawdź ręcznie</strong><ul>${possibleDuplicates.slice(0, 3).map((event) => `<li><a href="${link(`/wydarzenie/${event.slug}`)}">${esc(event.title)}</a> · ${esc(event.startDate)} · ${esc(event.city)}</li>`).join('')}</ul><span>To tylko podpowiedź; kandydat nie zostanie automatycznie scalony ani opublikowany.</span></div>`
+    : '';
   return `<article class="scrape-review-card" data-review-card>
     <div class="scrape-review-card__top">
       <span class="scrape-review-status scrape-review-status--${candidate.reviewStatus}">${labels[candidate.reviewStatus] || labels.pending}</span>
@@ -135,6 +140,7 @@ function scrapeReviewCard(candidate) {
     <h3>${esc(candidate.title)}</h3>
     <p class="scrape-review-card__source">${esc(candidate.sourceName)}${candidate.venue ? ` · ${esc(candidate.venue)}` : ''}</p>
     ${candidate.description ? `<p class="scrape-review-card__description">${esc(candidate.description)}</p>` : ''}
+    ${duplicateNotice}
     ${candidate.missing.length ? `<p class="scrape-review-card__missing">Do uzupełnienia: ${candidate.missing.map(esc).join(' · ')}</p>` : ''}
     <div class="scrape-review-card__actions">
       <a class="btn btn--ghost btn--sm" href="${esc(candidate.sourceUrl)}" target="_blank" rel="noopener noreferrer">Otwórz źródło ${icon('external')}</a>

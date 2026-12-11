@@ -37,7 +37,8 @@ function filtered(params) {
 }
 
 export function render(root, ctx) {
-  let params = sanitize(ctx.params || {});
+  const routeParams = ctx.params instanceof URLSearchParams ? Object.fromEntries(ctx.params.entries()) : (ctx.params || {});
+  let params = sanitize(routeParams);
   let visible = filtered(params);
 
   const page = document.createElement('div');
@@ -86,10 +87,10 @@ export function render(root, ctx) {
     </div>
 
     <div class="map-page">
-      <div class="map-page__canvas" id="eventsMap" role="application" aria-label="Mapa wydarzeń w Kociewiu"></div>
+      <div class="map-page__canvas" id="eventsMap" role="region" aria-label="Mapa wydarzeń w Kociewiu — interaktywne znaczniki; lista wyników znajduje się obok"></div>
       <aside class="map-page__list" aria-label="Lista wydarzeń na mapie">
         <div class="map-page__list-head">
-          <h2>Wyniki <span data-map-count-inline>${visible.length}</span></h2>
+          <h2>Wyniki <span data-map-count-inline aria-live="polite" aria-atomic="true">${visible.length}</span></h2>
           <a class="btn btn--ghost btn--sm" href="${link('/wydarzenia')}">Widok listy ${icon('arrow-right')}</a>
         </div>
         <div class="map-page__items" data-map-items>

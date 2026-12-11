@@ -19,7 +19,9 @@ const TOPICS = [
 export function render(root, ctx) {
   const config = getConfig();
   const issuesUrl = config.issuesUrl || `${config.repoUrl || ''}/issues`;
-  const prefill = ctx.params?.temat || '';
+  const prefill = ctx.params instanceof URLSearchParams
+    ? (ctx.params.get('temat') || '')
+    : (ctx.params?.temat || '');
   const page = document.createElement('div');
   page.className = 'view view--contact';
   root.replaceChildren(page);

@@ -60,7 +60,9 @@ zapisują się lokalnie. Karuzela ma reset, strzałki, kropki, pauzę/wznowienie
 dotykowe i klawiaturę oraz respektuje ustawienie ograniczenia ruchu.
 
 Lista wydarzeń ma trzy widoki: siatkę kart, kompaktową listę i chronologiczną oś czasu z grupowaniem po dniach. Może też sortować wydarzenia według odległości od bieżącej lokalizacji (tylko w tej karcie; współrzędne nie są zapisywane ani wysyłane). Są tu również szybkie filtry „Dziś”, „Weekend”, „Bezpłatne”, „Rodzinne” i „Ulubione”, licznik aktywnych filtrów, kopiowanie aktualnego linku oraz eksport pasujących wyników do ICS.
-Licznik pokazuje zakres wyników, a fokus pozostaje przy przycisku po załadowaniu kolejnych kart.
+Licznik pokazuje zakres wyników, a fokus pozostaje przy przycisku po załadowaniu kolejnych kart. Dostępne są też wyszukiwanie po tytule, miejscu i organizatorze, filtry daty/kategorii/miejscowości/ceny/rodzinności, zapis ulubionych w przeglądarce i udostępnialne linki z filtrami. Mapa ma równoległą listę wyników, filtry i tryb mapy/listy, więc informacje są dostępne także bez obsługi znaczników.
+
+Każda karta wydarzenia pozwala pobrać ICS lub otworzyć Google Calendar. Link „Zgłoś poprawkę do tego wydarzenia” otwiera formularz z kontekstem wpisu; wysłanie nadal wymaga świadomego działania użytkownika i ręcznej moderacji. W kolejce scrapera pojawia się podpowiedź możliwego duplikatu na podstawie źródła albo zgodnego tytułu i daty. To tylko wskazówka redakcyjna — rekordy nie są automatycznie scalane, zatwierdzane ani publikowane.
 
 Układy: Slider Showcase, Slider Center Stage, Event Premium, Modern City, Dark Nightlife, Editorial Magazine,
 Immersive Cinematic, Local Community, Minimal Pro, Dynamic Discovery.
