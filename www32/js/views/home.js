@@ -161,6 +161,16 @@ const HOME_SLIDER_FEEDS = [
   { id: 'family', label: 'Rodzinne' },
 ];
 const HOME_SLIDER_FEED_KEY = 'kl_home_slider_feed_v1';
+const HOME_SLIDER_LOCATION_KEY = 'kl_home_slider_location_v1';
+
+function getHomeSliderLocation() {
+  try {
+    const saved = localStorage.getItem(HOME_SLIDER_LOCATION_KEY);
+    return saved === 'all' || locations().some((location) => location.id === saved) ? saved : 'all';
+  } catch {
+    return 'all';
+  }
+}
 
 function getHomeSliderFeed() {
   try {
@@ -180,7 +190,7 @@ function getHomeSliderStyle() {
   }
 }
 
-function homeSliderSlides(ctx, feed = 'featured') {
+function homeSliderSlides(ctx, feed = 'featured', locationId = 'all') {
   const upcoming = upcomingEvents(24).filter((event) => !event.isDraft && event.status !== 'cancelled');
   const candidates = {
     featured: [...ctx.featured, ...ctx.upcoming, ...upcoming],
@@ -191,6 +201,7 @@ function homeSliderSlides(ctx, feed = 'featured') {
   const seen = new Set();
   return candidates
     .filter((event) => event && !event.isDraft && event.status !== 'cancelled' && ['upcoming', 'ongoing'].includes(event.phase))
+    .filter((event) => locationId === 'all' || event.locationId === locationId)
     .filter((event) => {
       if (seen.has(event.slug)) return false;
       seen.add(event.slug);
@@ -220,8 +231,10 @@ function homeSliderSlide(event, style, index) {
 
 function sliderHeroMarkup(ctx) {
   const feed = getHomeSliderFeed();
-  const slides = homeSliderSlides(ctx, feed);
+  const locationId = getHomeSliderLocation();
+  const slides = homeSliderSlides(ctx, feed, locationId);
   const feeds = HOME_SLIDER_FEEDS.map((item) => `<button class="home-slider__feed" type="button" data-slider-feed="${item.id}" aria-pressed="${item.id === feed}">${esc(item.label)}</button>`).join('');
+  const places = `<option value="all" ${locationId === 'all' ? 'selected' : ''}>Całe Kociewie</option>${locations().map((location) => `<option value="${esc(location.id)}" ${location.id === locationId ? 'selected' : ''}>${esc(location.name)}</option>`).join('')}`;
   const styles = HOME_SLIDER_STYLES.map((style) => `<button class="home-slider__style" type="button" data-slider-style-choice="${style.id}" aria-pressed="${style.id === getHomeSliderStyle()}" aria-label="Wybierz slider ${esc(style.label)}"><strong>${esc(style.label)}</strong><span>${esc(style.note)}</span></button>`).join('');
   return `<section class="home-slider-hero" aria-labelledby="heroTitle">
     <div class="container home-slider-hero__inner">
@@ -232,8 +245,9 @@ function sliderHeroMarkup(ctx) {
         ${searchBar({ variant: 'hero', id: 'heroSearch' })}
         ${quickChips()}
       </div>
-      <div class="home-slider" data-home-slider data-slider-style="${getHomeSliderStyle()}" data-slider-feed="${feed}" aria-label="Wyróżnione wydarzenia">
+      <div class="home-slider" data-home-slider data-slider-style="${getHomeSliderStyle()}" data-slider-feed="${feed}" data-slider-location-id="${esc(locationId)}" aria-label="Wyróżnione wydarzenia">
         <div class="home-slider__feed-list" role="group" aria-label="Wybierz wydarzenia do przeglądania">${feeds}</div>
+        <label class="home-slider__location"><span>Miejscowość</span><select class="select" data-slider-location>${places}</select></label>
         <div class="home-slider__toolbar"><div class="home-slider__style-list" role="group" aria-label="Wybierz wygląd slidera">${styles}</div>
           <div class="home-slider__controls"><button class="home-slider__control" type="button" data-slider-prev aria-label="Poprzednie wydarzenie">${icon('arrow-left')}</button><span class="home-slider__counter" data-slider-counter aria-live="polite">${slides.length ? `01 / ${String(slides.length).padStart(2, '0')}` : '00 / 00'}</span><button class="home-slider__control" type="button" data-slider-next aria-label="Następne wydarzenie">${icon('arrow-right')}</button><button class="home-slider__autoplay" type="button" data-slider-autoplay aria-pressed="true">Ⅱ <span>Wstrzymaj</span></button></div>
         </div>
@@ -249,11 +263,13 @@ function mountHomeSlider(root, ctx) {
   const slider = root.querySelector('[data-home-slider]');
   if (!slider) return () => {};
   let feed = getHomeSliderFeed();
-  let slides = homeSliderSlides(ctx, feed);
+  let locationId = getHomeSliderLocation();
+  let slides = homeSliderSlides(ctx, feed, locationId);
   const stage = slider.querySelector('[data-slider-stage]');
   const counter = slider.querySelector('[data-slider-counter]');
   const dots = slider.querySelector('[data-slider-dots]');
   const autoButton = slider.querySelector('[data-slider-autoplay]');
+  const locationSelect = slider.querySelector('[data-slider-location]');
   let style = getHomeSliderStyle();
   let current = 0;
   let playing = !window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
@@ -269,7 +285,9 @@ function mountHomeSlider(root, ctx) {
   const paint = () => {
     slider.dataset.sliderStyle = style;
     slider.dataset.sliderFeed = feed;
-    slider.setAttribute('aria-label', `Wydarzenia: ${HOME_SLIDER_FEEDS.find((item) => item.id === feed)?.label || 'Polecane'}`);
+    slider.dataset.sliderLocationId = locationId;
+    slider.setAttribute('aria-label', `Wydarzenia: ${HOME_SLIDER_FEEDS.find((item) => item.id === feed)?.label || 'Polecane'} · ${locations().find((item) => item.id === locationId)?.name || 'Całe Kociewie'}`);
+    locationSelect.value = locationId;
     slider.querySelectorAll('[data-slider-style-choice]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.sliderStyleChoice === style)));
     slider.querySelectorAll('[data-slider-feed]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.sliderFeed === feed)));
     if (slides.length) {
@@ -300,7 +318,7 @@ function mountHomeSlider(root, ctx) {
     if (!target) return;
     if (target.matches('[data-slider-feed]')) {
       feed = target.dataset.sliderFeed;
-      slides = homeSliderSlides(ctx, feed);
+      slides = homeSliderSlides(ctx, feed, locationId);
       current = 0;
       try { localStorage.setItem(HOME_SLIDER_FEED_KEY, feed); } catch { /* preferencja opcjonalna */ }
       paint();
@@ -313,6 +331,15 @@ function mountHomeSlider(root, ctx) {
     else if (target.matches('[data-slider-next]')) show(current + 1);
     else if (target.matches('[data-slider-dot]')) show(Number(target.dataset.sliderDot));
     else if (target.matches('[data-slider-autoplay]')) { playing = !playing; paint(); startTimer(); }
+  });
+  slider.addEventListener('change', (event) => {
+    if (!event.target.matches('[data-slider-location]')) return;
+    locationId = event.target.value;
+    slides = homeSliderSlides(ctx, feed, locationId);
+    current = 0;
+    try { localStorage.setItem(HOME_SLIDER_LOCATION_KEY, locationId); } catch { /* preferencja opcjonalna */ }
+    paint();
+    startTimer();
   });
   slider.addEventListener('mouseenter', () => { hovered = true; stopTimer(); });
   slider.addEventListener('mouseleave', () => { hovered = false; startTimer(); });
