@@ -84,6 +84,8 @@ const pageTemplate = (event) => {
   <meta name="robots" content="index, follow, max-image-preview:large">
   <link rel="canonical" href="${canonical}">
   <link rel="icon" href="../assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/icons/favicon.ico" sizes="16x16 32x32 48x48">
+  <link rel="apple-touch-icon" href="../assets/icons/apple-touch-icon.png">
   <link rel="manifest" href="../manifest.webmanifest">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="KOCIEWIE LIVE">
@@ -236,6 +238,9 @@ await writeFile(
       categories: ['events', 'travel', 'lifestyle'],
       icons: [
         { src: 'assets/icons/favicon.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' },
+        { src: 'assets/icons/icon-192.png', sizes: '192x192', type: 'image/png', purpose: 'any' },
+        { src: 'assets/icons/icon-512.png', sizes: '512x512', type: 'image/png', purpose: 'any' },
+        { src: 'assets/icons/maskable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
       ],
       shortcuts: [
         { name: 'Planer weekendowy', short_name: 'Plan weekend', url: './index.html#/planer', icons: [{ src: 'assets/icons/favicon.svg', sizes: 'any', type: 'image/svg+xml' }] },

@@ -38,10 +38,16 @@ www32/
 │                              # locations, news, about, contact, sources, admin, 404
 ├── data/                      # events, categories, locations, sources, news, config
 ├── assets/                    # zdjęcia (jpg/webp/avif), plakaty, fonty, Leaflet, ikony
+│   ├── thumbs/                # miniatury 512 px (JPEG/WebP/AVIF)
+│   ├── large/                 # wersje 1024 px bez powiększania
+│   └── panorama/              # kadry 16:9 tylko dla fotografii
 ├── docs/DATA_SOURCES.md       # zasady danych i źródeł
 └── scripts/
     ├── migrate-legacy.mjs     # jednorazowa migracja z www23 (zachowana dla historii)
     ├── check-data.mjs         # walidacja danych (duplikaty, źródła, daty)
+    ├── build-variants.py      # miniatury 512 px, wersje 1024 px, kadry 16:9
+    ├── build-icons.mjs        # PNG/ICO z favicon.svg (wymaga sharp)
+    ├── check-variants.mjs     # sprawdza kompletność wariantów obrazów
     └── build-pages.mjs        # statyczne karty, sitemap, robots, manifest
 ```
 
@@ -89,9 +95,27 @@ Motywy: Midnight, Sunset, Forest, Royal, Light Premium, Neon, Warm Editorial.
 2. Wklej rekord do `data/events.json` (unikalne `id`/`slug`).
 3. `node scripts/check-data.mjs` — walidacja.
 4. `node scripts/build-pages.mjs` — statyczne karty + sitemap.
-5. Commit/push. GitHub Pages publikuje katalog bez buildu.
+5. `node scripts/check-variants.mjs` — potwierdzenie, że każdy obraz z danych ma warianty `thumbs` i `large`.
+6. Commit/push. GitHub Pages publikuje katalog bez buildu.
 
 Szczegóły i zasady źródeł: [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
+
+## Pakiet wariantów zdjęć
+
+Obok oryginalnych plików w `assets/images/` i `assets/posters/` dostępne są
+lekkie warianty responsywne:
+
+- `assets/thumbs/` — miniatury 512 px (JPEG/WebP/AVIF) do kart i list,
+- `assets/large/` — wersje 1024 px bez powiększania,
+- `assets/panorama/` — kadry 16:9 tylko dla fotografii (nie dla plakatów).
+
+`picture()` w `js/components/cards.js` zestawia je w `srcset` (512w / 1024w /
+1280w), więc przeglądarka wybiera najlżejszy kandydat. Oryginały pozostają
+nietknięte. Regeneracja: `python3 scripts/build-variants.py`. Szczegóły:
+[`assets/IMAGE_VARIANTS.md`](assets/IMAGE_VARIANTS.md).
+
+Pakiet ikon PNG/ICO (`assets/icons/`) uzupełnia `favicon.svg`; generuje go
+`scripts/build-icons.mjs` (wymaga `sharp`).
 
 ## Ograniczenia (świadome)
 
@@ -117,3 +141,4 @@ Szczegóły i zasady źródeł: [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
 - CSS: css-tree — bez błędów składni; wszystkie `url()` istnieją.
 - Dostępność: alt, etykiety pól, nazwy przycisków/linków, unikalne ID, jeden `h1`.
 - Linki wewnętrzne: 122 sprawdzone, bez martwych tras.
+- Warianty obrazów: 123 miniatury, 123 wersje większe, 78 kadrów panoramicznych; `srcset` i `sizes` w `picture()`.

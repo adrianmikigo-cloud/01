@@ -22,6 +22,39 @@ import { freshnessInfo } from '../core/freshness.js';
 
 const root = () => assetRoot();
 
+const VARIANT_ROOTS = { thumbs: 'assets/thumbs', large: 'assets/large' };
+const VARIANT_WIDTHS = { thumbs: 512, large: 1024 };
+const SOURCE_WIDTH = 1280;
+
+/**
+ * Ścieżka wariantu responsywnego dla danego źródła.
+ * Przykład: assets/images/jpg/rynek.jpg -> assets/thumbs/images/jpg/rynek.jpg
+ */
+function variantPath(src, tier) {
+  const match = String(src || '').match(/^(assets\/(?:images|posters))\/(jpg|webp|avif)\/(.+)\.(jpg|webp|avif)$/);
+  if (!match || match[2] !== match[4]) return '';
+  const [, base, format, name] = match;
+  return `${VARIANT_ROOTS[tier]}/${base.replace(/^assets\//, '')}/${format}/${name}.${format}`;
+}
+
+/**
+ * Zestawia kandydatów srcset: miniatura, wersja większa i oryginał.
+ * Oryginał ma deskryptor 1280w, bo takie jest maksymalne szerokość
+ * większości plików w portalu; dzięki temu duży hero nie traci jakości.
+ */
+function srcsetFor(src, format) {
+  const full = src[format];
+  if (!full) return '';
+  const prefix = root();
+  const candidates = [];
+  const thumb = variantPath(full, 'thumbs');
+  const large = variantPath(full, 'large');
+  if (thumb) candidates.push(`${prefix}${thumb} ${VARIANT_WIDTHS.thumbs}w`);
+  if (large) candidates.push(`${prefix}${large} ${VARIANT_WIDTHS.large}w`);
+  candidates.push(`${prefix}${full} ${SOURCE_WIDTH}w`);
+  return candidates.join(', ');
+}
+
 function normaliseImage(image) {
   if (!image) return null;
   if (typeof image !== 'string') return image;
@@ -34,16 +67,27 @@ function normaliseImage(image) {
   };
 }
 
-export function picture(image, alt, { eager = false, className = '', sizes = '(max-width: 640px) 92vw, (max-width: 1200px) 44vw, 30vw' } = {}) {
+export function picture(image, alt, { eager = false, className = '', sizes = '(max-width: 640px) 80vw, (max-width: 1200px) 40vw, 30vw' } = {}) {
   const src = normaliseImage(image);
   if (!src) return '';
   const sources = [];
-  if (src.avif) sources.push(`<source type="image/avif" srcset="${root()}${esc(src.avif)}">`);
-  if (src.webp) sources.push(`<source type="image/webp" srcset="${root()}${esc(src.webp)}">`);
-  return `<picture>
-    ${sources.join('')}
-    <img src="${root()}${esc(src.jpg)}" alt="${esc(alt)}" loading="${eager ? 'eager' : 'lazy'}" decoding="async" ${eager ? 'fetchpriority="high"' : ''} sizes="${esc(sizes)}"${className ? ` class="${esc(className)}"` : ''}>
-  </picture>`;
+  for (const format of ['avif', 'webp']) {
+    if (!src[format]) continue;
+    const set = srcsetFor(src, format);
+    if (set) sources.push(`<source type="image/${format}" srcset="${esc(set)}">`);
+  }
+  const jpgSet = srcsetFor(src, 'jpg');
+  const attributes = [
+    `src="${root()}${esc(src.jpg)}"`,
+    jpgSet ? `srcset="${esc(jpgSet)}"` : '',
+    `alt="${esc(alt)}"`,
+    `loading="${eager ? 'eager' : 'lazy'}"`,
+    'decoding="async"',
+    eager ? 'fetchpriority="high"' : '',
+    `sizes="${esc(sizes)}"`,
+    className ? `class="${esc(className)}"` : '',
+  ].filter(Boolean);
+  return `<picture>${sources.join('')}<img ${attributes.join(' ')}></picture>`;
 }
 
 function eventHref(event) {
