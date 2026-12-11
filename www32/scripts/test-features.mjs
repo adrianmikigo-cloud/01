@@ -47,7 +47,8 @@ assert.equal(freshnessInfo({}, '2026-12-10').state, 'unknown');
 
 assert.equal(DEFAULT_LAYOUT, 'slider-showcase');
 assert.ok(LAYOUTS.some(({ id }) => id === 'slider-showcase'));
-assert.equal(LAYOUTS.length, 9);
+assert.equal(LAYOUTS.length, 10);
+assert.ok(LAYOUTS.some(({ id }) => id === 'slider-center-stage'));
 assert.deepEqual(toggleWeekendPlan('event-a'), ['event-a']);
 assert.deepEqual(toggleWeekendPlan('event-b'), ['event-a', 'event-b']);
 assert.deepEqual(toggleWeekendPlan('event-a'), ['event-b']);

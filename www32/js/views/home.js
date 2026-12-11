@@ -72,6 +72,7 @@ const CARD_VARIANT = {
   'minimal-pro': 'minimal',
   'dynamic-discovery': 'discovery',
   'slider-showcase': 'discovery',
+  'slider-center-stage': 'discovery',
 };
 
 const SECTION_ORDER = {
@@ -84,6 +85,7 @@ const SECTION_ORDER = {
   'minimal-pro': ['upcoming', 'today', 'featured', 'categories', 'locations', 'nearby', 'weekend', 'news', 'map', 'newsletter'],
   'dynamic-discovery': ['carousel', 'today', 'categories', 'featured', 'upcoming', 'nearby', 'weekend', 'map', 'locations', 'news', 'newsletter'],
   'slider-showcase': ['featured', 'today', 'weekend', 'categories', 'upcoming', 'nearby', 'map', 'locations', 'news', 'newsletter'],
+  'slider-center-stage': ['featured', 'today', 'weekend', 'categories', 'upcoming', 'nearby', 'map', 'locations', 'news', 'newsletter'],
 };
 
 function quickChips() {
@@ -154,6 +156,8 @@ const HOME_SLIDER_STYLES = [
   { id: 'panorama', label: 'Panorama', note: 'Pełnoekranowe zdjęcie' },
   { id: 'poster', label: 'Plakat', note: 'Wydarzenie na pierwszym planie' },
   { id: 'cards', label: 'Karty', note: 'Lżejszy, magazynowy układ' },
+  { id: 'spotlight', label: 'Centralny', note: 'Tekst i akcje na środku kadru' },
+  { id: 'split', label: 'Split', note: 'Zdjęcie i opis w równych panelach' },
 ];
 const HOME_SLIDER_KEY = 'kl_home_slider_style_v1';
 const HOME_SLIDER_FEEDS = [
@@ -270,7 +274,7 @@ function homeSliderSlide(event, style, index) {
   </article>`;
 }
 
-function sliderHeroMarkup(ctx) {
+function sliderHeroMarkup(ctx, centered = false) {
   const feed = getHomeSliderFeed();
   const locationId = getHomeSliderLocation();
   const speed = getHomeSliderSpeed();
@@ -283,7 +287,7 @@ function sliderHeroMarkup(ctx) {
   }).join('');
   const places = `<option value="all" ${locationId === 'all' ? 'selected' : ''}>Całe Kociewie</option>${locations().map((location) => `<option value="${esc(location.id)}" ${location.id === locationId ? 'selected' : ''}>${esc(location.name)}</option>`).join('')}`;
   const styles = HOME_SLIDER_STYLES.map((style) => `<button class="home-slider__style" type="button" data-slider-style-choice="${style.id}" aria-pressed="${style.id === getHomeSliderStyle()}" aria-label="Wybierz slider ${esc(style.label)}"><strong>${esc(style.label)}</strong><span>${esc(style.note)}</span></button>`).join('');
-  return `<section class="home-slider-hero" aria-labelledby="heroTitle">
+  return `<section class="home-slider-hero${centered ? ' home-slider-hero--center-stage' : ''}" aria-labelledby="heroTitle">
     <div class="container home-slider-hero__inner">
       <div class="home-slider-hero__intro">
         <span class="eyebrow">Kociewie · ${ctx.stats.upcoming} wydarzeń · ${esc(formatDate(todayISO(), 'long'))}</span>
@@ -477,6 +481,9 @@ function heroMarkup(layout, ctx) {
   switch (layout) {
     case 'slider-showcase':
       return sliderHeroMarkup(ctx);
+
+    case 'slider-center-stage':
+      return sliderHeroMarkup(ctx, true);
 
     case 'modern-city':
       return `<section class="hero hero--city" aria-labelledby="heroTitle">
@@ -1116,8 +1123,9 @@ export function render(root, ctx) {
     <div class="home-feed" id="home-feed">${sections}</div>
   </div>`;
 
-  const sliderCleanup = layout === 'slider-showcase' ? mountHomeSlider(root, data) : () => {};
-  const shareCleanup = layout === 'slider-showcase' ? initShare(root) : () => {};
+  const hasHomeSlider = layout === 'slider-showcase' || layout === 'slider-center-stage';
+  const sliderCleanup = hasHomeSlider ? mountHomeSlider(root, data) : () => {};
+  const shareCleanup = hasHomeSlider ? initShare(root) : () => {};
   const site = getConfig();
   setDocumentMeta({
     title: `${site.name} — wydarzenia w Kociewiu: koncerty, festiwale, teatr, sport`,

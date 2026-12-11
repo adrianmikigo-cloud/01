@@ -14,6 +14,7 @@ export const LAYOUTS = [
   { id: 'minimal-pro', name: 'Minimal Pro', short: 'Minimal', note: 'Powietrze i cienkie linie' },
   { id: 'dynamic-discovery', name: 'Dynamic Discovery', short: 'Discovery', note: 'Platforma odkrywania' },
   { id: 'slider-showcase', name: 'Slider Showcase', short: 'Slider', note: 'Nowa strona główna ze sliderem i wyborem stylu' },
+  { id: 'slider-center-stage', name: 'Slider Center Stage', short: 'Center', note: 'Wyśrodkowany slider z pięcioma kompozycjami' },
 ];
 
 export const THEMES = [
