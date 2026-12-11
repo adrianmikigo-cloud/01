@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T15:14:24.637Z",
+  "generatedAt": "2026-12-11T15:20:15.451Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 47,
-    "publishedCount": 46,
-    "unpublishedCount": 1,
+    "publishedCount": 47,
+    "unpublishedCount": 0,
     "thumbnailsCount": 47,
     "skippedDirectories": [
       {
@@ -2742,10 +2742,10 @@
         "totalSizeKB": 279,
         "subpages": 2
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
       "lastUpdated": "2026-12-11T15:13:22Z"
     },
     {
@@ -6976,14 +6976,17 @@
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 144,
-          "sizeKB": 17580,
+          "fileCount": 477,
+          "sizeKB": 45879,
           "children": [
+            "IMAGE_VARIANTS.md",
             "fonts",
             "icons",
             "images",
+            "large",
+            "panorama",
             "posters",
-            "vendor"
+            "thumbs"
           ]
         },
         {
@@ -7029,7 +7032,7 @@
           "name": "js/",
           "type": "dir",
           "fileCount": 42,
-          "sizeKB": 393,
+          "sizeKB": 394,
           "children": [
             "app.js",
             "components",
@@ -7040,22 +7043,24 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 6,
-          "sizeKB": 47,
+          "fileCount": 10,
+          "sizeKB": 59,
           "children": [
+            "build-icons.mjs",
             "build-pages.mjs",
+            "build-variants.py",
             "check-data.mjs",
+            "check-variants.mjs",
             "migrate-legacy.mjs",
             "scrape-feeds.mjs",
-            "test-features.mjs",
-            "test-scrape-feeds.mjs"
+            "test-features.mjs"
           ]
         },
         {
           "name": "wydarzenia/",
           "type": "dir",
           "fileCount": 76,
-          "sizeKB": 538,
+          "sizeKB": 550,
           "children": [
             "20-urodziny-kulturalni-czarna-woda-2026.html",
             "34-bieg-kociewski-z-polpharma-starogard-2026.html",
@@ -7080,12 +7085,12 @@
         {
           "name": "manifest.webmanifest",
           "type": "file",
-          "sizeKB": 1
+          "sizeKB": 2
         },
         {
           "name": "README.md",
           "type": "file",
-          "sizeKB": 7
+          "sizeKB": 9
         },
         {
           "name": "robots.txt",
@@ -7106,17 +7111,17 @@
       "stats": {
         "htmlFiles": 78,
         "cssFiles": 12,
-        "jsFiles": 51,
+        "jsFiles": 54,
         "jsonFiles": 6,
-        "totalFiles": 293,
-        "totalSizeKB": 19075,
+        "totalFiles": 630,
+        "totalSizeKB": 47402,
         "subpages": 78
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-11T06:29:32Z"
+      "lastUpdated": "2026-12-11T15:18:06Z"
     },
     {
       "folder": "www33",
