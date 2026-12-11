@@ -1362,6 +1362,16 @@
   border-top: 1px solid var(--border);
 }
 
+[data-layout='minimal-pro'] .cat-slides {
+  gap: 0;
+  border-top: 1px solid var(--border);
+}
+[data-layout='minimal-pro'] .cat-slide {
+  border: 0;
+  border-right: 1px solid var(--border);
+  border-radius: 0;
+}
+
 [data-layout='minimal-pro'] .cat-tile {
   border: 0;
   border-bottom: 1px solid var(--border);

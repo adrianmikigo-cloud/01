@@ -92,37 +92,51 @@ def label_band(command: list[str], accent: str, label: str, count_text: str, ban
         "-draw", f"rectangle {MARGIN},{band_y - 4} {WIDTH - MARGIN},{band_y}",
         "-fill", "#0b0e16",
         "-draw", f"rectangle {MARGIN},{band_y} {WIDTH - MARGIN},{HEIGHT}",
-        "-font", "Oswald", "-pointsize", "19", "-fill", accent,
+        "-font", "Oswald-SemiBold", "-pointsize", "19", "-fill", accent,
         "-annotate", f"+{MARGIN + 24}+{band_y + 30}", "KATEGORIA",
-        "-font", "Oswald", "-pointsize", "56", "-fill", "#ffffff",
+        "-font", "Oswald-SemiBold", "-pointsize", "56", "-fill", "#ffffff",
         "-annotate", f"+{MARGIN + 24}+{band_y + 92}", label,
-        "-font", "Oswald", "-pointsize", "21", "-fill", "#c4b5fd",
+        "-font", "Oswald-SemiBold", "-pointsize", "21", "-fill", "#c4b5fd",
         "-annotate", f"+{MARGIN + 24}+{band_y + 158}", count_text,
-        "-font", "Oswald", "-pointsize", "18", "-fill", "#ffffff",
+        "-font", "Oswald-SemiBold", "-pointsize", "18", "-fill", "#ffffff",
         "-gravity", "east", "-annotate", f"+{MARGIN + 24}+{band_y + 158}", "KOCIEWIE LIVE",
     ]
 
 
-def label_overlay(command: list[str], accent: str, label: str, count_text: str, temp_dir: Path) -> None:
+def label_overlay(
+    command: list[str],
+    accent: str,
+    label: str,
+    count_text: str | None,
+    temp_dir: Path,
+) -> None:
     run(["convert", "-size", f"{WIDTH}x220", "gradient:#0b0e1600-#0b0e16FF", str(temp_dir / "grad.png")])
     command += [str(temp_dir / "grad.png"), "-geometry", "+0+380", "-composite"]
     command += [
-        "-font", "Oswald", "-pointsize", "19", "-fill", accent,
+        "-font", "Oswald-SemiBold", "-pointsize", "19", "-fill", accent,
         "-gravity", "southwest", "-annotate", "+48+20", "KATEGORIA",
-        "-font", "Oswald", "-pointsize", "56", "-fill", "#ffffff",
+        "-font", "Oswald-SemiBold", "-pointsize", "56", "-fill", "#ffffff",
         "-gravity", "southwest", "-annotate", "+48+86", label,
-        "-font", "Oswald", "-pointsize", "21", "-fill", "#c4b5fd",
-        "-gravity", "southwest", "-annotate", "+48+150", count_text,
-        "-font", "Oswald", "-pointsize", "18", "-fill", "#ffffff",
-        "-gravity", "southwest", "-annotate", "+48+196", "KOCIEWIE LIVE",
+    ]
+    brand_y = 196
+    if count_text:
+        command += [
+            "-font", "Oswald-SemiBold", "-pointsize", "21", "-fill", "#c4b5fd",
+            "-gravity", "southwest", "-annotate", "+48+150", count_text,
+        ]
+    else:
+        brand_y = 150
+    command += [
+        "-font", "Oswald-SemiBold", "-pointsize", "18", "-fill", "#ffffff",
+        "-gravity", "southwest", "-annotate", f"+48+{brand_y}", "KOCIEWIE LIVE",
     ]
 
 
-def build(category: dict, photos: list[Path], variant: str) -> Path:
+def build(category: dict, photos: list[Path], variant: str, include_count: bool = True) -> Path:
     accent = category.get("color", "#f97316")
     label = (category.get("label") or category["name"]).upper()
     count = category.get("_count", 0)
-    count_text = f"{count} {'wydarzeń' if count != 1 else 'wydarzenie'}"
+    count_text = f"{count} {'wydarzeń' if count != 1 else 'wydarzenie'}" if include_count else None
     with tempfile.TemporaryDirectory(prefix="covers-") as temp:
         temp_dir = Path(temp)
         if variant.startswith("keyframe"):

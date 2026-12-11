@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { categoryTile, picture } from '../js/components/cards.js';
+import { categoryTile, categorySlide, picture } from '../js/components/cards.js';
 
 const image = {
   jpg: 'assets/images/jpg/starogard-rynek-ratusz.jpg',
@@ -51,6 +51,19 @@ assert.doesNotMatch(tile, /assets\/covers\/kultura\/kultura-keyframe-label/);
 // Bez pola cover użyty jest domyślny wzorzec ścieżki.
 const fallback = categoryTile({ ...category, cover: undefined }, 0);
 assert.match(fallback, /assets\/covers\/kultura\/kultura-cover\.webp/);
+
+// Wariant slajdowy (sekcja „Popularne kategorie”): ten sam kadr, ale z napisem spalonym w obrazie.
+const slide = categorySlide(category, 19);
+assert.match(slide, /class="cat-slide"/);
+assert.match(slide, /<span class="cat-slide__media" aria-hidden="true"><picture>/);
+assert.match(slide, /assets\/covers\/kultura\/kultura-cover-label\.avif/);
+assert.match(slide, /src="[^"]*assets\/covers\/kultura\/kultura-cover-label\.webp" alt=""/);
+assert.match(slide, /aria-label="Kultura, 19 wydarzeń"/);
+assert.doesNotMatch(slide, /cat-tile__media/);
+
+// Bez pola cover także w wariancie slajdowym trafia się na właściwy wariant.
+const slideFallback = categorySlide({ ...category, cover: undefined }, 0);
+assert.match(slideFallback, /assets\/covers\/kultura\/kultura-cover-label\.webp/);
 
 console.log('OK: picture() łączy miniatury, wersję większą i oryginał (srcset + sizes).');
 console.log('OK: kafel kategorii zawiera okładkę keyframe z WebP/AVIF (bez tekstu w obrazie).');

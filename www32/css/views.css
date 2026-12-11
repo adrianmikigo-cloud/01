@@ -436,6 +436,80 @@
   gap: 0.6rem;
 }
 
+/* Pasek slajdów kategorii (sekcja „Popularne kategorie” na stronie głównej). */
+.cat-slides {
+  display: flex;
+  gap: 0.75rem;
+  overflow-x: auto;
+  padding: 0.25rem 0.25rem 0.55rem;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: thin;
+  scrollbar-color: var(--border) transparent;
+}
+.cat-slides::-webkit-scrollbar {
+  height: 6px;
+}
+.cat-slides::-webkit-scrollbar-track {
+  background: transparent;
+}
+.cat-slides::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 999px;
+}
+
+.cat-slide {
+  position: relative;
+  flex: 0 0 clamp(2.25rem, 38vw, 4.25rem);
+  aspect-ratio: 8 / 3;
+  overflow: hidden;
+  border-radius: var(--cat-radius, var(--radius-md));
+  border: 1px solid var(--border);
+  background: var(--surface);
+  scroll-snap-align: start;
+  transition: transform var(--dur-2) var(--ease-out), border-color var(--dur-2) var(--ease-out);
+}
+.cat-slide__media {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+.cat-slide__media picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.cat-slide__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.cat-slide__count {
+  position: absolute;
+  top: 0.65rem;
+  right: 0.65rem;
+  padding: 0.22rem 0.55rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--cat-color) 24%, transparent);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.cat-slide:focus-visible {
+  outline: 2px solid var(--cat-color);
+  outline-offset: 2px;
+}
+@media (hover: hover) and (pointer: fine) {
+  .cat-slide:hover {
+    transform: translateY(-2px);
+    border-color: color-mix(in srgb, var(--cat-color) 55%, var(--border));
+  }
+}
+
 .cat-tile {
   position: relative;
   display: grid;
