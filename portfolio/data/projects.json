@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T17:08:11.320Z",
+  "generatedAt": "2026-12-11T20:47:25.837Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 49,
-    "publishedCount": 47,
-    "unpublishedCount": 2,
+    "publishedCount": 49,
+    "unpublishedCount": 0,
     "thumbnailsCount": 49,
     "skippedDirectories": [
       {
@@ -307,10 +307,10 @@
         "totalSizeKB": 30,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
       "lastUpdated": "2026-12-11T17:07:02Z"
     },
     {
@@ -2921,10 +2921,10 @@
         "totalSizeKB": 17,
         "subpages": 1
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
       "lastUpdated": "2026-12-11T17:07:02Z"
     },
     {
@@ -7100,7 +7100,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 95 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 96 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -7156,7 +7156,7 @@
           "name": "assets/",
           "type": "dir",
           "fileCount": 572,
-          "sizeKB": 54083,
+          "sizeKB": 54404,
           "children": [
             "IMAGE_VARIANTS.md",
             "covers",
@@ -7172,7 +7172,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 11,
-          "sizeKB": 262,
+          "sizeKB": 264,
           "children": [
             "base.css",
             "calendar.css",
@@ -7211,7 +7211,7 @@
           "name": "js/",
           "type": "dir",
           "fileCount": 42,
-          "sizeKB": 395,
+          "sizeKB": 396,
           "children": [
             "app.js",
             "components",
@@ -7223,7 +7223,7 @@
           "name": "scripts/",
           "type": "dir",
           "fileCount": 11,
-          "sizeKB": 68,
+          "sizeKB": 69,
           "children": [
             "build-category-covers.py",
             "build-icons.mjs",
@@ -7293,14 +7293,14 @@
         "jsFiles": 54,
         "jsonFiles": 6,
         "totalFiles": 726,
-        "totalSizeKB": 55617,
+        "totalSizeKB": 55942,
         "subpages": 78
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-11T16:18:38Z"
+      "lastUpdated": "2026-12-11T20:45:59Z"
     },
     {
       "folder": "www33",
