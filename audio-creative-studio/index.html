@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Studio audio: wizualizator, plakaty i krótkie teledyski generowane w przeglądarce.">
+  <title>Ślad dźwięku — Creative Studio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="container intro">
+      <p class="eyebrow">Niezależne studio wizualizacji audio</p>
+      <h1>Ślad dźwięku</h1>
+      <p>Wizualizuj muzykę, zamień ją w plakat albo wygeneruj krótki teledysk. Zacznij od próbki lub wybierz własny plik.</p>
+    </header>
+    <section id="audio-visualizer" class="section" aria-labelledby="audio-visualizer-title">
+      <div class="container">
+        <div class="audio-visualizer" data-audio-visualizer>
+          <div class="audio-visualizer__copy">
+            <span class="eyebrow">Audio Lab · 01</span>
+            <h2 id="audio-visualizer-title">Wizualizator</h2>
+            <p id="audio-effect-description" data-effect-description>Ślad dźwięku — bas rozszerza pierścień, a fala w środku pokazuje przebieg sygnału.</p>
+            <div class="audio-visualizer__effects">
+              <label for="audio-effect">Efekt wizualny</label>
+              <select id="audio-effect" aria-describedby="audio-effect-description">
+                <option value="pulse">Ślad dźwięku</option>
+                <option value="spectrum">Widmo</option>
+                <option value="waveform">Fala</option>
+                <option value="rings">Rezonans</option>
+                <option value="ribbons">Wstęgi</option>
+                <option value="particles">Konstelacja</option>
+                <option value="tunnel">Tunel</option>
+                <option value="terrain">Krajobraz</option>
+                <option value="matrix">Matryca</option>
+                <option value="orbitals">Orbity</option>
+              </select>
+            </div>
+            <label for="audio-file">Własny plik audio (do 40 MB)</label>
+            <input id="audio-file" type="file" accept="audio/*">
+            <p class="source">Źródło: <span data-source-name>próbka wbudowana</span></p>
+            <div class="actions"><button type="button" data-play>Odtwórz próbkę</button><button type="button" class="secondary" data-demo>Użyj próbki</button></div>
+            <p class="audio-visualizer__status" role="status">Gotowe do odtworzenia.</p>
+          </div>
+          <canvas aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </section>
+    <div class="container studio-tools">
+      <section class="tool" data-poster aria-labelledby="poster-title">
+        <span class="eyebrow">Audio Print · 02</span>
+        <h2 id="poster-title">Generator plakatów</h2>
+        <p>Tworzy plakat z przebiegu głośności wybranego nagrania.</p>
+        <label for="poster-name">Tytuł plakatu</label>
+        <input id="poster-name" type="text" placeholder="Ślad dźwięku" maxlength="60">
+        <label for="palette">Paleta plakatu i wideo</label>
+        <select id="palette"><option value="cyan">Cyjan i fiolet</option><option value="sunset">Zachód słońca</option><option value="lime">Limonka</option></select>
+        <div class="actions"><button type="button">Generuj plakat</button><a class="download" download hidden>Pobierz PNG</a></div>
+        <p class="tool-status" role="status"></p>
+        <canvas width="1080" height="1350" hidden aria-label="Podgląd plakatu"></canvas>
+      </section>
+      <section class="tool" data-video aria-labelledby="film-title">
+        <span class="eyebrow">Audio Film · 03</span>
+        <h2 id="film-title">Generator teledysków i animacji</h2>
+        <p>Nagrywa wybrany efekt z początku utworu. Wyłącz dźwięk w eksporcie, aby zapisać samą animację.</p>
+        <label for="video-format">Format obrazu</label>
+        <select id="video-format" data-format><option value="wide">Poziomy · 16:9</option><option value="vertical">Pionowy · 9:16</option></select>
+        <label for="video-duration">Maksymalna długość</label>
+        <select id="video-duration" data-duration><option value="5">5 sekund</option><option value="10" selected>10 sekund</option><option value="20">20 sekund</option><option value="30">30 sekund</option></select>
+        <label class="check"><input type="checkbox" checked> Dołącz dźwięk</label>
+        <div class="actions"><button type="button">Generuj wideo</button><a class="download" download hidden>Pobierz wideo</a></div>
+        <p class="tool-status" role="status"></p>
+        <canvas hidden aria-label="Podgląd nagrywanej animacji"></canvas>
+      </section>
+    </div>
+  </main>
+  <footer class="container">Ślad dźwięku · Audio Lab</footer>
+  <script type="module" src="js/audio-visualizer.js"></script>
+</body>
+</html>

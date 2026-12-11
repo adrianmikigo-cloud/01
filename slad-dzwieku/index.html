@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ślad dźwięku: niezależny wizualizator audio z dziesięcioma efektami i wbudowaną próbką.">
+  <title>Ślad dźwięku — Audio Lab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <header class="container intro">
+      <p class="eyebrow">Niezależne studio wizualizacji audio</p>
+      <h1>Ślad dźwięku</h1>
+      <p>Dziesięć sposobów, żeby zobaczyć ten sam rytm. Wybierz efekt i uruchom próbkę generowaną w przeglądarce.</p>
+    </header>
+    <section id="audio-visualizer" class="section" aria-labelledby="audio-visualizer-title">
+      <div class="container">
+        <div class="audio-visualizer" data-audio-visualizer>
+          <div class="audio-visualizer__copy">
+            <span class="eyebrow">Audio Lab · 01</span>
+            <h2 id="audio-visualizer-title">Wizualizator</h2>
+            <p id="audio-effect-description" data-effect-description>Ślad dźwięku — bas rozszerza pierścień, a fala w środku pokazuje przebieg sygnału.</p>
+            <div class="audio-visualizer__effects">
+              <label for="audio-effect">Efekt wizualny</label>
+              <select id="audio-effect" aria-describedby="audio-effect-description">
+                <option value="pulse">Ślad dźwięku</option>
+                <option value="spectrum">Widmo</option>
+                <option value="waveform">Fala</option>
+                <option value="rings">Rezonans</option>
+                <option value="ribbons">Wstęgi</option>
+                <option value="particles">Konstelacja</option>
+                <option value="tunnel">Tunel</option>
+                <option value="terrain">Krajobraz</option>
+                <option value="matrix">Matryca</option>
+                <option value="orbitals">Orbity</option>
+              </select>
+            </div>
+            <button type="button" class="btn-pill">Odtwórz próbkę</button>
+            <p class="audio-visualizer__status" role="status">Gotowe do odtworzenia.</p>
+          </div>
+          <canvas aria-hidden="true"></canvas>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="container">Ślad dźwięku · Audio Lab</footer>
+  <script type="module" src="js/audio-visualizer.js"></script>
+</body>
+</html>
