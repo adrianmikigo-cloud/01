@@ -32,7 +32,7 @@ if (panel) {
   const status = panel.querySelector('[role="status"]');
   const effect = panel.querySelector('select');
   const description = panel.querySelector('[data-effect-description]');
-  let mode = effect.value;
+
   const canvas = panel.querySelector('canvas');
   const pen = canvas.getContext('2d');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
@@ -58,11 +58,12 @@ if (panel) {
     const x = width / 2, y = height / 2;
     const radius = Math.min(width, height) * (.26 + .045 * bass);
     pen.clearRect(0, 0, width, height);
+    const mode = effect.value;
     if (mode !== 'pulse') {
       drawAudioEffect(mode, {
         pen, width, height, accent, secondary, bass,
-        band: (t) => active ? spectrum[1 + Math.floor(t * t * 205)] / 255 : 0,
-        sample: (t) => active ? (wave[Math.floor(t * (wave.length - 1))] - 128) / 128 : 0
+        band: (t) => active ? spectrum[1 + Math.floor(t * t * 205)] / 255 : (.32 + .27 * Math.cos(t * 26) ** 2) * (1 - .68 * t),
+        sample: (t) => active ? (wave[Math.floor(t * (wave.length - 1))] - 128) / 128 : .44 * Math.sin(t * 37) * Math.sin(t * Math.PI)
       });
       return;
     }
@@ -138,11 +139,16 @@ if (panel) {
     attributeFilter: ['data-variant', 'data-palette', 'data-motion', 'data-preview-reduced-motion']
   });
 
-  effect.addEventListener('change', () => {
-    mode = effect.value;
-    description.textContent = audioEffects[mode] || 'Ślad dźwięku — bas rozszerza pierścień, a fala w środku pokazuje przebieg sygnału.';
+  function updateEffect() {
+    description.textContent = audioEffects[effect.value] || 'Ślad dźwięku — bas rozszerza pierścień, a fala w środku pokazuje przebieg sygnału.';
+    palette();
+    paint(Boolean(shouldDraw()));
     sync();
-  });
+  }
+  effect.addEventListener('input', updateEffect);
+  effect.addEventListener('change', updateEffect);
+  window.addEventListener('pageshow', updateEffect);
+  updateEffect();
 
   button.addEventListener('click', async () => {
     if (source) {
