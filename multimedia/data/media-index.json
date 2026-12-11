@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-11T01:01:49.598Z",
+  "generatedAt": "2026-12-11T15:10:43.140Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1395,
-    "totalProjects": 182,
-    "totalBytes": 993165773,
+    "totalFiles": 1406,
+    "totalProjects": 184,
+    "totalBytes": 993209587,
     "totalSizeFormatted": "947 MB",
     "excludedWwwCount": 28,
     "excludedWwwDirectories": [
@@ -1862,12 +1862,12 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 224,
-      "GRAPHIC DESIGN": 841,
+      "GRAPHIC DESIGN": 851,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
       "ANIMATION": 2,
-      "LOGOS & BRANDING": 87,
+      "LOGOS & BRANDING": 88,
       "3D PROJECTS": 0,
       "DOCUMENTS": 92,
       "PRESENTATIONS": 7,
@@ -1880,7 +1880,7 @@
       "PNG": 307,
       "MP4": 77,
       "TXT": 58,
-      "SVG": 140,
+      "SVG": 151,
       "WEBP": 486,
       "PSD": 4,
       "WAV": 26,
@@ -1888,7 +1888,7 @@
     },
     "mediaTypeCounts": {
       "document": 109,
-      "image": 1167,
+      "image": 1178,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -3631,7 +3631,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-11T01:01:20.741Z",
+      "lastModified": "2026-12-11T15:10:09.566Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -6339,13 +6339,88 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-11T01:01:21.254Z",
+      "lastModified": "2026-12-11T15:10:10.197Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
       "coverAssetId": "m_6b916ba9e242",
       "assetIds": [
         "m_6b916ba9e242"
+      ]
+    },
+    {
+      "id": "proj_de8d600baf",
+      "title": "SIGNAL-FORM — assets",
+      "sourceDir": "signal-form/assets",
+      "rootFolder": "signal-form",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/signal-form/assets",
+      "description": "Katalog źródłowy signal-form/assets — 1 plik (SVG) o łącznym rozmiarze 656 B.",
+      "fileCount": 1,
+      "totalBytes": 656,
+      "totalSizeFormatted": "656 B",
+      "categories": [
+        "LOGOS & BRANDING"
+      ],
+      "primaryCategory": "LOGOS & BRANDING",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "SVG"
+      ],
+      "lastModified": "2026-12-11T15:09:30Z",
+      "coverThumbnail": "../signal-form/assets/favicon.svg",
+      "coverMediaType": "image",
+      "coverExt": "svg",
+      "coverAssetId": "m_9b49c55419dc",
+      "assetIds": [
+        "m_9b49c55419dc"
+      ]
+    },
+    {
+      "id": "proj_784ed33a92",
+      "title": "SIGNAL-FORM — assets · images",
+      "sourceDir": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/signal-form/assets/images",
+      "description": "Katalog źródłowy signal-form/assets/images — 10 plików (SVG) o łącznym rozmiarze 42 KB.",
+      "fileCount": 10,
+      "totalBytes": 43158,
+      "totalSizeFormatted": "42 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "SVG"
+      ],
+      "lastModified": "2026-12-11T15:09:30Z",
+      "coverThumbnail": "../signal-form/assets/images/animation-detail.svg",
+      "coverMediaType": "image",
+      "coverExt": "svg",
+      "coverAssetId": "m_9a131e205d0f",
+      "assetIds": [
+        "m_9a131e205d0f",
+        "m_ee6a1c8fab2a",
+        "m_0a0134a467cc",
+        "m_952ab77a848d",
+        "m_65784c549a25",
+        "m_3e1566f0ef51",
+        "m_bc62bb01aefe",
+        "m_d3d9235dde89",
+        "m_0d2cc6a66e54",
+        "m_6423f886923b"
       ]
     },
     {
@@ -19566,7 +19641,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-11T01:01:20.741Z",
+      "lastModified": "2026-12-11T15:10:09.566Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -19726,7 +19801,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-11T01:01:20.741Z",
+      "lastModified": "2026-12-11T15:10:09.566Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -34882,7 +34957,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-11T01:01:21.254Z",
+      "lastModified": "2026-12-11T15:10:10.197Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
@@ -34965,6 +35040,358 @@
       ],
       "projectId": "proj_54fe462c9f",
       "projectTitle": "S003"
+    },
+    {
+      "id": "m_9b49c55419dc",
+      "title": "favicon",
+      "fileName": "favicon.svg",
+      "relPath": "signal-form/assets/favicon.svg",
+      "url": "../signal-form/assets/favicon.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/favicon.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/favicon.svg",
+      "dirPath": "signal-form/assets",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 656,
+      "sizeFormatted": "656 B",
+      "sha1": "7b0e91546099",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/favicon.svg",
+      "thumbnailRepoPath": "signal-form/assets/favicon.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 64,
+        "height": 64,
+        "isVector": true
+      },
+      "category": "LOGOS & BRANDING",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_de8d600baf",
+      "projectTitle": "SIGNAL-FORM — assets"
+    },
+    {
+      "id": "m_9a131e205d0f",
+      "title": "animation detail",
+      "fileName": "animation-detail.svg",
+      "relPath": "signal-form/assets/images/animation-detail.svg",
+      "url": "../signal-form/assets/images/animation-detail.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/images/animation-detail.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/images/animation-detail.svg",
+      "dirPath": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2385,
+      "sizeFormatted": "2.3 KB",
+      "sha1": "ab796682ac54",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/images/animation-detail.svg",
+      "thumbnailRepoPath": "signal-form/assets/images/animation-detail.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 800,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_784ed33a92",
+      "projectTitle": "SIGNAL-FORM — assets · images"
+    },
+    {
+      "id": "m_ee6a1c8fab2a",
+      "title": "animation",
+      "fileName": "animation.svg",
+      "relPath": "signal-form/assets/images/animation.svg",
+      "url": "../signal-form/assets/images/animation.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/images/animation.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/images/animation.svg",
+      "dirPath": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2341,
+      "sizeFormatted": "2.3 KB",
+      "sha1": "cdc3c763ef70",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/images/animation.svg",
+      "thumbnailRepoPath": "signal-form/assets/images/animation.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 800,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_784ed33a92",
+      "projectTitle": "SIGNAL-FORM — assets · images"
+    },
+    {
+      "id": "m_0a0134a467cc",
+      "title": "hardware detail",
+      "fileName": "hardware-detail.svg",
+      "relPath": "signal-form/assets/images/hardware-detail.svg",
+      "url": "../signal-form/assets/images/hardware-detail.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/images/hardware-detail.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/images/hardware-detail.svg",
+      "dirPath": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 3583,
+      "sizeFormatted": "3.5 KB",
+      "sha1": "a62372b3e53a",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/images/hardware-detail.svg",
+      "thumbnailRepoPath": "signal-form/assets/images/hardware-detail.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 800,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_784ed33a92",
+      "projectTitle": "SIGNAL-FORM — assets · images"
+    },
+    {
+      "id": "m_952ab77a848d",
+      "title": "hardware",
+      "fileName": "hardware.svg",
+      "relPath": "signal-form/assets/images/hardware.svg",
+      "url": "../signal-form/assets/images/hardware.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/images/hardware.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/images/hardware.svg",
+      "dirPath": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 3539,
+      "sizeFormatted": "3.5 KB",
+      "sha1": "c32b086a53eb",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/images/hardware.svg",
+      "thumbnailRepoPath": "signal-form/assets/images/hardware.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 800,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_784ed33a92",
+      "projectTitle": "SIGNAL-FORM — assets · images"
+    },
+    {
+      "id": "m_65784c549a25",
+      "title": "it detail",
+      "fileName": "it-detail.svg",
+      "relPath": "signal-form/assets/images/it-detail.svg",
+      "url": "../signal-form/assets/images/it-detail.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/images/it-detail.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/images/it-detail.svg",
+      "dirPath": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2269,
+      "sizeFormatted": "2.2 KB",
+      "sha1": "c968aed562c8",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/images/it-detail.svg",
+      "thumbnailRepoPath": "signal-form/assets/images/it-detail.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 800,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_784ed33a92",
+      "projectTitle": "SIGNAL-FORM — assets · images"
+    },
+    {
+      "id": "m_3e1566f0ef51",
+      "title": "it",
+      "fileName": "it.svg",
+      "relPath": "signal-form/assets/images/it.svg",
+      "url": "../signal-form/assets/images/it.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/images/it.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/images/it.svg",
+      "dirPath": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2225,
+      "sizeFormatted": "2.2 KB",
+      "sha1": "2ee6c668101a",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/images/it.svg",
+      "thumbnailRepoPath": "signal-form/assets/images/it.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 800,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_784ed33a92",
+      "projectTitle": "SIGNAL-FORM — assets · images"
+    },
+    {
+      "id": "m_bc62bb01aefe",
+      "title": "music detail",
+      "fileName": "music-detail.svg",
+      "relPath": "signal-form/assets/images/music-detail.svg",
+      "url": "../signal-form/assets/images/music-detail.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/images/music-detail.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/images/music-detail.svg",
+      "dirPath": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 10833,
+      "sizeFormatted": "11 KB",
+      "sha1": "47779d4ffc8b",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/images/music-detail.svg",
+      "thumbnailRepoPath": "signal-form/assets/images/music-detail.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 800,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_784ed33a92",
+      "projectTitle": "SIGNAL-FORM — assets · images"
+    },
+    {
+      "id": "m_d3d9235dde89",
+      "title": "music",
+      "fileName": "music.svg",
+      "relPath": "signal-form/assets/images/music.svg",
+      "url": "../signal-form/assets/images/music.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/images/music.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/images/music.svg",
+      "dirPath": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 10789,
+      "sizeFormatted": "11 KB",
+      "sha1": "b64a03392fe7",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/images/music.svg",
+      "thumbnailRepoPath": "signal-form/assets/images/music.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 800,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_784ed33a92",
+      "projectTitle": "SIGNAL-FORM — assets · images"
+    },
+    {
+      "id": "m_0d2cc6a66e54",
+      "title": "software detail",
+      "fileName": "software-detail.svg",
+      "relPath": "signal-form/assets/images/software-detail.svg",
+      "url": "../signal-form/assets/images/software-detail.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/images/software-detail.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/images/software-detail.svg",
+      "dirPath": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2619,
+      "sizeFormatted": "2.6 KB",
+      "sha1": "f71282540f7e",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/images/software-detail.svg",
+      "thumbnailRepoPath": "signal-form/assets/images/software-detail.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 800,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_784ed33a92",
+      "projectTitle": "SIGNAL-FORM — assets · images"
+    },
+    {
+      "id": "m_6423f886923b",
+      "title": "software",
+      "fileName": "software.svg",
+      "relPath": "signal-form/assets/images/software.svg",
+      "url": "../signal-form/assets/images/software.svg",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/signal-form/assets/images/software.svg",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/signal-form/assets/images/software.svg",
+      "dirPath": "signal-form/assets/images",
+      "rootFolder": "signal-form",
+      "ext": "svg",
+      "mediaType": "image",
+      "sizeBytes": 2575,
+      "sizeFormatted": "2.5 KB",
+      "sha1": "724cb598ddca",
+      "lastModified": "2026-12-11T15:09:30Z",
+      "thumbnail": "../signal-form/assets/images/software.svg",
+      "thumbnailRepoPath": "signal-form/assets/images/software.svg",
+      "previewSupported": true,
+      "metadata": {
+        "width": 1200,
+        "height": 800,
+        "isVector": true
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_784ed33a92",
+      "projectTitle": "SIGNAL-FORM — assets · images"
     },
     {
       "id": "m_0be9c561d5bc",
