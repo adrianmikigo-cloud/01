@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="pl" data-variant="dark-future">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SIGNAL / FORM — Technologia, dźwięk i obraz</title>
+  <meta
+    name="description"
+    content="SIGNAL / FORM — koncepcyjna prezentacja marki łączącej IT, sprzęt, oprogramowanie, dźwięk i animację."
+  />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Syne:wght@700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="css/themes.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/picker.css" />
+  <link rel="stylesheet" href="css/lab.css" />
+  <link rel="stylesheet" href="css/effects.css" />
+</head>
+<body>
+  <!-- Pasek postępu przewijania (GPU scaleX) -->
+  <div id="k-scroll-progress" class="scroll-progress" aria-hidden="true"></div>
+  <div id="k-grain-overlay" class="grain-overlay" aria-hidden="true"></div>
+
+  <!-- Kurtyna płynnych przejść między podstronami -->
+  <div id="k-page-transition" class="page-transition-curtain" aria-hidden="true"></div>
+
+  <!-- Efektowne, nieblokujące Intro -->
+  <div id="k-intro-curtain" class="intro-curtain" aria-hidden="true">
+    <div class="intro-curtain__inner">
+      <svg class="intro-logo-svg" viewBox="0 0 64 64" fill="none">
+        <circle cx="32" cy="32" r="22" stroke="#00F0FF" stroke-width="2" />
+        <ellipse cx="32" cy="32" rx="22" ry="9" transform="rotate(-32 32 32)" stroke="#FFFFFF" stroke-width="1.8" />
+      </svg>
+      <span class="intro-pct"><span id="k-intro-pct">00</span>% · SIGNAL / FORM</span>
+    </div>
+  </div>
+
+  <!-- Custom Cursor + Ambient Spotlight (aktywne wyłącznie na komputerach) -->
+  <div id="k-cursor-dot" class="cursor-dot" aria-hidden="true"></div>
+  <div id="k-cursor-ring" class="cursor-ring" aria-hidden="true">
+    <span id="k-cursor-label" class="cursor-ring__label"></span>
+  </div>
+  <div id="k-ambient-spotlight" class="ambient-spotlight" aria-hidden="true"></div>
+
+  <!-- HEADER -->
+  <header id="k-header" class="k-header">
+    <div class="container k-header__inner">
+      <a href="#hero" class="k-logo" data-magnetic="0.18">
+        <span class="k-logo__orb" aria-hidden="true"></span>
+        <span data-magnetic-inner>SIGNAL / FORM</span>
+      </a>
+
+      <nav class="k-nav" aria-label="Nawigacja sekcji">
+        <a href="#hero" class="k-nav__link is-active" data-nav-section="hero">Start</a>
+        <a href="#about" class="k-nav__link" data-nav-section="about">O marce</a>
+        <a href="#works" class="k-nav__link" data-nav-section="works">Obszary</a>
+        <a href="#experience" class="k-nav__link" data-nav-section="experience">Za kulisami</a>
+        <a href="#motion-showcase" class="k-nav__link" data-nav-section="motion-showcase">Eksperymenty</a>
+        <a href="#highlights" class="k-nav__link" data-nav-section="highlights">Pracownia</a>
+        <a href="#contact" class="k-nav__link" data-nav-section="contact">Informacje</a>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:10px;">
+        <a href="#about" class="btn-pill" data-magnetic="0.28">
+          <span data-magnetic-inner>Poznaj markę</span>
+        </a>
+
+        <button
+          type="button"
+          id="k-menu-toggle"
+          class="k-menu-btn"
+          aria-expanded="false"
+          aria-controls="k-mobile-drawer"
+          aria-label="Menu nawigacji"
+        >
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <line x1="4" y1="8" x2="20" y2="8" />
+            <line x1="4" y1="16" x2="20" y2="16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Szuflada mobilna -->
+  <aside id="k-mobile-drawer" class="k-mobile-drawer" aria-label="Menu mobilne">
+    <div class="k-mobile-drawer__links">
+      <a href="#hero">01 · Start</a>
+      <a href="#about">02 · O marce</a>
+      <a href="#works">03 · Obszary</a>
+      <a href="#experience">04 · Za kulisami</a>
+      <a href="#motion-showcase">05 · Eksperymenty</a>
+      <a href="#highlights">06 · Pracownia</a>
+      <a href="#contact">07 · Informacje</a>
+    </div>
+    <a href="#hero" class="btn-pill">Wróć na start</a>
+  </aside>
+
+  <main>
+    <!-- ===================================================================
+         01. HERO — DUŻY NAGŁÓWEK, ZDJĘCIE Z MASKĄ, WEJŚCIE SŁOWO PO SŁOWIE
+         =================================================================== -->
+    <section id="hero" class="hero-section">
+      <canvas id="k-particles-canvas" class="particles-canvas" aria-hidden="true"></canvas>
+
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="hero-kicker">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span id="active-variant-badge">Dark Future · Cyber Cyan & Electric Violet</span>
+          </div>
+
+          <h1 class="hero-title" data-split="words">
+            Technologia, dźwięk i obraz.
+          </h1>
+
+          <p class="hero-sub">
+            SIGNAL / FORM to koncepcyjna marka na styku infrastruktury, sprzętu, kodu, muzyki i animacji. Pięć obszarów, jedna pracownia.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#works" class="btn-pill" data-magnetic="0.3">
+              <span data-magnetic-inner>Poznaj obszary ↓</span>
+            </a>
+            <a href="work.html?id=01" class="btn-pill btn-pill--ghost" data-page-link data-magnetic="0.24">
+              <span data-magnetic-inner>Zobacz pierwsze studium ↗</span>
+            </a>
+            <button type="button" class="btn-pill btn-pill--ghost" data-lab-open aria-haspopup="dialog" aria-controls="motion-lab">
+              Eksperymentuj z wyglądem
+            </button>
+          </div>
+        </div>
+
+        <div class="hero-visual-stage">
+          <div class="hero-visual-mask">
+            <img
+              id="hero-main-img"
+              src="assets/images/it-detail.svg"
+              alt="Ilustracja sieci połączeń"
+              data-parallax="0.1"
+              width="1400"
+              height="1640"
+              fetchpriority="high"
+            />
+          </div>
+
+          <div class="hero-floating-badge">
+            <span class="pulse-dot" aria-hidden="true"></span>
+            <span>INDEKS 01 · TECHNOLOGIA / STUDIO</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Nagłówki reagujące na scroll (opposing drift) -->
+    <div class="kinetic-ribbon" aria-hidden="true">
+      <div class="kinetic-ribbon__line" data-scroll-drift="1">
+        <strong>INFRASTRUKTURA</strong> · HARDWARE · SOFTWARE
+      </div>
+      <div class="kinetic-ribbon__line" data-scroll-drift="-1">
+        DŹWIĘK · <strong>SIGNAL / FORM</strong> · OBRAZ · RUCH
+      </div>
+    </div>
+
+    <!-- ===================================================================
+         02. ABOUT / MANIFEST + PODGLĄD 3 WARIANTÓW STYLISTYCZNYCH
+         =================================================================== -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="about-grid">
+          <div class="about-media" data-reveal="mask">
+            <img
+              id="about-lead-img"
+              src="assets/images/hardware-detail.svg"
+              alt="Ilustracja warstw układu elektronicznego"
+              data-parallax="0.11"
+              loading="lazy"
+              width="1200"
+              height="1380"
+            />
+          </div>
+
+          <div class="about-copy" data-reveal="right">
+            <span class="eyebrow">02 · O marce</span>
+            <h2 class="about-title" data-split="words">
+              Od układu po gotową formę.
+            </h2>
+            <p class="about-lead">
+              Interesuje nas droga od
+              <span class="dynamic-underline-phrase">
+                niewidocznego sygnału do rzeczy, którą można zobaczyć lub usłyszeć
+                <span class="dynamic-underline-bar" data-scroll-underline aria-hidden="true"></span>
+              </span>
+              — od połączeń w sieci i ścieżek na płycie po interfejs, nagranie i ruch na ekranie.
+            </p>
+          </div>
+        </div>
+
+        <!-- Podgląd 3 wariantów stylistycznych (Dark Future / Creative Studio / Premium Motion) -->
+        <div class="variants-showcase" data-reveal="up">
+          <div class="variants-showcase-head">
+            <div>
+              <span class="eyebrow">Trzy światy wizualne</span>
+              <h3>Przełącz estetykę jednym kliknięciem lub klawiszami 1 · 2 · 3</h3>
+            </div>
+          </div>
+          <div id="variants-preview-grid" class="variants-preview-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         03. GALLERY / FEATURES — DUPLICATED CLIP-PATH TABS + 3D TILT + HORIZONTAL REEL
+         =================================================================== -->
+    <section id="works" class="section">
+      <div class="container">
+        <div class="section-top-bar">
+          <div>
+            <span class="eyebrow">03 · Indeks pracowni</span>
+            <h2 class="section-heading" data-split="words">Pięć obszarów</h2>
+          </div>
+
+          <!-- Emil Kowalski Duplicated Clip-Path Tab Indicator -->
+          <div class="clip-tabs" data-clip-tabs role="tablist" aria-label="Filtruj obszary">
+            <div class="clip-tabs__list">
+              <button type="button" class="clip-tabs__btn" data-tab-filter="all" role="tab" aria-selected="true">Wszystkie</button>
+              <button type="button" class="clip-tabs__btn" data-tab-filter="it" role="tab" aria-selected="false">IT</button>
+              <button type="button" class="clip-tabs__btn" data-tab-filter="hardware" role="tab" aria-selected="false">Hardware</button>
+              <button type="button" class="clip-tabs__btn" data-tab-filter="software" role="tab" aria-selected="false">Software</button>
+              <button type="button" class="clip-tabs__btn" data-tab-filter="music" role="tab" aria-selected="false">Dźwięk</button>
+              <button type="button" class="clip-tabs__btn" data-tab-filter="animation" role="tab" aria-selected="false">Animacja</button>
+            </div>
+            <!-- Zduplikowana warstwa aktywna przycinana przez clip-path -->
+            <div class="clip-tabs__overlay" data-clip-tabs-overlay aria-hidden="true">
+              <span class="clip-tabs__btn">Wszystkie</span>
+              <span class="clip-tabs__btn">IT</span>
+              <span class="clip-tabs__btn">Hardware</span>
+              <span class="clip-tabs__btn">Software</span>
+              <span class="clip-tabs__btn">Dźwięk</span>
+              <span class="clip-tabs__btn">Animacja</span>
+            </div>
+          </div>
+        </div>
+
+        <div id="works-grid" class="works-grid"></div>
+        <section id="layout-slider-showcase" class="layout-slider-showcase" aria-label="Galeria dziesięciu ilustracji"></section>
+      </div>
+    </section>
+
+    <!-- Smooth Horizontal Scrolling Showcase -->
+    <section id="horizontal-stage" class="horizontal-stage" aria-label="Sekwencja pozioma">
+      <div class="horizontal-sticky">
+        <div class="container horizontal-head">
+          <div>
+            <span class="eyebrow">Przekrój pracowni</span>
+            <h3>Pięć spojrzeń na tę samą pracownię</h3>
+          </div>
+          <div class="horizontal-progress" aria-hidden="true">
+            <div id="horizontal-progress-fill" class="horizontal-progress__fill"></div>
+          </div>
+        </div>
+        <div id="horizontal-track" class="horizontal-track"></div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         04. EXPERIENCE — STICKY SCROLL STORYTELLING (4 ROZDZIAŁY)
+         =================================================================== -->
+    <section id="experience">
+      <div id="story-stage" class="story-stage">
+        <div class="story-sticky">
+          <div class="container story-grid">
+            <div class="story-left">
+              <div id="story-copy-wrap" class="story-copy-wrap">
+                <span id="story-kicker" class="eyebrow">Za kulisami · IT</span>
+                <h2 id="story-title" class="story-title">
+                  Puls sieci
+                </h2>
+                <p id="story-body" class="story-body">
+                  Mapa połączeń pokazująca, jak niewidoczna infrastruktura spina narzędzia i stanowiska pracy.
+                </p>
+              </div>
+              <div id="story-steps-host" class="story-steps" aria-label="Rozdziały opowieści"></div>
+            </div>
+
+            <div class="story-visual-box">
+              <div id="story-frames-host"></div>
+              <!-- Animowany wektor SVG sprzężony ze scrollem -->
+              <div class="story-orb-badge" aria-hidden="true">
+                <svg id="story-svg-orb" class="story-orb-svg" viewBox="0 0 64 64" fill="none">
+                  <circle cx="32" cy="32" r="24" stroke="currentColor" stroke-width="1.5" stroke-dasharray="6 4" />
+                  <ellipse cx="32" cy="32" rx="22" ry="9" stroke="currentColor" stroke-width="1.6" />
+                  <ellipse cx="32" cy="32" rx="9" ry="22" stroke="currentColor" stroke-width="1.6" />
+                  <circle cx="32" cy="32" r="3" fill="currentColor" />
+                </svg>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         05. MOTION PLAYGROUND — NOWE STUDIA ANIMACJI
+         =================================================================== -->
+    <section id="motion-showcase" class="motion-showcase section" aria-labelledby="motion-showcase-title">
+      <div class="container">
+        <div class="motion-showcase__intro">
+          <div>
+            <span class="eyebrow">05 · Motion playground</span>
+            <h2 id="motion-showcase-title" class="section-heading">Próby ruchu</h2>
+            <p>Trzy miniaturowe studia animacji. Zmieniaj tempo i obserwuj, jak ten sam gest buduje inny nastrój.</p>
+          </div>
+          <label class="motion-tempo-control" for="showcase-tempo">
+            <span><strong>Tempo animacji</strong><output data-tempo-value for="showcase-tempo">100%</output></span>
+            <input id="showcase-tempo" data-motion-tempo type="range" min="50" max="150" step="5" value="100" aria-label="Tempo animacji od 50 do 150 procent">
+            <small>50% spokojnie <span aria-hidden="true">·</span> 150% dynamicznie</small>
+          </label>
+        </div>
+        <div class="motion-demo-grid">
+          <article class="motion-demo motion-demo--orbit" data-demo-card>
+            <div class="motion-demo__visual" aria-hidden="true"><span class="demo-orbit"><i></i><b></b></span><span class="demo-core"></span><span class="demo-crosshair"></span></div>
+            <div class="motion-demo__copy"><span class="motion-demo__index">STUDY 01 / ORBIT</span><h3>Orbita światła</h3><p>Orbitalny układ sprężynowy z miękkim śladem.</p></div>
+            <button type="button" class="motion-demo__replay" data-showcase-replay>Odtwórz impuls <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="motion-demo motion-demo--ribbon" data-demo-card>
+            <div class="motion-demo__visual" aria-hidden="true"><span class="demo-ribbon demo-ribbon--one"></span><span class="demo-ribbon demo-ribbon--two"></span><span class="demo-ribbon demo-ribbon--three"></span><span class="demo-ribbon-glint"></span></div>
+            <div class="motion-demo__copy"><span class="motion-demo__index">STUDY 02 / SILK</span><h3>Jedwabny przepływ</h3><p>Wstęgi światła przecinają kadr z różnym opóźnieniem.</p></div>
+            <button type="button" class="motion-demo__replay" data-showcase-replay>Odtwórz impuls <span aria-hidden="true">↗</span></button>
+          </article>
+          <article class="motion-demo motion-demo--pulse" data-demo-card>
+            <div class="motion-demo__visual" aria-hidden="true"><span class="demo-pulse-ring"></span><span class="demo-pulse-ring"></span><span class="demo-pulse-ring"></span><span class="demo-pulse-core"></span><span class="demo-pulse-scan"></span></div>
+            <div class="motion-demo__copy"><span class="motion-demo__index">STUDY 03 / RESONANCE</span><h3>Rezonans</h3><p>Warstwowa fala rozchodzi się od punktu dotyku.</p></div>
+            <button type="button" class="motion-demo__replay" data-showcase-replay>Odtwórz impuls <span aria-hidden="true">↗</span></button>
+          </article>
+        </div>
+        <p class="motion-showcase__note"><span class="pulse-dot" aria-hidden="true"></span> <span data-motion-note role="status">Animacje są dekoracyjne i respektują systemowe ustawienie „Ogranicz ruch”.</span></p>
+        <button type="button" class="btn-pill btn-pill--ghost" data-motion-resume hidden>Wznów animacje</button>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         06. HIGHLIGHTS — ANIMOWANE LICZBY + HOLD-TO-CONFIRM PULSE LAB
+         =================================================================== -->
+    <section id="highlights" class="section">
+      <div class="container">
+        <div class="section-top-bar">
+          <div>
+            <span class="eyebrow">06 · Notatnik pracowni</span>
+            <h2 class="section-heading" data-split="words">Z czego składa się ten indeks</h2>
+          </div>
+        </div>
+
+        <div class="highlights-bento">
+          <div class="metric-tile" data-reveal="up" style="--stagger-ms:0ms">
+            <span class="metric-tile__num" data-count-to="5">5</span>
+            <span class="metric-tile__label">Obszarów pracowni</span>
+          </div>
+
+          <div class="metric-tile" data-reveal="up" style="--stagger-ms:55ms">
+            <span class="metric-tile__num" data-count-to="10">10</span>
+            <span class="metric-tile__label">Kadrów w karuzeli</span>
+          </div>
+
+          <div class="metric-tile" data-reveal="up" style="--stagger-ms:95ms">
+            <span class="metric-tile__num" data-count-to="3">3</span>
+            <span class="metric-tile__label">Warianty wizualne</span>
+          </div>
+
+          <div class="metric-tile" data-reveal="up" style="--stagger-ms:125ms">
+            <span class="metric-tile__num" data-count-to="3">3</span>
+            <span class="metric-tile__label">Studia ruchu</span>
+          </div>
+        </div>
+
+        <!-- Mikrointerakcja asymetryczna Hold-to-Confirm (Emil Kowalski Recipe) -->
+        <div class="pulse-lab-card" data-reveal="up">
+          <div id="k-pulse-burst" class="pulse-burst" aria-hidden="true"></div>
+          <div>
+            <span class="eyebrow">Mikrointerakcja asymetryczna</span>
+            <h3>Przytrzymaj przycisk, aby naładować i wyzwolić falę świetlną</h3>
+          </div>
+
+          <button type="button" id="k-hold-pulse-btn" class="hold-btn">
+            <span>Przytrzymaj, by wyzwolić impuls</span>
+            <span class="hold-btn__fill" aria-hidden="true">Wyzwalam impuls...</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================================================================
+         06. CONTACT / FINALE
+         =================================================================== -->
+    <section id="contact" class="section">
+      <div class="container">
+        <div class="finale-card" data-reveal="up">
+          <span class="eyebrow">07 · Informacje</span>
+          <h2 class="finale-title" data-split="words">SIGNAL / FORM</h2>
+          <p>Przykładowa identyfikacja marki. Ilustracje i projekty są materiałami koncepcyjnymi.</p>
+          <a href="#works" class="btn-pill btn-pill--ghost">Wróć do indeksu ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="k-footer">
+    <div class="container k-footer__inner">
+      <span>© <span data-year>2026</span> SIGNAL / FORM — prezentacja koncepcyjna.</span>
+      <span>Przełącznik wariantów na dole ekranu: klawisze <strong>1 · 2 · 3</strong>, <strong>← / →</strong> oraz <strong>R</strong> (powtórz wejście).</span>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX Z GESTEM DRAG-TO-DISMISS -->
+  <div id="k-lightbox" class="k-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-label="Podgląd fotografii">
+    <div id="k-lightbox-card" class="k-lightbox-card">
+      <div class="k-lightbox__top">
+        <span id="k-lightbox-counter">01 / 05</span>
+        <span>Przeciągnij w dół lub naciśnij ESC, aby zamknąć · ← / → zmienia kadr</span>
+        <button type="button" class="btn-pill btn-pill--ghost" data-lb-close style="min-height:34px;padding:4px 14px;">Zamknij</button>
+      </div>
+      <div class="k-lightbox__media">
+        <img id="k-lightbox-img" src="assets/images/it.svg" alt="" />
+      </div>
+      <div class="k-lightbox__bottom">
+        <div>
+          <strong id="k-lightbox-title">Puls sieci</strong>
+          <div id="k-lightbox-role" style="font-size:0.82rem;color:var(--text-soft);"></div>
+        </div>
+        <div style="display:flex;gap:8px;align-items:center;">
+          <button type="button" class="btn-pill btn-pill--ghost" data-lb-prev style="min-height:38px;padding:6px 14px;" aria-label="Poprzedni kadr">←</button>
+          <button type="button" class="btn-pill btn-pill--ghost" data-lb-next style="min-height:38px;padding:6px 14px;" aria-label="Następny kadr">→</button>
+          <a id="k-lightbox-case-link" href="work.html?id=01" class="btn-pill" data-page-link style="min-height:38px;padding:6px 16px;">Pełne studium ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Motion Lab: konfigurator podglądowy bez zmiany bazowej strony www13 -->
+  <div id="motion-lab-backdrop" class="motion-lab-backdrop" hidden></div>
+  <aside id="motion-lab" class="motion-lab" role="dialog" aria-modal="true" aria-labelledby="motion-lab-title" aria-hidden="true" inert>
+    <div class="motion-lab__top">
+      <div>
+        <span class="motion-lab__eyebrow">SIGNAL / FORM · BETA</span>
+        <h2 id="motion-lab-title">Laboratorium stylu</h2>
+        <p>Wybierz układ, kolor i zachowanie ruchu. Zmiany podglądasz od razu.</p>
+      </div>
+      <button type="button" class="motion-lab__close" data-lab-close aria-label="Zamknij laboratorium">×</button>
+    </div>
+
+    <div class="motion-lab__scroll">
+      <section class="lab-group" aria-labelledby="lab-layout-heading">
+        <div class="lab-group__heading"><span class="lab-step">01</span><div><h3 id="lab-layout-heading">Układ strony</h3><p>Dziewięć kompozycji, jedna treść.</p></div></div>
+        <div id="lab-layout-options" class="lab-layout-grid" role="group" aria-label="Wybierz układ strony"></div>
+        <label class="lab-layout-slider" for="lab-layout-slider"><span><strong>Przeglądaj układy</strong><output id="lab-layout-value" for="lab-layout-slider">Atelier · 1 / 9</output></span><input id="lab-layout-slider" data-layout-slider type="range" min="0" max="8" step="1" value="0" aria-label="Wybierz układ suwakiem"></label>
+      </section>
+
+      <section class="lab-group" aria-labelledby="lab-palette-heading">
+        <div class="lab-group__heading"><span class="lab-step">02</span><div><h3 id="lab-palette-heading">Paleta kolorów</h3><p>Kolory zmieniają się na żywo.</p></div></div>
+        <div id="lab-palette-options" class="lab-palette-grid" role="group" aria-label="Wybierz paletę kolorów"></div>
+      </section>
+
+      <section class="lab-group" aria-labelledby="lab-motion-heading">
+        <div class="lab-group__heading"><span class="lab-step">03</span><div><h3 id="lab-motion-heading">Profil animacji</h3><p>Ruch zaprojektowany z myślą o komforcie.</p></div></div>
+        <div id="lab-motion-options" class="lab-motion-list" role="group" aria-label="Wybierz profil animacji"></div>
+        <label class="lab-intensity lab-tempo-slider" for="lab-motion-tempo"><span><strong>Tempo animacji</strong><output data-tempo-value for="lab-motion-tempo">100%</output></span><input id="lab-motion-tempo" data-motion-tempo type="range" min="50" max="150" step="5" value="100" aria-label="Tempo animacji od 50 do 150 procent"><small>Wspólne tempo dla podglądów ruchu.</small></label>
+      </section>
+
+      <section class="lab-group" aria-labelledby="lab-effects-heading">
+        <div class="lab-group__heading"><span class="lab-step">04</span><div><h3 id="lab-effects-heading">Efekty wizualne</h3><p>Włączaj osobno światło, głębię i tekstury.</p></div></div>
+        <div class="lab-effect-list" role="group" aria-label="Przełącz efekty wizualne">
+          <button type="button" class="lab-effect-toggle" data-effect-toggle="spotlight" role="switch" aria-checked="true"><span><strong>Świetlny kursor</strong><small>Poświata podąża za kursorem</small></span><i aria-hidden="true"></i></button>
+          <button type="button" class="lab-effect-toggle" data-effect-toggle="parallax" role="switch" aria-checked="true"><span><strong>Paralaksa głębi</strong><small>Kadry reagują na przewijanie</small></span><i aria-hidden="true"></i></button>
+          <button type="button" class="lab-effect-toggle" data-effect-toggle="grain" role="switch" aria-checked="false"><span><strong>Filmowe ziarno</strong><small>Subtelna tekstura na całym obrazie</small></span><i aria-hidden="true"></i></button>
+          <button type="button" class="lab-effect-toggle" data-effect-toggle="aurora" role="switch" aria-checked="false"><span><strong>Żywa zorza</strong><small>Powolny, kolorowy gradient w hero</small></span><i aria-hidden="true"></i></button>
+          <button type="button" class="lab-effect-toggle" data-effect-toggle="transitions" role="switch" aria-checked="true"><span><strong>Kurtyna przejścia</strong><small>Kinowe przejście między podstronami</small></span><i aria-hidden="true"></i></button>
+        </div>
+        <label class="lab-intensity" for="lab-intensity">
+          <span><strong>Moc efektów</strong><output id="lab-intensity-value" for="lab-intensity">65%</output></span>
+          <input id="lab-intensity" data-lab-intensity type="range" min="0" max="100" step="1" value="65" />
+          <small>Wpływa na intensywność światła, paralaksy i tekstur.</small>
+        </label>
+      </section>
+
+      <section class="lab-group" data-menu-settings aria-labelledby="lab-menu-heading">
+        <div class="lab-group__heading"><span class="lab-step">05</span><div><h3 id="lab-menu-heading">Ustawienia menu</h3><p>Zmień wygląd nawigacji niezależnie od układu strony.</p></div></div>
+        <div class="lab-menu-controls">
+          <label for="lab-menu-style">Styl nawigacji</label>
+          <select id="lab-menu-style" data-menu-style-select>
+            <option value="pill">Pigułki</option>
+            <option value="underline">Podkreślenie</option>
+            <option value="plain">Proste linki</option>
+          </select>
+          <label><input type="checkbox" data-menu-compact> Kompaktowe odstępy</label>
+          <button type="button" class="btn-pill btn-pill--ghost" data-menu-reset>Przywróć domyślne menu</button>
+        </div>
+      </section>
+
+      <section class="lab-group" aria-labelledby="lab-tools-heading">
+        <div class="lab-group__heading"><span class="lab-step">06</span><div><h3 id="lab-tools-heading">Tester i presety</h3><p>Porównuj, losuj i sprawdzaj warianty na różnych ekranach.</p></div></div>
+        <div class="lab-tool-actions">
+          <button type="button" class="lab-tool-button" data-lab-compare aria-pressed="false">A/B · porównaj efekty</button>
+          <button type="button" class="lab-tool-button" data-lab-random>Losuj zestaw</button>
+          <button type="button" class="lab-tool-button" data-lab-replay>Odtwórz wejście</button>
+          <button type="button" class="lab-tool-button" data-lab-device-open>Podgląd urządzeń</button>
+        </div>
+        <div class="lab-presets" role="group" aria-label="Gotowe presety">
+          <span class="lab-subheading">Gotowe presety</span>
+          <button type="button" class="lab-preset" data-lab-preset="cinematic">Filmowy</button>
+          <button type="button" class="lab-preset" data-lab-preset="neon">Neon</button>
+          <button type="button" class="lab-preset" data-lab-preset="editorial">Editorial</button>
+          <button type="button" class="lab-preset" data-lab-preset="accessible">Dostępny</button>
+        </div>
+        <div class="lab-accessibility-tools">
+          <span class="lab-subheading">Test dostępności</span>
+          <button type="button" class="lab-effect-toggle" data-a11y-toggle="reducedMotion" role="switch" aria-checked="false"><span><strong>Symuluj ograniczony ruch</strong><small>Sprawdź wariant bez intensywnych animacji</small></span><i aria-hidden="true"></i></button>
+          <button type="button" class="lab-effect-toggle" data-a11y-toggle="highContrast" role="switch" aria-checked="false"><span><strong>Wysoki kontrast</strong><small>Wyraźniejsze teksty, obramowania i fokus</small></span><i aria-hidden="true"></i></button>
+          <p id="lab-contrast-readout" class="lab-contrast-readout" aria-live="polite">Kontrast tekstu: obliczanie…</p>
+        </div>
+        <div class="lab-fps-row">
+          <button type="button" class="lab-tool-button" data-lab-fps aria-pressed="false">Włącz pomiar FPS</button>
+          <output id="lab-fps-value" class="lab-fps-value" aria-live="polite">— FPS</output>
+          <small class="lab-fps-note">Szacunkowa częstotliwość klatek requestAnimationFrame; nie zastępuje profilera GPU.</small>
+        </div>
+      </section>
+    </div>
+
+    <div class="motion-lab__bottom">
+      <p id="lab-live-status" class="lab-live-status" role="status" aria-live="polite">Wybierz ustawienia — konfiguracja zapisze się w tym urządzeniu.</p>
+      <div class="lab-bottom-actions">
+        <button type="button" class="lab-copy" data-lab-copy>Skopiuj link</button>
+        <button type="button" class="lab-reset" data-lab-reset>Przywróć domyślne</button>
+      </div>
+    </div>
+  </aside>
+
+  <div id="lab-device-preview-backdrop" class="lab-device-preview-backdrop" hidden>
+    <section id="lab-device-preview" class="lab-device-preview" role="dialog" aria-modal="true" aria-labelledby="lab-device-preview-title" aria-hidden="true" inert>
+      <header class="lab-device-preview__header">
+        <div><span class="motion-lab__eyebrow">SIGNAL / FORM · RESPONSIVE CHECK</span><h2 id="lab-device-preview-title">Podgląd urządzenia</h2></div>
+        <div class="lab-device-preview__actions">
+          <button type="button" class="lab-device-choice" data-device-size="desktop">Desktop</button>
+          <button type="button" class="lab-device-choice" data-device-size="tablet">Tablet</button>
+          <button type="button" class="lab-device-choice" data-device-size="mobile">Telefon</button>
+          <button type="button" class="lab-device-choice" data-device-refresh>Odśwież</button>
+          <button type="button" class="motion-lab__close" data-device-close aria-label="Zamknij podgląd urządzenia">×</button>
+        </div>
+      </header>
+      <div class="lab-device-preview__stage" id="lab-device-stage">
+        <div class="lab-device-preview__frame" id="lab-device-frame-wrap"><iframe id="lab-device-iframe" title="Responsywny podgląd strony SIGNAL / FORM" loading="lazy"></iframe></div>
+      </div>
+      <p class="lab-device-preview__note" id="lab-device-dimensions">Desktop · 1440 × 900 CSS px</p>
+    </section>
+  </div>
+
+  <!-- Prototype picker: zachowane 3 oryginalne światy + wejście do Motion Lab -->
+  <nav class="proto-picker" aria-label="Warianty stylistyczne i laboratorium">
+    <span class="proto-picker-highlight" aria-hidden="true"></span>
+    <button class="proto-picker-item" data-active aria-current="true">Dark Future</button>
+    <button class="proto-picker-item">Creative Studio</button>
+    <button class="proto-picker-item">Premium Motion</button>
+    <span class="proto-picker-divider" aria-hidden="true"></span>
+    <button class="proto-picker-item proto-picker-replay" aria-label="Powtórz animację wejścia (klawisz R)" title="Powtórz animację wejścia (R)">↻</button>
+    <button class="proto-picker-item lab-open-button" type="button" data-lab-open aria-haspopup="dialog" aria-controls="motion-lab">LAB</button>
+  </nav>
+
+  <script type="module" src="js/app.js"></script>
+  <script type="module" src="js/motion-lab.js"></script>
+</body>
+</html>
