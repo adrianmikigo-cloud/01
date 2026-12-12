@@ -232,6 +232,21 @@ export function isAllowedByRobots(robotsText, url) {
   return applicable[0].allow;
 }
 
+export function catalogDetailSource(event, sources) {
+  let url;
+  try { url = new URL(event?.sourceUrl); } catch { return null; }
+  if (url.protocol !== 'https:' || /\.(?:pdf|xml|ics|rss|zip)$/i.test(url.pathname)) return null;
+  for (const source of sources) {
+    if (!source.scrape?.enabled) continue;
+    let feed;
+    try { feed = new URL(source.scrape.url); } catch { continue; }
+    if (url.origin !== feed.origin) continue;
+    const pattern = source.scrape.eventPathPattern || '^/(?:wydarzenie|wydarzenia)/[^/]+/?$';
+    try { if (new RegExp(pattern).test(url.pathname)) return source; } catch { /* błędny wzorzec pomijamy */ }
+  }
+  return null;
+}
+
 async function fetchSameHost(url, context, kind, redirects = 0) {
   const { origin, hostLastRequest, robots } = context;
   const headers = { robots: 'text/plain', html: 'text/html', image: 'image/avif,image/webp,image/jpeg,image/png' };
@@ -333,15 +348,18 @@ async function downloadGallery(candidate, context, out) {
   }
 }
 
-async function scrapeSource(source, hostLastRequest, event, out) {
+async function scrapeSource(source, hostLastRequest, event, out, sharedContext = null) {
   const feed = new URL(source.scrape.url);
   if (!source.scrape.requiresManualReview || feed.origin !== new URL(source.url).origin) throw new Error('Nieprawidłowa konfiguracja źródła.');
-  const context = { origin: feed.origin, hostLastRequest };
-  context.robots = await fetchSameHost(new URL('/robots.txt', feed), context, 'robots');
+  const context = sharedContext || { origin: feed.origin, hostLastRequest };
+  if (context.origin !== feed.origin) throw new Error('Niezgodna domena źródła.');
+  if (context.robots === undefined) context.robots = await fetchSameHost(new URL('/robots.txt', feed), context, 'robots');
   let candidates;
   if (event) {
     const candidate = makeCandidate({ source, url: event.sourceUrl, title: event.title });
     candidate.eventSlug = event.slug;
+    candidate.catalogEventId = event.id || '';
+    candidate.updateExistingEvent = Boolean(event.id);
     candidates = [candidate];
   } else if (source.scrape.adapter === 'calendar') {
     candidates = await calendarCandidates(source, context);
@@ -385,28 +403,90 @@ async function scrapeSource(source, hostLastRequest, event, out) {
     ...(failures && failures === candidates.length ? { error: 'Nie udało się pobrać żadnej strony szczegółów.' } : {}) };
 }
 
+async function scrapeCatalogDetails(events, sources, out) {
+  const hostLastRequest = new Map();
+  const contexts = new Map();
+  const stats = new Map();
+  const candidates = [];
+  const skippedEvents = [];
+
+  for (const event of events) {
+    const source = catalogDetailSource(event, sources);
+    if (!source) {
+      skippedEvents.push({ eventId: event.id, title: event.title, sourceUrl: event.sourceUrl, reason: 'Link nie pasuje do aktywnego źródła ani wzorca strony wydarzenia.' });
+      continue;
+    }
+    const feed = new URL(source.scrape.url);
+    let context = contexts.get(feed.origin);
+    if (!context) {
+      context = { origin: feed.origin, hostLastRequest };
+      contexts.set(feed.origin, context);
+    }
+    const summary = stats.get(source.id) || {
+      sourceId: source.id, sourceName: source.name, feedUrl: feed.href,
+      adapter: 'catalog-details', candidateCount: 0, detailFailures: 0, requestErrors: 0,
+    };
+    stats.set(source.id, summary);
+    try {
+      const result = await scrapeSource(source, hostLastRequest, event, out, context);
+      summary.candidateCount += result.candidateCount;
+      summary.detailFailures += result.detailFailures;
+      candidates.push(...result.candidates);
+      console.log(`✓ ${source.id}: odświeżono szczegóły ${event.slug || event.id}`);
+    } catch (error) {
+      summary.requestErrors += 1;
+      skippedEvents.push({ eventId: event.id, title: event.title, sourceUrl: event.sourceUrl, reason: error.message });
+      console.warn(`! ${event.sourceUrl}: ${error.message}`);
+    }
+  }
+
+  return {
+    runs: [...stats.values()], candidates, skippedEvents,
+    eventsScanned: events.length,
+    detailPageCount: candidates.length,
+    detailFailures: candidates.filter(candidate => candidate.detailError).length,
+  };
+}
+
 function readArgs(args) {
-  const result = { sourceId: '', out: path.join(root, 'data', 'scrape-inbox', 'latest.json') };
+  const result = { sourceId: '', catalogDetails: false, out: path.join(root, 'data', 'scrape-inbox', 'latest.json') };
   for (let i = 0; i < args.length; i += 1) {
     if (args[i] === '--source') result.sourceId = args[++i] || '';
     else if (args[i] === '--event') {
       result.slug = (args[++i] || '').split('/wydarzenie/').pop().replace(/\/$/, '');
       if (!/^[a-z0-9-]+$/.test(result.slug)) throw new Error('Podaj slug lub link do wydarzenia w portalu.');
     }
+    else if (args[i] === '--catalog-details') result.catalogDetails = true;
     else if (args[i] === '--out') result.out = path.resolve(args[++i] || result.out);
     else if (args[i] === '--help' || args[i] === '-h') result.help = true;
     else throw new Error(`Nieznany argument: ${args[i]}`);
   }
+  if (result.catalogDetails && (result.slug || result.sourceId)) throw new Error('--catalog-details nie łączy się z --event ani --source.');
   return result;
 }
 
 export async function runScrape(args = process.argv.slice(2)) {
   const options = readArgs(args);
   if (options.help) {
-    console.log('Użycie: node www32/scripts/scrape-feeds.mjs [--source ID | --event SLUG] [--out PATH]');
+    console.log('Użycie: node www32/scripts/scrape-feeds.mjs [--source ID | --event SLUG | --catalog-details] [--out PATH]');
     return 0;
   }
   const sources = JSON.parse(await readFile(path.join(root, 'data', 'sources.json'), 'utf8'));
+  if (options.catalogDetails) {
+    const events = JSON.parse(await readFile(path.join(root, 'data', 'events.json'), 'utf8'));
+    const refreshed = await scrapeCatalogDetails(events, sources, options.out);
+    const output = {
+      generatedAt: new Date().toISOString(), mode: 'catalog-details',
+      reviewRequired: true, autoPublish: false,
+      eventsScanned: refreshed.eventsScanned, detailPageCount: refreshed.detailPageCount,
+      detailFailures: refreshed.detailFailures, skippedEvents: refreshed.skippedEvents,
+      runs: refreshed.runs, candidates: refreshed.candidates,
+    };
+    await mkdir(path.dirname(options.out), { recursive: true });
+    await writeFile(options.out, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
+    console.log(`Zapisano ${refreshed.candidates.length} uzupełnień do ręcznej moderacji; pominięto ${refreshed.skippedEvents.length} rekordów bez rozpoznanej strony szczegółowej.`);
+    return refreshed.runs.some(run => run.detailFailures || run.requestErrors) ? 1 : 0;
+  }
   let event;
   if (options.slug) {
     const events = JSON.parse(await readFile(path.join(root, 'data', 'events.json'), 'utf8'));

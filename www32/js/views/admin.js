@@ -122,6 +122,8 @@ function normaliseScrapeQueue(payload) {
         error: String(entry?.error || '').slice(0, 180),
       })) : [],
       eventSlug: String(item.eventSlug || '').slice(0, 200),
+      catalogEventId: String(item.catalogEventId || '').slice(0, 200),
+      updateExistingEvent: item.updateExistingEvent === true,
       address: String(item.address || '').slice(0, 300),
       organizer: String(item.organizer || '').slice(0, 240),
       price: String(item.price || '').slice(0, 100),
@@ -152,6 +154,7 @@ function scrapeReviewCard(candidate) {
     <div class="scrape-review-card__top">
       <span class="scrape-review-status scrape-review-status--${candidate.reviewStatus}">${labels[candidate.reviewStatus] || labels.pending}</span>
       ${candidate.isDemo ? '<span class="scrape-demo-badge">TRYB TESTOWY · DANE FIKCYJNE</span>' : ''}
+      ${candidate.updateExistingEvent ? `<span class="scrape-catalog-badge">Uzupełnienie istniejącego wpisu</span><a href="${link(`/wydarzenie/${candidate.eventSlug}`)}">Otwórz kartę ↗</a>` : ''}
       ${date ? `<time>${esc(date)}</time>` : '<span class="scrape-missing-date">Brak daty wydarzenia</span>'}
     </div>
     <h3>${esc(candidate.title)}</h3>
@@ -243,7 +246,7 @@ export function render(root, ctx) {
               </form>`}
               <div class="scrape-github-run">
                 <a class="btn btn--outline" href="${esc(`${repoUrl}/actions/workflows/scrape-feeds.yml`)}" target="_blank" rel="noopener noreferrer">${icon('github')} Otwórz scraper w GitHub Actions ${icon('external')}</a>
-                <ol><li>Kliknij <strong>Run workflow</strong> i wybierz kanał. Dla jednego wydarzenia wklej slug albo link z portalu do pola <code>event</code> — ma pierwszeństwo przed kanałem.</li><li>Po zakończeniu otwórz artefakt <code>scrape-inbox-latest</code> i pobierz ZIP.</li><li>Rozpakuj ZIP i wczytaj <code>latest.json</code> tutaj. Popraw tytuły, opisy i linki w formularzu edycji, a potem wyeksportuj kolejkę.</li></ol>
+                <ol><li>Kliknij <strong>Run workflow</strong>. Zwykłe pobranie wybiera kanał; aby ponownie pobrać opisy, daty i grafiki z bezpośrednich linków już zapisanych w katalogu, zaznacz pole <code>catalog_details</code>. Dla jednego wydarzenia użyj pola <code>event</code>.</li><li>Po zakończeniu otwórz artefakt <code>scrape-inbox-latest</code> i pobierz ZIP.</li><li>Rozpakuj ZIP i wczytaj <code>latest.json</code> tutaj. Sprawdź różnice, popraw dane w formularzu i ręcznie zaakceptuj; nic nie publikuje się automatycznie.</li></ol>
               </div>
               <details class="scrape-local-run"><summary>Uruchom lokalny panel z przyciskiem scrapowania</summary><pre><code>npm ci --prefix www32/scripts --ignore-scripts
 npm run moderation --prefix www32/scripts</code></pre><p>Otwórz <code>http://localhost:4173/#/moderacja</code>. W tym lokalnym trybie przycisk uruchamia scraper i automatycznie dodaje wyniki do kolejki edycji.</p></details>

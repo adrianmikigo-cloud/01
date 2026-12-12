@@ -7,8 +7,13 @@ on:
         description: Opcjonalnie link z portalu lub slug (zamiast kanału, także pliki grafik)
         type: string
         required: false
+      catalog_details:
+        description: Odśwież tekst i multimedia z bezpośrednich linków źródłowych w całym katalogu
+        type: boolean
+        required: false
+        default: false
       source:
-        description: Kanał do pobrania
+        description: Kanał do pobrania (pomijany przy odświeżaniu całego katalogu)
         required: true
         default: all
         type: choice
@@ -52,11 +57,14 @@ jobs:
         env:
           SOURCE: ${{ inputs.source }}
           EVENT: ${{ inputs.event }}
+          CATALOG_DETAILS: ${{ inputs.catalog_details }}
           SCRAPE_OUT: ${{ runner.temp }}/scrape-inbox/latest.json
         run: |
           mkdir -p "$(dirname "$SCRAPE_OUT")"
           if [[ -n "$EVENT" ]]; then
             node www32/scripts/scrape-feeds.mjs --event "$EVENT" --out "$SCRAPE_OUT"
+          elif [[ "$CATALOG_DETAILS" == "true" ]]; then
+            node www32/scripts/scrape-feeds.mjs --catalog-details --out "$SCRAPE_OUT"
           elif [[ "$SOURCE" == "all" ]]; then
             node www32/scripts/scrape-feeds.mjs --out "$SCRAPE_OUT"
           else
@@ -78,8 +86,10 @@ jobs:
           const result = JSON.parse(await readFile(process.argv[2], 'utf8'));
           const summary = [
             '## Kolejka scrapera',
-            `- Kandydaci: **${result.candidates?.length || 0}**`,
+            `- Kandydaci / uzupełnienia: **${result.candidates?.length || 0}**`,
             `- Kanały: **${result.runs?.length || 0}**`,
+            `- Strony katalogu sprawdzone: **${result.eventsScanned ?? '—'}**`,
+            `- Linki pominięte (brak rozpoznanej strony szczegółowej): **${result.skippedEvents?.length || 0}**`,
             `- Linki do grafik: **${result.candidates.reduce((n,c) => n + (c.images?.length || 0), 0)}**`,
             `- Pobrane pliki: **${result.candidates.flatMap(c => c.downloads || []).filter(d => d.file).length}**`,
             `- Błędy stron szczegółów: **${result.candidates.filter(c => c.detailError).length}**`,
