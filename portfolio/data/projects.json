@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:19:52.556Z",
+  "generatedAt": "2026-12-12T19:28:36.790Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7223,8 +7223,8 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 16,
-          "sizeKB": 97,
+          "fileCount": 17,
+          "sizeKB": 99,
           "children": [
             "boards",
             "build-category-art.py",
@@ -7233,7 +7233,7 @@
             "build-pages.mjs",
             "build-posters.py",
             "build-variants.py",
-            "check-data.mjs"
+            "check-boards.mjs"
           ]
         },
         {
@@ -7270,7 +7270,7 @@
         {
           "name": "plansze.html",
           "type": "file",
-          "sizeKB": 17
+          "sizeKB": 18
         },
         {
           "name": "README.md",
@@ -7296,17 +7296,17 @@
       "stats": {
         "htmlFiles": 79,
         "cssFiles": 12,
-        "jsFiles": 57,
+        "jsFiles": 58,
         "jsonFiles": 6,
-        "totalFiles": 804,
-        "totalSizeKB": 79129,
+        "totalFiles": 805,
+        "totalSizeKB": 79131,
         "subpages": 79
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-12T19:18:56Z"
+      "lastUpdated": "2026-12-12T19:27:19Z"
     },
     {
       "folder": "www33",
