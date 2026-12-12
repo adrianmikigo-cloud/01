@@ -57,6 +57,7 @@ export function renderFooter(state) {
         <ul>
           ${favorites.map((item) => `<li><a href="${link(`/${item.path}`)}">${esc(item.label)}${icon('arrow-right')}</a></li>`).join('')}
           <li><a href="${link('/mapa')}">Mapa wydarzeń${icon('arrow-right')}</a></li>
+          <li><a href="plansze.html">Plansze promocyjne (4K)${icon('arrow-right')}</a></li>
         </ul>
       </div>
 

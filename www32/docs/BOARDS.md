@@ -85,6 +85,8 @@ katalog `www32/assets/generated/`). Adres pliku:
 
 `https://adrianmikigo-cloud.github.io/01/www32/assets/generated/boards/<slug>-4k-<wariant>.jpg`
 
+Wszystkie pliki są też dostępne w przeglądarce jako osobna strona z karuzelą i pobieraniem: [plansze.html](plansze.html) (np. `https://adrianmikigo-cloud.github.io/01/www32/plansze.html`).
+
 ## Checklista przed publikacją
 
 - [ ] Proporcja 4:3 i rozmiar 3840×2880 (`identify`).
