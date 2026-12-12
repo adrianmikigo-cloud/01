@@ -77,6 +77,14 @@ W wariancie „lewa kolumna” tytuł dzielimy znakiem `|` na linie (1.–3.), a
 „panelu dolnego” pierwsza linia trafia na górę panelu, druga na dół.
 Rozmiar można nadpisać zmiennymi `W` i `H` (domyślnie 3840×2880).
 
+## Publikacja
+
+Plansze są zwykłymi plikami statycznymi w katalogu `assets/generated/boards/`, więc
+trafiają na GitHub Pages bez dodatkowego kroku (builder artefaktu kopiuje cały
+katalog `www32/assets/generated/`). Adres pliku:
+
+`https://adrianmikigo-cloud.github.io/01/www32/assets/generated/boards/<slug>-4k-<wariant>.jpg`
+
 ## Checklista przed publikacją
 
 - [ ] Proporcja 4:3 i rozmiar 3840×2880 (`identify`).
