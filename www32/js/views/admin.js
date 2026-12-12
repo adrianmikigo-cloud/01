@@ -589,7 +589,7 @@ npm run moderation --prefix www32/scripts</code></pre><p>Otwórz <code>http://lo
     page.querySelector('#draftsTitle')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
 
-  page.querySelector('[data-scrape-run-form]').addEventListener('submit', async (event) => {
+  page.querySelector('[data-scrape-run-form]')?.addEventListener('submit', async (event) => {
     event.preventDefault();
     const form = event.currentTarget;
     const status = page.querySelector('[data-scrape-run-status]');
