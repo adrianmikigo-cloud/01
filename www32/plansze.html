@@ -137,30 +137,19 @@
       const weekday = (iso) => new Intl.DateTimeFormat('pl-PL', { weekday: 'long' }).format(new Date(iso + 'T00:00:00'));
       const upper = (s) => s.toLocaleUpperCase('pl-PL');
 
-      async function exists(url) {
-        // HEAD na GitHub Pages nie odróżnia istniejącego pliku od brakującego
-        // (zwraca 200 także dla ścieżki bez pliku), więc sprawdzamy nagłówkiem
-        // odpowiedzi i od razu przerywamy pobieranie treści.
-        try {
-          const ctrl = new AbortController();
-          const res = await fetch(url, { signal: ctrl.signal });
-          const ok = res.ok;
-          ctrl.abort();
-          return ok;
-        } catch { return false; }
-      }
-
-      async function buildItems(events) {
+      // GitHub Pages odpowiada 200 również dla nieistniejącej ścieżki (probe:
+      // HEAD i GET dają 200 dla brakującego pliku), więc istnienie pliku
+      // sprawdzamy po indeksie wygenerowanym z katalogu assets/generated/boards.
+      function buildItems(events, boards) {
         const items = [];
         const today = new Date().toISOString().slice(0, 10);
         for (const event of events) {
           if ((event.endDate || event.startDate || '') < today) continue;
           const slug = event.slug;
+          const variants = boards[slug];
+          if (!variants || !variants.includes('left')) continue;
           const left = `${BOARD_DIR}${slug}-4k-left.jpg`;
-          const panel = `${BOARD_DIR}${slug}-4k-panel.jpg`;
-          const hasLeft = await exists(left);
-          if (!hasLeft) continue;
-          const hasPanel = await exists(panel);
+          const panel = variants.includes('panel') ? `${BOARD_DIR}${slug}-4k-panel.jpg` : null;
           const hours = [event.startTime, event.endTime].filter(Boolean).join(' – ');
           const meta = [
             upper(`${monthDay(event.startDate)} · ${weekday(event.startDate)}`),
@@ -174,7 +163,7 @@
             title: event.title,
             meta,
             left,
-            panel: hasPanel ? panel : null,
+            panel,
             variant: 'wariant lewa kolumna'
           });
         }
@@ -256,10 +245,14 @@
 
       (async () => {
         try {
-          const res = await fetch('data/events.json');
-          if (!res.ok) throw new Error('events.json');
-          const events = await res.json();
-          items = await buildItems(events);
+          const [eventsRes, boardsRes] = await Promise.all([
+            fetch('data/events.json'),
+            fetch('data/boards.json')
+          ]);
+          if (!eventsRes.ok || !boardsRes.ok) throw new Error('dane');
+          const events = await eventsRes.json();
+          const boards = await boardsRes.json();
+          items = buildItems(events, boards);
         } catch {
           items = [];
         }
