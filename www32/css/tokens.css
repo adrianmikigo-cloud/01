@@ -67,6 +67,11 @@
   --header-blur: 18px;
   --card-lift: -6px;
   --map-filter: none;
+
+  /* — Kolorowe gradienty z akcentów motywu — */
+  --rainbow: linear-gradient(90deg, var(--accent), var(--accent-2), var(--accent-3), var(--success), var(--warning), var(--danger));
+  --rainbow-v: linear-gradient(180deg, var(--accent), var(--accent-2), var(--accent-3), var(--success), var(--warning), var(--danger));
+  --rainbow-text: linear-gradient(100deg, var(--accent), var(--accent-2) 55%, var(--accent-3));
 }
 
 /* --------------------------------------------------------------------------

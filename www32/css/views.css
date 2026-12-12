@@ -81,6 +81,10 @@
 
 .hero__accent {
   color: var(--accent);
+  background: var(--rainbow-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
 }
 
 .hero__accent-line {
@@ -117,11 +121,30 @@
   backdrop-filter: blur(8px);
 }
 
+.hero__quick .chip:nth-child(6n + 1) { --chip-c: var(--warning); }
+.hero__quick .chip:nth-child(6n + 2) { --chip-c: var(--accent); }
+.hero__quick .chip:nth-child(6n + 3) { --chip-c: var(--accent-2); }
+.hero__quick .chip:nth-child(6n + 4) { --chip-c: var(--accent-3); }
+.hero__quick .chip:nth-child(6n + 5) { --chip-c: var(--success); }
+.hero__quick .chip:nth-child(6n + 6) { --chip-c: var(--danger); }
+
+.hero__quick .chip svg {
+  color: var(--chip-c, currentColor);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .hero__quick .chip:hover {
+    color: inherit;
+    border-color: var(--chip-c, var(--accent));
+  }
+}
+
 .hero__quick .chip.is-active,
 .hero__quick .chip[aria-pressed='true'] {
   background: var(--accent);
   border-color: var(--accent);
   color: var(--on-accent);
+  --chip-c: var(--on-accent);
 }
 
 .hero__stats {
@@ -145,6 +168,11 @@
   line-height: 1;
   font-variant-numeric: tabular-nums;
 }
+
+.hero__stats .hero__stat:nth-child(1) b { color: var(--accent); }
+.hero__stats .hero__stat:nth-child(2) b { color: var(--success); }
+.hero__stats .hero__stat:nth-child(3) b { color: var(--accent-2); }
+.hero__stats .hero__stat:nth-child(4) b { color: var(--accent-3); }
 
 .hero__stat span {
   font-family: var(--font-mono);
