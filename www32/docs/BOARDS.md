@@ -94,6 +94,14 @@ katalog `www32/assets/generated/`). Adres pliku:
 
 Wszystkie pliki są też dostępne w przeglądarce jako osobna strona z karuzelą i pobieraniem: [plansze.html](plansze.html) (np. `https://adrianmikigo-cloud.github.io/01/www32/plansze.html`).
 
+## Miniatury
+
+Galeria na `plansze.html` używa miniatur 512×384 z katalogu
+`assets/generated/boards-thumbs/` (`<slug>-thumb.jpg`), żeby strona nie
+ładowalała pełnych plików 4K. Generuje je `scripts/boards/make-thumbs.sh`
+(ImageMagick, `-resize 512x384! -quality 82`); test `check-boards.mjs` pilnuje,
+że każda plansza ma miniaturę.
+
 ## Checklista przed publikacją
 
 - [ ] Proporcja 4:3 i rozmiar 3840×2880 (`identify`).

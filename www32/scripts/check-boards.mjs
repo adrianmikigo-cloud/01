@@ -22,9 +22,15 @@ for (const name of panel) {
   const slug = name.slice(0, -'-4k-panel.jpg'.length);
   if (!left.includes(`${slug}-4k-left.jpg`)) problems.push(`${name}: brak pary plików dla „${slug}”`);
 }
+const thumbsDir = path.join(root, 'assets/generated/boards-thumbs');
+const thumbs = fs.existsSync(thumbsDir) ? fs.readdirSync(thumbsDir) : [];
+for (const name of left) {
+  const slug = name.slice(0, -'-4k-left.jpg'.length);
+  if (!thumbs.includes(`${slug}-thumb.jpg`)) problems.push(`${name}: brak miniatury „${slug}-thumb.jpg”`);
+}
 
 if (problems.length) {
   console.error(problems.join('\n'));
   process.exit(1);
 }
-console.log(`OK: ${left.length} plansz 4K, nazwy zgodne z data/events.json (${panel.length} wariantów panel)`);
+console.log(`OK: ${left.length} plansz 4K, nazwy zgodne z data/events.json (${panel.length} wariantów panel, ${thumbs.length} miniatur)`);

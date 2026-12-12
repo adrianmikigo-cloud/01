@@ -118,6 +118,7 @@
     (() => {
       'use strict';
       const BOARD_DIR = 'assets/generated/boards/';
+      const BOARD_THUMBS_DIR = 'assets/generated/boards-thumbs/';
       const stage = document.getElementById('plansze-stage');
       const img = document.getElementById('plansze-img');
       const titleEl = document.getElementById('plansze-title');
@@ -228,10 +229,11 @@
         for (const item of items) {
           const card = document.createElement('li');
           card.className = 'plansze__card';
+          const thumb = `${BOARD_THUMBS_DIR}${item.slug}-thumb.jpg`;
           const variants = [`${item.slug}-4k-left.jpg`];
           if (item.panel) variants.push(`${item.slug}-4k-panel.jpg`);
           card.innerHTML = `
-            <img src="${item.left}" alt="" loading="lazy" decoding="async">
+            <img src="${thumb}" alt="" loading="lazy" decoding="async">
             <div class="plansze__card-body">
               <strong>${item.title}</strong>
               <span>${item.meta}</span>
