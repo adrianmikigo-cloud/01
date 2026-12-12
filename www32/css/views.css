@@ -524,12 +524,21 @@
   line-height: 1;
   cursor: pointer;
 }
-.cat-slides__btn:hover {
+.cat-slides__btn:hover:not(:disabled) {
   border-color: color-mix(in srgb, var(--accent) 55%, var(--border));
+}
+.cat-slides__btn:disabled {
+  opacity: 0.32;
+  cursor: default;
 }
 .cat-slides__btn:focus-visible {
   outline: 2px solid var(--accent);
   outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  .cat-slides {
+    scroll-behavior: auto;
+  }
 }
 @media (hover: hover) and (pointer: fine) {
   .cat-slide:hover {
