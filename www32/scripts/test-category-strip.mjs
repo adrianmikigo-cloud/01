@@ -8,6 +8,8 @@ class FakeElement {
     this.dataset = dataset;
     this.children = children;
     this.disabled = false;
+    this.textContent = '';
+    this.cards = [];
     this.parentElement = null;
     this.scrollByCalls = [];
   }
@@ -22,23 +24,30 @@ class FakeElement {
     if (selector === '.cat-slide') return this.children.card || null;
     return null;
   }
-  querySelectorAll() { return []; }
+  querySelectorAll() { return this.cards; }
   scrollBy(options) { this.scrollByCalls.push(options); }
   scrollTo(options) { this.scrollByCalls.push(options); }
 }
 
-function makeStrip({ width = 400, scrollWidth = 2000, scrollLeft = 0 } = {}) {
+function makeStrip({ width = 400, scrollWidth = 2000, scrollLeft = 0, cards = 1 } = {}) {
   const card = new FakeElement();
   card.getBoundingClientRect = () => ({ width });
   const prev = new FakeElement({ dataset: { catScroll: '-1' } });
   const next = new FakeElement({ dataset: { catScroll: '1' } });
+  const status = new FakeElement();
   const strip = new FakeElement({ classes: ['cat-slides'], children: { card } });
+  strip.cards = Array.from({ length: cards }, () => card);
   strip.scrollWidth = scrollWidth;
   strip.clientWidth = width;
   strip.scrollLeft = scrollLeft;
   strip.parentElement = new FakeElement();
-  strip.parentElement.querySelector = (selector) => (selector.includes('-1') ? prev : next);
-  return { strip, prev, next };
+  strip.parentElement.querySelector = (selector) => {
+    if (selector === '#cat-slides-status') return status;
+    if (selector.includes('-1')) return prev;
+    if (selector.includes('1')) return next;
+    return null;
+  };
+  return { strip, prev, next, status };
 }
 
 globalThis.Element = FakeElement;
@@ -53,7 +62,7 @@ globalThis.document = {
   querySelectorAll: () => [],
 };
 
-const { cardStep, scrollCategoryStrip, syncCategoryStrip, setupCategoryStrip } = await import('../js/core/category-strip.js');
+const { cardStep, categoryPosition, scrollCategoryStrip, syncCategoryStrip, setupCategoryStrip } = await import('../js/core/category-strip.js');
 
 // 1. Krok = szerokość karty + odstęp.
 assert.equal(cardStep(makeStrip({ width: 380 }).strip), 388);
@@ -85,10 +94,19 @@ assert.equal(cardStep(makeStrip({ width: 380 }).strip), 388);
   assert.deepEqual(empty.scrollByCalls, []);
 }
 
-// 5. Przyciski blokują się na krańcach paska.
+// 5. Pozycja karty jest raportowana do komunikatu dla czytników ekranu.
+{
+  assert.equal(categoryPosition(makeStrip({ cards: 16 }).strip), '1 z 16');
+  const moved = makeStrip({ cards: 16, scrollLeft: 408 });
+  assert.equal(categoryPosition(moved.strip), '2 z 16');
+  assert.equal(categoryPosition(new FakeElement()), '');
+}
+
+// 6. Przyciski blokują się na krańcach paska.
 {
   const start = makeStrip({ scrollLeft: 0 });
   syncCategoryStrip(start.strip);
+  assert.equal(start.status.textContent, '1 z 1');
   assert.equal(start.prev.disabled, true);
   assert.equal(start.next.disabled, false);
 
@@ -96,6 +114,10 @@ assert.equal(cardStep(makeStrip({ width: 380 }).strip), 388);
   syncCategoryStrip(middle.strip);
   assert.equal(middle.prev.disabled, false);
   assert.equal(middle.next.disabled, false);
+
+  const many = makeStrip({ cards: 16, scrollLeft: 408 });
+  syncCategoryStrip(many.strip);
+  assert.equal(many.status.textContent, '2 z 16');
 
   const end = makeStrip({ scrollLeft: 1600 });
   syncCategoryStrip(end.strip);
@@ -108,7 +130,7 @@ assert.equal(cardStep(makeStrip({ width: 380 }).strip), 388);
   assert.equal(single.next.disabled, true);
 }
 
-// 6. Klik w przycisk i klawiatura wywołują to samo przewijanie.
+// 7. Klik w przycisk i klawiatura wywołują to samo przewijanie.
 {
   setupCategoryStrip();
   const click = listeners.get('click');
@@ -153,7 +175,7 @@ assert.equal(cardStep(makeStrip({ width: 380 }).strip), 388);
   assert.equal(strip.scrollByCalls.at(-1).left, 2000);
 }
 
-// 7. Kliknięcie w zwykły link nie rusza paska.
+// 8. Kliknięcie w zwykły link nie rusza paska.
 {
   setupCategoryStrip();
   const click = listeners.get('click');
@@ -164,4 +186,4 @@ assert.equal(cardStep(makeStrip({ width: 380 }).strip), 388);
   assert.deepEqual(strip.scrollByCalls, []);
 }
 
-console.log('OK: test-category-strip — krok, reduced-motion, krańce paska, przyciski i klawiatura.');
+console.log('OK: test-category-strip — krok, reduced-motion, pozycja w pasku, krańce, przyciski i klawiatura.');

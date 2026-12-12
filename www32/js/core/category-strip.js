@@ -31,6 +31,15 @@ export function scrollCategoryStrip(strip, delta) {
   strip.scrollBy({ left: delta * step, behavior: behavior() });
 }
 
+/** Pozycja karty w pasku — do komunikatu dla czytników ekranu. */
+export function categoryPosition(strip) {
+  const cards = strip ? strip.querySelectorAll('.cat-slide') : [];
+  if (!strip || !cards.length) return '';
+  const step = cardStep(strip) || 1;
+  const index = Math.min(cards.length, Math.max(1, Math.round(strip.scrollLeft / step) + 1));
+  return `${index} z ${cards.length}`;
+}
+
 /** Wyłącza przycisk, którego już nie ma czego przewijać. */
 export function syncCategoryStrip(strip) {
   if (!strip) return;
@@ -42,6 +51,16 @@ export function syncCategoryStrip(strip) {
   const atEnd = max <= EDGE_EPSILON || strip.scrollLeft >= max - EDGE_EPSILON;
   if (prev) prev.disabled = atStart;
   if (next) next.disabled = atEnd;
+  const status = wrap ? wrap.querySelector('#cat-slides-status') : null;
+  if (status) {
+    const position = categoryPosition(strip);
+    if (position && status.textContent !== position) status.textContent = position;
+  }
+}
+
+export function syncAllCategoryStrips() {
+  if (typeof document === 'undefined') return;
+  document.querySelectorAll('.cat-slides').forEach(syncCategoryStrip);
 }
 
 function isStrip(target) {
@@ -79,7 +98,6 @@ export function setupCategoryStrip() {
     if (isStrip(event.target)) syncCategoryStrip(event.target);
   }, true);
 
-  window.addEventListener('resize', () => {
-    document.querySelectorAll('.cat-slides').forEach(syncCategoryStrip);
-  });
+  window.addEventListener('resize', syncAllCategoryStrips);
+  syncAllCategoryStrips();
 }
