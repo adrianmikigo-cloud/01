@@ -1,0 +1,11 @@
+{
+  "name": "www32-scraper",
+  "private": true,
+  "dependencies": {
+    "linkedom": "^0.18.12"
+  },
+  "scripts": {
+    "moderation": "node scrape-server.mjs",
+    "test": "node test-scrape-feeds.mjs && node test-scrape-server.mjs"
+  }
+}

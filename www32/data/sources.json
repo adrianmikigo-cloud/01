@@ -19,6 +19,12 @@
   },
   {
     "id": "kociewie24",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://kociewie24.eu/kalendarz-wydarzen/",
+      "requiresManualReview": true
+    },
     "name": "Kociewie24.eu – Portal Turystyczno-Kulturalny LOT Kociewie",
     "url": "https://kociewie24.eu/kalendarz-wydarzen/",
     "homeUrl": "https://kociewie24.eu/",
