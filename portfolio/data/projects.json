@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T16:45:32.702Z",
+  "generatedAt": "2026-12-12T18:51:08.305Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7155,17 +7155,17 @@
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 626,
-          "sizeKB": 61803,
+          "fileCount": 628,
+          "sizeKB": 64834,
           "children": [
             "IMAGE_VARIANTS.md",
             "covers",
             "fonts",
+            "generated",
             "icons",
             "images",
             "large",
-            "panorama",
-            "posters"
+            "panorama"
           ]
         },
         {
@@ -7201,9 +7201,10 @@
         {
           "name": "docs/",
           "type": "dir",
-          "fileCount": 1,
-          "sizeKB": 4,
+          "fileCount": 2,
+          "sizeKB": 8,
           "children": [
+            "BOARDS.md",
             "DATA_SOURCES.md"
           ]
         },
@@ -7222,17 +7223,17 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 15,
-          "sizeKB": 92,
+          "fileCount": 16,
+          "sizeKB": 97,
           "children": [
+            "boards",
             "build-category-art.py",
             "build-category-covers.py",
             "build-icons.mjs",
             "build-pages.mjs",
             "build-posters.py",
             "build-variants.py",
-            "check-data.mjs",
-            "check-variants.mjs"
+            "check-data.mjs"
           ]
         },
         {
@@ -7292,15 +7293,15 @@
         "cssFiles": 12,
         "jsFiles": 57,
         "jsonFiles": 6,
-        "totalFiles": 785,
-        "totalSizeKB": 63381,
+        "totalFiles": 789,
+        "totalSizeKB": 66421,
         "subpages": 78
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-12T16:43:29Z"
+      "lastUpdated": "2026-12-12T18:49:11Z"
     },
     {
       "folder": "www33",
