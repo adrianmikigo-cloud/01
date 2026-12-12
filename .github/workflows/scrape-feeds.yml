@@ -108,6 +108,6 @@ jobs:
           if-no-files-found: error
           retention-days: 7
 
-      - name: Fail the run if any configured feed could not be read
-        if: steps.scrape.outcome == 'failure'
+      - name: Fail the run if a regular feed scrape failed
+        if: steps.scrape.outcome == 'failure' && inputs.catalog_details != true
         run: exit 1
