@@ -22,6 +22,8 @@ W="${W:-3840}"
 H="${H:-2880}"
 # Skala współczynników projektowych (32 = 3,2x względem projektu 1200x900).
 S="${S:-32}"
+# Rozmiar linii tytułu w skali projektu (74 = domyślny).
+title_size="${TITLE_SIZE:-74}"
 
 variant="left"
 photo=""
@@ -46,6 +48,7 @@ while [[ $# -gt 0 ]]; do
     --badge) badge="$2"; shift 2 ;;
     --out) out="$2"; shift 2 ;;
     --variant) variant="$2"; shift 2 ;;
+    --title-size) title_size="$2"; shift 2 ;;
     *) echo "Nieznany argument: $1" >&2; exit 2 ;;
   esac
 done
@@ -93,11 +96,15 @@ if [[ "$variant" == "panel" ]]; then
     -annotate +$(px 72)+$(px 756) "$date_line" \
     -font DejaVu-Serif-Bold -pointsize $(px 30) -fill '#14201b' \
     -annotate +$(px 72)+$(px 792) "$hours" \
-    -fill none -stroke '#14201b' -strokewidth $(px 2) \
-    -draw "roundrectangle $(px 850),$(px 578) $(px 1128),$(px 634) $(px 28),$(px 28)" \
-    -stroke none -fill '#14201b' \
-    -annotate +$(px 898)+$(px 596) "$badge" \
-    "$out"
+    "${out}.tmp.jpg"
+  if [[ -n "$badge" ]]; then
+    convert "${out}.tmp.jpg" -fill '#14201b' -stroke none \
+      -draw "roundrectangle $(px 850),$(px 578) $(px 1128),$(px 634) $(px 28),$(px 28)" \
+      -stroke none -fill '#f6f1e6' -font DejaVu-Sans-Bold \
+      -annotate +$(px 898)+$(px 596) "$badge" "$out"
+  else
+    mv "${out}.tmp.jpg" "$out"
+  fi
 else
   mask_tmp="${out}.mask.jpg"
   convert -size 1200x900 gradient:'#2a3831-#ffffff' -rotate -90 -resize "${W}x${H}!" "$mask_tmp"
@@ -108,7 +115,7 @@ else
   i=0
   for line in "${lines[@]}"; do
     y=$(( (186 + i * 82) * S / 10 ))
-    args+=(-font DejaVu-Serif-Bold -pointsize $(px 74) -fill '#f8f3e7' \
+    args+=(-font DejaVu-Serif-Bold -pointsize $(px "$title_size") -fill '#f8f3e7' \
       -annotate +$(px 72)+${y} "$line")
     i=$((i + 1))
   done
@@ -123,13 +130,17 @@ else
     -annotate +$(px 72)+$(px 526) "$hours"
     -font DejaVu-Sans -pointsize $(px 24) -fill '#dfe6dd'
     -annotate +$(px 72)+$(px 574) "$venue"
-    -stroke none -fill '#e0bd7c'
-    -draw "roundrectangle $(px 72),$(px 636) $(px 301),$(px 692) $(px 28),$(px 28)"
-    -fill '#0a1310'
-    -annotate +$(px 96)+$(px 652) "$badge"
   )
-  convert "${args[@]}" "${out}.sub.jpg" "$out"
+  convert "${args[@]}" "${out}.sub.jpg" "${out}.tmp.jpg"
+  if [[ -n "$badge" ]]; then
+    convert "${out}.tmp.jpg" -fill '#e0bd7c' -stroke none \
+      -draw "roundrectangle $(px 72),$(px 636) $(px 301),$(px 692) $(px 28),$(px 28)" \
+      -stroke none -fill '#0a1310' -font DejaVu-Sans-Bold \
+      -annotate +$(px 96)+$(px 652) "$badge" "$out"
+  else
+    mv "${out}.tmp.jpg" "$out"
+  fi
 fi
 
-rm -f "$base_tmp" "${out}.sub.jpg"
+rm -f "$base_tmp" "${out}.sub.jpg" "${out}.tmp.jpg"
 identify -format "%f %wx%h %b\n" "$out"
