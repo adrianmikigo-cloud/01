@@ -282,6 +282,34 @@
     }
   },
   {
+    "id": "galeria-neptun",
+    "name": "Galeria Neptun Starogard Gdański",
+    "url": "https://www.galeria-neptun.eu/kategoria/aktualnosci/",
+    "homeUrl": "https://www.galeria-neptun.eu/",
+    "mandatory": false,
+    "city": "Starogard Gdański",
+    "type": "Prywatne centrum handlowo-rozrywkowe",
+    "method": "HTML (WordPress: publiczna kategoria Aktualności + strony wpisów)",
+    "robotsTxtStatus": "Dozwolone; robots.txt wyklucza /_kupony/, nie publiczną kategorię Aktualności ani strony wpisów.",
+    "status": "active",
+    "lastVerified": "2026-12-12T00:00:00Z",
+    "notes": "Publiczna lista zawiera aktualne zapowiedzi wydarzeń organizowanych przez centrum i jego partnerów (np. giełdy, spotkania i eventy kinowe), obok wpisów promocyjnych. Filtr tytułów ogranicza pobieranie do prawdopodobnych wydarzeń; każdy kandydat nadal wymaga ręcznej weryfikacji daty i tego, czy jest otwarty dla publiczności.",
+    "coverage": "Starogard Gdański: Galeria Neptun i wydarzenia partnerów",
+    "eventTypes": "wydarzenia rodzinne, giełdy, eventy kinowe, spotkania i warsztaty",
+    "lastChecked": "2026-12-12T00:00:00+01:00",
+    "reliability": "średnia (wpisy aktualności; wymagana selekcja redakcyjna)",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://www.galeria-neptun.eu/kategoria/aktualnosci/",
+      "eventPathPattern": "^/[^/]+/?$",
+      "nextPathPattern": "^/kategoria/aktualnosci/page/\\d+/?$",
+      "eventTitlePattern": "wydarzen|koncert|jarmark|kiermasz|warsztat|spotkan|wystaw|mikołaj|giełd|gield|dzień dziecka|dzien dziecka|kino|seans|grudzień z trzaskiem igły|festiwal|turniej|piknik|spektakl|targi|imprez|bal |pokaz|zlot",
+      "requiresManualReview": true,
+      "robotsCheckedAt": "2026-12-12"
+    }
+  },
+  {
     "id": "ograniczone-zrodla-zewnetrzne",
     "name": "CKiS Tczew / Fabryka Sztuk Tczew / CK Świecie / UM Skórcz (monitoring pośredni)",
     "url": "https://ckis.tczew.pl/",
