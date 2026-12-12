@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:24:08.056Z",
+  "generatedAt": "2026-12-12T23:31:27.557Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7224,8 +7224,8 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 25,
-          "sizeKB": 137,
+          "fileCount": 26,
+          "sizeKB": 138,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7266,7 +7266,7 @@
         {
           "name": "linki-do-wydarzen.html",
           "type": "file",
-          "sizeKB": 6
+          "sizeKB": 9
         },
         {
           "name": "manifest.webmanifest",
@@ -7302,17 +7302,17 @@
       "stats": {
         "htmlFiles": 80,
         "cssFiles": 12,
-        "jsFiles": 63,
+        "jsFiles": 64,
         "jsonFiles": 8,
-        "totalFiles": 823,
-        "totalSizeKB": 79583,
+        "totalFiles": 824,
+        "totalSizeKB": 79588,
         "subpages": 80
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T00:23:24+01:00"
+      "lastUpdated": "2026-12-13T00:30:07+01:00"
     },
     {
       "folder": "www33",
