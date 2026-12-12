@@ -199,6 +199,7 @@ def main() -> int:
             "www32/assets/large/",
             "www32/assets/panorama/",
             "www32/assets/covers/",
+            "www32/assets/generated/",
             "www32/assets/icons/",
             "www32/assets/vendor/leaflet/images/",
         ):
