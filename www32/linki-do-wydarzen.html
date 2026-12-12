@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Linki do źródeł i biletów wydarzeń z Kociewia.">
+  <meta name="theme-color" content="#10141b">
+  <title>Linki do wydarzeń — Kociewie Live</title>
+  <style>
+    :root{color-scheme:dark;--bg:#10141b;--panel:#191f29;--line:#303846;--text:#f4f2ec;--muted:#aab3c0;--accent:#e9b86b;--blue:#9cc9ff}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at 85% 0%,#293142 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+    main{max-width:1000px;margin:auto;padding:clamp(20px,5vw,56px) 20px 72px}.top{display:flex;justify-content:space-between;gap:20px;align-items:center;margin-bottom:38px}.brand{font-size:.9rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);font-weight:750}.back{color:var(--blue);text-decoration:none}.back:hover{text-decoration:underline}
+    h1{font-size:clamp(2.2rem,6vw,4.5rem);line-height:1.02;letter-spacing:-.045em;margin:0 0 16px}.intro{max-width:720px;color:var(--muted);margin:0 0 28px}.note{border:1px solid #6d5735;background:#2a241b;color:#ead2ab;padding:13px 16px;border-radius:12px;font-size:.92rem;margin:24px 0 28px}
+    .tools{display:flex;gap:12px;align-items:center;margin:26px 0 16px}.tools input{width:100%;background:#151a22;border:1px solid var(--line);border-radius:12px;padding:14px 16px;color:var(--text);font:inherit;outline:none}.tools input:focus{border-color:var(--accent);box-shadow:0 0 0 3px #e9b86b30}.count{color:var(--muted);font-size:.9rem;white-space:nowrap}
+    #events{display:grid;gap:12px}.event{background:linear-gradient(145deg,#1c232e,#171c24);border:1px solid var(--line);border-radius:15px;padding:18px 20px}.event h2{font-size:1.12rem;line-height:1.35;margin:0 0 6px}.meta{color:var(--muted);font-size:.9rem;margin-bottom:13px}.links{display:flex;flex-wrap:wrap;gap:10px}.links a{display:inline-flex;align-items:center;gap:7px;border:1px solid #465365;background:#222b38;color:#e2edff;text-decoration:none;border-radius:999px;padding:7px 12px;font-size:.88rem}.links a:hover{border-color:var(--accent);color:#fff}.links a.ticket{background:#352a1b;border-color:#6d5735;color:#f5d7a2}
+    #status{color:var(--muted);padding:24px 0}.empty{color:var(--muted);padding:18px 0}@media(max-width:600px){.top{align-items:flex-start;flex-direction:column;margin-bottom:28px}.tools{align-items:stretch;flex-direction:column}.count{white-space:normal}}
+  </style>
+</head>
+<body>
+  <main>
+    <header class="top"><div class="brand">Kociewie Live · katalog</div><a class="back" href="./">← Wróć do portalu</a></header>
+    <h1>Linki do wydarzeń</h1>
+    <p class="intro">Zebrane linki źródłowe oraz — jeśli są dostępne — linki do biletów dla wydarzeń z katalogu Kociewie Live. Wyszukaj po tytule, miejscowości albo źródle.</p>
+    <p class="note"><strong>Ważne:</strong> część linków źródłowych prowadzi do kalendarza, strony instytucji lub dokumentu PDF, a nie do osobnej karty wydarzenia. Takie adresy są podane w rekordach katalogu.</p>
+    <div class="tools"><label for="search" class="sr-only" style="position:absolute;left:-9999px">Szukaj wydarzeń</label><input id="search" type="search" placeholder="Szukaj wydarzenia, miejscowości lub źródła…" autocomplete="off"><span id="count" class="count" aria-live="polite">Ładowanie…</span></div>
+    <div id="status" role="status">Pobieram wydarzenia…</div>
+    <section id="events" aria-label="Wydarzenia"></section>
+  </main>
+  <script>
+    const list = document.querySelector('#events');
+    const search = document.querySelector('#search');
+    const count = document.querySelector('#count');
+    const status = document.querySelector('#status');
+    const escapeHtml = value => String(value ?? '').replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char]));
+    let events = [];
+    function render(){
+      const query = search.value.trim().toLocaleLowerCase('pl');
+      const matches = events.filter(event => [event.title,event.city,event.sourceName].join(' ').toLocaleLowerCase('pl').includes(query));
+      count.textContent = `${matches.length} z ${events.length} wydarzeń`;
+      list.innerHTML = matches.map(event => {
+        const date = event.startDate ? new Intl.DateTimeFormat('pl-PL',{dateStyle:'long',timeZone:'UTC'}).format(new Date(`${event.startDate}T12:00:00Z`)) : 'Termin niepodany';
+        const meta = [date,event.city,event.sourceName].filter(Boolean).map(escapeHtml).join(' · ');
+        const source = event.sourceUrl ? `<a href="${escapeHtml(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">Otwórz źródło ↗</a>` : '';
+        const ticket = event.ticketUrl ? `<a class="ticket" href="${escapeHtml(event.ticketUrl)}" target="_blank" rel="noopener noreferrer">Bilety ↗</a>` : '';
+        return `<article class="event"><h2>${escapeHtml(event.title)}</h2><div class="meta">${meta}</div><div class="links">${source}${ticket}</div></article>`;
+      }).join('');
+      if(!matches.length) list.innerHTML='<p class="empty">Nie znaleziono pasujących wydarzeń.</p>';
+    }
+    search.addEventListener('input',render);
+    fetch('./data/events.json').then(response=>{if(!response.ok)throw new Error('Nie udało się pobrać katalogu.');return response.json()}).then(data=>{
+      events=Array.isArray(data)?data:[];
+      events.sort((a,b)=>(a.startDate||'').localeCompare(b.startDate||'')||a.title.localeCompare(b.title,'pl'));
+      status.remove();render();
+    }).catch(()=>{status.textContent='Nie udało się wczytać katalogu. Wróć do portalu i spróbuj ponownie.';count.textContent='';});
+  </script>
+</body>
+</html>
