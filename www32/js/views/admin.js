@@ -215,7 +215,7 @@ export function render(root, ctx) {
     ${pageHead({
       eyebrow: moderationOnly ? 'Moderacja · kolejka lokalna' : 'Redakcja · wersja statyczna',
       title: moderationOnly ? 'Weryfikacja kandydatów' : 'Dodawanie i edycja wydarzeń',
-      lead: moderationOnly ? 'Przeglądaj kandydatów z kalendarza Kociewie24 i kanałów RSS/iCalendar, oznaczaj do dalszej redakcji lub odrzucaj. Decyzje są lokalne w tej przeglądarce i niczego nie publikują.' : 'Portal nie ma backendu ani logowania. Nowe wydarzenie przygotowujesz jako szkic lokalny, kopiujesz JSON i wklejasz go do pliku data/events.json w repozytorium. Poniżej pełny, uczciwy opis procesu i ograniczeń.',
+      lead: moderationOnly ? `Przeglądaj kandydatów z ${sources().filter(source => source.scrape?.enabled).length} aktywnych źródeł i poprawiaj dane przed dalszą redakcją. Decyzje są lokalne w tej przeglądarce i niczego nie publikują.` : 'Portal nie ma backendu ani logowania. Nowe wydarzenie przygotowujesz jako szkic lokalny, kopiujesz JSON i wklejasz go do pliku data/events.json w repozytorium. Poniżej pełny, uczciwy opis procesu i ograniczeń.',
       breadcrumbs: moderationOnly ? [{ label: 'Start', route: '/' }, { label: 'Moderacja scrapera', route: '/moderacja' }] : [{ label: 'Start', route: '/' }, { label: 'Admin', route: '/admin' }],
       count: { value: health.total, label: 'rekordów w bazie' },
     })}

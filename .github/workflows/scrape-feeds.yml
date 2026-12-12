@@ -15,8 +15,13 @@ on:
         options:
           - all
           - kociewie24
+          - sck-starogard
+          - um-starogard
           - owidz
           - mok-pelplin
+          - um-pelplin
+          - gmina-tczew
+          - czarna-woda
 
 permissions:
   contents: read
