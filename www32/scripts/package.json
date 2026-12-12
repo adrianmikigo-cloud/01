@@ -6,6 +6,6 @@
   },
   "scripts": {
     "moderation": "node scrape-server.mjs",
-    "test": "node test-scrape-feeds.mjs && node test-scrape-server.mjs && node test-admin-pages.mjs"
+    "test": "node test-scrape-feeds.mjs && node test-scrape-server.mjs && node test-admin-pages.mjs && node test-event-links-page.mjs"
   }
 }
