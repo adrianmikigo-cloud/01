@@ -92,17 +92,21 @@ function saveScrapeQueue(candidates) {
   catch { return false; }
 }
 
+function scrapeLink(value) {
+  try {
+    const url = new URL(value);
+    if (url.protocol === 'https:' && !url.username && !url.password && url.href.length <= 2048) return url.href;
+  } catch { /* pomiń błędny adres */ }
+  return '';
+}
+
 function normaliseScrapeQueue(payload) {
   if (!payload || !Array.isArray(payload.candidates)) throw new Error('W pliku nie ma tablicy candidates.');
   return payload.candidates.slice(0, 500).map((item, index) => {
     if (!item || typeof item !== 'object') throw new Error(`Kandydat ${index + 1} ma nieprawidłowy format.`);
     const candidateId = String(item.candidateId || '').trim();
     const title = String(item.title || '').trim();
-    let sourceUrl = '';
-    try {
-      const parsed = new URL(String(item.sourceUrl || ''));
-      if (parsed.protocol === 'https:') sourceUrl = parsed.href;
-    } catch { /* wymagany link HTTPS do ogłoszenia */ }
+    const sourceUrl = scrapeLink(item.sourceUrl);
     if (!candidateId || !title || !sourceUrl) throw new Error(`Kandydat ${index + 1} wymaga identyfikatora, tytułu i linku HTTPS.`);
     return {
       candidateId,
@@ -110,7 +114,19 @@ function normaliseScrapeQueue(payload) {
       sourceId: String(item.sourceId || '').slice(0, 100),
       sourceName: String(item.sourceName || 'Nieznane źródło').slice(0, 180),
       sourceUrl,
-      description: String(item.description || '').slice(0, 1600),
+      description: String(item.description || '').slice(0, 6000),
+      detailError: String(item.detailError || '').slice(0, 240),
+      downloads: Array.isArray(item.downloads) ? item.downloads.slice(0, 12).map(entry => ({
+        url: scrapeLink(entry?.url),
+        file: /^images\/[a-z0-9-]+\.(jpg|webp|avif|png)$/.test(entry?.file) ? entry.file : '',
+        error: String(entry?.error || '').slice(0, 180),
+      })) : [],
+      eventSlug: String(item.eventSlug || '').slice(0, 200),
+      address: String(item.address || '').slice(0, 300),
+      organizer: String(item.organizer || '').slice(0, 240),
+      price: String(item.price || '').slice(0, 100),
+      ticketUrl: scrapeLink(item.ticketUrl),
+      images: Array.isArray(item.images) ? [...new Set(item.images.map(scrapeLink).filter(Boolean))].slice(0, 12) : [],
       startDate: String(item.startDate || '').slice(0, 40),
       startTime: String(item.startTime || '').slice(0, 20),
       endDate: String(item.endDate || '').slice(0, 40),
@@ -119,6 +135,7 @@ function normaliseScrapeQueue(payload) {
       venue: String(item.venue || '').slice(0, 240),
       missing: Array.isArray(item.missing) ? item.missing.slice(0, 20).map((value) => String(value).slice(0, 80)) : [],
       isDemo: item.isDemo === true,
+      manualEdited: item.manualEdited === true,
       reviewStatus: 'pending',
     };
   });
@@ -140,7 +157,38 @@ function scrapeReviewCard(candidate) {
     <h3>${esc(candidate.title)}</h3>
     <p class="scrape-review-card__source">${esc(candidate.sourceName)}${candidate.venue ? ` · ${esc(candidate.venue)}` : ''}</p>
     ${candidate.description ? `<p class="scrape-review-card__description">${esc(candidate.description)}</p>` : ''}
+    ${candidate.detailError ? `<p class="scrape-review-card__missing">Nie pobrano szczegółów: ${esc(candidate.detailError)}</p>` : ''}
+    <p class="scrape-review-card__source">${[candidate.address, candidate.organizer, candidate.price].filter(Boolean).map(esc).join(' · ')}
+      ${candidate.ticketUrl ? `<a href="${esc(candidate.ticketUrl)}" target="_blank" rel="noopener noreferrer">Bilety ↗</a>` : ''}</p>
+    ${candidate.images?.length ? `<details class="scrape-images">
+      <summary>Grafiki ze źródła (${candidate.images.length})</summary>
+      <p>Sprawdź zgodę na publikację. Kliknij miniaturę, aby otworzyć oryginał.</p>
+      ${candidate.downloads?.length ? `<ul>${candidate.downloads.map((d, i) => `<li>${i + 1}. ${d.file ? `W ZIP: ${esc(d.file)}` : `Tylko link: ${esc(d.error)}`}</li>`).join('')}</ul>` : ''}
+      ${candidate.downloads?.some(d => d.file) ? `<ul class="scrape-downloads">${candidate.downloads.filter(d => d.file).map(d => `<li><a href="./api/scrape-inbox/${esc(d.file)}" target="_blank" rel="noopener noreferrer">Pobrany plik: ${esc(d.file)}</a></li>`).join('')}</ul>` : ''}
+      <div>${candidate.images.map((url, i) => `<a href="${esc(url)}" target="_blank" rel="noopener noreferrer"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(url)}" alt="Grafika ${i + 1}"></a>`).join('')}</div>
+    </details>` : ''}
     ${duplicateNotice}
+    <details class="scrape-edit"><summary>Edytuj dane, opis i linki</summary>
+      <form data-edit-candidate="${esc(candidate.candidateId)}" class="scrape-edit__form">
+        <label>Tytuł<input name="title" maxlength="300" required value="${esc(candidate.title)}"></label>
+        <label>Nazwa źródła<input name="sourceName" maxlength="180" value="${esc(candidate.sourceName)}"></label>
+        <label>Link źródła<input name="sourceUrl" type="url" required value="${esc(candidate.sourceUrl)}"></label>
+        <label>Opis<textarea name="description" rows="5" maxlength="6000">${esc(candidate.description)}</textarea></label>
+        <div class="scrape-edit__grid">
+          <label>Data rozpoczęcia<input name="startDate" type="date" value="${esc(candidate.startDate)}"></label>
+          <label>Godzina rozpoczęcia<input name="startTime" type="time" value="${esc(candidate.startTime)}"></label>
+          <label>Data zakończenia<input name="endDate" type="date" value="${esc(candidate.endDate)}"></label>
+          <label>Godzina zakończenia<input name="endTime" type="time" value="${esc(candidate.endTime)}"></label>
+          <label>Miejsce<input name="venue" maxlength="240" value="${esc(candidate.venue)}"></label>
+          <label>Adres<input name="address" maxlength="300" value="${esc(candidate.address)}"></label>
+          <label>Organizator<input name="organizer" maxlength="240" value="${esc(candidate.organizer)}"></label>
+          <label>Cena<input name="price" maxlength="100" value="${esc(candidate.price)}"></label>
+          <label class="scrape-edit__wide">Link do biletów<input name="ticketUrl" type="url" value="${esc(candidate.ticketUrl)}"></label>
+        </div>
+        <label>Linki do grafik (jeden na linię)<textarea name="images" rows="4" placeholder="https://…">${esc(candidate.images.join('\n'))}</textarea></label>
+        <button class="btn btn--primary btn--sm" type="submit">Zapisz zmiany lokalnie</button>
+      </form>
+    </details>
     ${candidate.missing.length ? `<p class="scrape-review-card__missing">Do uzupełnienia: ${candidate.missing.map(esc).join(' · ')}</p>` : ''}
     <div class="scrape-review-card__actions">
       <a class="btn btn--ghost btn--sm" href="${esc(candidate.sourceUrl)}" target="_blank" rel="noopener noreferrer">Otwórz źródło ${icon('external')}</a>
@@ -154,6 +202,7 @@ export function render(root, ctx) {
   const moderationOnly = ctx?.path === 'moderacja';
   const config = getConfig();
   const repoUrl = config.repoUrl || '';
+  const isStaticPages = location.hostname.endsWith('.github.io');
   const health = healthChecks();
   const drafts = getDrafts();
   let scrapeCandidates = loadScrapeQueue();
@@ -166,7 +215,7 @@ export function render(root, ctx) {
     ${pageHead({
       eyebrow: moderationOnly ? 'Moderacja · kolejka lokalna' : 'Redakcja · wersja statyczna',
       title: moderationOnly ? 'Weryfikacja kandydatów' : 'Dodawanie i edycja wydarzeń',
-      lead: moderationOnly ? 'Przeglądaj kandydatów z kanałów RSS/iCalendar, oznaczaj do dalszej redakcji lub odrzucaj. Decyzje są lokalne w tej przeglądarce i niczego nie publikują.' : 'Portal nie ma backendu ani logowania. Nowe wydarzenie przygotowujesz jako szkic lokalny, kopiujesz JSON i wklejasz go do pliku data/events.json w repozytorium. Poniżej pełny, uczciwy opis procesu i ograniczeń.',
+      lead: moderationOnly ? 'Przeglądaj kandydatów z kalendarza Kociewie24 i kanałów RSS/iCalendar, oznaczaj do dalszej redakcji lub odrzucaj. Decyzje są lokalne w tej przeglądarce i niczego nie publikują.' : 'Portal nie ma backendu ani logowania. Nowe wydarzenie przygotowujesz jako szkic lokalny, kopiujesz JSON i wklejasz go do pliku data/events.json w repozytorium. Poniżej pełny, uczciwy opis procesu i ograniczeń.',
       breadcrumbs: moderationOnly ? [{ label: 'Start', route: '/' }, { label: 'Moderacja scrapera', route: '/moderacja' }] : [{ label: 'Start', route: '/' }, { label: 'Admin', route: '/admin' }],
       count: { value: health.total, label: 'rekordów w bazie' },
     })}
@@ -184,14 +233,20 @@ export function render(root, ctx) {
           <div class="section-head section-head--compact">
             <div class="section-head__text">
               <span class="eyebrow">Zbieranie kandydatów</span>
-              <h2 id="scraperTitle">Zbieraj kandydatów z RSS i iCalendar</h2>
-              <p>Nie masz lokalnego terminala? Uruchom scraper z poziomu GitHuba. Pobiera tylko skonfigurowane kanały Owidza i MOK Pelplin, respektuje robots.txt i nie publikuje kandydatów automatycznie.</p>
+              <h2 id="scraperTitle">Pobierz szczegóły i grafiki wydarzeń</h2>
+              <p>Na lokalnym serwerze redakcyjnym przycisk uruchamia scraper i od razu wczytuje wyniki. Publiczny GitHub Pages jest statyczny, więc tam uruchom zadanie przez GitHub Actions. Scraper respektuje robots.txt i nigdy nie publikuje automatycznie.</p>
+              ${isStaticPages ? `<div class="scrape-pages-note"><strong>Scrapowanie na GitHub Pages</strong><p>Strona Pages nie ma serwera do pobierania danych. Uruchom zadanie przez GitHub Actions, pobierz ZIP z wynikiem, a potem wczytaj <code>latest.json</code> poniżej. Edycja kandydatów i linków działa bezpośrednio na Pages.</p><a class="btn btn--primary" href="${esc(`${repoUrl}/actions/workflows/scrape-feeds.yml`)}" target="_blank" rel="noopener noreferrer">${icon('sparkles')} Uruchom scraper w GitHub Actions ${icon('external')}</a></div>` : `<form class="scrape-run-form" data-scrape-run-form>
+                <label>Źródło<select name="source"><option value="all">Wszystkie aktywne źródła</option>${sources().filter(source => source.scrape?.enabled).map(source => `<option value="${esc(source.id)}">${esc(source.name)}</option>`).join('')}</select></label>
+                <label>Albo pojedyncze wydarzenie (slug lub link)<input name="event" placeholder="nie-tylko-przemyk-spektakl-w-tczewie-2026"></label>
+                <button class="btn btn--primary" type="submit" data-run-scraper>${icon('sparkles')} Uruchom scraper i wczytaj wyniki</button>
+                <p data-scrape-run-status role="status">Przycisk działa na lokalnym serwerze redakcyjnym. Na GitHub Pages uruchom scraper przez GitHub Actions.</p>
+              </form>`}
               <div class="scrape-github-run">
-                <a class="btn btn--primary" href="${esc(`${repoUrl}/actions/workflows/scrape-feeds.yml`)}" target="_blank" rel="noopener noreferrer">${icon('github')} Otwórz scraper w GitHub Actions ${icon('external')}</a>
-                <ol><li>Kliknij <strong>Run workflow</strong> i wybierz źródło.</li><li>Po zakończeniu otwórz artefakt <code>scrape-inbox-latest</code> i pobierz ZIP.</li><li>Rozpakuj <code>latest.json</code>, a następnie wczytaj go w <a href="${link('/moderacja')}">widoku moderacji</a>.</li></ol>
+                <a class="btn btn--outline" href="${esc(`${repoUrl}/actions/workflows/scrape-feeds.yml`)}" target="_blank" rel="noopener noreferrer">${icon('github')} Otwórz scraper w GitHub Actions ${icon('external')}</a>
+                <ol><li>Kliknij <strong>Run workflow</strong> i wybierz kanał. Dla jednego wydarzenia wklej slug albo link z portalu do pola <code>event</code> — ma pierwszeństwo przed kanałem.</li><li>Po zakończeniu otwórz artefakt <code>scrape-inbox-latest</code> i pobierz ZIP.</li><li>Rozpakuj ZIP i wczytaj <code>latest.json</code> tutaj. Popraw tytuły, opisy i linki w formularzu edycji, a potem wyeksportuj kolejkę.</li></ol>
               </div>
-              <details class="scrape-local-run"><summary>Alternatywnie: uruchom lokalnie</summary><pre><code>node www32/scripts/scrape-feeds.mjs
-node www32/scripts/scrape-feeds.mjs --source owidz</code></pre><p>Wynik trafia do <code>www32/data/scrape-inbox/latest.json</code>.</p></details>
+              <details class="scrape-local-run"><summary>Uruchom lokalny panel z przyciskiem scrapowania</summary><pre><code>npm ci --prefix www32/scripts --ignore-scripts
+npm run moderation --prefix www32/scripts</code></pre><p>Otwórz <code>http://localhost:4173/#/moderacja</code>. W tym lokalnym trybie przycisk uruchamia scraper i automatycznie dodaje wyniki do kolejki edycji.</p></details>
               <p>Decyzje i import działają w tej przeglądarce. Scraper działa w osobnym, ręcznie uruchamianym zadaniu GitHub Actions.</p>
             </div>
           </div>
@@ -202,7 +257,7 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre><p>Wynik trafia d
             <div class="section-head__text">
               <span class="eyebrow">Kolejka · lokalnie w tej przeglądarce</span>
               <h2 id="scrapeReviewTitle">Przegląd kandydatów</h2>
-              <p>Zaakceptowanie oznacza „przekaż do dalszej redakcji”, nie publikację. Zaimportowane teksty są traktowane jako niezweryfikowane.</p>
+              <p>Możesz edytować tytuł, opis, daty, miejsce, organizatora, cenę oraz linki i grafiki. Zmiany i decyzje zapisują się lokalnie w tej przeglądarce; eksport przekazuje kandydatów do dalszej redakcji, nie publikuje ich.</p>
             </div>
             <div class="section-head__actions"><a class="btn btn--outline btn--sm" href="${link('/moderacja')}">${icon('arrow-right')} Otwórz osobny widok</a></div>
           </div>
@@ -216,6 +271,7 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre><p>Wynik trafia d
               ${SCRAPE_FILTERS.map((filter) => `<button type="button" class="scrape-filter" data-scrape-filter="${filter.id}" aria-pressed="${filter.id === scrapeFilter}">${esc(filter.label)} <b data-scrape-count="${filter.id}">${filter.id === 'all' ? scrapeCandidates.length : scrapeCandidates.filter((item) => item.reviewStatus === filter.id).length}</b></button>`).join('')}
             </div>
             <div class="scrape-review-toolbar__actions">
+              <button class="btn btn--outline btn--sm" type="button" data-export-queue ${scrapeCandidates.some(item => !item.isDemo) ? '' : 'disabled'}>${icon('download')} Eksportuj kolejkę</button>
               <button class="btn btn--outline btn--sm" type="button" data-export-approved ${scrapeCandidates.some((item) => item.reviewStatus === 'approved' && !item.isDemo) ? '' : 'disabled'}>${icon('download')} Eksport zaakceptowanych</button>
               <button class="btn btn--ghost btn--sm" type="button" data-load-scrape-demo>${icon('sparkles')} Dane testowe</button>
             </div>
@@ -394,6 +450,7 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre><p>Wynik trafia d
     const visible = scrapeCandidates.filter((item) => scrapeFilter === 'all' || item.reviewStatus === scrapeFilter);
     page.querySelector('[data-scrape-review-list]').innerHTML = visible.map(scrapeReviewCard).join('') || '<div class="scrape-review-empty"><strong>Brak kandydatów w tym widoku</strong><span>Wczytaj kolejkę albo dodaj fikcyjne dane testowe. Decyzje zostają zapisane tylko lokalnie.</span></div>';
     page.querySelector('[data-export-approved]').disabled = !scrapeCandidates.some((item) => item.reviewStatus === 'approved' && !item.isDemo);
+    page.querySelector('[data-export-queue]').disabled = !scrapeCandidates.some(item => !item.isDemo);
     refreshReveals(page.querySelector('[data-scrape-review-list]'));
   };
 
@@ -401,7 +458,10 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre><p>Wynik trafia d
     const existing = new Map(scrapeCandidates.map((item) => [item.candidateId, item]));
     for (const candidate of incoming) {
       const previous = existing.get(candidate.candidateId);
-      existing.set(candidate.candidateId, { ...candidate, reviewStatus: previous?.reviewStatus || 'pending' });
+      const unchanged = previous && Object.keys(candidate).every(key => key === 'reviewStatus' || JSON.stringify(previous[key]) === JSON.stringify(candidate[key]));
+      const editable = ['title','sourceName','sourceUrl','description','startDate','startTime','endDate','endTime','venue','address','organizer','price','ticketUrl','images'];
+      const preserveEdits = previous?.manualEdited === true;
+      existing.set(candidate.candidateId, { ...candidate, ...(preserveEdits ? Object.fromEntries(editable.map(key => [key, previous[key]])) : {}), manualEdited: preserveEdits, reviewStatus: previous && (unchanged || preserveEdits) ? previous.reviewStatus : 'pending' });
     }
     scrapeCandidates = [...existing.values()].slice(-500);
     const saved = saveScrapeQueue(scrapeCandidates);
@@ -529,6 +589,55 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre><p>Wynik trafia d
     page.querySelector('#draftsTitle')?.scrollIntoView({ behavior: 'smooth', block: 'center' });
   });
 
+  page.querySelector('[data-scrape-run-form]').addEventListener('submit', async (event) => {
+    event.preventDefault();
+    const form = event.currentTarget;
+    const status = page.querySelector('[data-scrape-run-status]');
+    const button = form.querySelector('[data-run-scraper]');
+    const values = new FormData(form);
+    const eventValue = String(values.get('event') || '').trim();
+    const payload = eventValue ? { event: eventValue } : { source: String(values.get('source') || 'all') };
+    button.disabled = true;
+    status.textContent = 'Scraper pobiera kanały, strony szczegółowe i dostępne grafiki…';
+    try {
+      const response = await fetch('./api/scrape', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(payload) });
+      const result = await response.json();
+      if (!response.ok) throw new Error(result.error || `Błąd HTTP ${response.status}`);
+      if (!result.candidates?.length) throw new Error(result.runs?.map(run => run.error).filter(Boolean).join('; ') || 'Nie znaleziono kandydatów.');
+      mergeScrapeQueue(normaliseScrapeQueue(result));
+      status.textContent = `Gotowe: ${result.candidates.length} kandydatów, ${result.candidates.reduce((n, c) => n + (c.images?.length || 0), 0)} linków do grafik. Wyniki dodano do kolejki.`;
+    } catch (error) {
+      status.textContent = `${error.message}. Jeśli panel jest na GitHub Pages, uruchom go lokalnie poleceniami z sekcji powyżej albo użyj GitHub Actions.`;
+      toast('Nie udało się uruchomić scrapera z tej instancji panelu.', { type: 'error' });
+    } finally { button.disabled = false; }
+  });
+
+  page.addEventListener('submit', (event) => {
+    if (!event.target.matches('[data-edit-candidate]')) return;
+    event.preventDefault();
+    const form = event.target;
+    const candidate = scrapeCandidates.find(item => item.candidateId === form.dataset.editCandidate);
+    if (!candidate) return;
+    const data = new FormData(form);
+    for (const key of ['title','sourceName','description','startDate','startTime','endDate','endTime','venue','address','organizer','price']) candidate[key] = String(data.get(key) || '').trim();
+    const sourceUrl = scrapeLink(String(data.get('sourceUrl') || '').trim());
+    const ticketValue = String(data.get('ticketUrl') || '').trim();
+    const ticketUrl = ticketValue ? scrapeLink(ticketValue) : '';
+    const imagesRaw = String(data.get('images') || '').split(/\r?\n/).map(url => url.trim()).filter(Boolean);
+    const images = [...new Set(imagesRaw.map(scrapeLink).filter(Boolean))].slice(0, 12);
+    if (!sourceUrl || (ticketValue && !ticketUrl) || images.length !== imagesRaw.length) {
+      toast('Link źródła, biletów i grafiki muszą być poprawnymi adresami HTTPS. Limit grafik: 12.', { type: 'error' });
+      return;
+    }
+    candidate.sourceUrl = sourceUrl;
+    candidate.ticketUrl = ticketUrl;
+    candidate.images = images;
+    candidate.manualEdited = true;
+    const saved = saveScrapeQueue(scrapeCandidates);
+    refreshScrapeReview();
+    toast(saved ? 'Zmiany zapisano lokalnie. Nie zmieniono events.json.' : 'Zmiany widoczne do końca sesji, ale localStorage jest niedostępny.', { type: saved ? 'success' : 'error' });
+  });
+
   page.addEventListener('click', async (event) => {
     const reviewButton = event.target.closest('[data-review-candidate]');
     if (reviewButton) {
@@ -550,6 +659,14 @@ node www32/scripts/scrape-feeds.mjs --source owidz</code></pre><p>Wynik trafia d
 
     if (event.target.closest('[data-load-scrape-demo]')) {
       mergeScrapeQueue(demoCandidates());
+      return;
+    }
+
+    if (event.target.closest('[data-export-queue]')) {
+      const candidates = scrapeCandidates.filter(item => !item.isDemo);
+      if (!candidates.length) return;
+      downloadFile('kociewie-kolejka-po-edycji.json', JSON.stringify({ exportedAt: new Date().toISOString(), reviewRequired: true, autoPublish: false, candidates }, null, 2), 'application/json');
+      toast(`Wyeksportowano kolejkę po edycji: ${candidates.length} kandydatów.`);
       return;
     }
 

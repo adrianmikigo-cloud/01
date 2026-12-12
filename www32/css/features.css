@@ -449,3 +449,22 @@ body[data-route='moderacja'] .scrape-review-toolbar { position: sticky; top: var
 .results-saved-searches__item .icon-btn { width: 36px; height: 36px; }
 .results-saved-searches__item .icon-btn svg { width: 15px; height: 15px; }
 @media (max-width: 560px) { .results-saved-searches__form .btn { flex: 1 1 100%; } }
+.scrape-images { font-size: .87rem; color: var(--text-soft); }
+.scrape-images summary { cursor: pointer; font-weight: 600; }
+.scrape-images div { display: flex; flex-wrap: wrap; gap: .5rem; }
+.scrape-images img { width: 7rem; height: 6rem; object-fit: contain; border: 1px solid var(--border); border-radius: .5rem; }
+.scrape-review-card__description { white-space: pre-line; overflow-wrap: anywhere; }
+.scrape-run-form { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); align-items: end; gap: .75rem; margin-block: 1rem; padding: 1rem; border: 1px solid var(--border); border-radius: .9rem; background: color-mix(in srgb, var(--surface, #161b27) 70%, transparent); }
+.scrape-run-form label, .scrape-edit__form label { display: grid; gap: .35rem; color: var(--text-soft); font-size: .85rem; font-weight: 600; }
+.scrape-run-form input, .scrape-run-form select, .scrape-edit__form input, .scrape-edit__form textarea { width: 100%; min-width: 0; padding: .65rem .75rem; border: 1px solid var(--border); border-radius: .55rem; background: var(--bg); color: var(--text); font: inherit; }
+.scrape-run-form [role=status] { grid-column: 1 / -1; margin: 0; color: var(--text-soft); font-size: .85rem; }
+.scrape-run-form button:disabled { opacity: .65; cursor: wait; }
+.scrape-edit { margin-block: .8rem; border-top: 1px solid var(--border); padding-top: .75rem; }
+.scrape-edit summary { cursor: pointer; color: var(--accent); font-weight: 700; }
+.scrape-edit__form { display: grid; gap: .75rem; padding-block: .8rem; }
+.scrape-edit__grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr)); gap: .7rem; }
+.scrape-edit__wide { grid-column: 1 / -1; }
+.scrape-downloads { margin: .5rem 0; font-size: .85rem; }
+.scrape-pages-note { display: grid; justify-items: start; gap: .5rem; margin-block: 1rem; padding: 1rem; border: 1px solid var(--border); border-radius: .9rem; background: color-mix(in srgb, var(--surface, #161b27) 70%, transparent); }
+.scrape-pages-note p { max-width: 72ch; margin: 0; color: var(--text-soft); }
+.scrape-pages-note code { overflow-wrap: anywhere; }

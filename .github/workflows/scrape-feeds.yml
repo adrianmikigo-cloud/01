@@ -3,6 +3,10 @@ name: Scrape event feeds
 on:
   workflow_dispatch:
     inputs:
+      event:
+        description: Opcjonalnie link z portalu lub slug (zamiast kanału, także pliki grafik)
+        type: string
+        required: false
       source:
         description: Kanał do pobrania
         required: true
@@ -10,6 +14,7 @@ on:
         type: choice
         options:
           - all
+          - kociewie24
           - owidz
           - mok-pelplin
 
@@ -20,8 +25,6 @@ jobs:
   scrape:
     name: Pobierz kolejkę do moderacji
     runs-on: ubuntu-latest
-    env:
-      SCRAPE_OUT: ${{ runner.temp }}/scrape-inbox/latest.json
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -31,15 +34,22 @@ jobs:
         with:
           node-version: 22
 
-      - name: Fetch configured RSS/iCalendar feeds
+      - name: Install HTML parser
+        run: npm ci --prefix www32/scripts --ignore-scripts
+
+      - name: Fetch feeds and event pages
         id: scrape
         continue-on-error: true
         shell: bash
         env:
           SOURCE: ${{ inputs.source }}
+          EVENT: ${{ inputs.event }}
+          SCRAPE_OUT: ${{ runner.temp }}/scrape-inbox/latest.json
         run: |
           mkdir -p "$(dirname "$SCRAPE_OUT")"
-          if [[ "$SOURCE" == "all" ]]; then
+          if [[ -n "$EVENT" ]]; then
+            node www32/scripts/scrape-feeds.mjs --event "$EVENT" --out "$SCRAPE_OUT"
+          elif [[ "$SOURCE" == "all" ]]; then
             node www32/scripts/scrape-feeds.mjs --out "$SCRAPE_OUT"
           else
             node www32/scripts/scrape-feeds.mjs --source "$SOURCE" --out "$SCRAPE_OUT"
@@ -47,6 +57,8 @@ jobs:
 
       - name: Keep a downloadable result even when a feed fails
         if: always()
+        env:
+          SCRAPE_OUT: ${{ runner.temp }}/scrape-inbox/latest.json
         shell: bash
         run: |
           if [[ ! -s "$SCRAPE_OUT" ]]; then
@@ -60,18 +72,21 @@ jobs:
             '## Kolejka scrapera',
             `- Kandydaci: **${result.candidates?.length || 0}**`,
             `- Kanały: **${result.runs?.length || 0}**`,
+            `- Linki do grafik: **${result.candidates.reduce((n,c) => n + (c.images?.length || 0), 0)}**`,
+            `- Pobrane pliki: **${result.candidates.flatMap(c => c.downloads || []).filter(d => d.file).length}**`,
+            `- Błędy stron szczegółów: **${result.candidates.filter(c => c.detailError).length}**`,
             '- Wynik nie jest publikowany; zaimportuj `latest.json` do widoku moderacji.',
           ].join('\n');
           console.log(summary);
           await import('node:fs/promises').then(({ appendFile }) => appendFile(process.env.GITHUB_STEP_SUMMARY, `${summary}\n`));
           NODE
 
-      - name: Upload latest.json
+      - name: Upload queue and images
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: scrape-inbox-latest
-          path: ${{ runner.temp }}/scrape-inbox/latest.json
+          path: ${{ runner.temp }}/scrape-inbox/
           if-no-files-found: error
           retention-days: 7
 

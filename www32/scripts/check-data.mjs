@@ -103,7 +103,7 @@ for (const source of sources) {
     let feedUrl;
     let sourceUrl;
     try { feedUrl = new URL(source.scrape.url); sourceUrl = new URL(source.url); } catch { /* raport poniżej */ }
-    if (!['rss', 'ical'].includes(source.scrape.adapter)) errors.push(`sources: ${source.id} ma nieobsługiwany adapter scrape`);
+    if (!['rss', 'ical', 'calendar'].includes(source.scrape.adapter)) errors.push(`sources: ${source.id} ma nieobsługiwany adapter scrape`);
     if (!feedUrl || feedUrl.protocol !== 'https:' || !sourceUrl || sourceUrl.protocol !== 'https:' || feedUrl.hostname !== sourceUrl.hostname) {
       errors.push(`sources: ${source.id} kanał scrape musi być HTTPS na hoście źródła`);
     }

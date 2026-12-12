@@ -1,3 +1,4 @@
+import { calendarLinks, eventDetails } from './event-page.mjs';
 import assert from 'node:assert/strict';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import os from 'node:os';
@@ -66,6 +67,31 @@ assert.equal(isAllowedByRobots(rules, 'https://example.test/private/public/list'
 assert.equal(isAllowedByRobots(`User-agent: *\nDisallow: /files/*.pdf$`, 'https://example.test/files/flyer.pdf'), false);
 assert.equal(isAllowedByRobots(`User-agent: *\nDisallow: /files/*.pdf$`, 'https://example.test/files/flyer.jpg'), true);
 
+const page = `<html><head>
+  <meta property="og:image" content="/poster-300x200.jpg">
+  <script type="application/ld+json">bad json</script>
+  <script type="application/ld+json">{"@graph":[{"@type":"TheaterEvent", "name":"Spektakl",
+    "startDate":"2026-12-12T18:00:00Z", "image":{"url":"/poster.jpg"},
+    "location":{"name":"CKiS", "address":{"addressLocality":"Tczew"}},
+    "organizer":{"name":"Teatr"},"offers":{"price":0,"priceCurrency":"PLN","url":"/bilety"}}]}</script>
+  </head><body><article><div class="entry-content"><p>Pełny opis spektaklu.</p><p>Obsada i program.</p>
+  <img src="/logo.png"><img data-src="/foto.webp" src="data:,">
+  <img srcset="small.png 200w, full.png 1200w"><img src="javascript:void(0)">
+  <aside><img src="/reklama.jpg"></aside></div></article></body></html>`;
+const base = 'https://kociewie24.eu/wydarzenie/test/';
+const details = eventDetails(page, base);
+assert.deepEqual(details.images, ['https://kociewie24.eu/poster.jpg','https://kociewie24.eu/foto.webp',base + 'full.png']);
+assert.equal(details.startTime, '19:00');
+assert.equal(details.venue, 'CKiS');
+assert.equal(details.price, '0 PLN');
+assert.equal(details.address, 'Tczew');
+assert.equal(details.ticketUrl, 'https://kociewie24.eu/bilety');
+assert.match(details.description, /Obsada/);
+const listing = calendarLinks(`<a href="/wydarzenie/test/"></a><a href="/wydarzenie/test/">Spektakl</a>
+  <a href="https://example.org/wydarzenie/obce/">Obce</a><a rel="next" href="/kalendarz-wydarzen/page/2/">Dalej</a>`,base);
+assert.deepEqual([...listing.events], [[base, 'Spektakl']]);
+assert.equal(listing.next, 'https://kociewie24.eu/kalendarz-wydarzen/page/2/');
+
 const originalFetch = globalThis.fetch;
 const requests = [];
 const tempDir = await mkdtemp(path.join(os.tmpdir(), 'kociewie-scraper-test-'));
@@ -76,6 +102,8 @@ try {
     requests.push(requested.href);
     if (requested.pathname === '/robots.txt') return new Response('User-agent: *\\nAllow: /\\n', { status: 200 });
     if (requested.searchParams.get('ical') === '1') return new Response(ics, { status: 200, headers: { 'content-type': 'text/calendar' } });
+    if (requested.pathname === '/wydarzenia/festiwal-2027/') return new Response(page);
+    if (requested.pathname === '/wydarzenia/koncert/') return Response.redirect('https://example.org/');
     throw new Error(`Unexpected test request: ${requested.href}`);
   };
   assert.equal(await runScrape(['--source', 'owidz', '--out', outputPath]), 0);
@@ -84,8 +112,28 @@ try {
   assert.equal(inbox.reviewRequired, true);
   assert.equal(inbox.candidates.length, 2);
   assert.ok(inbox.candidates.every((item) => item.reviewStatus === 'pending'));
-  assert.equal(requests.length, 2);
+  assert.equal(inbox.candidates[0].venue, 'Grodzisko Owidz');
+  assert.equal(inbox.candidates[0].images.length, 3);
+  assert.equal(inbox.candidates[0].publishedAt, '2026-12-10T10:00:00.000Z');
+  assert.match(inbox.candidates[1].detailError, /poza/);
+  assert.equal(requests.length, 4);
   assert.ok(requests.every((url) => new URL(url).hostname === 'owidz.pl'));
+  const slug = 'nie-tylko-przemyk-spektakl-w-tczewie-2026';
+  globalThis.fetch = async url => {
+    assert.equal(url.origin, 'https://kociewie24.eu');
+    if (url.pathname === '/robots.txt') return new Response('User-agent: *\nDisallow: /foto.webp');
+    if (url.pathname === '/poster.jpg') return new Response('poster', { headers: { 'content-type': 'image/jpeg' } });
+    if (url.pathname.startsWith('/wydarzenie/nie-tylko-przemyk-')) return new Response(page.replace('full.png 1200w', 'https://cdn.example.org/full.png 1200w'));
+    throw new Error('Unexpected path');
+  };
+  assert.equal(await runScrape(['--event', `https://adrianmikigo-cloud.github.io/01/www32/#/wydarzenie/${slug}`, '--out', outputPath]), 0);
+  const [record] = JSON.parse(await readFile(outputPath, 'utf8')).candidates;
+  assert.equal(record.sourceId, 'kociewie24');
+  assert.equal(record.eventSlug, slug);
+  assert.deepEqual(record.missing, []);
+  assert.equal(await readFile(path.join(tempDir, record.downloads[0].file), 'utf8'), 'poster');
+  assert.match(record.downloads[1].error, /robots/);
+  assert.match(record.downloads[2].error, /poza/);
 } finally {
   globalThis.fetch = originalFetch;
   await rm(tempDir, { recursive: true, force: true });

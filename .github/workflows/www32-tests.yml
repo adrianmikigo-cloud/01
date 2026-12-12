@@ -35,6 +35,10 @@ jobs:
         with:
           node-version: 22
 
+      - name: Scraper (offline)
+        working-directory: www32/scripts
+        run: npm ci --ignore-scripts && npm test
+
       - name: Syntax check of changed modules
         working-directory: www32
         run: |
