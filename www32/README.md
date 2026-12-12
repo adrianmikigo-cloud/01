@@ -57,17 +57,22 @@ Przełączanie: przycisk **Wygląd** w prawym dolnym rogu, skróty `Alt+1…9` (
 i `Alt+T` (następny motyw), reset w panelu. Ustawienia zapisują się w `localStorage`
 (`kl_layout_v1`, `kl_theme_v1`) i są aplikowane przed pierwszym malowaniem.
 
-Domyślna strona główna **Slider Showcase** pozwala przełączać pięć kompozycji slidera:
-Panorama, Plakat, Karty, Centralny i Split. Drugi układ **Slider Center Stage** ustawia
-slider centralnie na stronie. Karuzela pokazuje 13 slajdów: najpierw aktualne wydarzenia
-wyróżnione przez redakcję, a potem najbliższe terminy. Zdjęcia fotografii korzystają z
-kadrów panoramicznych 16:9 z `assets/panorama/`; plakaty i zdjęcia bez wariantu
-panoramicznego zachowują pełny kadr. Można filtrować karuzelę: Polecane, Weekend,
-Bezpłatne i Rodzinne, a także wybrać miejscowość. Slider pokazuje pełne liczniki i świeżość
-danych; z poziomu slajdu można dodać wydarzenie do ulubionych lub planu, udostępnić je
-albo pobrać plik ICS. Filtry, styl, tempo i stan autoplay zapisują się lokalnie. Karuzela
-ma reset, strzałki, kropki, pauzę/wznowienie, obsługuje gesty dotykowe i klawiaturę
-oraz respektuje ustawienie ograniczenia ruchu.
+Domyślna strona główna **Slider Showcase** pozwala przełączać dziesięć kompozycji slidera:
+Panorama, Plakat, Karty, Centralny i Split oraz — dodane później — Pasek (zdjęcie u góry,
+typografia poniżej), Karta (jasny panel opisu pod kadrem), Rama (pełnoekranowy kadr z
+wewnętrznym konturem i podpisem), Narożnik (zwarty panel w prawym dolnym rogu) i Kolumna
+(zdjęcie po lewej, opis po prawej). Wydarzenia wyróżnione redakcyjnie dostają odznakę
+„Polecane”. Drugi układ **Slider Center Stage** ustawia slider centralnie na stronie.
+
+Karuzela pokazuje 13 slajdów: najpierw aktualne wydarzenia wyróżnione przez redakcję, a
+potem najbliższe terminy. Zdjęcia fotografii korzystają z kadrów panoramicznych 16:9 z
+`assets/panorama/`; plakaty i zdjęcia bez wariantu panoramicznego zachowują pełny kadr.
+Można filtrować karuzelę: Polecane, Weekend, Bezpłatne i Rodzinne, a także wybrać
+miejscowość. Slider pokazuje pełne liczniki i świeżość danych; z poziomu slajdu można
+dodać wydarzenie do ulubionych lub planu, udostępnić je albo pobrać plik ICS. Filtry,
+styl, tempo i stan autoplay zapisują się lokalnie. Karuzela ma reset, strzałki, kropki,
+pauzę/wznowienie, obsługuje gesty dotykowe i klawiaturę oraz respektuje ustawienie
+ograniczenia ruchu.
 
 Lista wydarzeń ma trzy widoki: siatkę kart, kompaktową listę i chronologiczną oś czasu z grupowaniem po dniach. Może też sortować wydarzenia według odległości od bieżącej lokalizacji (tylko w tej karcie; współrzędne nie są zapisywane ani wysyłane). Są tu również szybkie filtry „Dziś”, „Weekend”, „Bezpłatne”, „Rodzinne” i „Ulubione”, licznik aktywnych filtrów, kopiowanie aktualnego linku oraz eksport pasujących wyników do ICS.
 Licznik pokazuje zakres wyników, a fokus pozostaje przy przycisku po załadowaniu kolejnych kart. Szybkie filtry obejmują też jutro, 7 dni, bieżący miesiąc i wpisy zweryfikowane w ostatnich 30 dniach; sortowanie może pokazać ostatnio sprawdzone pozycje. Filtry można zapisać jako maksymalnie 8 nazwanych zestawów w localStorage i później wczytać lub usunąć. Wyszukiwanie podpowiada tytuły, organizatorów, miejsca i miejscowości, a filtry pozostają w udostępnialnym adresie. Mapa korzysta z tego samego indeksu wyszukiwania (w tym organizatorów, źródeł i kategorii) oraz ma równoległą listę wyników, więc informacje są dostępne także bez obsługi znaczników. Mobilny panel filtrów zatrzymuje fokus i przywraca go po zamknięciu.
@@ -149,7 +154,7 @@ Kafle kategorii mają własne okładki `keyframe panorama` w `assets/covers/`
   (miesiąc/tydzień/lista), mapa z Leaflet 1.9.4 (29 znaczników, filtry, tryby),
   ulubione, panel wyglądu, newsletter, kontakt, panel redakcyjny.
 - Statyczne karty: canonical, Open Graph, JSON-LD `Event`, preload ID.
-- `scripts/test-slider.mjs` — 13 slajdów, najpierw wydarzenia wyróżnione, potem najbliższe terminy.
+- `scripts/test-slider.mjs` — 13 slajdów, kolejność, 10 układów slidera (w tym 5 nowych) i ich reguły CSS.
 - `scripts/test-image-variants.mjs` — wariant `panorama: true` wybiera kadr 16:9 dla fotografii, a plakat zachowuje pełny obraz.
 - HTML: html-validate (index, 404, wszystkie 76 kart) — bez błędów.
 - CSS: css-tree — bez błędów składni; wszystkie `url()` istnieją.

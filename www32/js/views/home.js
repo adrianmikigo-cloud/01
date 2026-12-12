@@ -153,12 +153,17 @@ function postersMarkup() {
   </div>`;
 }
 
-const HOME_SLIDER_STYLES = [
+export const HOME_SLIDER_STYLES = [
   { id: 'panorama', label: 'Panorama', note: 'Pełnoekranowe zdjęcie' },
   { id: 'poster', label: 'Plakat', note: 'Wydarzenie na pierwszym planie' },
   { id: 'cards', label: 'Karty', note: 'Lżejszy, magazynowy układ' },
   { id: 'spotlight', label: 'Centralny', note: 'Tekst i akcje na środku kadru' },
   { id: 'split', label: 'Split', note: 'Zdjęcie i opis w równych panelach' },
+  { id: 'band', label: 'Pasek', note: 'Zdjęcie u góry, typografia poniżej' },
+  { id: 'sheet', label: 'Karta', note: 'Panel treści pod zdjęciem' },
+  { id: 'frame', label: 'Rama', note: 'Kadr w cienkiej ramce z podpisem' },
+  { id: 'corner', label: 'Narożnik', note: 'Zwarty panel w prawym dolnym rogu' },
+  { id: 'columns', label: 'Kolumna', note: 'Zdjęcie po lewej, opis po prawej' },
 ];
 const HOME_SLIDER_KEY = 'kl_home_slider_style_v1';
 // Liczba slajdów w karuzeli: wszystkie wydarzenia wyróżnione przez redakcję
@@ -258,15 +263,16 @@ function homeSliderSlide(event, style, index) {
   // Fotografie dostają kadr panoramiczny 16:9; plakaty nigdy nie są kadrowane,
   // bo przycięcie usuwałoby tytuł i dane wydarzenia.
   const poster = String(event.image?.jpg || '').includes('/posters/');
+  const featured = event.featured === true;
   const photo = picture(event.image, `${event.title} — ${event.city}`, {
     eager: index === 0,
     panorama: style !== 'poster' && !poster,
-    sizes: style === 'cards' ? '(max-width: 760px) 90vw, 72vw' : '100vw',
+    sizes: style === 'cards' ? '(max-width: 760px) 90vw, 72vw' : style === 'columns' ? '(max-width: 760px) 100vw, 55vw' : '100vw',
   });
-  return `<article class="home-slider__slide home-slider__slide--${style}"${poster ? ' data-slide-poster="true"' : ''} aria-roledescription="slajd" aria-label="${index + 1}. ${esc(event.title)}">
+  return `<article class="home-slider__slide home-slider__slide--${style}"${poster ? ' data-slide-poster="true"' : ''}${featured ? ' data-featured="true"' : ''} aria-roledescription="slajd" aria-label="${index + 1}. ${esc(event.title)}">
     <div class="home-slider__photo">${photo}</div>
     <div class="home-slider__copy">
-      <span class="home-slider__eyebrow">${esc(label)}</span>
+      <span class="home-slider__eyebrow">${featured ? '<span class="home-slider__badge">Polecane</span>' : ''}${esc(label)}</span>
       <h2><a href="${href(`/wydarzenie/${event.slug}`)}">${esc(event.title)}</a></h2>
       <p>${esc(event.shortDescription || location)}</p>
       <div class="home-slider__meta"><span>${icon('map-pin')} ${esc(location || event.city)}</span><span>${icon('calendar')} ${esc(formatDate(event.startDate, 'long'))}${event.startTime ? ` · ${esc(formatTime(event.startTime))}` : ''}</span></div>

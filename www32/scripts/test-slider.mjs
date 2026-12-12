@@ -3,6 +3,7 @@
  * Uruchomienie: node scripts/test-slider.mjs
  */
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 
 // home.js importuje moduły korzystające z przeglądarki; pod minimalny DOM
 // można jednak sprawdzić czysto danych logikę wyboru slajdów.
@@ -19,7 +20,7 @@ globalThis.localStorage = {
 };
 globalThis.document = { createElement: () => ({}) };
 
-const { HOME_SLIDER_LIMIT, homeSliderSlides } = await import('../js/views/home.js');
+const { HOME_SLIDER_LIMIT, HOME_SLIDER_STYLES, homeSliderSlides } = await import('../js/views/home.js');
 
 const makeEvent = (slug, featured = false) => ({
   slug,
@@ -46,6 +47,16 @@ const ctx = { featured, upcoming: upcoming.slice(0, 6) };
 const slides = homeSliderSlides(ctx, 'featured', 'all');
 
 assert.equal(HOME_SLIDER_LIMIT, 13, 'karuzela ma 13 slajdów (8 + 5 nowych)');
+assert.equal(HOME_SLIDER_STYLES.length, 10, 'pięć układów bazowych + pięć nowych układów');
+assert.equal(new Set(HOME_SLIDER_STYLES.map((style) => style.id)).size, 10, 'identyfikatory styli są unikalne');
+assert.equal(new Set(HOME_SLIDER_STYLES.map((style) => style.label)).size, 10, 'etykiety styli są unikalne');
+for (const id of ['panorama', 'poster', 'cards', 'spotlight', 'split', 'band', 'sheet', 'frame', 'corner', 'columns']) {
+  assert.ok(HOME_SLIDER_STYLES.some((style) => style.id === id), `brak stylu ${id}`);
+}
+const featuresCss = readFileSync(new URL('../css/features.css', import.meta.url), 'utf8');
+for (const style of HOME_SLIDER_STYLES) {
+  assert.ok(featuresCss.includes(`.home-slider__slide--${style.id}`), `brak reguły CSS dla stylu ${style.id}`);
+}
 assert.equal(slides.length, 13);
 assert.deepEqual(
   slides.slice(0, featured.length).map((event) => event.slug),
