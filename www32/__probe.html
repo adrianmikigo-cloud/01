@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pl"><head><meta charset="utf-8"><title>probe</title></head>
+<body><p id="out">ładowanie…</p>
+<script>
+(async () => {
+  const existing = 'assets/generated/boards/mikolajki-dla-dzieci-zabagno-i-swarozyn-2026-4k-left.jpg';
+  const missing = 'assets/generated/boards/filmowe-soboty-w-bibliotece-grudzien-2026-4k-left.jpg';
+  const probe = async (url, method) => {
+    try {
+      const res = await fetch(url, { method });
+      return `${method} ${res.status} ok=${res.ok}`;
+    } catch (error) {
+      return `${method} ERR ${error.name}`;
+    }
+  };
+  const rows = [
+    await probe(existing, 'GET'),
+    await probe(existing, 'HEAD'),
+    await probe(missing, 'GET'),
+    await probe(missing, 'HEAD')
+  ];
+  document.getElementById('out').textContent = rows.join(' | ');
+})();
+</script>
+</body></html>
