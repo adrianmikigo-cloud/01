@@ -91,6 +91,30 @@ const listing = calendarLinks(`<a href="/wydarzenie/test/"></a><a href="/wydarze
   <a href="https://example.org/wydarzenie/obce/">Obce</a><a rel="next" href="/kalendarz-wydarzen/page/2/">Dalej</a>`,base);
 assert.deepEqual([...listing.events], [[base, 'Spektakl']]);
 assert.equal(listing.next, 'https://kociewie24.eu/kalendarz-wydarzen/page/2/');
+const genericCalendar = `<main>
+  <a href="/wydarzenia/10062/cysterski-jarmark-bozonarodzeniowy-2026">Cysterski Jarmark</a>
+  <a href="/wydarzenia/10139/urodziny">Urodziny</a>
+  <a href="/aktualnosci/komunikat">Komunikat gminy</a>
+  <a href="/wydarzenia/lista/strona/2?limit=15">Zobacz więcej</a>
+</main>`;
+const generic = calendarLinks(genericCalendar, 'https://czarna-woda.pl/wydarzenia/lista', {
+  eventPathPattern: '^/wydarzenia/\\d+/[^/]+$',
+  nextPathPattern: '^/wydarzenia/lista/strona/\\d+/?$',
+});
+assert.deepEqual([...generic.events.keys()], [
+  'https://czarna-woda.pl/wydarzenia/10062/cysterski-jarmark-bozonarodzeniowy-2026',
+  'https://czarna-woda.pl/wydarzenia/10139/urodziny',
+]);
+assert.equal(generic.next, 'https://czarna-woda.pl/wydarzenia/lista/strona/2?limit=15');
+const starogard = calendarLinks('<a href="/kalendarz-wydarzen/6960-dzien-seniora.html">Dzień Seniora</a><a href="/aktualnosci/6960-dzien-seniora.html">nie event</a>', 'https://starogard.pl/kalendarz-wydarzen/?view=list', { eventPathPattern: '^/kalendarz-wydarzen/[^/]+\\.html$' });
+assert.equal(starogard.events.size, 1);
+assert.equal([...starogard.events.keys()][0], 'https://starogard.pl/kalendarz-wydarzen/6960-dzien-seniora.html');
+const pelplin = calendarLinks('<a href="/wydarzenia/10062/cysterski-jarmark-bozonarodzeniowy-2026">Cysterski Jarmark 2026</a><a href="https://outside.example/wydarzenia/9/outside">Obce</a><a href="/wydarzenia/strona/2">Następny</a>', 'https://pelplin.pl/wydarzenia', { eventPathPattern: '^/wydarzenia/\\d+/[^/]+$', nextPathPattern: '^/wydarzenia/strona/\\d+/?$' });
+assert.equal(pelplin.events.size, 1);
+assert.equal(pelplin.next, 'https://pelplin.pl/wydarzenia/strona/2');
+const gmina = calendarLinks('<a href="/kalendarz-wydarzen/turniej.html">Turniej</a><a href="/kalendarz-wydarzen/strona-2/?date_start=2026">Kliknij aby przejść do następnej strony.</a>', 'https://gmina-tczew.pl/kalendarz-wydarzen/', { eventPathPattern: '^/kalendarz-wydarzen/[^/]+\\.html$', nextPathPattern: '^/kalendarz-wydarzen/strona-\\d+/?$' });
+assert.equal(gmina.events.size, 1);
+assert.equal(gmina.next, 'https://gmina-tczew.pl/kalendarz-wydarzen/strona-2/?date_start=2026');
 
 const originalFetch = globalThis.fetch;
 const requests = [];
@@ -139,4 +163,4 @@ try {
   await rm(tempDir, { recursive: true, force: true });
 }
 
-console.log('OK: RSS/iCal parsing, robots rules, same-host fetch, private inbox and manual-review-only flow.');
+console.log('OK: RSS/iCal + configurable calendars, robots rules, same-host fetch, private inbox and manual-review-only flow.');

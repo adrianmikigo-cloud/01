@@ -30,12 +30,14 @@ przez `js/core/data.js`. Nie ma backendu, bazy danych ani panelu logowania.
 - Starogardzkie Centrum Kultury — https://sck.starogard.pl/wydarzenia/
 - Kociewie24.eu (LOT Kociewie) — https://kociewie24.eu/kalendarz-wydarzen/
 - GOKiS Grodzisko Owidz — https://owidz.pl/wydarzenia/ (+ iCal)
-- Urząd Miasta Starogard Gdański — https://starogard.pl/
+- Urząd Miasta Starogard Gdański — https://starogard.pl/kalendarz-wydarzen/?view=list
 - OSiR Starogard Gdański — https://osir.starogard.pl/
 - Miejski Ośrodek Kultury w Pelplinie — https://mok.pelplin.pl/ (+ RSS)
-- Gmina Czarna Woda — https://czarnawoda.pl/
+- Gmina Czarna Woda — https://czarna-woda.pl/wydarzenia/lista
 - SKS Kociewskie Diabły — https://kociewskiediable.pl/
 - Gmina Skarszewy — https://skarszewy.pl/
+- Urząd Gminy Tczew — https://gmina-tczew.pl/kalendarz-wydarzen/
+- Gmina Pelplin — https://pelplin.pl/wydarzenia
 - Gmina Gniew — https://gniew.pl/
 
 ## Źródła ograniczone
@@ -63,15 +65,16 @@ npm run moderation --prefix www32/scripts
 # wybierz źródło albo wpisz slug/link i naciśnij Uruchom scraper
 ```
 
-- Kalendarz: do 5 stron po linkach „następna”. Wszystkie adaptery: do 50 różnych stron szczegółowych na źródło. Parser sprawdza HTML, JSON-LD i metadane. Nie uruchamia JavaScriptu. Braki w trybie pojedynczego wydarzenia uzupełnia z istniejącego wpisu.
+- Kalendarz: do 5 stron po linkach „następna”; wzorce adresów listy, wydarzeń i paginacji są określone per źródło. Wszystkie adaptery: do 50 różnych stron szczegółowych na źródło. Parser sprawdza HTML, JSON-LD i metadane. Nie uruchamia JavaScriptu. Braki w trybie pojedynczego wydarzenia uzupełnia z istniejącego wpisu.
 - `images`: do 12 linków HTTPS na wydarzenie. Tylko w trybie `event` scraper pobiera też pliki z hosta źródła do `images/` obok JSON. `downloads` wskazuje plik lub powód pominięcia, `detailError` — problem z odczytem strony. Grafiki z innych domen pozostają linkami.
 - W `#/moderacja` rozwiń **Grafiki ze źródła**. Sprawdź treść i prawa do wykorzystania plików przed ręcznym dodaniem ich do galerii. Ręcznie zmienione pola są oznaczane i zachowywane przy ponownym imporcie tej samej kolejki w tej przeglądarce.
 
 ## Ograniczenia
 
-- Dane główne są migawką; scraper zbiera wyłącznie kanały jawnie skonfigurowane w `sources.json` (obecnie Kociewie24, iCal Owidz i RSS MOK Pelplin).
+- Dane główne są migawką; scraper zbiera wyłącznie kanały jawnie skonfigurowane w `sources.json` (obecnie: Kociewie24, SCK Starogard, UM Starogard, GOKiS Owidz, MOK Pelplin, Gmina Pelplin, Gmina Tczew i Czarna Woda).
 - Scraper można uruchomić przyciskiem w panelu działającym przez lokalny serwer albo w przeglądarce GitHub: repozytorium → Actions → Scrape event feeds → Run workflow. Po zakończeniu pobierz artefakt `scrape-inbox-latest` i rozpakuj `latest.json`. Alternatywnie lokalnie: `node www32/scripts/scrape-feeds.mjs`; dla jednego źródła dodaj `--source owidz` lub `--source mok-pelplin`.
 - Kandydaci zapisują się do `www32/data/scrape-inbox/latest.json`, katalog jest ignorowany przez Git i nie trafia do Pages. W panelu Admin zaimportuj plik, oznacz kandydatów jako zaakceptowanych do dalszej redakcji lub odrzuconych i wyeksportuj zaakceptowaną listę. Decyzje są lokalne dla przeglądarki; zaakceptowanie nie publikuje wpisu. Każdy kandydat wymaga kontroli daty, miejsca, źródła i deduplikacji przed przygotowaniem pełnego rekordu `events.json`.
+- Aktywne źródła HTML dodane po weryfikacji kalendarzy i reguł `robots.txt`: SCK i UM Starogard, Urząd Gminy Tczew, Gmina Pelplin oraz Czarna Woda. KCK Pelplin, CKIBP Gniew i CKiS Tczew pozostają na razie nieaktywne: strony nie udostępniają listy linków w statycznym HTML lub automatyczny dostęp był niedostępny; nie uruchamiamy obchodzenia blokad.
 - Scraper sprawdza `robots.txt`, ogranicza zapytania do HTTPS i hosta danego źródła, ma timeout oraz limit odpowiedzi 4 MiB. Nie omija WAF, nie pobiera stron blokujących automatyczny dostęp i nie publikuje danych automatycznie.
 - Parsery można testować offline: `node www32/scripts/test-scrape-feeds.mjs`.
 - Panel redakcyjny zapisuje szkice w `localStorage` — nie publikuje ich.

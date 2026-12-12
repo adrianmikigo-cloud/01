@@ -14,16 +14,24 @@ function absolute(value, base) {
   } catch { return ''; }
 }
 
-export function calendarLinks(html, base) {
+export function calendarLinks(html, base, options = {}) {
   const { document } = parseHTML(html);
   const events = new Map();
   let next = '';
+  let eventMatcher;
+  let nextMatcher;
+  try { eventMatcher = new RegExp(options.eventPathPattern || '^/wydarzenie/[^/]+/?$'); } catch { eventMatcher = /^\/wydarzenie\/[^/]+\/?$/; }
+  try { nextMatcher = options.nextPathPattern ? new RegExp(options.nextPathPattern) : null; } catch { nextMatcher = null; }
   for (const anchor of document.querySelectorAll('a[href]')) {
     const url = absolute(anchor.getAttribute('href'), base);
     if (!url || new URL(url).origin !== new URL(base).origin) continue;
     const { pathname } = new URL(url);
-    if (/^\/kalendarz-wydarzen\/page\/\d+\/?$/.test(pathname) && anchor.matches('[rel=next], .next')) next = url;
-    if (!/^\/wydarzenie\/[^/]+\/?$/.test(pathname)) continue;
+    const nextText = clean(anchor.textContent);
+    const nextLink = anchor.matches('[rel=next], .next, [aria-label*=\"następ\" i], [title*=\"następ\" i]')
+      || /^(?:następ\w*|zobacz więcej|więcej wydarzeń)$/i.test(nextText)
+      || /\b(?:następ\w*\s+(?:stron\w*|wydarzen\w*|miesiąc\w*)|zobacz więcej|więcej wydarzeń)\b/i.test(nextText);
+    if (nextLink && (nextMatcher ? nextMatcher.test(pathname) : /^\/kalendarz-wydarzen\/page\/\d+\/?$/.test(pathname))) next = url;
+    if (!eventMatcher.test(pathname)) continue;
     const title = clean(anchor.getAttribute('title') || anchor.textContent || anchor.querySelector('img')?.getAttribute('alt'));
     if (!events.has(url) || !events.get(url)) events.set(url, title);
   }

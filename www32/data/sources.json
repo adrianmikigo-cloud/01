@@ -7,15 +7,23 @@
     "mandatory": true,
     "city": "Starogard Gdański",
     "type": "Instytucja kultury",
-    "method": "HTML (WordPress / wydarzenia)",
-    "robotsTxtStatus": "Dozwolone (/wydarzenia/ publicznie indeksowalne, Disallow wyłącznie dla /wp-admin/)",
+    "method": "HTML (WordPress /wydarzenia/ → karty wydarzeń + strony szczegółowe)",
+    "robotsTxtStatus": "Dozwolone; robots.txt blokuje obszary administracyjne, logi i koszyk sklepu.",
     "status": "active",
     "lastVerified": "2026-11-29T17:40:00Z",
-    "notes": "Oficjalny repertuar Sali „Sokół”, Galerii A oraz miejskich wydarzeń plenerowych w Starogardzie Gdańskim.",
+    "notes": "Oficjalny repertuar Sali „Sokół”, Galerii A i wydarzeń plenerowych. Strona listy linkuje bezpośrednio do opisów wydarzeń z plakatami i informacją o biletach.",
     "coverage": "Starogard Gdański: Sala „Sokół”, Kino Sokół, Galeria A, wydarzenia plenerowe",
     "eventTypes": "koncerty, teatr, wystawy, kino, jarmarki",
     "lastChecked": "2026-12-01T09:20:00+01:00",
-    "reliability": "wysoka"
+    "reliability": "wysoka",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://sck.starogard.pl/wydarzenia/",
+      "eventPathPattern": "^/wydarzenia/[^/]+/$",
+      "requiresManualReview": true,
+      "robotsCheckedAt": "2026-12-12"
+    }
   },
   {
     "id": "kociewie24",
@@ -75,15 +83,23 @@
     "mandatory": true,
     "city": "Starogard Gdański",
     "type": "Samorząd miejski",
-    "method": "HTML (?view=list)",
-    "robotsTxtStatus": "Dozwolone (publiczny kalendarz miejski)",
+    "method": "HTML (?view=list → strony szczegółowe .html)",
+    "robotsTxtStatus": "Dozwolone; robots.txt wyklucza wyszukiwarkę wewnętrzną, XML i parametry dostępności; kalendarz jest dozwolony.",
     "status": "active",
     "lastVerified": "2026-11-29T17:47:00Z",
-    "notes": "Oficjalny kalendarz miejski obejmujący MBP im. ks. B. Sychty, ODK SM „Kociewie”, Teatr Medium, Teatr Kuźnia Bracka, SCK i OSiR.",
+    "notes": "Oficjalny kalendarz miejski. Zbiera wydarzenia instytucji miejskich (m.in. MBP, SCK, ODK i OSiR) i linkuje do opisów.",
     "coverage": "Starogard Gdański i instytucje miejskie",
     "eventTypes": "kalendarz miejski, kultura, sport, społeczność",
     "lastChecked": "2026-11-29T17:47:00+01:00",
-    "reliability": "wysoka"
+    "reliability": "wysoka",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://starogard.pl/kalendarz-wydarzen/?view=list",
+      "eventPathPattern": "^/kalendarz-wydarzen/[^/]+\\.html$",
+      "requiresManualReview": true,
+      "robotsCheckedAt": "2026-12-12"
+    }
   },
   {
     "id": "osir-starogard",
@@ -131,6 +147,33 @@
     }
   },
   {
+    "id": "um-pelplin",
+    "name": "Miasto i Gmina Pelplin – Kalendarz wydarzeń",
+    "url": "https://pelplin.pl/wydarzenia",
+    "homeUrl": "https://pelplin.pl/",
+    "mandatory": false,
+    "city": "Pelplin i gmina Pelplin",
+    "type": "Samorząd miejski",
+    "method": "HTML (IDCOM JST /wydarzenia → strony szczegółowe)",
+    "robotsTxtStatus": "Publiczny kalendarz i strony wydarzeń są dostępne; ograniczenia robots.txt dotyczą m.in. panelu administracyjnego. Scraper pobiera wyłącznie dozwolone strony i respektuje reguły.",
+    "status": "active",
+    "lastVerified": "2026-12-12T00:00:00Z",
+    "notes": "Oficjalny, kategoryzowany kalendarz miejski z osobnymi stronami wydarzeń, opisami, datami i grafikami; dodany jako źródło pierwotne uzupełniające RSS MOK Pelplin.",
+    "coverage": "Pelplin i gmina Pelplin",
+    "eventTypes": "koncerty, kultura, festyny, sport, kino, teatr, uroczystości",
+    "lastChecked": "2026-12-12T00:00:00+01:00",
+    "reliability": "wysoka",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://pelplin.pl/wydarzenia",
+      "eventPathPattern": "^/wydarzenia/\\d+/[^/]+$",
+      "nextPathPattern": "^/wydarzenia/strona/\\d+/?$",
+      "requiresManualReview": true,
+      "robotsCheckedAt": "2026-12-12"
+    }
+  },
+  {
     "id": "czarna-woda",
     "name": "Urząd Miejski i Świetlica „Kulturalni” w Czarnej Wodzie",
     "url": "https://czarna-woda.pl/",
@@ -138,15 +181,24 @@
     "mandatory": false,
     "city": "Czarna Woda",
     "type": "Samorząd i kultura gminna",
-    "method": "HTML (kalendarz IDCOM JST /wydarzenia/)",
-    "robotsTxtStatus": "Dozwolone",
+    "method": "HTML (IDCOM JST /wydarzenia/lista → karty i strony szczegółowe)",
+    "robotsTxtStatus": "Kalendarz publiczny; robots.txt blokuje /wp-admin/ oraz wymienia odrębne reguły dla znanych botów. Scraper używa identyfikującego User-Agent i respektuje reguły.",
     "status": "active",
     "lastVerified": "2026-11-29T17:43:00Z",
-    "notes": "Publikuje kalendarz wydarzeń kulturalnych, kiermaszów i koncertów świątecznych z dokładnymi godzinami.",
+    "notes": "Oficjalny kalendarz gminny z kategoriami, plakatami, datami i stronami szczegółowymi; lista jest paginowana (15 wpisów na stronę).",
     "coverage": "Gmina Czarna Woda",
     "eventTypes": "jarmarki, kiermasze, koncerty, wydarzenia gminne",
     "lastChecked": "2026-11-29T17:43:00+01:00",
-    "reliability": "wysoka"
+    "reliability": "wysoka",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://czarna-woda.pl/wydarzenia/lista",
+      "eventPathPattern": "^/wydarzenia/\\d+/[^/]+$",
+      "nextPathPattern": "^/wydarzenia/lista/strona/\\d+/?$",
+      "requiresManualReview": true,
+      "robotsCheckedAt": "2026-12-12"
+    }
   },
   {
     "id": "sks-kociewskie-diably",
@@ -201,6 +253,33 @@
     "eventTypes": "jarmarki, turnieje rycerskie, koncerty",
     "lastChecked": "2026-11-29T17:40:00+01:00",
     "reliability": "średnia (syndykacja)"
+  },
+  {
+    "id": "gmina-tczew",
+    "name": "Urząd Gminy Tczew – Kalendarz wydarzeń",
+    "url": "https://gmina-tczew.pl/kalendarz-wydarzen/",
+    "homeUrl": "https://gmina-tczew.pl/",
+    "mandatory": false,
+    "city": "Gmina Tczew (wiejska)",
+    "type": "Samorząd gminny",
+    "method": "HTML (IDCOM JST /kalendarz-wydarzen/ → strony szczegółowe)",
+    "robotsTxtStatus": "Dozwolone; robots.txt wyklucza wyszukiwarkę wewnętrzną, XML i parametry dostępności, nie kalendarz.",
+    "status": "active",
+    "lastVerified": "2026-12-12T00:00:00Z",
+    "notes": "Oficjalny kalendarz wydarzeń kulturalnych, sportowych i sołeckich. Karty zawierają godziny, plakaty i linki do szczegółowych opisów; kolejne strony kalendarza są pobierane z limitem.",
+    "coverage": "Gmina wiejska Tczew",
+    "eventTypes": "festyny, wydarzenia sołeckie, sport, kultura, spotkania",
+    "lastChecked": "2026-12-12T00:00:00+01:00",
+    "reliability": "wysoka",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://gmina-tczew.pl/kalendarz-wydarzen/",
+      "eventPathPattern": "^/kalendarz-wydarzen/[^/]+\\.html$",
+      "nextPathPattern": "^/kalendarz-wydarzen/strona-\\d+/?$",
+      "requiresManualReview": true,
+      "robotsCheckedAt": "2026-12-12"
+    }
   },
   {
     "id": "ograniczone-zrodla-zewnetrzne",

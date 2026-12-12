@@ -11,7 +11,7 @@ import { fileURLToPath, pathToFileURL } from 'node:url';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
-const USER_AGENT = 'KociewieLiveEventIndexer/1.0 (+https://adrianmikigo-cloud.github.io/01/www32/; contact via portal)';
+const USER_AGENT = 'KociewieLive/1.0 (+https://adrianmikigo-cloud.github.io/01/www32/; contact via portal)';
 const MAX_BYTES = 4 * 1024 * 1024;
 const REQUEST_TIMEOUT_MS = 12_000;
 const HOST_DELAY_MS = 1_000;
@@ -293,7 +293,7 @@ async function calendarCandidates(source, context) {
   while (url && !visited.has(url) && visited.size < 5 && links.size < 50) {
     visited.add(url);
     const { html, base } = await fetchSameHost(url, context, 'html');
-    const { events, next } = calendarLinks(html, base);
+    const { events, next } = calendarLinks(html, base, source.scrape);
     for (const [link, title] of events) links.set(link, title || links.get(link));
     url = next;
   }
