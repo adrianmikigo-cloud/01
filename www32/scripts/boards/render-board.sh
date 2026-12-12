@@ -95,7 +95,7 @@ if [[ "$variant" == "panel" ]]; then
     -font DejaVu-Sans-Bold -pointsize $(px 24) -fill '#14201b' \
     -annotate +$(px 72)+$(px 756) "$date_line" \
     -font DejaVu-Serif-Bold -pointsize $(px 30) -fill '#14201b' \
-    -annotate +$(px 72)+$(px 792) "$hours" \
+    -annotate +$(px 72)+$(px 792) "${hours:+$hours  ·  }$venue" \
     "${out}.tmp.jpg"
   if [[ -n "$badge" ]]; then
     convert "${out}.tmp.jpg" -fill '#14201b' -stroke none \
@@ -126,11 +126,13 @@ else
     -stroke '#0a1310' -strokewidth $(px 1)
     -font DejaVu-Sans-Bold -pointsize $(px 26) -fill '#f2e6cd'
     -annotate +$(px 72)+$(px 478) "$date_line"
-    -font DejaVu-Serif-Bold -pointsize $(px 34) -fill '#e0bd7c'
-    -annotate +$(px 72)+$(px 526) "$hours"
-    -font DejaVu-Sans -pointsize $(px 24) -fill '#dfe6dd'
-    -annotate +$(px 72)+$(px 574) "$venue"
   )
+  if [[ -n "$hours" ]]; then
+    args+=(-font DejaVu-Serif-Bold -pointsize $(px 34) -fill '#e0bd7c'
+      -annotate +$(px 72)+$(px 526) "$hours")
+  fi
+  args+=(-font DejaVu-Sans -pointsize $(px 24) -fill '#dfe6dd'
+    -annotate +$(px 72)+$(px 574) "$venue")
   convert "${args[@]}" "${out}.sub.jpg" "${out}.tmp.jpg"
   if [[ -n "$badge" ]]; then
     convert "${out}.tmp.jpg" -fill '#e0bd7c' -stroke none \
