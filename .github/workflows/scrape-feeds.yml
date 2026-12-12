@@ -22,6 +22,9 @@ on:
           - um-pelplin
           - gmina-tczew
           - czarna-woda
+          - galeria-neptun
+          - biletyna-starogard
+          - biletyna-tczew
 
 permissions:
   contents: read
