@@ -131,6 +131,7 @@ function asideMarkup(event, config) {
   const isFav = getFavorites().includes(event.slug);
   const planned = getWeekendPlan().includes(event.slug);
   const freshness = freshnessInfo(event);
+  const poster = event.image?.jpg?.includes('/posters/') ? event.image : null;
   const dateLine =
     event.endDate && event.endDate !== event.startDate
       ? formatDateRange(event.startDate, event.endDate)
@@ -196,6 +197,11 @@ function asideMarkup(event, config) {
       </button>
       <button type="button" class="btn ${planned ? 'btn--primary' : 'btn--outline'} btn--block" data-plan="${esc(event.slug)}" aria-pressed="${planned}">${icon(planned ? 'calendar-x' : 'calendar-plus')} <span data-plan-label>${planned ? 'W planie weekendowym' : 'Dodaj do planu weekendowego'}</span></button>
       <div class="feature-actions">
+        ${
+          poster
+            ? `<a class="btn btn--outline btn--sm" href="${esc(poster.jpg)}" download>${icon('download')} Pobierz plakat (JPG)</a>`
+            : ''
+        }
         <button class="btn btn--outline btn--sm" type="button" data-download-event-ics>${icon('download')} Pobierz .ics</button>
         <a class="btn btn--ghost btn--sm" href="${esc(googleCalendarUrl(event))}" target="_blank" rel="noopener noreferrer">${icon('calendar-plus')} Google Calendar</a>
       </div>
