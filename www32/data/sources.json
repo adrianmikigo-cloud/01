@@ -310,6 +310,58 @@
     }
   },
   {
+    "id": "biletyna-starogard",
+    "name": "Biletyna – wydarzenia w Starogardzie Gdańskim",
+    "url": "https://biletyna.pl/Starogard-Gdanski",
+    "homeUrl": "https://biletyna.pl/",
+    "mandatory": false,
+    "city": "Starogard Gdański",
+    "type": "Prywatny serwis biletowy i agregator wydarzeń",
+    "method": "HTML (lista wydarzeń miejskich → strony wydarzeń i sprzedaży)",
+    "robotsTxtStatus": "Publiczne strony miasta i wydarzeń dozwolone; robots.txt blokuje m.in. /event/view/, którego scraper nie odwiedza.",
+    "status": "active",
+    "lastVerified": "2026-12-12T00:00:00Z",
+    "notes": "Aktualizowana lista biletowanych wydarzeń z terminami i miejscami (m.in. koncerty, teatr i kabaret). Przykładowe pozycje z sezonu 2026/2027 są linkowane do opisów wydarzeń; traktować jako uzupełnienie innych źródeł i ręcznie deduplikować.",
+    "coverage": "Wydarzenia biletowane w Starogardzie Gdańskim",
+    "eventTypes": "koncerty, spektakle, kabaret, stand-up, wydarzenia dla dzieci",
+    "lastChecked": "2026-12-12T00:00:00+01:00",
+    "reliability": "średnia (serwis sprzedażowy; weryfikować organizatora, miejsce i termin)",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://biletyna.pl/Starogard-Gdanski",
+      "eventPathPattern": "^/(?:kabaret|koncert|spektakl|stand-up|cyrk|dla-dzieci|festiwal|film|sport|wystawa|targi|inne)/[^/]+(?:/[^/]+)*/Starogard-Gdanski/?$",
+      "requiresManualReview": true,
+      "robotsCheckedAt": "2026-12-12"
+    }
+  },
+  {
+    "id": "biletyna-tczew",
+    "name": "Biletyna – wydarzenia w Tczewie",
+    "url": "https://biletyna.pl/Tczew",
+    "homeUrl": "https://biletyna.pl/",
+    "mandatory": false,
+    "city": "Tczew",
+    "type": "Prywatny serwis biletowy i agregator wydarzeń",
+    "method": "HTML (lista wydarzeń miejskich → strony wydarzeń i sprzedaży)",
+    "robotsTxtStatus": "Publiczne strony miasta i wydarzeń dozwolone; robots.txt blokuje m.in. /event/view/, którego scraper nie odwiedza.",
+    "status": "active",
+    "lastVerified": "2026-12-12T00:00:00Z",
+    "notes": "Aktualizowana lista biletowanych wydarzeń z terminami i miejscami (m.in. koncerty, teatr i kabaret). Serwis pokazuje także wydarzenia z okolicy; reguła ścieżki ogranicza pobieranie do stron oznaczonych jako Tczew, a redakcja ręcznie sprawdza miejsce i deduplikuje wpisy.",
+    "coverage": "Wydarzenia biletowane w Tczewie",
+    "eventTypes": "koncerty, spektakle, kabaret, stand-up, wydarzenia dla dzieci",
+    "lastChecked": "2026-12-12T00:00:00+01:00",
+    "reliability": "średnia (serwis sprzedażowy; weryfikować organizatora, miejsce i termin)",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://biletyna.pl/Tczew",
+      "eventPathPattern": "^/(?:kabaret|koncert|spektakl|stand-up|cyrk|dla-dzieci|festiwal|film|sport|wystawa|targi|inne)/[^/]+(?:/[^/]+)*/Tczew/?$",
+      "requiresManualReview": true,
+      "robotsCheckedAt": "2026-12-12"
+    }
+  },
+  {
     "id": "ograniczone-zrodla-zewnetrzne",
     "name": "CKiS Tczew / Fabryka Sztuk Tczew / CK Świecie / UM Skórcz (monitoring pośredni)",
     "url": "https://ckis.tczew.pl/",
