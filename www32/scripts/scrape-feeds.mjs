@@ -13,6 +13,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
 const USER_AGENT = 'KociewieLive/1.0 (+https://adrianmikigo-cloud.github.io/01/www32/; contact via portal)';
 const MAX_BYTES = 4 * 1024 * 1024;
+const MAX_IMAGE_DOWNLOADS_PER_EVENT = 3;
 const REQUEST_TIMEOUT_MS = 12_000;
 const HOST_DELAY_MS = 1_000;
 
@@ -301,14 +302,29 @@ async function calendarCandidates(source, context) {
   return [...links].slice(0, 50).map(([url, title]) => makeCandidate({ source, title, url }));
 }
 
+function imageFileStem(candidate) {
+  const pathPart = (() => {
+    try { return new URL(candidate.sourceUrl).pathname; } catch { return ''; }
+  })();
+  return String(candidate.eventSlug || `${candidate.sourceId}-${pathPart || candidate.title}`)
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .replace(/ł/g, 'l')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, '-')
+    .replace(/^-+|-+$/g, '')
+    .slice(0, 120) || 'event';
+}
+
 async function downloadGallery(candidate, context, out) {
   const dir = path.join(path.dirname(out), 'images');
   await mkdir(dir, { recursive: true });
   candidate.downloads = [];
-  for (const [index, url] of candidate.images.entries()) {
+  const stem = imageFileStem(candidate);
+  for (const [index, url] of candidate.images.slice(0, MAX_IMAGE_DOWNLOADS_PER_EVENT).entries()) {
     try {
       const { bytes, ext } = await fetchSameHost(url, context, 'image');
-      const file = `${candidate.eventSlug}-${index + 1}.${ext}`;
+      const file = `${stem}-${index + 1}.${ext}`;
       await writeFile(path.join(dir, file), bytes);
       candidate.downloads.push({ url, file: `images/${file}` });
     } catch (error) {
@@ -348,7 +364,9 @@ async function scrapeSource(source, hostLastRequest, event, out) {
         if (key === 'endTime' && item.endDate && details.endDate !== item.endDate) continue;
         if (value && (!item[key] || (key === 'description' && value.length > item.description.length))) item[key] = value;
       }
-      if (event) await downloadGallery(item, context, out);
+      // Pobierz kilka najlepszych obrazów także przy imporcie całego kanału,
+      // aby plakaty były dołączone do artefaktu razem z kolejką moderacji.
+      await downloadGallery(item, context, out);
     } catch (error) {
       item.detailError = error.message;
       console.warn(`! ${item.sourceUrl}: ${error.message}`);

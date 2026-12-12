@@ -139,9 +139,11 @@ try {
   globalThis.fetch = async (url) => {
     const requested = new URL(url);
     requests.push(requested.href);
-    if (requested.pathname === '/robots.txt') return new Response('User-agent: *\\nAllow: /\\n', { status: 200 });
+    if (requested.pathname === '/robots.txt') return new Response(['User-agent: *', 'Disallow: /foto.webp', ''].join(String.fromCharCode(10)), { status: 200 });
     if (requested.searchParams.get('ical') === '1') return new Response(ics, { status: 200, headers: { 'content-type': 'text/calendar' } });
     if (requested.pathname === '/wydarzenia/festiwal-2027/') return new Response(page);
+    if (requested.pathname === '/poster.jpg') return new Response('poster', { headers: { 'content-type': 'image/jpeg' } });
+    if (requested.pathname === '/wydarzenia/festiwal-2027/full.png') return new Response('full image', { headers: { 'content-type': 'image/png' } });
     if (requested.pathname === '/wydarzenia/koncert/') return Response.redirect('https://example.org/');
     throw new Error(`Unexpected test request: ${requested.href}`);
   };
@@ -155,8 +157,13 @@ try {
   assert.equal(inbox.candidates[0].images.length, 3);
   assert.equal(inbox.candidates[0].publishedAt, '2026-12-10T10:00:00.000Z');
   assert.match(inbox.candidates[1].detailError, /poza/);
-  assert.equal(requests.length, 4);
+  assert.equal(requests.length, 6);
   assert.ok(requests.every((url) => new URL(url).hostname === 'owidz.pl'));
+  const feedDownloads = inbox.candidates[0].downloads;
+  assert.equal(feedDownloads.length, 3);
+  assert.equal(await readFile(path.join(tempDir, feedDownloads[0].file), 'utf8'), 'poster');
+  assert.match(feedDownloads[1].error, /robots/);
+  assert.equal(await readFile(path.join(tempDir, feedDownloads[2].file), 'utf8'), 'full image');
   const slug = 'nie-tylko-przemyk-spektakl-w-tczewie-2026';
   globalThis.fetch = async url => {
     assert.equal(url.origin, 'https://kociewie24.eu');
