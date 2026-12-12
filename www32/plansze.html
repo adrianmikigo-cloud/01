@@ -138,9 +138,15 @@
       const upper = (s) => s.toLocaleUpperCase('pl-PL');
 
       async function exists(url) {
+        // HEAD na GitHub Pages nie odróżnia istniejącego pliku od brakującego
+        // (zwraca 200 także dla ścieżki bez pliku), więc sprawdzamy nagłówkiem
+        // odpowiedzi i od razu przerywamy pobieranie treści.
         try {
-          const res = await fetch(url, { method: 'HEAD' });
-          return res.ok;
+          const ctrl = new AbortController();
+          const res = await fetch(url, { signal: ctrl.signal });
+          const ok = res.ok;
+          ctrl.abort();
+          return ok;
         } catch { return false; }
       }
 

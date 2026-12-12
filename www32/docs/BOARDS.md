@@ -68,7 +68,7 @@ scripts/boards/render-board.sh \
   --hours   "18:00" \
   --venue   "Sala widowiskowa CKiS" \
   --badge   "WSTĘP WOLNY" \
-  --out     assets/generated/boards/koncert-sylwestrowy-4k-left.jpg
+  --out     assets/generated/boards/koncert-sylwestrowy-san-remo-na-bis-tczew-2026-4k-left.jpg
 ```
 
 Warianty: `--variant left` (domyślny) lub `--variant panel`.
@@ -78,6 +78,10 @@ W wariancie „lewa kolumna” tytuł dzielimy znakiem `|` na linie (1.–3.), a
 Rozmiar można nadpisać zmiennymi `W` i `H` (domyślnie 3840×2880).
 
 ## Publikacja
+
+Nazwa pliku musi odpowiadać `slugowi` wydarzenia w `data/events.json`
+(`<slug>-4k-left.jpg`, opcjonalnie `<slug>-4k-panel.jpg`) — strona plansz
+wykrywa pliki właśnie po tej nazwie.
 
 Plansze są zwykłymi plikami statycznymi w katalogu `assets/generated/boards/`, więc
 trafiają na GitHub Pages bez dodatkowego kroku (builder artefaktu kopiuje cały

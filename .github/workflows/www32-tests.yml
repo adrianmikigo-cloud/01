@@ -48,3 +48,7 @@ jobs:
       - name: Contract tests (dane, warianty obrazów)
         working-directory: www32
         run: node scripts/check-data.mjs && node scripts/check-variants.mjs && node scripts/test-image-variants.mjs
+
+      - name: Plansze 4K — nazwy plików vs slugi wydarzeń
+        working-directory: www32
+        run: node scripts/check-boards.mjs
