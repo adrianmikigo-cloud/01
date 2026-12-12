@@ -52,3 +52,7 @@ jobs:
       - name: Plansze 4K — nazwy plików vs slugi wydarzeń
         working-directory: www32
         run: node scripts/check-boards.mjs
+
+      - name: Plansze 4K — indeks data/boards.json jest aktualny
+        working-directory: www32
+        run: node scripts/boards-index.mjs --check

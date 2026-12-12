@@ -80,8 +80,11 @@ Rozmiar można nadpisać zmiennymi `W` i `H` (domyślnie 3840×2880).
 ## Publikacja
 
 Nazwa pliku musi odpowiadać `slugowi` wydarzenia w `data/events.json`
-(`<slug>-4k-left.jpg`, opcjonalnie `<slug>-4k-panel.jpg`) — strona plansz
-wykrywa pliki właśnie po tej nazwie.
+(`<slug>-4k-left.jpg`, opcjonalnie `<slug>-4k-panel.jpg`). Strona plansz nie
+sprawdza plików przez HTTP — GitHub Pages odpowiada 200 także dla nieistniejącej
+ścieżki — dlatego wykorzystanie planszy określa indeks `data/boards.json`
+(generowany przez `node scripts/boards-index.mjs`; test CI pilnuje jego
+aktualności).
 
 Plansze są zwykłymi plikami statycznymi w katalogu `assets/generated/boards/`, więc
 trafiają na GitHub Pages bez dodatkowego kroku (builder artefaktu kopiuje cały
