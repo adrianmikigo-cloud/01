@@ -156,7 +156,7 @@
 .home-slider__slide { position: relative; display: grid; min-height: clamp(360px, 45vw, 590px); isolation: isolate; }
 .home-slider__photo { position: absolute; z-index: -2; inset: 0; overflow: hidden; }
 .home-slider__photo picture, .home-slider__photo img { display: block; width: 100%; height: 100%; }
-.home-slider__photo img { object-fit: cover; transition: transform 700ms cubic-bezier(.2,.7,.2,1); }
+.home-slider__photo img { object-fit: cover; object-position: center; transition: transform 700ms cubic-bezier(.2,.7,.2,1); }
 .home-slider__stage:hover .home-slider__photo img { transform: scale(1.025); }
 .home-slider__copy { align-self: end; display: grid; justify-items: start; gap: 0.75rem; width: min(760px, 76%); padding: clamp(1.5rem, 5vw, 4.5rem); color: #fff; }
 .home-slider__slide--panorama::after { position: absolute; z-index: -1; inset: 0; content: ''; background: linear-gradient(90deg, rgb(4 7 13 / 88%) 0%, rgb(4 7 13 / 66%) 42%, rgb(4 7 13 / 8%) 100%), linear-gradient(0deg, rgb(4 7 13 / 35%), transparent 50%); }
@@ -203,6 +203,9 @@
   .home-slider__footer { align-items: flex-start; flex-direction: column; }
   .home-slider__hint { text-align: left; }
 }
+/* Jeden kadr 16:9 dla fotografii w całym sliderze; plakat zawsze pełny. */
+.home-slider__slide[data-slide-poster='true'] .home-slider__photo { background: color-mix(in srgb, var(--accent) 8%, var(--surface)); }
+.home-slider__slide[data-slide-poster='true'] .home-slider__photo img { object-fit: contain; }
 @media (prefers-reduced-motion: reduce) {
   .home-slider__photo img, .home-slider__style, .home-slider__dot { transition: none; }
 }

@@ -161,6 +161,9 @@ const HOME_SLIDER_STYLES = [
   { id: 'split', label: 'Split', note: 'Zdjęcie i opis w równych panelach' },
 ];
 const HOME_SLIDER_KEY = 'kl_home_slider_style_v1';
+// Liczba slajdów w karuzeli: wszystkie wydarzenia wyróżnione przez redakcję
+// plus najbliższe terminy. Zmiana tej wartości zmienia tylko szerokość karuzeli.
+export const HOME_SLIDER_LIMIT = 13;
 const HOME_SLIDER_FEEDS = [
   { id: 'featured', label: 'Polecane' },
   { id: 'weekend', label: 'Weekend' },
@@ -218,7 +221,7 @@ function getHomeSliderStyle() {
   }
 }
 
-function homeSliderSlides(ctx, feed = 'featured', locationId = 'all', limit = 8) {
+export function homeSliderSlides(ctx, feed = 'featured', locationId = 'all', limit = HOME_SLIDER_LIMIT) {
   const upcoming = upcomingEvents(24).filter((event) => !event.isDraft && event.status !== 'cancelled');
   const candidates = {
     featured: [...ctx.featured, ...ctx.upcoming, ...upcoming],
@@ -252,11 +255,15 @@ function homeSliderSlide(event, style, index) {
   const favorite = getFavorites().includes(event.slug);
   const planned = getWeekendPlan().includes(event.slug);
   const freshness = freshnessInfo(event);
+  // Fotografie dostają kadr panoramiczny 16:9; plakaty nigdy nie są kadrowane,
+  // bo przycięcie usuwałoby tytuł i dane wydarzenia.
+  const poster = String(event.image?.jpg || '').includes('/posters/');
   const photo = picture(event.image, `${event.title} — ${event.city}`, {
     eager: index === 0,
+    panorama: style !== 'poster' && !poster,
     sizes: style === 'cards' ? '(max-width: 760px) 90vw, 72vw' : '100vw',
   });
-  return `<article class="home-slider__slide home-slider__slide--${style}" aria-roledescription="slajd" aria-label="${index + 1}. ${esc(event.title)}">
+  return `<article class="home-slider__slide home-slider__slide--${style}"${poster ? ' data-slide-poster="true"' : ''} aria-roledescription="slajd" aria-label="${index + 1}. ${esc(event.title)}">
     <div class="home-slider__photo">${photo}</div>
     <div class="home-slider__copy">
       <span class="home-slider__eyebrow">${esc(label)}</span>
