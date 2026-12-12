@@ -837,6 +837,7 @@ export function sectionCategories(ctx) {
       <div class="cat-slides-wrap">
         <button type="button" class="cat-slides__btn" data-cat-scroll="-1" aria-label="Poprzednie kategorie">‹</button>
         <div class="cat-slides" role="group" aria-label="Kategorie wydarzeń">${list.map((category) => categorySlide(category, counts[category.id] || 0)).join('')}</div>
+        <p class="visually-hidden" id="cat-slides-status" aria-live="polite"></p>
         <button type="button" class="cat-slides__btn" data-cat-scroll="1" aria-label="Następne kategorie">›</button>
       </div>
     </div>
