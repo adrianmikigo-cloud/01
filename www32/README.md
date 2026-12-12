@@ -57,13 +57,17 @@ Przełączanie: przycisk **Wygląd** w prawym dolnym rogu, skróty `Alt+1…9` (
 i `Alt+T` (następny motyw), reset w panelu. Ustawienia zapisują się w `localStorage`
 (`kl_layout_v1`, `kl_theme_v1`) i są aplikowane przed pierwszym malowaniem.
 
-Domyślna strona główna **Slider Showcase** pozwala przełączać trzy kompozycje slidera:
+Domyślna strona główna **Slider Showcase** pozwala przełączać pięć kompozycji slidera:
 Panorama, Plakat, Karty, Centralny i Split. Drugi układ **Slider Center Stage** ustawia
-slider centralnie na stronie. Można filtrować karuzelę: Polecane, Weekend, Bezpłatne i Rodzinne,
-a także wybrać miejscowość. Slider pokazuje pełne liczniki i świeżość danych; z poziomu slajdu można dodać wydarzenie do
-ulubionych lub planu, udostępnić je albo pobrać plik ICS. Filtry, styl, tempo i stan autoplay
-zapisują się lokalnie. Karuzela ma reset, strzałki, kropki, pauzę/wznowienie, obsługuje gesty
-dotykowe i klawiaturę oraz respektuje ustawienie ograniczenia ruchu.
+slider centralnie na stronie. Karuzela pokazuje 13 slajdów: najpierw aktualne wydarzenia
+wyróżnione przez redakcję, a potem najbliższe terminy. Zdjęcia fotografii korzystają z
+kadrów panoramicznych 16:9 z `assets/panorama/`; plakaty i zdjęcia bez wariantu
+panoramicznego zachowują pełny kadr. Można filtrować karuzelę: Polecane, Weekend,
+Bezpłatne i Rodzinne, a także wybrać miejscowość. Slider pokazuje pełne liczniki i świeżość
+danych; z poziomu slajdu można dodać wydarzenie do ulubionych lub planu, udostępnić je
+albo pobrać plik ICS. Filtry, styl, tempo i stan autoplay zapisują się lokalnie. Karuzela
+ma reset, strzałki, kropki, pauzę/wznowienie, obsługuje gesty dotykowe i klawiaturę
+oraz respektuje ustawienie ograniczenia ruchu.
 
 Lista wydarzeń ma trzy widoki: siatkę kart, kompaktową listę i chronologiczną oś czasu z grupowaniem po dniach. Może też sortować wydarzenia według odległości od bieżącej lokalizacji (tylko w tej karcie; współrzędne nie są zapisywane ani wysyłane). Są tu również szybkie filtry „Dziś”, „Weekend”, „Bezpłatne”, „Rodzinne” i „Ulubione”, licznik aktywnych filtrów, kopiowanie aktualnego linku oraz eksport pasujących wyników do ICS.
 Licznik pokazuje zakres wyników, a fokus pozostaje przy przycisku po załadowaniu kolejnych kart. Szybkie filtry obejmują też jutro, 7 dni, bieżący miesiąc i wpisy zweryfikowane w ostatnich 30 dniach; sortowanie może pokazać ostatnio sprawdzone pozycje. Filtry można zapisać jako maksymalnie 8 nazwanych zestawów w localStorage i później wczytać lub usunąć. Wyszukiwanie podpowiada tytuły, organizatorów, miejsca i miejscowości, a filtry pozostają w udostępnialnym adresie. Mapa korzysta z tego samego indeksu wyszukiwania (w tym organizatorów, źródeł i kategorii) oraz ma równoległą listę wyników, więc informacje są dostępne także bez obsługi znaczników. Mobilny panel filtrów zatrzymuje fokus i przywraca go po zamknięciu.
@@ -95,7 +99,7 @@ Motywy: Midnight, Sunset, Forest, Royal, Light Premium, Neon, Warm Editorial.
 2. Wklej rekord do `data/events.json` (unikalne `id`/`slug`).
 3. `node scripts/check-data.mjs` — walidacja.
 4. `node scripts/build-pages.mjs` — statyczne karty + sitemap.
-5. `node scripts/check-variants.mjs` — potwierdzenie, że każdy obraz z danych ma warianty `thumbs` i `large`.
+5. `node scripts/check-variants.mjs` — potwierdzenie, że każdy obraz z danych ma warianty `thumbs` i `large`, a każdy plik w `assets/panorama/` ma źródło w `assets/images/` i nie pochodzi z plakatów.
 6. Commit/push. GitHub Pages publikuje katalog bez buildu.
 
 Szczegóły i zasady źródeł: [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md).
@@ -110,8 +114,11 @@ lekkie warianty responsywne:
 - `assets/panorama/` — kadry 16:9 tylko dla fotografii (nie dla plakatów).
 
 `picture()` w `js/components/cards.js` zestawia je w `srcset` (512w / 1024w /
-1280w), więc przeglądarka wybiera najlżejszy kandydat. Oryginały pozostają
-nietknięte. Regeneracja: `python3 scripts/build-variants.py`. Szczegóły:
+1280w), więc przeglądarka wybiera najlżejszy kandydat. Opcją `panorama: true`
+dla fotografii zamiast wariantów kart wybierany jest kadr 16:9 z
+`assets/panorama/`; plakaty i zdjęcia bez kadru panoramicznego wracają do
+pełnego wariantu. Oryginały pozostają nietknięte. Regeneracja:
+`python3 scripts/build-variants.py`. Szczegóły:
 [`assets/IMAGE_VARIANTS.md`](assets/IMAGE_VARIANTS.md).
 
 Pakiet ikon PNG/ICO (`assets/icons/`) uzupełnia `favicon.svg`; generuje go
@@ -142,6 +149,8 @@ Kafle kategorii mają własne okładki `keyframe panorama` w `assets/covers/`
   (miesiąc/tydzień/lista), mapa z Leaflet 1.9.4 (29 znaczników, filtry, tryby),
   ulubione, panel wyglądu, newsletter, kontakt, panel redakcyjny.
 - Statyczne karty: canonical, Open Graph, JSON-LD `Event`, preload ID.
+- `scripts/test-slider.mjs` — 13 slajdów, najpierw wydarzenia wyróżnione, potem najbliższe terminy.
+- `scripts/test-image-variants.mjs` — wariant `panorama: true` wybiera kadr 16:9 dla fotografii, a plakat zachowuje pełny obraz.
 - HTML: html-validate (index, 404, wszystkie 76 kart) — bez błędów.
 - CSS: css-tree — bez błędów składni; wszystkie `url()` istnieją.
 - Dostępność: alt, etykiety pól, nazwy przycisków/linków, unikalne ID, jeden `h1`.

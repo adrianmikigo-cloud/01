@@ -43,6 +43,13 @@ kandidat pasujący do szerokości kadru, a `sizes` jest teraz faktycznie
 przekazywane do `<img>`. Wariant 512 px ładuje się więc na karcie, a duży
 hero może użyć oryginału.
 
+Opcja `panorama: true` wybiera dla fotografii kadr 16:9 z `assets/panorama/`
+(zamiast miniatur i wersji dużych). Stosuje ją slider na stronie głównej:
+dzięki temu wszystkie slajdy zdjęciowe mają ten sam, szeroki kadr, a plakaty
+i zdjęcia bez wariantu panoramicznego (pionowe) zachowują pełny obraz.
+`src` w `<img>` pozostaje zwykłym plikiem, więc brak kadru panoramicznego nie
+pozostawia pustego pola — przeglądarka przejdzie do oryginału.
+
 ## Regeneracja
 
 ```bash

@@ -25,6 +25,7 @@ const root = () => assetRoot();
 const VARIANT_ROOTS = { thumbs: 'assets/thumbs', large: 'assets/large' };
 const VARIANT_WIDTHS = { thumbs: 512, large: 1024 };
 const SOURCE_WIDTH = 1280;
+const PANORAMA_WIDTH = 1280;
 
 /**
  * Ścieżka wariantu responsywnego dla danego źródła.
@@ -38,14 +39,32 @@ function variantPath(src, tier) {
 }
 
 /**
+ * Ścieżka kadru panoramicznego 16:9 dla fotografii.
+ * Plakaty (assets/posters) celowo go nie mają — przycięcie plakatu usuwałoby
+ * tytuł i dane wydarzenia, dlatego dla nich pozostaje pełny obraz.
+ */
+function panoramaPath(src) {
+  const match = String(src || '').match(/^assets\/images\/(jpg|webp|avif)\/(.+)\.(jpg|webp|avif)$/);
+  if (!match || match[1] !== match[3]) return '';
+  return `assets/panorama/images/${match[1]}/${match[2]}.${match[1]}`;
+}
+
+/**
  * Zestawia kandydatów srcset: miniatura, wersja większa i oryginał.
  * Oryginał ma deskryptor 1280w, bo takie jest maksymalne szerokość
  * większości plików w portalu; dzięki temu duży hero nie traci jakości.
+ *
+ * Z opcją `panorama` dla fotografii kandydatem staje się kadr 16:9 z
+ * assets/panorama. Plakaty go nie mają — dla nich zostaje pełny obraz.
  */
-function srcsetFor(src, format) {
+function srcsetFor(src, format, panorama = false) {
   const full = src[format];
   if (!full) return '';
   const prefix = root();
+  if (panorama) {
+    const crop = panoramaPath(full);
+    if (crop) return `${prefix}${crop} ${PANORAMA_WIDTH}w`;
+  }
   const candidates = [];
   const thumb = variantPath(full, 'thumbs');
   const large = variantPath(full, 'large');
@@ -67,13 +86,20 @@ function normaliseImage(image) {
   };
 }
 
-export function picture(image, alt, { eager = false, className = '', sizes = '(max-width: 640px) 80vw, (max-width: 1200px) 40vw, 30vw' } = {}) {
+/**
+ * @param {object|string} image
+ * @param {string} alt
+ * @param {{eager?: boolean, className?: string, sizes?: string, panorama?: boolean}} [options]
+ *   `panorama` — dla fotografii użyj kadru 16:9 z assets/panorama jako
+ *   kandydata formatu; plakaty i zdjęcia bez kadru pozostają pełne.
+ */
+export function picture(image, alt, { eager = false, className = '', sizes = '(max-width: 640px) 80vw, (max-width: 1200px) 40vw, 30vw', panorama = false } = {}) {
   const src = normaliseImage(image);
   if (!src) return '';
   const sources = [];
   for (const format of ['avif', 'webp']) {
     if (!src[format]) continue;
-    const set = srcsetFor(src, format);
+    const set = srcsetFor(src, format, panorama);
     if (set) sources.push(`<source type="image/${format}" srcset="${esc(set)}">`);
   }
   const jpgSet = srcsetFor(src, 'jpg');

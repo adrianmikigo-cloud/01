@@ -25,6 +25,26 @@ const fromString = picture('assets/images/jpg/tczew-most-kociewie.jpg', 'Most w 
 assert.match(fromString, /assets\/thumbs\/images\/webp\/tczew-most-kociewie\.webp 512w/);
 assert.match(fromString, /assets\/large\/images\/avif\/tczew-most-kociewie\.avif 1024w/);
 
+// Opcja panorama dla fotografii wybiera kadr 16:9 z assets/panorama;
+// src pozostaje zwykłym plikiem, więc brak kadru nie zostawia obrazka pustego.
+const panorama = picture(image, 'Rynek i ratusz', { panorama: true });
+assert.match(panorama, /<source type="image\/avif" srcset="[^"]*assets\/panorama\/images\/avif\/starogard-rynek-ratusz\.avif 1280w">/);
+assert.match(panorama, /<source type="image\/webp" srcset="[^"]*assets\/panorama\/images\/webp\/starogard-rynek-ratusz\.webp 1280w">/);
+// src i jpg srcset zostają zwykłymi wariantami — to awaryjna ścieżka,
+// gdyby pliku kadru panoramicznego w danym formacie nie było.
+assert.match(panorama, /src="[^"]*assets\/images\/jpg\/starogard-rynek-ratusz\.jpg"/);
+assert.doesNotMatch(panorama, /srcset="[^"]*assets\/panorama\/images\/jpg/);
+
+// Plakat nie ma kadru panoramicznego — nie wolno sugerować takiego pliku.
+const poster = {
+  jpg: 'assets/posters/jpg/owidz-jarmark-bozonarodzeniowy.jpg',
+  webp: 'assets/posters/webp/owidz-jarmark-bozonarodzeniowy.webp',
+  avif: 'assets/posters/avif/owidz-jarmark-bozonarodzeniowy.avif',
+};
+const posterMarkup = picture(poster, 'Plakat', { panorama: true });
+assert.doesNotMatch(posterMarkup, /assets\/panorama/);
+assert.match(posterMarkup, /assets\/thumbs\/posters\/jpg\/owidz-jarmark-bozonarodzeniowy\.jpg 512w/);
+
 // Statyczne podstrony wydarzeń używają prefiksu ../.
 globalThis.window = { __KOCIEWIE_ROOT__: '../' };
 const subpage = picture(image, 'Rynek i ratusz');

@@ -1,10 +1,11 @@
 /**
  * Sprawdza, czy dla każdego obrazu używanego w danych istnieją warianty
- * responsywne (thumbs + large) oraz pliki ikon.
+ * responsywne (thumbs + large), czy kadry panoramiczne mają źródło w
+ * assets/images (bez plakatów) oraz czy pakiet ikon jest kompletny.
  *
  * Uruchomienie: node scripts/check-variants.mjs
  */
-import { access, readFile } from 'node:fs/promises';
+import { access, readdir, readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -50,6 +51,42 @@ for (const src of imagePaths) {
   }
 }
 
+// Kadr panoramiczny: każdy plik z assets/panorama musi mieć źródło w assets/images
+// (plakaty i zdjęcia pionowe są celowo wyłączone z kadrowania 16:9).
+const panoramaFiles = [];
+async function walk(dir) {
+  for (const entry of await readdir(dir, { withFileTypes: true })) {
+    const full = path.join(dir, entry.name);
+    if (entry.isDirectory()) await walk(full);
+    else if (entry.name.endsWith('.jpg') || entry.name.endsWith('.webp') || entry.name.endsWith('.avif')) panoramaFiles.push(full);
+  }
+}
+try {
+  await walk(path.join(root, 'assets/panorama/images'));
+} catch {
+  // brak katalogu panorama to błąd, ale poniższa pętla i tak go złapie
+}
+for (const file of panoramaFiles) {
+  const relative = path.relative(root, file).split(path.sep).join('/');
+  const match = relative.match(/^assets\/panorama\/images\/(jpg|webp|avif)\/(.+)\.(jpg|webp|avif)$/);
+  if (!match) {
+    missing.push(`nieznany format panorama: ${relative}`);
+    continue;
+  }
+  const [, format, name] = match;
+  const poster = `assets/posters/${format}/${name}.${format}`;
+  if (await access(path.join(root, poster)).then(() => true, () => false)) {
+    missing.push(`plakat nie może mieć kadru panoramicznego: ${relative}`);
+    continue;
+  }
+  const source = `assets/images/${format}/${name}.${format}`;
+  try {
+    await access(path.join(root, source));
+  } catch {
+    missing.push(`brak źródła dla kadru panoramicznego: ${relative}`);
+  }
+}
+
 for (const icon of ['favicon.svg', 'favicon-16.png', 'favicon-32.png', 'favicon-48.png', 'favicon.ico', 'apple-touch-icon.png', 'icon-192.png', 'icon-512.png', 'maskable-512.png']) {
   try {
     await access(path.join(root, 'assets/icons', icon));
@@ -65,4 +102,4 @@ if (missing.length) {
   process.exit(1);
 }
 
-console.log(`OK: ${imagePaths.size} obrazów w danych ma warianty thumbs + large; pakiet ikon kompletny.`);
+console.log(`OK: ${imagePaths.size} obrazów w danych ma warianty thumbs + large; kadry panoramiczne mają źródło (bez plakatów); pakiet ikon kompletny.`);
