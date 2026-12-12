@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { mkdtemp, readFile, rm } from 'node:fs/promises';
 import os from 'node:os';
 import path from 'node:path';
-import { isAllowedByRobots, parseICalendar, parseRss, runScrape } from './scrape-feeds.mjs';
+import { catalogDetailSource, isAllowedByRobots, parseICalendar, parseRss, runScrape } from './scrape-feeds.mjs';
 
 const owidz = {
   id: 'owidz', name: 'GOKiS Grodzisko Owidz',
@@ -87,6 +87,13 @@ assert.equal(details.price, '0 PLN');
 assert.equal(details.address, 'Tczew');
 assert.equal(details.ticketUrl, 'https://kociewie24.eu/bilety');
 assert.match(details.description, /Obsada/);
+const sourceEvent = eventDetails(`<html><head><meta property="og:image" content="/wp-content/uploads/260614-poster.jpg"></head><body><article>
+  <h1>VI Maraton MTB „Lisim Tropem” w Skórczu 2026</h1><div class="entry-content"><p>Skórcz ponownie stanie się rowerowym sercem Kociewia.</p>
+  <h2>Trasa</h2><ul><li>Malownicze kociewskie lasy</li><li>Wymagające odcinki terenowe</li></ul></div></article></body></html>`,
+  'https://kociewie24.eu/wydarzenie/vi-maraton-mtb-lisim-tropem-w-skorczu-2026/');
+assert.equal(sourceEvent.title, 'VI Maraton MTB „Lisim Tropem” w Skórczu 2026');
+assert.ok(sourceEvent.description.includes('Trasa') && sourceEvent.description.includes('Malownicze kociewskie lasy'));
+assert.deepEqual(sourceEvent.images, ['https://kociewie24.eu/wp-content/uploads/260614-poster.jpg']);
 const listing = calendarLinks(`<a href="/wydarzenie/test/"></a><a href="/wydarzenie/test/">Spektakl</a>
   <a href="https://example.org/wydarzenie/obce/">Obce</a><a rel="next" href="/kalendarz-wydarzen/page/2/">Dalej</a>`,base);
 assert.deepEqual([...listing.events], [[base, 'Spektakl']]);
@@ -130,6 +137,13 @@ const biletynaRobots = 'User-agent: *\nDisallow: /event/view/\nDisallow: /order/
 assert.equal(isAllowedByRobots(biletynaRobots, 'https://biletyna.pl/Starogard-Gdanski'), true);
 assert.equal(isAllowedByRobots(biletynaRobots, 'https://biletyna.pl/kabaret/Kabaret-Neo-Nowka/IQ/Starogard-Gdanski'), true);
 assert.equal(isAllowedByRobots(biletynaRobots, 'https://biletyna.pl/event/view/id/667524'), false);
+
+const sources = JSON.parse(await readFile(new URL('../data/sources.json', import.meta.url), 'utf8'));
+assert.equal(catalogDetailSource({ sourceUrl: 'https://kociewie24.eu/wydarzenie/vi-maraton-mtb-lisim-tropem-w-skorczu-2026/' }, sources)?.id, 'kociewie24');
+assert.equal(catalogDetailSource({ sourceUrl: 'https://kociewie24.eu/kalendarz-wydarzen/' }, sources), null);
+assert.equal(catalogDetailSource({ sourceUrl: 'https://osir.com.pl/wp-content/uploads/2026/02/kalendarz-OSIR-2026-1.pdf' }, sources), null);
+assert.equal(catalogDetailSource({ sourceUrl: 'https://kociewie24.eu.evil.test/wydarzenie/test/' }, sources), null);
+assert.equal(catalogDetailSource({ sourceUrl: 'https://www.galeria-neptun.eu/kalendarz.pdf' }, sources), null);
 
 const originalFetch = globalThis.fetch;
 const requests = [];
@@ -180,6 +194,31 @@ try {
   assert.equal(await readFile(path.join(tempDir, record.downloads[0].file), 'utf8'), 'poster');
   assert.match(record.downloads[1].error, /robots/);
   assert.match(record.downloads[2].error, /poza/);
+
+  const originalNow = Date.now;
+  const catalogEvents = JSON.parse(await readFile(new URL('../data/events.json', import.meta.url), 'utf8'));
+  const eligible = catalogEvents.filter(item => catalogDetailSource(item, sources));
+  const catalogHtml = `<html><head><meta property="og:title" content="Szczegóły ze źródła"><meta property="og:image" content="/poster.jpg"></head><body><article><div class="entry-content"><p>Rozszerzony opis pobrany bezpośrednio ze strony wydarzenia.</p><p>Program i ważne informacje organizacyjne.</p></div></article></body></html>`;
+  Date.now = (() => { let now = 0; return () => (now += 2_000); })();
+  globalThis.fetch = async url => {
+    const requested = new URL(url);
+    if (requested.pathname === '/robots.txt') return new Response('User-agent: *\n');
+    if (requested.pathname === '/poster.jpg') return new Response('catalog poster', { headers: { 'content-type': 'image/jpeg' } });
+    return new Response(catalogHtml, { headers: { 'content-type': 'text/html; charset=utf-8' } });
+  };
+  assert.ok(eligible.length > 0);
+  assert.equal(await runScrape(['--catalog-details', '--out', outputPath]), 0);
+  const catalogInbox = JSON.parse(await readFile(outputPath, 'utf8'));
+  assert.equal(catalogInbox.mode, 'catalog-details');
+  assert.equal(catalogInbox.reviewRequired, true);
+  assert.equal(catalogInbox.autoPublish, false);
+  assert.equal(catalogInbox.eventsScanned, catalogEvents.length);
+  assert.equal(catalogInbox.candidates.length, eligible.length);
+  assert.ok(catalogInbox.candidates.every(item => item.updateExistingEvent && item.catalogEventId && item.reviewStatus === 'pending'));
+  assert.ok(catalogInbox.candidates.every(item => item.description.includes('Rozszerzony opis')));
+  assert.ok(catalogInbox.candidates.every(item => item.images.includes(new URL('/poster.jpg', item.sourceUrl).href)));
+  assert.ok(catalogInbox.candidates.every(item => item.downloads.some(download => download.file)));
+  Date.now = originalNow;
 } finally {
   globalThis.fetch = originalFetch;
   await rm(tempDir, { recursive: true, force: true });
