@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:35:09.991Z",
+  "generatedAt": "2026-12-12T19:56:35.272Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7172,7 +7172,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 11,
-          "sizeKB": 271,
+          "sizeKB": 274,
           "children": [
             "base.css",
             "calendar.css",
@@ -7203,7 +7203,7 @@
           "name": "docs/",
           "type": "dir",
           "fileCount": 2,
-          "sizeKB": 8,
+          "sizeKB": 10,
           "children": [
             "BOARDS.md",
             "DATA_SOURCES.md"
@@ -7213,7 +7213,7 @@
           "name": "js/",
           "type": "dir",
           "fileCount": 43,
-          "sizeKB": 403,
+          "sizeKB": 414,
           "children": [
             "app.js",
             "components",
@@ -7224,8 +7224,8 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 18,
-          "sizeKB": 100,
+          "fileCount": 23,
+          "sizeKB": 128,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7297,17 +7297,17 @@
       "stats": {
         "htmlFiles": 79,
         "cssFiles": 12,
-        "jsFiles": 59,
-        "jsonFiles": 7,
-        "totalFiles": 807,
-        "totalSizeKB": 79133,
+        "jsFiles": 62,
+        "jsonFiles": 8,
+        "totalFiles": 812,
+        "totalSizeKB": 79175,
         "subpages": 79
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-12T19:34:08Z"
+      "lastUpdated": "2026-12-12T20:55:31+01:00"
     },
     {
       "folder": "www33",
