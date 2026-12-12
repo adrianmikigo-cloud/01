@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T19:28:36.790Z",
+  "generatedAt": "2026-12-12T19:32:02.390Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7148,7 +7148,7 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "79 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "80 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -7253,6 +7253,11 @@
           ]
         },
         {
+          "name": "__probe.html",
+          "type": "file",
+          "sizeKB": 1
+        },
+        {
           "name": "404.html",
           "type": "file",
           "sizeKB": 2
@@ -7294,19 +7299,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 79,
+        "htmlFiles": 80,
         "cssFiles": 12,
         "jsFiles": 58,
         "jsonFiles": 6,
-        "totalFiles": 805,
-        "totalSizeKB": 79131,
-        "subpages": 79
+        "totalFiles": 806,
+        "totalSizeKB": 79132,
+        "subpages": 80
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-12T19:27:19Z"
+      "lastUpdated": "2026-12-12T19:31:00Z"
     },
     {
       "folder": "www33",
