@@ -146,7 +146,9 @@
 
       async function buildItems(events) {
         const items = [];
+        const today = new Date().toISOString().slice(0, 10);
         for (const event of events) {
+          if ((event.endDate || event.startDate || '') < today) continue;
           const slug = event.slug;
           const left = `${BOARD_DIR}${slug}-4k-left.jpg`;
           const panel = `${BOARD_DIR}${slug}-4k-panel.jpg`;
@@ -158,7 +160,7 @@
             upper(`${monthDay(event.startDate)} · ${weekday(event.startDate)}`),
             hours ? upper(hours) : '',
             event.venue || '',
-            event.price ? `· ${event.price}` : ''
+            event.price || ''
           ].filter(Boolean).join('  ·  ');
           items.push({
             slug,
