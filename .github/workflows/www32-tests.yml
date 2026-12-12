@@ -1,0 +1,50 @@
+name: www32 tests
+
+# Kontrakty i testy jednostkowe portalu (kategorie, dane, warianty obrazów).
+# Oddzielny workflow od deployu: przebieg nie blokuje publikacji, ale zamyka
+# bramkę dla pull requestów, które zmieniają www32/.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'www32/**'
+      - '.github/workflows/www32-tests.yml'
+  pull_request:
+    paths:
+      - 'www32/**'
+      - '.github/workflows/www32-tests.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: www32-tests
+  cancel-in-progress: true
+
+jobs:
+  tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Syntax check of changed modules
+        working-directory: www32
+        run: |
+          node --check js/core/category-strip.js
+          node --check js/views/home.js
+
+      - name: Unit tests (pasek kategorii, kalendarz, powiadomienia)
+        working-directory: www32
+        run: node scripts/test-category-strip.mjs && node scripts/test-features.mjs
+
+      - name: Contract tests (dane, warianty obrazów)
+        working-directory: www32
+        run: node scripts/check-data.mjs && node scripts/check-variants.mjs && node scripts/test-image-variants.mjs
