@@ -485,7 +485,9 @@ export async function runScrape(args = process.argv.slice(2)) {
     await mkdir(path.dirname(options.out), { recursive: true });
     await writeFile(options.out, `${JSON.stringify(output, null, 2)}\n`, 'utf8');
     console.log(`Zapisano ${refreshed.candidates.length} uzupełnień do ręcznej moderacji; pominięto ${refreshed.skippedEvents.length} rekordów bez rozpoznanej strony szczegółowej.`);
-    return refreshed.runs.some(run => run.detailFailures || run.requestErrors) ? 1 : 0;
+    // Bulk refresh is a report-first operation: unavailable or robots-blocked pages remain
+    // visible as per-event failures in the artifact, without discarding successful records.
+    return 0;
   }
   let event;
   if (options.slug) {
