@@ -5,6 +5,7 @@
  */
 
 import { icon } from '../core/icons.js';
+import { setupCategoryStrip } from '../core/category-strip.js';
 import { esc, href } from '../core/dom.js';
 import { link, setDocumentMeta } from '../core/router.js';
 import {
@@ -1049,7 +1050,8 @@ function mountNearby(root) {
         ? 'Odległości od: <strong>Twoja bieżąca lokalizacja</strong> (nie zapisujemy współrzędnych).'
         : `Odległości od: <strong>${esc(label || place)}</strong>.`;
     }
-    refreshReveals(root);
+    setupCategoryStrip();
+  refreshReveals(root);
   };
 
   select.addEventListener('change', () => {
@@ -1172,14 +1174,3 @@ export function render(root, ctx) {
     shareCleanup();
   };
 }
-
-// Pasek slajdów kategorii: strzałki przewijają pasek o jedną kartę.
-document.addEventListener('click', (event) => {
-  const button = event.target instanceof Element ? event.target.closest('[data-cat-scroll]') : null;
-  if (!button) return;
-  const strip = button.closest('.cat-slides');
-  const card = strip ? strip.querySelector('.cat-slide') : null;
-  if (!strip || !card) return;
-  const step = card.getBoundingClientRect().width + 8;
-  strip.scrollBy({ left: Number(button.dataset.catScroll) * step, behavior: 'smooth' });
-});
