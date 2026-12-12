@@ -115,6 +115,21 @@ assert.equal(pelplin.next, 'https://pelplin.pl/wydarzenia/strona/2');
 const gmina = calendarLinks('<a href="/kalendarz-wydarzen/turniej.html">Turniej</a><a href="/kalendarz-wydarzen/strona-2/?date_start=2026">Kliknij aby przejść do następnej strony.</a>', 'https://gmina-tczew.pl/kalendarz-wydarzen/', { eventPathPattern: '^/kalendarz-wydarzen/[^/]+\\.html$', nextPathPattern: '^/kalendarz-wydarzen/strona-\\d+/?$' });
 assert.equal(gmina.events.size, 1);
 assert.equal(gmina.next, 'https://gmina-tczew.pl/kalendarz-wydarzen/strona-2/?date_start=2026');
+const filteredCalendar = calendarLinks('<a href="/koncert/">Koncert jazzowy</a><a href="/promocja/">Nowa kolekcja w sklepie</a><a href="/spotkanie-z-mikolajem/">Mikołaj idzie w gości</a>', 'https://example.test/kategoria/aktualnosci/', { eventPathPattern: '^/[^/]+/$', eventTitlePattern: 'koncert|mikołaj' });
+assert.deepEqual([...filteredCalendar.events.values()], ['Koncert jazzowy', 'Mikołaj idzie w gości']);
+const gallerySource = JSON.parse(await readFile(new URL('../data/sources.json', import.meta.url), 'utf8')).find(source => source.id === 'galeria-neptun');
+const galleryListing = calendarLinks('<a href="/grudzien-z-trzaskiem-igly/">Grudzień z trzaskiem igły</a><a href="/promocja/">Świąteczna kolekcja sklepu</a><a href="/mikolaj-idzie-w-gosci/">Mikołaj idzie w gości</a>', gallerySource.scrape.url, gallerySource.scrape);
+assert.deepEqual([...galleryListing.events.values()], ['Grudzień z trzaskiem igły', 'Mikołaj idzie w gości']);
+const biletynaSources = JSON.parse(await readFile(new URL('../data/sources.json', import.meta.url), 'utf8')).filter(source => source.id.startsWith('biletyna-'));
+for (const source of biletynaSources) {
+  const listing = calendarLinks('<a href="/kabaret/Kabaret-Neo-Nowka/IQ/Starogard-Gdanski">Kabaret</a><a href="/koncert/Ich-Troje/Michal-Wisniewski/Tczew">Koncert</a><a href="/koncert/Tczew">Kategoria miasta</a>', source.scrape.url, source.scrape);
+  const suffix = source.id.endsWith('tczew') ? '/Tczew' : '/Starogard-Gdanski';
+  assert.deepEqual([...listing.events.keys()], [new URL(source.id.endsWith('tczew') ? `/koncert/Ich-Troje/Michal-Wisniewski${suffix}` : `/kabaret/Kabaret-Neo-Nowka/IQ${suffix}`, source.scrape.url).href]);
+}
+const biletynaRobots = 'User-agent: *\nDisallow: /event/view/\nDisallow: /order/\n';
+assert.equal(isAllowedByRobots(biletynaRobots, 'https://biletyna.pl/Starogard-Gdanski'), true);
+assert.equal(isAllowedByRobots(biletynaRobots, 'https://biletyna.pl/kabaret/Kabaret-Neo-Nowka/IQ/Starogard-Gdanski'), true);
+assert.equal(isAllowedByRobots(biletynaRobots, 'https://biletyna.pl/event/view/id/667524'), false);
 
 const originalFetch = globalThis.fetch;
 const requests = [];
