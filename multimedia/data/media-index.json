@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T19:23:21.157Z",
+  "generatedAt": "2026-12-13T19:36:37.833Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1406,
-    "totalProjects": 184,
-    "totalBytes": 993209587,
+    "totalFiles": 1412,
+    "totalProjects": 185,
+    "totalBytes": 993376715,
     "totalSizeFormatted": "947 MB",
     "excludedWwwCount": 28,
     "excludedWwwDirectories": [
@@ -1862,7 +1862,7 @@
     ],
     "categoryCounts": {
       "PHOTOGRAPHY": 224,
-      "GRAPHIC DESIGN": 851,
+      "GRAPHIC DESIGN": 857,
       "DIGITAL ART": 29,
       "VIDEO": 75,
       "MUSIC & AUDIO": 38,
@@ -1880,15 +1880,15 @@
       "PNG": 307,
       "MP4": 77,
       "TXT": 58,
+      "WEBP": 492,
       "SVG": 151,
-      "WEBP": 486,
       "PSD": 4,
       "WAV": 26,
       "MP3": 12
     },
     "mediaTypeCounts": {
       "document": 109,
-      "image": 1178,
+      "image": 1184,
       "video": 77,
       "design": 4,
       "audio": 38
@@ -2387,6 +2387,44 @@
         "m_81257790e182",
         "m_57ad67a6274b",
         "m_a9661129fade"
+      ]
+    },
+    {
+      "id": "proj_fb9b180910",
+      "title": "DESIGNER — assets · projects",
+      "sourceDir": "designer/assets/projects",
+      "rootFolder": "designer",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/designer/assets/projects",
+      "description": "Katalog źródłowy designer/assets/projects — 6 plików (WEBP) o łącznym rozmiarze 163 KB.",
+      "fileCount": 6,
+      "totalBytes": 167128,
+      "totalSizeFormatted": "163 KB",
+      "categories": [
+        "GRAPHIC DESIGN"
+      ],
+      "primaryCategory": "GRAPHIC DESIGN",
+      "mediaTypes": [
+        "image"
+      ],
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "extensions": [
+        "WEBP"
+      ],
+      "lastModified": "2026-12-13T19:35:21Z",
+      "coverThumbnail": "../multimedia/thumbnails/m_4aca79f938e9.webp",
+      "coverMediaType": "image",
+      "coverExt": "webp",
+      "coverAssetId": "m_4aca79f938e9",
+      "assetIds": [
+        "m_4aca79f938e9",
+        "m_88a1f66350ad",
+        "m_08d8eb38a55b",
+        "m_d00d697112d6",
+        "m_1a6a2b9894ec",
+        "m_80bcfd05d77d"
       ]
     },
     {
@@ -3631,7 +3669,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-13T19:22:52.042Z",
+      "lastModified": "2026-12-13T19:36:03.378Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -6339,7 +6377,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-13T19:22:52.524Z",
+      "lastModified": "2026-12-13T19:36:04.009Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -11816,6 +11854,198 @@
       ],
       "projectId": "proj_51f4a0a9a9",
       "projectTitle": "CINEMATIC_ANIMATIONS_10_SHOTS — frames"
+    },
+    {
+      "id": "m_4aca79f938e9",
+      "title": "eco garden",
+      "fileName": "eco-garden.webp",
+      "relPath": "designer/assets/projects/eco-garden.webp",
+      "url": "../designer/assets/projects/eco-garden.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/designer/assets/projects/eco-garden.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/designer/assets/projects/eco-garden.webp",
+      "dirPath": "designer/assets/projects",
+      "rootFolder": "designer",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 40812,
+      "sizeFormatted": "40 KB",
+      "sha1": "f6f4feb9b0c4",
+      "lastModified": "2026-12-13T19:35:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_4aca79f938e9.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_4aca79f938e9.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 752,
+        "height": 564,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fb9b180910",
+      "projectTitle": "DESIGNER — assets · projects"
+    },
+    {
+      "id": "m_88a1f66350ad",
+      "title": "folia",
+      "fileName": "folia.webp",
+      "relPath": "designer/assets/projects/folia.webp",
+      "url": "../designer/assets/projects/folia.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/designer/assets/projects/folia.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/designer/assets/projects/folia.webp",
+      "dirPath": "designer/assets/projects",
+      "rootFolder": "designer",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 25052,
+      "sizeFormatted": "24 KB",
+      "sha1": "d0b332f0b258",
+      "lastModified": "2026-12-13T19:35:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_88a1f66350ad.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_88a1f66350ad.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 752,
+        "height": 564,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fb9b180910",
+      "projectTitle": "DESIGNER — assets · projects"
+    },
+    {
+      "id": "m_08d8eb38a55b",
+      "title": "kubiak studio",
+      "fileName": "kubiak-studio.webp",
+      "relPath": "designer/assets/projects/kubiak-studio.webp",
+      "url": "../designer/assets/projects/kubiak-studio.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/designer/assets/projects/kubiak-studio.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/designer/assets/projects/kubiak-studio.webp",
+      "dirPath": "designer/assets/projects",
+      "rootFolder": "designer",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 31018,
+      "sizeFormatted": "30 KB",
+      "sha1": "5a90b42707bc",
+      "lastModified": "2026-12-13T19:35:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_08d8eb38a55b.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_08d8eb38a55b.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 752,
+        "height": 564,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fb9b180910",
+      "projectTitle": "DESIGNER — assets · projects"
+    },
+    {
+      "id": "m_d00d697112d6",
+      "title": "lullabies",
+      "fileName": "lullabies.webp",
+      "relPath": "designer/assets/projects/lullabies.webp",
+      "url": "../designer/assets/projects/lullabies.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/designer/assets/projects/lullabies.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/designer/assets/projects/lullabies.webp",
+      "dirPath": "designer/assets/projects",
+      "rootFolder": "designer",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 14674,
+      "sizeFormatted": "14 KB",
+      "sha1": "a906770b69c8",
+      "lastModified": "2026-12-13T19:35:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_d00d697112d6.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_d00d697112d6.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 752,
+        "height": 564,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fb9b180910",
+      "projectTitle": "DESIGNER — assets · projects"
+    },
+    {
+      "id": "m_1a6a2b9894ec",
+      "title": "nocny kurs",
+      "fileName": "nocny-kurs.webp",
+      "relPath": "designer/assets/projects/nocny-kurs.webp",
+      "url": "../designer/assets/projects/nocny-kurs.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/designer/assets/projects/nocny-kurs.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/designer/assets/projects/nocny-kurs.webp",
+      "dirPath": "designer/assets/projects",
+      "rootFolder": "designer",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 26394,
+      "sizeFormatted": "26 KB",
+      "sha1": "df79eb0ed349",
+      "lastModified": "2026-12-13T19:35:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_1a6a2b9894ec.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_1a6a2b9894ec.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 752,
+        "height": 564,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fb9b180910",
+      "projectTitle": "DESIGNER — assets · projects"
+    },
+    {
+      "id": "m_80bcfd05d77d",
+      "title": "studio architektura",
+      "fileName": "studio-architektura.webp",
+      "relPath": "designer/assets/projects/studio-architektura.webp",
+      "url": "../designer/assets/projects/studio-architektura.webp",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/designer/assets/projects/studio-architektura.webp",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/designer/assets/projects/studio-architektura.webp",
+      "dirPath": "designer/assets/projects",
+      "rootFolder": "designer",
+      "ext": "webp",
+      "mediaType": "image",
+      "sizeBytes": 29178,
+      "sizeFormatted": "28 KB",
+      "sha1": "7193cd633959",
+      "lastModified": "2026-12-13T19:35:21Z",
+      "thumbnail": "../multimedia/thumbnails/m_80bcfd05d77d.webp",
+      "thumbnailRepoPath": "multimedia/thumbnails/m_80bcfd05d77d.webp",
+      "previewSupported": true,
+      "metadata": {
+        "width": 752,
+        "height": 564,
+        "colorMode": "RGB"
+      },
+      "category": "GRAPHIC DESIGN",
+      "filterGroups": [
+        "images",
+        "graphics"
+      ],
+      "projectId": "proj_fb9b180910",
+      "projectTitle": "DESIGNER — assets · projects"
     },
     {
       "id": "m_361ec9ada50d",
@@ -19641,7 +19871,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-13T19:22:52.041Z",
+      "lastModified": "2026-12-13T19:36:03.377Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -19801,7 +20031,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-13T19:22:52.042Z",
+      "lastModified": "2026-12-13T19:36:03.378Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -34957,7 +35187,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-13T19:22:52.524Z",
+      "lastModified": "2026-12-13T19:36:04.009Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
