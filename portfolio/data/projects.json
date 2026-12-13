@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T16:29:41.730Z",
+  "generatedAt": "2026-12-13T17:28:53.527Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7283,7 +7283,7 @@
         {
           "name": "plansze.html",
           "type": "file",
-          "sizeKB": 18
+          "sizeKB": 23
         },
         {
           "name": "prosty.html",
@@ -7327,14 +7327,14 @@
         "jsFiles": 73,
         "jsonFiles": 13,
         "totalFiles": 843,
-        "totalSizeKB": 80023,
+        "totalSizeKB": 80029,
         "subpages": 84
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T17:28:43+01:00"
+      "lastUpdated": "2026-12-13T18:28:03+01:00"
     },
     {
       "folder": "www33",
