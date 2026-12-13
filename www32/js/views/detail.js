@@ -71,7 +71,19 @@ function galleryMarkup(event) {
       unique.push(item);
     }
   });
-  if (unique.length < 2) return '';
+  const sourceImages = (event.sourceArticleImages || []).filter((url) => {
+    try {
+      const image = new URL(url);
+      return image.protocol === 'https:' && image.origin === new URL(event.sourceUrl).origin;
+    } catch { return false; }
+  });
+  sourceImages.forEach((url) => {
+    if (!seen.has(url)) {
+      seen.add(url);
+      unique.push({ jpg: url, source: true });
+    }
+  });
+  if (!unique.length) return '';
   return `<section aria-labelledby="galleryTitle">
     <h2 class="detail-section-title" id="galleryTitle">Galeria (${unique.length})</h2>
     <div class="detail-gallery">
@@ -92,7 +104,7 @@ function galleryMarkup(event) {
         )
         .join('')}
     </div>
-    <p class="detail-note">Zdjęcia pochodzą z materiałów organizatora lub regionalnego archiwum portalu. Oryginalne źródło: ${esc(event.sourceName)}.</p>
+    <p class="detail-note">Zdjęcia pochodzą z materiałów organizatora lub regionalnego archiwum portalu. Oryginalne źródło: ${esc(event.sourceName)}.${sourceImages.length ? ` <a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">Zobacz materiały źródłowe ↗</a>` : ''}</p>
   </section>`;
 }
 

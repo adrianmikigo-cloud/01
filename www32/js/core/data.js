@@ -87,7 +87,7 @@ function normaliseEvent(event, categoriesById, locationsById) {
 export async function loadData() {
   if (state.ready) return state;
   try {
-    const [config, events, categories, locations, sources, news, sourceTextData] = await Promise.all([
+    const [config, events, categories, locations, sources, news, sourceTextData, sourceMediaData] = await Promise.all([
       fetchJSON('config.json'),
       fetchJSON('events.json'),
       fetchJSON('categories.json'),
@@ -95,15 +95,25 @@ export async function loadData() {
       fetchJSON('sources.json'),
       fetchJSON('news.json'),
       fetchJSON('source-event-text.json'),
+      fetchJSON('source-event-media.json'),
     ]);
 
     const categoriesById = Object.fromEntries(categories.map((c) => [c.id, c]));
     const locationsById = Object.fromEntries(locations.map((l) => [l.id, l]));
 
     const base = events.map((event) => {
-      const approved = sourceTextData.events?.[event.id];
-      const sourceArticleText = approved?.sourceUrl === event.sourceUrl && typeof approved.text === 'string' ? approved.text : '';
-      return normaliseEvent({ ...event, sourceArticleText }, categoriesById, locationsById);
+      const approvedText = sourceTextData.events?.[event.id];
+      const sourceArticleText = approvedText?.sourceUrl === event.sourceUrl && typeof approvedText.text === 'string' ? approvedText.text : '';
+      const approvedMedia = sourceMediaData.events?.[event.id];
+      const sourceArticleImages = approvedMedia?.sourceUrl === event.sourceUrl && Array.isArray(approvedMedia.images)
+        ? approvedMedia.images.filter((value) => {
+          try {
+            const image = new URL(value);
+            return image.protocol === 'https:' && image.origin === new URL(event.sourceUrl).origin;
+          } catch { return false; }
+        })
+        : [];
+      return normaliseEvent({ ...event, sourceArticleText, sourceArticleImages }, categoriesById, locationsById);
     });
     const drafts = getDrafts().map((draft) =>
       normaliseEvent({ ...draft, isDraft: true, sourceName: draft.sourceName || 'Szkic lokalny' }, categoriesById, locationsById),

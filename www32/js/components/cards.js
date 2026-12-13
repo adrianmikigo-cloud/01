@@ -60,7 +60,7 @@ function panoramaPath(src) {
 function srcsetFor(src, format, panorama = false) {
   const full = src[format];
   if (!full) return '';
-  const prefix = root();
+  const prefix = /^https?:\/\//i.test(String(src[format] || '')) ? '' : root();
   if (panorama) {
     const crop = panoramaPath(full);
     if (crop) return `${prefix}${crop} ${PANORAMA_WIDTH}w`;
@@ -103,8 +103,9 @@ export function picture(image, alt, { eager = false, className = '', sizes = '(m
     if (set) sources.push(`<source type="image/${format}" srcset="${esc(set)}">`);
   }
   const jpgSet = srcsetFor(src, 'jpg');
+  const prefix = /^https?:\/\//i.test(String(src.jpg || '')) ? '' : root();
   const attributes = [
-    `src="${root()}${esc(src.jpg)}"`,
+    `src="${prefix}${esc(src.jpg)}"`,
     jpgSet ? `srcset="${esc(jpgSet)}"` : '',
     `alt="${esc(alt)}"`,
     `loading="${eager ? 'eager' : 'lazy'}"`,

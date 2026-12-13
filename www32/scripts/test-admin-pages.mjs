@@ -25,9 +25,11 @@ globalThis.fetch = async (resource) => {
 };
 
 try {
-  const { loadData } = await import('../js/core/data.js');
+  const { loadData, allEvents } = await import('../js/core/data.js');
   const { render } = await import('../js/views/admin.js');
   await loadData();
+  const eventWithSourceMedia = allEvents().find(event => event.id === 'kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027');
+  assert.ok(eventWithSourceMedia?.sourceArticleImages?.length, 'approved source images load onto event detail data');
   const root = document.createElement('main');
   render(root, { path: 'moderacja' });
 

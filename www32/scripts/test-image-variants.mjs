@@ -20,6 +20,13 @@ const lazy = picture(image, 'Rynek i ratusz');
 assert.match(lazy, /loading="lazy"/);
 assert.doesNotMatch(lazy, /fetchpriority/);
 
+// Zatwierdzone grafiki źródłowe są hostowane zewnętrznie i muszą zachować pełny URL,
+// zamiast doklejać do niego prefiks zasobów GitHub Pages.
+const remoteImage = picture({ jpg: 'https://kociewie24.eu/wp-content/uploads/approved.jpg' }, 'Plakat ze źródła');
+assert.match(remoteImage, /src="https:\/\/kociewie24\.eu\/wp-content\/uploads\/approved\.jpg"/);
+assert.match(remoteImage, /srcset="https:\/\/kociewie24\.eu\/wp-content\/uploads\/approved\.jpg 1280w"/);
+assert.doesNotMatch(remoteImage, /\/01\/www32\/https:/);
+
 // String path (jako w danych, gdy zdarzenie ma tylko pole jpg) też dostaje warianty.
 const fromString = picture('assets/images/jpg/tczew-most-kociewie.jpg', 'Most w Tczewie');
 assert.match(fromString, /assets\/thumbs\/images\/webp\/tczew-most-kociewie\.webp 512w/);
