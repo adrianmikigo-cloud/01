@@ -62,8 +62,13 @@ jobs:
         with:
           node-version: 22
 
-      - name: Install HTML parser
-        run: npm ci --prefix www32/scripts --ignore-scripts
+      - name: Configure Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install Scrapling
+        run: python -m pip install -r www32/scripts/scrapling-requirements.txt
 
       - name: Fetch feeds and event pages
         id: scrape
@@ -77,13 +82,13 @@ jobs:
         run: |
           mkdir -p "$(dirname "$SCRAPE_OUT")"
           if [[ -n "$EVENT" ]]; then
-            node www32/scripts/scrape-feeds.mjs --event "$EVENT" --out "$SCRAPE_OUT"
+            python www32/scripts/scrapling_scraper.py --event "$EVENT" --out "$SCRAPE_OUT"
           elif [[ "$CATALOG_DETAILS" == "true" ]]; then
-            node www32/scripts/scrape-feeds.mjs --catalog-details --out "$SCRAPE_OUT"
+            python www32/scripts/scrapling_scraper.py --catalog-details --out "$SCRAPE_OUT"
           elif [[ "$SOURCE" == "all" ]]; then
-            node www32/scripts/scrape-feeds.mjs --out "$SCRAPE_OUT"
+            python www32/scripts/scrapling_scraper.py --out "$SCRAPE_OUT"
           else
-            node www32/scripts/scrape-feeds.mjs --source "$SOURCE" --out "$SCRAPE_OUT"
+            python www32/scripts/scrapling_scraper.py --source "$SOURCE" --out "$SCRAPE_OUT"
           fi
 
       - name: Keep a downloadable result even when a feed fails
@@ -111,6 +116,11 @@ jobs:
             '- Wynik nie jest publikowany; zaimportuj `latest.json` do widoku moderacji.',
           ].join('\n');
           console.log(summary);
+          const sources = (result.runs || []).map(run => {
+            const id = String(run.sourceId || '').replace(/[^a-z0-9-]/gi, '');
+            return `${id}=${Number(run.candidateCount) || 0}${run.error ? '(blad)' : ''}`;
+          }).join(', ');
+          console.log(`::notice::Scrapling: ${result.candidates.length} kandydatow; bez daty ${result.candidates.filter(c => !c.startDate).length}; bledy szczegolow ${result.candidates.filter(c => c.detailError).length}. Zrodla: ${sources}`);
           await import('node:fs/promises').then(({ appendFile }) => appendFile(process.env.GITHUB_STEP_SUMMARY, `${summary}\n`));
           NODE
 

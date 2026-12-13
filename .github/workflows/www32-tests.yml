@@ -35,6 +35,14 @@ jobs:
         with:
           node-version: 22
 
+      - name: Set up Python for Scrapling
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Test Scrapling scraper (offline)
+        run: python -m pip install -r www32/scripts/scrapling-requirements.txt && python www32/scripts/test_scrapling_scraper.py
+
       - name: Scraper (offline)
         working-directory: www32/scripts
         run: npm ci --ignore-scripts && npm test
