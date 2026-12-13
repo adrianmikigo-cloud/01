@@ -28,6 +28,18 @@
   <meta name="twitter:image" content="https://adrianmikigo-cloud.github.io/01/www32/assets/images/jpg/starogard-rynek-ratusz.jpg">
 
   <script>
+    // Na telefonach otwieramy domyślnie uproszczony pełnoekranowy widok.
+    (function () {
+      try {
+        var classic = new URLSearchParams(location.search).get('classic') === '1';
+        var route = location.hash;
+        var homeRoute = !route || route === '#' || route === '#/' || route === '#/';
+        if (!classic && homeRoute && window.matchMedia('(max-width: 720px)').matches) location.replace('prosty.html');
+      } catch (error) {}
+    })();
+  </script>
+
+  <script>
     // Preferencje wyglądu przed pierwszym malowaniem (bez migotania motywu).
     (function () {
       try {

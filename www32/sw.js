@@ -1,20 +1,20 @@
-const VERSION = 'kl-www32-v7';
+const VERSION = 'kl-www32-v8';
 const CORE_CACHE = `${VERSION}-core`;
 const DATA_CACHE = `${VERSION}-data`;
 const IMAGE_CACHE = `${VERSION}-images`;
 const MAX_IMAGES = 120;
 
 const CORE_FILES = [
-  './', './index.html', './manifest.webmanifest', './assets/icons/favicon.svg',
+  './', './index.html', './prosty.html', './manifest.webmanifest', './assets/icons/favicon.svg',
   './assets/vendor/lenis.min.js', './assets/vendor/leaflet/leaflet.js', './assets/vendor/leaflet/leaflet.css',
   './assets/vendor/leaflet/images/layers.png', './assets/vendor/leaflet/images/layers-2x.png',
   './assets/vendor/leaflet/images/marker-icon.png', './assets/vendor/leaflet/images/marker-icon-2x.png', './assets/vendor/leaflet/images/marker-shadow.png',
-  './css/base.css', './css/calendar.css', './css/components.css', './css/fonts.css', './css/layouts.css', './css/map.css', './css/pages.css', './css/responsive.css', './css/tokens.css', './css/views.css', './css/features.css',
-  './js/app.js',
+  './css/base.css', './css/calendar.css', './css/components.css', './css/fonts.css', './css/layouts.css', './css/map.css', './css/pages.css', './css/responsive.css', './css/tokens.css', './css/views.css', './css/features.css', './css/simple.css',
+  './js/app.js', './js/simple.js',
   './js/components/calendar.js', './js/components/cards.js', './js/components/customizer.js', './js/components/filters.js', './js/components/footer.js', './js/components/header.js', './js/components/lightbox.js', './js/components/map.js', './js/components/pagehead.js', './js/components/searchbar.js', './js/components/share.js', './js/components/toast.js',
   './js/core/calendar-export.js', './js/core/data.js', './js/core/dom.js', './js/core/format.js', './js/core/freshness.js', './js/core/i18n.js', './js/core/icons.js', './js/core/motion.js', './js/core/notifications.js', './js/core/router.js', './js/core/store.js',
   './js/views/about.js', './js/views/admin.js', './js/views/calendar.js', './js/views/categories.js', './js/views/contact.js', './js/views/detail.js', './js/views/events.js', './js/views/home.js', './js/views/locations.js', './js/views/map.js', './js/views/news.js', './js/views/notifications.js', './js/views/notfound.js', './js/views/planner.js', './js/views/sources.js', './js/views/submission.js',
-  './data/categories.json', './data/config.json', './data/events.json', './data/locations.json', './data/news.json', './data/sources.json',
+  './data/categories.json', './data/config.json', './data/events.json', './data/locations.json', './data/news.json', './data/sources.json', './data/source-event-media.json', './data/source-event-text.json',
 ];
 
 const scopedUrl = (path) => new URL(path, self.registration.scope).href;

@@ -5,7 +5,7 @@
  */
 
 import { icon } from '../core/icons.js';
-import { esc, href } from '../core/dom.js';
+import { esc, href, assetRoot } from '../core/dom.js';
 import { link } from '../core/router.js';
 import { getFavorites, getLayout } from '../core/store.js';
 import { formatDate, dayNumber, monthShort, todayISO } from '../core/format.js';
@@ -34,6 +34,7 @@ function navMarkup(nav, currentPath, { limit = MAIN_LIMIT } = {}) {
 function actionsMarkup({ cta = null, searchLink = true } = {}) {
   const favorites = getFavorites().length;
   return `<div class="site-header__actions">
+    <a class="btn btn--ghost btn--sm simple-view-link" href="${assetRoot()}prosty.html">Prosty widok</a>
     ${searchLink ? `<a class="icon-btn" href="${link('/wydarzenia', { fokus: '1' })}" aria-label="Szukaj wydarzeń">${icon('search')}</a>` : ''}
     <a class="icon-btn" href="${link('/wydarzenia', { ulubione: '1' })}" aria-label="Moje ulubione (${favorites})">
       ${icon('heart')}
