@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T19:05:19.097Z",
+  "generatedAt": "2026-12-13T19:06:47.538Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 49,
+    "totalDetected": 50,
     "publishedCount": 49,
-    "unpublishedCount": 0,
-    "thumbnailsCount": 49,
+    "unpublishedCount": 1,
+    "thumbnailsCount": 50,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -462,6 +462,113 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-05T14:37:44Z"
+    },
+    {
+      "folder": "designer",
+      "displayCode": "DESIGNER",
+      "title": "Rafał Kubiak — Graphic & Web Design",
+      "description": "Portfolio graficznego i web designera — branding, editorial, plakaty, opakowania i projekty cyfrowe.",
+      "url": "https://adrianmikigo-cloud.github.io/01/designer/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/designer",
+      "thumbnail": "portfolio/thumbnails/designer.webp",
+      "thumbnailFallback": "portfolio/thumbnails/designer.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript",
+        "JSON Data"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Animacje",
+        "Interaktywne elementy",
+        "Przełącznik motywów i układów",
+        "Zapisywanie danych",
+        "Integracje z API i danymi"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 3 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Przełącznik motywów i układów",
+          "evidence": "Dynamiczna zmiana wariantów stylistycznych lub palet barw"
+        },
+        {
+          "name": "Zapisywanie danych",
+          "evidence": "Trwały zapis preferencji, ulubionych lub koszyka w localStorage"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        }
+      ],
+      "structure": [
+        {
+          "name": "css/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 16,
+          "children": [
+            "designer.css"
+          ]
+        },
+        {
+          "name": "data/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 4,
+          "children": [
+            "projects.json"
+          ]
+        },
+        {
+          "name": "js/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 7,
+          "children": [
+            "designer.js"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 8
+        }
+      ],
+      "stats": {
+        "htmlFiles": 1,
+        "cssFiles": 1,
+        "jsFiles": 1,
+        "jsonFiles": 1,
+        "totalFiles": 4,
+        "totalSizeKB": 35,
+        "subpages": 1
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-13T18:59:21Z"
     },
     {
       "folder": "flex-und-flora-4",
