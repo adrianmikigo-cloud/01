@@ -10,10 +10,12 @@ const data={'events.json':fixture,'source-event-media-review.json':{events:{one:
 async function mount(memory=new Map(), opts={}) {
  const {document,window}=parseHTML(html); let blob, requests={};
  document.querySelector('#filter option').setAttribute('selected','');
+ document.querySelector('#period option').setAttribute('selected','');
  const localStorage={getItem:k=>memory.get(k)??null,setItem:(k,v)=>{if(opts.quota)throw Error('quota');memory.set(k,v)}};
- const fetch=async path=>{const name=path.split('/').at(-1).split('?')[0];requests[name]=(requests[name]||0)+1;if(opts.retry&&name==='events.json'&&requests[name]===1)return {ok:true,json:async()=>{throw Error('empty')}};return {ok:true,json:async()=>data[name]}};
+ const fetch=async path=>{const name=path.split('/').at(-1).split('?')[0];requests[name]=(requests[name]||0)+1;if(opts.retry&&name==='events.json'&&requests[name]===1)return {ok:true,json:async()=>{throw Error('empty')}};return {ok:true,json:async()=>name==='events.json'&&opts.events?opts.events:data[name]}};
  class FakeURL extends URL {} FakeURL.createObjectURL=x=>{blob=x;return 'blob:test'};FakeURL.revokeObjectURL=()=>{};
- const context={document,localStorage,fetch,URL:FakeURL,Blob,Date,Set,Map,Promise,console,location:{href:'https://example.com/prosty-admin.html'},navigator:{},matchMedia:()=>({matches:false}),setTimeout};
+ const Clock = opts.now ? class extends Date { constructor(...args) { super(...(args.length ? args : [opts.now])); } static now() { return new Date(opts.now).getTime(); } } : Date;
+ const context={document,localStorage,fetch,URL:FakeURL,Blob,Date:Clock,Set,Map,Promise,console,location:{href:'https://example.com/prosty-admin.html'},navigator:{},matchMedia:()=>({matches:false}),setTimeout};
  vm.runInNewContext(script,context);await new Promise(r=>setTimeout(r,15));
  const click=el=>el.dispatchEvent(new window.Event('click',{bubbles:true}));
  const input=(el,value,type='input')=>{if(el.tagName==='SELECT'){for(const option of el.querySelectorAll('option')) option.removeAttribute('selected');el.querySelector(`option[value="${value}"]`).setAttribute('selected','');}else el.value=value;el.dispatchEvent(new window.Event(type,{bubbles:true}));};
@@ -51,4 +53,27 @@ assert.match(d.querySelector('#save-status').textContent,/Data zakończenia/);as
 const broken=await mount(new Map(),{quota:true});broken.click(broken.document.querySelector('[data-open="one"]'));broken.click(broken.document.querySelector('#approve'));
 assert.match(broken.document.querySelector('#save-status').textContent,/Nie zapisano/);assert.equal(broken.document.querySelector('#export').disabled,true);
 const corrupt=new Map([['kociewie.prosty-admin.v1','not JSON']]);const unsafe=await mount(corrupt);unsafe.click(unsafe.document.querySelector('[data-open="one"]'));unsafe.input(unsafe.document.querySelector('[data-field="title"]'),'a');assert.equal(corrupt.get('kociewie.prosty-admin.v1'),'not JSON','corrupt storage not overwritten');
-console.log('OK: prosty admin — retry, all events, editing, photo decisions, approvals, export, reload and storage errors');
+// At this instant it is already January 1 in Poland, but still December 31 UTC.
+const dated = [
+ {id:'past',title:'Archiwum',startDate:'2026-12-30',endDate:'2026-12-31'},
+ {id:'ongoing',title:'Trwa',startDate:'2026-12-30',endDate:'2027-01-01'},
+ {id:'today',title:'Dziś',startDate:'2027-01-01',featured:true},
+ {id:'last',title:'Trzeci dzień',startDate:'2027-01-03'},
+ {id:'later',title:'Później',startDate:'2027-01-04',featured:true},
+ {id:'unknown',title:'Bez daty',featured:true}
+];
+const filters=await mount(new Map(),{events:dated,now:'2026-12-31T23:30:00Z'});
+const ids=()=>[...filters.document.querySelectorAll('[data-open]')].map(el=>el.dataset.open);
+const selectPeriod=value=>filters.input(filters.document.querySelector('#period'),value,'change');
+selectPeriod('upcoming');assert.deepEqual(ids(),['ongoing','today','last','later']);
+selectPeriod('archive');assert.deepEqual(ids(),['past']);
+selectPeriod('three-days');assert.deepEqual(ids(),['ongoing','today','last']);
+selectPeriod('featured');assert.deepEqual(ids(),['today','later','unknown']);
+filters.input(filters.document.querySelector('#search'),'później');assert.deepEqual(ids(),['later']);
+filters.input(filters.document.querySelector('#search'),'');
+filters.click(filters.document.querySelector('[data-open="later"]'));
+filters.input(filters.document.querySelector('[data-field="featured"]'),'false');
+assert.deepEqual(ids(),['today','unknown'],'local edit updates the featured filter immediately');
+selectPeriod('all');filters.input(filters.document.querySelector('#filter'),'draft','change');assert.deepEqual(ids(),['later'],'period and editorial filters combine');
+assert.ok(filters.memory.has('kociewie.prosty-admin.v1'),'filtering did not erase edits');
+console.log('OK: prosty admin — retry, all events, editing, photo decisions, approvals, export, reload, storage and calendar filters');
