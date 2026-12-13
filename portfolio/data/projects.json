@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T00:20:18.276Z",
+  "generatedAt": "2026-12-13T07:01:54.873Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7188,7 +7188,7 @@
           "name": "data/",
           "type": "dir",
           "fileCount": 8,
-          "sizeKB": 206,
+          "sizeKB": 208,
           "children": [
             "boards.json",
             "categories.json",
@@ -7204,7 +7204,7 @@
           "name": "docs/",
           "type": "dir",
           "fileCount": 2,
-          "sizeKB": 13,
+          "sizeKB": 14,
           "children": [
             "BOARDS.md",
             "DATA_SOURCES.md"
@@ -7226,7 +7226,7 @@
           "name": "scripts/",
           "type": "dir",
           "fileCount": 27,
-          "sizeKB": 147,
+          "sizeKB": 148,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7306,14 +7306,14 @@
         "jsFiles": 65,
         "jsonFiles": 9,
         "totalFiles": 826,
-        "totalSizeKB": 79600,
+        "totalSizeKB": 79603,
         "subpages": 80
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T01:19:27+01:00"
+      "lastUpdated": "2026-12-13T08:01:13+01:00"
     },
     {
       "folder": "www33",
