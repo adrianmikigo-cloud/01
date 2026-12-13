@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pl" data-view="cards">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#f4f6f2">
+  <meta name="description" content="Prosty, szybki kalendarz wydarzeń Kociewia — czytelny na telefonie i komputerze.">
+  <title>Wydarzenia Kociewia — prosty widok | KOCIEWIE LIVE</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/simple.css">
+  <script>
+    (function () {
+      try {
+        const mobile = window.matchMedia('(max-width: 720px)').matches;
+        document.documentElement.dataset.view = mobile ? 'mobile' : (localStorage.getItem('kl_simple_view') || 'cards');
+      } catch { document.documentElement.dataset.view = 'mobile'; }
+    })();
+  </script>
+</head>
+<body>
+  <div class="simple-shell">
+    <header class="simple-header">
+      <a class="simple-brand" href="index.html?classic=1#/" aria-label="Kociewie Live — pełny portal">
+        <span class="simple-brand__mark" aria-hidden="true">K</span>
+        <span><strong>KOCIEWIE<span>·</span>LIVE</strong><small>Wydarzenia blisko Ciebie</small></span>
+      </a>
+      <div class="simple-header__actions">
+        <div class="view-switch" role="group" aria-label="Wybierz wygląd strony">
+          <button type="button" data-view-choice="cards" aria-pressed="true">Kafelki</button>
+          <button type="button" data-view-choice="list" aria-pressed="false">Lista</button>
+        </div>
+        <a class="classic-link" href="index.html?classic=1#/">Pełny portal <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main class="simple-main" id="main">
+      <section class="simple-hero" aria-labelledby="pageTitle">
+        <div class="simple-hero__copy">
+          <p class="simple-eyebrow"><span class="live-dot"></span> Kalendarz regionu</p>
+          <h1 id="pageTitle">Co dzieje się <span>na Kociewiu?</span></h1>
+          <p class="simple-intro">Koncerty, spotkania, sport i wydarzenia rodzinne. Bez zbędnych dodatków — szybko znajdź coś dla siebie.</p>
+        </div>
+        <div class="simple-count" aria-live="polite"><strong id="upcomingCount">—</strong><span>nadchodzących wydarzeń</span></div>
+      </section>
+
+      <section class="simple-controls" aria-label="Wyszukaj i filtruj wydarzenia">
+        <label class="search-box" for="eventSearch">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="eventSearch" type="search" placeholder="Szukaj wydarzenia lub miejscowości" autocomplete="off">
+          <kbd>/</kbd>
+        </label>
+        <label class="range-control" for="eventRange"><span class="visually-hidden">Zakres wydarzeń</span>
+          <select id="eventRange"><option value="upcoming">Nadchodzące</option><option value="all">Wszystkie wydarzenia</option></select>
+        </label>
+      </section>
+
+      <nav class="category-strip" id="categoryStrip" aria-label="Filtruj kategorię"></nav>
+
+      <section class="results-head" aria-live="polite">
+        <div><p class="simple-eyebrow">W Twojej okolicy</p><h2 id="resultsTitle">Najbliższe wydarzenia</h2></div>
+        <span class="results-count" id="resultsCount">Wczytywanie…</span>
+      </section>
+      <section class="simple-results" id="eventResults" aria-live="polite">
+        <div class="simple-loading"><span></span><span></span><span></span><p>Wczytuję wydarzenia…</p></div>
+      </section>
+    </main>
+
+    <nav class="mobile-dock" aria-label="Szybkie akcje">
+      <a class="mobile-dock__active" href="#main"><span aria-hidden="true">⌂</span>Wydarzenia</a>
+      <button type="button" data-focus-search><span aria-hidden="true">⌕</span>Szukaj</button>
+      <a href="index.html?classic=1#/"><span aria-hidden="true">⋯</span>Pełny portal</a>
+    </nav>
+  </div>
+  <script type="module" src="js/simple.js"></script>
+</body>
+</html>
