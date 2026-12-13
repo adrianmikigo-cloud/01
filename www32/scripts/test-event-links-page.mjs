@@ -13,6 +13,7 @@ assert.match(page, /Zdjęcia i plakaty ze strony źródłowej/);
 assert.match(page, /sourceMedia\[event\.id\]/);
 assert.match(page, /\.slice\(0,12\)/, 'the public card can show every manually approved image, up to the schema limit');
 assert.match(page, /sourceImages\.length\s*\?\s*\[\]/, 'approved event images suppress stale generic city-gallery assets');
+assert.match(page, /allowedImageOrigins\.has\(image\.origin\)/, 'explicitly approved image CDN origins are accepted while unlisted hosts are rejected');
 assert.ok(page.indexOf('const sourceImages=') < page.indexOf('const media = sourceImages.length'), 'approved image list is initialized before selecting gallery assets');
 assert.match(page, /event\.shortDescription/);
 assert.match(page, /event\.description/);

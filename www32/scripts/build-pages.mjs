@@ -18,9 +18,31 @@ const root = path.resolve(here, '..');
 
 const readJSON = async (file) => JSON.parse(await readFile(path.join(root, 'data', file), 'utf8'));
 const events = await readJSON('events.json');
+const sourceMediaData = await readJSON('source-event-media.json');
 const config = await readJSON('config.json');
 const site = config.site;
 const siteUrl = site.url.replace(/\/$/, '') + '/';
+
+const eventImageUrl = (event) => {
+  const record = sourceMediaData.events?.[event.id];
+  if (record?.sourceUrl === event.sourceUrl && Array.isArray(record.images)) {
+    const allowedOrigins = new Set([new URL(event.sourceUrl).origin]);
+    for (const value of record.imageOrigins || []) {
+      try {
+        const origin = new URL(value);
+        if (origin.protocol === 'https:' && origin.origin === value) allowedOrigins.add(origin.origin);
+      } catch { /* ignore malformed manually approved origin */ }
+    }
+    const approved = record.images.find((value) => {
+      try {
+        const image = new URL(value);
+        return image.protocol === 'https:' && allowedOrigins.has(image.origin);
+      } catch { return false; }
+    });
+    if (approved) return approved;
+  }
+  return `${siteUrl}${event.image.jpg}`;
+};
 
 const escapeHtml = (value = '') =>
   String(value)
@@ -49,7 +71,7 @@ const eventSchema = (event) => {
     eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
     inLanguage: 'pl-PL',
     url: `${siteUrl}wydarzenia/${event.slug}.html`,
-    image: [`${siteUrl}${event.image.jpg}`],
+    image: [eventImageUrl(event)],
     isAccessibleForFree: event.isFree === true,
     location: {
       '@type': 'Place',
@@ -93,12 +115,12 @@ const pageTemplate = (event) => {
   <meta property="og:title" content="${escapeHtml(event.title)} — ${escapeHtml(event.city)}">
   <meta property="og:description" content="${escapeHtml(description)}">
   <meta property="og:url" content="${canonical}">
-  <meta property="og:image" content="${siteUrl}${event.image.jpg}">
+  <meta property="og:image" content="${eventImageUrl(event)}">
   <meta property="og:image:alt" content="${escapeHtml(event.title)}">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${escapeHtml(event.title)}">
   <meta name="twitter:description" content="${escapeHtml(description)}">
-  <meta name="twitter:image" content="${siteUrl}${event.image.jpg}">
+  <meta name="twitter:image" content="${eventImageUrl(event)}">
   <script>
     (function () {
       try {
@@ -191,7 +213,7 @@ const urls = [
     loc: `${siteUrl}wydarzenia/${event.slug}.html`,
     priority: event.featured ? '0.8' : '0.6',
     changefreq: event.status === 'cancelled' ? 'yearly' : 'weekly',
-    image: `${siteUrl}${event.image.jpg}`,
+    image: eventImageUrl(event),
     title: event.title,
   })),
 ];

@@ -58,7 +58,9 @@
         const approvedText=sourceTextRecord?.sourceUrl===event.sourceUrl&&typeof sourceTextRecord.text==='string'?sourceTextRecord.text:'';
         const sourceText=approvedText?`<details class="source-text"><summary>Rozwinięte informacje ze źródła</summary><div class="source-text-content">${approvedText.split(/\n{2,}/).map(paragraph=>`<p>${escapeHtml(paragraph).replace(/\n/g,'<br>')}</p>`).join('')}</div></details>`:'';
         let eventOrigin='';try{eventOrigin=new URL(event.sourceUrl).origin}catch{}
-        const sourceImages=(sourceMedia[event.id]?.sourceUrl===event.sourceUrl?sourceMedia[event.id]?.images||[]:[]).filter(url=>{try{const image=new URL(url);return image.protocol==='https:'&&image.origin===eventOrigin}catch{return false}}).slice(0,12);
+        const mediaRecord=sourceMedia[event.id]?.sourceUrl===event.sourceUrl?sourceMedia[event.id]:null;
+        const allowedImageOrigins=new Set([eventOrigin,...(mediaRecord?.imageOrigins||[])]);
+        const sourceImages=(mediaRecord?.images||[]).filter(url=>{try{const image=new URL(url);return image.protocol==='https:'&&allowedImageOrigins.has(image.origin)}catch{return false}}).slice(0,12);
         const media = sourceImages.length ? [] : [event.image,...(event.gallery||[])].filter(Boolean);
         const seen = new Set();
         const uniqueMedia = media.filter(image=>{const key=image.jpg||image.webp||image.avif;if(!key||seen.has(key))return false;seen.add(key);return true;});

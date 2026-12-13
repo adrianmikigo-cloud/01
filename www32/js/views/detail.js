@@ -74,7 +74,8 @@ function galleryMarkup(event) {
   const sourceImages = (event.sourceArticleImages || []).filter((url) => {
     try {
       const image = new URL(url);
-      return image.protocol === 'https:' && image.origin === new URL(event.sourceUrl).origin;
+      const allowedOrigins = event.sourceArticleImageOrigins || [new URL(event.sourceUrl).origin];
+      return image.protocol === 'https:' && allowedOrigins.includes(image.origin);
     } catch { return false; }
   });
   sourceImages.forEach((url) => {

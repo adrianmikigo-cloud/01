@@ -129,8 +129,8 @@ export function approvedEventThumbnail(event) {
   const url = event?.sourceArticleImages?.find((value) => {
     try {
       const image = new URL(value);
-      const source = new URL(event.sourceUrl);
-      return image.protocol === 'https:' && image.origin === source.origin;
+      const allowedOrigins = event.sourceArticleImageOrigins || [new URL(event.sourceUrl).origin];
+      return image.protocol === 'https:' && allowedOrigins.includes(image.origin);
     } catch { return false; }
   });
   return url ? { jpg: url } : null;
