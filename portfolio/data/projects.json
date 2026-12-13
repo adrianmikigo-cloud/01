@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:26:21.717Z",
+  "generatedAt": "2026-12-13T19:38:00.751Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -523,10 +523,19 @@
       ],
       "structure": [
         {
+          "name": "assets/",
+          "type": "dir",
+          "fileCount": 6,
+          "sizeKB": 163,
+          "children": [
+            "projects"
+          ]
+        },
+        {
           "name": "css/",
           "type": "dir",
           "fileCount": 1,
-          "sizeKB": 16,
+          "sizeKB": 17,
           "children": [
             "designer.css"
           ]
@@ -560,15 +569,15 @@
         "cssFiles": 1,
         "jsFiles": 1,
         "jsonFiles": 1,
-        "totalFiles": 4,
-        "totalSizeKB": 35,
+        "totalFiles": 10,
+        "totalSizeKB": 199,
         "subpages": 1
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T19:22:14Z"
+      "lastUpdated": "2026-12-13T19:35:21Z"
     },
     {
       "folder": "flex-und-flora-4",
