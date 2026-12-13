@@ -11,11 +11,7 @@ let resultsCount = document.querySelector('#resultsCount');
 let resultsTitle = document.querySelector('#resultsTitle');
 let upcomingCount = document.querySelector('#upcomingCount');
 const modeButtons = [...document.querySelectorAll('[data-view-choice]')];
-const menu = document.querySelector('#simpleMenu');
-const topNav = document.querySelector('#simpleTopNav');
-const menuItems = document.querySelector('#simpleMenuItems');
-const menuBackdrop = document.querySelector('#simpleMenuBackdrop');
-const menuToggle = document.querySelector('#simpleMenuToggle');
+const footerNav = document.querySelector('#simpleFooterNav');
 const mobileQuery = window.matchMedia('(max-width: 720px)');
 
 let events = [];
@@ -45,39 +41,22 @@ function renderMenu(navigation) {
   const section = new URLSearchParams(location.search).get('section') || 'wydarzenia';
   const currentLocation = new URLSearchParams(location.search).get('location') || '';
   const locationOptions = locations().map((item) => `<option value="${esc(item.id)}"${item.id === currentLocation ? ' selected' : ''}>${esc(item.name)}</option>`).join('');
-  topNav.innerHTML = navigation.map((item) => item.path === 'miejscowosci'
-    ? `<label class="simple-top-nav__location"><span class="visually-hidden">Wybierz miejscowość</span><select id="topLocationSelect" aria-label="Miejscowości"><option value="">Miejscowości</option>${locationOptions}</select></label>`
-    : `<a class="simple-top-nav__link" href="${sectionUrl(item.path)}"${item.path === section ? ' aria-current="page"' : ''}>${esc(item.label)}</a>`).join('');
-  const locationSelect = topNav.querySelector('#topLocationSelect');
-  locationSelect?.addEventListener('change', () => {
-    if (locationSelect.value) location.href = sectionUrl('wydarzenia') + `&location=${encodeURIComponent(locationSelect.value)}`;
-    else location.href = sectionUrl('wydarzenia');
-  });
   const extras = [
     { path: 'planer', label: 'Planer weekendowy' },
     { path: 'powiadomienia', label: 'Przypomnienia' },
     { path: 'zglos-wydarzenie', label: 'Zgłoś wydarzenie' },
     { path: 'zrodla', label: 'Źródła danych' },
   ];
-  const linkMarkup = (item) => `<a class="simple-menu__link" href="${sectionUrl(item.path)}"><span>${esc(item.label)}</span><span aria-hidden="true">›</span></a>`;
-  menuItems.innerHTML = `<p class="simple-menu__group">Nawigacja</p>${navigation.map(linkMarkup).join('')}<p class="simple-menu__group">Więcej</p>${extras.map(linkMarkup).join('')}`;
-  menuItems.querySelectorAll('.simple-menu__link').forEach((link) => {
-    const target = new URL(link.href, location.href).searchParams.get('section');
-    if (target === section) link.setAttribute('aria-current', 'page');
+  const linkMarkup = (item) => `<a class="simple-footer__link" href="${sectionUrl(item.path)}"${item.path === section ? ' aria-current="page"' : ''}>${esc(item.label)}</a>`;
+  const primaryLinks = navigation.filter((item) => item.path !== 'miejscowosci').map(linkMarkup).join('');
+  const extraLinks = extras.map(linkMarkup).join('');
+  const locationControl = `<label class="simple-footer__location"><span>Wybierz miejscowość</span><select id="footerLocationSelect" aria-label="Wybierz miejscowość"><option value="">Miejscowości</option>${locationOptions}</select></label>`;
+  footerNav.innerHTML = `<div class="simple-footer__group"><h2>Odkrywaj</h2>${primaryLinks}${locationControl}</div><div class="simple-footer__group"><h2>Więcej</h2>${extraLinks}</div>`;
+  const locationSelect = footerNav.querySelector('#footerLocationSelect');
+  locationSelect?.addEventListener('change', () => {
+    if (locationSelect.value) location.href = sectionUrl('wydarzenia') + `&location=${encodeURIComponent(locationSelect.value)}`;
+    else location.href = sectionUrl('wydarzenia');
   });
-}
-
-function setMenuOpen(open) {
-  if (!menu || !menuBackdrop) return;
-  menu.classList.toggle('is-open', open);
-  menu.setAttribute('aria-hidden', String(!open));
-  menu.inert = !open;
-  menuBackdrop.hidden = !open;
-  menuToggle?.setAttribute('aria-expanded', String(open));
-  document.querySelectorAll('[data-open-menu]').forEach((button) => button.setAttribute('aria-expanded', String(open)));
-  document.body.classList.toggle('simple-menu-open', open);
-  if (open) menu.querySelector('a')?.focus({ preventScroll: true });
-  else if (document.activeElement === menuToggle || document.activeElement === document.querySelector('#simpleMenuClose')) menuToggle?.focus({ preventScroll: true });
 }
 
 function renderCategories() {
@@ -138,7 +117,13 @@ function editorialParagraphs(text) {
     if (parts.length > 1 && parts.every((part) => /^[📅🕘🕒📍🎄🎅🎁🎨🥟🎶📸🏆❤️✨🧡🎟️]/u.test(part))) {
       return `<ul class="simple-detail__bullet-list">${parts.map((part) => `<li>${esc(part)}</li>`).join('')}</ul>`;
     }
-    return `<p>${esc(block).replace(/\n/g, '<br>')}</p>`;
+    const lines = block.split('\n').map((line) => line.trim()).filter(Boolean);
+    return lines.map((line) => {
+      const keyLine = line.match(/^(DATA|TERMIN|GODZINA|MIEJSCE|GDZIE|LOKALIZACJA|NAZWA WYDARZENIA|WSTĘP|ORGANIZATOR)\s*[:–—-]\s*(.*)$/iu);
+      return keyLine
+        ? `<p class="simple-detail__key-line"><strong>${esc(keyLine[1])}:</strong> ${esc(keyLine[2])}</p>`
+        : `<p>${esc(line)}</p>`;
+    }).join('');
   }).join('');
 }
 
@@ -160,9 +145,10 @@ function renderDetail(event) {
   const startDate = event.startDate ? formatDate(event.startDate, 'long') : 'Termin niepodany';
   const timeRange = event.startTime ? `${formatTime(event.startTime)}${event.endTime ? `–${formatTime(event.endTime)}` : ''}` : '';
   const facts = [
-    { icon: '📅', label: 'Termin', value: startDate },
+    { icon: '📅', label: 'Data', value: startDate },
     timeRange ? { icon: '🕒', label: 'Godzina', value: timeRange } : null,
-    { icon: '📍', label: 'Miejsce', value: event.venue || event.city || 'Nie podano' },
+    { icon: '📍', label: 'Miejsce', value: event.venue || 'Nie podano' },
+    { icon: '⌖', label: 'Gdzie', value: [event.address, event.city].filter(Boolean).join(', ') || 'Nie podano' },
     { icon: '🎟️', label: 'Wstęp', value: price },
     event.organizer ? { icon: '🏛️', label: 'Organizator', value: event.organizer } : null,
   ].filter(Boolean);
@@ -171,8 +157,8 @@ function renderDetail(event) {
   main.innerHTML = `<article class="simple-detail">
       <div class="simple-detail__media">${hero}</div>
       <div class="simple-detail__content">
-        <a class="simple-back" href="prosty.html?section=wydarzenia"><span aria-hidden="true">←</span> Wróć do wydarzeń</a>
         <p class="simple-eyebrow"><span aria-hidden="true">✦</span> ${esc(event.categoryMeta?.label || 'Wydarzenie')} · ${esc(event.city || '')}</p>
+        <p class="simple-detail__title-label">Nazwa wydarzenia</p>
         <h1>${esc(event.title)}</h1>
         ${intro ? `<p class="simple-detail__intro">${esc(intro)}</p>` : ''}
         ${description ? `<section class="simple-detail__story"><h2><span aria-hidden="true">✧</span> O wydarzeniu</h2>${description}</section>` : ''}
@@ -187,13 +173,10 @@ function renderDetail(event) {
       ${gallery ? `<section class="simple-detail__gallery-block" aria-label="Galeria zdjęć"><h2><span aria-hidden="true">▧</span> Zdjęcia z wydarzenia</h2><div class="simple-detail__gallery">${gallery}</div></section>` : ''}
     </article>`;
   document.title = `${event.title} — ${event.city} | KOCIEWIE LIVE`;
-  const dock = document.querySelector('.mobile-dock');
-  if (dock) dock.innerHTML = `<a class="mobile-dock__active" href="prosty.html?section=wydarzenia"><span aria-hidden="true">←</span>Lista</a>${event.sourceUrl ? `<a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer"><span aria-hidden="true">↗</span>Źródło</a>` : '<span></span>'}<button type="button" data-open-menu aria-controls="simpleMenu" aria-expanded="false"><span aria-hidden="true">☰</span>Menu</button>`;
 }
 
 function subpageHeader(eyebrow, title, lead = '') {
-  return `<a class="simple-back" href="${sectionUrl('wydarzenia')}"><span aria-hidden="true">←</span> Wróć do wydarzeń</a>
-    <header class="simple-subpage-head"><p class="simple-eyebrow">${esc(eyebrow)}</p><h1>${esc(title)}</h1>${lead ? `<p>${esc(lead)}</p>` : ''}</header>`;
+  return `<header class="simple-subpage-head"><p class="simple-eyebrow">${esc(eyebrow)}</p><h1>${esc(title)}</h1>${lead ? `<p>${esc(lead)}</p>` : ''}</header>`;
 }
 
 function renderCategoriesPage() {
@@ -342,14 +325,7 @@ modeButtons.forEach((button) => {
 });
 mobileQuery.addEventListener?.('change', syncView);
 window.addEventListener('resize', syncView, { passive: true });
-menuToggle?.addEventListener('click', () => setMenuOpen(!menu.classList.contains('is-open')));
-document.addEventListener('click', (event) => {
-  if (event.target.closest('[data-open-menu]')) setMenuOpen(true);
-});
-document.querySelector('#simpleMenuClose')?.addEventListener('click', () => setMenuOpen(false));
-menuBackdrop?.addEventListener('click', () => setMenuOpen(false));
 document.addEventListener('keydown', (event) => {
-  if (event.key === 'Escape') setMenuOpen(false);
   if (event.key === '/' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) {
     event.preventDefault();
     searchInput.focus();
