@@ -11,6 +11,7 @@ assert.match(page, /Rozwinięte informacje ze źródła/);
 assert.doesNotMatch(page, /source-event-text-review\.json/, 'public listing must not load unapproved source text');
 assert.match(page, /Zdjęcia i plakaty ze strony źródłowej/);
 assert.match(page, /sourceMedia\[event\.id\]/);
+assert.match(page, /\.slice\(0,12\)/, 'the public card can show every manually approved image, up to the schema limit');
 assert.match(page, /event\.shortDescription/);
 assert.match(page, /event\.description/);
 assert.match(page, /event\.gallery/);

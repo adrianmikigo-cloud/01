@@ -8,7 +8,7 @@ for (const [eventId, record] of Object.entries(media.events || {})) {
   const event = catalog.get(eventId);
   assert.ok(event, `source media must reference an existing event: ${eventId}`);
   assert.equal(record.sourceUrl, event.sourceUrl, `source URL must exactly match catalog for ${eventId}`);
-  assert.ok(Array.isArray(record.images) && record.images.length > 0 && record.images.length <= 3, `1–3 manually checked images required for ${eventId}`);
+  assert.ok(Array.isArray(record.images) && record.images.length > 0 && record.images.length <= 12, `1–12 manually checked images required for ${eventId}`);
   const source = new URL(event.sourceUrl);
   for (const imageUrl of record.images) {
     const image = new URL(imageUrl);
@@ -18,4 +18,4 @@ for (const [eventId, record] of Object.entries(media.events || {})) {
 }
 assert.ok(Object.keys(media.events || {}).length > 0, 'at least one manually reviewed source image is included');
 assert.ok(media.events['kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027']?.images?.includes('https://kociewie24.eu/wp-content/uploads/2026/11/270108-koncert-noworoczny-kayah-tczew.jpg'), 'Kayah event poster verified on its original event page must be included');
-console.log(`OK: ${Object.keys(media.events).length} curated source-media record(s), exact catalog source URL, HTTPS, same-origin, max 3 images.`);
+console.log(`OK: ${Object.keys(media.events).length} curated source-media record(s), exact catalog source URL, HTTPS, same-origin, max 12 images.`);

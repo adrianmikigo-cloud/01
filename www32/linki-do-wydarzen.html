@@ -61,7 +61,7 @@
         const seen = new Set();
         const uniqueMedia = media.filter(image=>{const key=image.jpg||image.webp||image.avif;if(!key||seen.has(key))return false;seen.add(key);return true;});
         let eventOrigin='';try{eventOrigin=new URL(event.sourceUrl).origin}catch{}
-        const sourceImages=(sourceMedia[event.id]?.sourceUrl===event.sourceUrl?sourceMedia[event.id]?.images||[]:[]).filter(url=>{try{const image=new URL(url);return image.protocol==='https:'&&image.origin===eventOrigin}catch{return false}}).slice(0,3);
+        const sourceImages=(sourceMedia[event.id]?.sourceUrl===event.sourceUrl?sourceMedia[event.id]?.images||[]:[]).filter(url=>{try{const image=new URL(url);return image.protocol==='https:'&&image.origin===eventOrigin}catch{return false}}).slice(0,12);
         const sourceGallery = sourceImages.length ? `<div><p class="media-title source-media-title">Zdjęcia i plakaty ze strony źródłowej (${sourceImages.length})</p><div class="gallery source-gallery">${sourceImages.map((url,index)=>{const alt=escapeHtml(`${event.title} — grafika ze źródła ${index+1}`);return `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer" aria-label="Otwórz oryginalną grafikę: ${alt}"><img data-source-image loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${escapeHtml(url)}" alt="${alt}"></a>`}).join('')}</div></div>` : '';
         const localGallery = uniqueMedia.length ? `<div><p class="media-title">Grafiki katalogowe (${uniqueMedia.length})</p><div class="gallery">${uniqueMedia.map((image,index)=>imageVariants(image,event.title,index)).join('')}</div></div>` : '';
         const gallery = `${sourceGallery}${localGallery}`;
