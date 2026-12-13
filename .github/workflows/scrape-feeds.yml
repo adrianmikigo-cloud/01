@@ -12,6 +12,11 @@ on:
         type: boolean
         required: false
         default: false
+      publish_media_review:
+        description: Zapisz wszystkie zebrane obrazy jako NIEZATWIERDZONE propozycje do redakcyjnego podglądu na bieżącej gałęzi
+        type: boolean
+        required: false
+        default: false
       source:
         description: Kanał do pobrania (pomijany przy odświeżaniu całego katalogu)
         required: true
@@ -38,6 +43,8 @@ jobs:
   scrape:
     name: Pobierz kolejkę do moderacji
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -107,6 +114,27 @@ jobs:
           path: ${{ runner.temp }}/scrape-inbox/
           if-no-files-found: error
           retention-days: 7
+
+      - name: Publish unapproved candidates to the review queue on this work branch
+        if: inputs.publish_media_review == true && inputs.catalog_details == true
+        env:
+          SCRAPE_OUT: ${{ runner.temp }}/scrape-inbox/latest.json
+        shell: bash
+        run: |
+          if [[ "$GITHUB_REF_NAME" == "main" ]]; then
+            echo "Unapproved review data must be generated on a work branch, not main."
+            exit 1
+          fi
+          node www32/scripts/build-source-media-review.mjs --inbox "$SCRAPE_OUT"
+          git add www32/data/source-event-media-review.json
+          if git diff --cached --quiet; then
+            echo "No new unapproved image candidates."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh unapproved source image review queue"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
 
       - name: Fail the run if a regular feed scrape failed
         if: steps.scrape.outcome == 'failure' && inputs.catalog_details != true

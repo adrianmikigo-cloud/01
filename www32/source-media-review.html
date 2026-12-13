@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Weryfikacja zdjęć źródłowych — Kociewie Live</title>
+  <style>
+    :root{color-scheme:light;--ink:#172229;--muted:#5f6b70;--line:#d8e0e3;--paper:#f5f8f8;--card:#fff;--accent:#176a59;--accent-soft:#e4f2ee}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(1120px,calc(100% - 32px));margin:32px auto 72px}h1{font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.1;margin:0 0 12px}h2{font-size:1.35rem;line-height:1.25;margin:0}.intro,.notice{max-width:850px;color:var(--muted)}.notice{background:#fff4d9;border:1px solid #ecd7a1;border-radius:12px;padding:14px 16px;margin:20px 0}.toolbar{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:12px 0;margin:18px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.toolbar strong{margin-right:auto}.button{border:1px solid var(--line);background:white;color:var(--ink);border-radius:9px;padding:9px 13px;font:inherit;font-weight:650;cursor:pointer}.button.primary{background:var(--accent);border-color:var(--accent);color:#fff}.button:disabled{opacity:.45;cursor:not-allowed}.event{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:20px 0;box-shadow:0 5px 18px #17343a0a}.event-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.source{font-size:.9rem;color:var(--accent);overflow-wrap:anywhere}.event-count{white-space:nowrap;font-size:.85rem;color:var(--muted)}.images{display:grid;grid-template-columns:repeat(auto-fill,minmax(205px,1fr));gap:12px;margin-top:16px}.candidate{border:1px solid var(--line);border-radius:12px;overflow:hidden;min-width:0}.candidate img{display:block;width:100%;height:230px;object-fit:contain;background:#e9eeee}.candidate .caption{padding:10px}.candidate label{display:flex;gap:9px;align-items:flex-start;font-weight:650;cursor:pointer}.candidate input{width:19px;height:19px;accent-color:var(--accent);flex:none;margin:2px 0 0}.url{display:block;font-size:.75rem;color:var(--muted);overflow-wrap:anywhere;margin-top:7px}.candidate .broken{display:none;padding:12px;background:#fff4d9;color:#67521d}.candidate.is-broken .broken{display:block}.candidate.is-broken img{display:none}.source-link{display:inline-block;margin-top:7px}.empty{padding:20px;background:#fff;border-radius:12px;color:var(--muted)}details{margin:24px 0;background:white;border:1px solid var(--line);border-radius:12px;padding:14px}textarea{width:100%;min-height:170px;margin-top:12px;padding:12px;border:1px solid var(--line);border-radius:8px;font:12px/1.45 ui-monospace,monospace}footer{color:var(--muted);font-size:.9rem;margin-top:28px}
+  </style>
+</head>
+<body>
+<main>
+  <h1>Weryfikacja zdjęć ze stron wydarzeń</h1>
+  <p class="intro">To prywatny w sensie redakcyjnym podgląd roboczy, ale sam adres nie jest zabezpieczony hasłem. Zaznacz tylko grafiki pasujące do danego wydarzenia. Zaznaczenia zostają w tej przeglądarce; eksport nie publikuje niczego na stronie wydarzeń.</p>
+  <div class="notice"><strong>Uwaga:</strong> lista zawiera niezatwierdzone obrazy z kart źródłowych — mogą się tu trafić stare plakaty, zdjęcia polecanych miejsc, reklamy lub grafiki niezwiązane z wydarzeniem. Oficjalna galeria wydarzeń pokazuje wyłącznie zatwierdzone pozycje.</div>
+  <div id="status" role="status">Wczytuję listę zdjęć…</div>
+  <div class="toolbar" id="toolbar" hidden>
+    <strong id="selection-count">Zaznaczono: 0</strong>
+    <button class="button" id="clear">Wyczyść zaznaczenia</button>
+    <button class="button primary" id="export">Przygotuj eksport zatwierdzonych</button>
+  </div>
+  <div id="events"></div>
+  <details id="export-panel" hidden>
+    <summary>Podgląd danych do zatwierdzenia</summary>
+    <p>Skopiuj JSON i przekaż go redakcji do wprowadzenia po dodatkowej kontroli. Sam wybór nie zmienia strony wydarzeń.</p>
+    <button class="button" id="copy">Kopiuj JSON</button>
+    <button class="button" id="download">Pobierz JSON</button>
+    <textarea id="output" readonly aria-label="Zaznaczone obrazy w formacie JSON"></textarea>
+  </details>
+  <footer>Źródła są otwierane w nowej karcie. Obrazy pozostają hostowane przez ich oryginalne serwisy.</footer>
+</main>
+<script>
+  const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const key='kociewie.source-media-review.v1';
+  let queue={events:{}};let selections=new Set();
+  try{selections=new Set(JSON.parse(localStorage.getItem(key)||'[]'))}catch{}
+  const status=document.querySelector('#status'),root=document.querySelector('#events'),toolbar=document.querySelector('#toolbar');
+  function persist(){try{localStorage.setItem(key,JSON.stringify([...selections]))}catch{}}
+  function updateCount(){const n=selections.size;document.querySelector('#selection-count').textContent=`Zaznaczono: ${n}`;document.querySelector('#export').disabled=!n}
+  function render(){
+    const records=Object.entries(queue.events||{});
+    document.querySelector('#toolbar').hidden=!records.length;
+    if(!records.length){root.innerHTML='<p class="empty">Nie ma teraz niezatwierdzonych zdjęć do sprawdzenia.</p>';return}
+    root.innerHTML=records.map(([id,event])=>{
+      let sourceOrigin='';try{sourceOrigin=new URL(event.sourceUrl).origin}catch{}
+      const candidates=(event.images||[]).filter(url=>{try{const image=new URL(url);return image.protocol==='https:'&&image.origin===sourceOrigin}catch{return false}});
+      const items=candidates.map((url,index)=>{
+        const selectionKey=JSON.stringify([id,event.sourceUrl,url]);const checked=selections.has(selectionKey);
+        const label=`${event.title||id} — obraz źródłowy ${index+1}`;
+        return `<article class="candidate"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(url)}" alt="${esc(label)}"></a><div class="broken">Nie udało się wyświetlić podglądu. Otwórz oryginał poniżej.</div><div class="caption"><label><input type="checkbox" data-selection="${esc(encodeURIComponent(selectionKey))}" ${checked?'checked':''}><span>Uznaj za pasujące</span></label><a class="source-link" href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">Otwórz stronę wydarzenia ↗</a><span class="url">${esc(url)}</span></div></article>`;
+      }).join('');
+      return `<section class="event"><div class="event-head"><div><h2>${esc(event.title||id)}</h2><a class="source" href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceUrl)}</a></div><span class="event-count">${candidates.length} kandydatów</span></div><div class="images">${items}</div></section>`;
+    }).join('');
+    root.querySelectorAll('input[data-selection]').forEach(box=>box.addEventListener('change',()=>{const selection=decodeURIComponent(box.dataset.selection);if(box.checked)selections.add(selection);else selections.delete(selection);persist();updateCount()}));
+    root.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>img.closest('.candidate')?.classList.add('is-broken'),{once:true}));
+    updateCount();
+  }
+  function exportSelection(){
+    const approved={generatedAt:new Date().toISOString(),events:{}};
+    for(const [id,event] of Object.entries(queue.events||{})){
+      let sourceOrigin='';try{sourceOrigin=new URL(event.sourceUrl).origin}catch{}
+      const images=(event.images||[]).filter(url=>{try{const image=new URL(url);return image.protocol==='https:'&&image.origin===sourceOrigin&&selections.has(JSON.stringify([id,event.sourceUrl,url]))}catch{return false}});
+      if(images.length)approved.events[id]={sourceUrl:event.sourceUrl,updatedAt:event.updatedAt||approved.generatedAt,images};
+    }
+    const output=JSON.stringify(approved,null,2);document.querySelector('#output').value=output;document.querySelector('#export-panel').hidden=false;document.querySelector('#export-panel').open=true;
+  }
+  document.querySelector('#clear').addEventListener('click',()=>{selections.clear();persist();render()});
+  document.querySelector('#export').addEventListener('click',exportSelection);
+  document.querySelector('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.querySelector('#output').value);document.querySelector('#copy').textContent='Skopiowano'}catch{document.querySelector('#output').focus();document.querySelector('#output').select()}});
+  document.querySelector('#download').addEventListener('click',()=>{const blob=new Blob([document.querySelector('#output').value+'\n'],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='source-event-media-approved.json';a.click();URL.revokeObjectURL(url)});
+  fetch('./data/source-event-media-review.json').then(r=>{if(!r.ok)throw Error();return r.json()}).then(data=>{queue=data;status.remove();render()}).catch(()=>{status.textContent='Nie udało się wczytać kolejki do weryfikacji.'});
+</script>
+</body>
+</html>

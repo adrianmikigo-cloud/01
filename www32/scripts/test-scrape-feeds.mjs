@@ -80,7 +80,7 @@ const page = `<html><head>
   <aside><img src="/reklama.jpg"></aside></div></article></body></html>`;
 const base = 'https://kociewie24.eu/wydarzenie/test/';
 const details = eventDetails(page, base);
-assert.deepEqual(details.images, ['https://kociewie24.eu/poster.jpg','https://kociewie24.eu/foto.webp',base + 'full.png']);
+assert.deepEqual(details.images, ['https://kociewie24.eu/poster.jpg','https://kociewie24.eu/foto.webp',base + 'full.png','https://kociewie24.eu/reklama.jpg']);
 assert.equal(details.startTime, '19:00');
 assert.equal(details.venue, 'CKiS');
 assert.equal(details.price, '0 PLN');
@@ -168,7 +168,7 @@ try {
   assert.equal(inbox.candidates.length, 2);
   assert.ok(inbox.candidates.every((item) => item.reviewStatus === 'pending'));
   assert.equal(inbox.candidates[0].venue, 'Grodzisko Owidz');
-  assert.equal(inbox.candidates[0].images.length, 3);
+  assert.equal(inbox.candidates[0].images.length, 4, 'the review queue retains peripheral source-page images too');
   assert.equal(inbox.candidates[0].publishedAt, '2026-12-10T10:00:00.000Z');
   assert.match(inbox.candidates[1].detailError, /poza/);
   assert.equal(requests.length, 6);

@@ -55,7 +55,7 @@ function schemaEvent(document, base) {
   return events.find(event => absolute(event.url, base) === base) || (events.length === 1 ? events[0] : {});
 }
 
-function gallery(document, scope, event, base) {
+function gallery(document, scope, event, base, { includePeripheral = false } = {}) {
   const images = new Map();
   function add(raw) {
     const url = absolute(raw, base);
@@ -67,7 +67,7 @@ function gallery(document, scope, event, base) {
   for (const image of [event.image].flat()) add(image?.contentUrl || image?.url || image);
   for (const meta of document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"],meta[property="og:image:secure_url"]')) add(meta.getAttribute('content'));
   for (const node of scope.querySelectorAll('a[href],img,source[srcset],[data-bg],[style*="background"]')) {
-    if (node.closest('aside,nav,footer,form,[role="complementary"],.related,.related-posts,.advert,.advertisement,[id*="advert"]')) continue;
+    if (!includePeripheral && node.closest('aside,nav,footer,form,[role="complementary"],.related,.related-posts,.advert,.advertisement,[id*="advert"]')) continue;
     if (node.matches('a')) {
       const href = node.getAttribute('href');
       if (/\.(?:jpe?g|png|webp|avif)(?:[?#]|$)/i.test(href)) add(href);
@@ -81,7 +81,7 @@ function gallery(document, scope, event, base) {
       node.getAttribute('data-bg'), node.getAttribute('src'),
       node.getAttribute('style')?.match(/background(?:-image)?\s*:[^;]*?url\(["']?([^"')]+)/i)?.[1]].some(add);
   }
-  return [...images.values()].slice(0, 12);
+  return [...images.values()];
 }
 
 function dateParts(value) {
@@ -100,6 +100,9 @@ function dateParts(value) {
 export function eventDetails(html, base) {
   const { document } = parseHTML(html);
   const event = schemaEvent(document, base);
+  // This queue is for human review, so retain same-page sidebar/recommendation images
+  // as candidates. They are never promoted to the public gallery automatically.
+  const imageCandidates = gallery(document, document, event, base, { includePeripheral: true });
   document.querySelectorAll('script,style,nav,footer,aside,form,.related,.related-posts,.tribe-related-events,.share-buttons').forEach(el => el.remove());
   const scope = document.querySelector('article,.tribe-events-single') || document.querySelector('main') || document.querySelector('body') || document;
   const field = selector => {
@@ -125,6 +128,6 @@ export function eventDetails(html, base) {
     organizer: name(event.organizer) || field('.tribe-organizer,[itemprop="organizer"]'),
     price: offer?.price != null ? clean(`${offer.price} ${offer.priceCurrency || ''}`) : field('.tribe-events-cost'),
     ticketUrl: absolute(offer?.url || ticket?.getAttribute('href'), base),
-    images: gallery(document, content, event, base),
+    images: imageCandidates,
   };
 }
