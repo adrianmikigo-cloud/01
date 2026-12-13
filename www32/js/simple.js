@@ -20,6 +20,11 @@ let activeLocation = '';
 
 function syncView() {
   let view = 'cards';
+  let mobileView = 'compact';
+  try {
+    const savedMobileView = localStorage.getItem('kl_simple_mobile_view');
+    if (['compact', 'photos', 'list'].includes(savedMobileView)) mobileView = savedMobileView;
+  } catch { /* pamięć przeglądarki może być wyłączona */ }
   if (mobileQuery.matches) view = 'mobile';
   else {
     try {
@@ -28,8 +33,12 @@ function syncView() {
     } catch { /* pamięć przeglądarki może być wyłączona */ }
   }
   document.documentElement.dataset.view = view;
+  document.documentElement.dataset.mobileLayout = mobileView;
   modeButtons.forEach((button) => {
     button.setAttribute('aria-pressed', String(button.dataset.viewChoice === view || (view === 'mobile' && button.dataset.viewChoice === 'list')));
+  });
+  document.querySelectorAll('[data-mobile-view-choice]').forEach((button) => {
+    button.setAttribute('aria-pressed', String(button.dataset.mobileViewChoice === mobileView));
   });
 }
 
@@ -268,7 +277,9 @@ function renderSection(section = 'wydarzenia', params = new URLSearchParams(loca
     activeLocation = params.get('location') || '';
     document.querySelector('#main').innerHTML = `<section class="simple-hero" aria-labelledby="pageTitle"><div class="simple-hero__copy"><p class="simple-eyebrow"><span class="live-dot"></span> Kalendarz regionu</p><h1 id="pageTitle">Co dzieje się <span>na Kociewiu?</span></h1><p class="simple-intro">Koncerty, spotkania, sport i wydarzenia rodzinne. Bez zbędnych dodatków — szybko znajdź coś dla siebie.</p></div><div class="simple-count" aria-live="polite"><strong id="upcomingCount">—</strong><span>nadchodzących wydarzeń</span></div></section>
       <section class="simple-controls" aria-label="Wyszukaj i filtruj wydarzenia"><label class="search-box" for="eventSearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input id="eventSearch" type="search" placeholder="Szukaj wydarzenia lub miejscowości" autocomplete="off"><kbd>/</kbd></label><label class="range-control" for="eventRange"><span class="visually-hidden">Zakres wydarzeń</span><select id="eventRange"><option value="upcoming">Nadchodzące</option><option value="all">Wszystkie wydarzenia</option></select></label></section>
-      <nav class="category-strip" id="categoryStrip" aria-label="Filtruj kategorię"></nav><section class="results-head" aria-live="polite"><div><p class="simple-eyebrow">W Twojej okolicy</p><h2 id="resultsTitle">Najbliższe wydarzenia</h2></div><span class="results-count" id="resultsCount">Wczytywanie…</span></section><section class="simple-results" id="eventResults" aria-live="polite"></section>`;
+      <nav class="category-strip" id="categoryStrip" aria-label="Filtruj kategorię"></nav>
+      <section class="mobile-layout-picker" aria-label="Wybierz układ wydarzeń na telefonie"><span class="mobile-layout-picker__label">Układ wydarzeń</span><div class="mobile-layout-picker__choices" role="group" aria-label="Układ listy na telefonie"><button type="button" data-mobile-view-choice="compact" aria-pressed="true"><span aria-hidden="true">▤</span>Kompakt</button><button type="button" data-mobile-view-choice="photos" aria-pressed="false"><span aria-hidden="true">▧</span>Zdjęcia</button><button type="button" data-mobile-view-choice="list" aria-pressed="false"><span aria-hidden="true">☷</span>Lista</button></div></section>
+      <section class="results-head" aria-live="polite"><div><p class="simple-eyebrow">W Twojej okolicy</p><h2 id="resultsTitle">Najbliższe wydarzenia</h2></div><span class="results-count" id="resultsCount">Wczytywanie…</span></section><section class="simple-results" id="eventResults" aria-live="polite"></section>`;
     upcomingCount = document.querySelector('#upcomingCount');
     categoryStrip = document.querySelector('#categoryStrip');
     results = document.querySelector('#eventResults');
@@ -322,6 +333,14 @@ modeButtons.forEach((button) => {
     try { localStorage.setItem('kl_simple_view', view); } catch { /* opcja nie wymaga zapisu */ }
     syncView();
   });
+});
+document.addEventListener('click', (event) => {
+  const button = event.target.closest('[data-mobile-view-choice]');
+  if (!button) return;
+  const view = button.dataset.mobileViewChoice;
+  if (!['compact', 'photos', 'list'].includes(view)) return;
+  try { localStorage.setItem('kl_simple_mobile_view', view); } catch { /* pamięć przeglądarki może być wyłączona */ }
+  syncView();
 });
 mobileQuery.addEventListener?.('change', syncView);
 window.addEventListener('resize', syncView, { passive: true });

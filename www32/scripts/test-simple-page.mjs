@@ -18,6 +18,10 @@ assert.match(script, /id="footerLocationSelect"/, 'miejscowości are available f
 assert.match(script, /function renderMenu\(navigation\)/, 'footer menu items are built from the same site navigation data');
 assert.match(script, /function renderSection\(/, 'menu routes are rendered by the simple interface instead of the old portal');
 assert.match(html, /data-view-choice="list"/, 'desktop users can choose between two layouts');
+assert.equal((script.match(/data-mobile-view-choice="(?:compact|photos|list)"/g) || []).length, 3, 'mobile users get three distinct layout choices');
+assert.match(script, /kl_simple_mobile_view/, 'the selected phone layout is stored between visits');
+assert.match(css, /data-mobile-layout="photos"/, 'the photo-forward phone layout has a distinct style');
+assert.match(css, /data-mobile-layout="list"/, 'the text-list phone layout has a distinct style');
 assert.match(html, /id="eventSearch"/);
 assert.match(html, /id="eventRange"/);
 assert.match(script, /approvedEventThumbnail\(event\)/, 'the simplified page uses only approved event-specific images');
@@ -45,7 +49,7 @@ assert.match(css, /@media print/, 'event details have a clean print stylesheet')
 assert.match(script, /NAZWA WYDARZENIA/, 'event title gets a clear editorial label');
 assert.match(home, /location\.replace\('prosty\.html'\)/, 'the Pages home opens the simplified version automatically on phones');
 assert.match(header, /assetRoot\(\)\}prosty\.html/, 'desktop site navigation links to the simplified page');
-assert.match(serviceWorker, /kl-www32-v15/);
+assert.match(serviceWorker, /kl-www32-v16/);
 assert.match(serviceWorker, /'\.\/prosty\.html'/, 'the simplified page is included in the offline cache');
 assert.match(serviceWorker, /source-event-media\.json[\s\S]*source-event-text\.json/, 'approved image and text data are cached for offline use');
 
@@ -58,8 +62,9 @@ const setupBrowser = (search = '', mobile = true) => {
   globalThis.document = document;
   globalThis.window = window;
   globalThis.location = { hostname: 'adrianmikigo-cloud.github.io', origin: 'https://adrianmikigo-cloud.github.io', pathname: '/01/www32/prosty.html', href: `https://adrianmikigo-cloud.github.io/01/www32/prosty.html${search}`, search };
-  globalThis.localStorage = { getItem: () => null, setItem: () => {}, removeItem: () => {} };
-  return { document, media };
+  const storage = new Map();
+  globalThis.localStorage = { getItem: (key) => storage.get(key) || null, setItem: (key, value) => storage.set(key, String(value)), removeItem: (key) => storage.delete(key) };
+  return { document, media, storage };
 };
 
 globalThis.fetch = async (resource) => {
@@ -71,7 +76,13 @@ globalThis.fetch = async (resource) => {
 try {
   const mobile = setupBrowser();
   await import('../js/simple.js?mobile-test');
-  assert.equal(document.documentElement.dataset.view, 'mobile', 'phone width forces the compact layout regardless of saved desktop mode');
+  assert.equal(document.documentElement.dataset.view, 'mobile', 'phone width forces the mobile layout regardless of saved desktop mode');
+  assert.equal(document.documentElement.dataset.mobileLayout, 'compact', 'the compact layout is the mobile default');
+  assert.equal(document.querySelectorAll('[data-mobile-view-choice]').length, 3, 'three mobile layout options are shown');
+  mobile.document.querySelector('[data-mobile-view-choice="photos"]').click();
+  assert.equal(document.documentElement.dataset.mobileLayout, 'photos', 'selecting the photo layout updates the page immediately');
+  assert.equal(mobile.storage.get('kl_simple_mobile_view'), 'photos', 'the selected mobile layout is remembered');
+  assert.equal(mobile.document.querySelector('[data-mobile-view-choice="photos"]').getAttribute('aria-pressed'), 'true', 'the selected layout is announced accessibly');
   assert.ok(document.querySelectorAll('.event-card').length > 0, 'the simplified listing renders events from the real catalog');
   assert.ok(document.querySelector('#categoryStrip [data-category]'), 'the listing provides working category filters');
   assert.ok(document.querySelectorAll('#simpleFooterNav a').length >= 11, 'the footer includes site sections plus useful shortcuts');
