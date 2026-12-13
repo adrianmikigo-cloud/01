@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T10:38:34.139Z",
+  "generatedAt": "2026-12-13T10:50:39.573Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7063,15 +7063,15 @@
     {
       "folder": "www32",
       "displayCode": "WWW32",
-      "title": "KOCIEWIE LIVE — wydarzenia w Kociewiu: koncerty, festiwale, teatr, sport",
-      "description": "Regionalny portal wydarzeń Kociewia: Starogard Gdański, Tczew, Pelplin, Gniew, Skarszewy i cały region. Sprawdzony kalendarz, mapa, filtry i linki do oficjalnych źródeł.",
+      "title": "Wydarzenia Kociewia — prosty widok | KOCIEWIE LIVE",
+      "description": "Prosty, szybki kalendarz wydarzeń Kociewia — czytelny na telefonie i komputerze.",
       "url": "https://adrianmikigo-cloud.github.io/01/www32/",
       "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/www32",
       "thumbnail": "portfolio/thumbnails/www32.webp",
       "thumbnailFallback": "portfolio/thumbnails/www32.jpg",
       "hasThumbnail": true,
       "entryFile": "index.html",
-      "redirectTarget": null,
+      "redirectTarget": "prosty.html",
       "technologies": [
         "HTML5",
         "CSS3",
@@ -7100,7 +7100,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 98 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 103 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -7148,7 +7148,7 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "83 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "84 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -7171,8 +7171,8 @@
         {
           "name": "css/",
           "type": "dir",
-          "fileCount": 11,
-          "sizeKB": 274,
+          "fileCount": 12,
+          "sizeKB": 292,
           "children": [
             "base.css",
             "calendar.css",
@@ -7213,20 +7213,21 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 43,
-          "sizeKB": 418,
+          "fileCount": 44,
+          "sizeKB": 428,
           "children": [
             "app.js",
             "components",
             "core",
+            "simple.js",
             "views"
           ]
         },
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 33,
-          "sizeKB": 174,
+          "fileCount": 34,
+          "sizeKB": 178,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7267,7 +7268,7 @@
         {
           "name": "index.html",
           "type": "file",
-          "sizeKB": 6
+          "sizeKB": 7
         },
         {
           "name": "linki-do-wydarzen.html",
@@ -7283,6 +7284,11 @@
           "name": "plansze.html",
           "type": "file",
           "sizeKB": 18
+        },
+        {
+          "name": "prosty.html",
+          "type": "file",
+          "sizeKB": 4
         },
         {
           "name": "README.md",
@@ -7316,19 +7322,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 83,
-        "cssFiles": 12,
-        "jsFiles": 71,
+        "htmlFiles": 84,
+        "cssFiles": 13,
+        "jsFiles": 73,
         "jsonFiles": 12,
-        "totalFiles": 838,
-        "totalSizeKB": 79906,
-        "subpages": 83
+        "totalFiles": 842,
+        "totalSizeKB": 79944,
+        "subpages": 84
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T11:37:31+01:00"
+      "lastUpdated": "2026-12-13T11:49:42+01:00"
     },
     {
       "folder": "www33",
