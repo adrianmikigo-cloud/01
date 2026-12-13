@@ -92,7 +92,7 @@ katalog `www32/assets/generated/`). Adres pliku:
 
 `https://adrianmikigo-cloud.github.io/01/www32/assets/generated/boards/<slug>-4k-<wariant>.jpg`
 
-Wszystkie pliki są też dostępne w przeglądarce jako osobna strona z karuzelą i pobieraniem: [plansze.html](plansze.html) (np. `https://adrianmikigo-cloud.github.io/01/www32/plansze.html`).
+Wszystkie pliki są też dostępne w przeglądarce jako osobna strona z karuzelą i pobieraniem: [plansze.html](plansze.html) (np. `https://adrianmikigo-cloud.github.io/01/www32/plansze.html`). Poza karuzelą strona ma pasek wyszukiwania i filtra miejscowości: wpisuje się tytuł, miejsce lub organizatora (z podpowiedziami), a lista kart i karuzela aktualizują się natychmiast; przycisk `/` przenosi fokus do wyszukiwarki.
 
 ## Miniatury
 
