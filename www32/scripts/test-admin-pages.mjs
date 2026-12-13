@@ -20,7 +20,14 @@ globalThis.localStorage = {
 const originalFetch = globalThis.fetch;
 globalThis.fetch = async (resource) => {
   const filename = String(resource).split('/').at(-1);
-  const body = await readFile(new URL(`../data/${filename}`, import.meta.url), 'utf8');
+  let body = await readFile(new URL(`../data/${filename}`, import.meta.url), 'utf8');
+  if (filename === 'source-event-media.json') {
+    const media = JSON.parse(body);
+    const event = media.events['kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027'];
+    event.thumbnail = { type: 'source', url: event.images[0], x: 23, y: 71 };
+    media.events['byc-kobieta-spektakl-sck-starogard-2027'].thumbnail = { type: 'place', url: 'assets/images/jpg/sck-kino-sokol-budynek.jpg', x: 31, y: 88 };
+    body = JSON.stringify(media);
+  }
   return new Response(body, { status: 200, headers: { 'content-type': 'application/json' } });
 };
 
@@ -31,6 +38,11 @@ try {
   await loadData();
   const eventWithSourceMedia = allEvents().find(event => event.id === 'kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027');
   assert.ok(eventWithSourceMedia?.sourceArticleImages?.length, 'approved source images load onto event detail data');
+  assert.deepEqual(eventWithSourceMedia.sourceArticleThumbnail, { type: 'source', url: eventWithSourceMedia.sourceArticleImages[0], x: 23, y: 71 }, 'a verified thumbnail selection and crop load from the approved media record');
+  assert.ok(eventCard(eventWithSourceMedia).includes('object-position:23% 71%'), 'event card renders the selected crop position');
+  const sckEvent = allEvents().find(event => event.id === 'byc-kobieta-spektakl-sck-starogard-2027');
+  assert.deepEqual(sckEvent.sourceArticleThumbnail, { type: 'place', url: 'assets/images/jpg/sck-kino-sokol-budynek.jpg', x: 31, y: 88 }, 'a curated SCK place thumbnail loads with its crop settings');
+  assert.ok(eventCard(sckEvent).includes('sck-kino-sokol-budynek.jpg') && eventCard(sckEvent).includes('object-position:31% 88%'), 'the selected venue thumbnail renders with the saved crop');
   assert.equal(eventWithSourceMedia.image.jpg, eventWithSourceMedia.sourceArticleImages[0], 'approved event image replaces a generic catalog cover');
   assert.deepEqual(eventWithSourceMedia.gallery.map(item => item.jpg), eventWithSourceMedia.sourceArticleImages, 'approved source images replace stale generic gallery images');
   const fleak = allEvents().find(event => event.id === 'fleak-futrzak-i-ja-poranek-filmowy-tczew-2027');

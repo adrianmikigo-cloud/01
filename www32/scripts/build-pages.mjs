@@ -33,6 +33,14 @@ const eventImageUrl = (event) => {
         if (origin.protocol === 'https:' && origin.origin === value) allowedOrigins.add(origin.origin);
       } catch { /* ignore malformed manually approved origin */ }
     }
+    const thumbnail = record.thumbnail;
+    if (thumbnail?.type === 'source' && record.images.includes(thumbnail.url)) {
+      try {
+        const image = new URL(thumbnail.url);
+        if (image.protocol === 'https:' && allowedOrigins.has(image.origin)) return image.href;
+      } catch { /* fall through to first approved image */ }
+    }
+    if (thumbnail?.type === 'place' && /^assets\/images\/(jpg|webp|avif)\/[a-z0-9-]+\.(jpg|webp|avif)$/i.test(thumbnail.url || '')) return `${siteUrl}${thumbnail.url}`;
     const approved = record.images.find((value) => {
       try {
         const image = new URL(value);

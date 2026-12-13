@@ -29,7 +29,7 @@ assert.match(css, /@media \(max-width: 720px\)/, 'the compact phone layout uses 
 assert.match(css, /env\(safe-area-inset-bottom\)/, 'fixed mobile actions respect the device safe area');
 assert.match(home, /location\.replace\('prosty\.html'\)/, 'the Pages home opens the simplified version automatically on phones');
 assert.match(header, /assetRoot\(\)\}prosty\.html/, 'desktop site navigation links to the simplified page');
-assert.match(serviceWorker, /kl-www32-v9/);
+assert.match(serviceWorker, /kl-www32-v10/);
 assert.match(serviceWorker, /'\.\/prosty\.html'/, 'the simplified page is included in the offline cache');
 assert.match(serviceWorker, /source-event-media\.json[\s\S]*source-event-text\.json/, 'approved image and text data are cached for offline use');
 

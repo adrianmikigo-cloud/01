@@ -125,13 +125,23 @@ export async function loadData() {
           } catch { return false; }
         })
         : [];
+      const selectedThumbnail = approvedMedia?.sourceUrl === event.sourceUrl ? approvedMedia.thumbnail : null;
+      let sourceArticleThumbnail = null;
+      if (selectedThumbnail && typeof selectedThumbnail === 'object' && typeof selectedThumbnail.url === 'string') {
+        const sourceImage = selectedThumbnail.type === 'source' && sourceArticleImages.includes(selectedThumbnail.url);
+        const placeImage = selectedThumbnail.type === 'place' && /^assets\/images\/(jpg|webp|avif)\/[a-z0-9-]+\.(jpg|webp|avif)$/i.test(selectedThumbnail.url);
+        if (sourceImage || placeImage) {
+          const crop = (value) => Number.isFinite(Number(value)) ? Math.max(0, Math.min(100, Number(value))) : 50;
+          sourceArticleThumbnail = { type: selectedThumbnail.type, url: selectedThumbnail.url, x: crop(selectedThumbnail.x), y: crop(selectedThumbnail.y) };
+        }
+      }
       const eventSpecificMedia = sourceArticleImages.length
         ? {
           image: { jpg: sourceArticleImages[0] },
           gallery: sourceArticleImages.map((jpg) => ({ jpg })),
         }
         : {};
-      return normaliseEvent({ ...event, ...eventSpecificMedia, sourceArticleText, sourceArticleImages, sourceArticleImageOrigins }, categoriesById, locationsById);
+      return normaliseEvent({ ...event, ...eventSpecificMedia, sourceArticleText, sourceArticleImages, sourceArticleImageOrigins, sourceArticleThumbnail }, categoriesById, locationsById);
     });
     const drafts = getDrafts().map((draft) =>
       normaliseEvent({ ...draft, isDraft: true, sourceName: draft.sourceName || 'Szkic lokalny' }, categoriesById, locationsById),

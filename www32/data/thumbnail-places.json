@@ -1,0 +1,81 @@
+[
+  {
+    "id": "starogard-sck",
+    "city": "Starogard Gdański",
+    "label": "SCK / Kino Sokół — Starogard Gdański",
+    "keywords": ["sck", "starogardzkie centrum kultury", "sala sokół", "kino sokół"],
+    "images": [
+      { "src": "assets/images/jpg/sck-kino-sokol-budynek.jpg", "label": "Budynek SCK / Kino Sokół" },
+      { "src": "assets/images/jpg/kino-sokol-starogard.jpg", "label": "Kino Sokół" }
+    ]
+  },
+  {
+    "id": "starogard",
+    "city": "Starogard Gdański",
+    "label": "Starogard Gdański — miejsca",
+    "keywords": ["starogard"],
+    "images": [
+      { "src": "assets/images/jpg/starogard-rynek-ratusz.jpg", "label": "Rynek i ratusz" },
+      { "src": "assets/images/jpg/starogard-jarmark-rynek.jpg", "label": "Rynek Starogardu" },
+      { "src": "assets/images/jpg/baszta-gdanska-muzeum-starogard.jpg", "label": "Baszta Gdańska" }
+    ]
+  },
+  {
+    "id": "tczew",
+    "city": "Tczew",
+    "label": "Tczew — miejsca",
+    "keywords": ["tczew"],
+    "images": [
+      { "src": "assets/images/jpg/tczew-most-kociewie.jpg", "label": "Most tczewski" },
+      { "src": "assets/images/jpg/tczew-wisla-panorama.jpg", "label": "Panorama Wisły" }
+    ]
+  },
+  {
+    "id": "owidz",
+    "city": "Owidz",
+    "label": "Grodzisko Owidz",
+    "keywords": ["owidz", "grodzisko"],
+    "images": [
+      { "src": "assets/images/jpg/grodzisko-owidz-osada.jpg", "label": "Osada w Grodzisku Owidz" },
+      { "src": "assets/images/jpg/grodzisko-owidz-panorama.jpg", "label": "Panorama Grodziska" }
+    ]
+  },
+  {
+    "id": "gniew",
+    "city": "Gniew",
+    "label": "Gniew — zamek",
+    "keywords": ["gniew", "zamek"],
+    "images": [
+      { "src": "assets/images/jpg/zamek-gniew-dziedziniec.jpg", "label": "Dziedziniec zamku w Gniewie" },
+      { "src": "assets/images/jpg/zamek-gniew-widok.jpg", "label": "Zamek w Gniewie" }
+    ]
+  },
+  {
+    "id": "skarszewy",
+    "city": "Skarszewy",
+    "label": "Skarszewy — miejsca",
+    "keywords": ["skarszewy"],
+    "images": [
+      { "src": "assets/images/jpg/skarszewy-mury-obronne.jpg", "label": "Mury obronne Skarszew" },
+      { "src": "assets/images/jpg/skarszewy-panorama.jpg", "label": "Panorama Skarszew" }
+    ]
+  },
+  {
+    "id": "czarna-woda",
+    "city": "Czarna Woda",
+    "label": "Czarna Woda — miejsca",
+    "keywords": ["czarna woda"],
+    "images": [
+      { "src": "assets/images/jpg/czarna-woda-splyw-wda.jpg", "label": "Rzeka Wda w Czarnej Wodzie" }
+    ]
+  },
+  {
+    "id": "pelplin",
+    "city": "Pelplin",
+    "label": "Pelplin — miejsca",
+    "keywords": ["pelplin"],
+    "images": [
+      { "src": "assets/images/jpg/pelplin-jarmark-cysterski.jpg", "label": "Pelplin i jarmark cysterski" }
+    ]
+  }
+]
