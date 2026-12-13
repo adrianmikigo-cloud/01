@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T18:27:30.162Z",
+  "generatedAt": "2026-12-13T18:52:21.783Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7148,7 +7148,7 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "84 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "111 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -7188,7 +7188,7 @@
           "name": "data/",
           "type": "dir",
           "fileCount": 12,
-          "sizeKB": 464,
+          "sizeKB": 539,
           "children": [
             "boards.json",
             "categories.json",
@@ -7242,17 +7242,17 @@
         {
           "name": "wydarzenia/",
           "type": "dir",
-          "fileCount": 76,
-          "sizeKB": 551,
+          "fileCount": 103,
+          "sizeKB": 731,
           "children": [
+            "10-tenorow-z-milosci-do-kobiet-tczew-2027.html",
             "20-urodziny-kulturalni-czarna-woda-2026.html",
             "34-bieg-kociewski-z-polpharma-starogard-2026.html",
             "35-final-wosp-w-pelplinie-2027.html",
             "aktywni-dla-stasia-kleszczewo-koscierskie-2026.html",
             "byc-kobieta-spektakl-sck-starogard-2027.html",
             "charytatywne-motomikolajki-starogard-2026.html",
-            "cysterski-jarmark-bozonarodzeniowy-pelplin-2026.html",
-            "cztery-pory-milowania-koncert-starogard-2026.html"
+            "cysterski-jarmark-bozonarodzeniowy-pelplin-2026.html"
           ]
         },
         {
@@ -7303,7 +7303,7 @@
         {
           "name": "sitemap.xml",
           "type": "file",
-          "sizeKB": 36
+          "sizeKB": 48
         },
         {
           "name": "source-media-review.html",
@@ -7322,19 +7322,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 84,
+        "htmlFiles": 111,
         "cssFiles": 13,
         "jsFiles": 73,
         "jsonFiles": 13,
-        "totalFiles": 846,
-        "totalSizeKB": 80080,
-        "subpages": 84
+        "totalFiles": 873,
+        "totalSizeKB": 80347,
+        "subpages": 111
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T19:26:41+01:00"
+      "lastUpdated": "2026-12-13T19:50:09+01:00"
     },
     {
       "folder": "www33",
