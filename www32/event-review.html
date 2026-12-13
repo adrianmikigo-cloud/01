@@ -150,7 +150,39 @@
   document.querySelector('#clear').addEventListener('click',()=>{reviews={};store();render()});
   document.querySelector('#export').addEventListener('click',prepareExport);
   document.querySelectorAll('[data-download]').forEach(button=>button.addEventListener('click',()=>{const type=button.dataset.download;const blob=new Blob([document.querySelector(`#${type}-output`).value+'\n'],{type:'application/json'});const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download=`source-event-${type}-approved.json`;link.click();URL.revokeObjectURL(url)}));
-  Promise.all(['source-event-media-review.json','source-event-text-review.json','source-event-media.json','events.json','thumbnail-places.json'].map(name=>fetch(`./data/${name}`).then(response=>{if(!response.ok)throw Error(name);return response.json()}))).then(([media,text,approvedImages,events,places])=>{mediaQueue=media;textQueue=text;approvedMedia=approvedImages;catalog=events;placeThumbnails=places;status.remove();summary();render()}).catch(error=>{status.textContent=`Nie udało się wczytać kompletu danych: ${error.message}`});
+  const reviewFiles=['source-event-media-review.json','source-event-text-review.json','source-event-media.json','events.json','thumbnail-places.json'];
+  async function loadReviewFile(name){
+    let reason='';
+    for(let attempt=0;attempt<3;attempt++){
+      try{
+        // A fresh URL on retry also avoids a damaged browser or service-worker cache entry.
+        const suffix=attempt?`?review-retry=${Date.now()}-${attempt}`:'';
+        const response=await fetch(`./data/${name}${suffix}`,{cache:'no-store'});
+        if(!response.ok)throw Error(`HTTP ${response.status}`);
+        const data=await response.json();
+        const valid=name==='events.json'||name==='thumbnail-places.json'?Array.isArray(data):data&&typeof data==='object'&&!Array.isArray(data)&&data.events&&typeof data.events==='object'&&!Array.isArray(data.events);
+        if(!valid)throw Error('nieprawidłowa struktura danych');
+        return data;
+      }catch(error){reason=error?.message||'błąd połączenia'}
+    }
+    throw Error(`${name}: ${reason}`);
+  }
+  async function loadReview(){
+    status.textContent='Wczytuję dane do przeglądu…';
+    try{
+      const [media,text,approvedImages,events,places]=await Promise.all(reviewFiles.map(loadReviewFile));
+      mediaQueue=media;textQueue=text;approvedMedia=approvedImages;catalog=events;placeThumbnails=places;
+      status.hidden=true;summary();render();
+    }catch(error){
+      status.hidden=false;status.textContent=`Nie udało się wczytać pliku ${error.message}. Twoje lokalne wybory nie zostały usunięte. `;
+      const retry=document.createElement('button');retry.type='button';retry.className='button';retry.textContent='Spróbuj ponownie';retry.addEventListener('click',loadReview);status.appendChild(retry);
+    }
+  }
+  // Bring an existing offline worker up to date without touching localStorage.
+  if(typeof navigator!=='undefined'&&'serviceWorker' in navigator){
+    navigator.serviceWorker.getRegistration().then(registration=>registration?.update()).catch(()=>{});
+  }
+  loadReview();
 </script>
 </body>
 </html>

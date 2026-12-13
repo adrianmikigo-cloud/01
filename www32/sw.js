@@ -1,4 +1,4 @@
-const VERSION = 'kl-www32-v16';
+const VERSION = 'kl-www32-v17';
 const CORE_CACHE = `${VERSION}-core`;
 const DATA_CACHE = `${VERSION}-data`;
 const IMAGE_CACHE = `${VERSION}-images`;
@@ -42,16 +42,26 @@ async function trimImageCache(cache) {
   await Promise.all(keys.slice(0, keys.length - MAX_IMAGES).map((request) => cache.delete(request)));
 }
 
+async function validJSON(response) {
+  try { await response.clone().json(); return true; } catch { return false; }
+}
+
 async function networkFirst(request, cacheName) {
-  const cache = await caches.open(cacheName);
+  let cache;
+  try { cache = await caches.open(cacheName); } catch { /* network can still work */ }
+  const isJSON = /\.json$/i.test(new URL(request.url).pathname);
   try {
     const response = await fetch(request);
-    if (response.ok) await cache.put(request, response.clone());
+    if (response.ok) {
+      if (isJSON && !(await validJSON(response))) throw new Error('Invalid JSON response');
+      // A full cache must never prevent a valid network response from reaching the page.
+      try { if (cache) await cache.put(request, response.clone()); } catch { /* cache unavailable */ }
+    }
     return response;
   } catch {
-    const cached = await cache.match(request, { ignoreSearch: true });
-    if (cached) return cached;
-    throw new Error('Offline and no cached response');
+    const cached = cache ? await cache.match(request, { ignoreSearch: true }) : null;
+    if (cached && (!isJSON || await validJSON(cached))) return cached;
+    throw new Error('Offline or invalid response and no valid cached data');
   }
 }
 
@@ -96,7 +106,11 @@ self.addEventListener('fetch', (event) => {
   }
 
   const cacheName = /\.json$/i.test(url.pathname) ? DATA_CACHE : CORE_CACHE;
-  event.respondWith(networkFirst(request, cacheName).catch(async () => (await caches.match(request, { ignoreSearch: true })) || Response.error()));
+  event.respondWith(networkFirst(request, cacheName).catch(async () => {
+    // Do not fall back to an unvalidated JSON entry in a different cache.
+    if (/\.json$/i.test(url.pathname)) return Response.error();
+    return (await caches.match(request, { ignoreSearch: true })) || Response.error();
+  }));
 });
 
 self.addEventListener('notificationclick', (event) => {

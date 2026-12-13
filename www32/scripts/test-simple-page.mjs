@@ -49,7 +49,7 @@ assert.match(css, /@media print/, 'event details have a clean print stylesheet')
 assert.match(script, /NAZWA WYDARZENIA/, 'event title gets a clear editorial label');
 assert.match(home, /location\.replace\('prosty\.html'\)/, 'the Pages home opens the simplified version automatically on phones');
 assert.match(header, /assetRoot\(\)\}prosty\.html/, 'desktop site navigation links to the simplified page');
-assert.match(serviceWorker, /kl-www32-v16/);
+assert.match(serviceWorker, /kl-www32-v17/);
 assert.match(serviceWorker, /'\.\/prosty\.html'/, 'the simplified page is included in the offline cache');
 assert.match(serviceWorker, /source-event-media\.json[\s\S]*source-event-text\.json/, 'approved image and text data are cached for offline use');
 
