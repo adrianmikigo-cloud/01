@@ -31,9 +31,13 @@ for (const [eventId, record] of Object.entries(approved.events)) {
 }
 const dataModule = await readFile(new URL('../js/core/data.js', import.meta.url), 'utf8');
 assert.match(dataModule, /fetchJSON\('source-event-text\.json'\)/);
-assert.match(dataModule, /approved\?\.sourceUrl === event\.sourceUrl/);
+assert.match(dataModule, /fetchJSON\('source-event-media\.json'\)/);
+assert.match(dataModule, /approvedText\?\.sourceUrl === event\.sourceUrl/);
+assert.match(dataModule, /approvedMedia\?\.sourceUrl === event\.sourceUrl/);
 const detailView = await readFile(new URL('../js/views/detail.js', import.meta.url), 'utf8');
 assert.match(detailView, /event\.sourceArticleText/);
+assert.match(detailView, /event\.sourceArticleImages/);
+assert.match(detailView, /if \(!unique\.length\) return ''/);
 const reviewPage = await readFile(new URL('../source-text-review.html', import.meta.url), 'utf8');
 assert.match(reviewPage, /Zatwierdzam poniższy, poprawiony tekst/);
 assert.match(reviewPage, /Pobierz JSON/);
