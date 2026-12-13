@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T23:49:59.036Z",
+  "generatedAt": "2026-12-13T00:11:11.535Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7187,7 +7187,7 @@
         {
           "name": "data/",
           "type": "dir",
-          "fileCount": 7,
+          "fileCount": 8,
           "sizeKB": 206,
           "children": [
             "boards.json",
@@ -7196,6 +7196,7 @@
             "events.json",
             "locations.json",
             "news.json",
+            "source-event-media.json",
             "sources.json"
           ]
         },
@@ -7224,8 +7225,8 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 26,
-          "sizeKB": 145,
+          "fileCount": 28,
+          "sizeKB": 150,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7234,7 +7235,7 @@
             "build-icons.mjs",
             "build-pages.mjs",
             "build-posters.py",
-            "build-variants.py"
+            "build-source-media.mjs"
           ]
         },
         {
@@ -7266,7 +7267,7 @@
         {
           "name": "linki-do-wydarzen.html",
           "type": "file",
-          "sizeKB": 9
+          "sizeKB": 10
         },
         {
           "name": "manifest.webmanifest",
@@ -7302,17 +7303,17 @@
       "stats": {
         "htmlFiles": 80,
         "cssFiles": 12,
-        "jsFiles": 64,
-        "jsonFiles": 8,
-        "totalFiles": 824,
-        "totalSizeKB": 79596,
+        "jsFiles": 66,
+        "jsonFiles": 9,
+        "totalFiles": 827,
+        "totalSizeKB": 79603,
         "subpages": 80
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T00:49:03+01:00"
+      "lastUpdated": "2026-12-13T01:10:08+01:00"
     },
     {
       "folder": "www33",
