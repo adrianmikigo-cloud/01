@@ -110,7 +110,7 @@ export function eventDetails(html, base) {
     return clean(el?.getAttribute('content') || el?.getAttribute('datetime') || el?.textContent);
   };
   const excluded = /breadcrumb|navigation|(^|[-_ ])menu|sidebar|widget|related|recommend|share|social|advert|cookie|banner|pagination|popup|modal|comment|newsletter|sponsor|promo/i;
-  const textNodes = [...scope.querySelectorAll('h2,h3,h4,p,li,blockquote,figcaption,dt,dd')].filter(el => {
+  const textNodes = [...scope.querySelectorAll('h1,h2,h3,h4,h5,h6,p,li,blockquote,figcaption,dt,dd,address,pre')].filter(el => {
     for (let parent = el; parent && parent !== document; parent = parent.parentElement) {
       const tag = parent.tagName?.toLowerCase();
       const role = parent.getAttribute?.('role') || '';
@@ -125,6 +125,7 @@ export function eventDetails(html, base) {
   const paragraphs = textNodes.map(el => clean(el.textContent)).filter(Boolean).join('\n\n');
   const descriptions = [paragraphs,
     clean(event.description).replace(/<[^>]*>/g, ' '), field('meta[property="og:description"]'), field('meta[name="description"]')];
+  const articleText = paragraphs || descriptions.slice(1).sort((a,b) => b.length - a.length)[0] || '';
   const location = first(event.location);
   const address = location?.address;
   const offer = first(event.offers);
@@ -133,7 +134,7 @@ export function eventDetails(html, base) {
   const ticket = [...scope.querySelectorAll('a[href]')].find(a => /^(kup (?:bilet|wejściówk)|bilety|rezerwacja)/i.test(clean(a.textContent)));
   return {
     title: clean(event.name) || field('h1') || field('meta[property="og:title"]'),
-    description: descriptions.sort((a,b) => b.length - a.length)[0].slice(0, 6000),
+    description: articleText,
     startDate: start.date, startTime: start.time, endDate: end.date, endTime: end.time,
     venue: name(location) || field('[itemprop="location"] [itemprop="name"],.tribe-venue,.event-location'),
     address: clean(address) || [address?.streetAddress,address?.postalCode,address?.addressLocality].map(clean).filter(Boolean).join(', '),

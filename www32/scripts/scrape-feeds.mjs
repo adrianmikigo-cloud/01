@@ -81,7 +81,7 @@ function makeCandidate({ source, title, description, url, externalId, publishedA
     feedUrl: source.scrape.url,
     externalId: String(stableId),
     title: xmlText(title).slice(0, 300),
-    description: xmlText(description).slice(0, 6000),
+    description: xmlText(description),
     sourceUrl: canonicalUrl,
     publishedAt,
     startDate,
@@ -380,7 +380,7 @@ async function scrapeSource(source, hostLastRequest, event, out, sharedContext =
       for (const [key, value] of Object.entries(details)) {
         if (key === 'startTime' && item.startDate && details.startDate !== item.startDate) continue;
         if (key === 'endTime' && item.endDate && details.endDate !== item.endDate) continue;
-        if (value && (!item[key] || (key === 'description' && value.length > item.description.length))) item[key] = value;
+        if (value && (key === 'description' || !item[key])) item[key] = value;
       }
       // Pobierz kilka najlepszych obrazów także przy imporcie całego kanału,
       // aby plakaty były dołączone do artefaktu razem z kolejką moderacji.
