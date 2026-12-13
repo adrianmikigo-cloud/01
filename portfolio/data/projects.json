@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T14:51:54.523Z",
+  "generatedAt": "2026-12-13T15:08:31.354Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7188,7 +7188,7 @@
           "name": "data/",
           "type": "dir",
           "fileCount": 12,
-          "sizeKB": 447,
+          "sizeKB": 448,
           "children": [
             "boards.json",
             "categories.json",
@@ -7243,7 +7243,7 @@
           "name": "wydarzenia/",
           "type": "dir",
           "fileCount": 76,
-          "sizeKB": 550,
+          "sizeKB": 551,
           "children": [
             "20-urodziny-kulturalni-czarna-woda-2026.html",
             "34-bieg-kociewski-z-polpharma-starogard-2026.html",
@@ -7303,7 +7303,7 @@
         {
           "name": "sitemap.xml",
           "type": "file",
-          "sizeKB": 35
+          "sizeKB": 36
         },
         {
           "name": "source-media-review.html",
@@ -7327,14 +7327,14 @@
         "jsFiles": 73,
         "jsonFiles": 13,
         "totalFiles": 843,
-        "totalSizeKB": 79997,
+        "totalSizeKB": 79999,
         "subpages": 84
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T15:51:06+01:00"
+      "lastUpdated": "2026-12-13T16:07:44+01:00"
     },
     {
       "folder": "www33",
