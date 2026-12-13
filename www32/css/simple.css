@@ -583,3 +583,74 @@ a.directory-card:hover, .directory-card--location:hover { border-color: #c8d1f2;
   .simple-hero::after { right: -25%; bottom: -120px; opacity: .75; }
   .simple-count { min-width: 0; }
 }
+
+/* Trzy wygodne, zapamiętywane układy listy wydarzeń na telefonie. */
+.mobile-layout-picker { display: none; }
+@media (max-width: 720px) {
+  .mobile-layout-picker { display: grid; gap: 8px; margin: 2px 0 16px; }
+  .mobile-layout-picker__label { color: #6a7488; font-size: 10px; font-weight: 850; letter-spacing: .11em; text-transform: uppercase; }
+  .mobile-layout-picker__choices { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 7px; }
+  .mobile-layout-picker__choices button {
+    display: flex;
+    min-width: 0;
+    min-height: 44px;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    padding: 7px 6px;
+    border: 1px solid #e4e8f2;
+    border-radius: 12px;
+    background: rgba(255,255,255,.92);
+    color: #667085;
+    cursor: pointer;
+    font-family: var(--simple-display-font);
+    font-size: 11px;
+    font-weight: 750;
+    line-height: 1.2;
+    transition: border-color .16s ease, background .16s ease, color .16s ease, box-shadow .16s ease;
+  }
+  .mobile-layout-picker__choices button span { color: #536be2; font-size: 15px; line-height: 1; }
+  .mobile-layout-picker__choices button[aria-pressed="true"] {
+    border-color: #7185ed;
+    background: linear-gradient(110deg, #eef2ff, #f5f0ff);
+    color: #273f9c;
+    box-shadow: 0 4px 12px rgba(65, 82, 184, .09);
+  }
+  html[data-view="mobile"][data-mobile-layout="photos"] .event-card {
+    display: block;
+    min-height: 0;
+    overflow: hidden;
+    border-radius: 18px;
+    background: #fff;
+  }
+  html[data-view="mobile"][data-mobile-layout="photos"] .event-card__image { min-height: 0; aspect-ratio: 16 / 9; }
+  html[data-view="mobile"][data-mobile-layout="photos"] .event-card__body { display: block; padding: 15px 16px 16px; }
+  html[data-view="mobile"][data-mobile-layout="photos"] .event-card__date { margin-bottom: 7px; font-size: 11px; }
+  html[data-view="mobile"][data-mobile-layout="photos"] .event-card h3 { font-size: 17px; line-height: 1.35; }
+  html[data-view="mobile"][data-mobile-layout="photos"] .event-card__description { display: -webkit-box; margin: 8px 0 11px; font-size: 13px; line-height: 1.6; -webkit-line-clamp: 3; }
+  html[data-view="mobile"][data-mobile-layout="photos"] .event-card__meta { gap: 5px 10px; font-size: 11px; }
+  html[data-view="mobile"][data-mobile-layout="photos"] .event-card__footer { margin-top: 11px; padding-top: 9px; }
+  html[data-view="mobile"][data-mobile-layout="photos"] .event-card__category,
+  html[data-view="mobile"][data-mobile-layout="photos"] .event-card__source { font-size: 10px; }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-grid { gap: 0; }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card {
+    display: block;
+    min-height: 0;
+    overflow: visible;
+    border: 0;
+    border-bottom: 1px solid #e5e9f2;
+    border-radius: 0;
+    background: transparent;
+    box-shadow: none;
+  }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card:hover { transform: none; box-shadow: none; }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card__image-link { display: none; }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card__body { display: block; padding: 15px 3px 16px; }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card__date { margin-bottom: 5px; color: #405ed5; font-size: 11px; }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card h3 { font-size: 16px; line-height: 1.4; }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card__description { display: -webkit-box; margin: 6px 0 8px; font-size: 13px; line-height: 1.55; -webkit-line-clamp: 2; }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card__meta { gap: 5px 10px; font-size: 11px; }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card__footer { margin-top: 8px; padding-top: 0; border: 0; }
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card__category,
+  html[data-view="mobile"][data-mobile-layout="list"] .event-card__source { font-size: 10px; }
+}
