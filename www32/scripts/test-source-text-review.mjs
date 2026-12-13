@@ -22,7 +22,13 @@ const review = JSON.parse(await readFile(new URL('../data/source-event-text-revi
 assert.equal(review.reviewRequired, true);
 assert.equal(review.autoPublish, false);
 const approved = JSON.parse(await readFile(new URL('../data/source-event-text.json', import.meta.url), 'utf8'));
-assert.deepEqual(approved.events, {});
+assert.ok(Object.keys(approved.events).length > 0, 'manually approved source text is kept in the public approval file');
+for (const [eventId, record] of Object.entries(approved.events)) {
+  const catalogEvent = catalog.find(item => item.id === eventId);
+  assert.ok(catalogEvent, `approved text references an existing event: ${eventId}`);
+  assert.equal(record.sourceUrl, catalogEvent.sourceUrl, `approved text must match the exact source URL: ${eventId}`);
+  assert.ok(typeof record.text === 'string' && record.text.trim(), `approved text must be non-empty: ${eventId}`);
+}
 const dataModule = await readFile(new URL('../js/core/data.js', import.meta.url), 'utf8');
 assert.match(dataModule, /fetchJSON\('source-event-text\.json'\)/);
 assert.match(dataModule, /approved\?\.sourceUrl === event\.sourceUrl/);
