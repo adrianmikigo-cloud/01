@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T12:55:54.590Z",
+  "generatedAt": "2026-12-13T14:51:54.523Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7227,7 +7227,7 @@
           "name": "scripts/",
           "type": "dir",
           "fileCount": 34,
-          "sizeKB": 186,
+          "sizeKB": 190,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7263,7 +7263,7 @@
         {
           "name": "event-review.html",
           "type": "file",
-          "sizeKB": 24
+          "sizeKB": 27
         },
         {
           "name": "index.html",
@@ -7327,14 +7327,14 @@
         "jsFiles": 73,
         "jsonFiles": 13,
         "totalFiles": 843,
-        "totalSizeKB": 79991,
+        "totalSizeKB": 79997,
         "subpages": 84
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T13:54:35+01:00"
+      "lastUpdated": "2026-12-13T15:51:06+01:00"
     },
     {
       "folder": "www33",
