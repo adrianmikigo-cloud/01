@@ -11,6 +11,11 @@ const serviceWorker = await readFile(new URL('../sw.js', import.meta.url), 'utf8
 
 assert.match(html, /matchMedia\('\(max-width: 720px\)'\)\.matches\s*;[\s\S]*?mobile\s*\?\s*'mobile'/, 'the mobile layout is selected automatically before first paint');
 assert.match(html, /data-view-choice="cards"/);
+assert.match(html, /id="simpleMenuItems"/, 'the simple header contains a full navigation menu');
+assert.match(html, /id="simpleTopNav"/, 'desktop header has horizontal navigation');
+assert.match(script, /id="topLocationSelect"/, 'miejscowości are available from a dropdown in the top navigation');
+assert.match(script, /function renderMenu\(navigation\)/, 'main menu items are built from the same site navigation data');
+assert.match(script, /function renderSection\(/, 'menu routes are rendered by the simple interface instead of the old portal');
 assert.match(html, /data-view-choice="list"/, 'desktop users can choose between two layouts');
 assert.match(html, /id="eventSearch"/);
 assert.match(html, /id="eventRange"/);
@@ -24,7 +29,7 @@ assert.match(css, /@media \(max-width: 720px\)/, 'the compact phone layout uses 
 assert.match(css, /env\(safe-area-inset-bottom\)/, 'fixed mobile actions respect the device safe area');
 assert.match(home, /location\.replace\('prosty\.html'\)/, 'the Pages home opens the simplified version automatically on phones');
 assert.match(header, /assetRoot\(\)\}prosty\.html/, 'desktop site navigation links to the simplified page');
-assert.match(serviceWorker, /kl-www32-v8/);
+assert.match(serviceWorker, /kl-www32-v9/);
 assert.match(serviceWorker, /'\.\/prosty\.html'/, 'the simplified page is included in the offline cache');
 assert.match(serviceWorker, /source-event-media\.json[\s\S]*source-event-text\.json/, 'approved image and text data are cached for offline use');
 
@@ -36,7 +41,7 @@ const setupBrowser = (search = '', mobile = true) => {
   window.__KOCIEWIE_ROOT__ = '';
   globalThis.document = document;
   globalThis.window = window;
-  globalThis.location = { hostname: 'adrianmikigo-cloud.github.io', origin: 'https://adrianmikigo-cloud.github.io', pathname: '/01/www32/prosty.html', search };
+  globalThis.location = { hostname: 'adrianmikigo-cloud.github.io', origin: 'https://adrianmikigo-cloud.github.io', pathname: '/01/www32/prosty.html', href: `https://adrianmikigo-cloud.github.io/01/www32/prosty.html${search}`, search };
   globalThis.localStorage = { getItem: () => null, setItem: () => {}, removeItem: () => {} };
   return { document, media };
 };
@@ -53,6 +58,13 @@ try {
   assert.equal(document.documentElement.dataset.view, 'mobile', 'phone width forces the compact layout regardless of saved desktop mode');
   assert.ok(document.querySelectorAll('.event-card').length > 0, 'the simplified listing renders events from the real catalog');
   assert.ok(document.querySelector('#categoryStrip [data-category]'), 'the listing provides working category filters');
+  assert.ok(document.querySelectorAll('#simpleMenuItems a').length >= 12, 'the menu includes the main site sections plus useful shortcuts');
+  assert.ok(document.querySelectorAll('#topLocationSelect option').length > 1, 'the horizontal menu dropdown is populated with real locations');
+  for (const section of ['kalendarz', 'mapa', 'kategorie', 'miejscowosci', 'aktualnosci', 'o-portalu', 'kontakt', 'zrodla', 'planer', 'powiadomienia', 'zglos-wydarzenie']) {
+    setupBrowser(`?section=${section}`);
+    await import(`../js/simple.js?section-${section}`);
+    assert.ok(document.querySelector('#main .simple-subpage'), `${section} opens inside the simple template`);
+  }
 
   setupBrowser('?event=fleak-futrzak-i-ja-poranek-filmowy-tczew-2027');
   await import('../js/simple.js?detail-test');
