@@ -259,6 +259,12 @@ export function render(root, ctx) {
           <p class="detail-note util-mt">Opis redakcyjny na podstawie materiałów organizatora. Pełne informacje i ewentualne zmiany — w źródle: <a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceName)}</a>.</p>
         </section>
 
+        ${event.sourceArticleText ? `<section aria-labelledby="sourceArticleTitle">
+          <h2 class="detail-section-title" id="sourceArticleTitle">Więcej szczegółów ze źródła</h2>
+          <div class="detail-description detail-description--source">${paragraphize(event.sourceArticleText)}</div>
+          <p class="detail-note util-mt">Rozwinięty opis został sprawdzony redakcyjnie na podstawie <a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">materiału źródłowego</a>.</p>
+        </section>` : ''}
+
         ${galleryMarkup(event)}
 
         ${mapSection(event, config)}

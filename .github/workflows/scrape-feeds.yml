@@ -17,6 +17,11 @@ on:
         type: boolean
         required: false
         default: false
+      publish_text_review:
+        description: Zapisz pełne teksty z rozpoznanych stron jako NIEZATWIERDZONE propozycje redakcyjne na bieżącej gałęzi
+        type: boolean
+        required: false
+        default: false
       source:
         description: Kanał do pobrania (pomijany przy odświeżaniu całego katalogu)
         required: true
@@ -133,6 +138,27 @@ jobs:
             git config user.name "github-actions[bot]"
             git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
             git commit -m "Refresh unapproved source image review queue"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
+
+      - name: Publish unapproved source-text candidates to this work branch
+        if: inputs.publish_text_review == true && inputs.catalog_details == true
+        env:
+          SCRAPE_OUT: ${{ runner.temp }}/scrape-inbox/latest.json
+        shell: bash
+        run: |
+          if [[ "$GITHUB_REF_NAME" == "main" ]]; then
+            echo "Unapproved review data must be generated on a work branch, not main."
+            exit 1
+          fi
+          node www32/scripts/build-source-text-review.mjs --inbox "$SCRAPE_OUT"
+          git add www32/data/source-event-text-review.json
+          if git diff --cached --quiet; then
+            echo "No new source-text candidates."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Refresh unapproved source text review queue"
             git push origin "HEAD:${GITHUB_REF_NAME}"
           fi
 

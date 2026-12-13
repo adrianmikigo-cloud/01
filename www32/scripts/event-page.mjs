@@ -110,7 +110,7 @@ export function eventDetails(html, base) {
     return clean(el?.getAttribute('content') || el?.getAttribute('datetime') || el?.textContent);
   };
   const content = scope.querySelector('.entry-content,.event-description,.tribe-events-single-event-description,[itemprop="description"],.post-content') || scope;
-  const paragraphs = [...content.querySelectorAll('h2,h3,h4,p,li')].map(el => clean(el.textContent)).filter(Boolean).join('\n');
+  const paragraphs = [...content.querySelectorAll('h2,h3,h4,p,li,blockquote,figcaption,dt,dd')].map(el => clean(el.textContent)).filter(Boolean).join('\n\n');
   const descriptions = [paragraphs || (content !== scope ? clean(content.textContent) : ''),
     clean(event.description).replace(/<[^>]*>/g, ' '), field('meta[property="og:description"]'), field('meta[name="description"]')];
   const location = first(event.location);

@@ -6,6 +6,9 @@ const events = JSON.parse(await readFile(new URL('../data/events.json', import.m
 assert.equal(events.length, 76, 'the page should cover the complete catalog');
 assert.match(page, /fetch\('\.\/data\/events\.json'\)/, 'the page loads the catalog relative to its Pages path');
 assert.match(page, /fetch\('\.\/data\/source-event-media\.json'\)/, 'the page loads source image links relative to its Pages path');
+assert.match(page, /fetch\('\.\/data\/source-event-text\.json'\)/, 'the page loads approved source text relative to its Pages path');
+assert.match(page, /Rozwinięte informacje ze źródła/);
+assert.doesNotMatch(page, /source-event-text-review\.json/, 'public listing must not load unapproved source text');
 assert.match(page, /Zdjęcia i plakaty ze strony źródłowej/);
 assert.match(page, /sourceMedia\[event\.id\]/);
 assert.match(page, /event\.shortDescription/);

@@ -87,6 +87,7 @@ assert.equal(details.price, '0 PLN');
 assert.equal(details.address, 'Tczew');
 assert.equal(details.ticketUrl, 'https://kociewie24.eu/bilety');
 assert.match(details.description, /Obsada/);
+assert.doesNotMatch(details.description, /reklama/i, 'source text should exclude sidebar and peripheral ad copy');
 const sourceEvent = eventDetails(`<html><head><meta property="og:image" content="/wp-content/uploads/260614-poster.jpg"></head><body><article>
   <h1>VI Maraton MTB „Lisim Tropem” w Skórczu 2026</h1><div class="entry-content"><p>Skórcz ponownie stanie się rowerowym sercem Kociewia.</p>
   <h2>Trasa</h2><ul><li>Malownicze kociewskie lasy</li><li>Wymagające odcinki terenowe</li></ul></div></article></body></html>`,

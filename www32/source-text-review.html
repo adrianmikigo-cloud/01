@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Weryfikacja tekstów źródłowych — Kociewie Live</title>
+  <style>
+    :root{color-scheme:light;--ink:#172229;--muted:#5f6b70;--line:#d8e0e3;--paper:#f5f8f8;--card:#fff;--accent:#176a59;--warn:#fff4d9}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(1040px,calc(100% - 32px));margin:32px auto 72px}h1{font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.1;margin:0 0 12px}h2{font-size:1.35rem;line-height:1.25;margin:0}.intro,.muted{color:var(--muted)}.notice{background:var(--warn);border:1px solid #ecd7a1;border-radius:12px;padding:14px 16px;margin:20px 0}.toolbar{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:12px 0;margin:18px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.toolbar strong{margin-right:auto}.button{border:1px solid var(--line);background:white;color:var(--ink);border-radius:9px;padding:9px 13px;font:inherit;font-weight:650;cursor:pointer}.button.primary{background:var(--accent);border-color:var(--accent);color:#fff}.button:disabled{opacity:.45;cursor:not-allowed}.event{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;margin:20px 0;box-shadow:0 5px 18px #17343a0a}.event-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.source{font-size:.9rem;color:var(--accent);overflow-wrap:anywhere}.length{white-space:nowrap;font-size:.85rem;color:var(--muted)}.current{border-left:3px solid var(--line);padding:10px 14px;margin:14px 0;color:var(--muted);background:#f8fafa}.current strong{color:var(--ink)}textarea{width:100%;min-height:250px;padding:14px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit;line-height:1.6;resize:vertical}.approve{display:flex;align-items:flex-start;gap:10px;font-weight:700;margin:12px 0;cursor:pointer}.approve input{width:20px;height:20px;accent-color:var(--accent);flex:none;margin:1px 0 0}.source-link{display:inline-block;margin-top:7px}.empty{padding:20px;background:#fff;border-radius:12px;color:var(--muted)}details{margin:24px 0;background:white;border:1px solid var(--line);border-radius:12px;padding:14px}textarea#output{min-height:180px;font:12px/1.45 ui-monospace,monospace}footer{color:var(--muted);font-size:.9rem;margin-top:28px}
+  </style>
+</head>
+<body>
+<main>
+  <h1>Rozwinięte teksty z artykułów źródłowych</h1>
+  <p class="intro">Scraper zbiera treść strony wydarzenia, ale nie publikuje jej automatycznie. Sprawdź tekst przy źródle, popraw redakcyjnie (możesz skrócić, usunąć powtórzenia i nieistotne fragmenty), a dopiero potem zaznacz zgodę na wykorzystanie.</p>
+  <div class="notice"><strong>Ważne:</strong> to robocza kolejka tekstów i nie jest zabezpieczona hasłem. Zaznaczenia oraz poprawki są przechowywane lokalnie w tej przeglądarce. Eksport nie zmienia strony wydarzeń — zatwierdzone teksty zostaną opublikowane dopiero po ręcznym wprowadzeniu i wdrożeniu.</div>
+  <div id="status" role="status">Wczytuję teksty…</div>
+  <div class="toolbar" id="toolbar" hidden>
+    <strong id="selection-count">Zatwierdzono: 0</strong>
+    <button class="button" id="clear">Wyczyść wybory i poprawki</button>
+    <button class="button primary" id="export" disabled>Przygotuj eksport</button>
+  </div>
+  <div id="events"></div>
+  <details id="export-panel" hidden>
+    <summary>Eksport zatwierdzonych tekstów</summary>
+    <p>Skopiuj JSON i przekaż go redakcji do publikacji po końcowym sprawdzeniu.</p>
+    <button class="button" id="copy">Kopiuj JSON</button>
+    <button class="button" id="download">Pobierz JSON</button>
+    <textarea id="output" readonly aria-label="Zatwierdzone teksty w formacie JSON"></textarea>
+  </details>
+  <footer>Każdy zatwierdzony tekst zachowuje link do strony źródłowej wydarzenia.</footer>
+</main>
+<script>
+  const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const storageKey='kociewie.source-text-review.v1';
+  let queue={events:{}};let catalog=new Map();let edits={};
+  try{edits=JSON.parse(localStorage.getItem(storageKey)||'{}')}catch{}
+  const status=document.querySelector('#status'),root=document.querySelector('#events');
+  function persist(){try{localStorage.setItem(storageKey,JSON.stringify(edits))}catch{}}
+  function count(){const n=Object.values(edits).filter(x=>x?.selected&&x.text?.trim()).length;document.querySelector('#selection-count').textContent=`Zatwierdzono: ${n}`;document.querySelector('#export').disabled=!n}
+  function render(){
+    const records=Object.entries(queue.events||{});document.querySelector('#toolbar').hidden=!records.length;
+    if(!records.length){root.innerHTML='<p class="empty">Nie ma teraz rozwiniętych tekstów do sprawdzenia.</p>';count();return}
+    root.innerHTML=records.map(([id,record])=>{
+      const current=catalog.get(id);const saved=edits[id]?.sourceUrl===record.sourceUrl?edits[id]:{};const text=saved.text??record.text;const selected=saved.selected===true;
+      const currentText=[current?.shortDescription,current?.description].filter(Boolean).join('\n\n');
+      return `<section class="event" data-event="${esc(id)}"><div class="event-head"><div><h2>${esc(record.title||current?.title||id)}</h2><a class="source" href="${esc(record.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(record.sourceUrl)}</a></div><span class="length">${text.length} znaków</span></div>${currentText?`<div class="current"><strong>Obecny opis w katalogu:</strong><br>${esc(currentText)}</div>`:''}<label class="approve"><input type="checkbox" data-approve="${esc(id)}" ${selected?'checked':''}><span>Zatwierdzam poniższy, poprawiony tekst do rozszerzonego opisu wydarzenia</span></label><textarea data-text="${esc(id)}" aria-label="Edytuj tekst źródłowy dla ${esc(record.title||id)}">${esc(text)}</textarea><a class="source-link" href="${esc(record.sourceUrl)}" target="_blank" rel="noopener noreferrer">Otwórz artykuł źródłowy ↗</a></section>`;
+    }).join('');
+    root.querySelectorAll('textarea[data-text]').forEach(area=>area.addEventListener('input',()=>{const id=area.dataset.text;edits[id]||={sourceUrl:queue.events[id].sourceUrl,selected:false};edits[id].text=area.value;const display=area.closest('.event').querySelector('.length');display.textContent=`${area.value.length} znaków`;persist();count()}));
+    root.querySelectorAll('input[data-approve]').forEach(box=>box.addEventListener('change',()=>{const id=box.dataset.approve;edits[id]||={sourceUrl:queue.events[id].sourceUrl,text:queue.events[id].text};edits[id].selected=box.checked;persist();count()}));
+    count();
+  }
+  function exportSelection(){
+    const approved={generatedAt:new Date().toISOString(),events:{}};
+    for(const [id,record] of Object.entries(queue.events||{})){const edit=edits[id];if(edit?.selected&&edit.text?.trim()&&edit.sourceUrl===record.sourceUrl)approved.events[id]={sourceUrl:record.sourceUrl,updatedAt:record.updatedAt||approved.generatedAt,text:edit.text.trim()}}
+    const output=JSON.stringify(approved,null,2);document.querySelector('#output').value=output;document.querySelector('#export-panel').hidden=false;document.querySelector('#export-panel').open=true;
+  }
+  document.querySelector('#clear').addEventListener('click',()=>{edits={};persist();render()});
+  document.querySelector('#export').addEventListener('click',exportSelection);
+  document.querySelector('#copy').addEventListener('click',async()=>{try{await navigator.clipboard.writeText(document.querySelector('#output').value);document.querySelector('#copy').textContent='Skopiowano'}catch{document.querySelector('#output').focus();document.querySelector('#output').select()}});
+  document.querySelector('#download').addEventListener('click',()=>{const blob=new Blob([document.querySelector('#output').value+'\n'],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='source-event-text-approved.json';a.click();URL.revokeObjectURL(url)});
+  Promise.all([fetch('./data/source-event-text-review.json').then(r=>{if(!r.ok)throw Error();return r.json()}),fetch('./data/events.json').then(r=>r.json())]).then(([data,events])=>{queue=data;catalog=new Map(events.map(event=>[event.id,event]));status.remove();render()}).catch(()=>{status.textContent='Nie udało się wczytać kolejki tekstów.'});
+</script>
+</body>
+</html>
