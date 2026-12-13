@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T08:00:00.000Z",
+  "generatedAt": "2026-12-13T07:19:58.323Z",
   "reviewRequired": true,
   "autoPublish": false,
   "events": {
     "kiszewski-jarmark-bozonarodzeniowy-2026": {
       "title": "Kiszewski Jarmark Bożonarodzeniowy 2026",
       "sourceUrl": "https://kociewie24.eu/wydarzenie/kiszewski-jarmark-bozonarodzeniowy-2026/",
-      "updatedAt": "2026-12-13T08:00:00.000Z",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
       "reviewRequired": true,
       "images": [
         "https://kociewie24.eu/wp-content/uploads/2024/11/241208-kiszewski-jarmark-bozonarodzeniowy.jpg",
@@ -18,7 +18,883 @@
         "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
         "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
         "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261213-kiszewszki-jarmark-bozonarodzeniwoy-stara-kiszewa.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg"
+      ]
+    },
+    "vi-maraton-mtb-lisim-tropem-w-skorczu-2026": {
+      "title": "VI Maraton MTB „Lisim Tropem” w Skórczu 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/vi-maraton-mtb-lisim-tropem-w-skorczu-2026/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-210216-MSKO-006-MX-Skorcz-00007-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-016-Kosciol-Ewangelicki-Pogodki-JBarszcz-012-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/210322-GMOR-12895-Kosciol-sw-jakuba-dzierzazno-sas-00002-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200925-GSTA-020-Parafia-Rzymskokatolicka-pw-sw-Katarzyny-Klonowka-DPopielarski-00001-400x205.jpg"
+      ]
+    },
+    "element-poruszajacy-spektakl-w-tczewie-2026": {
+      "title": "„ELEMENT” – Poruszający spektakl w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/element-poruszajacy-spektakl-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/10/261130-spektakl-element-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-007-Kosciol-sw-Michala-Archaniola-Skarszewyy-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GCWO-023-Kosciol-sw-Jozefa-Oblubienca-Huta-Kalna-JBarszcz-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200925-GSTA-020-Parafia-Rzymskokatolicka-pw-sw-Katarzyny-Klonowka-DPopielarski-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200418-SME-007-Koscielna-Jania-kosciol-JBarszcz-9-400x205.jpg"
+      ]
+    },
+    "filmowe-soboty-w-bibliotece-grudzien-2026": {
+      "title": "Filmowe soboty w bibliotece – edycja grudniowa",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/filmowe-soboty-w-bibliotece-12/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/Filmy_biblioteka_grudzien.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2026/05/20260302_110031_22-400x205.jpg"
+      ]
+    },
+    "jarmark-bozonarodzeniowy-w-tczewie-2026": {
+      "title": "Jarmark Bożonarodzeniowy w Tczewie 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/jarmark-bozonarodzeniowy-w-tczewie-2026/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2025/11/251206-jarmrk-bozonarodzeniowy-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261205-jarmark-bozonarodzeniowy-2026-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/11/00-Plachandry-Moja-Busia-EPasterska-01jpg-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/11/211109-Plachandry-20080-Somy-Kociewiaki-2-EPasterska-01-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/12/05-polska-ma-100lat-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/12/07-mankolije-knapa-400x205.jpg"
+      ]
+    },
+    "charytatywne-motomikolajki-starogard-2026": {
+      "title": "Charytatywne Motomikołajki 2026 w Starogardzie Gdańskim",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/charytatywne-motomikolajki-2026-w-starogardzie-gdanskim/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261205-charytatywne-mikolajki-stg2026.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
         "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg"
+      ]
+    },
+    "aktywni-dla-stasia-kleszczewo-koscierskie-2026": {
+      "title": "Aktywni dla Stasia – Bieg i Marsz Mikołajkowy w Kleszczewie Kościerskim",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/aktywni-dla-stasia-w-mikolajki-ruszamy-razem-w-kleszczewie-koscierskim/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261206-aktywni-dla-stasia-kleszczewo-koscierskie.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-016-Kosciol-Ewangelicki-Pogodki-JBarszcz-012-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-007-Kosciol-sw-Michala-Archaniola-Skarszewyy-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201008-GKAL-066-Kosciol-Rzymskokatolicki-Pw-sw.-Jozefa-Plociczno-DPopielarski-00008-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg"
+      ]
+    },
+    "xv-owidzki-jarmark-bozonarodzeniowy-2026": {
+      "title": "XV Owidzki Jarmark Bożonarodzeniowy",
+      "sourceUrl": "https://owidz.pl/wydarzenie/xv-owidzki-jarmark-bozonarodzeniowy/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://owidz.pl/wp-content/uploads/2026/04/Baner-FB.png",
+        "https://owidz.pl/wp-content/uploads/2022/05/01-Widok-z-lotu-ptaka-na-Grodzisko-Owidz-zdj..jpg",
+        "https://owidz.pl/wp-content/uploads/2022/05/psiak-150x150.png",
+        "https://owidz.pl/wp-content/uploads/2023/11/Mapa-Owidz-Grodzisko.jpg",
+        "https://owidz.pl/wp-content/uploads/2022/05/mapa-google-dojazd.jpg"
+      ]
+    },
+    "gniewski-jarmark-mikolajkowy-2026": {
+      "title": "Gniewski Jarmark Mikołajkowy – Świąteczna atmosfera w Gniewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/gnewski-jarmark-mikolajkowy-swiateczna-atmosfera-w-gniewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/10/261205-jarmark-bozonarodzeniowy-gnieski-2026.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-20200916GZBL-027-Ruiny-Zamku-Borzechowo-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200920-GOSK-025-Ruiny-zamku-krzyzackiego-Osiek-DPopielarski-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2023/04/00-230410-GSWI-26401-Zamek-Krzyzacki-w-Swieciu-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2023/04/00-230412-GTRW-26427-Zamek-Sobowidz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg"
+      ]
+    },
+    "zaczarowane-guziki-muzyczne-niedziele-malucha-tczew-2026": {
+      "title": "„Zaczarowane guziki” – Muzyczne Niedziele Malucha w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/zaczarowane-guziki-muzyczne-niedziele-malucha-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/07/260906-muzyczne-niedziele-malucha-w-tczewie.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-016-Kosciol-Ewangelicki-Pogodki-JBarszcz-012-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200517-GSKA-006-Kosciol-pw-sw-Maksymiliana-MArii-Kolbe-Skarszewy-JBarszcz-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GCWO-023-Kosciol-sw-Jozefa-Oblubienca-Huta-Kalna-JBarszcz-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201103-GKAL-085-Kosciol-pw-Najswietszego-Serca-Pana-Jezusa-Piece-JBarszcz-00001-400x205.jpg"
+      ]
+    },
+    "mikolajkowy-charytatywny-bieg-bielawki-pelplin-2026": {
+      "title": "Mikołajkowy Charytatywny Bieg i Marsz Nordic Walking w Bielawkach 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/mikolajkowy-charytatywny-bieg-i-marsz-nordic-walking-w-bielawkach-2026/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261206-mikolajkowy-charytatywny-bieg-i-marsz-pelpin.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/06/00-210418-GSTK-001-Zamek-Kiszewski-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2023/04/00-230410-GSWI-26401-Zamek-Krzyzacki-w-Swieciu-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200825-GSME-005-Rynkowka-Zamek-MKlos-17-e1599061403196-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2023/12/00-PSWI-GDRZ-231212-35045-Ruiny-zamku-krzyzackiego-Grodek-1-400x205.jpg"
+      ]
+    },
+    "rozswietlenie-skarszewskiej-choinki-2026": {
+      "title": "Rozświetlenie Skarszewskiej Choinki 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/rozswietlenie-skarszewskiej-choinki-2026/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261206-rzwsietlenie-skarszewskiej-choinki.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/06/tlo_default.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200517-GSKA-010-Rynek-Skarszewy-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-016-Kosciol-Ewangelicki-Pogodki-JBarszcz-012-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201010-GSTA-001-Kosciol-Rzymskokatolicki-Pw-sw.-Barbary-Kokoszkowy-ARomanska-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201008-GKAL-066-Kosciol-Rzymskokatolicki-Pw-sw.-Jozefa-Plociczno-DPopielarski-00008-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg"
+      ]
+    },
+    "mikolajki-w-borzechowie-2026": {
+      "title": "Mikołajki w Borzechowie 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/mikolajki-w-borzechowie-2026/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261206-mikolajki-w-borzechowie.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201010-GSTA-001-Kosciol-Rzymskokatolicki-Pw-sw.-Barbary-Kokoszkowy-ARomanska-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200825-GSME-002-Smetowo-Kosciol-Parafialny-MKlos-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200418-SME-007-Koscielna-Jania-kosciol-JBarszcz-9-400x205.jpg"
+      ]
+    },
+    "kuba-rafalski-stand-up-w-tczewie-2026": {
+      "title": "Kuba Rafalski – „Bohater na miarę czasów” | Stand-up w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/kuba-rafalski-bohater-na-miare-czasow-stand-up-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/10/261208-stand-up-Kuba-Rafalski-bahater-na-miare-czasow-tczew.webp",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201010-GSTA-001-Kosciol-Rzymskokatolicki-Pw-sw.-Barbary-Kokoszkowy-ARomanska-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200825-GSME-002-Smetowo-Kosciol-Parafialny-MKlos-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GCWO-023-Kosciol-sw-Jozefa-Oblubienca-Huta-Kalna-JBarszcz-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg"
+      ]
+    },
+    "xii-akcja-poboru-krwi-w-zblewie-2026": {
+      "title": "XII Akcja Poboru Krwi w Zblewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/xii-akcja-poboru-krwi-w-zblewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261210-XII-akcja-poboru-krwi-w-zblewie.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-007-Kosciol-sw-Michala-Archaniola-Skarszewyy-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201010-GSTA-001-Kosciol-Rzymskokatolicki-Pw-sw.-Barbary-Kokoszkowy-ARomanska-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200418-SME-007-Koscielna-Jania-kosciol-JBarszcz-9-400x205.jpg"
+      ]
+    },
+    "mansound-magic-christmas-starogard-2026": {
+      "title": "ManSound Magic Christmas – Świąteczne Widowisko Muzyczne w Starogardzie Gdańskim",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/mansound-magic-christmas-najpiekniejsze-swiateczne-widowisko-muzyczne-w-starogardzie-gdanskim/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261210-koncert-koled-man-soiund-christmas-kino-sokol.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/10/00-221010-MSTA-24414-Kino-Sokol-Starogard-JB-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200817-MSTA-001-Palac-Wicherta-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200917-MSTA-059-Muzeum-Ziemii-Kociewskiej-JBarszcz-0-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-MSTA-033-Sciezka-spacerowa-dolina-Wierzycy-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/07/00-220721-23390-Gwiazdek-Wedkarz-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg"
+      ]
+    },
+    "dzien-seniora-spotkanie-wigilijne-w-swarozynie-2026": {
+      "title": "Dzień Seniora – Spotkanie wigilijne w Swarożynie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/dzien-seniora-spotkanie-wigilijne-w-swarozynie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261211-dzien-seniora-spotkanie-wigilijne-swarozyn.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/06/tlo_default.jpg"
+      ]
+    },
+    "nocny-marsz-na-orientacje-malo26-kociewie": {
+      "title": "Nocny Marsz na Orientację – MALO’26",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/nocny-marsz-na-orientacje-malo26/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/02/Baneru3_Malo26_1250.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2026/12/Plakat_Malo26_1250.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2026/12/Komunikat_Malo26.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2026/02/baner-KKT_2026_doKociewie24-12.26-Malo-1920.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00011.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00010.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00016.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00008.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00001.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00014.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00005.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00006.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00012.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00015.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00003.jpg"
+      ]
+    },
+    "lydka-grubasa-koncert-w-tczewie-2026": {
+      "title": "Łydka Grubasa – Koncert w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/lydka-grubasa-koncert-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/08/261211-konert-lydka-grubasa-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200825-GSME-002-Smetowo-Kosciol-Parafialny-MKlos-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201103-GKAL-085-Kosciol-pw-Najswietszego-Serca-Pana-Jezusa-Piece-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200925-GSTA-020-Parafia-Rzymskokatolicka-pw-sw-Katarzyny-Klonowka-DPopielarski-00001-400x205.jpg"
+      ]
+    },
+    "drogi-do-wolnosci-przeglad-piosenki-tczew-2026": {
+      "title": "„Drogi do Wolności” – Przegląd Piosenki Patriotycznej i Niepodległościowej w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/drogi-do-wolnosci-przeglad-piosenki-patriotycznej-i-niepodleglosciowej-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261212-przeglad-pisoenki-patriotycznej-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/210322-GMOR-12895-Kosciol-sw-jakuba-dzierzazno-sas-00002-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200517-GSKA-006-Kosciol-pw-sw-Maksymiliana-MArii-Kolbe-Skarszewy-JBarszcz-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GCWO-023-Kosciol-sw-Jozefa-Oblubienca-Huta-Kalna-JBarszcz-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200925-GSTA-020-Parafia-Rzymskokatolicka-pw-sw-Katarzyny-Klonowka-DPopielarski-00001-400x205.jpg"
+      ]
+    },
+    "otwarty-turniej-tenisa-stolowego-gmina-tczew-2026": {
+      "title": "Otwarty Turniej Tenisa Stołowego o Puchar Wójta Gminy Tczew",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/otwarty-turniej-tenisa-stolowego-o-puchar-wojta-gminy-tczew/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261212-turniej-tenisa-stolowego-gmina-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg"
+      ]
+    },
+    "mikolajki-dla-dzieci-zabagno-i-swarozyn-2026": {
+      "title": "Mikołajki dla dzieci z sołectw Zabagno i Swarożyn",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/mikolajki-dla-dzieci-z-solectw-zabagno-i-swarozyn/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261212-Mikolajki-Swarozyn-2026.jpg"
+      ]
+    },
+    "nie-tylko-przemyk-spektakl-w-tczewie-2026": {
+      "title": "„Nie tylko Przemyk. Historie (nie)opowiedziane” – Spektakl w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/nie-tylko-przemyk-historie-nieopowiedziane-spektakl-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261212-spektkal-nie-tylko-przemyk-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-016-Kosciol-Ewangelicki-Pogodki-JBarszcz-012-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200517-GSKA-006-Kosciol-pw-sw-Maksymiliana-MArii-Kolbe-Skarszewy-JBarszcz-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg"
+      ]
+    },
+    "cysterski-jarmark-bozonarodzeniowy-pelplin-2026": {
+      "title": "Cysterski Jarmark Bożonarodzeniowy w Pelplinie 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/cysterski-jarmark-bozonarodzeniowy-2026/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261212-cysterski-jarmark-bozonarodzeniowy-pelplin.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/05/00-210509-GPEL-15868-katedra-ogolne-pelplin-dulski-8_Fotor-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg"
+      ]
+    },
+    "poranek-filmowy-pikkuli-i-swiateczny-renifer-tczew-2026": {
+      "title": "Poranek Filmowy Przyjazny Sensorycznie „Pikkuli i świąteczny renifer” w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/poranek-filmowy-przyjazny-sensorycznie-pikkuli-i-swiateczny-renifer-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261213-spektal-sensoryczny-rodzinny-pikkul-i-swiateczny-renifery-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200912-GSKA-015-Kosciol-24h-skarszewy-JBarszcz-000-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-016-Kosciol-Ewangelicki-Pogodki-JBarszcz-012-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201008-GKAL-066-Kosciol-Rzymskokatolicki-Pw-sw.-Jozefa-Plociczno-DPopielarski-00008-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg"
+      ]
+    },
+    "pubquiz-w-swieciu-grudzien-2026": {
+      "title": "PubQuiz w Świeciu – Edycja Grudniowa 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/pubquiz-w-swieciu-grudzien-2026/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2024/06/240625-pubquiz-swiecie.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg"
+      ]
+    },
+    "kacper-rucinski-szosty-raz-ci-mowie-starogard-2026": {
+      "title": "Kacper Ruciński – „Szósty raz ci mówię” | Stand-up w Starogardzie Gdańskim",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/kacper-rucinski-szosty-raz-ci-mowie-nowy-program-stand-up-w-starogardzie-gdanskim/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/10/261016-stand-up-kacepr-rucinski-stg.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/10/00-221010-MSTA-24414-Kino-Sokol-Starogard-JB-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200917-MSTA-013-MSTA-013-Sredniowieczne-mury-obronne-JBarszcz-0-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200918-MSTA-011-Baszta-Gdanska-Starogard-JBarszcz-00-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200918-MSTA-031-Park-miejski-Starogard-JBarszcz-0-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/07/00-220721-23390-Gwiazdek-Wedkarz-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg"
+      ]
+    },
+    "delulu-spektakl-teatru-naturalnie-w-tczewie-2026": {
+      "title": "„Delulu” – Spektakl Teatru Naturalnie w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/delulu-spektakl-teatru-naturalnie-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/10/261217-spektakl-delulu-tczew.png",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200912-GSKA-015-Kosciol-24h-skarszewy-JBarszcz-000-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/210322-GMOR-12895-Kosciol-sw-jakuba-dzierzazno-sas-00002-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201103-GKAL-085-Kosciol-pw-Najswietszego-Serca-Pana-Jezusa-Piece-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg"
+      ]
+    },
+    "staszek-z-gor-goralski-wieczor-koled-w-tczewie-2026": {
+      "title": "Staszek z Gór – „Góralski Wieczór Kolęd” w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/staszek-z-gor-goralski-wieczor-koled-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261219-koncert-staszek-z-gor-tczew.png",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/210322-GMOR-12895-Kosciol-sw-jakuba-dzierzazno-sas-00002-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200517-GSKA-006-Kosciol-pw-sw-Maksymiliana-MArii-Kolbe-Skarszewy-JBarszcz-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200825-GSME-002-Smetowo-Kosciol-Parafialny-MKlos-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg"
+      ]
+    },
+    "opowiesc-wigilijna-koncert-polskiej-filharmonii-ckis-tczew-2026": {
+      "title": "„Opowieść Wigilijna” – Koncert Polskiej Filharmonii Kameralnej Sopot w CKiS Tczew",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/opowiesc-wigilijna-koncert-polskiej-filharmonii-w-ckis-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-007-Kosciol-sw-Michala-Archaniola-Skarszewyy-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200825-GSME-002-Smetowo-Kosciol-Parafialny-MKlos-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201008-GKAL-066-Kosciol-Rzymskokatolicki-Pw-sw.-Jozefa-Plociczno-DPopielarski-00008-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg"
+      ]
+    },
+    "koncert-sylwestrowy-san-remo-na-bis-tczew-2026": {
+      "title": "Koncert Sylwestrowy „Wszystkie drogi prowadzą do Rzymu – San Remo na bis” w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-sylwestrowy-wszystkie-drogi-prowadza-do-rzymu-san-remo-na-bis-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200517-GSKA-006-Kosciol-pw-sw-Maksymiliana-MArii-Kolbe-Skarszewy-JBarszcz-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GCWO-023-Kosciol-sw-Jozefa-Oblubienca-Huta-Kalna-JBarszcz-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201008-GKAL-066-Kosciol-Rzymskokatolicki-Pw-sw.-Jozefa-Plociczno-DPopielarski-00008-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200925-GSTA-020-Parafia-Rzymskokatolicka-pw-sw-Katarzyny-Klonowka-DPopielarski-00001-400x205.jpg"
+      ]
+    },
+    "koncert-noworoczny-2027-sala-sokol-starogard": {
+      "title": "Koncert Noworoczny 2027 – Koncert Wiedeński z Gwiazdami w Sali „Sokół”",
+      "sourceUrl": "https://sck.starogard.pl/wydarzenia/koncert-noworoczny/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://sck.starogard.pl/wp-content/uploads/2026/10/BILETYNA-1200.jpg",
+        "https://sck.starogard.pl/wp-content/uploads/2026/10/PLAKAT-2027-scaled.jpg",
+        "https://sck.starogard.pl/wp-content/uploads/2025/03/image00007-scaled.jpeg",
+        "https://sck.starogard.pl/wp-content/uploads/2025/03/image00014-scaled.jpeg",
+        "https://sck.starogard.pl/wp-content/uploads/2024/09/DSC01618-Copy.jpg",
+        "https://sck.starogard.pl/wp-content/uploads/2024/09/DSC01697-Copy.jpg",
+        "https://sck.starogard.pl/wp-content/uploads/2024/09/DSC00930-Copy-1.jpg"
+      ]
+    },
+    "kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027": {
+      "title": "Kayah i Harcerska Orkiestra Dęta na scenie CKiS w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/kayah-i-harcerska-orkiestra-deta-na-scenie-ckis-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-016-Kosciol-Ewangelicki-Pogodki-JBarszcz-012-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200517-GSKA-006-Kosciol-pw-sw-Maksymiliana-MArii-Kolbe-Skarszewy-JBarszcz-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg"
+      ]
+    },
+    "grupa-mocarta-wsrod-gwiazd-tczew-2027": {
+      "title": "Koncert Grupy Mocarta – „Grupa Mocarta Wśród Gwiazd” w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-grupy-mocarta-grupa-mocarta-wsrod-gwiazd-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-016-Kosciol-Ewangelicki-Pogodki-JBarszcz-012-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201010-GSTA-001-Kosciol-Rzymskokatolicki-Pw-sw.-Barbary-Kokoszkowy-ARomanska-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GCWO-023-Kosciol-sw-Jozefa-Oblubienca-Huta-Kalna-JBarszcz-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201008-GKAL-066-Kosciol-Rzymskokatolicki-Pw-sw.-Jozefa-Plociczno-DPopielarski-00008-400x205.jpg"
+      ]
+    },
+    "koncert-dla-dzieci-spoko-loko-kino-sokol-starogard-2027": {
+      "title": "Koncert dla dzieci Spoko Loko – Kino Sokół w Starogardzie Gdańskim",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-dla-dzieci-spoko-loko-kino-sokol-w-starogardzie-gdanskim/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/10/270116-koncert-spoko-loko-kino-sokol-stg.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/10/00-221010-MSTA-24414-Kino-Sokol-Starogard-JB-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200917-MSTA-013-MSTA-013-Sredniowieczne-mury-obronne-JBarszcz-0-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200917-MSTA-059-Muzeum-Ziemii-Kociewskiej-JBarszcz-0-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200918-MSTA-011-Baszta-Gdanska-Starogard-JBarszcz-00-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/07/00-220721-23390-Gwiazdek-Wedkarz-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg"
+      ]
+    },
+    "xi-dobroczynny-bal-prezydencki-starogard-2027": {
+      "title": "XI Dobroczynny Bal Prezydencki w Starogardzie Gdańskim",
+      "sourceUrl": "https://sck.starogard.pl/wydarzenia/x-dobroczynny-bal-prezydencki/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://sck.starogard.pl/wp-content/uploads/2025/11/Bal-prezydencki-plakat-2027-scaled.jpg",
+        "https://sck.starogard.pl/wp-content/uploads/2025/11/Bal-prezydencki-plakat-2027-1600x540.jpg",
+        "https://sck.starogard.pl/wp-content/uploads/2025/03/image00007-scaled.jpeg",
+        "https://sck.starogard.pl/wp-content/uploads/2025/03/image00014-scaled.jpeg",
+        "https://sck.starogard.pl/wp-content/uploads/2024/09/DSC01618-Copy.jpg",
+        "https://sck.starogard.pl/wp-content/uploads/2024/09/DSC01697-Copy.jpg",
+        "https://sck.starogard.pl/wp-content/uploads/2024/09/DSC00930-Copy-1.jpg"
+      ]
+    },
+    "fleak-futrzak-i-ja-poranek-filmowy-tczew-2027": {
+      "title": "„Fleak. Futrzak i ja” – Poranek Filmowy Przyjazny Sensorycznie w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/fleak-futrzak-i-ja-poranek-filmowy-przyjazny-sensorycznie-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/270124-spektal-sensoryczny-rodzinny-fleak-futrzak-i-ja-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-016-Kosciol-Ewangelicki-Pogodki-JBarszcz-012-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200517-GSKA-006-Kosciol-pw-sw-Maksymiliana-MArii-Kolbe-Skarszewy-JBarszcz-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201103-GKAL-085-Kosciol-pw-Najswietszego-Serca-Pana-Jezusa-Piece-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg"
+      ]
+    },
+    "michal-wisniewski-akustycznie-2-tczew-2027": {
+      "title": "Koncert Michał Wiśniewski Akustycznie 2 – Tczew",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-michal-wisniewski-akustycznie-2-tczew/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/09/270128-koncert-michal-wisniewski-akustycznie-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200825-GSME-002-Smetowo-Kosciol-Parafialny-MKlos-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200925-GSTA-020-Parafia-Rzymskokatolicka-pw-sw-Katarzyny-Klonowka-DPopielarski-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200418-SME-007-Koscielna-Jania-kosciol-JBarszcz-9-400x205.jpg"
+      ]
+    },
+    "klimakterium-i-juz-spektakl-starogard-2027": {
+      "title": "„Klimakterium… i już” – Komediowy spektakl w Starogardzie Gdańskim",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/klimakterium-i-juz-komediowy-spektakl-w-starogardzie-gdanskim/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/270214-spekatakl-klimakterium-stg.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/10/00-221010-MSTA-24414-Kino-Sokol-Starogard-JB-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200817-MSTA-001-Palac-Wicherta-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200917-MSTA-013-MSTA-013-Sredniowieczne-mury-obronne-JBarszcz-0-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/07/00-220721-23390-Gwiazdek-Wedkarz-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2023/03/2022-07-17-Motory-wycieczka-JA-Trzechowo-5-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/2103260Dab-napoeona-Borkowo-00002-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2023/04/00-230410-GSWI-26401-Zamek-Krzyzacki-w-Swieciu-1-400x205.jpg"
+      ]
+    },
+    "tajemnica-16-pietra-komedia-starogard-2027": {
+      "title": "„Tajemnica 16. piętra” – Komedia na najwyższym poziomie w Starogardzie Gdańskim",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/tajemnica-16-pietra-komedia-na-najwyzszym-poziomie-w-starogardzie-gdanskim/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/270220-spektakl-tajemnica-16-pietra-stg.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/10/00-221010-MSTA-24414-Kino-Sokol-Starogard-JB-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200817-MSTA-001-Palac-Wicherta-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200917-MSTA-013-MSTA-013-Sredniowieczne-mury-obronne-JBarszcz-0-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200917-MSTA-059-Muzeum-Ziemii-Kociewskiej-JBarszcz-0-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg"
+      ]
+    },
+    "koncert-the-postman-the-beatles-zamek-gniew-2027": {
+      "title": "Koncert The Postman – Autentyczny Koncert The Beatles na Zamku w Gniewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-the-postman-autentyczny-koncert-the-beatles-w-gniewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/260407-koncert-thebeatels-trubete-to-the-beatels-zamek-gniew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2023/04/00-230410-GGNI-26364-Zamek-krzyzacki-w-gniewie-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg"
+      ]
+    },
+    "izabela-trojanowska-it-duo-tczew-2027": {
+      "title": "Izabela Trojanowska z zespołem IT Duo – Rewelacja Miesiąca w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/izabela-trojanowska-z-zespolem-it-duo-rewelacja-miesiaca-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/10/270403-koncert-izabela-trojanowska-tczew.png",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/210322-GMOR-12895-Kosciol-sw-jakuba-dzierzazno-sas-00002-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-007-Kosciol-sw-Michala-Archaniola-Skarszewyy-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201103-GKAL-085-Kosciol-pw-Najswietszego-Serca-Pana-Jezusa-Piece-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200925-GSTA-020-Parafia-Rzymskokatolicka-pw-sw-Katarzyny-Klonowka-DPopielarski-00001-400x205.jpg"
+      ]
+    },
+    "niesamowite-przygody-skarpetek-3-tczew-2027": {
+      "title": "„Niesamowite przygody skarpetek 3” – Poranek Filmowy Przyjazny Sensorycznie w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/niesamowite-przygody-skarpetek-3-poranek-filmowy-przyjazny-sensorycznie-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/270418-niesapmowite-przygody-skarpetek-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/R29A2195-2-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200912-GSKA-015-Kosciol-24h-skarszewy-JBarszcz-000-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200825-GSME-002-Smetowo-Kosciol-Parafialny-MKlos-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GCWO-023-Kosciol-sw-Jozefa-Oblubienca-Huta-Kalna-JBarszcz-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200418-SME-007-Koscielna-Jania-kosciol-JBarszcz-9-400x205.jpg"
+      ]
+    },
+    "byc-kobieta-spektakl-sck-starogard-2027": {
+      "title": "„Być Kobietą” – Spektakl SCK w Starogardzie Gdańskim",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/byc-kobieta-spektakl-sck-w-starogardzie-gdanskim/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/270423-spektakl-byc-kobieta-stg.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-201104-MSTA-105-Starogardzkie-Centrum-Kultury-Starogard-DPopielarski-00008-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GCWO-023-Kosciol-sw-Jozefa-Oblubienca-Huta-Kalna-JBarszcz-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201103-GKAL-085-Kosciol-pw-Najswietszego-Serca-Pana-Jezusa-Piece-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200925-GSTA-020-Parafia-Rzymskokatolicka-pw-sw-Katarzyny-Klonowka-DPopielarski-00001-400x205.jpg"
+      ]
+    },
+    "kicia-kocia-w-podrozy-poranek-filmowy-tczew-2027": {
+      "title": "„Kicia Kocia w podróży” – Poranek Filmowy Przyjazny Sensorycznie w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/kicia-kocia-w-podrozy-poranek-filmowy-przyjazny-sensorycznie-w-tczewie/",
+      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/270509-pranek-filomwy-kicia-kocia-tczew.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-MSTA-068-Wypozyczalnia-kajakow-kajakiSTG-Starogard-JBarszcz-0001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/10/00-210910-GSTK-004-2-Kasztany-Palubin-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2025/09/00-2500913-GKAL-054-Ogrody-Pastora-Johanesa-Muhlradta-Plciczno-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200913-MSTA-002-Rynek-Starogard-JBarszcz-1-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-200516-GOSI-003-Dlugie-RBurczak-53-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/00-200912-GSKA-016-Kosciol-Ewangelicki-Pogodki-JBarszcz-012-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GCWO-023-Kosciol-sw-Jozefa-Oblubienca-Huta-Kalna-JBarszcz-00011-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201109-GOSI-001-Kosciol-pw-Niepokalanego-Poczecia-NMP-Osieczna-JBarszcz-00006-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg"
       ]
     }
   }
