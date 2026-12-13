@@ -1,14 +1,18 @@
 import assert from 'node:assert/strict';
-import { readFile } from 'node:fs/promises';
+import { access, readFile } from 'node:fs/promises';
 
 const events = JSON.parse(await readFile(new URL('../data/events.json', import.meta.url), 'utf8'));
 const media = JSON.parse(await readFile(new URL('../data/source-event-media.json', import.meta.url), 'utf8'));
+const placeThumbnails = JSON.parse(await readFile(new URL('../data/thumbnail-places.json', import.meta.url), 'utf8'));
+const placeImagePaths = new Set(placeThumbnails.flatMap(place => place.images.map(image => image.src)));
+for (const imagePath of placeImagePaths) await access(new URL(`../${imagePath}`, import.meta.url));
 const catalog = new Map(events.map(event => [event.id, event]));
 for (const [eventId, record] of Object.entries(media.events || {})) {
   const event = catalog.get(eventId);
   assert.ok(event, `source media must reference an existing event: ${eventId}`);
   assert.equal(record.sourceUrl, event.sourceUrl, `source URL must exactly match catalog for ${eventId}`);
-  assert.ok(Array.isArray(record.images) && record.images.length > 0 && record.images.length <= 12, `1–12 manually checked images required for ${eventId}`);
+  const hasCuratedPlaceThumbnail = record.thumbnail?.type === 'place' && placeImagePaths.has(record.thumbnail.url);
+  assert.ok(Array.isArray(record.images) && record.images.length <= 12 && (record.images.length > 0 || hasCuratedPlaceThumbnail), `1–12 manually checked source images or a curated place thumbnail required for ${eventId}`);
   const source = new URL(event.sourceUrl);
   const approvedOrigins = new Set([source.origin]);
   for (const originValue of record.imageOrigins || []) {
@@ -21,6 +25,21 @@ for (const [eventId, record] of Object.entries(media.events || {})) {
     const image = new URL(imageUrl);
     assert.equal(image.protocol, 'https:', `source images must use HTTPS: ${imageUrl}`);
     assert.ok(approvedOrigins.has(image.origin), `source images must use the source host or a specifically approved CDN: ${imageUrl}`);
+  }
+  if (record.thumbnail) {
+    assert.ok(['source', 'place'].includes(record.thumbnail.type), `thumbnail type must be source or place: ${eventId}`);
+    assert.ok(Number.isFinite(record.thumbnail.x) && record.thumbnail.x >= 0 && record.thumbnail.x <= 100, `thumbnail horizontal crop must be 0–100: ${eventId}`);
+    assert.ok(Number.isFinite(record.thumbnail.y) && record.thumbnail.y >= 0 && record.thumbnail.y <= 100, `thumbnail vertical crop must be 0–100: ${eventId}`);
+    if (record.thumbnail.type === 'source') assert.ok(record.images.includes(record.thumbnail.url), `source thumbnail must also be approved in the gallery: ${eventId}`);
+    if (record.thumbnail.type === 'place') {
+      assert.ok(placeImagePaths.has(record.thumbnail.url), `place thumbnail must be a curated, location-tagged asset: ${eventId}`);
+      const place = placeThumbnails.find(item => item.images.some(image => image.src === record.thumbnail.url));
+      const venue = String(event.venue || '').toLocaleLowerCase('pl');
+      const sameCity = place.city?.toLocaleLowerCase('pl') === String(event.city || '').toLocaleLowerCase('pl');
+      const venueMatch = (place.keywords || []).some(keyword => venue.includes(keyword.toLocaleLowerCase('pl')));
+      assert.ok(sameCity || venueMatch, `place thumbnail must match the event city or venue: ${eventId}`);
+      await access(new URL(`../${record.thumbnail.url}`, import.meta.url));
+    }
   }
 }
 assert.ok(Object.keys(media.events || {}).length > 0, 'at least one manually reviewed source image is included');

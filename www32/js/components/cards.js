@@ -104,6 +104,9 @@ export function picture(image, alt, { eager = false, className = '', sizes = '(m
   }
   const jpgSet = srcsetFor(src, 'jpg');
   const prefix = /^https?:\/\//i.test(String(src.jpg || '')) ? '' : root();
+  const cropX = Number.isFinite(Number(src.crop?.x)) ? Math.max(0, Math.min(100, Number(src.crop.x))) : null;
+  const cropY = Number.isFinite(Number(src.crop?.y)) ? Math.max(0, Math.min(100, Number(src.crop.y))) : null;
+  const cropStyle = cropX !== null && cropY !== null ? `object-position:${cropX}% ${cropY}%` : '';
   const attributes = [
     `src="${prefix}${esc(src.jpg)}"`,
     jpgSet ? `srcset="${esc(jpgSet)}"` : '',
@@ -112,6 +115,7 @@ export function picture(image, alt, { eager = false, className = '', sizes = '(m
     'decoding="async"',
     eager ? 'fetchpriority="high"' : '',
     `sizes="${esc(sizes)}"`,
+    cropStyle ? `style="${cropStyle}"` : '',
     className ? `class="${esc(className)}"` : '',
   ].filter(Boolean);
   return `<picture>${sources.join('')}<img ${attributes.join(' ')}></picture>`;
@@ -126,6 +130,12 @@ function eventHref(event) {
  * przypadkowy obraz miasta, budynku lub wygenerowaną grafikę zastępczą.
  */
 export function approvedEventThumbnail(event) {
+  const thumbnail = event?.sourceArticleThumbnail;
+  if (thumbnail?.url) {
+    const x = Number.isFinite(Number(thumbnail.x)) ? Math.max(0, Math.min(100, Number(thumbnail.x))) : 50;
+    const y = Number.isFinite(Number(thumbnail.y)) ? Math.max(0, Math.min(100, Number(thumbnail.y))) : 50;
+    return { jpg: thumbnail.url, crop: { x, y } };
+  }
   const url = event?.sourceArticleImages?.find((value) => {
     try {
       const image = new URL(value);
