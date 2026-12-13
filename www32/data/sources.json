@@ -362,6 +362,77 @@
     }
   },
   {
+    "id": "gmina-kaliska",
+    "name": "Gmina Kaliska – Kalendarz wydarzeń",
+    "url": "https://kaliska.pl/wydarzenia/lista",
+    "homeUrl": "https://kaliska.pl/",
+    "mandatory": false,
+    "city": "Kaliska",
+    "type": "Samorząd gminny",
+    "method": "HTML (IDCOM JST: lista i strony wydarzeń)",
+    "robotsTxtStatus": "Publiczna lista wydarzeń; scraper zawsze sprawdza aktualny robots.txt przed pobraniem.",
+    "status": "active",
+    "notes": "Kalendarz obejmuje także posiedzenia i prace samorządu; redakcja wybiera właściwe wydarzenia. Grafiki na zewnętrznym CDN pozostają linkami.",
+    "coverage": "Gmina Kaliska",
+    "eventTypes": "kultura, sport, spotkania, prace samorządu",
+    "reliability": "wysoka",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://kaliska.pl/wydarzenia/lista",
+      "eventPathPattern": "^/wydarzenia/\\d+/[^/]+/?$",
+      "nextPathPattern": "^/wydarzenia/lista/strona/\\d+/?$",
+      "requiresManualReview": true
+    }
+  },
+  {
+    "id": "ck-swiecie",
+    "name": "Centrum Kultury w Świeciu – Kalendarz wydarzeń",
+    "url": "https://ckswiecie.eu/wydarzenia/kalendarz",
+    "homeUrl": "https://ckswiecie.eu/",
+    "mandatory": false,
+    "city": "Świecie",
+    "type": "Instytucja kultury",
+    "method": "HTML (kalendarz Joomla i strony szczegółów)",
+    "robotsTxtStatus": "Publiczny kalendarz nie figuruje w widocznych zakazach robots.txt; scraper sprawdza aktualne reguły.",
+    "status": "active",
+    "notes": "Kalendarz zawiera także zajęcia dla szkół i wydarzenia zamknięte; dostępność oraz terminy sprawdza redakcja.",
+    "coverage": "Świecie i okolice",
+    "eventTypes": "koncerty, spektakle, spotkania, warsztaty, kino",
+    "reliability": "wysoka",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://ckswiecie.eu/wydarzenia/kalendarz",
+      "eventPathPattern": "^/wydarzenia/kalendarz/details/\\d{4}-\\d{2}-\\d{2}/\\d+-[^/]+/?$",
+      "requiresManualReview": true
+    }
+  },
+  {
+    "id": "csir-swiecie",
+    "name": "Centrum Sportu i Rekreacji w Świeciu – Wydarzenia",
+    "url": "https://csirswiecie.pl/wydarzenia/",
+    "homeUrl": "https://csirswiecie.pl/",
+    "mandatory": false,
+    "city": "Świecie",
+    "type": "Instytucja sportu i rekreacji",
+    "method": "HTML (The Events Calendar: lista i strony wydarzeń)",
+    "robotsTxtStatus": "Publiczny kalendarz nie figuruje w widocznych zakazach robots.txt; scraper sprawdza aktualne reguły.",
+    "status": "active",
+    "notes": "Zdarzają się rozbieżności między datą kalendarza a opisem. Daty pobrane ze strony są pomijane i wymagają ręcznego potwierdzenia. Lista może pokazywać wydarzenia archiwalne.",
+    "coverage": "Świecie i okolice",
+    "eventTypes": "sport, rekreacja, biegi, turnieje, warsztaty",
+    "reliability": "średnia",
+    "scrape": {
+      "enabled": true,
+      "adapter": "calendar",
+      "url": "https://csirswiecie.pl/wydarzenia/",
+      "eventPathPattern": "^/wydarzenie/[^/]+/?$",
+      "ignoreSourceDates": true,
+      "requiresManualReview": true
+    }
+  },
+  {
     "id": "ograniczone-zrodla-zewnetrzne",
     "name": "CKiS Tczew / Fabryka Sztuk Tczew / CK Świecie / UM Skórcz (monitoring pośredni)",
     "url": "https://ckis.tczew.pl/",

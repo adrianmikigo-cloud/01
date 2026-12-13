@@ -1,9 +1,9 @@
 #!/usr/bin/env node
 import { createServer } from 'node:http';
-import { readFile, stat } from 'node:fs/promises';
+import { readFile, stat, unlink } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { runScrape } from './scrape-feeds.mjs';
+import { spawn } from 'node:child_process';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const inbox = path.join(root, 'data', 'scrape-inbox');
@@ -32,7 +32,13 @@ const server = createServer(async (req, res) => {
         busy = true;
         try {
           const output = path.join(inbox, 'latest.json');
-          const code = await runScrape([...args, '--out', output]);
+          // Never return an old queue when the new Python process fails to start.
+          await unlink(output).catch(error => { if (error.code !== 'ENOENT') throw error; });
+          const code = await new Promise((resolve, reject) => {
+            const child = spawn(process.env.SCRAPLING_PYTHON || 'python3', [path.join(root, 'scripts', 'scrapling_scraper.py'), ...args, '--out', output], { stdio: 'ignore' });
+            child.once('error', reject);
+            child.once('close', (exitCode) => resolve(exitCode ?? 1));
+          });
           const result = JSON.parse(await readFile(output, 'utf8'));
           return send(res, code === 0 || result.candidates.length ? 200 : 502, { ...result, exitCode: code, inboxPath: 'data/scrape-inbox/latest.json' });
         } finally { busy = false; }

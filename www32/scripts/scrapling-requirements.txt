@@ -1,0 +1,2 @@
+# Scrapling is the only scraping framework used by the production scraper.
+scrapling[fetchers]==0.5.3

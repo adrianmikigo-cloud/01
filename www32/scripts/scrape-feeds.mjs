@@ -376,6 +376,11 @@ async function scrapeSource(source, hostLastRequest, event, out, sharedContext =
         pages.set(item.sourceUrl, fetchSameHost(item.sourceUrl, context, 'html').then(({ html, base }) => eventDetails(html, base)));
       }
       const details = await pages.get(item.sourceUrl);
+      // Some calendars publish conflicting event dates and article dates. Leave the
+      // source dates blank rather than presenting an unreliable date as confirmed.
+      if (source.scrape.ignoreSourceDates) {
+        for (const key of ['startDate', 'startTime', 'endDate', 'endTime']) details[key] = undefined;
+      }
       if (source.scrape.adapter === 'calendar' && details.title) item.title = details.title;
       for (const [key, value] of Object.entries(details)) {
         if (key === 'startTime' && item.startDate && details.startDate !== item.startDate) continue;

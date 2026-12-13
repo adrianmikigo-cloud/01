@@ -1,0 +1,84 @@
+import json
+import tempfile
+import unittest
+from pathlib import Path
+from types import SimpleNamespace
+from unittest.mock import patch
+
+from scrapling.parser import Selector
+import scrapling_scraper as scraper
+
+
+class ScraplingTest(unittest.TestCase):
+    def setUp(self):
+        self.sources = json.loads((scraper.ROOT / 'data/sources.json').read_text())
+        self.by_id = {source['id']: source for source in self.sources}
+
+    def test_calendar_filters_and_pagination(self):
+        source = self.by_id['gmina-kaliska']
+        listing = Selector('''<main><a href="/wydarzenia/9703/bieg">Bieg Kaliski</a>
+          <a href="/wydarzenia/kategoria/5/strona/1/sport">Sport</a>
+          <a href="https://outside.test/wydarzenia/1/obce">Obce</a>
+          <a href="/wydarzenia/lista/strona/2?limit=16">zobacz więcej</a></main>''', url=source['url'])
+        found, nxt = scraper.calendar_links(listing, source['url'], source['scrape'])
+        self.assertEqual(list(found.values()), ['Bieg Kaliski'])
+        self.assertEqual(nxt, 'https://kaliska.pl/wydarzenia/lista/strona/2?limit=16')
+        bogus = Selector('<a href="dla-mieszkanca.html">Kliknij aby przejść do Dla Mieszkańca.</a>', url='https://starogard.pl/kalendarz-wydarzen/')
+        self.assertEqual(scraper.calendar_links(bogus, 'https://starogard.pl/kalendarz-wydarzen/', self.by_id['um-starogard']['scrape'])[0], {})
+
+    def test_details_and_json_ld(self):
+        base = 'https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-20/854-wyklad'
+        page = Selector('''<html><head><meta property="og:image" content="/poster.png"></head><body>
+          <main><h1>Wykład</h1><p>Opis wydarzenia.</p><h3>20.12.2026 15:00</h3><aside><p>Reklama</p></aside></main></body></html>''', url=base)
+        details = scraper.event_details(page, base)
+        self.assertEqual((details['title'], details['startDate'], details['startTime']), ('Wykład', '2026-12-20', '15:00'))
+        self.assertEqual(details['images'], ['https://ckswiecie.eu/poster.png'])
+        self.assertNotIn('Reklama', details['description'])
+        data = '''<script type="application/ld+json">{"@type":"Event", "name":"Koncert", "startDate":"2026-12-12T18:00:00Z", "location":{"name":"Sala", "address":{"addressLocality":"Tczew"}}}</script>'''
+        result = scraper.event_details(Selector(data, url=base), base)
+        self.assertEqual(result['title'], 'Koncert')
+        self.assertEqual((result['startDate'], result['startTime']), ('2026-12-12', '19:00'))
+        self.assertEqual((result['venue'], result['address']), ('Sala', 'Tczew'))
+        self.assertEqual(result['ticketUrl'], '')
+
+    def test_ical_rss(self):
+        ics = b'BEGIN:VCALENDAR\r\nBEGIN:VEVENT\r\nUID:123\r\nDTSTART;VALUE=DATE:20270410\r\nDTEND;VALUE=DATE:20270412\r\nSUMMARY:Festiwal\r\nURL:https://owidz.pl/wydarzenia/festiwal/\r\nEND:VEVENT\r\nEND:VCALENDAR'
+        result = scraper.parse_ical(ics, self.by_id['owidz'])
+        self.assertEqual((result[0]['startDate'], result[0]['endDate']), ('2027-04-10', '2027-04-11'))
+        rss = b'<rss><channel><item><title>Koncert</title><link>https://mok.pelplin.pl/koncert/</link><guid>abc</guid></item></channel></rss>'
+        self.assertEqual(scraper.parse_rss(rss, self.by_id['mok-pelplin'])[0]['candidateId'], 'mok-pelplin:abc')
+
+    def test_source_run_uses_scrapling_robots_and_review(self):
+        source = self.by_id['csir-swiecie']
+        urls = []
+        def fetch(url, **kwargs):
+            urls.append(url)
+            self.assertFalse(kwargs['follow_redirects'])
+            self.assertFalse(kwargs['stealthy_headers'])
+            if url.endswith('/robots.txt'): body = b'User-agent: *\nDisallow: /private\n'
+            elif url == source['url']: body = b'<a href="/wydarzenie/test/">Spotkanie</a>'
+            elif url.endswith('/wydarzenie/test/'): body = b'<main><h1>Spotkanie</h1><p>Opis</p><time datetime="2026-10-23T08:00">23.10</time></main>'
+            else: self.fail('unexpected request: ' + url)
+            return SimpleNamespace(status=200, headers={}, body=body)
+        with tempfile.TemporaryDirectory() as tmp, patch.object(scraper.Fetcher, 'get', side_effect=fetch), patch.object(scraper.time, 'sleep'):
+            summary, items = scraper.scrape_source(source, Path(tmp) / 'latest.json')
+        self.assertEqual(summary['candidateCount'], 1)
+        self.assertIsNone(items[0]['startDate'])
+        self.assertIn('startDate', items[0]['missing'])
+        self.assertEqual(items[0]['reviewStatus'], 'pending')
+        self.assertEqual(len(urls), 3)
+
+    def test_redirects_and_robots_do_not_escape_origin(self):
+        source = self.by_id['ck-swiecie']
+        client = scraper.SourceClient(source)
+        client.robots = scraper.Protego.parse('User-agent: *\nDisallow: /private\n')
+        with self.assertRaisesRegex(ValueError, 'robots'):
+            client.get('https://ckswiecie.eu/private')
+        fake = SimpleNamespace(status=302, headers={'location': 'https://example.com/'}, body=b'')
+        with patch.object(scraper.Fetcher, 'get', return_value=fake), patch.object(scraper.time, 'sleep'):
+            with self.assertRaisesRegex(ValueError, 'poza'):
+                client.get(source['url'])
+        self.assertIsNone(scraper.source_for_event({'sourceUrl': 'https://ckswiecie.eu.evil.test/wydarzenie/x'}, self.sources))
+
+if __name__ == '__main__':
+    unittest.main()
