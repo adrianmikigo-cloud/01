@@ -13,6 +13,7 @@ przez `js/core/data.js`. Nie ma backendu, bazy danych ani panelu logowania.
 | `data/sources.json` | 18 źródeł bezpośrednich + jedno źródło pośrednie | zasięg, typy, wiarygodność, kontrola |
 | `data/news.json` | 9 materiałów redakcyjnych | własne zapowiedzi + link do źródła |
 | `data/config.json` | konfiguracja portalu | nawigacja, URL, domyślny wygląd |
+| `data/reviews/` | zbiory zatwierdzone edytorsko (`*-editorial-review-*.json`) | artefakty robocze; nie zmieniają `events.json` |
 
 ## Zasady
 

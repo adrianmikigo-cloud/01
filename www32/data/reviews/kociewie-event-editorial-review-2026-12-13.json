@@ -1,0 +1,577 @@
+{
+  "format": "kociewie-event-editorial-review-v1",
+  "generatedAt": "2026-12-13T22:25:15.496Z",
+  "autoPublish": false,
+  "instructions": "Do ręcznej weryfikacji i publikacji. Decyzje zdjęć są zmianami, nie pełnym zamiennikiem galerii. Pozostałe zdjęcia pozostają bez zmian.",
+  "events": [
+    {
+      "event": {
+        "id": "filmowe-soboty-w-bibliotece-grudzien-2026",
+        "slug": "filmowe-soboty-w-bibliotece-grudzien-2026",
+        "title": "Filmowe soboty w bibliotece – edycja grudniowa",
+        "shortDescription": "Bezpłatne sobotnie poranki filmowe dla dzieci i młodzieży w bibliotece miejskiej przy starogardzkim Rynku.",
+        "description": "W grudniowe soboty w godzinach 10:00–11:30 Miejska Biblioteka Publiczna zaprasza dzieci i młodzież na seanse filmowe do gmachu biblioteki przy Rynku (II piętro). Wstęp jest całkowicie bezpłatny i nie wymaga wcześniejszych zapisów.",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-19",
+        "startTime": "10:00",
+        "endTime": "11:30",
+        "timezone": "Europe/Warsaw",
+        "category": "dla-dzieci",
+        "categories": [
+          "dla-dzieci",
+          "kultura"
+        ],
+        "city": "Starogard Gdański",
+        "locationId": "starogard-gdanski",
+        "venue": "Miejska Biblioteka Publiczna im. ks. Bernarda Sychty (II piętro)",
+        "address": "ul. Paderewskiego 1 (przy Rynku), 83-200 Starogard Gdański",
+        "lat": 53.9675,
+        "lng": 18.5249,
+        "coordinatePrecision": "venue",
+        "organizer": "Miejska Biblioteka Publiczna im. ks. Bernarda Sychty w Starogardzie Gdańskim",
+        "price": "Wstęp bezpłatny (bez zapisów)",
+        "isFree": true,
+        "familyFriendly": true,
+        "ticketUrl": null,
+        "image": {
+          "jpg": "assets/images/jpg/starogard-rynek-2.jpg",
+          "webp": "assets/images/webp/starogard-rynek-2.webp",
+          "avif": "assets/images/avif/starogard-rynek-2.avif"
+        },
+        "gallery": [
+          {
+            "jpg": "assets/images/jpg/starogard-rynek-2.jpg",
+            "webp": "assets/images/webp/starogard-rynek-2.webp",
+            "avif": "assets/images/avif/starogard-rynek-2.avif"
+          }
+        ],
+        "sourceName": "Kociewie24.eu",
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/filmowe-soboty-w-bibliotece-12/",
+        "additionalSources": [],
+        "publishedAt": "2026-11-30T12:00:00+01:00",
+        "verifiedAt": "2026-11-30",
+        "status": "scheduled",
+        "featured": false,
+        "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+      },
+      "originalEvent": {
+        "id": "filmowe-soboty-w-bibliotece-grudzien-2026",
+        "slug": "filmowe-soboty-w-bibliotece-grudzien-2026",
+        "title": "Filmowe soboty w bibliotece – edycja grudniowa",
+        "shortDescription": "Bezpłatne sobotnie poranki filmowe dla dzieci i młodzieży w bibliotece miejskiej przy starogardzkim Rynku.",
+        "description": "W grudniowe soboty w godzinach 10:00–11:30 Miejska Biblioteka Publiczna zaprasza dzieci i młodzież na seanse filmowe do gmachu biblioteki przy Rynku (II piętro). Wstęp jest całkowicie bezpłatny i nie wymaga wcześniejszych zapisów.",
+        "startDate": "2026-12-05",
+        "endDate": "2026-12-19",
+        "startTime": "10:00",
+        "endTime": "11:30",
+        "timezone": "Europe/Warsaw",
+        "category": "dla-dzieci",
+        "categories": [
+          "dla-dzieci",
+          "kultura"
+        ],
+        "city": "Starogard Gdański",
+        "locationId": "starogard-gdanski",
+        "venue": "Miejska Biblioteka Publiczna im. ks. Bernarda Sychty (II piętro)",
+        "address": "ul. Paderewskiego 1 (przy Rynku), 83-200 Starogard Gdański",
+        "lat": 53.9675,
+        "lng": 18.5249,
+        "coordinatePrecision": "venue",
+        "organizer": "Miejska Biblioteka Publiczna im. ks. Bernarda Sychty w Starogardzie Gdańskim",
+        "price": "Wstęp bezpłatny (bez zapisów)",
+        "isFree": true,
+        "familyFriendly": true,
+        "ticketUrl": null,
+        "image": {
+          "jpg": "assets/images/jpg/starogard-rynek-2.jpg",
+          "webp": "assets/images/webp/starogard-rynek-2.webp",
+          "avif": "assets/images/avif/starogard-rynek-2.avif"
+        },
+        "gallery": [
+          {
+            "jpg": "assets/images/jpg/starogard-rynek-2.jpg",
+            "webp": "assets/images/webp/starogard-rynek-2.webp",
+            "avif": "assets/images/avif/starogard-rynek-2.avif"
+          }
+        ],
+        "sourceName": "Kociewie24.eu",
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/filmowe-soboty-w-bibliotece-12/",
+        "additionalSources": [],
+        "publishedAt": "2026-11-30T12:00:00+01:00",
+        "verifiedAt": "2026-11-30",
+        "status": "scheduled",
+        "featured": false,
+        "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+      },
+      "editorial": {
+        "status": "approved",
+        "approvedAt": "2026-12-13T22:20:23.614Z",
+        "note": "",
+        "proposedMainImageUrl": null,
+        "photoDecisions": [
+          {
+            "url": "https://kociewie24.eu/wp-content/uploads/2026/11/Filmy_biblioteka_grudzien.jpg",
+            "decision": "event"
+          },
+          {
+            "url": "https://kociewie24.eu/wp-content/uploads/2026/05/20260302_110031_22-400x205.jpg",
+            "decision": "place"
+          }
+        ],
+        "existingApprovedSourceImages": [
+          "https://kociewie24.eu/wp-content/uploads/2026/11/Filmy_biblioteka_grudzien.jpg"
+        ],
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/filmowe-soboty-w-bibliotece-12/"
+      }
+    },
+    {
+      "event": {
+        "id": "drogi-do-wolnosci-przeglad-piosenki-tczew-2026",
+        "slug": "drogi-do-wolnosci-przeglad-piosenki-tczew-2026",
+        "title": "„Drogi do Wolności” – Przegląd Piosenki Patriotycznej i Niepodległościowej w Tczewie",
+        "shortDescription": "Dwudniowy przegląd wokalny solistów i zespołów wykonujących polską pieśń historyczną i wolnościową.",
+        "description": "Przesłuchania konkursowe oraz koncert laureatów Przeglądu Piosenki Patriotycznej i Niepodległościowej „Drogi do Wolności” w Tczewie w dniach 12–13 grudnia 2026 r.",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-13",
+        "startTime": null,
+        "endTime": null,
+        "timezone": "Europe/Warsaw",
+        "category": "muzyka",
+        "categories": [
+          "muzyka",
+          "historia",
+          "kultura"
+        ],
+        "city": "Tczew",
+        "locationId": "tczew",
+        "venue": "Centrum Kultury i Sztuki w Tczewie",
+        "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+        "lat": 54.0886,
+        "lng": 18.7963,
+        "coordinatePrecision": "venue",
+        "organizer": "Centrum Kultury i Sztuki w Tczewie",
+        "price": null,
+        "isFree": null,
+        "familyFriendly": false,
+        "ticketUrl": null,
+        "image": {
+          "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+          "webp": "assets/images/webp/tczew-most-kociewie.webp",
+          "avif": "assets/images/avif/tczew-most-kociewie.avif"
+        },
+        "gallery": [
+          {
+            "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+            "webp": "assets/images/webp/tczew-most-kociewie.webp",
+            "avif": "assets/images/avif/tczew-most-kociewie.avif"
+          }
+        ],
+        "sourceName": "Kociewie24.eu",
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/drogi-do-wolnosci-przeglad-piosenki-patriotycznej-i-niepodleglosciowej-w-tczewie/",
+        "additionalSources": [],
+        "publishedAt": "2026-11-30T12:00:00+01:00",
+        "verifiedAt": "2026-11-30",
+        "status": "scheduled",
+        "featured": false,
+        "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+      },
+      "originalEvent": {
+        "id": "drogi-do-wolnosci-przeglad-piosenki-tczew-2026",
+        "slug": "drogi-do-wolnosci-przeglad-piosenki-tczew-2026",
+        "title": "„Drogi do Wolności” – Przegląd Piosenki Patriotycznej i Niepodległościowej w Tczewie",
+        "shortDescription": "Dwudniowy przegląd wokalny solistów i zespołów wykonujących polską pieśń historyczną i wolnościową.",
+        "description": "Przesłuchania konkursowe oraz koncert laureatów Przeglądu Piosenki Patriotycznej i Niepodległościowej „Drogi do Wolności” w Tczewie w dniach 12–13 grudnia 2026 r.",
+        "startDate": "2026-12-12",
+        "endDate": "2026-12-13",
+        "startTime": null,
+        "endTime": null,
+        "timezone": "Europe/Warsaw",
+        "category": "muzyka",
+        "categories": [
+          "muzyka",
+          "historia",
+          "kultura"
+        ],
+        "city": "Tczew",
+        "locationId": "tczew",
+        "venue": "Centrum Kultury i Sztuki w Tczewie",
+        "address": "ul. Kardynała Stefana Wyszyńskiego 10, 83-110 Tczew",
+        "lat": 54.0886,
+        "lng": 18.7963,
+        "coordinatePrecision": "venue",
+        "organizer": "Centrum Kultury i Sztuki w Tczewie",
+        "price": null,
+        "isFree": null,
+        "familyFriendly": false,
+        "ticketUrl": null,
+        "image": {
+          "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+          "webp": "assets/images/webp/tczew-most-kociewie.webp",
+          "avif": "assets/images/avif/tczew-most-kociewie.avif"
+        },
+        "gallery": [
+          {
+            "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+            "webp": "assets/images/webp/tczew-most-kociewie.webp",
+            "avif": "assets/images/avif/tczew-most-kociewie.avif"
+          }
+        ],
+        "sourceName": "Kociewie24.eu",
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/drogi-do-wolnosci-przeglad-piosenki-patriotycznej-i-niepodleglosciowej-w-tczewie/",
+        "additionalSources": [],
+        "publishedAt": "2026-11-30T12:00:00+01:00",
+        "verifiedAt": "2026-11-30",
+        "status": "scheduled",
+        "featured": false,
+        "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+      },
+      "editorial": {
+        "status": "approved",
+        "approvedAt": "2026-12-13T22:20:40.713Z",
+        "note": "",
+        "proposedMainImageUrl": null,
+        "photoDecisions": [],
+        "existingApprovedSourceImages": [
+          "https://kociewie24.eu/wp-content/uploads/2026/11/261212-przeglad-pisoenki-patriotycznej-tczew.jpg"
+        ],
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/drogi-do-wolnosci-przeglad-piosenki-patriotycznej-i-niepodleglosciowej-w-tczewie/"
+      }
+    },
+    {
+      "event": {
+        "id": "cysterski-jarmark-bozonarodzeniowy-pelplin-2026",
+        "slug": "cysterski-jarmark-bozonarodzeniowy-pelplin-2026",
+        "title": "Cysterski Jarmark Bożonarodzeniowy w Pelplinie 2026",
+        "shortDescription": "Bożonarodzeniowy jarmark w duchowej stolicy Kociewia ze stoiskami rękodzielników, wypiekami i świątecznymi dekoracjami.",
+        "description": "Niedzielny Cysterski Jarmark Bożonarodzeniowy w Pelplinie (13 grudnia, godz. 9:00–15:00) nawiązujący do tradycji jarmarcznych opactwa pelplińskiego.",
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "startTime": "09:00",
+        "endTime": "15:00",
+        "timezone": "Europe/Warsaw",
+        "category": "jarmarki",
+        "categories": [
+          "jarmarki",
+          "historia",
+          "imprezy-rodzinne"
+        ],
+        "city": "Pelplin",
+        "locationId": "pelplin",
+        "venue": "Pelplin – zespół pocysterski / centrum miasta",
+        "address": "Pelplin",
+        "lat": 53.9261,
+        "lng": 18.7012,
+        "coordinatePrecision": "venue",
+        "organizer": "Miejski Ośrodek Kultury w Pelplinie / Gmina Pelplin",
+        "price": "Wstęp wolny",
+        "isFree": true,
+        "familyFriendly": true,
+        "ticketUrl": null,
+        "image": {
+          "jpg": "assets/posters/jpg/pelplin-jarmark-bozonarodzeniowy-plakat.jpg",
+          "webp": "assets/posters/webp/pelplin-jarmark-bozonarodzeniowy-plakat.webp",
+          "avif": "assets/posters/avif/pelplin-jarmark-bozonarodzeniowy-plakat.avif"
+        },
+        "gallery": [
+          {
+            "jpg": "assets/posters/jpg/pelplin-jarmark-bozonarodzeniowy-plakat.jpg",
+            "webp": "assets/posters/webp/pelplin-jarmark-bozonarodzeniowy-plakat.webp",
+            "avif": "assets/posters/avif/pelplin-jarmark-bozonarodzeniowy-plakat.avif"
+          },
+          {
+            "jpg": "assets/images/jpg/pelplin-jarmark-cysterski.jpg",
+            "webp": "assets/images/webp/pelplin-jarmark-cysterski.webp",
+            "avif": "assets/images/avif/pelplin-jarmark-cysterski.avif"
+          }
+        ],
+        "sourceName": "Kociewie24.eu",
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/cysterski-jarmark-bozonarodzeniowy-2026/",
+        "additionalSources": [],
+        "publishedAt": "2026-11-30T12:00:00+01:00",
+        "verifiedAt": "2026-11-30",
+        "status": "scheduled",
+        "featured": true,
+        "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+      },
+      "originalEvent": {
+        "id": "cysterski-jarmark-bozonarodzeniowy-pelplin-2026",
+        "slug": "cysterski-jarmark-bozonarodzeniowy-pelplin-2026",
+        "title": "Cysterski Jarmark Bożonarodzeniowy w Pelplinie 2026",
+        "shortDescription": "Bożonarodzeniowy jarmark w duchowej stolicy Kociewia ze stoiskami rękodzielników, wypiekami i świątecznymi dekoracjami.",
+        "description": "Niedzielny Cysterski Jarmark Bożonarodzeniowy w Pelplinie (13 grudnia, godz. 9:00–15:00) nawiązujący do tradycji jarmarcznych opactwa pelplińskiego.",
+        "startDate": "2026-12-13",
+        "endDate": "2026-12-13",
+        "startTime": "09:00",
+        "endTime": "15:00",
+        "timezone": "Europe/Warsaw",
+        "category": "jarmarki",
+        "categories": [
+          "jarmarki",
+          "historia",
+          "imprezy-rodzinne"
+        ],
+        "city": "Pelplin",
+        "locationId": "pelplin",
+        "venue": "Pelplin – zespół pocysterski / centrum miasta",
+        "address": "Pelplin",
+        "lat": 53.9261,
+        "lng": 18.7012,
+        "coordinatePrecision": "venue",
+        "organizer": "Miejski Ośrodek Kultury w Pelplinie / Gmina Pelplin",
+        "price": "Wstęp wolny",
+        "isFree": true,
+        "familyFriendly": true,
+        "ticketUrl": null,
+        "image": {
+          "jpg": "assets/posters/jpg/pelplin-jarmark-bozonarodzeniowy-plakat.jpg",
+          "webp": "assets/posters/webp/pelplin-jarmark-bozonarodzeniowy-plakat.webp",
+          "avif": "assets/posters/avif/pelplin-jarmark-bozonarodzeniowy-plakat.avif"
+        },
+        "gallery": [
+          {
+            "jpg": "assets/posters/jpg/pelplin-jarmark-bozonarodzeniowy-plakat.jpg",
+            "webp": "assets/posters/webp/pelplin-jarmark-bozonarodzeniowy-plakat.webp",
+            "avif": "assets/posters/avif/pelplin-jarmark-bozonarodzeniowy-plakat.avif"
+          },
+          {
+            "jpg": "assets/images/jpg/pelplin-jarmark-cysterski.jpg",
+            "webp": "assets/images/webp/pelplin-jarmark-cysterski.webp",
+            "avif": "assets/images/avif/pelplin-jarmark-cysterski.avif"
+          }
+        ],
+        "sourceName": "Kociewie24.eu",
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/cysterski-jarmark-bozonarodzeniowy-2026/",
+        "additionalSources": [],
+        "publishedAt": "2026-11-30T12:00:00+01:00",
+        "verifiedAt": "2026-11-30",
+        "status": "scheduled",
+        "featured": true,
+        "dataNotes": "Rekord przeniesiony z bazy /www23/data/events.json; daty, miejsce i organizator zgodne z podanym źródłem."
+      },
+      "editorial": {
+        "status": "approved",
+        "approvedAt": "2026-12-13T22:21:25.975Z",
+        "note": "",
+        "proposedMainImageUrl": null,
+        "photoDecisions": [
+          {
+            "url": "https://kociewie24.eu/wp-content/uploads/2026/11/261212-cysterski-jarmark-bozonarodzeniowy-pelplin.jpg",
+            "decision": "event"
+          }
+        ],
+        "existingApprovedSourceImages": [
+          "https://kociewie24.eu/wp-content/uploads/2026/11/261212-cysterski-jarmark-bozonarodzeniowy-pelplin.jpg"
+        ],
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/cysterski-jarmark-bozonarodzeniowy-2026/"
+      }
+    },
+    {
+      "event": {
+        "id": "star-wars-x-wing-gra-figurkowo-planszowa-swiecie-2026",
+        "slug": "star-wars-x-wing-gra-figurkowo-planszowa-swiecie-2026",
+        "title": "Star Wars X-wing – gra figurkowo-planszowa",
+        "shortDescription": "Spotkanie przy grze Star Wars X-wing, także dla początkujących. Obowiązują zapisy.",
+        "description": "Spotkanie przy grze Star Wars X-wing, także dla początkujących. Obowiązują zapisy. Do 15:00.",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "startTime": "10:00",
+        "endTime": null,
+        "timezone": "Europe/Warsaw",
+        "category": "imprezy-rodzinne",
+        "categories": [
+          "imprezy-rodzinne",
+          "kultura"
+        ],
+        "city": "Świecie",
+        "locationId": "swiecie",
+        "venue": "Izba Regionalna Ziemi Świeckiej",
+        "address": null,
+        "lat": 53.4095,
+        "lng": 18.4474,
+        "coordinatePrecision": "city",
+        "organizer": null,
+        "price": null,
+        "isFree": null,
+        "familyFriendly": true,
+        "ticketUrl": null,
+        "image": {
+          "jpg": "assets/images/jpg/zamek-swiecie-kociewie.jpg",
+          "webp": "assets/images/webp/zamek-swiecie-kociewie.webp",
+          "avif": "assets/images/avif/zamek-swiecie-kociewie.avif"
+        },
+        "gallery": [],
+        "sourceName": "Centrum Kultury w Świeciu – Kalendarz wydarzeń",
+        "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-19/855-star-wars-x-wing-gra-figurko-planszowa",
+        "additionalSources": [],
+        "publishedAt": "2026-12-13T19:48:16+01:00",
+        "verifiedAt": "2026-12-13",
+        "status": "scheduled",
+        "featured": false,
+        "dataNotes": "Ręcznie sprawdzono datę, miejsce i treść strony źródłowej 13.12.2026; obraz miejscowości zastępuje plakat. Do 15:00."
+      },
+      "originalEvent": {
+        "id": "star-wars-x-wing-gra-figurkowo-planszowa-swiecie-2026",
+        "slug": "star-wars-x-wing-gra-figurkowo-planszowa-swiecie-2026",
+        "title": "Star Wars X-wing – gra figurkowo-planszowa",
+        "shortDescription": "Spotkanie przy grze Star Wars X-wing, także dla początkujących. Obowiązują zapisy.",
+        "description": "Spotkanie przy grze Star Wars X-wing, także dla początkujących. Obowiązują zapisy. Do 15:00.",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "startTime": "10:00",
+        "endTime": null,
+        "timezone": "Europe/Warsaw",
+        "category": "imprezy-rodzinne",
+        "categories": [
+          "imprezy-rodzinne",
+          "kultura"
+        ],
+        "city": "Świecie",
+        "locationId": "swiecie",
+        "venue": "Izba Regionalna Ziemi Świeckiej",
+        "address": null,
+        "lat": 53.4095,
+        "lng": 18.4474,
+        "coordinatePrecision": "city",
+        "organizer": null,
+        "price": null,
+        "isFree": null,
+        "familyFriendly": true,
+        "ticketUrl": null,
+        "image": {
+          "jpg": "assets/images/jpg/zamek-swiecie-kociewie.jpg",
+          "webp": "assets/images/webp/zamek-swiecie-kociewie.webp",
+          "avif": "assets/images/avif/zamek-swiecie-kociewie.avif"
+        },
+        "gallery": [],
+        "sourceName": "Centrum Kultury w Świeciu – Kalendarz wydarzeń",
+        "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-19/855-star-wars-x-wing-gra-figurko-planszowa",
+        "additionalSources": [],
+        "publishedAt": "2026-12-13T19:48:16+01:00",
+        "verifiedAt": "2026-12-13",
+        "status": "scheduled",
+        "featured": false,
+        "dataNotes": "Ręcznie sprawdzono datę, miejsce i treść strony źródłowej 13.12.2026; obraz miejscowości zastępuje plakat. Do 15:00."
+      },
+      "editorial": {
+        "status": "approved",
+        "approvedAt": "2026-12-13T22:22:14.121Z",
+        "note": "",
+        "proposedMainImageUrl": null,
+        "photoDecisions": [
+          {
+            "url": "https://ckswiecie.eu/media/djevents/images/855-star-wars-x-wing-gra-figurko-planszowa/770x512-crop-80-maj_600_x_600_px_44.png",
+            "decision": "event"
+          }
+        ],
+        "existingApprovedSourceImages": [],
+        "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-19/855-star-wars-x-wing-gra-figurko-planszowa"
+      }
+    },
+    {
+      "event": {
+        "id": "wigilijne-spotkanie-tczewian-tczew-2026",
+        "slug": "wigilijne-spotkanie-tczewian-tczew-2026",
+        "title": "Wigilijne Spotkanie Tczewian",
+        "shortDescription": "Spotkanie świąteczne z kolędowaniem i atrakcjami dla mieszkańców. Wstęp wolny.",
+        "description": "Spotkanie świąteczne z kolędowaniem i atrakcjami dla mieszkańców. Wstęp wolny.",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "startTime": "15:30",
+        "endTime": null,
+        "timezone": "Europe/Warsaw",
+        "category": "imprezy-rodzinne",
+        "categories": [
+          "imprezy-rodzinne",
+          "kultura"
+        ],
+        "city": "Tczew",
+        "locationId": "tczew",
+        "venue": "Park za Centrum Kultury i Sztuki",
+        "address": null,
+        "lat": 54.0924,
+        "lng": 18.7779,
+        "coordinatePrecision": "city",
+        "organizer": null,
+        "price": null,
+        "isFree": true,
+        "familyFriendly": true,
+        "ticketUrl": null,
+        "image": {
+          "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+          "webp": "assets/images/webp/tczew-most-kociewie.webp",
+          "avif": "assets/images/avif/tczew-most-kociewie.avif"
+        },
+        "gallery": [],
+        "sourceName": "Kociewie24.eu – Portal Turystyczno-Kulturalny LOT Kociewie",
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/wigilijne-spotkanie-tczewian-2026/",
+        "additionalSources": [],
+        "publishedAt": "2026-12-13T19:48:16+01:00",
+        "verifiedAt": "2026-12-13",
+        "status": "scheduled",
+        "featured": false,
+        "dataNotes": "Ręcznie sprawdzono datę, miejsce i treść strony źródłowej 13.12.2026; obraz miejscowości zastępuje plakat. "
+      },
+      "originalEvent": {
+        "id": "wigilijne-spotkanie-tczewian-tczew-2026",
+        "slug": "wigilijne-spotkanie-tczewian-tczew-2026",
+        "title": "Wigilijne Spotkanie Tczewian",
+        "shortDescription": "Spotkanie świąteczne z kolędowaniem i atrakcjami dla mieszkańców. Wstęp wolny.",
+        "description": "Spotkanie świąteczne z kolędowaniem i atrakcjami dla mieszkańców. Wstęp wolny.",
+        "startDate": "2026-12-19",
+        "endDate": "2026-12-19",
+        "startTime": "15:30",
+        "endTime": null,
+        "timezone": "Europe/Warsaw",
+        "category": "imprezy-rodzinne",
+        "categories": [
+          "imprezy-rodzinne",
+          "kultura"
+        ],
+        "city": "Tczew",
+        "locationId": "tczew",
+        "venue": "Park za Centrum Kultury i Sztuki",
+        "address": null,
+        "lat": 54.0924,
+        "lng": 18.7779,
+        "coordinatePrecision": "city",
+        "organizer": null,
+        "price": null,
+        "isFree": true,
+        "familyFriendly": true,
+        "ticketUrl": null,
+        "image": {
+          "jpg": "assets/images/jpg/tczew-most-kociewie.jpg",
+          "webp": "assets/images/webp/tczew-most-kociewie.webp",
+          "avif": "assets/images/avif/tczew-most-kociewie.avif"
+        },
+        "gallery": [],
+        "sourceName": "Kociewie24.eu – Portal Turystyczno-Kulturalny LOT Kociewie",
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/wigilijne-spotkanie-tczewian-2026/",
+        "additionalSources": [],
+        "publishedAt": "2026-12-13T19:48:16+01:00",
+        "verifiedAt": "2026-12-13",
+        "status": "scheduled",
+        "featured": false,
+        "dataNotes": "Ręcznie sprawdzono datę, miejsce i treść strony źródłowej 13.12.2026; obraz miejscowości zastępuje plakat. "
+      },
+      "editorial": {
+        "status": "approved",
+        "approvedAt": "2026-12-13T22:25:00.979Z",
+        "note": "",
+        "proposedMainImageUrl": null,
+        "photoDecisions": [
+          {
+            "url": "https://kociewie24.eu/wp-content/uploads/2026/12/261219-spotkanie-wigiljne-tczewian-2026.png",
+            "decision": "event"
+          },
+          {
+            "url": "https://kociewie24.eu/wp-content/uploads/2022/02/00-220223-MCZ-001-Centrum-Kultury-i-Sztuki-w-Tczewie-budynek-ckis-1-400x205.jpg",
+            "decision": "place"
+          }
+        ],
+        "existingApprovedSourceImages": [],
+        "sourceUrl": "https://kociewie24.eu/wydarzenie/wigilijne-spotkanie-tczewian-2026/"
+      }
+    }
+  ]
+}
