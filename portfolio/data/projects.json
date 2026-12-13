@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T07:51:05.674Z",
+  "generatedAt": "2026-12-13T09:18:18.541Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7148,7 +7148,7 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "82 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "83 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -7188,7 +7188,7 @@
           "name": "data/",
           "type": "dir",
           "fileCount": 11,
-          "sizeKB": 360,
+          "sizeKB": 363,
           "children": [
             "boards.json",
             "categories.json",
@@ -7225,8 +7225,8 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 32,
-          "sizeKB": 164,
+          "fileCount": 33,
+          "sizeKB": 168,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7258,6 +7258,11 @@
           "name": "404.html",
           "type": "file",
           "sizeKB": 2
+        },
+        {
+          "name": "event-review.html",
+          "type": "file",
+          "sizeKB": 17
         },
         {
           "name": "index.html",
@@ -7311,19 +7316,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 82,
+        "htmlFiles": 83,
         "cssFiles": 12,
-        "jsFiles": 70,
+        "jsFiles": 71,
         "jsonFiles": 12,
-        "totalFiles": 836,
-        "totalSizeKB": 79792,
-        "subpages": 82
+        "totalFiles": 838,
+        "totalSizeKB": 79816,
+        "subpages": 83
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T08:50:08+01:00"
+      "lastUpdated": "2026-12-13T10:17:33+01:00"
     },
     {
       "folder": "www33",
