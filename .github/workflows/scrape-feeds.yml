@@ -12,6 +12,11 @@ on:
         type: boolean
         required: false
         default: false
+      publish_source_images:
+        description: Dodaj zweryfikowane same-origin zdjęcia z tych stron do galerii Pages przez commit na bieżącej gałęzi
+        type: boolean
+        required: false
+        default: false
       source:
         description: Kanał do pobrania (pomijany przy odświeżaniu całego katalogu)
         required: true
@@ -32,7 +37,7 @@ on:
           - biletyna-tczew
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   scrape:
@@ -107,6 +112,27 @@ jobs:
           path: ${{ runner.temp }}/scrape-inbox/
           if-no-files-found: error
           retention-days: 7
+
+      - name: Publish event-source images to the current work branch
+        if: inputs.publish_source_images == true && inputs.catalog_details == true
+        env:
+          SCRAPE_OUT: ${{ runner.temp }}/scrape-inbox/latest.json
+        shell: bash
+        run: |
+          if [[ "$GITHUB_REF_NAME" == "main" ]]; then
+            echo "Run this opt-in publish step on the current work branch, not main."
+            exit 1
+          fi
+          node www32/scripts/build-source-media.mjs --inbox "$SCRAPE_OUT"
+          git add www32/data/source-event-media.json
+          if git diff --cached --quiet; then
+            echo "No new source images to publish."
+          else
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Add event images from source pages"
+            git push origin "HEAD:${GITHUB_REF_NAME}"
+          fi
 
       - name: Fail the run if a regular feed scrape failed
         if: steps.scrape.outcome == 'failure' && inputs.catalog_details != true

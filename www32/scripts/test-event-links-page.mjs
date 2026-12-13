@@ -5,6 +5,9 @@ const page = await readFile(new URL('../linki-do-wydarzen.html', import.meta.url
 const events = JSON.parse(await readFile(new URL('../data/events.json', import.meta.url), 'utf8'));
 assert.equal(events.length, 76, 'the page should cover the complete catalog');
 assert.match(page, /fetch\('\.\/data\/events\.json'\)/, 'the page loads the catalog relative to its Pages path');
+assert.match(page, /fetch\('\.\/data\/source-event-media\.json'\)/, 'the page loads source image links relative to its Pages path');
+assert.match(page, /Zdjęcia i plakaty ze strony źródłowej/);
+assert.match(page, /sourceMedia\[event\.id\]/);
 assert.match(page, /event\.shortDescription/);
 assert.match(page, /event\.description/);
 assert.match(page, /event\.gallery/);
