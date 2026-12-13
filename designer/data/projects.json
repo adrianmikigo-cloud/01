@@ -1,0 +1,128 @@
+[
+  {
+    "id": "kubiak-studio",
+    "number": "01",
+    "title": "Kubiak Studio",
+    "client": "Studio brandingowe",
+    "year": "2026",
+    "discipline": "Branding",
+    "tags": [
+      "identitet",
+      "logo",
+      "system"
+    ],
+    "summary": "Kompleksowy system wizualny dla małej pracowni: logo, siatka, typografia i zastosowanie w materiałach wewnętrznych.",
+    "description": "Projekt obejmował badanie miejsca pracy i wyciągnięcie z niego języka wizualnego. Wynikiem jest elastyczny system: monogram, znak słowny i zestaw zasad kolorystycznych, które przechodzą test w druku i w środowisku cyfrowym.",
+    "palette": [
+      "#c8ff4d",
+      "#0a0a0c",
+      "#f4f1e8"
+    ],
+    "accent": "#c8ff4d"
+  },
+  {
+    "id": "folia",
+    "number": "02",
+    "title": "Folia",
+    "client": "Magazyn niezależny",
+    "year": "2025",
+    "discipline": "Editorial",
+    "tags": [
+      "okładka",
+      "siatka",
+      "typografia"
+    ],
+    "summary": "System okładek i siatki edytorskiej dla dwumiesięcznika o sztuce i designie.",
+    "description": "Siatka oparta na prostych proporcjach i kontrastie skali pozwala ułożyć różnorodne treści bez utraty spójności. Każda okładka korzysta z jednego akcentu kolorystycznego wybranego z palety numeru.",
+    "palette": [
+      "#f2e9dc",
+      "#1c1c1c",
+      "#e05a2b"
+    ],
+    "accent": "#e05a2b"
+  },
+  {
+    "id": "nocny-kurs",
+    "number": "03",
+    "title": "Nocny Kurs",
+    "client": "Galeria miejska",
+    "year": "2025",
+    "discipline": "Poster",
+    "tags": [
+      "plakat",
+      "seria",
+      "typografia"
+    ],
+    "summary": "Seria plakatów dla cyklu wystaw, oparta na jednym module i zmiennej kombinacji kolorów.",
+    "description": "Seria składa się z sześciu plakatów, które można wystawiać osobno lub jako całość. Stały element to typografia; zmienia się kolor tła i pozycja modułu graficznego.",
+    "palette": [
+      "#0f0f12",
+      "#ffd166",
+      "#ff5c35"
+    ],
+    "accent": "#ff5c35"
+  },
+  {
+    "id": "eco-garden",
+    "number": "04",
+    "title": "Eco Garden",
+    "client": "Dekoracje i papier",
+    "year": "2024",
+    "discipline": "Packaging",
+    "tags": [
+      "opakowanie",
+      "eko",
+      "druk"
+    ],
+    "summary": "Opakowania dla zestawu świec i kartek, z naciskiem na papier i ograniczoną paletę barw.",
+    "description": "Wybrane materiały: niepowlekany karton i atramenty wodne. System opakowań jest jednolity, a różnicę tworzą kolor akcentu i numer serii. Do druku użyto czterech barw.",
+    "palette": [
+      "#e8e2d4",
+      "#2f5d50",
+      "#a8c3a0"
+    ],
+    "accent": "#2f5d50"
+  },
+  {
+    "id": "studio-architektura",
+    "number": "05",
+    "title": "Studio Architektura",
+    "client": "Pracownia architektoniczna",
+    "year": "2024",
+    "discipline": "Web",
+    "tags": [
+      "strona",
+      "UI",
+      "responsywność"
+    ],
+    "summary": "Przygotowanie identyfikacji cyfrowej i strony prezentacyjnej: układ siatki, typografia, system komponentów.",
+    "description": "Strona zbudowana jest na wyraźnej hierarchii i dużej ilości światła. Projekty prezentowane są jako narracja: kontekst, decyzje projektowe, wynik. Układ działa od małego ekranu po szeroki monitor.",
+    "palette": [
+      "#f5f3ee",
+      "#111111",
+      "#3b6ea5"
+    ],
+    "accent": "#3b6ea5"
+  },
+  {
+    "id": "lullabies",
+    "number": "06",
+    "title": "Lullabies",
+    "client": "Wydawnictwo ilustrowane",
+    "year": "2023",
+    "discipline": "Ilustracja",
+    "tags": [
+      "ilustracja",
+      "książka",
+      "kolory"
+    ],
+    "summary": "Seria ilustracji do książki obrazkowej: miękka paleta, proste kształty i spokojny rytm.",
+    "description": "Ilustracje powstawały cyfrowo, ale oparte na rysunku ołówkiem. Ograniczona paleta i zaokrąglone formy mają działać łagodnie na czytelnika czytelnika i pozostawiać miejsce na tekst.",
+    "palette": [
+      "#f7efe2",
+      "#8aa6b8",
+      "#d98e73"
+    ],
+    "accent": "#d98e73"
+  }
+]
