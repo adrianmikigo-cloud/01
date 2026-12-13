@@ -1,0 +1,25 @@
+{
+  "generatedAt": "2026-12-13T08:00:00.000Z",
+  "reviewRequired": true,
+  "autoPublish": false,
+  "events": {
+    "kiszewski-jarmark-bozonarodzeniowy-2026": {
+      "title": "Kiszewski Jarmark Bożonarodzeniowy 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/kiszewski-jarmark-bozonarodzeniowy-2026/",
+      "updatedAt": "2026-12-13T08:00:00.000Z",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2024/11/241208-kiszewski-jarmark-bozonarodzeniowy.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261213-kiszewszki-jarmark-bozonarodzeniwoy-stara-kiszewa-848x1200.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/00-200920-MSTA-047-sciana-wspinaczkowa-OSiR-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/02/00-200905-GBOB-001-Mysine-Dworek-Mysliwski-JBarszcz-7-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2024/03/240303-Tyrek-i-Stas-Osir-a-9-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/09/200912-GSKA-013-szczodrowo-kosciol-JBarszcz021-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2021/03/200912-GSKA-009-mury-Skarszewy-JBarszcz-02-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201115-GOSI-047-Zdrojenskie-Anioly-Zdrojno-JBarszcz-00003-400x205.jpg",
+        "https://kociewie24.eu/wp-content/uploads/2020/11/00-201023-Z-GOSI-018-Pracownia-rzezbiarska-i-Muzeum-Zygmunta-Paschilke-Osieczna-JBarszcz-00001-400x205.jpg"
+      ]
+    }
+  }
+}
