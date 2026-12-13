@@ -77,7 +77,18 @@ try {
   assert.ok(document.querySelector('.simple-detail'), 'event details stay in the simplified template');
   assert.ok(document.querySelector('.simple-detail__hero-image')?.getAttribute('href')?.includes('270124-spektal-sensoryczny'), 'the detail image opens the approved original photo');
   assert.ok(document.querySelector('.simple-back'), 'the simple detail page links back to the event list');
-  console.log('OK: simplified full-screen page shares the public event data, offers two desktop modes, and auto-selects the phone layout.');
+
+  setupBrowser('?event=cysterski-jarmark-bozonarodzeniowy-pelplin-2026');
+  await import('../js/simple.js?pelplin-detail-test');
+  const pelplinDetail = document.querySelector('.simple-detail');
+  const pelplinText = pelplinDetail.textContent;
+  assert.ok(pelplinText.includes('Pelplin') && pelplinText.includes('9:00') && pelplinText.includes('15:00'), 'the event page shows all available Pelplin facts and the matched editorial text');
+  assert.doesNotMatch(pelplinText, /Kiszewski|Starej Kiszewie/, 'a source-text record for a different town is not shown on this event');
+  assert.equal(pelplinDetail.children[0].className, 'simple-detail__media', 'the full event graphic remains first');
+  assert.equal(pelplinDetail.children[1].className, 'simple-detail__content', 'complete event content follows the hero immediately');
+  assert.equal(pelplinDetail.querySelector('details'), null, 'event information is visible without a collapsed text disclosure');
+  assert.ok(pelplinDetail.querySelector('.simple-detail__facts dt span'), 'event facts use consistent icons');
+  console.log('OK: simplified event pages put the full graphic first, then complete, structured and city-matched event details.');
 } finally {
   globalThis.fetch = originalFetch;
 }

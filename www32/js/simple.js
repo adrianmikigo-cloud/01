@@ -118,37 +118,73 @@ function cardMarkup(event) {
   </article>`;
 }
 
+function approvedTextMatchesEvent(event, text) {
+  if (!text) return false;
+  const fold = (value) => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').toLocaleLowerCase('pl');
+  const words = new Set(fold(text).split(/[^a-z0-9]+/).filter(Boolean));
+  const matchingCity = (city) => fold(city).split(/[^a-z0-9]+/).filter((word) => word.length >= 5).some((word) => {
+    const stem = word.slice(0, Math.min(6, word.length));
+    return [...words].some((candidate) => candidate.startsWith(stem));
+  });
+  const mentionsCurrentCity = matchingCity(event.city);
+  const mentionsOtherCity = locations().some((place) => place.id !== event.locationId && matchingCity(place.name));
+  return !(mentionsOtherCity && !mentionsCurrentCity);
+}
+
+function editorialParagraphs(text) {
+  const iconStart = /(?=📅|🕘|🕒|📍|🎄|🎅|🎁|🎨|🥟|🎶|📸|🏆|❤️|✨|🧡|🎟️)/u;
+  return String(text || '').replace(/\r/g, '').split(/\n\s*\n/).map((block) => block.trim()).filter(Boolean).map((block) => {
+    const parts = block.split(iconStart).map((part) => part.trim()).filter(Boolean);
+    if (parts.length > 1 && parts.every((part) => /^[📅🕘🕒📍🎄🎅🎁🎨🥟🎶📸🏆❤️✨🧡🎟️]/u.test(part))) {
+      return `<ul class="simple-detail__bullet-list">${parts.map((part) => `<li>${esc(part)}</li>`).join('')}</ul>`;
+    }
+    return `<p>${esc(block).replace(/\n/g, '<br>')}</p>`;
+  }).join('');
+}
+
 function renderDetail(event) {
   const main = document.querySelector('#main');
   const detailImage = event.sourceArticleImages?.[0] || '';
   const hero = detailImage
     ? `<a class="simple-detail__hero-image" href="${esc(detailImage)}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz oryginalną grafikę wydarzenia">${picture({ jpg: detailImage }, `${event.title} — ${event.city}`, { eager: true, sizes: '100vw' })}<span>Otwórz oryginalną grafikę ↗</span></a>`
     : '<div class="simple-detail__no-image">Brak zatwierdzonej grafiki wydarzenia</div>';
-  const gallery = (event.sourceArticleImages || []).slice(0, 12).map((url, index) => `
+  const gallery = (event.sourceArticleImages || []).filter((url) => url !== detailImage).slice(0, 12).map((url, index) => `
     <a href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz zdjęcie ${index + 1}">${picture({ jpg: url }, `${event.title} — zdjęcie ${index + 1}`, { sizes: '25vw' })}</a>
   `).join('');
-  const description = event.description ? `<p>${esc(event.description)}</p>` : '';
-  const sourceText = event.sourceArticleText ? `<details class="simple-detail__source-text"><summary>Pełny tekst zatwierdzony ze źródła</summary><div>${event.sourceArticleText.split(/\n{2,}/).map((paragraph) => `<p>${esc(paragraph).replace(/\n/g, '<br>')}</p>`).join('')}</div></details>` : '';
   const price = event.isFree === true ? 'Wstęp wolny' : event.price || 'Sprawdź u organizatora';
+  const approvedText = approvedTextMatchesEvent(event, event.sourceArticleText) ? event.sourceArticleText : '';
+  const relatedNews = news().find((item) => item.eventId === event.id && item.sourceUrl === event.sourceUrl);
+  const detailsText = approvedText || (relatedNews?.body || []).join('\n\n');
+  const intro = event.shortDescription || event.description || '';
+  const description = event.description && event.description !== intro ? `<p class="simple-detail__lead">${esc(event.description)}</p>` : '';
+  const startDate = event.startDate ? formatDate(event.startDate, 'long') : 'Termin niepodany';
+  const timeRange = event.startTime ? `${formatTime(event.startTime)}${event.endTime ? `–${formatTime(event.endTime)}` : ''}` : '';
+  const facts = [
+    { icon: '📅', label: 'Termin', value: startDate },
+    timeRange ? { icon: '🕒', label: 'Godzina', value: timeRange } : null,
+    { icon: '📍', label: 'Miejsce', value: event.venue || event.city || 'Nie podano' },
+    { icon: '🎟️', label: 'Wstęp', value: price },
+    event.organizer ? { icon: '🏛️', label: 'Organizator', value: event.organizer } : null,
+  ].filter(Boolean);
+  const sourceNotice = event.sourceUrl ? `<p class="simple-detail__source-note">Szczegóły i ewentualne zmiany sprawdź u organizatora: <a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceName || 'oficjalne źródło')} ↗</a>.</p>` : '';
 
   main.innerHTML = `<article class="simple-detail">
-      <div class="simple-detail__media">${hero}${gallery ? `<div class="simple-detail__gallery">${gallery}</div>` : ''}</div>
+      <div class="simple-detail__media">${hero}</div>
       <div class="simple-detail__content">
         <a class="simple-back" href="prosty.html?section=wydarzenia"><span aria-hidden="true">←</span> Wróć do wydarzeń</a>
-        <p class="simple-eyebrow">${esc(event.categoryMeta?.label || 'Wydarzenie')} · ${esc(event.city || '')}</p>
+        <p class="simple-eyebrow"><span aria-hidden="true">✦</span> ${esc(event.categoryMeta?.label || 'Wydarzenie')} · ${esc(event.city || '')}</p>
         <h1>${esc(event.title)}</h1>
-        <p class="simple-detail__when">${esc(event.startDate ? formatDate(event.startDate, 'long') : 'Termin niepodany')}${event.startTime ? ` · ${esc(formatTime(event.startTime))}` : ''}</p>
-        <dl class="simple-detail__facts">
-          <div><dt>Miejsce</dt><dd>${esc(event.venue || event.city || 'Nie podano')}${event.address && event.address !== event.venue ? `<br>${esc(event.address)}` : ''}</dd></div>
-          <div><dt>Wstęp</dt><dd>${esc(price)}</dd></div>
-          ${event.organizer ? `<div><dt>Organizator</dt><dd>${esc(event.organizer)}</dd></div>` : ''}
-        </dl>
-        <div class="simple-detail__description">${description}${sourceText}</div>
+        ${intro ? `<p class="simple-detail__intro">${esc(intro)}</p>` : ''}
+        ${description ? `<section class="simple-detail__story"><h2><span aria-hidden="true">✧</span> O wydarzeniu</h2>${description}</section>` : ''}
+        <dl class="simple-detail__facts">${facts.map((fact) => `<div><dt><span aria-hidden="true">${fact.icon}</span>${esc(fact.label)}</dt><dd>${esc(fact.value)}</dd></div>`).join('')}</dl>
+        ${detailsText ? `<section class="simple-detail__story simple-detail__story--source"><h2><span aria-hidden="true">✎</span> Pełne informacje</h2>${editorialParagraphs(detailsText)}</section>` : ''}
+        ${sourceNotice}
         <div class="simple-detail__actions">
           ${event.ticketUrl ? `<a class="simple-action simple-action--primary" href="${esc(event.ticketUrl)}" target="_blank" rel="noopener noreferrer">Bilety ↗</a>` : ''}
-          ${event.sourceUrl ? `<a class="simple-action" href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">Oficjalne źródło ↗</a>` : ''}
+          ${event.sourceUrl ? `<a class="simple-action" href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">Oryginalna strona wydarzenia ↗</a>` : ''}
         </div>
       </div>
+      ${gallery ? `<section class="simple-detail__gallery-block" aria-label="Galeria zdjęć"><h2><span aria-hidden="true">▧</span> Zdjęcia z wydarzenia</h2><div class="simple-detail__gallery">${gallery}</div></section>` : ''}
     </article>`;
   document.title = `${event.title} — ${event.city} | KOCIEWIE LIVE`;
   const dock = document.querySelector('.mobile-dock');
