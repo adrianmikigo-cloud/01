@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T19:38:00.751Z",
+  "generatedAt": "2026-12-13T21:10:51.383Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7216,7 +7216,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 106 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 108 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -7264,7 +7264,7 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "111 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "112 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -7287,8 +7287,8 @@
         {
           "name": "css/",
           "type": "dir",
-          "fileCount": 12,
-          "sizeKB": 322,
+          "fileCount": 13,
+          "sizeKB": 328,
           "children": [
             "base.css",
             "calendar.css",
@@ -7329,12 +7329,13 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 44,
-          "sizeKB": 450,
+          "fileCount": 45,
+          "sizeKB": 464,
           "children": [
             "app.js",
             "components",
             "core",
+            "prosty-admin.js",
             "simple.js",
             "views"
           ]
@@ -7342,8 +7343,8 @@
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 40,
-          "sizeKB": 238,
+          "fileCount": 41,
+          "sizeKB": 244,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7402,6 +7403,11 @@
           "sizeKB": 23
         },
         {
+          "name": "prosty-admin.html",
+          "type": "file",
+          "sizeKB": 2
+        },
+        {
           "name": "prosty.html",
           "type": "file",
           "sizeKB": 4
@@ -7438,19 +7444,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 111,
-        "cssFiles": 13,
-        "jsFiles": 76,
+        "htmlFiles": 112,
+        "cssFiles": 14,
+        "jsFiles": 78,
         "jsonFiles": 13,
-        "totalFiles": 876,
-        "totalSizeKB": 80362,
-        "subpages": 111
+        "totalFiles": 880,
+        "totalSizeKB": 80391,
+        "subpages": 112
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T20:25:24+01:00"
+      "lastUpdated": "2026-12-13T22:10:06+01:00"
     },
     {
       "folder": "www33",
