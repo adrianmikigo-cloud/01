@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:24:06.371Z",
+  "generatedAt": "2026-12-13T22:32:04.468Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7303,8 +7303,8 @@
         {
           "name": "data/",
           "type": "dir",
-          "fileCount": 12,
-          "sizeKB": 539,
+          "fileCount": 14,
+          "sizeKB": 565,
           "children": [
             "boards.json",
             "categories.json",
@@ -7312,8 +7312,8 @@
             "events.json",
             "locations.json",
             "news.json",
-            "source-event-media-review.json",
-            "source-event-media.json"
+            "reviews",
+            "source-event-media-review.json"
           ]
         },
         {
@@ -7447,16 +7447,16 @@
         "htmlFiles": 112,
         "cssFiles": 14,
         "jsFiles": 78,
-        "jsonFiles": 13,
-        "totalFiles": 880,
-        "totalSizeKB": 80402,
+        "jsonFiles": 14,
+        "totalFiles": 882,
+        "totalSizeKB": 80429,
         "subpages": 112
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T23:23:21+01:00"
+      "lastUpdated": "2026-12-13T22:29:40Z"
     },
     {
       "folder": "www33",
