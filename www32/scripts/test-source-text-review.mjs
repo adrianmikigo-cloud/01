@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import { readFile } from 'node:fs/promises';
+import { buildTextReviewQueue } from './build-source-text-review.mjs';
+
+const catalog = JSON.parse(await readFile(new URL('../data/events.json', import.meta.url), 'utf8'));
+const event = catalog.find(item => item.id === 'kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027');
+const inbox = { generatedAt: '2026-12-13T12:00:00.000Z', candidates: [
+  { catalogEventId: event.id, updateExistingEvent: true, sourceUrl: event.sourceUrl, description: `\n${'Pełny rozwinięty opis wydarzenia. '.repeat(80)}\n\nTwój kod do umieszczenia na własnej stronie WWW:\n<iframe>nie część opisu</iframe>` },
+  { catalogEventId: event.id, updateExistingEvent: true, sourceUrl: 'https://kociewie24.eu/wrong/', description: 'Niepasujący źródłowy tekst. '.repeat(20) },
+  { catalogEventId: event.id, updateExistingEvent: true, sourceUrl: event.sourceUrl, detailError: 'blocked', description: 'Błąd. '.repeat(50) },
+] };
+const old = { events: { [event.id]: { sourceUrl: event.sourceUrl, text: 'Poprzedni tekst źródłowy.' } } };
+const queue = buildTextReviewQueue(inbox, catalog, old);
+assert.equal(queue.reviewRequired, true);
+assert.equal(queue.autoPublish, false);
+assert.equal(queue.events[event.id].sourceUrl, event.sourceUrl);
+assert.ok(queue.events[event.id].text.length > 1000);
+assert.ok(queue.events[event.id].text.startsWith('Pełny rozwinięty'));
+assert.doesNotMatch(queue.events[event.id].text, /Twój kod|iframe/);
+assert.equal(Object.keys(queue.events).length, 1);
+const review = JSON.parse(await readFile(new URL('../data/source-event-text-review.json', import.meta.url), 'utf8'));
+assert.equal(review.reviewRequired, true);
+assert.equal(review.autoPublish, false);
+const approved = JSON.parse(await readFile(new URL('../data/source-event-text.json', import.meta.url), 'utf8'));
+assert.deepEqual(approved.events, {});
+const dataModule = await readFile(new URL('../js/core/data.js', import.meta.url), 'utf8');
+assert.match(dataModule, /fetchJSON\('source-event-text\.json'\)/);
+assert.match(dataModule, /approved\?\.sourceUrl === event\.sourceUrl/);
+const detailView = await readFile(new URL('../js/views/detail.js', import.meta.url), 'utf8');
+assert.match(detailView, /event\.sourceArticleText/);
+const reviewPage = await readFile(new URL('../source-text-review.html', import.meta.url), 'utf8');
+assert.match(reviewPage, /Zatwierdzam poniższy, poprawiony tekst/);
+assert.match(reviewPage, /Pobierz JSON/);
+assert.match(reviewPage, /localStorage/);
+console.log('OK: expanded source text enters an exact-source manual review queue and is not published without approval.');

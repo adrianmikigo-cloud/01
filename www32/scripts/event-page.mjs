@@ -104,14 +104,26 @@ export function eventDetails(html, base) {
   // as candidates. They are never promoted to the public gallery automatically.
   const imageCandidates = gallery(document, document, event, base, { includePeripheral: true });
   document.querySelectorAll('script,style,nav,footer,aside,form,.related,.related-posts,.tribe-related-events,.share-buttons').forEach(el => el.remove());
-  const scope = document.querySelector('article,.tribe-events-single') || document.querySelector('main') || document.querySelector('body') || document;
+  const scope = document.querySelector('.entry-content,.event-description,.tribe-events-single-event-description,[itemprop="description"],.post-content,.article-content,.event-content,article,.tribe-events-single,main,#content') || document.querySelector('body') || document;
   const field = selector => {
     const el = document.querySelector(selector);
     return clean(el?.getAttribute('content') || el?.getAttribute('datetime') || el?.textContent);
   };
-  const content = scope.querySelector('.entry-content,.event-description,.tribe-events-single-event-description,[itemprop="description"],.post-content') || scope;
-  const paragraphs = [...content.querySelectorAll('h2,h3,h4,p,li')].map(el => clean(el.textContent)).filter(Boolean).join('\n');
-  const descriptions = [paragraphs || (content !== scope ? clean(content.textContent) : ''),
+  const excluded = /breadcrumb|navigation|(^|[-_ ])menu|sidebar|widget|related|recommend|share|social|advert|cookie|banner|pagination|popup|modal|comment|newsletter|sponsor|promo/i;
+  const textNodes = [...scope.querySelectorAll('h2,h3,h4,p,li,blockquote,figcaption,dt,dd')].filter(el => {
+    for (let parent = el; parent && parent !== document; parent = parent.parentElement) {
+      const tag = parent.tagName?.toLowerCase();
+      const role = parent.getAttribute?.('role') || '';
+      const label = `${parent.id || ''} ${parent.getAttribute?.('class') || ''}`;
+      if (['nav','header','footer','aside','form'].includes(tag) || /^(navigation|complementary|contentinfo)$/.test(role) || excluded.test(label)) return false;
+    }
+    const text = clean(el.textContent);
+    if (!text) return false;
+    const linked = [...el.querySelectorAll('a')].reduce((size, anchor) => size + clean(anchor.textContent).length, 0);
+    return !linked || linked / text.length < 0.8;
+  });
+  const paragraphs = textNodes.map(el => clean(el.textContent)).filter(Boolean).join('\n\n');
+  const descriptions = [paragraphs,
     clean(event.description).replace(/<[^>]*>/g, ' '), field('meta[property="og:description"]'), field('meta[name="description"]')];
   const location = first(event.location);
   const address = location?.address;

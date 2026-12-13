@@ -87,6 +87,7 @@ assert.equal(details.price, '0 PLN');
 assert.equal(details.address, 'Tczew');
 assert.equal(details.ticketUrl, 'https://kociewie24.eu/bilety');
 assert.match(details.description, /Obsada/);
+assert.doesNotMatch(details.description, /reklama/i, 'source text should exclude sidebar and peripheral ad copy');
 const sourceEvent = eventDetails(`<html><head><meta property="og:image" content="/wp-content/uploads/260614-poster.jpg"></head><body><article>
   <h1>VI Maraton MTB „Lisim Tropem” w Skórczu 2026</h1><div class="entry-content"><p>Skórcz ponownie stanie się rowerowym sercem Kociewia.</p>
   <h2>Trasa</h2><ul><li>Malownicze kociewskie lasy</li><li>Wymagające odcinki terenowe</li></ul></div></article></body></html>`,
@@ -94,6 +95,10 @@ const sourceEvent = eventDetails(`<html><head><meta property="og:image" content=
 assert.equal(sourceEvent.title, 'VI Maraton MTB „Lisim Tropem” w Skórczu 2026');
 assert.ok(sourceEvent.description.includes('Trasa') && sourceEvent.description.includes('Malownicze kociewskie lasy'));
 assert.deepEqual(sourceEvent.images, ['https://kociewie24.eu/wp-content/uploads/260614-poster.jpg']);
+const filteredPage = eventDetails(`<html><body><div class="breadcrumbs"><p>Strona główna</p></div><div class="site-menu"><h2>O Kociewiu</h2><p>Położenie Miejscowości Historia Haft Kociewski</p></div><main><h1>Wydarzenie</h1><div class="article-content"><p>Właściwy opis wydarzenia zawiera pełne informacje dla uczestników.</p><h2>Program wydarzenia</h2><p>Na uczestników czekają koncerty i atrakcje rodzinne.</p></div><aside><p>Polecane artykuły reklamowe.</p></aside></main></body></html>`, 'https://kociewie24.eu/wydarzenie/filtered/');
+assert.match(filteredPage.description, /Właściwy opis wydarzenia/);
+assert.match(filteredPage.description, /Program wydarzenia/);
+assert.doesNotMatch(filteredPage.description, /Strona główna|O Kociewiu|Polecane artykuły/);
 const listing = calendarLinks(`<a href="/wydarzenie/test/"></a><a href="/wydarzenie/test/">Spektakl</a>
   <a href="https://example.org/wydarzenie/obce/">Obce</a><a rel="next" href="/kalendarz-wydarzen/page/2/">Dalej</a>`,base);
 assert.deepEqual([...listing.events], [[base, 'Spektakl']]);

@@ -87,19 +87,24 @@ function normaliseEvent(event, categoriesById, locationsById) {
 export async function loadData() {
   if (state.ready) return state;
   try {
-    const [config, events, categories, locations, sources, news] = await Promise.all([
+    const [config, events, categories, locations, sources, news, sourceTextData] = await Promise.all([
       fetchJSON('config.json'),
       fetchJSON('events.json'),
       fetchJSON('categories.json'),
       fetchJSON('locations.json'),
       fetchJSON('sources.json'),
       fetchJSON('news.json'),
+      fetchJSON('source-event-text.json'),
     ]);
 
     const categoriesById = Object.fromEntries(categories.map((c) => [c.id, c]));
     const locationsById = Object.fromEntries(locations.map((l) => [l.id, l]));
 
-    const base = events.map((e) => normaliseEvent(e, categoriesById, locationsById));
+    const base = events.map((event) => {
+      const approved = sourceTextData.events?.[event.id];
+      const sourceArticleText = approved?.sourceUrl === event.sourceUrl && typeof approved.text === 'string' ? approved.text : '';
+      return normaliseEvent({ ...event, sourceArticleText }, categoriesById, locationsById);
+    });
     const drafts = getDrafts().map((draft) =>
       normaliseEvent({ ...draft, isDraft: true, sourceName: draft.sourceName || 'Szkic lokalny' }, categoriesById, locationsById),
     );
