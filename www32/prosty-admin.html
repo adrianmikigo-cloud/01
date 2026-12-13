@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f4f6f2">
+  <title>Wydarzenia — panel redakcyjny | KOCIEWIE LIVE</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/prosty-admin.css">
+</head>
+<body>
+<header class="top"><div class="wrap top-inner"><a class="brand" href="prosty.html"><span>K</span> KOCIEWIE<i>·</i>LIVE</a><nav><a href="prosty.html">Widok strony ↗</a><a href="event-review.html">Przegląd zdjęć i tekstów ↗</a></nav></div></header>
+<main class="wrap">
+  <div class="heading"><div><p class="eyebrow">STREFA REDAKCJI / WYDARZENIA</p><h1>Wszystko pod <em>kontrolą.</em></h1><p>Edytuj dane wydarzeń, sprawdzaj zdjęcia i przygotuj zatwierdzone materiały do publikacji.</p></div><div class="heading-stat"><strong id="total">—</strong><span>wydarzeń w katalogu</span></div></div>
+  <div class="notice"><strong>Ważne:</strong> ten adres jest publiczny i nie jest chroniony hasłem. Zmiany zapisują się tylko w tej przeglądarce, osobno od pozostałych paneli przeglądu. Zatwierdzenie i eksport nie zmieniają strony publicznej — plik trzeba przekazać redakcji do ręcznego wprowadzenia.</div>
+  <div id="message" role="status" aria-live="polite">Wczytuję wydarzenia…</div>
+  <section class="workspace" id="workspace" hidden>
+    <div class="toolbar"><label class="search"><span>Szukaj</span><input id="search" type="search" placeholder="Tytuł, miasto lub miejsce…"></label><label><span>Status redakcyjny</span><select id="filter"><option value="all">Wszystkie</option><option value="new">Do sprawdzenia</option><option value="draft">W edycji</option><option value="approved">Zatwierdzone</option></select></label><button id="export" type="button" class="primary">Pobierz zatwierdzone ↓</button></div>
+    <div class="summary"><span id="count"></span><span id="approved-count"></span></div>
+    <div class="layout"><div class="event-list" id="list" aria-label="Lista wydarzeń"></div><div id="editor" class="editor"><div class="placeholder"><span>✳</span><h2>Wybierz wydarzenie</h2><p>Otwórz wydarzenie z listy, aby przejrzeć jego dane i zdjęcia.</p></div></div></div>
+  </section>
+</main>
+<script type="module" src="js/prosty-admin.js"></script>
+</body></html>
