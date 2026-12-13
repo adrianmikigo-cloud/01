@@ -204,11 +204,6 @@ def main() -> int:
             "www32/assets/vendor/leaflet/images/",
         ):
             included.update(path for path in available if path.startswith(prefix))
-    # The designer portfolio resolves project images from JSON at runtime, so reference
-    # scanning cannot discover them; keep its asset directory complete.
-    if "designer/index.html" in entries:
-        included.update(path for path in available if path.startswith("designer/assets/"))
-
     queue = [(path, str(PurePosixPath(path).parent)) for path in entries]
     processed: set[tuple[str, str]] = set()
     missing: set[tuple[str, str]] = set()
