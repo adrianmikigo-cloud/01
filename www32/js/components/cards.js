@@ -121,6 +121,21 @@ function eventHref(event) {
   return href(`/wydarzenie/${event.slug}`);
 }
 
+/** Miniatury wydarzeń wyświetlają wyłącznie ręcznie zatwierdzone zdjęcia źródłowe.
+ * Bez zatwierdzonego zdjęcia karta pozostaje bez fotografii zamiast pokazywać
+ * przypadkowy obraz miasta, budynku lub wygenerowaną grafikę zastępczą.
+ */
+export function approvedEventThumbnail(event) {
+  const url = event?.sourceArticleImages?.find((value) => {
+    try {
+      const image = new URL(value);
+      const source = new URL(event.sourceUrl);
+      return image.protocol === 'https:' && image.origin === source.origin;
+    } catch { return false; }
+  });
+  return url ? { jpg: url } : null;
+}
+
 function dateBadge(event) {
   return `<span class="event-card__date-badge"><b>${dayNumber(event.startDate)}</b><span>${monthShort(event.startDate)}</span></span>`;
 }
@@ -178,7 +193,7 @@ export function eventCard(event, options = {}) {
   const url = eventHref(event);
 
   const media = `<a class="event-card__media-link" href="${url}" tabindex="-1" aria-hidden="true">
-      <div class="event-card__media">${picture(event.image, alt, { eager })}</div>
+      <div class="event-card__media">${picture(approvedEventThumbnail(event), alt, { eager })}</div>
       ${dateBadge(event)}
       ${event.featured ? '<span class="event-card__flag">Wyróżnione</span>' : ''}
     </a>`;
