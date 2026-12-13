@@ -24,23 +24,13 @@
         <span class="simple-brand__mark" aria-hidden="true">K</span>
         <span><strong>KOCIEWIE<span>·</span>LIVE</strong><small>Wydarzenia blisko Ciebie</small></span>
       </a>
-      <nav class="simple-top-nav" id="simpleTopNav" aria-label="Nawigacja główna"></nav>
       <div class="simple-header__actions">
-        <button class="simple-menu-toggle" type="button" id="simpleMenuToggle" aria-expanded="false" aria-controls="simpleMenu"><span aria-hidden="true">☰</span> Menu</button>
         <div class="view-switch" role="group" aria-label="Wybierz wygląd strony">
           <button type="button" data-view-choice="cards" aria-pressed="true">Kafelki</button>
           <button type="button" data-view-choice="list" aria-pressed="false">Lista</button>
         </div>
-        <a class="classic-link" href="index.html?classic=1#/">Pełny portal <span aria-hidden="true">↗</span></a>
       </div>
     </header>
-
-    <div class="simple-menu-backdrop" id="simpleMenuBackdrop" hidden></div>
-    <aside class="simple-menu" id="simpleMenu" aria-label="Menu portalu" aria-hidden="true" inert>
-      <div class="simple-menu__head"><div><p class="simple-eyebrow">Kociewie Live</p><h2>Menu</h2></div><button type="button" class="simple-menu__close" id="simpleMenuClose" aria-label="Zamknij menu">×</button></div>
-      <nav class="simple-menu__nav" id="simpleMenuItems" aria-label="Nawigacja główna"></nav>
-      <div class="simple-menu__footer"><a class="simple-action simple-action--primary" href="index.html?classic=1#/">Otwórz pełny portal ↗</a></div>
-    </aside>
 
     <main class="simple-main" id="main">
       <section class="simple-hero" aria-labelledby="pageTitle">
@@ -74,11 +64,19 @@
       </section>
     </main>
 
-    <nav class="mobile-dock" aria-label="Szybkie akcje">
-      <a class="mobile-dock__active" href="prosty.html?section=wydarzenia"><span aria-hidden="true">⌂</span>Wydarzenia</a>
-      <a href="prosty.html?section=wydarzenia&amp;focus=1"><span aria-hidden="true">⌕</span>Szukaj</a>
-      <button type="button" data-open-menu aria-controls="simpleMenu" aria-expanded="false"><span aria-hidden="true">☰</span>Menu</button>
-    </nav>
+    <footer class="simple-footer" id="simpleFooter">
+      <div class="simple-footer__inner">
+        <div class="simple-footer__brand">
+          <a class="simple-brand" href="prosty.html?section=wydarzenia" aria-label="Kociewie Live — wydarzenia">
+            <span class="simple-brand__mark" aria-hidden="true">K</span>
+            <span><strong>KOCIEWIE<span>·</span>LIVE</strong><small>Odkrywaj Kociewie</small></span>
+          </a>
+          <p>Wydarzenia, miejsca i inspiracje z regionu.</p>
+        </div>
+        <nav class="simple-footer__nav" id="simpleFooterNav" aria-label="Menu strony"></nav>
+      </div>
+      <div class="simple-footer__bottom"><span>© KOCIEWIE LIVE</span><a href="index.html?classic=1#/">Otwórz pełny portal ↗</a></div>
+    </footer>
   </div>
   <script type="module" src="js/simple.js"></script>
 </body>

@@ -12,10 +12,10 @@ const serviceWorker = await readFile(new URL('../sw.js', import.meta.url), 'utf8
 
 assert.match(html, /matchMedia\('\(max-width: 720px\)'\)\.matches\s*;[\s\S]*?mobile\s*\?\s*'mobile'/, 'the mobile layout is selected automatically before first paint');
 assert.match(html, /data-view-choice="cards"/);
-assert.match(html, /id="simpleMenuItems"/, 'the simple header contains a full navigation menu');
-assert.match(html, /id="simpleTopNav"/, 'desktop header has horizontal navigation');
-assert.match(script, /id="topLocationSelect"/, 'miejscowości are available from a dropdown in the top navigation');
-assert.match(script, /function renderMenu\(navigation\)/, 'main menu items are built from the same site navigation data');
+assert.match(html, /<footer class="simple-footer"[\s\S]*?id="simpleFooterNav"/, 'the full site navigation is placed in the footer');
+assert.doesNotMatch(html, /simple-top-nav|simple-menu-toggle|mobile-dock|id="simpleMenu"/, 'navigation controls are removed from the header and fixed mobile dock');
+assert.match(script, /id="footerLocationSelect"/, 'miejscowości are available from the footer');
+assert.match(script, /function renderMenu\(navigation\)/, 'footer menu items are built from the same site navigation data');
 assert.match(script, /function renderSection\(/, 'menu routes are rendered by the simple interface instead of the old portal');
 assert.match(html, /data-view-choice="list"/, 'desktop users can choose between two layouts');
 assert.match(html, /id="eventSearch"/);
@@ -32,10 +32,14 @@ assert.match(eventDetailCss, /\.detail-hero__media img \{[^}]*width: 100%;[^}]*h
 assert.match(eventDetailCss, /\.detail-hero__media \{[^}]*width: 100vw;[^}]*margin-left: calc\(50% - 50vw\)/s, 'the full portal detail graphic is full bleed');
 assert.match(script, /sourceArticleText/, 'the simple detail view includes approved long-form source text');
 assert.match(css, /@media \(max-width: 720px\)/, 'the compact phone layout uses a mobile breakpoint');
-assert.match(css, /env\(safe-area-inset-bottom\)/, 'fixed mobile actions respect the device safe area');
+assert.match(css, /env\(safe-area-inset-bottom\)/, 'the responsive footer respects the device safe area');
+assert.match(css, /simple-detail__story p \{[^}]*font-size: 16px/s, 'event body text is larger and comfortable to read');
+assert.match(css, /simple-detail__facts dt \{[^}]*font-weight: 900/s, 'important event labels are printed in bold uppercase');
+assert.match(css, /@media print/, 'event details have a clean print stylesheet');
+assert.match(script, /NAZWA WYDARZENIA/, 'event title gets a clear editorial label');
 assert.match(home, /location\.replace\('prosty\.html'\)/, 'the Pages home opens the simplified version automatically on phones');
 assert.match(header, /assetRoot\(\)\}prosty\.html/, 'desktop site navigation links to the simplified page');
-assert.match(serviceWorker, /kl-www32-v12/);
+assert.match(serviceWorker, /kl-www32-v13/);
 assert.match(serviceWorker, /'\.\/prosty\.html'/, 'the simplified page is included in the offline cache');
 assert.match(serviceWorker, /source-event-media\.json[\s\S]*source-event-text\.json/, 'approved image and text data are cached for offline use');
 
@@ -64,8 +68,8 @@ try {
   assert.equal(document.documentElement.dataset.view, 'mobile', 'phone width forces the compact layout regardless of saved desktop mode');
   assert.ok(document.querySelectorAll('.event-card').length > 0, 'the simplified listing renders events from the real catalog');
   assert.ok(document.querySelector('#categoryStrip [data-category]'), 'the listing provides working category filters');
-  assert.ok(document.querySelectorAll('#simpleMenuItems a').length >= 12, 'the menu includes the main site sections plus useful shortcuts');
-  assert.ok(document.querySelectorAll('#topLocationSelect option').length > 1, 'the horizontal menu dropdown is populated with real locations');
+  assert.ok(document.querySelectorAll('#simpleFooterNav a').length >= 11, 'the footer includes site sections plus useful shortcuts');
+  assert.ok(document.querySelectorAll('#footerLocationSelect option').length > 1, 'the footer location dropdown is populated with real locations');
   for (const section of ['kalendarz', 'mapa', 'kategorie', 'miejscowosci', 'aktualnosci', 'o-portalu', 'kontakt', 'zrodla', 'planer', 'powiadomienia', 'zglos-wydarzenie']) {
     setupBrowser(`?section=${section}`);
     await import(`../js/simple.js?section-${section}`);
@@ -76,7 +80,7 @@ try {
   await import('../js/simple.js?detail-test');
   assert.ok(document.querySelector('.simple-detail'), 'event details stay in the simplified template');
   assert.ok(document.querySelector('.simple-detail__hero-image')?.getAttribute('href')?.includes('270124-spektal-sensoryczny'), 'the detail image opens the approved original photo');
-  assert.ok(document.querySelector('.simple-back'), 'the simple detail page links back to the event list');
+  assert.ok(document.querySelector('#simpleFooterNav a[href*=\"section=wydarzenia\"]'), 'the footer menu links back to the event list');
 
   setupBrowser('?event=cysterski-jarmark-bozonarodzeniowy-pelplin-2026');
   await import('../js/simple.js?pelplin-detail-test');
@@ -88,6 +92,9 @@ try {
   assert.equal(pelplinDetail.children[1].className, 'simple-detail__content', 'complete event content follows the hero immediately');
   assert.equal(pelplinDetail.querySelector('details'), null, 'event information is visible without a collapsed text disclosure');
   assert.ok(pelplinDetail.querySelector('.simple-detail__facts dt span'), 'event facts use consistent icons');
+  assert.ok(pelplinDetail.querySelector('.simple-detail__title-label'), 'the event name is clearly identified');
+  assert.ok([...pelplinDetail.querySelectorAll('.simple-detail__facts dt')].some((label) => label.textContent.includes('Data')), 'date is clearly labeled');
+  assert.ok([...pelplinDetail.querySelectorAll('.simple-detail__facts dt')].some((label) => label.textContent.includes('Gdzie')), 'location is clearly labeled');
   console.log('OK: simplified event pages put the full graphic first, then complete, structured and city-matched event details.');
 } finally {
   globalThis.fetch = originalFetch;
