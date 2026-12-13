@@ -30,6 +30,10 @@ try {
   await loadData();
   const eventWithSourceMedia = allEvents().find(event => event.id === 'kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027');
   assert.ok(eventWithSourceMedia?.sourceArticleImages?.length, 'approved source images load onto event detail data');
+  assert.equal(eventWithSourceMedia.image.jpg, eventWithSourceMedia.sourceArticleImages[0], 'approved event image replaces a generic catalog cover');
+  assert.deepEqual(eventWithSourceMedia.gallery.map(item => item.jpg), eventWithSourceMedia.sourceArticleImages, 'approved source images replace stale generic gallery images');
+  const fleak = allEvents().find(event => event.id === 'fleak-futrzak-i-ja-poranek-filmowy-tczew-2027');
+  assert.equal(fleak.image.jpg, fleak.sourceArticleImages[0], 'Fleak uses its approved event poster instead of the Tczew bridge cover');
   const root = document.createElement('main');
   render(root, { path: 'moderacja' });
 

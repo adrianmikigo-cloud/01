@@ -113,7 +113,13 @@ export async function loadData() {
           } catch { return false; }
         })
         : [];
-      return normaliseEvent({ ...event, sourceArticleText, sourceArticleImages }, categoriesById, locationsById);
+      const eventSpecificMedia = sourceArticleImages.length
+        ? {
+          image: { jpg: sourceArticleImages[0] },
+          gallery: sourceArticleImages.map((jpg) => ({ jpg })),
+        }
+        : {};
+      return normaliseEvent({ ...event, ...eventSpecificMedia, sourceArticleText, sourceArticleImages }, categoriesById, locationsById);
     });
     const drafts = getDrafts().map((draft) =>
       normaliseEvent({ ...draft, isDraft: true, sourceName: draft.sourceName || 'Szkic lokalny' }, categoriesById, locationsById),
