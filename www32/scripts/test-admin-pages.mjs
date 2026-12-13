@@ -26,6 +26,7 @@ globalThis.fetch = async (resource) => {
 
 try {
   const { loadData, allEvents } = await import('../js/core/data.js');
+  const { eventCard } = await import('../js/components/cards.js');
   const { render } = await import('../js/views/admin.js');
   await loadData();
   const eventWithSourceMedia = allEvents().find(event => event.id === 'kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027');
@@ -34,6 +35,13 @@ try {
   assert.deepEqual(eventWithSourceMedia.gallery.map(item => item.jpg), eventWithSourceMedia.sourceArticleImages, 'approved source images replace stale generic gallery images');
   const fleak = allEvents().find(event => event.id === 'fleak-futrzak-i-ja-poranek-filmowy-tczew-2027');
   assert.equal(fleak.image.jpg, fleak.sourceArticleImages[0], 'Fleak uses its approved event poster instead of the Tczew bridge cover');
+  const fleakCard = eventCard(fleak);
+  assert.ok(fleakCard.includes(fleak.sourceArticleImages[0]), 'event thumbnails render the approved source image');
+  assert.doesNotMatch(fleakCard, /tczew-most-kociewie\.jpg/, 'event thumbnails never show the unrelated Tczew bridge');
+  const unapprovedEvent = allEvents().find(event => !event.sourceArticleImages?.length);
+  if (unapprovedEvent) {
+    assert.ok(!eventCard(unapprovedEvent).includes(unapprovedEvent.image.jpg), 'unapproved generic images are omitted from event thumbnails');
+  }
   const root = document.createElement('main');
   render(root, { path: 'moderacja' });
 

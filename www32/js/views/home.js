@@ -38,7 +38,7 @@ import {
   eventsOn,
 } from '../core/data.js';
 import { getNearbyLocation, setNearbyLocation, getFavorites, getWeekendPlan } from '../core/store.js';
-import { eventCard, eventRow, categoryTile, categorySlide, locationTile, newsCard, picture } from '../components/cards.js';
+import { eventCard, eventRow, categoryTile, categorySlide, locationTile, newsCard, picture, approvedEventThumbnail } from '../components/cards.js';
 import { searchBar } from '../components/searchbar.js';
 import { createEventMap, mapTeaserMarkup } from '../components/map.js';
 import { toast } from '../components/toast.js';
@@ -113,7 +113,7 @@ function spotlightMarkup(event) {
   return `<a class="hero-spotlight" href="${href(`/wydarzenie/${event.slug}`)}" aria-label="Wyróżnione wydarzenie: ${esc(event.title)}">
     <span class="hero-spotlight__label"><span>Wyróżnione</span><span>${esc(relativeDayLabel(event.startDate))}</span></span>
     <span class="hero-spotlight__media">
-      ${picture(event.image, `${event.title} — ${event.city}`, { eager: true, sizes: '(max-width: 900px) 90vw, 22rem' })}
+      ${picture(approvedEventThumbnail(event), `${event.title} — ${event.city}`, { eager: true, sizes: '(max-width: 900px) 90vw, 22rem' })}
       <span class="hero-spotlight__date">${dayNumber(event.startDate)} ${monthShort(event.startDate)}${event.startTime ? ` · ${formatTime(event.startTime)}` : ''}</span>
     </span>
     <h3>${esc(event.title)}</h3>
@@ -141,13 +141,13 @@ function mosaicMarkup() {
 
 function postersMarkup() {
   const posters = allEvents()
-    .filter((event) => event.image.jpg.includes('/posters/') && (event.phase === 'upcoming' || event.phase === 'ongoing'))
+    .filter((event) => approvedEventThumbnail(event) && (event.phase === 'upcoming' || event.phase === 'ongoing'))
     .slice(0, 3);
   return `<div class="hero__side hero-posters">
     ${posters
       .map(
         (event) =>
-          `<a href="${href(`/wydarzenie/${event.slug}`)}" aria-label="${esc(event.title)}">${picture(event.image, event.title, { sizes: '20vw' })}</a>`,
+          `<a href="${href(`/wydarzenie/${event.slug}`)}" aria-label="${esc(event.title)}">${picture(approvedEventThumbnail(event), event.title, { sizes: '20vw' })}</a>`,
       )
       .join('')}
   </div>`;
@@ -264,7 +264,7 @@ function homeSliderSlide(event, style, index) {
   // bo przycięcie usuwałoby tytuł i dane wydarzenia.
   const poster = String(event.image?.jpg || '').includes('/posters/');
   const featured = event.featured === true;
-  const photo = picture(event.image, `${event.title} — ${event.city}`, {
+  const photo = picture(approvedEventThumbnail(event), `${event.title} — ${event.city}`, {
     eager: index === 0,
     panorama: style !== 'poster' && !poster,
     sizes: style === 'cards' ? '(max-width: 760px) 90vw, 72vw' : style === 'columns' ? '(max-width: 760px) 100vw, 55vw' : '100vw',
