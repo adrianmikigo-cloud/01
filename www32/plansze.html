@@ -32,6 +32,13 @@
     .plansze__variant { display: inline-flex; margin-bottom: .55rem; padding: .18rem .55rem; border-radius: 999px; background: var(--accent); color: #fff; font-size: .62rem; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
     .plansze__controls { display: flex; align-items: center; gap: .6rem; margin-top: 1rem; }
     .plansze__counter { color: var(--text-muted); font-size: .82rem; font-variant-numeric: tabular-nums; min-width: 5rem; }
+    .plansze__tools { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; margin: 0 0 clamp(1.2rem, 3vw, 1.8rem); }
+    .plansze__search { position: relative; display: flex; align-items: center; gap: .5rem; flex: 1 1 260px; padding: .7rem .9rem; border: 1px solid var(--border); border-radius: .9rem; background: var(--surface); color: var(--text-muted); }
+    .plansze__search:focus-within { border-color: var(--accent); box-shadow: 0 0 0 3px color-mix(in srgb, var(--accent) 18%, transparent); }
+    .plansze__search input { flex: 1; min-width: 0; border: 0; background: transparent; color: var(--text); font: inherit; outline: none; }
+    .plansze__search kbd { font: inherit; font-size: .7rem; padding: .1rem .35rem; border: 1px solid var(--border); border-radius: .35rem; color: var(--text-muted); }
+    .plansze__city { padding: .7rem .9rem; border: 1px solid var(--border); border-radius: .9rem; background: var(--surface); color: var(--text); }
+    .plansze__count { margin: 0; color: var(--text-muted); font-size: .82rem; }
     .plansze__dots { display: flex; flex-wrap: wrap; gap: .4rem; margin-top: .9rem; }
     .plansze__dot { width: 10px; height: 10px; padding: 0; border: 0; border-radius: 50%; background: var(--border-strong); cursor: pointer; transition: width .18s ease, background-color .18s ease; }
     .plansze__dot[aria-current="true"] { width: 30px; border-radius: 999px; background: var(--accent); }
@@ -74,6 +81,21 @@
         <h1>Plansze wydarzeń w rozdzielczości 4K</h1>
         <p>Gotowe grafiki 3840 × 2880 px w proporcji 4:3 — z datą, godziną, miejscem i informacją o wstępie. Pobierz plik JPEG lub przeglądaj wszystkie wersje poniżej.</p>
       </section>
+      <section class="plansze__tools" aria-label="Wyszukiwanie i filtrowanie plansz">
+        <label class="plansze__search" for="plansze-search">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <span class="visually-hidden">Szukaj wydarzenia</span>
+          <input id="plansze-search" type="search" placeholder="Szukaj wydarzenia lub miejscowości" autocomplete="off" list="plansze-search-suggestions">
+          <kbd>/</kbd>
+        </label>
+        <label class="plansze__city" for="plansze-city">
+          <span class="visually-hidden">Miejscowość</span>
+          <select id="plansze-city" class="select"></select>
+        </label>
+        <p class="plansze__count" id="plansze-count" aria-live="polite"></p>
+      </section>
+      <datalist id="plansze-search-suggestions"></datalist>
+
 
       <section class="plansze" aria-label="Przegląd plansz">
         <div class="plansze__stage" id="plansze-stage" tabindex="0" role="group" aria-roledescription="karuzela" aria-label="Plansza wydarzenia">
@@ -132,11 +154,18 @@
       const autoplayBtn = document.getElementById('plansze-autoplay');
       const grid = document.getElementById('plansze-grid');
       const emptyBox = document.getElementById('plansze-empty');
+      const searchInput = document.getElementById('plansze-search');
+      const citySelect = document.getElementById('plansze-city');
+      const countEl = document.getElementById('plansze-count');
+      const suggestions = document.getElementById('plansze-search-suggestions');
 
       const pad = (n) => String(n).padStart(2, '0');
       const monthDay = (iso) => new Intl.DateTimeFormat('pl-PL', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(iso + 'T00:00:00'));
       const weekday = (iso) => new Intl.DateTimeFormat('pl-PL', { weekday: 'long' }).format(new Date(iso + 'T00:00:00'));
       const upper = (s) => s.toLocaleUpperCase('pl-PL');
+      const esc = (value) => String(value ?? '').replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch]));
+      const fold = (value) => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').toLocaleLowerCase('pl');
+      let allItems = [];
 
       // GitHub Pages odpowiada 200 również dla nieistniejącej ścieżki (probe:
       // HEAD i GET dają 200 dla brakującego pliku), więc istnienie pliku
@@ -160,6 +189,8 @@
           ].filter(Boolean).join('  ·  ');
           items.push({
             slug,
+            city: event.city || '',
+            organizer: event.organizer || '',
             startDate: event.startDate,
             title: event.title,
             meta,
@@ -245,6 +276,55 @@
         }
       };
 
+      function buildCityOptions() {
+        const cities = [...new Set(allItems.map((item) => item.city).filter(Boolean))].sort((a, b) => a.localeCompare(b, 'pl'));
+        citySelect.innerHTML = '<option value="">Wszystkie miejscowości</option>' + cities.map((city) => `<option value="${esc(city)}">${esc(city)}</option>`).join('');
+      }
+
+      function renderSuggestions() {
+        const seen = new Set();
+        const options = [];
+        for (const item of allItems) {
+          for (const value of [item.title, item.venue, item.city]) {
+            const label = String(value || '').trim();
+            const key = fold(label);
+            if (label.length > 2 && !seen.has(key)) {
+              seen.add(key);
+              options.push(label);
+            }
+          }
+        }
+        suggestions.innerHTML = options.map((label) => `<option value="${esc(label)}"></option>`).join('');
+      }
+
+      function updateCount() {
+        if (!allItems.length) {
+          countEl.textContent = '';
+          return;
+        }
+        countEl.textContent = items.length === allItems.length ? `${allItems.length} plansz` : `Pokazuję ${items.length} z ${allItems.length}`;
+      }
+
+      function applyFilters() {
+        const query = fold(searchInput.value.trim());
+        const city = citySelect.value;
+        items = allItems.filter((item) => {
+          if (city && item.city !== city) return false;
+          if (!query) return true;
+          return fold(`${item.title} ${item.venue || ''} ${item.city || ''} ${item.organizer || ''} ${item.slug}`).includes(query);
+        });
+        current = 0;
+        emptyBox.hidden = items.length > 0;
+        if (!items.length) {
+          emptyBox.textContent = allItems.length ? `Brak wyników dla „${searchInput.value.trim()}”.` : 'Brak plików — katalog assets/generated/boards/ jest pusty.';
+        }
+        renderDots();
+        renderGrid();
+        paint();
+        updateCount();
+        startTimer();
+      }
+
       (async () => {
         try {
           const [eventsRes, boardsRes] = await Promise.all([
@@ -258,15 +338,11 @@
         } catch {
           items = [];
         }
-        if (!items.length) {
-          emptyBox.hidden = false;
-          renderDots();
-          paint();
-          return;
-        }
-        renderDots();
-        renderGrid();
-        paint();
+        allItems = items;
+        buildCityOptions();
+        renderSuggestions();
+        applyFilters();
+        if (!allItems.length) return;
         const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
         if (!reduce && items.length > 1) {
           playing = true;
@@ -307,6 +383,21 @@
         touchStartX = null;
         if (Math.abs(dx) > 48) { dx < 0 ? show(current + 1) : show(current - 1); startTimer(); }
       }, { passive: true });
+
+      searchInput.addEventListener('input', applyFilters);
+      citySelect.addEventListener('change', applyFilters);
+      searchInput.addEventListener('keydown', (event) => {
+        if (event.key === 'Escape') {
+          searchInput.value = '';
+          applyFilters();
+        }
+      });
+      document.addEventListener('keydown', (event) => {
+        if (event.key !== '/' || document.activeElement === searchInput) return;
+        if (/^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement?.tagName || '')) return;
+        event.preventDefault();
+        searchInput.focus();
+      });
     })();
   </script>
 </body>
