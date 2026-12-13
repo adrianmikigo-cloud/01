@@ -18,7 +18,8 @@
       "#0a0a0c",
       "#f4f1e8"
     ],
-    "accent": "#c8ff4d"
+    "accent": "#c8ff4d",
+    "image": "assets/projects/kubiak-studio.webp"
   },
   {
     "id": "folia",
@@ -39,7 +40,8 @@
       "#1c1c1c",
       "#e05a2b"
     ],
-    "accent": "#e05a2b"
+    "accent": "#e05a2b",
+    "image": "assets/projects/folia.webp"
   },
   {
     "id": "nocny-kurs",
@@ -60,7 +62,8 @@
       "#ffd166",
       "#ff5c35"
     ],
-    "accent": "#ff5c35"
+    "accent": "#ff5c35",
+    "image": "assets/projects/nocny-kurs.webp"
   },
   {
     "id": "eco-garden",
@@ -81,7 +84,8 @@
       "#2f5d50",
       "#a8c3a0"
     ],
-    "accent": "#2f5d50"
+    "accent": "#2f5d50",
+    "image": "assets/projects/eco-garden.webp"
   },
   {
     "id": "studio-architektura",
@@ -102,7 +106,8 @@
       "#111111",
       "#3b6ea5"
     ],
-    "accent": "#3b6ea5"
+    "accent": "#3b6ea5",
+    "image": "assets/projects/studio-architektura.webp"
   },
   {
     "id": "lullabies",
@@ -123,6 +128,7 @@
       "#8aa6b8",
       "#d98e73"
     ],
-    "accent": "#d98e73"
+    "accent": "#d98e73",
+    "image": "assets/projects/lullabies.webp"
   }
 ]

@@ -49,7 +49,9 @@
     const [p1, p2, p3] = project.palette;
     return `<li>
       <article class="work-card">
-        <div class="work-card__art" style="--p1:${esc(p1)};--p2:${esc(p2)};--p3:${esc(p3)}" aria-hidden="true"></div>
+        <div class="work-card__art" style="--p1:${esc(p1)};--p2:${esc(p2)};--p3:${esc(p3)}" aria-hidden="true">
+          ${project.image ? `<img class="work-card__img" src="${esc(project.image)}" alt="" loading="lazy" decoding="async">` : ''}
+        </div>
         <span class="work-card__num">${esc(project.number)}</span>
         <div class="work-card__body">
           <h3>${esc(project.title)}</h3>
@@ -94,7 +96,7 @@
     dialogArt.style.setProperty('--p1', p1);
     dialogArt.style.setProperty('--p2', p2);
     dialogArt.style.setProperty('--p3', p3);
-    dialogArt.innerHTML = `<span>${esc(project.number)}</span>`;
+    dialogArt.innerHTML = `${project.image ? `<img class="project-dialog__img" src="${esc(project.image)}" alt="" decoding="async">` : ''}<span>${esc(project.number)}</span>`;
     dialogMeta.textContent = `${project.discipline} · ${project.year} · ${project.client}`;
     dialogTitle.textContent = project.title;
     dialogSummary.textContent = project.summary;
@@ -131,6 +133,14 @@
     [...chips.children].forEach((chip) => chip.setAttribute('aria-pressed', String(chip === button)));
     render();
   });
+
+  grid.addEventListener('error', (event) => {
+    if (event.target.matches('.work-card__img')) event.target.remove();
+  }, true);
+
+  dialogArt.addEventListener('error', (event) => {
+    if (event.target.matches('.project-dialog__img')) event.target.remove();
+  }, true);
 
   grid.addEventListener('click', (event) => {
     const card = event.target.closest('[data-project]');
