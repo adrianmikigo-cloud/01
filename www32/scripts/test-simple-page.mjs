@@ -5,6 +5,7 @@ import { parseHTML } from 'linkedom';
 const html = await readFile(new URL('../prosty.html', import.meta.url), 'utf8');
 const script = await readFile(new URL('../js/simple.js', import.meta.url), 'utf8');
 const css = await readFile(new URL('../css/simple.css', import.meta.url), 'utf8');
+const eventDetailCss = await readFile(new URL('../css/views.css', import.meta.url), 'utf8');
 const home = await readFile(new URL('../index.html', import.meta.url), 'utf8');
 const header = await readFile(new URL('../js/components/header.js', import.meta.url), 'utf8');
 const serviceWorker = await readFile(new URL('../sw.js', import.meta.url), 'utf8');
@@ -23,13 +24,18 @@ assert.match(script, /approvedEventThumbnail\(event\)/, 'the simplified page use
 assert.match(script, /baseEvents\(\)/, 'the same public event catalog powers the simplified page');
 assert.match(script, /prosty\.html\?event=\$\{encodeURIComponent\(event\.slug\)\}/, 'event cards open details in the simplified design');
 assert.match(script, /function renderDetail\(event\)/, 'the new page includes an event detail view in the same simple template');
-assert.match(script, /Otwórz oryginalne zdjęcie/, 'approved source images link directly to their original file');
+assert.match(script, /Otwórz oryginalną grafikę/, 'the event details view opens the full source artwork');
+assert.match(script, /event\.sourceArticleImages\?\.\[0\]/, 'the full event artwork is shown instead of the thumbnail crop');
+assert.match(css, /\.simple-detail__hero-image picture, \.simple-detail__hero-image img \{[^}]*height: auto;[^}]*object-fit: contain/s, 'the full event artwork keeps its natural aspect ratio');
+assert.match(css, /\.simple-detail__hero-image \{[^}]*width: 100vw;[^}]*margin-left: calc\(50% - 50vw\)/s, 'the event artwork spans the full viewport width');
+assert.match(eventDetailCss, /\.detail-hero__media img \{[^}]*width: 100%;[^}]*height: auto;[^}]*object-fit: contain/s, 'the full portal detail hero displays the complete graphic at natural height');
+assert.match(eventDetailCss, /\.detail-hero__media \{[^}]*width: 100vw;[^}]*margin-left: calc\(50% - 50vw\)/s, 'the full portal detail graphic is full bleed');
 assert.match(script, /sourceArticleText/, 'the simple detail view includes approved long-form source text');
 assert.match(css, /@media \(max-width: 720px\)/, 'the compact phone layout uses a mobile breakpoint');
 assert.match(css, /env\(safe-area-inset-bottom\)/, 'fixed mobile actions respect the device safe area');
 assert.match(home, /location\.replace\('prosty\.html'\)/, 'the Pages home opens the simplified version automatically on phones');
 assert.match(header, /assetRoot\(\)\}prosty\.html/, 'desktop site navigation links to the simplified page');
-assert.match(serviceWorker, /kl-www32-v10/);
+assert.match(serviceWorker, /kl-www32-v11/);
 assert.match(serviceWorker, /'\.\/prosty\.html'/, 'the simplified page is included in the offline cache');
 assert.match(serviceWorker, /source-event-media\.json[\s\S]*source-event-text\.json/, 'approved image and text data are cached for offline use');
 

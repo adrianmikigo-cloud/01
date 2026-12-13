@@ -366,7 +366,7 @@
   }
 
   .detail-hero {
-    min-height: 20rem;
+    min-height: 0;
   }
 
   .action-bar {
@@ -452,7 +452,7 @@
   }
 
   .detail-hero {
-    min-height: 17rem;
+    min-height: 0;
   }
 
   .detail-hero h1 {

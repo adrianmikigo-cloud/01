@@ -120,10 +120,10 @@ function cardMarkup(event) {
 
 function renderDetail(event) {
   const main = document.querySelector('#main');
-  const thumbnail = approvedEventThumbnail(event);
-  const hero = thumbnail
-    ? `<a class="simple-detail__hero-image" href="${esc(thumbnail.jpg)}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz oryginalne zdjęcie wydarzenia">${picture(thumbnail, `${event.title} — ${event.city}`, { eager: true, sizes: '(max-width: 720px) 100vw, 48vw' })}<span>Otwórz oryginalne zdjęcie ↗</span></a>`
-    : '<div class="simple-detail__no-image">Brak zatwierdzonego zdjęcia źródłowego</div>';
+  const detailImage = event.sourceArticleImages?.[0] || '';
+  const hero = detailImage
+    ? `<a class="simple-detail__hero-image" href="${esc(detailImage)}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz oryginalną grafikę wydarzenia">${picture({ jpg: detailImage }, `${event.title} — ${event.city}`, { eager: true, sizes: '100vw' })}<span>Otwórz oryginalną grafikę ↗</span></a>`
+    : '<div class="simple-detail__no-image">Brak zatwierdzonej grafiki wydarzenia</div>';
   const gallery = (event.sourceArticleImages || []).slice(0, 12).map((url, index) => `
     <a href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz zdjęcie ${index + 1}">${picture({ jpg: url }, `${event.title} — zdjęcie ${index + 1}`, { sizes: '25vw' })}</a>
   `).join('');
@@ -131,10 +131,10 @@ function renderDetail(event) {
   const sourceText = event.sourceArticleText ? `<details class="simple-detail__source-text"><summary>Pełny tekst zatwierdzony ze źródła</summary><div>${event.sourceArticleText.split(/\n{2,}/).map((paragraph) => `<p>${esc(paragraph).replace(/\n/g, '<br>')}</p>`).join('')}</div></details>` : '';
   const price = event.isFree === true ? 'Wstęp wolny' : event.price || 'Sprawdź u organizatora';
 
-  main.innerHTML = `<a class="simple-back" href="prosty.html"><span aria-hidden="true">←</span> Wróć do wydarzeń</a>
-    <article class="simple-detail">
+  main.innerHTML = `<article class="simple-detail">
       <div class="simple-detail__media">${hero}${gallery ? `<div class="simple-detail__gallery">${gallery}</div>` : ''}</div>
       <div class="simple-detail__content">
+        <a class="simple-back" href="prosty.html?section=wydarzenia"><span aria-hidden="true">←</span> Wróć do wydarzeń</a>
         <p class="simple-eyebrow">${esc(event.categoryMeta?.label || 'Wydarzenie')} · ${esc(event.city || '')}</p>
         <h1>${esc(event.title)}</h1>
         <p class="simple-detail__when">${esc(event.startDate ? formatDate(event.startDate, 'long') : 'Termin niepodany')}${event.startTime ? ` · ${esc(formatTime(event.startTime))}` : ''}</p>
