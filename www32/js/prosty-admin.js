@@ -33,9 +33,30 @@ function updateCounts() {
   $('#approved-count').textContent = `Zatwierdzone: ${approved} / ${events.length}`;
   $('#export').disabled = !approved || !storageHealthy;
 }
+// Use the calendar day in Poland, independent of the administrator's time zone.
+function warsawToday() {
+  const parts = new Intl.DateTimeFormat('en-CA', {timeZone:'Europe/Warsaw', year:'numeric', month:'2-digit', day:'2-digit'}).formatToParts(new Date());
+  const get = name => parts.find(part => part.type === name).value;
+  return `${get('year')}-${get('month')}-${get('day')}`;
+}
+function addCalendarDays(date, days) {
+  const [year, month, day] = date.split('-').map(Number);
+  return new Date(Date.UTC(year, month - 1, day + days)).toISOString().slice(0, 10);
+}
+function matchesPeriod(event, period, today, lastDay) {
+  if (period === 'all') return true;
+  if (period === 'featured') return event.featured === true;
+  const start = event.startDate, end = event.endDate || start;
+  if (!start || !end) return false;
+  if (period === 'archive') return end < today;
+  if (period === 'upcoming') return end >= today;
+  if (period === 'three-days') return start <= lastDay && end >= today;
+  return false;
+}
 function renderList() {
-  const q = $('#search').value.trim().toLocaleLowerCase('pl'), filter = $('#filter').value;
-  const visible = events.filter(e => { const v = current(e); return (filter === 'all' || state(e.id) === filter) && [v.title,v.city,v.venue].some(s => String(s || '').toLocaleLowerCase('pl').includes(q)); });
+  const q = $('#search').value.trim().toLocaleLowerCase('pl'), filter = $('#filter').value, period = $('#period').value;
+  const today = warsawToday(), lastDay = addCalendarDays(today, 2);
+  const visible = events.filter(e => { const v = current(e); return matchesPeriod(v, period, today, lastDay) && (filter === 'all' || state(e.id) === filter) && [v.title,v.city,v.venue].some(s => String(s || '').toLocaleLowerCase('pl').includes(q)); });
   $('#count').textContent = `Pokazano ${visible.length} z ${events.length}`;
   list.innerHTML = visible.map(e => {const v=current(e), s=state(e.id);return `<button type="button" class="event-item ${selected===e.id?'active':''}" data-open="${esc(e.id)}" ${selected===e.id?'aria-current="true"':''}><strong>${esc(v.title)}</strong><small>${esc(v.startDate || 'Brak daty')} · ${esc(v.city || 'Brak miejscowości')}</small><span class="badge ${esc(s)}">${names[s] || names.draft}</span></button>`}).join('') || '<p class="empty">Brak wydarzeń dla tych filtrów.</p>';
   updateCounts();
@@ -92,7 +113,7 @@ editor.addEventListener('click', e=>{
   renderList(); renderEditor(); $('#save-status').textContent='Zatwierdzono lokalnie. Zmiany nie zostały opublikowane.';
 });
 list.addEventListener('click', e=>{const button=e.target.closest('[data-open]');if(!button)return;selected=button.dataset.open;renderList();renderEditor();if(matchMedia('(max-width: 800px)').matches)editor.scrollIntoView({behavior:'smooth',block:'start'});});
-$('#search').addEventListener('input',renderList); $('#filter').addEventListener('change',renderList);
+$('#search').addEventListener('input',renderList); $('#filter').addEventListener('change',renderList); $('#period').addEventListener('change',renderList);
 $('#export').addEventListener('click',()=>{
   if (!storageHealthy) return;
   const records=events.filter(e=>state(e.id)==='approved').map(e=>({event:current(e), originalEvent:e, editorial:{status:'approved',approvedAt:drafts[e.id].approvedAt,note:drafts[e.id].note||'', proposedMainImageUrl:drafts[e.id].mainImageUrl||null, photoDecisions:Object.entries(drafts[e.id].photos||{}).map(([url,decision])=>({url,decision})), existingApprovedSourceImages:media[e.id]?.images||[], sourceUrl:queue[e.id]?.sourceUrl||e.sourceUrl||null}}));
