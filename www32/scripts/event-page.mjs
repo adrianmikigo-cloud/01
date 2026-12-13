@@ -129,8 +129,17 @@ export function eventDetails(html, base) {
   const location = first(event.location);
   const address = location?.address;
   const offer = first(event.offers);
-  const start = dateParts(event.startDate || field('[itemprop="startDate"],.tribe-event-date-start,.event-date') || field('time[datetime]:not(.published):not(.updated):not([itemprop="datePublished"])'));
+  let start = dateParts(event.startDate || field('[itemprop="startDate"],.tribe-event-date-start,.event-date') || field('time[datetime]:not(.published):not(.updated):not([itemprop="datePublished"])'));
   const end = dateParts(event.endDate || field('[itemprop="endDate"],.tribe-event-date-end'));
+  // CK Świecie displays its date in an unlabelled heading. Only use an exact
+  // single date that agrees with the date in this event's details URL.
+  const sourceUrl = new URL(base);
+  const ckDate = sourceUrl.hostname === 'ckswiecie.eu' && sourceUrl.pathname.match(/^\/wydarzenia\/kalendarz\/details\/(\d{4}-\d{2}-\d{2})\/\d+-[^/]+\/?$/)?.[1];
+  if (!start.date && ckDate) {
+    const heading = [...document.querySelectorAll('h3')].map(el => clean(el.textContent))
+      .find(value => /^\d{1,2}\.\d{1,2}\.\d{4}(?:\s+\d{1,2}:\d{2})?$/.test(value) && dateParts(value).date === ckDate);
+    if (heading) start = dateParts(heading);
+  }
   const ticket = [...scope.querySelectorAll('a[href]')].find(a => /^(kup (?:bilet|wejściówk)|bilety|rezerwacja)/i.test(clean(a.textContent)));
   return {
     title: clean(event.name) || field('h1') || field('meta[property="og:title"]'),

@@ -148,6 +148,29 @@ assert.equal(isAllowedByRobots(biletynaRobots, 'https://biletyna.pl/kabaret/Kaba
 assert.equal(isAllowedByRobots(biletynaRobots, 'https://biletyna.pl/event/view/id/667524'), false);
 
 const sources = JSON.parse(await readFile(new URL('../data/sources.json', import.meta.url), 'utf8'));
+const newSources = Object.fromEntries(sources.filter(source => ['gmina-kaliska', 'ck-swiecie', 'csir-swiecie'].includes(source.id)).map(source => [source.id, source]));
+assert.equal(Object.keys(newSources).length, 3);
+const newListings = {
+  'gmina-kaliska': '<a href="/wydarzenia/9703/ii-bieg-kaliski-">II Bieg Kaliski</a><a href="/wydarzenia/kategoria/5/strona/1/sport">Sport</a><a href="/wydarzenia/lista/strona/2?limit=16">zobacz więcej</a>',
+  'ck-swiecie': '<a href="/wydarzenia/kalendarz/details/2026-12-20/854-niedzielne-wyklady">Niedzielne wykłady</a><a href="/wydarzenia/kalendarz?city=3">Świecie</a>',
+  'csir-swiecie': '<a href="/wydarzenie/iv-memorial/">IV Memoriał</a><a href="/wydarzenia/">Lista</a>',
+};
+for (const [id, source] of Object.entries(newSources)) {
+  assert.equal(source.scrape.enabled, true);
+  assert.equal(source.scrape.requiresManualReview, true);
+  const listing = calendarLinks(newListings[id], source.scrape.url, source.scrape);
+  assert.equal(listing.events.size, 1, `${id}: accept the event and reject category/list links`);
+  const eventUrl = [...listing.events.keys()][0];
+  assert.equal(catalogDetailSource({ sourceUrl: eventUrl }, sources)?.id, id);
+  assert.equal(catalogDetailSource({ sourceUrl: source.scrape.url }, sources), null);
+  if (id === 'gmina-kaliska') assert.equal(listing.next, 'https://kaliska.pl/wydarzenia/lista/strona/2?limit=16');
+}
+const ckUrl = 'https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-20/854-niedzielne-wyklady';
+const ckPage = '<body><main><h1>Niedzielne wykłady</h1><p>Opis spotkania.</p><h3>20.12.2026 15:00</h3></main></body>';
+assert.equal(eventDetails(ckPage, ckUrl).startDate, '2026-12-20');
+assert.equal(eventDetails(ckPage, ckUrl).startTime, '15:00');
+assert.equal(eventDetails(ckPage.replace('20.12.2026', '21.12.2026'), ckUrl).startDate, undefined, 'do not trust a heading that conflicts with the URL');
+assert.equal(eventDetails(ckPage.replace('20.12.2026 15:00', '20.12.2026 - 22.12.2026'), ckUrl).startDate, undefined, 'do not guess dates from a range');
 assert.equal(catalogDetailSource({ sourceUrl: 'https://kociewie24.eu/wydarzenie/vi-maraton-mtb-lisim-tropem-w-skorczu-2026/' }, sources)?.id, 'kociewie24');
 assert.equal(catalogDetailSource({ sourceUrl: 'https://kociewie24.eu/kalendarz-wydarzen/' }, sources), null);
 assert.equal(catalogDetailSource({ sourceUrl: 'https://osir.com.pl/wp-content/uploads/2026/02/kalendarz-OSIR-2026-1.pdf' }, sources), null);
@@ -205,6 +228,33 @@ try {
   assert.match(record.downloads[2].error, /poza/);
 
   const originalNow = Date.now;
+  Date.now = (() => { let now = 0; return () => (now += 2_000); })();
+  for (const [id, source] of Object.entries(newSources)) {
+    const origin = new URL(source.scrape.url).origin;
+    const detailsUrl = [...calendarLinks(newListings[id], source.scrape.url, source.scrape).events.keys()][0];
+    const calls = [];
+    globalThis.fetch = async url => {
+      const requested = new URL(url);
+      calls.push(requested.href);
+      assert.equal(requested.origin, origin);
+      if (requested.pathname === '/robots.txt') return new Response('User-agent: *\nDisallow: /private/\n');
+      if (requested.href === source.scrape.url) return new Response(newListings[id]);
+      if (id === 'gmina-kaliska' && requested.pathname === '/wydarzenia/lista/strona/2') return new Response('<p>Brak kolejnych wydarzeń</p>');
+      if (requested.href === detailsUrl) return new Response(id === 'ck-swiecie' ? ckPage : `<body><article><h1>Wydarzenie</h1><p>Opis do ręcznego sprawdzenia.</p><time datetime="2026-10-23T08:00">23 października</time></article></body>`);
+      throw new Error(`Unexpected ${id} request: ${requested.href}`);
+    };
+    assert.equal(await runScrape(['--source', id, '--out', outputPath]), 0);
+    const result = JSON.parse(await readFile(outputPath, 'utf8'));
+    assert.equal(result.candidates.length, 1);
+    assert.equal(result.autoPublish, false);
+    assert.equal(result.candidates[0].reviewStatus, 'pending');
+    if (id === 'ck-swiecie') assert.equal(result.candidates[0].startDate, '2026-12-20');
+    if (id === 'csir-swiecie') {
+      assert.equal(result.candidates[0].startDate, null, 'conflicting CSiR dates must not be presented as confirmed');
+      assert.ok(result.candidates[0].missing.includes('startDate'));
+    }
+    assert.ok(calls.some(url => url.endsWith('/robots.txt')));
+  }
   const catalogEvents = JSON.parse(await readFile(new URL('../data/events.json', import.meta.url), 'utf8'));
   const eligible = catalogEvents.filter(item => catalogDetailSource(item, sources));
   const catalogHtml = `<html><head><meta property="og:title" content="Szczegóły ze źródła"><meta property="og:image" content="/poster.jpg"></head><body><article><div class="entry-content"><p>Rozszerzony opis pobrany bezpośrednio ze strony wydarzenia.</p><p>Program i ważne informacje organizacyjne.</p></div></article></body></html>`;

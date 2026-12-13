@@ -10,7 +10,7 @@ przez `js/core/data.js`. Nie ma backendu, bazy danych ani panelu logowania.
 | `data/events.json` | 76 wydarzeń (migracja z `www23`) | model: id, slug, daty, źródło, współrzędne, status |
 | `data/categories.json` | 16 kategorii + grupy, kolory, ikony | `label` do wyświetlania, `group` do katalogu |
 | `data/locations.json` | 15 miejscowości Kociewia | współrzędne, zabytki, opis |
-| `data/sources.json` | 15 źródeł aktywnych + jedno źródło pośrednie | zasięg, typy, wiarygodność, kontrola |
+| `data/sources.json` | 18 źródeł bezpośrednich + jedno źródło pośrednie | zasięg, typy, wiarygodność, kontrola |
 | `data/news.json` | 9 materiałów redakcyjnych | własne zapowiedzi + link do źródła |
 | `data/config.json` | konfiguracja portalu | nawigacja, URL, domyślny wygląd |
 
@@ -39,6 +39,9 @@ przez `js/core/data.js`. Nie ma backendu, bazy danych ani panelu logowania.
 - Urząd Gminy Tczew — https://gmina-tczew.pl/kalendarz-wydarzen/
 - Gmina Pelplin — https://pelplin.pl/wydarzenia
 - Gmina Gniew — https://gniew.pl/
+- Gmina Kaliska — https://kaliska.pl/wydarzenia/lista
+- Centrum Kultury w Świeciu — https://ckswiecie.eu/wydarzenia/kalendarz
+- Centrum Sportu i Rekreacji w Świeciu — https://csirswiecie.pl/wydarzenia/
 - Galeria Neptun (prywatne centrum handlowo-rozrywkowe) — https://www.galeria-neptun.eu/kategoria/aktualnosci/
 - Biletyna (publiczne wydarzenia biletowane) — https://biletyna.pl/Starogard-Gdanski i https://biletyna.pl/Tczew
 
@@ -69,12 +72,13 @@ npm run moderation --prefix www32/scripts
 
 - Kalendarz: do 5 stron po linkach „następna”; wzorce adresów listy, wydarzeń i paginacji są określone per źródło. Wszystkie adaptery: do 50 różnych stron szczegółowych na źródło. Głębokość to lista → bezpośrednia strona wydarzenia (1 klik dalej); parser sprawdza na niej HTML, JSON-LD, metadane, obraz główny i galerię. Nie uruchamia JavaScriptu ani nie wchodzi w profile społecznościowe, formularze zakupu czy kolejne zewnętrzne odnośniki. Braki w trybie pojedynczego wydarzenia uzupełnia z istniejącego wpisu.
 - `images`: do 12 linków HTTPS na wydarzenie. Podczas scrapowania całego źródła, pojedynczego wydarzenia lub odświeżania katalogu pobierane są maksymalnie 3 najlepsze obrazy z tej samej domeny źródłowej (najpierw obraz z JSON-LD/OG, potem grafiki strony), z kontrolą `robots.txt`; pliki trafiają do `images/` obok JSON. `downloads` wskazuje zapisany plik albo powód pominięcia, `detailError` — problem z odczytem strony. Grafiki z CDN/innych domen pozostają linkami i nie są pobierane.
+- Kaliska: kalendarz obejmuje również prace samorządu, a grafiki na zewnętrznym CDN pozostają linkami. CK Świecie: redakcja weryfikuje dostępność publiczną. CSiR Świecie: z powodu obserwowanych rozbieżności dat kalendarza i opisu scraper pozostawia daty źródłowe puste — redakcja musi je potwierdzić; lista może zawierać wydarzenia archiwalne.
 - Lista aktualności Galerii Neptun obejmuje również promocje sklepów; scraper stosuje filtr tytułów zdarzeń, a redakcja nadal weryfikuje każdy kandydat (zwłaszcza datę i dostępność publiczną). Biletyna dostarcza dodatkowe listy komercyjnych wydarzeń ze Starogardu i Tczewa; strony zdarzeń bywają powielone w kanałach organizatorów, dlatego deduplikacja pozostaje ręczna. Nie dodano prywatnych restauracji, których aktualne wpisy dotyczyły wyłącznie rezerwacji imprez zamkniętych albo wydarzeń przeszłych; wydarzenia lokali publikowane publicznie są już syndykowane w Kociewie24.
 - W `#/moderacja` rozwiń **Grafiki ze źródła**. Sprawdź treść i prawa do wykorzystania plików przed ręcznym dodaniem ich do galerii. Ręcznie zmienione pola są oznaczane i zachowywane przy ponownym imporcie tej samej kolejki w tej przeglądarce.
 
 ## Ograniczenia
 
-- Dane główne są migawką; scraper zbiera wyłącznie kanały jawnie włączone w `sources.json` (obecnie 11 adapterów: Kociewie24, SCK Starogard, UM Starogard, GOKiS Owidz, MOK Pelplin, Gmina Pelplin, Gmina Tczew, Czarna Woda, Galeria Neptun oraz Biletyna dla Starogardu i Tczewa).
+- Dane główne są migawką; scraper zbiera wyłącznie kanały jawnie włączone w `sources.json` (obecnie 14 adapterów: Kociewie24, SCK Starogard, UM Starogard, GOKiS Owidz, MOK Pelplin, Gmina Pelplin, Gmina Tczew, Czarna Woda, Galeria Neptun, Biletyna dla Starogardu i Tczewa, Gmina Kaliska, Centrum Kultury w Świeciu oraz CSiR Świecie).
 - Scraper można uruchomić przyciskiem w panelu działającym przez lokalny serwer albo w przeglądarce GitHub: repozytorium → Actions → Scrape event feeds → Run workflow. Po zakończeniu pobierz artefakt `scrape-inbox-latest` i rozpakuj `latest.json`. Alternatywnie lokalnie: `node www32/scripts/scrape-feeds.mjs`; dla jednego źródła dodaj `--source owidz` lub `--source mok-pelplin`.
 - Aby ponownie pobrać treść i grafiki z bezpośrednich stron wydarzeń podanych w istniejącym `events.json`, uruchom workflow z zaznaczonym `catalog_details` albo lokalnie `node www32/scripts/scrape-feeds.mjs --catalog-details`. Tryb pomija adresy kalendarzy, plików PDF/XML oraz strony spoza aktywnych źródeł i ich wzorców URL. Wynik trafia wyłącznie do kolejki `pending`, `autoPublish: false`; dane wydarzeń nadal wymagają ręcznego sprawdzenia.
 - `data/source-event-media-review.json` zawiera niezatwierdzone propozycje obrazów ze stron źródłowych — także grafiki z paneli bocznych i polecanych wpisów. Uruchom ręczny workflow z `catalog_details` oraz `publish_media_review` na gałęzi roboczej, a następnie scal PR, aby opublikować kolejkę w podglądzie `source-media-review.html`. Podgląd pozwala zaznaczyć obrazy i wyeksportować JSON; zaznaczenia są lokalne dla przeglądarki i same niczego nie publikują.

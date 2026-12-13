@@ -6,7 +6,7 @@ Skarszewy, Zblewo, Skórcz i inne miejscowości). Działa na GitHub Pages bez ba
 - **Adres docelowy:** https://adrianmikigo-cloud.github.io/01/www32/
 - **Domyślny wygląd:** Event Premium + Midnight
 - **Dane:** 76 wydarzeń (60 nadchodzących/trwających, 16 archiwalnych), 16 kategorii,
-  15 miejscowości, 11 źródeł + 1 źródło ograniczone, 9 aktualności.
+  15 miejscowości, 18 źródeł bezpośrednich + 1 źródło ograniczone (14 włączonych adapterów scrapera), 9 aktualności.
 
 ## Uruchomienie lokalne
 
