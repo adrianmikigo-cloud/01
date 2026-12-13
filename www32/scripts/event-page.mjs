@@ -67,6 +67,7 @@ function gallery(document, scope, event, base) {
   for (const image of [event.image].flat()) add(image?.contentUrl || image?.url || image);
   for (const meta of document.querySelectorAll('meta[property="og:image"],meta[name="twitter:image"],meta[property="og:image:secure_url"]')) add(meta.getAttribute('content'));
   for (const node of scope.querySelectorAll('a[href],img,source[srcset],[data-bg],[style*="background"]')) {
+    if (node.closest('aside,nav,footer,form,[role="complementary"],.related,.related-posts,.advert,.advertisement,[id*="advert"]')) continue;
     if (node.matches('a')) {
       const href = node.getAttribute('href');
       if (/\.(?:jpe?g|png|webp|avif)(?:[?#]|$)/i.test(href)) add(href);
@@ -124,6 +125,6 @@ export function eventDetails(html, base) {
     organizer: name(event.organizer) || field('.tribe-organizer,[itemprop="organizer"]'),
     price: offer?.price != null ? clean(`${offer.price} ${offer.priceCurrency || ''}`) : field('.tribe-events-cost'),
     ticketUrl: absolute(offer?.url || ticket?.getAttribute('href'), base),
-    images: gallery(document, scope, event, base),
+    images: gallery(document, content, event, base),
   };
 }
