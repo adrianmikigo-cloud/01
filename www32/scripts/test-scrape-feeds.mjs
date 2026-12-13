@@ -99,6 +99,10 @@ const filteredPage = eventDetails(`<html><body><div class="breadcrumbs"><p>Stron
 assert.match(filteredPage.description, /Właściwy opis wydarzenia/);
 assert.match(filteredPage.description, /Program wydarzenia/);
 assert.doesNotMatch(filteredPage.description, /Strona główna|O Kociewiu|Polecane artykuły/);
+const longArticleText = `Wprowadzenie wydarzenia. ${'Szczegółowe informacje organizacyjne i program dla uczestników. '.repeat(130)} ZAKOŃCZENIE PEŁNEGO ARTYKUŁU.`;
+const longArticle = eventDetails(`<html><body><article><div class="entry-content"><p>${longArticleText}</p></div></article></body></html>`, base);
+assert.ok(longArticle.description.length > 6000, 'the entire source article is kept without a 6000-character cutoff');
+assert.ok(longArticle.description.endsWith('ZAKOŃCZENIE PEŁNEGO ARTYKUŁU.'));
 const listing = calendarLinks(`<a href="/wydarzenie/test/"></a><a href="/wydarzenie/test/">Spektakl</a>
   <a href="https://example.org/wydarzenie/obce/">Obce</a><a rel="next" href="/kalendarz-wydarzen/page/2/">Dalej</a>`,base);
 assert.deepEqual([...listing.events], [[base, 'Spektakl']]);

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <title>Wspólny przegląd wydarzeń — Kociewie Live</title>
+  <style>
+    :root{color-scheme:light;--ink:#172229;--muted:#5f6b70;--line:#d8e0e3;--paper:#f5f8f8;--card:#fff;--accent:#176a59;--warn:#fff4d9;--soft:#eaf2ef}
+    *{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}main{width:min(1320px,calc(100% - 32px));margin:32px auto 72px}h1{font-size:clamp(1.75rem,4vw,2.5rem);line-height:1.1;margin:0 0 12px}h2{font-size:1.3rem;line-height:1.25;margin:0}.intro,.muted{color:var(--muted)}.notice{background:var(--warn);border:1px solid #ecd7a1;border-radius:12px;padding:14px 16px;margin:18px 0}.top-links{display:flex;gap:10px;flex-wrap:wrap;margin:15px 0}.top-links a{color:var(--accent)}.toolbar{position:sticky;top:0;z-index:5;background:#fffffff2;backdrop-filter:blur(10px);border-block:1px solid var(--line);padding:12px 0;margin:18px 0;display:flex;gap:12px;align-items:center;flex-wrap:wrap}.toolbar strong{margin-right:auto}.search{min-width:min(100%,300px);padding:9px 12px;border:1px solid var(--line);border-radius:9px;font:inherit}.button{border:1px solid var(--line);background:white;color:var(--ink);border-radius:9px;padding:9px 13px;font:inherit;font-weight:650;cursor:pointer}.button.primary{background:var(--accent);border-color:var(--accent);color:#fff}.button:disabled{opacity:.45;cursor:not-allowed}.event{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:clamp(14px,2vw,22px);margin:20px 0;box-shadow:0 5px 18px #17343a0a}.event-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}.source{font-size:.9rem;color:var(--accent);overflow-wrap:anywhere}.meta{font-size:.9rem;color:var(--muted);margin:6px 0 0}.current{border-left:3px solid var(--line);padding:10px 14px;margin:14px 0;color:var(--muted);background:#f8fafa}.workspace{display:grid;grid-template-columns:minmax(290px,.9fr) minmax(340px,1.1fr);gap:18px;margin-top:18px}.panel{min-width:0;border:1px solid var(--line);border-radius:12px;padding:14px;background:#fbfdfd}.panel h3{font-size:1.05rem;margin:0 0 10px}.images{display:grid;grid-template-columns:repeat(auto-fill,minmax(155px,1fr));gap:10px}.candidate{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:#fff;min-width:0}.candidate img{display:block;width:100%;height:165px;object-fit:contain;background:#e9eeee}.candidate-caption{padding:8px;font-size:.78rem;overflow-wrap:anywhere}.candidate label,.approve{display:flex;gap:9px;align-items:flex-start;font-weight:650;cursor:pointer}.candidate input,.approve input{width:19px;height:19px;accent-color:var(--accent);flex:none;margin:2px 0 0}.broken{display:none;padding:12px;background:var(--warn);font-size:.82rem}.candidate.is-broken .broken{display:block}.candidate.is-broken img{display:none}.text-count{font-size:.8rem;color:var(--muted);margin-left:auto;white-space:nowrap}.approve{margin:10px 0}.text-edit{width:100%;min-height:300px;padding:12px;border:1px solid var(--line);border-radius:9px;background:#fff;color:var(--ink);font:inherit;line-height:1.6;resize:vertical}.missing{padding:12px;border-radius:8px;background:var(--soft);color:var(--muted)}.published{padding-bottom:14px;margin-bottom:14px;border-bottom:1px solid var(--line)}.published strong{display:block;margin-bottom:9px;color:var(--accent)}.export{background:white;border:1px solid var(--line);border-radius:14px;padding:16px;margin:22px 0}.export h2{margin:0 0 8px}.export-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.export textarea{width:100%;min-height:180px;margin-top:10px;padding:10px;border:1px solid var(--line);border-radius:8px;font:12px/1.45 ui-monospace,monospace}.empty{padding:20px;background:#fff;border-radius:12px;color:var(--muted)}footer{color:var(--muted);font-size:.9rem;margin-top:28px}@media(max-width:850px){.workspace{grid-template-columns:1fr}}@media(max-width:640px){.event-head{flex-direction:column}.toolbar{position:static}.toolbar strong{width:100%}.search{width:100%}.export-grid{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<main>
+  <h1>Wspólny przegląd wydarzeń, zdjęć i pełnych tekstów</h1>
+  <p class="intro">Każde wydarzenie ma tutaj wspólnie: dane z katalogu, zdjęcia zebrane ze strony źródłowej i cały rozpoznany tekst artykułu. Sprawdź materiały razem, popraw tekst i osobno zaznacz zdjęcia oraz tekst, które redakcja może zatwierdzić.</p>
+  <div class="notice"><strong>Ważne:</strong> to niezatwierdzony podgląd dostępny pod publicznym adresem (bez hasła). Zmiany i zaznaczenia zapisują się lokalnie w tej przeglądarce. Nic z tej strony nie trafia automatycznie do publicznych opisów ani galerii. Tekst źródłowy jest prezentowany w całości; popraw go redakcyjnie przed zatwierdzeniem.</div>
+  <nav class="top-links" aria-label="Pozostałe narzędzia"><a href="./source-media-review.html">Osobna kolejka zdjęć</a><a href="./source-text-review.html">Osobna kolejka tekstów</a></nav>
+  <div id="status" role="status">Wczytuję wydarzenia, zdjęcia i teksty…</div>
+  <div class="toolbar" id="toolbar" hidden>
+    <strong id="summary">Wydarzenia: 0</strong>
+    <input class="search" id="search" type="search" placeholder="Filtruj wydarzenia…" aria-label="Filtruj wydarzenia">
+    <button class="button" id="clear">Wyczyść lokalne wybory i poprawki</button>
+    <button class="button primary" id="export" disabled>Przygotuj eksport obrazów i tekstów</button>
+  </div>
+  <div id="events"></div>
+  <section class="export" id="export-panel" hidden>
+    <h2>Eksport do ręcznej publikacji</h2>
+    <p>Pliki poniżej zawierają wyłącznie zaznaczone pozycje. Po końcowej kontroli redakcyjnej połącz je z odpowiednimi zatwierdzonymi plikami danych. Eksport sam niczego nie publikuje.</p>
+    <div class="export-grid">
+      <div><h3>Zatwierdzone zdjęcia</h3><button class="button" data-download="media">Pobierz JSON zdjęć</button><textarea id="media-output" readonly aria-label="Zatwierdzone zdjęcia JSON"></textarea></div>
+      <div><h3>Zatwierdzone teksty</h3><button class="button" data-download="text">Pobierz JSON tekstów</button><textarea id="text-output" readonly aria-label="Zatwierdzone teksty JSON"></textarea></div>
+    </div>
+  </section>
+  <footer>Każdy rekord zachowuje zgodność z dokładnym adresem źródła. Zdjęcia są ograniczone do HTTPS i domeny źródłowej.</footer>
+</main>
+<script>
+  const esc=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const storageKey='kociewie.event-review.v1';
+  let mediaQueue={events:{}},textQueue={events:{}},approvedMedia={events:{}},catalog=[],reviews={};
+  try{reviews=JSON.parse(localStorage.getItem(storageKey)||'{}')}catch{}
+  const status=document.querySelector('#status'),root=document.querySelector('#events');
+  const originalMediaSelections=(()=>{try{return JSON.parse(localStorage.getItem('kociewie.source-media-review.v1')||'[]')}catch{return []}})();
+  const originalTextEdits=(()=>{try{return JSON.parse(localStorage.getItem('kociewie.source-text-review.v1')||'{}')}catch{return {}}})();
+  function exact(record,event){return record&&event&&record.sourceUrl===event.sourceUrl}
+  function store(){try{localStorage.setItem(storageKey,JSON.stringify(reviews))}catch{}}
+  function recordFor(event){
+    const record=reviews[event.id];
+    if(record?.sourceUrl===event.sourceUrl){record.text=typeof record.text==='string'?record.text:'';record.selectedImages=Array.isArray(record.selectedImages)?record.selectedImages:[];return record;}
+    const oldText=originalTextEdits[event.id]?.sourceUrl===event.sourceUrl?originalTextEdits[event.id]:{};
+    const legacyImages=originalMediaSelections.filter(value=>{try{const [id,url,image]=JSON.parse(value);return id===event.id&&url===event.sourceUrl&&image}catch{return false}}).map(value=>JSON.parse(value)[2]);
+    const textRecord=textQueue.events[event.id];
+    return reviews[event.id]={sourceUrl:event.sourceUrl,text:oldText.text??textRecord?.text??'',approveText:oldText.selected===true,selectedImages:legacyImages};
+  }
+  function summary(){
+    let images=0,texts=0;for(const [id,event] of Object.entries(mediaQueue.events||{})){if(catalog.some(item=>item.id===id&&exact(event,item)))images+=(event.images||[]).length}
+    for(const [id,event] of Object.entries(textQueue.events||{})){if(catalog.some(item=>item.id===id&&exact(event,item)))texts++}
+    const eventCount=new Set([...Object.keys(mediaQueue.events||{}),...Object.keys(textQueue.events||{})].filter(id=>catalog.some(event=>event.id===id))).size;
+    document.querySelector('#summary').textContent=`${eventCount} wydarzeń · ${images} zdjęć do sprawdzenia · ${texts} pełnych tekstów`;
+  }
+  function render(){
+    const needle=document.querySelector('#search').value.trim().toLocaleLowerCase('pl');
+    const ids=[...new Set([...Object.keys(mediaQueue.events||{}),...Object.keys(textQueue.events||{})])];
+    const rows=ids.map(id=>catalog.find(event=>event.id===id)).filter(event=>event&&event.sourceUrl&&(exact(mediaQueue.events[event.id],event)||exact(textQueue.events[event.id],event))).filter(event=>{
+      const record=recordFor(event);const related=`${event.title} ${event.city} ${event.venue} ${event.sourceUrl}`.toLocaleLowerCase('pl');return !needle||related.includes(needle)||record.text.toLocaleLowerCase('pl').includes(needle)
+    }).sort((a,b)=>a.title.localeCompare(b.title,'pl'));
+    document.querySelector('#toolbar').hidden=!ids.length;
+    if(!rows.length){root.innerHTML='<p class="empty">Nie ma wydarzeń pasujących do filtra lub kolejka jest pusta.</p>';return}
+    root.innerHTML=rows.map(event=>{
+      const record=recordFor(event);const media=mediaQueue.events[event.id];const textEntry=textQueue.events[event.id];
+      const images=exact(media,event)?(media.images||[]).filter(url=>{try{const image=new URL(url);return image.protocol==='https:'&&image.origin===new URL(event.sourceUrl).origin}catch{return false}}):[];
+      const approved=approvedMedia.events[event.id];
+      const publishedImages=exact(approved,event)?(approved.images||[]).filter(url=>{try{const image=new URL(url);return image.protocol==='https:'&&image.origin===new URL(event.sourceUrl).origin}catch{return false}}):[];
+      const publishedMarkup=publishedImages.length?`<div class="published"><strong>Już zatwierdzone w galerii publicznej (${publishedImages.length})</strong><div class="images">${publishedImages.map((url,index)=>`<article class="candidate"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(url)}" alt="${esc(event.title)} — zatwierdzone zdjęcie ${index+1}"></a><div class="candidate-caption">Już opublikowane</div></article>`).join('')}</div></div>`:'';
+      const textAvailable=exact(textEntry,event)&&typeof record.text==='string'&&record.text.length>0;
+      const meta=[event.startDate,event.startTime,event.venue,event.city].filter(Boolean).join(' · ');
+      const imageMarkup=images.length?images.map((url,index)=>`<article class="candidate"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer" referrerpolicy="no-referrer"><img loading="lazy" decoding="async" referrerpolicy="no-referrer" src="${esc(url)}" alt="${esc(event.title)} — zdjęcie źródłowe ${index+1}"></a><div class="broken">Podgląd niedostępny. Otwórz oryginał.</div><div class="candidate-caption"><label><input type="checkbox" data-image="${esc(encodeURIComponent(JSON.stringify([event.id,url])))}" ${(record.selectedImages||[]).includes(url)?'checked':''}><span>Zatwierdź to zdjęcie</span></label><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Oryginał ↗</a></div></article>`).join(''):'<p class="missing">Brak niezatwierdzonych zdjęć w kolejce dla tego wydarzenia.</p>';
+      const textPanel=textAvailable?`<label class="approve"><input type="checkbox" data-text-approve="${esc(event.id)}" ${record.approveText?'checked':''}><span>Zatwierdzam poniższy, zredagowany tekst do publikacji</span><span class="text-count">${record.text.length.toLocaleString('pl-PL')} znaków</span></label><textarea class="text-edit" data-text="${esc(event.id)}" aria-label="Pełny tekst źródłowy wydarzenia ${esc(event.title)}">${esc(record.text)}</textarea>`:'<p class="missing">Brak pobranego pełnego tekstu dla tego wydarzenia.</p>';
+      const current=[event.shortDescription,event.description].filter(Boolean).join('\n\n');
+      return `<article class="event" data-event="${esc(event.id)}"><header class="event-head"><div><h2>${esc(event.title)}</h2><div class="meta">${esc(meta||'Brak daty lub miejsca w katalogu')}</div><a class="source" href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">Otwórz stronę źródłową ↗</a></div></header>${current?`<div class="current"><strong>Obecny opis katalogowy:</strong><br>${esc(current)}</div>`:''}<div class="workspace"><section class="panel"><h3>Zdjęcia i plakaty</h3>${publishedMarkup}<div><strong>Kandydaci do ręcznej weryfikacji (${images.length})</strong><div class="images">${imageMarkup}</div></div></section><section class="panel"><h3>Cały tekst artykułu źródłowego</h3>${textPanel}</section></div></article>`;
+    }).join('');
+    root.querySelectorAll('input[data-image]').forEach(box=>box.addEventListener('change',()=>{const [id,url]=JSON.parse(decodeURIComponent(box.dataset.image));const event=catalog.find(item=>item.id===id);const record=recordFor(event);const picks=new Set(record.selectedImages||[]);box.checked?picks.add(url):picks.delete(url);record.selectedImages=[...picks];store();updateExportButton()}));
+    root.querySelectorAll('textarea[data-text]').forEach(area=>area.addEventListener('input',()=>{const event=catalog.find(item=>item.id===area.dataset.text);const record=recordFor(event);record.text=area.value;area.closest('.panel').querySelector('.text-count').textContent=`${area.value.length.toLocaleString('pl-PL')} znaków`;store();updateExportButton()}));
+    root.querySelectorAll('input[data-text-approve]').forEach(box=>box.addEventListener('change',()=>{const event=catalog.find(item=>item.id===box.dataset.textApprove);const record=recordFor(event);record.approveText=box.checked;store();updateExportButton()}));
+    root.querySelectorAll('img').forEach(img=>img.addEventListener('error',()=>img.closest('.candidate')?.classList.add('is-broken'),{once:true}));
+    updateExportButton();
+  }
+  function updateExportButton(){
+    let count=0;for(const event of catalog){const record=reviews[event.id];if(record?.sourceUrl===event.sourceUrl){count+=(record.selectedImages||[]).length;if(record.approveText&&record.text?.trim())count++}}
+    document.querySelector('#export').disabled=count===0;
+  }
+  function prepareExport(){
+    const now=new Date().toISOString();const media={generatedAt:now,events:{}};const text={generatedAt:now,events:{}};
+    for(const event of catalog){const record=reviews[event.id];if(!record||record.sourceUrl!==event.sourceUrl)continue;
+      const mediaRecord=mediaQueue.events[event.id];const allowed=new Set(exact(mediaRecord,event)?mediaRecord.images||[]:[]);const images=[...new Set(record.selectedImages||[])].filter(url=>{try{const image=new URL(url);return allowed.has(url)&&image.protocol==='https:'&&image.origin===new URL(event.sourceUrl).origin}catch{return false}});
+      if(images.length)media.events[event.id]={sourceUrl:event.sourceUrl,updatedAt:mediaRecord.updatedAt||now,images};
+      const textRecord=textQueue.events[event.id];if(record.approveText&&record.text?.trim()&&exact(textRecord,event))text.events[event.id]={sourceUrl:event.sourceUrl,updatedAt:textRecord.updatedAt||now,text:record.text.trim()};
+    }
+    document.querySelector('#media-output').value=JSON.stringify(media,null,2);document.querySelector('#text-output').value=JSON.stringify(text,null,2);document.querySelector('#export-panel').hidden=false;document.querySelector('#export-panel').scrollIntoView({behavior:'smooth',block:'start'});
+  }
+  document.querySelector('#search').addEventListener('input',render);
+  document.querySelector('#clear').addEventListener('click',()=>{reviews={};store();render()});
+  document.querySelector('#export').addEventListener('click',prepareExport);
+  document.querySelectorAll('[data-download]').forEach(button=>button.addEventListener('click',()=>{const type=button.dataset.download;const blob=new Blob([document.querySelector(`#${type}-output`).value+'\n'],{type:'application/json'});const url=URL.createObjectURL(blob);const link=document.createElement('a');link.href=url;link.download=`source-event-${type}-approved.json`;link.click();URL.revokeObjectURL(url)}));
+  Promise.all(['source-event-media-review.json','source-event-text-review.json','source-event-media.json','events.json'].map(name=>fetch(`./data/${name}`).then(response=>{if(!response.ok)throw Error(name);return response.json()}))).then(([media,text,approvedImages,events])=>{mediaQueue=media;textQueue=text;approvedMedia=approvedImages;catalog=events;status.remove();summary();render()}).catch(error=>{status.textContent=`Nie udało się wczytać kompletu danych: ${error.message}`});
+</script>
+</body>
+</html>

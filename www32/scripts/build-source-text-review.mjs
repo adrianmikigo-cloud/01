@@ -15,8 +15,7 @@ const cleanText = value => String(value || '')
   .replace(/\n\s*Twój kod do umieszczenia na własnej stronie WWW:[\s\S]*$/i, '')
   .replace(/[\t ]+\n/g, '\n')
   .replace(/\n{3,}/g, '\n\n')
-  .trim()
-  .slice(0, 12000);
+  .trim();
 
 export function buildTextReviewQueue(inbox, catalog, existing = {}) {
   const eventsById = new Map(catalog.map(event => [event.id, event]));
