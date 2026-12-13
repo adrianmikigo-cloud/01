@@ -129,8 +129,9 @@ export async function loadData() {
       let sourceArticleThumbnail = null;
       if (selectedThumbnail && typeof selectedThumbnail === 'object' && typeof selectedThumbnail.url === 'string') {
         const sourceImage = selectedThumbnail.type === 'source' && sourceArticleImages.includes(selectedThumbnail.url);
+        const placeSourceImage = selectedThumbnail.type === 'place-source' && (approvedMedia.placeImages || []).includes(selectedThumbnail.url) && (() => { try { const image = new URL(selectedThumbnail.url); return image.protocol === 'https:' && sourceArticleImageOrigins.includes(image.origin); } catch { return false; } })();
         const placeImage = selectedThumbnail.type === 'place' && /^assets\/images\/(jpg|webp|avif)\/[a-z0-9-]+\.(jpg|webp|avif)$/i.test(selectedThumbnail.url);
-        if (sourceImage || placeImage) {
+        if (sourceImage || placeSourceImage || placeImage) {
           const crop = (value) => Number.isFinite(Number(value)) ? Math.max(0, Math.min(100, Number(value))) : 50;
           sourceArticleThumbnail = { type: selectedThumbnail.type, url: selectedThumbnail.url, x: crop(selectedThumbnail.x), y: crop(selectedThumbnail.y) };
         }
