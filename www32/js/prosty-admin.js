@@ -1,7 +1,7 @@
 const key = 'kociewie.prosty-admin.v1';
 const $ = (selector) => document.querySelector(selector);
 const esc = (value) => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const safeUrl = value => { try { const u = new URL(value, location.href); return ['http:', 'https:'].includes(u.protocol) ? u.href : ''; } catch { return ''; } };
+const safeUrl = value => { try { if (typeof value !== 'string' || !value.trim()) return ''; const u = new URL(value, location.href); return ['http:', 'https:'].includes(u.protocol) ? u.href : ''; } catch { return ''; } };
 const fields = [
   ['title','Tytuł','text',true], ['shortDescription','Krótki opis','textarea',true], ['description','Pełny opis','textarea',true],
   ['startDate','Data rozpoczęcia','date'], ['startTime','Godzina rozpoczęcia','time'], ['endDate','Data zakończenia','date'], ['endTime','Godzina zakończenia','time'],
@@ -69,7 +69,35 @@ function inputField(event, [name,label,type,full]) {
 function photoData(event) {
   const approved = Array.isArray(media[event.id]?.images) ? media[event.id].images : [];
   const candidates = Array.isArray(queue[event.id]?.images) ? queue[event.id].images : [];
-  return [...new Set([...approved, ...candidates])].filter(url => typeof url === 'string' && safeUrl(url) && /^https?:\/\//i.test(url)).map(url=>({url, approved:approved.includes(url)}));
+  const extra = Array.isArray(drafts[event.id]?.extraPhotos) ? drafts[event.id].extraPhotos : [];
+  const main = event.image?.jpg || event.image?.webp || event.image?.avif || (typeof event.image === 'string' ? event.image : '');
+  const gallery = Array.isArray(event.gallery) ? event.gallery.map(image => typeof image === 'string' ? image : image?.jpg || image?.webp || image?.avif).filter(Boolean) : [];
+  const items = new Map();
+  function add(url, kind) {
+    const resolved = safeUrl(url);
+    if (!resolved || (kind !== 'catalog' && !/^https?:\/\//i.test(url))) return;
+    if (!items.has(resolved)) items.set(resolved, {url:kind === 'catalog' ? resolved : url, kind});
+  }
+  // Preserve the exact URL keys used by existing source-photo decisions.
+  approved.forEach(url=>add(url,'approved'));
+  candidates.forEach(url=>add(url,'candidate'));
+  extra.forEach(url=>add(url,'extra'));
+  [main,...gallery].forEach(url=>add(url,'catalog'));
+  return [...items.values()];
+}
+function syncMainPreview() {
+  const value = editor.querySelector('[data-main-image]').value;
+  const url = /^https?:\/\//i.test(value) ? safeUrl(value) : '';
+  const preview = editor.querySelector('#main-preview');
+  preview.hidden = !url;
+  const image = preview.querySelector('img'), link = preview.querySelector('a');
+  if (url) { image.src=url; link.href=url; }
+  else { image.removeAttribute('src'); link.removeAttribute('href'); }
+  editor.querySelectorAll('[data-set-main]').forEach(button=>{
+    const active = safeUrl(button.dataset.setMain) === url;
+    button.setAttribute('aria-pressed',String(active));
+    button.textContent = active ? 'Wybrane jako główne ✓' : 'Ustaw jako główne';
+  });
 }
 function renderEditor() {
   const base=events.find(e=>e.id===selected); if (!base) return;
@@ -78,9 +106,18 @@ function renderEditor() {
   editor.innerHTML=`<div class="editor-head"><p class="eyebrow">EDYCJA WYDARZENIA</p><h2>${esc(event.title)}</h2><p>${esc(base.id)} ${source?` · <a class="source-link" href="${esc(source)}" target="_blank" rel="noopener noreferrer">Otwórz źródło ↗</a>`:''}</p><span class="badge ${esc(state(base.id))}" id="editor-badge">${names[state(base.id)]}</span></div>
     <div class="editor-body"><h3 class="section-title">Dane wydarzenia</h3><p class="section-help">Zmiany zapisują się automatycznie w tej przeglądarce. Zmiana zatwierdzonego wydarzenia cofa jego zatwierdzenie.</p><div class="fields">${fields.map(f=>inputField(event,f)).join('')}</div>
     <details><summary>Pełny tekst ze źródła ${sourceText?'':'· brak'}</summary><p class="section-help">Materiał pomocniczy — nie jest publikowany automatycznie. W razie potrzeby opracuj go redakcyjnie w polu opisu.</p><div class="source-text">${esc(sourceText || 'Brak pobranego tekstu źródłowego.')}</div></details>
-    <details><summary>Zdjęcie główne i zdjęcia ze źródła · ${photos.length}</summary><p class="section-help">Obecne zdjęcie katalogowe pozostanie bez zmian, dopóki redakcja nie wprowadzi nowej grafiki ręcznie.</p>${catalogImage?`<div class="photo catalog-photo"><a href="${esc(catalogImage)}" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="${esc(catalogImage)}" alt="Obecne zdjęcie główne"></a><div class="photo-content"><small>Obecne zdjęcie główne w katalogu</small><a href="${esc(catalogImage)}" target="_blank" rel="noopener noreferrer">Otwórz obraz ↗</a></div></div>`:''}<label class="field"><span>Propozycja nowego zdjęcia głównego (pełny adres HTTP lub HTTPS; puste = bez zmiany)</span><input data-main-image type="url" value="${esc(d.mainImageUrl||'')}" placeholder="https://…"></label><p class="section-help">Adres trafia do eksportu jako propozycja zmiany, nie zastępuje automatycznie obecnych wariantów zdjęcia ani galerii.</p><p class="section-help">Zdecyduj osobno o każdym zdjęciu. „Bez zmiany” zachowuje dotychczasowy stan. Nowi kandydaci nie są zatwierdzani automatycznie. Grafika może być reklamą lub zdjęciem innego wydarzenia.</p><div class="photos">${photos.map(({url,approved},i)=>{const value=d.photos?.[url]||'unchanged';return `<article class="photo"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(url)}" alt="Zdjęcie ${i+1} wydarzenia ${esc(event.title)}"></a><div class="photo-content"><small>${approved?'Już zatwierdzone zdjęcie wydarzenia':'Kandydat do sprawdzenia'}</small><label><span class="eyebrow">DECYZJA</span><select data-photo="${esc(url)}" aria-label="Decyzja dla zdjęcia ${i+1}">${[['unchanged','Bez zmiany'],['event','Do wydarzenia'],['place','Do miejsca'],['reject','Odrzuć / usuń']].map(([v,l])=>`<option value="${v}" ${value===v?'selected':''}>${l}</option>`).join('')}</select></label><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Otwórz oryginał ↗</a></div></article>`}).join('') || '<p class="empty">Brak zdjęć źródłowych do sprawdzenia. Obecne grafiki katalogowe pozostają bez zmian.</p>'}</div></details>
+    <details id="photo-editor"><summary>Zdjęcie główne i zdjęcia ze źródła · ${photos.length}</summary>
+      <p class="section-help">Wybierz zdjęcie przyciskiem „Ustaw jako główne” lub wpisz jego adres. To propozycja do ręcznej publikacji, nie zmiana strony publicznej.</p>
+      ${catalogImage?`<div class="photo catalog-photo"><a href="${esc(catalogImage)}" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="${esc(catalogImage)}" alt="Obecne zdjęcie główne"></a><div class="photo-content"><small>Obecne zdjęcie główne w katalogu</small><a href="${esc(catalogImage)}" target="_blank" rel="noopener noreferrer">Otwórz obraz ↗</a></div></div>`:''}
+      <label class="field"><span>Proponowane zdjęcie główne (adres HTTP lub HTTPS; puste = bez zmiany)</span><input data-main-image type="url" value="${esc(d.mainImageUrl||'')}" placeholder="https://…"></label>
+      <button type="button" id="reset-main">Zachowaj obecne zdjęcie główne</button>
+      <div class="photo catalog-photo preview-photo" id="main-preview" hidden><a target="_blank" rel="noopener noreferrer"><img loading="lazy" referrerpolicy="no-referrer" alt="Podgląd proponowanego zdjęcia głównego"></a><div class="photo-content"><small>Proponowane zdjęcie główne</small></div></div>
+      <p class="section-help">Zatwierdzone zdjęcia pozostają bez zmian, chyba że wybierzesz inną decyzję. Kandydaci nie są zatwierdzani automatycznie.</p>
+      <div class="add-photo"><label class="field"><span>Dodaj zdjęcie po adresie URL</span><input id="add-photo-url" type="url" placeholder="https://…"></label><button type="button" id="add-photo">Dodaj zdjęcie</button></div><p id="photo-error" class="warning" role="status"></p>
+      <div class="photos">${photos.map(({url,kind},i)=>{const value=d.photos?.[url]||'unchanged';const label={approved:'Już zatwierdzone zdjęcie ze źródła',candidate:'Kandydat ze źródła',extra:'Zdjęcie dodane po adresie',catalog:'Obecne zdjęcie katalogowe'}[kind];return `<article class="photo"><a href="${esc(url)}" target="_blank" rel="noopener noreferrer"><img loading="lazy" referrerpolicy="no-referrer" src="${esc(url)}" alt="Zdjęcie ${i+1} wydarzenia ${esc(event.title)}"></a><div class="photo-content"><small>${label}</small><button type="button" class="set-main" data-set-main="${esc(url)}" aria-pressed="false">Ustaw jako główne</button><label><span class="eyebrow">DECYZJA</span><select data-photo="${esc(url)}" aria-label="Decyzja dla zdjęcia ${i+1}">${[['unchanged','Bez zmiany'],['event','Do wydarzenia'],['place','Do miejsca'],['reject','Odrzuć / usuń']].map(([v,l])=>`<option value="${v}" ${value===v?'selected':''}>${l}</option>`).join('')}</select></label><a href="${esc(url)}" target="_blank" rel="noopener noreferrer">Otwórz oryginał ↗</a>${kind==='extra'?`<button type="button" class="remove-photo" data-remove-photo="${esc(url)}">Usuń z dodanych</button>`:''}</div></article>`}).join('') || '<p class="empty">Brak zdjęć. Możesz dodać adres powyżej.</p>'}</div></details>
     <details><summary>Notatka redakcyjna</summary><label class="field"><span>Uwagi do ręcznej publikacji</span><textarea data-note rows="3">${esc(d.note||'')}</textarea></label></details>
     <div class="actions"><span class="save-status" id="save-status">${storageHealthy?'Zmiany zapisywane lokalnie':'Pamięć niedostępna'}</span><button type="button" id="approve" class="primary">${state(base.id)==='approved'?'Zatwierdzone ✓':'Zatwierdź wydarzenie'}</button></div></div>`;
+  syncMainPreview();
 }
 function changed() {
   const d=draft(selected); d.status='draft'; delete d.approvedAt;
@@ -91,7 +128,7 @@ editor.addEventListener('input', e=>{
   if (!selected || (!e.target.matches('[data-field], [data-note], [data-main-image]'))) return;
   const d=draft(selected);
   if (e.target.hasAttribute('data-note')) d.note=e.target.value;
-  else if (e.target.hasAttribute('data-main-image')) d.mainImageUrl=e.target.value;
+  else if (e.target.hasAttribute('data-main-image')) { d.mainImageUrl=e.target.value; syncMainPreview(); }
   else {const name=e.target.dataset.field; d.fields[name]=name==='categories'?e.target.value.split(',').map(s=>s.trim()).filter(Boolean):['isFree','familyFriendly','featured'].includes(name)?(e.target.value===''?null:e.target.value==='true'):['lat','lng'].includes(name)?(e.target.value===''?null:Number(e.target.value)):(['startTime','endTime','price','ticketUrl'].includes(name)&&!e.target.value?null:e.target.value);}
   changed();
 });
@@ -105,8 +142,27 @@ function validate(event) {
   return '';
 }
 editor.addEventListener('click', e=>{
+  const setMain=e.target.closest('[data-set-main]'), remove=e.target.closest('[data-remove-photo]');
+  if (setMain) {
+    const d=draft(selected), url=setMain.dataset.setMain; d.mainImageUrl=url; d.photos ||= {}; d.photos[url]='event';
+    editor.querySelector('[data-main-image]').value=url;
+    const select=[...editor.querySelectorAll('[data-photo]')].find(el=>el.dataset.photo===url); if (select) select.value='event';
+    syncMainPreview(); changed(); return;
+  }
+  if (e.target.id==='reset-main') { const d=draft(selected); d.mainImageUrl=''; editor.querySelector('[data-main-image]').value=''; syncMainPreview(); changed(); return; }
+  if (e.target.id==='add-photo') {
+    const raw=editor.querySelector('#add-photo-url').value.trim(), url=/^https?:\/\//i.test(raw) ? safeUrl(raw) : '';
+    if (!url) { editor.querySelector('#photo-error').textContent='Podaj poprawny adres HTTP lub HTTPS.'; return; }
+    const base=events.find(event=>event.id===selected);
+    if (photoData(base).some(photo=>safeUrl(photo.url)===url)) { editor.querySelector('#photo-error').textContent='To zdjęcie już jest na liście.'; return; }
+    const d=draft(selected); d.extraPhotos ||= []; d.extraPhotos.push(url); changed(); renderEditor(); editor.querySelector('#photo-editor').open=true; editor.querySelector('#add-photo-url').focus(); return;
+  }
+  if (remove) {
+    const d=draft(selected), url=remove.dataset.removePhoto; d.extraPhotos=(d.extraPhotos||[]).filter(item=>item!==url); if(d.photos) delete d.photos[url]; if(d.mainImageUrl===url) d.mainImageUrl='';
+    changed(); renderEditor(); editor.querySelector('#photo-editor').open=true; return;
+  }
   if (e.target.id!=='approve') return;
-  const base=events.find(x=>x.id===selected), imageUrl=drafts[selected]?.mainImageUrl, problem=validate(current(base)) || (imageUrl && (!/^https?:\/\//i.test(imageUrl) || !safeUrl(imageUrl)) ? 'Adres nowego zdjęcia musi zaczynać się od http:// lub https://.' : '');
+  const base=events.find(x=>x.id===selected), imageUrl=drafts[selected]?.mainImageUrl, photoDecision=drafts[selected]?.photos?.[imageUrl], problem=validate(current(base)) || (imageUrl && (!/^https?:\/\//i.test(imageUrl) || !safeUrl(imageUrl)) ? 'Adres nowego zdjęcia musi zaczynać się od http:// lub https://.' : '') || (imageUrl && ['place','reject'].includes(photoDecision) ? 'Zdjęcie główne nie może być jednocześnie odrzucone lub przypisane do miejsca.' : '');
   if (problem) { $('#save-status').textContent=problem; $('#save-status').className='save-status warning'; return; }
   const d=draft(selected); d.status='approved'; d.approvedAt=new Date().toISOString();
   if (!persist()) { d.status='draft'; delete d.approvedAt; $('#save-status').textContent='Nie zapisano zatwierdzenia — sprawdź pamięć przeglądarki.'; $('#save-status').className='save-status warning'; renderList(); return; }
@@ -116,7 +172,7 @@ list.addEventListener('click', e=>{const button=e.target.closest('[data-open]');
 $('#search').addEventListener('input',renderList); $('#filter').addEventListener('change',renderList); $('#period').addEventListener('change',renderList);
 $('#export').addEventListener('click',()=>{
   if (!storageHealthy) return;
-  const records=events.filter(e=>state(e.id)==='approved').map(e=>({event:current(e), originalEvent:e, editorial:{status:'approved',approvedAt:drafts[e.id].approvedAt,note:drafts[e.id].note||'', proposedMainImageUrl:drafts[e.id].mainImageUrl||null, photoDecisions:Object.entries(drafts[e.id].photos||{}).map(([url,decision])=>({url,decision})), existingApprovedSourceImages:media[e.id]?.images||[], sourceUrl:queue[e.id]?.sourceUrl||e.sourceUrl||null}}));
+  const records=events.filter(e=>state(e.id)==='approved').map(e=>({event:current(e), originalEvent:e, editorial:{status:'approved',approvedAt:drafts[e.id].approvedAt,note:drafts[e.id].note||'', proposedMainImageUrl:drafts[e.id].mainImageUrl||null, addedPhotoCandidates:drafts[e.id].extraPhotos||[], photoDecisions:Object.entries(drafts[e.id].photos||{}).map(([url,decision])=>({url,decision})), existingApprovedSourceImages:media[e.id]?.images||[], sourceUrl:queue[e.id]?.sourceUrl||e.sourceUrl||null}}));
   if (!records.length) return;
   const output={format:'kociewie-event-editorial-review-v1',generatedAt:new Date().toISOString(),autoPublish:false,instructions:'Do ręcznej weryfikacji i publikacji. Decyzje zdjęć są zmianami, nie pełnym zamiennikiem galerii. Pozostałe zdjęcia pozostają bez zmian.',events:records};
   const url=URL.createObjectURL(new Blob([JSON.stringify(output,null,2)+'\n'],{type:'application/json'}));const a=document.createElement('a');a.href=url;a.download='wydarzenia-zatwierdzone-do-publikacji.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);

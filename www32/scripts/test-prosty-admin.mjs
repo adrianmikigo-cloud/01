@@ -25,7 +25,7 @@ let app=await mount(new Map(),{retry:true}),{document:d,click,input}=app;
 assert.equal(app.requests['events.json'],2,'retry on invalid JSON');
 assert.equal(d.querySelectorAll('[data-open]').length,2,'all events shown, including those with no source media');
 click(d.querySelector('[data-open="one"]'));
-assert.equal(d.querySelectorAll('[data-photo]').length,2);
+assert.equal(d.querySelectorAll('[data-photo]').length,3, 'existing catalog image also appears beside source photos');
 input(d.querySelector('[data-field="title"]'),'Poprawiony tytuł');
 input(d.querySelector('[data-field="city"]'),'Starogard');
 input(d.querySelector('[data-main-image]'),'https://example.com/main.jpg');
@@ -53,6 +53,42 @@ assert.match(d.querySelector('#save-status').textContent,/Data zakończenia/);as
 const broken=await mount(new Map(),{quota:true});broken.click(broken.document.querySelector('[data-open="one"]'));broken.click(broken.document.querySelector('#approve'));
 assert.match(broken.document.querySelector('#save-status').textContent,/Nie zapisano/);assert.equal(broken.document.querySelector('#export').disabled,true);
 const corrupt=new Map([['kociewie.prosty-admin.v1','not JSON']]);const unsafe=await mount(corrupt);unsafe.click(unsafe.document.querySelector('[data-open="one"]'));unsafe.input(unsafe.document.querySelector('[data-field="title"]'),'a');assert.equal(corrupt.get('kociewie.prosty-admin.v1'),'not JSON','corrupt storage not overwritten');
+// A source candidate or added URL can be selected as the main photo without changing the catalog.
+const photoApp=await mount(), photoDoc=photoApp.document;
+photoApp.click(photoDoc.querySelector('[data-open="one"]'));
+const sourceSelect=photoDoc.querySelector('[data-photo="https://example.com/new.jpg"]');
+// linkedom exposes select.value as a getter only; browsers also have a setter.
+Object.defineProperty(sourceSelect,'value',{configurable:true,get(){return this.querySelector('option[selected]')?.getAttribute('value')||'unchanged'},set(v){for(const option of this.querySelectorAll('option'))option.removeAttribute('selected');this.querySelector(`option[value="${v}"]`).setAttribute('selected','')}});
+photoApp.click(photoDoc.querySelector('[data-set-main="https://example.com/new.jpg"]'));
+assert.equal(photoDoc.querySelector('[data-main-image]').value,'https://example.com/new.jpg');
+assert.equal(sourceSelect.value,'event');
+assert.equal(photoDoc.querySelector('[data-set-main="https://example.com/new.jpg"]').getAttribute('aria-pressed'),'true');
+assert.equal(photoDoc.querySelector('#main-preview').hidden,false);
+photoApp.input(sourceSelect,'place','change');photoApp.click(photoDoc.querySelector('#approve'));
+assert.match(photoDoc.querySelector('#save-status').textContent,/nie może być jednocześnie/);
+photoApp.input(sourceSelect,'event','change');
+photoApp.input(photoDoc.querySelector('#add-photo-url'),'javascript:alert(1)');photoApp.click(photoDoc.querySelector('#add-photo'));
+assert.match(photoDoc.querySelector('#photo-error').textContent,/poprawny adres/);
+photoApp.input(photoDoc.querySelector('#add-photo-url'),'https://example.com/new.jpg');photoApp.click(photoDoc.querySelector('#add-photo'));
+assert.match(photoDoc.querySelector('#photo-error').textContent,/już jest/);
+photoApp.input(photoDoc.querySelector('#add-photo-url'),'https://example.com/custom.jpg');photoApp.click(photoDoc.querySelector('#add-photo'));
+assert.ok(photoDoc.querySelector('[data-photo="https://example.com/custom.jpg"]'));
+photoApp.input(photoDoc.querySelector('[data-photo="https://example.com/custom.jpg"]'),'event','change');
+photoApp.click(photoDoc.querySelector('#approve'));photoApp.click(photoDoc.querySelector('#export'));
+const photoOut=JSON.parse(await photoApp.getBlob().text()).events[0];
+assert.equal(photoOut.editorial.proposedMainImageUrl,'https://example.com/new.jpg');
+assert.deepEqual(photoOut.editorial.addedPhotoCandidates,['https://example.com/custom.jpg']);
+assert.ok(photoOut.editorial.photoDecisions.some(x=>x.url==='https://example.com/custom.jpg'&&x.decision==='event'));
+assert.deepEqual(photoOut.event.image,fixture[0].image,'the original catalog is not overwritten');
+const reloadedPhotoApp=await mount(photoApp.memory);reloadedPhotoApp.click(reloadedPhotoApp.document.querySelector('[data-open="one"]'));
+assert.equal(reloadedPhotoApp.document.querySelector('[data-main-image]').value,'https://example.com/new.jpg');
+assert.ok(reloadedPhotoApp.document.querySelector('[data-remove-photo="https://example.com/custom.jpg"]'));
+reloadedPhotoApp.click(reloadedPhotoApp.document.querySelector('[data-remove-photo="https://example.com/custom.jpg"]'));
+assert.equal(JSON.parse(photoApp.memory.get('kociewie.prosty-admin.v1')).one.status,'draft','changing images revokes approval');
+assert.equal(reloadedPhotoApp.document.querySelector('[data-photo="https://example.com/custom.jpg"]'),null);
+reloadedPhotoApp.click(reloadedPhotoApp.document.querySelector('#reset-main'));
+assert.equal(reloadedPhotoApp.document.querySelector('[data-main-image]').value,'');
+
 // At this instant it is already January 1 in Poland, but still December 31 UTC.
 const dated = [
  {id:'past',title:'Archiwum',startDate:'2026-12-30',endDate:'2026-12-31'},
