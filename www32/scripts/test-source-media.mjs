@@ -17,4 +17,5 @@ for (const [eventId, record] of Object.entries(media.events || {})) {
   }
 }
 assert.ok(Object.keys(media.events || {}).length > 0, 'at least one manually reviewed source image is included');
+assert.ok(media.events['kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027']?.images?.includes('https://kociewie24.eu/wp-content/uploads/2026/11/270108-koncert-noworoczny-kayah-tczew.jpg'), 'Kayah event poster verified on its original event page must be included');
 console.log(`OK: ${Object.keys(media.events).length} curated source-media record(s), exact catalog source URL, HTTPS, same-origin, max 3 images.`);
