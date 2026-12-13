@@ -38,6 +38,11 @@ try {
   const fleakCard = eventCard(fleak);
   assert.ok(fleakCard.includes(fleak.sourceArticleImages[0]), 'event thumbnails render the approved source image');
   assert.doesNotMatch(fleakCard, /tczew-most-kociewie\.jpg/, 'event thumbnails never show the unrelated Tczew bridge');
+  const czarnaWoda = allEvents().find(event => event.id === 'koncert-swiateczny-w-czarnej-wodzie-2026');
+  assert.ok(czarnaWoda.sourceArticleImages.includes('https://cms-v2-files.idcom-jst.pl/sites/160/wydarzenia/9850/files/koncert_2.png'), 'officially linked event attachment is loaded from its explicitly approved CDN origin');
+  assert.ok(eventCard(czarnaWoda).includes('https://cms-v2-files.idcom-jst.pl/sites/160/wydarzenia/9850/files/koncert_2.png'), 'event card uses the working official attachment link');
+  const staticEventPage = await readFile(new URL('../wydarzenia/koncert-swiateczny-w-czarnej-wodzie-2026.html', import.meta.url), 'utf8');
+  assert.ok(staticEventPage.includes('og:image\" content=\"https://cms-v2-files.idcom-jst.pl/sites/160/wydarzenia/9850/files/koncert_2.png'), 'static Pages metadata points to the verified event photo');
   const unapprovedEvent = allEvents().find(event => !event.sourceArticleImages?.length);
   if (unapprovedEvent) {
     assert.ok(!eventCard(unapprovedEvent).includes(unapprovedEvent.image.jpg), 'unapproved generic images are omitted from event thumbnails');
