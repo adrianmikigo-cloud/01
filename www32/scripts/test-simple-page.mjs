@@ -34,12 +34,16 @@ assert.match(script, /sourceArticleText/, 'the simple detail view includes appro
 assert.match(css, /@media \(max-width: 720px\)/, 'the compact phone layout uses a mobile breakpoint');
 assert.match(css, /env\(safe-area-inset-bottom\)/, 'the responsive footer respects the device safe area');
 assert.match(css, /simple-detail__story p \{[^}]*font-size: 16px/s, 'event body text is larger and comfortable to read');
+assert.match(css, /--simple-reading-font: 'Manrope'/, 'the whole simple site uses the modern reading typeface');
+assert.match(css, /--simple-display-font: 'Plus Jakarta Sans'/, 'all page headings use a distinct modern display typeface');
+assert.match(css, /--simple-copy-leading: 1\.78/, 'the site uses a generous global reading rhythm');
+assert.match(css, /text-wrap: pretty/, 'paragraphs use balanced modern text wrapping');
 assert.match(css, /simple-detail__facts dt \{[^}]*font-weight: 900/s, 'important event labels are printed in bold uppercase');
 assert.match(css, /@media print/, 'event details have a clean print stylesheet');
 assert.match(script, /NAZWA WYDARZENIA/, 'event title gets a clear editorial label');
 assert.match(home, /location\.replace\('prosty\.html'\)/, 'the Pages home opens the simplified version automatically on phones');
 assert.match(header, /assetRoot\(\)\}prosty\.html/, 'desktop site navigation links to the simplified page');
-assert.match(serviceWorker, /kl-www32-v13/);
+assert.match(serviceWorker, /kl-www32-v14/);
 assert.match(serviceWorker, /'\.\/prosty\.html'/, 'the simplified page is included in the offline cache');
 assert.match(serviceWorker, /source-event-media\.json[\s\S]*source-event-text\.json/, 'approved image and text data are cached for offline use');
 
