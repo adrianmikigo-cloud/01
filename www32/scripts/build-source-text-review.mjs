@@ -10,7 +10,13 @@ const safeHttps = value => {
     return url.protocol === 'https:' && !url.username && !url.password && url.href.length <= 2048 ? url.href : '';
   } catch { return ''; }
 };
-const cleanText = value => String(value || '').replace(/\r/g, '').replace(/[\t ]+\n/g, '\n').replace(/\n{3,}/g, '\n\n').trim().slice(0, 12000);
+const cleanText = value => String(value || '')
+  .replace(/\r/g, '')
+  .replace(/\n\s*Twój kod do umieszczenia na własnej stronie WWW:[\s\S]*$/i, '')
+  .replace(/[\t ]+\n/g, '\n')
+  .replace(/\n{3,}/g, '\n\n')
+  .trim()
+  .slice(0, 12000);
 
 export function buildTextReviewQueue(inbox, catalog, existing = {}) {
   const eventsById = new Map(catalog.map(event => [event.id, event]));

@@ -61,7 +61,6 @@ function normaliseEvent(event, categoriesById, locationsById) {
       event.title,
       event.shortDescription,
       event.description,
-      event.sourceArticleText,
       event.city,
       event.venue,
       event.address,
