@@ -1,4 +1,12 @@
 {
-  "generatedAt": null,
-  "events": {}
+  "generatedAt": "2026-12-13T00:16:46.148Z",
+  "events": {
+    "vi-maraton-mtb-lisim-tropem-w-skorczu-2026": {
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/vi-maraton-mtb-lisim-tropem-w-skorczu-2026/",
+      "updatedAt": "2026-12-13T00:16:46.148Z",
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/04/260614-mtb-lisimy-tropem-skorcz.jpg"
+      ]
+    }
+  }
 }
