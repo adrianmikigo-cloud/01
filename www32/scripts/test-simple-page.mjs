@@ -36,7 +36,8 @@ assert.match(script, /approvedEventThumbnail\(event\)/, 'the simplified page use
 assert.match(script, /baseEvents\(\)/, 'the same public event catalog powers the simplified page');
 assert.match(script, /prosty\.html\?event=\$\{encodeURIComponent\(event\.slug\)\}/, 'event cards open details in the simplified design');
 assert.match(script, /function renderDetail\(event\)/, 'the new page includes an event detail view in the same simple template');
-assert.match(script, /Otwórz oryginalną grafikę/, 'the event details view opens the full source artwork');
+assert.doesNotMatch(script, /Otwórz oryginalną grafikę/, 'the original-image link label is removed');
+assert.doesNotMatch(script, /Grafika wydarzenia/, 'the source caption under the artwork is removed');
 assert.match(script, /event\.image\?\.jpg \|\| event\.sourceArticleImages\?\.\[0\]/, 'the main event artwork is shown before falling back to approved source artwork');
 assert.match(css, /\.simple-detail__hero-image picture, \.simple-detail__hero-image img \{[^}]*height: auto;[^}]*object-fit: contain/s, 'the full event artwork keeps its natural aspect ratio');
 assert.match(css, /\.simple-detail__article-media \.simple-detail__hero-image \{[^}]*width: 100%;[^}]*margin: 0/s, 'the main event artwork spans the full article width');
@@ -54,9 +55,10 @@ assert.match(css, /text-wrap: pretty/, 'paragraphs use balanced modern text wrap
 assert.match(css, /\.simple-detail__info-lead p,[\s\S]*?text-align: justify;/, 'the article lead and body copy are justified');
 assert.match(css, /text-indent: 1\.15em/, 'article paragraphs have book-style indentation');
 assert.match(css, /simple-detail__bullet-list:not\(\.simple-detail__fact-list\)/, 'source lists get visible bullets and indentation');
-assert.match(script, /facebook\.com\/sharer\/sharer\.php/, 'Facebook sharing uses the official sharer');
-assert.match(script, /data-share-instagram/, 'the detail view has an Instagram share button');
-assert.match(script, /navigator\.clipboard/, 'Instagram sharing copies the event link');
+assert.match(script, /https:\/\/wa\.me\/\?text=/, 'WhatsApp sharing uses the official link endpoint');
+assert.match(script, /data-share-messenger/, 'the detail view has a Messenger share button');
+assert.match(script, /fb-messenger:\/\//, 'Messenger opens its native share target on mobile');
+assert.match(script, /navigator\.clipboard/, 'Messenger sharing can copy the bare event link');
 assert.match(css, /\.simple-detail__share-actions/, 'share buttons are styled as a separate action group');
 assert.match(css, /--simple-green: #2858e8/, 'the refreshed page uses the reference cobalt palette');
 assert.match(css, /simple-hero h1 span \{[\s\S]*?linear-gradient\(100deg, #235de9[\s\S]*?background-clip: text/s, 'the main hero uses the blue-to-violet display accent');
@@ -72,7 +74,7 @@ assert.match(script, /assets\/icons\/event-icons\.svg#/, 'the detail view render
 assert.match(css, /simple-detail__fact--calendar/, 'fact icons have larger pastel badges');
 assert.match(home, /location\.replace\('prosty\.html'\)/, 'the Pages home opens the simplified version automatically on phones');
 assert.match(header, /assetRoot\(\)\}prosty\.html/, 'desktop site navigation links to the simplified page');
-assert.match(serviceWorker, /kl-www32-v18/);
+assert.match(serviceWorker, /kl-www32-v19/);
 assert.match(serviceWorker, /'\.\/prosty\.html'/, 'the simplified page is included in the offline cache');
 assert.match(serviceWorker, /assets\/vendor\/fullcalendar\/index\.global\.min\.js/, 'FullCalendar is available offline');
 assert.match(serviceWorker, /source-event-media\.json[\s\S]*source-event-text\.json/, 'approved image and text data are cached for offline use');
@@ -174,7 +176,8 @@ try {
   setupBrowser('?event=fleak-futrzak-i-ja-poranek-filmowy-tczew-2027');
   await import('../js/simple.js?detail-test');
   assert.ok(document.querySelector('.simple-detail'), 'event details stay in the simplified template');
-  assert.ok(document.querySelector('.simple-detail__hero-image')?.getAttribute('href')?.includes('270124-spektal-sensoryczny'), 'the detail image opens the approved original photo');
+  assert.ok(document.querySelector('.simple-detail__hero-image img')?.getAttribute('src')?.includes('270124-spektal-sensoryczny'), 'the detail image still uses the approved original photo');
+  assert.equal(document.querySelector('.simple-detail__hero-image')?.getAttribute('href'), null, 'the artwork is no longer a link to the original graphic');
   assert.ok(document.querySelector('#simpleFooterNav a[href*=\"section=wydarzenia\"]'), 'the footer menu links back to the event list');
 
   setupBrowser('?event=kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027');
@@ -184,6 +187,8 @@ try {
   assert.ok(kayahText.includes('Tczew') && kayahText.includes('17:00') && kayahText.includes('Kayah'), 'the event page shows all available Tczew facts and the matched editorial text');
   assert.doesNotMatch(kayahText, /Pelplin|Kiszewski|Starej Kiszewie/, 'a source-text record for a different town is not shown on this event');
   assert.ok(kayahDetail.querySelector('.simple-detail__article > .simple-detail__article-media .simple-detail__hero-image'), 'the main event graphic is loaded inside the article');
+  assert.equal(kayahDetail.querySelector('.simple-detail__article-media figcaption'), null, 'the graphic has no source caption');
+  assert.doesNotMatch(kayahText, /Grafika wydarzenia/, 'the source caption text is gone');
   assert.ok(kayahDetail.querySelector('.simple-detail__article-body .simple-detail__facts'), 'event facts follow the graphic inside the article');
   assert.ok(kayahDetail.querySelector('.simple-detail__story--info'), 'the editorial description and full source text share one info section');
   assert.doesNotMatch(kayahText, /O wydarzeniu|Pełne informacje/, 'the old duplicate section labels are removed');
@@ -213,8 +218,12 @@ try {
   assert.equal(staszekDetail.querySelectorAll('.simple-detail__story').length, 1, 'there is only one article-text section');
   const share = staszekDetail.querySelector('.simple-detail__share');
   assert.ok(share, 'the event has share controls');
-  assert.match(share.querySelector('.simple-share--facebook').getAttribute('href'), /^https:\/\/www\.facebook\.com\/sharer\/sharer\.php\?u=https%3A%2F%2F/, 'Facebook receives the canonical event URL');
-  assert.ok(share.querySelector('[data-share-instagram]'), 'Instagram sharing is available as a button');
+  const whatsappHref = share.querySelector('.simple-share--whatsapp').getAttribute('href');
+  assert.match(whatsappHref, /^https:\/\/wa\.me\/\?text=https%3A%2F%2F/, 'WhatsApp receives the canonical event URL');
+  assert.equal(new URL(whatsappHref).searchParams.get('text'), 'https://adrianmikigo-cloud.github.io/01/www32/wydarzenia/staszek-z-gor-goralski-wieczor-koled-w-tczewie-2026.html', 'WhatsApp receives only the bare event link, with no added text');
+  assert.ok(share.querySelector('[data-share-messenger]'), 'Messenger sharing is available as a button');
+  assert.equal(share.querySelector('.simple-share--facebook'), null, 'the old Facebook button is removed');
+  assert.equal(share.querySelector('.simple-share--instagram'), null, 'the old Instagram button is removed');
 
   setupBrowser('?event=pubquiz-w-swieciu-grudzien-2026');
   await import('../js/simple.js?pubquiz-format-test');
@@ -222,7 +231,7 @@ try {
   assert.ok(pubquizDetail.querySelector('.simple-detail__bullet-list:not(.simple-detail__fact-list)'), 'short source lines are rendered as a readable bullet list');
   assert.match(pubquizDetail.textContent, /nagrody pieniężne/, 'list content is preserved');
   assert.ok(pubquizDetail.querySelector('.simple-detail__key-line strong'), 'organizer and other practical labels are bold');
-  console.log('OK: simplified event pages combine full-width artwork, justified and structured text, plus Facebook and Instagram sharing.');
+  console.log('OK: simplified event pages combine clean full-width artwork, justified and structured text, plus WhatsApp and Messenger link sharing.');
 } finally {
   globalThis.fetch = originalFetch;
 }

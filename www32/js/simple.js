@@ -268,7 +268,7 @@ function renderDetail(event) {
   const detailImage = event.image?.jpg || event.sourceArticleImages?.[0] || '';
   const detailImageSource = event.image?.jpg === detailImage ? event.image : { jpg: detailImage };
   const hero = detailImage
-    ? `<a class="simple-detail__hero-image" href="${esc(detailImage)}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz oryginalną grafikę wydarzenia">${picture(detailImageSource, `${event.title} — ${event.city}`, { eager: true, sizes: '(max-width: 960px) 100vw, 960px' })}<span>Otwórz oryginalną grafikę ↗</span></a>`
+    ? `<div class="simple-detail__hero-image">${picture(detailImageSource, `${event.title} — ${event.city}`, { eager: true, sizes: '(max-width: 960px) 100vw, 960px' })}</div>`
     : '<div class="simple-detail__no-image">Brak zatwierdzonej grafiki wydarzenia</div>';
   const gallery = (event.sourceArticleImages || []).filter((url) => url !== detailImage).slice(0, 12).map((url, index) => `
     <a href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz zdjęcie ${index + 1}">${picture({ jpg: url }, `${event.title} — zdjęcie ${index + 1}`, { sizes: '25vw' })}</a>
@@ -295,11 +295,10 @@ function renderDetail(event) {
     event.organizer ? { icon: 'building', label: 'Organizator', value: event.organizer } : null,
   ].filter(Boolean);
   const sourceNotice = event.sourceUrl ? `<p class="simple-detail__source-note">Szczegóły i ewentualne zmiany sprawdź u organizatora: <a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceName || 'oficjalne źródło')} ↗</a>.</p>` : '';
-  const mediaCaption = detailImage ? `<figcaption>Grafika wydarzenia${event.sourceName ? ` · ${esc(event.sourceName)}` : ''}</figcaption>` : '';
   const shareUrl = eventShareUrl(event);
-  const facebookShareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
-  const facebookIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4V14h2.7v8h3.4z"/></svg>';
-  const instagramIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.7" r="1.2" fill="currentColor"/></svg>';
+  const whatsappShareUrl = `https://wa.me/?text=${encodeURIComponent(shareUrl)}`;
+  const whatsappIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" d="M21 11.5a8.5 8.5 0 0 1-12.7 7.4L3 21l2.1-5.3A8.5 8.5 0 1 1 21 11.5Z"/><path fill="currentColor" d="M8.5 8.8c.4-.9 1-.8 1.4-.2.3.4 1 1.6.4 2.2-.5.6.6 1.8 1.4 2.2.7.4 1.3.2 1.7-.2.5-.5 1.6.3 2 .8.4.6.2 1.2-.4 1.6-1.4 1-4.4-.5-5.9-2.1-1.5-1.6-2.1-3.4-.6-4.3Z"/></svg>';
+  const messengerIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2C6.2 2 2 6.2 2 11.5c0 3.1 1.5 5.8 3.9 7.5V22l3.4-1.9c.9.2 1.8.3 2.7.3 5.8 0 10-4.2 10-9.5S17.8 2 12 2Z"/><path fill="#fff" d="m6.2 14.1 3.1-4.9 2.8 2.8 4.5-2.8-3.1 4.9-2.8-2.8-4.5 2.8Z"/></svg>';
 
   main.innerHTML = `<article class="simple-detail">
       <div class="simple-detail__content simple-detail__article">
@@ -308,7 +307,7 @@ function renderDetail(event) {
           <h1>${esc(event.title)}</h1>
           ${intro ? `<p class="simple-detail__intro">${esc(intro)}</p>` : ''}
         </header>
-        <figure class="simple-detail__article-media">${hero}${mediaCaption}</figure>
+        <figure class="simple-detail__article-media">${hero}</figure>
         <div class="simple-detail__article-body">
           <dl class="simple-detail__facts">${facts.map((fact) => `<div class="simple-detail__fact simple-detail__fact--${fact.icon}"><dt><span class="simple-detail__fact-icon">${eventIcon(fact.icon)}</span><span>${esc(fact.label)}</span></dt><dd>${esc(fact.value)}</dd></div>`).join('')}</dl>
           ${info}
@@ -320,8 +319,8 @@ function renderDetail(event) {
           <div class="simple-detail__share">
             <p class="simple-detail__share-title"><strong>Udostępnij wydarzenie</strong></p>
             <div class="simple-detail__share-actions">
-              <a class="simple-share simple-share--facebook" href="${esc(facebookShareUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Udostępnij wydarzenie na Facebooku">${facebookIcon}<span>Facebook</span></a>
-              <button class="simple-share simple-share--instagram" type="button" data-share-instagram aria-label="Udostępnij na Instagramie — skopiuj link i otwórz Instagram">${instagramIcon}<span>Instagram</span></button>
+              <a class="simple-share simple-share--whatsapp" href="${esc(whatsappShareUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Udostępnij sam link w WhatsApp">${whatsappIcon}<span>WhatsApp</span></a>
+              <button class="simple-share simple-share--messenger" type="button" data-share-messenger aria-label="Udostępnij sam link w Messengerze">${messengerIcon}<span>Messenger</span></button>
             </div>
             <p class="simple-detail__share-status" data-share-status role="status" aria-live="polite"></p>
           </div>
@@ -329,17 +328,17 @@ function renderDetail(event) {
       </div>
       ${gallery ? `<section class="simple-detail__gallery-block" aria-label="Galeria zdjęć"><h2><span class="simple-detail__section-icon simple-detail__section-icon--image">${eventIcon('image')}</span> Zdjęcia z wydarzenia</h2><div class="simple-detail__gallery">${gallery}</div></section>` : ''}
     </article>`;
-  main.querySelector('[data-share-instagram]')?.addEventListener('click', async () => {
+  main.querySelector('[data-share-messenger]')?.addEventListener('click', async () => {
     const status = main.querySelector('[data-share-status]');
-    // Instagram nie ma publicznego adresu do udostępniania linków jak Facebook.
-    // Otwieramy serwis i kopiujemy gotowy adres do wklejenia w poście lub bio.
-    window.open('https://www.instagram.com/', '_blank', 'noopener,noreferrer');
     const copied = await copyShareText(shareUrl);
     if (status) {
       status.textContent = copied
-        ? 'Link wydarzenia skopiowany — wklej go w Instagramie.'
+        ? 'Sam link skopiowany — wklej go w rozmowie na Messengerze.'
         : 'Nie udało się skopiować automatycznie. Skopiuj adres strony z paska przeglądarki.';
     }
+    const mobile = /Android|iPhone|iPad|iPod/iu.test(navigator.userAgent || '');
+    if (mobile) window.location.href = `fb-messenger://share/?link=${encodeURIComponent(shareUrl)}`;
+    else window.open('https://www.messenger.com/', '_blank', 'noopener,noreferrer');
   });
   document.title = `${event.title} — ${event.city} | KOCIEWIE LIVE`;
 }
