@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T22:32:04.468Z",
+  "generatedAt": "2026-12-15T15:30:14.601Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7216,7 +7216,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 108 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 115 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -7264,15 +7264,15 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "112 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "113 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 650,
-          "sizeKB": 77907,
+          "fileCount": 653,
+          "sizeKB": 78187,
           "children": [
             "IMAGE_VARIANTS.md",
             "covers",
@@ -7287,8 +7287,8 @@
         {
           "name": "css/",
           "type": "dir",
-          "fileCount": 13,
-          "sizeKB": 328,
+          "fileCount": 14,
+          "sizeKB": 352,
           "children": [
             "base.css",
             "calendar.css",
@@ -7329,22 +7329,23 @@
         {
           "name": "js/",
           "type": "dir",
-          "fileCount": 45,
-          "sizeKB": 470,
+          "fileCount": 46,
+          "sizeKB": 514,
           "children": [
             "app.js",
             "components",
             "core",
             "prosty-admin.js",
             "simple.js",
-            "views"
+            "views",
+            "zatwierdzanie.js"
           ]
         },
         {
           "name": "scripts/",
           "type": "dir",
-          "fileCount": 41,
-          "sizeKB": 249,
+          "fileCount": 42,
+          "sizeKB": 264,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7415,7 +7416,7 @@
         {
           "name": "README.md",
           "type": "file",
-          "sizeKB": 10
+          "sizeKB": 12
         },
         {
           "name": "robots.txt",
@@ -7441,22 +7442,27 @@
           "name": "sw.js",
           "type": "file",
           "sizeKB": 6
+        },
+        {
+          "name": "zatwierdzanie.html",
+          "type": "file",
+          "sizeKB": 6
         }
       ],
       "stats": {
-        "htmlFiles": 112,
-        "cssFiles": 14,
-        "jsFiles": 78,
+        "htmlFiles": 113,
+        "cssFiles": 15,
+        "jsFiles": 82,
         "jsonFiles": 14,
-        "totalFiles": 882,
-        "totalSizeKB": 80429,
-        "subpages": 112
+        "totalFiles": 889,
+        "totalSizeKB": 80800,
+        "subpages": 113
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-13T22:29:40Z"
+      "lastUpdated": "2026-12-15T15:29:04Z"
     },
     {
       "folder": "www33",
