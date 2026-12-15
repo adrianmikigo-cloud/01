@@ -10,7 +10,8 @@ from pathlib import Path
 from urllib.parse import urljoin, urlsplit
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from scrapling_scraper import (ROOT, SourceClient, clean, event_details, first, is_peripheral,
+from scrapling_scraper import (ROOT, PERIPHERAL_LABEL, PERIPHERAL_ROLES, PERIPHERAL_TAGS,
+                               SourceClient, clean, event_details, first, is_peripheral,
                                links_to_other_event, source_for_event, text)
 
 SCOPE_SELECTORS = [
@@ -81,6 +82,78 @@ def direct_text_report(scope):
         if len(samples) < 10:
             samples.append({'path': node_path(node), 'length': len(value), 'text': value[:400]})
     return {'characters': total, 'samples': samples}
+
+
+
+def peripheral_reason_within(node, root):
+    """Peripheral check limited to the selected content root.
+
+    Production checks every ancestor, so a site-wide body class such as
+    ``wp-custom-logo`` can incorrectly reject every article paragraph.
+    """
+    for element in node.xpath('ancestor-or-self::*'):
+        tag = str(getattr(element, 'tag', '') or '').lower()
+        if tag in PERIPHERAL_TAGS:
+            return f'tag:{tag}'
+        role = clean(element.attrib.get('role', '')).lower()
+        if role in PERIPHERAL_ROLES:
+            return f'role:{role}'
+        label = f"{element.attrib.get('class', '')} {element.attrib.get('id', '')}"
+        match = PERIPHERAL_LABEL.search(label)
+        if match:
+            return f'label:{match.group(0)}:{label[:100]}'
+        if element == root:
+            break
+    return ''
+
+
+def production_exclusion_reasons(node, base, root):
+    reasons = []
+    for element in node.xpath('ancestor-or-self::*'):
+        tag = str(getattr(element, 'tag', '') or '').lower()
+        if tag in PERIPHERAL_TAGS:
+            reasons.append(f'tag:{tag}')
+        role = clean(element.attrib.get('role', '')).lower()
+        if role in PERIPHERAL_ROLES:
+            reasons.append(f'role:{role}')
+        label = f"{element.attrib.get('class', '')} {element.attrib.get('id', '')}"
+        match = PERIPHERAL_LABEL.search(label)
+        if match:
+            reasons.append(f'label:{match.group(0)}:{label[:100]}')
+    if links_to_other_event(node, base):
+        reasons.append('link-to-other-event')
+    return reasons
+
+
+def local_content_units(root, base):
+    """Readable article units, including text held directly by leaf divs."""
+    if not root:
+        return []
+    units = []
+    seen = set()
+    stop = False
+    for node in root.css(BLOCK_SELECTOR + ', div, section, td'):
+        if stop:
+            break
+        if peripheral_reason_within(node, root) or links_to_other_event(node, base):
+            continue
+        tag = str(getattr(node, 'tag', '') or '').lower()
+        if tag in {'div', 'section', 'td'}:
+            # A container with semantic block descendants is represented by
+            # those descendants. A leaf container carries the text itself.
+            if node.css(BLOCK_SELECTOR + ', div, section, td'):
+                continue
+        value = text(node)
+        if not value or value in seen:
+            continue
+        if re.fullmatch(r'(?:zobacz również|podobne wydarzenia|inne wydarzenia|polecane wydarzenia|wydarzenia powiązane|warto zobaczyć|rekomendowane)[:]?$', value, re.I):
+            stop = True
+            continue
+        if value in {'Przejdź do treści', 'Strona główna', 'Wydarzenia', 'Kalendarz wydarzeń', 'Menu', 'Szukaj', 'Udostępnij', 'Do pobrania'}:
+            continue
+        seen.add(value)
+        units.append(value)
+    return units
 
 
 def inspect(event, source, client):
@@ -166,6 +239,33 @@ def inspect(event, source, client):
         'groups': [
             {'path': path, 'characters': chars, 'samples': samples[path][:6]}
             for path, chars in groups.most_common(12)
+        ],
+    }
+    root = chosen or page
+    local_units = local_content_units(root, url)
+    missing_local = [value for value in local_units if value not in extracted_set and value not in description]
+    record['rootLocal'] = {
+        'path': node_path(root), 'characters': sum(map(len, local_units)), 'blocks': len(local_units),
+        'missingCharacters': sum(map(len, missing_local)), 'missingBlocks': len(missing_local),
+        'missingSamples': missing_local[:25],
+        'text': '\n\n'.join(local_units),
+    }
+    reason_counts = Counter()
+    reason_samples = {}
+    if chosen:
+        for node in chosen.css(BLOCK_SELECTOR):
+            value = text(node)
+            if not value or value in extracted_set:
+                continue
+            reasons = production_exclusion_reasons(node, url, chosen)
+            key = '; '.join(reasons) or 'no-reason'
+            reason_counts[key] += 1
+            reason_samples.setdefault(key, []).append(value[:250])
+    record['excludedFromChosenScope'] = {
+        'blocks': sum(reason_counts.values()),
+        'groups': [
+            {'reason': reason, 'blocks': count, 'samples': reason_samples[reason][:5]}
+            for reason, count in reason_counts.most_common(12)
         ],
     }
     return record
