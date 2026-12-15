@@ -90,13 +90,14 @@ class ScraplingTest(unittest.TestCase):
           <meta property="og:description" content="Krótki opis zakończony […]">
           </head><body class="wp-singular no-sidebar">
           <div id="content"><article><div class="entry-content">
-          <p>Pierwszy pełny akapit artykułu.</p>
-          <p>Drugi akapit z programem wydarzenia.</p>
+          <p>Pierwszy pełny akapit artykułu z programem wydarzenia i informacjami dla publiczności.</p>
+          <p>Drugi akapit z programem wydarzenia, opisem wykonawców i dodatkowymi informacjami organizacyjnymi.</p>
+          <p>Trzeci akapit zawiera godziny otwarcia kas, ceny biletów oraz informacje o dostępności miejsc.</p>
           </div></article><section class="shop"><h2>Sklep</h2><p>Produkt spoza artykułu.</p></section>
           </div></body></html>''', url=base)
         details = scraper.event_details(page, base)
-        self.assertIn('Pierwszy pełny akapit artykułu.', details['description'])
-        self.assertIn('Drugi akapit z programem wydarzenia.', details['description'])
+        self.assertIn('Pierwszy pełny akapit artykułu z programem', details['description'])
+        self.assertIn('Drugi akapit z programem wydarzenia, opisem wykonawców', details['description'])
         self.assertNotIn('[…]', details['description'])
         self.assertNotIn('Sklep', details['description'])
         self.assertNotIn('Produkt spoza artykułu.', details['description'])
@@ -105,7 +106,7 @@ class ScraplingTest(unittest.TestCase):
         base = 'https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-10/860-spektakl'
         page = Selector('''<html><body><main>
           <h1>Spektakl komediowy</h1>
-          <div class="djev_fulltext"><div><span>Zapraszamy na wyjątkowe przedstawienie.</span><br>
+          <div class="djev_fulltext"><div><span>Zapraszamy na wyjątkowe przedstawienie. Czeka na Państwa pełna emocji historia, znakomita obsada i niezapomniana scenografia.</span><br>
           <span>Bilety dostępne:</span> <a href="https://biletyna.pl/event/view/id/1">biletyna.pl</a></div></div>
           <h3>10.01.2027</h3><h3>Sala Widowiskowa</h3>
           </main></body></html>''', url=base)

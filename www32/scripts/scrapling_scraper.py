@@ -121,14 +121,22 @@ def first(page, selector):
 
 
 def content_scope(page):
-    """Return the first available content root in selector-priority order.
+    """Return the most specific content root that actually contains prose.
 
     A comma selector returns matches in document order, so an outer ``#content``
     would otherwise win over the more specific ``.entry-content`` inside it.
+    Some themes also expose empty/metadata nodes (``<meta itemprop=description>``)
+    or small ticket widgets under names such as ``.event-content``. Skip those
+    instead of mistaking them for the article body.
     """
     for selector in CONTENT_SCOPE_SELECTORS:
         node = first(page, selector)
-        if node is not None:
+        if node is None:
+            continue
+        tag = str(getattr(node, 'tag', '') or '').lower()
+        if tag in {'meta', 'link', 'script', 'style', 'img'}:
+            continue
+        if len(text(node)) >= 200:
             return node
     return page
 
