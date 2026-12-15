@@ -54,4 +54,12 @@ assert.ok(Object.keys(media.events || {}).length > 0, 'at least one manually rev
 assert.ok(media.events['kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027']?.images?.includes('https://kociewie24.eu/wp-content/uploads/2026/11/270108-koncert-noworoczny-kayah-tczew.jpg'), 'Kayah event poster verified on its original event page must be included');
 assert.deepEqual(media.events['koncert-swiateczny-w-czarnej-wodzie-2026']?.imageOrigins, ['https://cms-v2-files.idcom-jst.pl'], 'only the official media host is approved as an external image origin for the Czarna Woda event');
 assert.ok(media.events['koncert-swiateczny-w-czarnej-wodzie-2026']?.images?.includes('https://cms-v2-files.idcom-jst.pl/sites/160/wydarzenia/9850/files/koncert_2.png'), 'Czarna Woda event attachment linked from the exact official source page must be included');
+for (const [eventId, imageUrl] of Object.entries({
+  'vi-maraton-mtb-lisim-tropem-w-skorczu-2026': 'https://kociewie24.eu/wp-content/uploads/2026/04/260614-mtb-lisimy-tropem-skorcz-1200x591.jpg',
+  'star-wars-x-wing-gra-figurkowo-planszowa-swiecie-2026': 'https://ckswiecie.eu/media/djevents/images/855-star-wars-x-wing-gra-figurko-planszowa/770x512-crop-80-maj_600_x_600_px_44.png',
+})) {
+  const event = catalog.get(eventId);
+  const page = await readFile(new URL(`../wydarzenia/${event.slug}.html`, import.meta.url), 'utf8');
+  assert.ok(page.includes(`<meta property="og:image" content="${imageUrl}">`), `static event page must use the approved source image: ${eventId}`);
+}
 console.log(`OK: ${Object.keys(media.events).length} curated source-media record(s), exact catalog source URL, HTTPS and explicitly approved image origins, max 12 images.`);
