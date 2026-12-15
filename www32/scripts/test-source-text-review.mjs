@@ -18,6 +18,16 @@ assert.ok(queue.events[event.id].text.length > 12000, 'the full source article i
 assert.ok(queue.events[event.id].text.startsWith('Pełny rozwinięty'));
 assert.doesNotMatch(queue.events[event.id].text, /Twój kod|iframe/);
 assert.equal(Object.keys(queue.events).length, 1);
+const stableText = 'Niezmieniony pełny tekst artykułu. '.repeat(10);
+const stable = buildTextReviewQueue(
+  { generatedAt: '2026-12-15T12:00:00.000Z', candidates: [{
+    catalogEventId: event.id, updateExistingEvent: true, sourceUrl: event.sourceUrl,
+    description: stableText,
+  }] },
+  catalog,
+  { events: { [event.id]: { sourceUrl: event.sourceUrl, updatedAt: '2026-12-13T12:00:00.000Z', text: stableText } } },
+);
+assert.equal(stable.events[event.id].updatedAt, '2026-12-13T12:00:00.000Z', 'unchanged text keeps its prior version timestamp');
 const review = JSON.parse(await readFile(new URL('../data/source-event-text-review.json', import.meta.url), 'utf8'));
 assert.equal(review.reviewRequired, true);
 assert.equal(review.autoPublish, false);

@@ -56,10 +56,14 @@ export function buildTextReviewQueue(inbox, catalog, existing = {}) {
     if (!sourceUrl || safeHttps(candidate.sourceUrl) !== sourceUrl) continue;
     const text = cleanText(candidate.description);
     if (text.length < 80) continue;
+    const previous = result.events[event.id];
+    const unchanged = previous?.sourceUrl === sourceUrl && previous?.text === text;
     result.events[event.id] = {
       title: event.title,
       sourceUrl,
-      updatedAt: inbox.generatedAt || new Date().toISOString(),
+      // Keep the prior version timestamp when a refresh produced identical
+      // text; only genuinely changed article bodies need a new moderation pass.
+      updatedAt: unchanged ? previous.updatedAt : (inbox.generatedAt || new Date().toISOString()),
       text,
     };
   }
