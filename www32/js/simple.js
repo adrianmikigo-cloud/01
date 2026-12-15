@@ -120,13 +120,26 @@ function approvedTextMatchesEvent(event, text) {
 }
 
 function editorialParagraphs(text) {
-  const iconStart = /(?=📅|🕘|🕒|📍|🎄|🎅|🎁|🎨|🥟|🎶|📸|🏆|❤️|✨|🧡|🎟️)/u;
+  const factIcons = '📅|🕘|🕙|🕛|🕐|🕑|🕒|🕓|🕔|🕕|🕖|🕗|🕘|🕙|🕚|🕛|⏰|📍|🎟️|🎫|📝|💶|💰|☎️|📞|🌐';
+  const factIconStart = new RegExp(`(?=${factIcons})`, 'u');
+  const startsWithFactIcon = new RegExp(`^(?:${factIcons})`, 'u');
+  const hasEmoji = /\p{Extended_Pictographic}/u;
   return String(text || '').replace(/\r/g, '').split(/\n\s*\n/).map((block) => block.trim()).filter(Boolean).map((block) => {
-    const parts = block.split(iconStart).map((part) => part.trim()).filter(Boolean);
-    if (parts.length > 1 && parts.every((part) => /^[📅🕘🕒📍🎄🎅🎁🎨🥟🎶📸🏆❤️✨🧡🎟️]/u.test(part))) {
-      return `<ul class="simple-detail__bullet-list">${parts.map((part) => `<li>${esc(part)}</li>`).join('')}</ul>`;
-    }
     const lines = block.split('\n').map((line) => line.trim()).filter(Boolean);
+    if (lines.length === 1) {
+      const line = lines[0];
+      // Etykieta „Opis wydarzenia” powtarza nagłówek sekcji — pomijamy ją.
+      if (/^opis(?: wydarzenia)?$/iu.test(line)) return '';
+      const looksLikeHeading = line.length <= 96
+        && !hasEmoji.test(line)
+        && !line.includes(':')
+        && !/[.,;?]/u.test(line);
+      if (looksLikeHeading) return `<h3>${esc(line)}</h3>`;
+    }
+    const parts = block.split(factIconStart).map((part) => part.trim()).filter(Boolean);
+    if (parts.length > 1 && parts.every((part) => startsWithFactIcon.test(part) && /[\p{L}\p{N}]/u.test(part))) {
+      return `<ul class="simple-detail__bullet-list simple-detail__fact-list">${parts.map((part) => `<li>${esc(part)}</li>`).join('')}</ul>`;
+    }
     return lines.map((line) => {
       const keyLine = line.match(/^(DATA|TERMIN|GODZINA|MIEJSCE|GDZIE|LOKALIZACJA|NAZWA WYDARZENIA|WSTĘP|ORGANIZATOR)\s*[:–—-]\s*(.*)$/iu);
       return keyLine
@@ -138,9 +151,10 @@ function editorialParagraphs(text) {
 
 function renderDetail(event) {
   const main = document.querySelector('#main');
-  const detailImage = event.sourceArticleImages?.[0] || '';
+  const detailImage = event.image?.jpg || event.sourceArticleImages?.[0] || '';
+  const detailImageSource = event.image?.jpg === detailImage ? event.image : { jpg: detailImage };
   const hero = detailImage
-    ? `<a class="simple-detail__hero-image" href="${esc(detailImage)}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz oryginalną grafikę wydarzenia">${picture({ jpg: detailImage }, `${event.title} — ${event.city}`, { eager: true, sizes: '100vw' })}<span>Otwórz oryginalną grafikę ↗</span></a>`
+    ? `<a class="simple-detail__hero-image" href="${esc(detailImage)}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz oryginalną grafikę wydarzenia">${picture(detailImageSource, `${event.title} — ${event.city}`, { eager: true, sizes: '(max-width: 960px) 100vw, 960px' })}<span>Otwórz oryginalną grafikę ↗</span></a>`
     : '<div class="simple-detail__no-image">Brak zatwierdzonej grafiki wydarzenia</div>';
   const gallery = (event.sourceArticleImages || []).filter((url) => url !== detailImage).slice(0, 12).map((url, index) => `
     <a href="${esc(url)}" target="_blank" rel="noopener noreferrer" aria-label="Otwórz zdjęcie ${index + 1}">${picture({ jpg: url }, `${event.title} — zdjęcie ${index + 1}`, { sizes: '25vw' })}</a>
@@ -150,7 +164,12 @@ function renderDetail(event) {
   const relatedNews = news().find((item) => item.eventId === event.id && item.sourceUrl === event.sourceUrl);
   const detailsText = approvedText || (relatedNews?.body || []).join('\n\n');
   const intro = event.shortDescription || event.description || '';
-  const description = event.description && event.description !== intro ? `<p class="simple-detail__lead">${esc(event.description)}</p>` : '';
+  const aboutText = event.description && event.description !== intro ? event.description : '';
+  const about = aboutText ? `<div class="simple-detail__info-lead">${editorialParagraphs(aboutText)}</div>` : '';
+  const sourceDetails = detailsText ? `<div class="simple-detail__info-body">${editorialParagraphs(detailsText)}</div>` : '';
+  const info = about || sourceDetails
+    ? `<section class="simple-detail__story simple-detail__story--source simple-detail__story--info" aria-labelledby="eventInfoTitle"><h2 id="eventInfoTitle"><span aria-hidden="true">✧</span> info</h2>${about}${sourceDetails}</section>`
+    : '';
   const startDate = event.startDate ? formatDate(event.startDate, 'long') : 'Termin niepodany';
   const timeRange = event.startTime ? `${formatTime(event.startTime)}${event.endTime ? `–${formatTime(event.endTime)}` : ''}` : '';
   const facts = [
@@ -162,21 +181,25 @@ function renderDetail(event) {
     event.organizer ? { icon: '🏛️', label: 'Organizator', value: event.organizer } : null,
   ].filter(Boolean);
   const sourceNotice = event.sourceUrl ? `<p class="simple-detail__source-note">Szczegóły i ewentualne zmiany sprawdź u organizatora: <a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceName || 'oficjalne źródło')} ↗</a>.</p>` : '';
+  const mediaCaption = detailImage ? `<figcaption>Grafika wydarzenia${event.sourceName ? ` · ${esc(event.sourceName)}` : ''}</figcaption>` : '';
 
   main.innerHTML = `<article class="simple-detail">
-      <div class="simple-detail__media">${hero}</div>
-      <div class="simple-detail__content">
-        <p class="simple-eyebrow"><span aria-hidden="true">✦</span> ${esc(event.categoryMeta?.label || 'Wydarzenie')} · ${esc(event.city || '')}</p>
-        <p class="simple-detail__title-label">Nazwa wydarzenia</p>
-        <h1>${esc(event.title)}</h1>
-        ${intro ? `<p class="simple-detail__intro">${esc(intro)}</p>` : ''}
-        ${description ? `<section class="simple-detail__story"><h2><span aria-hidden="true">✧</span> O wydarzeniu</h2>${description}</section>` : ''}
-        <dl class="simple-detail__facts">${facts.map((fact) => `<div><dt><span aria-hidden="true">${fact.icon}</span>${esc(fact.label)}</dt><dd>${esc(fact.value)}</dd></div>`).join('')}</dl>
-        ${detailsText ? `<section class="simple-detail__story simple-detail__story--source"><h2><span aria-hidden="true">✎</span> Pełne informacje</h2>${editorialParagraphs(detailsText)}</section>` : ''}
-        ${sourceNotice}
-        <div class="simple-detail__actions">
-          ${event.ticketUrl ? `<a class="simple-action simple-action--primary" href="${esc(event.ticketUrl)}" target="_blank" rel="noopener noreferrer">Bilety ↗</a>` : ''}
-          ${event.sourceUrl ? `<a class="simple-action" href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">Oryginalna strona wydarzenia ↗</a>` : ''}
+      <div class="simple-detail__content simple-detail__article">
+        <header class="simple-detail__header">
+          <p class="simple-eyebrow"><span aria-hidden="true">✦</span> ${esc(event.categoryMeta?.label || 'Wydarzenie')} · ${esc(event.city || '')}</p>
+          <p class="simple-detail__title-label">Nazwa wydarzenia</p>
+          <h1>${esc(event.title)}</h1>
+          ${intro ? `<p class="simple-detail__intro">${esc(intro)}</p>` : ''}
+        </header>
+        <figure class="simple-detail__article-media">${hero}${mediaCaption}</figure>
+        <div class="simple-detail__article-body">
+          <dl class="simple-detail__facts">${facts.map((fact) => `<div><dt><span aria-hidden="true">${fact.icon}</span>${esc(fact.label)}</dt><dd>${esc(fact.value)}</dd></div>`).join('')}</dl>
+          ${info}
+          ${sourceNotice}
+          <div class="simple-detail__actions">
+            ${event.ticketUrl ? `<a class="simple-action simple-action--primary" href="${esc(event.ticketUrl)}" target="_blank" rel="noopener noreferrer">Bilety ↗</a>` : ''}
+            ${event.sourceUrl ? `<a class="simple-action" href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">Oryginalna strona wydarzenia ↗</a>` : ''}
+          </div>
         </div>
       </div>
       ${gallery ? `<section class="simple-detail__gallery-block" aria-label="Galeria zdjęć"><h2><span aria-hidden="true">▧</span> Zdjęcia z wydarzenia</h2><div class="simple-detail__gallery">${gallery}</div></section>` : ''}

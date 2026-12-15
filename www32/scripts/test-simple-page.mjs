@@ -31,9 +31,10 @@ assert.match(script, /baseEvents\(\)/, 'the same public event catalog powers the
 assert.match(script, /prosty\.html\?event=\$\{encodeURIComponent\(event\.slug\)\}/, 'event cards open details in the simplified design');
 assert.match(script, /function renderDetail\(event\)/, 'the new page includes an event detail view in the same simple template');
 assert.match(script, /Otwórz oryginalną grafikę/, 'the event details view opens the full source artwork');
-assert.match(script, /event\.sourceArticleImages\?\.\[0\]/, 'the full event artwork is shown instead of the thumbnail crop');
+assert.match(script, /event\.image\?\.jpg \|\| event\.sourceArticleImages\?\.\[0\]/, 'the main event artwork is shown before falling back to approved source artwork');
 assert.match(css, /\.simple-detail__hero-image picture, \.simple-detail__hero-image img \{[^}]*height: auto;[^}]*object-fit: contain/s, 'the full event artwork keeps its natural aspect ratio');
-assert.match(css, /\.simple-detail__hero-image \{[^}]*width: 100vw;[^}]*margin-left: calc\(50% - 50vw\)/s, 'the event artwork spans the full viewport width');
+assert.match(css, /\.simple-detail__article-media \.simple-detail__hero-image \{[^}]*width: 100%;[^}]*margin: 0/s, 'the main event artwork spans the full article width');
+assert.match(css, /\.simple-detail__content\.simple-detail__article \{[^}]*padding: 0/s, 'the artwork is placed inside the article card');
 assert.match(eventDetailCss, /\.detail-hero__media img \{[^}]*width: 100%;[^}]*height: auto;[^}]*object-fit: contain/s, 'the full portal detail hero displays the complete graphic at natural height');
 assert.match(eventDetailCss, /\.detail-hero__media \{[^}]*width: 100vw;[^}]*margin-left: calc\(50% - 50vw\)/s, 'the full portal detail graphic is full bleed');
 assert.match(script, /sourceArticleText/, 'the simple detail view includes approved long-form source text');
@@ -158,14 +159,29 @@ try {
   const kayahText = kayahDetail.textContent;
   assert.ok(kayahText.includes('Tczew') && kayahText.includes('17:00') && kayahText.includes('Kayah'), 'the event page shows all available Tczew facts and the matched editorial text');
   assert.doesNotMatch(kayahText, /Pelplin|Kiszewski|Starej Kiszewie/, 'a source-text record for a different town is not shown on this event');
-  assert.equal(kayahDetail.children[0].className, 'simple-detail__media', 'the full event graphic remains first');
-  assert.equal(kayahDetail.children[1].className, 'simple-detail__content', 'complete event content follows the hero immediately');
+  assert.ok(kayahDetail.querySelector('.simple-detail__article > .simple-detail__article-media .simple-detail__hero-image'), 'the main event graphic is loaded inside the article');
+  assert.ok(kayahDetail.querySelector('.simple-detail__article-body .simple-detail__facts'), 'event facts follow the graphic inside the article');
+  assert.ok(kayahDetail.querySelector('.simple-detail__story--info'), 'the editorial description and full source text share one info section');
+  assert.doesNotMatch(kayahText, /O wydarzeniu|Pełne informacje/, 'the old duplicate section labels are removed');
   assert.equal(kayahDetail.querySelector('details'), null, 'event information is visible without a collapsed text disclosure');
   assert.ok(kayahDetail.querySelector('.simple-detail__facts dt span'), 'event facts use consistent icons');
   assert.ok(kayahDetail.querySelector('.simple-detail__title-label'), 'the event name is clearly identified');
   assert.ok([...kayahDetail.querySelectorAll('.simple-detail__facts dt')].some((label) => label.textContent.includes('Data')), 'date is clearly labeled');
   assert.ok([...kayahDetail.querySelectorAll('.simple-detail__facts dt')].some((label) => label.textContent.includes('Gdzie')), 'location is clearly labeled');
-  console.log('OK: simplified event pages put the full graphic first, then complete, structured and city-matched event details.');
+
+  setupBrowser('?event=staszek-z-gor-goralski-wieczor-koled-w-tczewie-2026');
+  await import('../js/simple.js?staszek-detail-test');
+  const staszekDetail = document.querySelector('.simple-detail');
+  const info = staszekDetail.querySelector('.simple-detail__story--info');
+  assert.ok(info, 'the info section is present');
+  assert.match(info.querySelector('h2').textContent, /info/, 'the merged section is labelled info');
+  assert.ok(info.querySelector('.simple-detail__info-lead'), 'the former O wydarzeniu text is moved into info as its lead');
+  assert.match(info.textContent, /Przedświąteczny koncert/, 'the editorial description is inside info');
+  assert.match(info.textContent, /Góralska tradycja/, 'the complete source article remains in info');
+  assert.ok(info.querySelector('h3'), 'article subheadings are formatted as headings');
+  assert.ok(info.querySelector('.simple-detail__fact-list'), 'date, place and ticket lines are formatted as a fact list');
+  assert.equal(staszekDetail.querySelectorAll('.simple-detail__story').length, 1, 'there is only one article-text section');
+  console.log('OK: simplified event pages put the main graphic and all article text in a clear, full-width editorial layout.');
 } finally {
   globalThis.fetch = originalFetch;
 }
