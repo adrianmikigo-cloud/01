@@ -46,6 +46,12 @@ assert.match(css, /--simple-display-font: 'Plus Jakarta Sans'/, 'all page headin
 assert.match(css, /--simple-copy-leading: 1\.78/, 'the site uses a generous global reading rhythm');
 assert.match(css, /text-wrap: pretty/, 'paragraphs use balanced modern text wrapping');
 assert.match(css, /\.simple-detail__info-lead p,[\s\S]*?text-align: justify;/, 'the article lead and body copy are justified');
+assert.match(css, /text-indent: 1\.15em/, 'article paragraphs have book-style indentation');
+assert.match(css, /simple-detail__bullet-list:not\(\.simple-detail__fact-list\)/, 'source lists get visible bullets and indentation');
+assert.match(script, /facebook\.com\/sharer\/sharer\.php/, 'Facebook sharing uses the official sharer');
+assert.match(script, /data-share-instagram/, 'the detail view has an Instagram share button');
+assert.match(script, /navigator\.clipboard/, 'Instagram sharing copies the event link');
+assert.match(css, /\.simple-detail__share-actions/, 'share buttons are styled as a separate action group');
 assert.match(css, /--simple-green: #2858e8/, 'the refreshed page uses the reference cobalt palette');
 assert.match(css, /simple-hero h1 span \{[\s\S]*?linear-gradient\(100deg, #235de9[\s\S]*?background-clip: text/s, 'the main hero uses the blue-to-violet display accent');
 assert.match(css, /simple-detail__facts dt \{[^}]*font-weight: 900/s, 'important event labels are printed in bold uppercase');
@@ -181,8 +187,20 @@ try {
   assert.match(info.textContent, /Góralska tradycja/, 'the complete source article remains in info');
   assert.ok(info.querySelector('h3'), 'article subheadings are formatted as headings');
   assert.ok(info.querySelector('.simple-detail__fact-list'), 'date, place and ticket lines are formatted as a fact list');
+  assert.ok(info.querySelector('strong'), 'important labels are bold in the article');
   assert.equal(staszekDetail.querySelectorAll('.simple-detail__story').length, 1, 'there is only one article-text section');
-  console.log('OK: simplified event pages put the main graphic and all article text in a clear, full-width editorial layout.');
+  const share = staszekDetail.querySelector('.simple-detail__share');
+  assert.ok(share, 'the event has share controls');
+  assert.match(share.querySelector('.simple-share--facebook').getAttribute('href'), /^https:\/\/www\.facebook\.com\/sharer\/sharer\.php\?u=https%3A%2F%2F/, 'Facebook receives the canonical event URL');
+  assert.ok(share.querySelector('[data-share-instagram]'), 'Instagram sharing is available as a button');
+
+  setupBrowser('?event=pubquiz-w-swieciu-grudzien-2026');
+  await import('../js/simple.js?pubquiz-format-test');
+  const pubquizDetail = document.querySelector('.simple-detail');
+  assert.ok(pubquizDetail.querySelector('.simple-detail__bullet-list:not(.simple-detail__fact-list)'), 'short source lines are rendered as a readable bullet list');
+  assert.match(pubquizDetail.textContent, /nagrody pieniężne/, 'list content is preserved');
+  assert.ok(pubquizDetail.querySelector('.simple-detail__key-line strong'), 'organizer and other practical labels are bold');
+  console.log('OK: simplified event pages combine full-width artwork, justified and structured text, plus Facebook and Instagram sharing.');
 } finally {
   globalThis.fetch = originalFetch;
 }
