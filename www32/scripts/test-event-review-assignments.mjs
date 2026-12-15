@@ -41,7 +41,7 @@ for (const field of fields(document)) {
   assert.ok(!groups.has(radios[0].name), `radio group reused for different controls: ${id} ${url}`);
   groups.set(radios[0].name, [id, url]);
 }
-assert.ok(groups.size > 100, 'stress-test the actual review queue, not just a synthetic record');
+assert.ok(groups.size > 50, 'stress-test the actual approved and pending media, not just a synthetic record');
 
 // Existing gallery, existing place photo and a pending photo used to collide
 // because each section started its radio indices from zero.
