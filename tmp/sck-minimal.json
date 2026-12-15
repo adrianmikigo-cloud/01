@@ -3,64 +3,29 @@
     "url": "https://sck.starogard.pl/wydarzenia/koncert-noworoczny/",
     "status": 200,
     "bodyClass": "wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar",
-    "scopePath": "html > body > div > div",
-    "scopeCharacters": 1872,
-    "characters": 1695,
-    "description": "Już 6 stycznia 2027 roku o godzinie 17:00 w Sali „Sokół” w Starogardzie Gdańskim odbędzie się wyjątkowy Koncert Noworoczny – wieczór pełen elegancji, muzycznych emocji i największych przebojów muzyki klasycznej oraz rozrywkowej.\n\nPubliczność czeka niezwykła podróż do roztańczonego, magicznego Wiednia oraz energetycznego Nowego Jorku. W programie znajdą się najpiękniejsze arie i duety operetkowe, porywające walce i polki Johanna Straussa, Franza Lehára i Imre Kálmána, a także znane przeboje musicalowe, filmowe i światowe szlagiery.\n\nPodczas koncertu zabrzmią między innymi słynne „Nad pięknym modrym Dunajem” , „Odgłosy wiosny” , „Marsz Radeckiego” oraz „Tritsch-Tratsch-Polka” . Nie zabraknie również efektownych fragmentów z takich operetek jak Zemsta nietoperza , Baron cygański , Księżniczka czardasza , Hrabina Marica , Wesoła wdówka i Kraina uśmiechu .\n\nNa scenie wystąpi ośmioosobowy zespół instrumentalny oraz troje solistów – artystów znanych z programu „Koncert Wiedeński z Gwiazdami” . Starannie przygotowane aranżacje, znakomite wykonania i widowiskowy charakter koncertu zapewnią publiczności niezapomniane muzyczne przeżycia.\n\nTo doskonała okazja, by rozpocząć nowy rok w wyjątkowej atmosferze, przy dźwiękach ponadczasowych melodii, które od pokoleń zachwycają słuchaczy.\n\nPodczas wieczoru zostaną również wręczone tytuły Mecenasów i Przyjaciół Kultury 2026 .\n\nBilety w cenie 90 zł dostępne są w Recepcji Starogardzkiego Centrum Kultury (al. Jana Pawła II nr 3) oraz online na stronie www.sck.starogard.pl/kup-bilet .\n\nSklep\n\nŚpiewnik Kociewski\n\nKociewska Kapela Fefernuski\n\nKoszulka z nadrukiem „dzieje się” rozmiar L damska\n\nSkarpetki rozmiar 36-40\n\nDzieje Starogardu tom I",
+    "scopePath": "html > body > div > div > div > section > div > div > article > div > div > div",
+    "scopeCharacters": 1531,
+    "characters": 1537,
+    "description": "Już 6 stycznia 2027 roku o godzinie 17:00 w Sali „Sokół” w Starogardzie Gdańskim odbędzie się wyjątkowy Koncert Noworoczny – wieczór pełen elegancji, muzycznych emocji i największych przebojów muzyki klasycznej oraz rozrywkowej.\n\nPubliczność czeka niezwykła podróż do roztańczonego, magicznego Wiednia oraz energetycznego Nowego Jorku. W programie znajdą się najpiękniejsze arie i duety operetkowe, porywające walce i polki Johanna Straussa, Franza Lehára i Imre Kálmána, a także znane przeboje musicalowe, filmowe i światowe szlagiery.\n\nPodczas koncertu zabrzmią między innymi słynne „Nad pięknym modrym Dunajem” , „Odgłosy wiosny” , „Marsz Radeckiego” oraz „Tritsch-Tratsch-Polka” . Nie zabraknie również efektownych fragmentów z takich operetek jak Zemsta nietoperza , Baron cygański , Księżniczka czardasza , Hrabina Marica , Wesoła wdówka i Kraina uśmiechu .\n\nNa scenie wystąpi ośmioosobowy zespół instrumentalny oraz troje solistów – artystów znanych z programu „Koncert Wiedeński z Gwiazdami” . Starannie przygotowane aranżacje, znakomite wykonania i widowiskowy charakter koncertu zapewnią publiczności niezapomniane muzyczne przeżycia.\n\nTo doskonała okazja, by rozpocząć nowy rok w wyjątkowej atmosferze, przy dźwiękach ponadczasowych melodii, które od pokoleń zachwycają słuchaczy.\n\nPodczas wieczoru zostaną również wręczone tytuły Mecenasów i Przyjaciół Kultury 2026 .\n\nBilety w cenie 90 zł dostępne są w Recepcji Starogardzkiego Centrum Kultury (al. Jana Pawła II nr 3) oraz online na stronie www.sck.starogard.pl/kup-bilet .",
     "blocks": [
       {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14679 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-3 > post-sidebar row > col-6 col-lg-12",
-        "tag": "div",
-        "text": "06.01 .2027",
-        "peripheral": true,
-        "otherEvent": false
-      },
-      {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14679 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-3 > post-sidebar row > col-6 col-lg-12",
-        "tag": "div",
-        "text": "17:00",
-        "peripheral": true,
-        "otherEvent": false
-      },
-      {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14679 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-3 > post-sidebar row > col-12 col-lg-12",
-        "tag": "div",
-        "text": "Sala Sokół SCK",
-        "peripheral": true,
-        "otherEvent": false
-      },
-      {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > shop mb-4 > ",
-        "tag": "h2",
-        "text": "Sklep",
+        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14679 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-6 offset-lg-3 > entry-content > ",
+        "tag": "p",
+        "text": "Już 6 stycznia 2027 roku o godzinie 17:00 w Sali „Sokół” w Starogardzie Gdańskim odbędzie się wyjątkowy Koncert Noworoczny – wieczór pełen elegancji, muzycznych emocji i największych przebojów muzyki klasycznej oraz rozrywkowej.",
         "peripheral": false,
         "otherEvent": false
       },
       {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > shop mb-4 > woocommerce columns-5 > products columns-5 > product type-product post-13628 status-publish first instock product_cat-ksiazki has-post-thumbnail shipping-taxable purchasable product-type-simple",
-        "tag": "li",
-        "text": "Śpiewnik Kociewski 30,00 zł Dodaj do koszyka",
-        "peripheral": false,
-        "otherEvent": true
-      },
-      {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > shop mb-4 > woocommerce columns-5 > products columns-5 > product type-product post-13628 status-publish first instock product_cat-ksiazki has-post-thumbnail shipping-taxable purchasable product-type-simple > woocommerce-LoopProduct-link woocommerce-loop-product__link > woocommerce-loop-product__title",
-        "tag": "h2",
-        "text": "Śpiewnik Kociewski",
+        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14679 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-6 offset-lg-3 > entry-content > ",
+        "tag": "p",
+        "text": "Publiczność czeka niezwykła podróż do roztańczonego, magicznego Wiednia oraz energetycznego Nowego Jorku. W programie znajdą się najpiękniejsze arie i duety operetkowe, porywające walce i polki Johanna Straussa, Franza Lehára i Imre Kálmána, a także znane przeboje musicalowe, filmowe i światowe szlagiery.",
         "peripheral": false,
         "otherEvent": false
       },
       {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > shop mb-4 > woocommerce columns-5 > products columns-5 > product type-product post-12717 status-publish instock product_cat-skarpetki has-post-thumbnail shipping-taxable purchasable product-type-simple",
-        "tag": "li",
-        "text": "Skarpetki rozmiar 36-40 25,00 zł Dodaj do koszyka",
-        "peripheral": false,
-        "otherEvent": true
-      },
-      {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > shop mb-4 > woocommerce columns-5 > products columns-5 > product type-product post-12717 status-publish instock product_cat-skarpetki has-post-thumbnail shipping-taxable purchasable product-type-simple > woocommerce-LoopProduct-link woocommerce-loop-product__link > woocommerce-loop-product__title",
-        "tag": "h2",
-        "text": "Skarpetki rozmiar 36-40",
+        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14679 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14679 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-6 offset-lg-3 > entry-content > ",
+        "tag": "p",
+        "text": "Podczas koncertu zabrzmią między innymi słynne „Nad pięknym modrym Dunajem” , „Odgłosy wiosny” , „Marsz Radeckiego” oraz „Tritsch-Tratsch-Polka” . Nie zabraknie również efektownych fragmentów z takich operetek jak Zemsta nietoperza , Baron cygański , Księżniczka czardasza , Hrabina Marica , Wesoła wdówka i Kraina uśmiechu .",
         "peripheral": false,
         "otherEvent": false
       }
@@ -70,64 +35,29 @@
     "url": "https://sck.starogard.pl/wydarzenia/x-dobroczynny-bal-prezydencki/",
     "status": 200,
     "bodyClass": "wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar",
-    "scopePath": "html > body > div > div",
-    "scopeCharacters": 1893,
-    "characters": 1700,
-    "description": "Prezydent Miasta Starogard Gdański Janusz Stankowiak ma zaszczyt zaprosić na XI Dobroczynny Bal Prezydencki , który odbędzie się 23 stycznia 2027 roku o godzinie 18:00 w eleganckich wnętrzach Sali Słodowej Hotelu REN przy ul. Skarszewskiej 5 w Starogardzie Gdańskim.\n\nTo wyjątkowe wydarzenie od lat łączy dobrą zabawę z ideą niesienia pomocy. W tym roku podczas balu będziemy wspierać Fundację Dajemy Dzieciom Siłę – oddział w Starogardzie Gdańskim , niosącą wsparcie najmłodszym potrzebującym bezpieczeństwa i ochrony.\n\nUczestników czeka niezapomniany wieczór pełen muzyki, tańca i elegancji. Do tańca porwie zespół Ceremonialni , gwarantując doskonałą zabawę do późnych godzin nocnych. W programie wieczoru przewidziane są również licytacje dobroczynne , z których cały dochód zostanie przekazany na wsparcie działalności fundacji.\n\nSzczegóły wydarzenia\n\nData: 23 stycznia 2027 r. Godzina rozpoczęcia: 18:00 Miejsce: Sala Słodowa Hotelu REN, ul. Skarszewska 5 w Starogardzie Gdańskim Koszt zaproszenia: 350 zł / osoba\n\nZakup zaproszeń\n\nNa Bal obowiązują wcześniejsze zapisy. Zaproszenia można nabyć:\n\nosobiście w recepcji Starogardzkiego Centrum Kultury ,\n\nlub dokonując przelewu na konto SCK z dopiskiem: „Bal Prezydencki – Imię i Nazwisko” (nr konta 94 8340 0001 2002 0004 2736 0001)\n\nKontakt i informacje\n\n📧 sekretariat@sck.starogard.pl 📞 tel. 691 805 060\n\nNiech to wyjątkowe spotkanie stanie się okazją do wspólnego świętowania, integracji i niesienia dobra. Bal Prezydencki to wieczór elegancji, muzyki i serc otwartych na pomoc innym.\n\nSklep\n\nŚpiewnik Kociewski\n\nKociewska Kapela Fefernuski\n\nKoszulka z nadrukiem „dzieje się” rozmiar L damska\n\nSkarpetki rozmiar 36-40\n\nDzieje Starogardu tom I",
+    "scopePath": "html > body > div > div > div > section > div > div > article > div > div > div",
+    "scopeCharacters": 1531,
+    "characters": 1542,
+    "description": "Prezydent Miasta Starogard Gdański Janusz Stankowiak ma zaszczyt zaprosić na XI Dobroczynny Bal Prezydencki , który odbędzie się 23 stycznia 2027 roku o godzinie 18:00 w eleganckich wnętrzach Sali Słodowej Hotelu REN przy ul. Skarszewskiej 5 w Starogardzie Gdańskim.\n\nTo wyjątkowe wydarzenie od lat łączy dobrą zabawę z ideą niesienia pomocy. W tym roku podczas balu będziemy wspierać Fundację Dajemy Dzieciom Siłę – oddział w Starogardzie Gdańskim , niosącą wsparcie najmłodszym potrzebującym bezpieczeństwa i ochrony.\n\nUczestników czeka niezapomniany wieczór pełen muzyki, tańca i elegancji. Do tańca porwie zespół Ceremonialni , gwarantując doskonałą zabawę do późnych godzin nocnych. W programie wieczoru przewidziane są również licytacje dobroczynne , z których cały dochód zostanie przekazany na wsparcie działalności fundacji.\n\nSzczegóły wydarzenia\n\nData: 23 stycznia 2027 r. Godzina rozpoczęcia: 18:00 Miejsce: Sala Słodowa Hotelu REN, ul. Skarszewska 5 w Starogardzie Gdańskim Koszt zaproszenia: 350 zł / osoba\n\nZakup zaproszeń\n\nNa Bal obowiązują wcześniejsze zapisy. Zaproszenia można nabyć:\n\nosobiście w recepcji Starogardzkiego Centrum Kultury ,\n\nlub dokonując przelewu na konto SCK z dopiskiem: „Bal Prezydencki – Imię i Nazwisko” (nr konta 94 8340 0001 2002 0004 2736 0001)\n\nKontakt i informacje\n\n📧 sekretariat@sck.starogard.pl 📞 tel. 691 805 060\n\nNiech to wyjątkowe spotkanie stanie się okazją do wspólnego świętowania, integracji i niesienia dobra. Bal Prezydencki to wieczór elegancji, muzyki i serc otwartych na pomoc innym.",
     "blocks": [
       {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14795 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-3 > post-sidebar row > col-6 col-lg-12",
-        "tag": "div",
-        "text": "23.01 .2027",
-        "peripheral": true,
-        "otherEvent": false
-      },
-      {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14795 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-3 > post-sidebar row > col-6 col-lg-12",
-        "tag": "div",
-        "text": "18:00",
-        "peripheral": true,
-        "otherEvent": false
-      },
-      {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14795 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-3 > post-sidebar row > col-12 col-lg-12",
-        "tag": "div",
-        "text": "Sala Słodowa Hotelu REN",
-        "peripheral": true,
-        "otherEvent": false
-      },
-      {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > shop mb-4 > ",
-        "tag": "h2",
-        "text": "Sklep",
+        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14795 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-6 offset-lg-3 > entry-content > ",
+        "tag": "p",
+        "text": "Prezydent Miasta Starogard Gdański Janusz Stankowiak ma zaszczyt zaprosić na XI Dobroczynny Bal Prezydencki , który odbędzie się 23 stycznia 2027 roku o godzinie 18:00 w eleganckich wnętrzach Sali Słodowej Hotelu REN przy ul. Skarszewskiej 5 w Starogardzie Gdańskim.",
         "peripheral": false,
         "otherEvent": false
       },
       {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > shop mb-4 > woocommerce columns-5 > products columns-5 > product type-product post-13628 status-publish first instock product_cat-ksiazki has-post-thumbnail shipping-taxable purchasable product-type-simple",
-        "tag": "li",
-        "text": "Śpiewnik Kociewski 30,00 zł Dodaj do koszyka",
-        "peripheral": false,
-        "otherEvent": true
-      },
-      {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > shop mb-4 > woocommerce columns-5 > products columns-5 > product type-product post-13628 status-publish first instock product_cat-ksiazki has-post-thumbnail shipping-taxable purchasable product-type-simple > woocommerce-LoopProduct-link woocommerce-loop-product__link > woocommerce-loop-product__title",
-        "tag": "h2",
-        "text": "Śpiewnik Kociewski",
+        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14795 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-6 offset-lg-3 > entry-content > ",
+        "tag": "p",
+        "text": "To wyjątkowe wydarzenie od lat łączy dobrą zabawę z ideą niesienia pomocy. W tym roku podczas balu będziemy wspierać Fundację Dajemy Dzieciom Siłę – oddział w Starogardzie Gdańskim , niosącą wsparcie najmłodszym potrzebującym bezpieczeństwa i ochrony.",
         "peripheral": false,
         "otherEvent": false
       },
       {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > shop mb-4 > woocommerce columns-5 > products columns-5 > product type-product post-12717 status-publish instock product_cat-skarpetki has-post-thumbnail shipping-taxable purchasable product-type-simple",
-        "tag": "li",
-        "text": "Skarpetki rozmiar 36-40 25,00 zł Dodaj do koszyka",
-        "peripheral": false,
-        "otherEvent": true
-      },
-      {
-        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > shop mb-4 > woocommerce columns-5 > products columns-5 > product type-product post-12717 status-publish instock product_cat-skarpetki has-post-thumbnail shipping-taxable purchasable product-type-simple > woocommerce-LoopProduct-link woocommerce-loop-product__link > woocommerce-loop-product__title",
-        "tag": "h2",
-        "text": "Skarpetki rozmiar 36-40",
+        "path": " > wp-singular wydarzenia-template-default single single-wydarzenia postid-14795 wp-custom-logo wp-theme-sck theme-sck woocommerce-no-js no-sidebar > site > site-content > container > content-area > site-main >  > post-14795 wydarzenia type-wydarzenia status-publish has-post-thumbnail hentry > row > col-12 col-lg-6 offset-lg-3 > entry-content > ",
+        "tag": "p",
+        "text": "Uczestników czeka niezapomniany wieczór pełen muzyki, tańca i elegancji. Do tańca porwie zespół Ceremonialni , gwarantując doskonałą zabawę do późnych godzin nocnych. W programie wieczoru przewidziane są również licytacje dobroczynne , z których cały dochód zostanie przekazany na wsparcie działalności fundacji.",
         "peripheral": false,
         "otherEvent": false
       }
