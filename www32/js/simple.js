@@ -1,6 +1,6 @@
 import { loadData, baseEvents, categories, locations, news, getState } from './core/data.js';
 import { formatDate, formatTime, pluralPl, todayISO, addDays } from './core/format.js';
-import { esc } from './core/dom.js';
+import { esc, assetRoot } from './core/dom.js';
 import { picture, approvedEventThumbnail } from './components/cards.js';
 
 let searchInput = document.querySelector('#eventSearch');
@@ -119,17 +119,59 @@ function approvedTextMatchesEvent(event, text) {
   return !(mentionsOtherCity && !mentionsCurrentCity);
 }
 
-function editorialParagraphs(text) {
+function eventIcon(name) {
+  const safeName = /^[a-z]+$/.test(name) ? name : 'info';
+  return `<svg class="simple-icon simple-icon--${safeName}" aria-hidden="true" focusable="false"><use href="${esc(assetRoot())}assets/icons/event-icons.svg#${safeName}"></use></svg>`;
+}
+
+function eventEmphasisTerms(event) {
+  const terms = new Map();
+  const add = (value) => {
+    const clean = String(value || '').replace(/\s+/g, ' ').trim();
+    if (clean.length < 3 || clean.length > 90) return;
+    const key = clean.toLocaleLowerCase('pl');
+    if (!terms.has(key)) terms.set(key, clean);
+  };
+  [event.venue, event.city, event.organizer, ...(event.performers || [])].forEach(add);
+  const title = String(event.title || '').trim();
+  const leading = title.split(/\s+[–—|]\s+/u)[0].trim();
+  const capitalized = leading.match(/^[\p{Lu}][\p{L}\p{M}.-]*(?:\s+(?:z|i|&|de|von)?\s*[\p{Lu}][\p{L}\p{M}.-]*)*/u);
+  const candidates = [leading, capitalized?.[0] || ''];
+  for (const candidate of [...candidates]) {
+    add(candidate);
+    candidate.split(/\s+(?:i|&)\s+/iu).forEach(add);
+  }
+  return [...terms.values()].filter((term) => !['Wydarzenie', 'Koncert', 'Teatr', 'Kabaret', 'Finał', 'Wieczór'].includes(term));
+}
+
+function escapeRegExp(value) {
+  return String(value).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+function editorialParagraphs(text, event = {}) {
   const factIcons = '📅|🕘|🕙|🕛|🕐|🕑|🕒|🕓|🕔|🕕|🕖|🕗|🕘|🕙|🕚|🕛|⏰|📍|🎟️|🎫|📝|💶|💰|☎️|📞|🌐';
   const factIconStart = new RegExp(`(?=${factIcons})`, 'u');
   const startsWithFactIcon = new RegExp(`^(?:${factIcons})`, 'u');
   const hasEmoji = /\p{Extended_Pictographic}/u;
-  const label = '(?:DATA|TERMIN|GODZINA|GODZINY|GODZ\\.|MIEJSCE|GDZIE|LOKALIZACJA|NAZWA WYDARZENIA|WSTĘP|WPISOWE|ORGANIZATOR(?:ZY)?|BILETY|CENA|CENY|ZAPISY|REZERWACJA|SPRZEDAŻ|ADRES|KONTAKT|TELEFON|E-MAIL|EMAIL|STRONA|PATRONAT|PATRONI(?: MEDIALNI)?|PARTNER(?:ZY)?(?: MEDIALNI)?|SCENARIUSZ(?: I REŻYSERIA)?|REŻYSERIA|OBSADA|W OBSADZIE|ZESPÓŁ INSTRUMENTALNY|KATEGORIA WIEKOWA|CZAS TRWANIA|PRODUKCJA|WERSJA JĘZYKOWA|SCENOGRAFIA|MUZYKA|KOSTIUMY|ONLINE|STACJONARNIE|DOSTĘPNE BILETY|INFORMACJE O FILMIE|TWÓRCY|ILUSTRACJA)';
+  const label = '(?:DATA|TERMIN|GODZINA|GODZINY|GODZ\\.|MIEJSCE|GDZIE|LOKALIZACJA|WSTĘP|WPISOWE|ORGANIZATOR(?:ZY)?|BILETY|CENA|CENY|ZAPISY|REZERWACJA|SPRZEDAŻ|ADRES|KONTAKT|TELEFON|E-MAIL|EMAIL|STRONA|PATRONAT|PATRONI(?: MEDIALNI)?|PARTNER(?:ZY)?(?: MEDIALNI)?|SCENARIUSZ(?: I REŻYSERIA)?|REŻYSERIA|OBSADA|W OBSADZIE|ZESPÓŁ INSTRUMENTALNY|KATEGORIA WIEKOWA|CZAS TRWANIA|PRODUKCJA|WERSJA JĘZYKOWA|SCENOGRAFIA|MUZYKA|KOSTIUMY|ONLINE|STACJONARNIE|DOSTĘPNE BILETY|INFORMACJE O FILMIE|TWÓRCY|ILUSTRACJA)';
   const keyLine = new RegExp(`^(${label})\\s*[:–—-]\\s*(.*)$`, 'iu');
+  const redundantNameLabel = /^NAZWA WYDARZENIA\s*[:–—-]\s*/iu;
   const inlineLabel = new RegExp(`(^|\\s)(${label})(:)`, 'giu');
   const bulletMarker = /^[-–—*•▪◦●]\s+/u;
   const numberedMarker = /^\d+[.)]\s+/u;
-  const formatInline = (value) => esc(value).replace(inlineLabel, '$1<strong>$2$3</strong>');
+  const emphasisTerms = eventEmphasisTerms(event)
+    .sort((a, b) => b.length - a.length)
+    .map((term) => escapeRegExp(esc(term)));
+  const entityPattern = emphasisTerms.length
+    ? new RegExp(`(^|[^\\p{L}\\p{N}_./-])(${emphasisTerms.join('|')})(?=$|[^\\p{L}\\p{N}_./-])`, 'giu')
+    : null;
+  const timePattern = /(^|[^\p{L}\p{N}])((?:o\s+)?godz\.?\s*)?((?:[01]?\d|2[0-3])[:.][0-5]\d(?:\s*[-–—]\s*(?:[01]?\d|2[0-3])[:.][0-5]\d)?)(?=$|[^\p{L}\p{N}])/giu;
+  const formatInline = (value) => {
+    let formatted = esc(value);
+    if (entityPattern) formatted = formatted.replace(entityPattern, '$1<strong>$2</strong>');
+    formatted = formatted.replace(timePattern, '$1<strong>$2$3</strong>');
+    return formatted.replace(inlineLabel, '$1<strong>$2$3</strong>');
+  };
   const isHeading = (line) => {
     if (line.length > 96 || line.includes(':')) return false;
     const emoji = hasEmoji.test(line);
@@ -145,7 +187,7 @@ function editorialParagraphs(text) {
   const stripMarker = (line) => line.replace(bulletMarker, '').replace(numberedMarker, '');
 
   const renderBlock = (block) => {
-    const lines = block.split('\n').map((line) => line.trim()).filter(Boolean);
+    const lines = block.split('\n').map((line) => line.trim().replace(redundantNameLabel, '')).filter(Boolean);
     if (lines.length === 1) {
       const line = lines[0];
       // Etykieta „Opis wydarzenia” powtarza nagłówek sekcji — pomijamy ją.
@@ -237,20 +279,20 @@ function renderDetail(event) {
   const detailsText = approvedText || (relatedNews?.body || []).join('\n\n');
   const intro = event.shortDescription || event.description || '';
   const aboutText = event.description && event.description !== intro ? event.description : '';
-  const about = aboutText ? `<div class="simple-detail__info-lead">${editorialParagraphs(aboutText)}</div>` : '';
-  const sourceDetails = detailsText ? `<div class="simple-detail__info-body">${editorialParagraphs(detailsText)}</div>` : '';
+  const about = aboutText ? `<div class="simple-detail__info-lead">${editorialParagraphs(aboutText, event)}</div>` : '';
+  const sourceDetails = detailsText ? `<div class="simple-detail__info-body">${editorialParagraphs(detailsText, event)}</div>` : '';
   const info = about || sourceDetails
-    ? `<section class="simple-detail__story simple-detail__story--source simple-detail__story--info" aria-labelledby="eventInfoTitle"><h2 id="eventInfoTitle"><span aria-hidden="true">✧</span> info</h2>${about}${sourceDetails}</section>`
+    ? `<section class="simple-detail__story simple-detail__story--source simple-detail__story--info" aria-labelledby="eventInfoTitle"><h2 id="eventInfoTitle"><span class="simple-detail__section-icon simple-detail__section-icon--info">${eventIcon('info')}</span> info</h2>${about}${sourceDetails}</section>`
     : '';
   const startDate = event.startDate ? formatDate(event.startDate, 'long') : 'Termin niepodany';
   const timeRange = event.startTime ? `${formatTime(event.startTime)}${event.endTime ? `–${formatTime(event.endTime)}` : ''}` : '';
   const facts = [
-    { icon: '📅', label: 'Data', value: startDate },
-    timeRange ? { icon: '🕒', label: 'Godzina', value: timeRange } : null,
-    { icon: '📍', label: 'Miejsce', value: event.venue || 'Nie podano' },
-    { icon: '⌖', label: 'Gdzie', value: [event.address, event.city].filter(Boolean).join(', ') || 'Nie podano' },
-    { icon: '🎟️', label: 'Wstęp', value: price },
-    event.organizer ? { icon: '🏛️', label: 'Organizator', value: event.organizer } : null,
+    { icon: 'calendar', label: 'Data', value: startDate },
+    timeRange ? { icon: 'clock', label: 'Godzina', value: timeRange } : null,
+    { icon: 'pin', label: 'Miejsce', value: event.venue || 'Nie podano' },
+    { icon: 'map', label: 'Gdzie', value: [event.address, event.city].filter(Boolean).join(', ') || 'Nie podano' },
+    { icon: 'ticket', label: 'Wstęp', value: price },
+    event.organizer ? { icon: 'building', label: 'Organizator', value: event.organizer } : null,
   ].filter(Boolean);
   const sourceNotice = event.sourceUrl ? `<p class="simple-detail__source-note">Szczegóły i ewentualne zmiany sprawdź u organizatora: <a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceName || 'oficjalne źródło')} ↗</a>.</p>` : '';
   const mediaCaption = detailImage ? `<figcaption>Grafika wydarzenia${event.sourceName ? ` · ${esc(event.sourceName)}` : ''}</figcaption>` : '';
@@ -262,14 +304,13 @@ function renderDetail(event) {
   main.innerHTML = `<article class="simple-detail">
       <div class="simple-detail__content simple-detail__article">
         <header class="simple-detail__header">
-          <p class="simple-eyebrow"><span aria-hidden="true">✦</span> ${esc(event.categoryMeta?.label || 'Wydarzenie')} · ${esc(event.city || '')}</p>
-          <p class="simple-detail__title-label">Nazwa wydarzenia</p>
+          <p class="simple-eyebrow">${eventIcon('sparkle')}<span>${esc(event.categoryMeta?.label || 'Wydarzenie')} · ${esc(event.city || '')}</span></p>
           <h1>${esc(event.title)}</h1>
           ${intro ? `<p class="simple-detail__intro">${esc(intro)}</p>` : ''}
         </header>
         <figure class="simple-detail__article-media">${hero}${mediaCaption}</figure>
         <div class="simple-detail__article-body">
-          <dl class="simple-detail__facts">${facts.map((fact) => `<div><dt><span aria-hidden="true">${fact.icon}</span>${esc(fact.label)}</dt><dd>${esc(fact.value)}</dd></div>`).join('')}</dl>
+          <dl class="simple-detail__facts">${facts.map((fact) => `<div class="simple-detail__fact simple-detail__fact--${fact.icon}"><dt><span class="simple-detail__fact-icon">${eventIcon(fact.icon)}</span><span>${esc(fact.label)}</span></dt><dd>${esc(fact.value)}</dd></div>`).join('')}</dl>
           ${info}
           ${sourceNotice}
           <div class="simple-detail__actions">
@@ -286,7 +327,7 @@ function renderDetail(event) {
           </div>
         </div>
       </div>
-      ${gallery ? `<section class="simple-detail__gallery-block" aria-label="Galeria zdjęć"><h2><span aria-hidden="true">▧</span> Zdjęcia z wydarzenia</h2><div class="simple-detail__gallery">${gallery}</div></section>` : ''}
+      ${gallery ? `<section class="simple-detail__gallery-block" aria-label="Galeria zdjęć"><h2><span class="simple-detail__section-icon simple-detail__section-icon--image">${eventIcon('image')}</span> Zdjęcia z wydarzenia</h2><div class="simple-detail__gallery">${gallery}</div></section>` : ''}
     </article>`;
   main.querySelector('[data-share-instagram]')?.addEventListener('click', async () => {
     const status = main.querySelector('[data-share-status]');

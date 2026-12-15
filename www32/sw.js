@@ -10,7 +10,7 @@ const CORE_FILES = [
   './assets/vendor/lenis.min.js', './assets/vendor/leaflet/leaflet.js', './assets/vendor/leaflet/leaflet.css',
   './assets/vendor/leaflet/images/layers.png', './assets/vendor/leaflet/images/layers-2x.png',
   './assets/vendor/leaflet/images/marker-icon.png', './assets/vendor/leaflet/images/marker-icon-2x.png', './assets/vendor/leaflet/images/marker-shadow.png',
-  './css/base.css', './css/calendar.css', './css/components.css', './css/fonts.css', './css/layouts.css', './css/map.css', './css/pages.css', './css/responsive.css', './css/tokens.css', './css/views.css', './css/features.css', './css/simple.css',
+  './css/base.css', './css/calendar.css', './css/components.css', './css/fonts.css', './css/layouts.css', './css/map.css', './css/pages.css', './css/responsive.css', './css/tokens.css', './css/views.css', './css/features.css', './css/simple.css', './assets/icons/event-icons.svg',
   './js/app.js', './js/simple.js',
   './js/components/calendar.js', './js/components/cards.js', './js/components/customizer.js', './js/components/filters.js', './js/components/footer.js', './js/components/header.js', './js/components/lightbox.js', './js/components/map.js', './js/components/pagehead.js', './js/components/searchbar.js', './js/components/share.js', './js/components/toast.js',
   './js/core/calendar-export.js', './js/core/data.js', './js/core/dom.js', './js/core/format.js', './js/core/freshness.js', './js/core/i18n.js', './js/core/icons.js', './js/core/motion.js', './js/core/notifications.js', './js/core/router.js', './js/core/store.js',

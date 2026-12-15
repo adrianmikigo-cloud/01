@@ -11,6 +11,7 @@ const header = await readFile(new URL('../js/components/header.js', import.meta.
 const serviceWorker = await readFile(new URL('../sw.js', import.meta.url), 'utf8');
 const catalog = JSON.parse(await readFile(new URL('../data/events.json', import.meta.url), 'utf8'));
 const polishLocale = await readFile(new URL('../assets/vendor/fullcalendar/pl.global.min.js', import.meta.url), 'utf8');
+const eventIcons = await readFile(new URL('../assets/icons/event-icons.svg', import.meta.url), 'utf8');
 
 assert.match(html, /matchMedia\('\(max-width: 720px\)'\)\.matches\s*;[\s\S]*?mobile\s*\?\s*'mobile'/, 'the mobile layout is selected automatically before first paint');
 assert.match(html, /data-view-choice="cards"/);
@@ -61,7 +62,14 @@ assert.match(css, /--simple-green: #2858e8/, 'the refreshed page uses the refere
 assert.match(css, /simple-hero h1 span \{[\s\S]*?linear-gradient\(100deg, #235de9[\s\S]*?background-clip: text/s, 'the main hero uses the blue-to-violet display accent');
 assert.match(css, /simple-detail__facts dt \{[^}]*font-weight: 900/s, 'important event labels are printed in bold uppercase');
 assert.match(css, /@media print/, 'event details have a clean print stylesheet');
-assert.match(script, /NAZWA WYDARZENIA/, 'event title gets a clear editorial label');
+assert.doesNotMatch(script, /class="simple-detail__title-label"/, 'the redundant event-name label is removed from the detail view');
+assert.match(script, /redundantNameLabel/, 'a legacy source-text name label is also removed');
+for (const name of ['calendar', 'clock', 'pin', 'map', 'ticket', 'building', 'info', 'image', 'sparkle']) {
+  assert.match(eventIcons, new RegExp(`id="${name}"`), `the pastel icon pack contains the ${name} icon`);
+}
+assert.match(html, /assets\/icons\/event-icons\.svg/, 'the simple page preloads the icon pack');
+assert.match(script, /assets\/icons\/event-icons\.svg#/, 'the detail view renders icons from the SVG pack');
+assert.match(css, /simple-detail__fact--calendar/, 'fact icons have larger pastel badges');
 assert.match(home, /location\.replace\('prosty\.html'\)/, 'the Pages home opens the simplified version automatically on phones');
 assert.match(header, /assetRoot\(\)\}prosty\.html/, 'desktop site navigation links to the simplified page');
 assert.match(serviceWorker, /kl-www32-v18/);
@@ -180,8 +188,10 @@ try {
   assert.ok(kayahDetail.querySelector('.simple-detail__story--info'), 'the editorial description and full source text share one info section');
   assert.doesNotMatch(kayahText, /O wydarzeniu|Pełne informacje/, 'the old duplicate section labels are removed');
   assert.equal(kayahDetail.querySelector('details'), null, 'event information is visible without a collapsed text disclosure');
-  assert.ok(kayahDetail.querySelector('.simple-detail__facts dt span'), 'event facts use consistent icons');
-  assert.ok(kayahDetail.querySelector('.simple-detail__title-label'), 'the event name is clearly identified');
+  assert.ok(kayahDetail.querySelector('.simple-detail__facts dt svg.simple-icon'), 'event facts use the new SVG icon pack');
+  assert.ok(kayahDetail.querySelector('.simple-detail__fact--clock'), 'hours have a dedicated icon and emphasized value');
+  assert.ok(kayahDetail.querySelector('.simple-detail__fact--pin'), 'venues have a dedicated icon and emphasized value');
+  assert.equal(kayahDetail.querySelector('.simple-detail__title-label'), null, 'the NAZWA WYDARZENIA label is gone');
   assert.ok([...kayahDetail.querySelectorAll('.simple-detail__facts dt')].some((label) => label.textContent.includes('Data')), 'date is clearly labeled');
   assert.ok([...kayahDetail.querySelectorAll('.simple-detail__facts dt')].some((label) => label.textContent.includes('Gdzie')), 'location is clearly labeled');
 
@@ -197,6 +207,9 @@ try {
   assert.ok(info.querySelector('h3'), 'article subheadings are formatted as headings');
   assert.ok(info.querySelector('.simple-detail__fact-list'), 'date, place and ticket lines are formatted as a fact list');
   assert.ok(info.querySelector('strong'), 'important labels are bold in the article');
+  const boldText = [...info.querySelectorAll('strong')].map((node) => node.textContent);
+  assert.ok(boldText.some((value) => /Staszek z Gór/i.test(value)), 'performer names are bold in the article');
+  assert.ok(boldText.some((value) => /18:00/.test(value)), 'event hours are bold in the article');
   assert.equal(staszekDetail.querySelectorAll('.simple-detail__story').length, 1, 'there is only one article-text section');
   const share = staszekDetail.querySelector('.simple-detail__share');
   assert.ok(share, 'the event has share controls');
