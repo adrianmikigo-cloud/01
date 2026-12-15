@@ -47,8 +47,10 @@ assert.ok(groups.size > 100, 'stress-test the actual review queue, not just a sy
 // because each section started its radio indices from zero.
 const eventId = 'delulu-spektakl-teatru-naturalnie-w-tczewie-2026';
 const approved = bodies['source-event-media.json'].events[eventId];
-const pending = bodies['source-event-media-review.json'].events[eventId].images.find(url => ![...approved.images, ...(approved.placeImages || [])].includes(url));
-assert.ok(pending && approved.images.length && approved.placeImages.length, 'fixture has all three photo sections');
+const pending = 'https://kociewie24.eu/wp-content/uploads/2026/12/pending-review-fixture.jpg';
+bodies['source-event-media-review.json'].events[eventId] = { sourceUrl: approved.sourceUrl, images: [pending] };
+({ document, window } = await loadPage());
+assert.ok(approved.images.length && approved.placeImages.length, 'fixture has all three photo sections');
 assert.ok(select(document, eventId, approved.images[0], 'event').hasAttribute('checked'), 'published gallery photo defaults to event');
 assert.ok(select(document, eventId, approved.placeImages[0], 'place').hasAttribute('checked'), 'published place photo defaults to place');
 let control = select(document, eventId, pending, 'place');
