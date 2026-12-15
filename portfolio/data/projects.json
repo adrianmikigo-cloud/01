@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T16:43:30.744Z",
+  "generatedAt": "2026-12-15T17:49:54.006Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7264,15 +7264,15 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "113 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "61 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 653,
-          "sizeKB": 78187,
+          "fileCount": 644,
+          "sizeKB": 71528,
           "children": [
             "IMAGE_VARIANTS.md",
             "covers",
@@ -7304,7 +7304,7 @@
           "name": "data/",
           "type": "dir",
           "fileCount": 14,
-          "sizeKB": 541,
+          "sizeKB": 341,
           "children": [
             "boards.json",
             "categories.json",
@@ -7320,7 +7320,7 @@
           "name": "docs/",
           "type": "dir",
           "fileCount": 2,
-          "sizeKB": 15,
+          "sizeKB": 16,
           "children": [
             "BOARDS.md",
             "DATA_SOURCES.md"
@@ -7345,7 +7345,7 @@
           "name": "scripts/",
           "type": "dir",
           "fileCount": 42,
-          "sizeKB": 270,
+          "sizeKB": 275,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7360,17 +7360,17 @@
         {
           "name": "wydarzenia/",
           "type": "dir",
-          "fileCount": 103,
-          "sizeKB": 733,
+          "fileCount": 51,
+          "sizeKB": 356,
           "children": [
             "10-tenorow-z-milosci-do-kobiet-tczew-2027.html",
-            "20-urodziny-kulturalni-czarna-woda-2026.html",
-            "34-bieg-kociewski-z-polpharma-starogard-2026.html",
             "35-final-wosp-w-pelplinie-2027.html",
-            "aktywni-dla-stasia-kleszczewo-koscierskie-2026.html",
             "byc-kobieta-spektakl-sck-starogard-2027.html",
-            "charytatywne-motomikolajki-starogard-2026.html",
-            "cysterski-jarmark-bozonarodzeniowy-pelplin-2026.html"
+            "delulu-spektakl-teatru-naturalnie-w-tczewie-2026.html",
+            "dzentelmeni-polskiej-piosenki-swiecie-2027.html",
+            "filmowe-soboty-w-bibliotece-grudzien-2026.html",
+            "fleak-futrzak-i-ja-poranek-filmowy-tczew-2027.html",
+            "grazyna-brodzinska-i-jakub-milewski-rewelacja-miesiaca-tczew-2027.html"
           ]
         },
         {
@@ -7426,7 +7426,7 @@
         {
           "name": "sitemap.xml",
           "type": "file",
-          "sizeKB": 48
+          "sizeKB": 24
         },
         {
           "name": "source-media-review.html",
@@ -7450,19 +7450,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 113,
+        "htmlFiles": 61,
         "cssFiles": 15,
         "jsFiles": 82,
         "jsonFiles": 14,
-        "totalFiles": 889,
-        "totalSizeKB": 80784,
-        "subpages": 113
+        "totalFiles": 828,
+        "totalSizeKB": 73529,
+        "subpages": 61
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-15T16:41:46Z"
+      "lastUpdated": "2026-12-15T17:48:46Z"
     },
     {
       "folder": "www33",
