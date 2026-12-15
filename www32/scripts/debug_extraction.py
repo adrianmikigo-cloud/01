@@ -101,7 +101,9 @@ def peripheral_reason_within(node, root):
     Production checks every ancestor, so a site-wide body class such as
     ``wp-custom-logo`` can incorrectly reject every article paragraph.
     """
-    for element in node.xpath('ancestor-or-self::*'):
+    ancestors = list(node.xpath('ancestor-or-self::*'))
+    depth = len(root.xpath('ancestor-or-self::*'))
+    for element in (ancestors[depth - 1:] if depth else []):
         tag = str(getattr(element, 'tag', '') or '').lower()
         if tag in PERIPHERAL_TAGS:
             return f'tag:{tag}'
@@ -112,8 +114,6 @@ def peripheral_reason_within(node, root):
         match = PERIPHERAL_LABEL.search(label)
         if match:
             return f'label:{match.group(0)}:{label[:100]}'
-        if element == root:
-            break
     return ''
 
 
@@ -211,6 +211,8 @@ def inspect(event, source, client):
         'headings': [line for line in description.split('\n\n') if len(line) < 130][:35],
         'text': description,
     }
+    body_node = first(page, 'body')
+    record['bodyClass'] = body_node.attrib.get('class', '') if body_node else ''
     record['jsonLdDescriptionCharacters'] = len(clean(' '.join(
         str((script.text or '')) for script in page.css('script[type="application/ld+json"]')
     )))
@@ -243,6 +245,8 @@ def inspect(event, source, client):
                 html = getattr(node, 'html_content', '') or getattr(node, 'html', '')
                 scopes[-1]['htmlSample'] = str(html)[:20000]
     record['chosenScope'] = chosen_selector
+    record['chosenScopePath'] = node_path(chosen) if chosen else node_path(page)
+    record['chosenScopeCharacters'] = len(text(scope)) if scope else 0
     record['scopes'] = scopes
     record['directText'] = direct_text_report(chosen, description)
 

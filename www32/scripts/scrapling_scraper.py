@@ -96,7 +96,7 @@ def is_peripheral(node, boundary=None):
     ancestors = list(node.xpath('ancestor-or-self::*'))
     if boundary is not None:
         depth = len(boundary.xpath('ancestor-or-self::*'))
-        ancestors = ancestors[-depth:] if depth else []
+        ancestors = ancestors[depth - 1:] if depth else []
     for element in ancestors:
         tag = str(getattr(element, 'tag', '') or '').lower()
         if tag in PERIPHERAL_TAGS:
