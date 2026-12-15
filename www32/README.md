@@ -19,6 +19,37 @@ python3 -m http.server 8000
 Nie otwieraj `index.html` bezpośrednio z dysku (`file://`) — przeglądarka zablokuje
 `fetch` plików JSON.
 
+## Prosty widok i FullCalendar
+
+`prosty.html` jest uproszczonym katalogiem wydarzeń. Adres
+`prosty.html?section=kalendarz` otwiera interaktywny kalendarz imprez oparty na
+lokalnie dołączonym **FullCalendar 6.1.22** (miesiąc / tydzień / lista, polska
+lokalizacja, filtry kategorii, miejscowości i wyszukiwarka). Kliknięcie wpisu
+prowadzi do `prosty.html?event=<slug>`. Biblioteka i polski plik locale znajdują się
+w `assets/vendor/fullcalendar/`, więc kalendarz nie zależy od zewnętrznego CDN i
+jest buforowany przez service workera.
+
+## Osobna akceptacja treści i multimediów
+
+`zatwierdzanie.html` jest samodzielną, nieindeksowaną kolejką akceptacji opartą na
+`data/events.json`. Dla każdego z 103 wydarzeń pozwala osobno ocenić:
+
+- **treść** — tytuł, krótki opis i pełny opis,
+- **multimedia** — grafikę główną oraz każdy plik galerii (także odrzucić pojedynczy plik),
+- **dane i linki** — termin, miejsce, kategorie, organizatora, źródło i bilety.
+
+Kolejka ma wyszukiwarkę, filtry statusów, sortowanie, liczniki postępu, uwagi
+redakcyjne oraz eksport JSON. Decyzje są przypisane do wersji sprawdzanych pól:
+po zmianie opisu, danych albo pliku w `events.json` poprzednia decyzja staje się
+**nieaktualna** i wymaga ponownego sprawdzenia. Zmiany i uwagi zapisują się w
+`localStorage` pod kluczem `kociewie.content-approval.v1`.
+
+Eksport `kociewie-content-approval-v1` ma zawsze `autoPublish: false`. Jest
+raportem do ręcznej weryfikacji, a nie mechanizmem publikacji — nie nadpisuje
+`data/events.json`. Strona nie ma logowania, więc nie należy traktować jej jako
+zabezpieczonego panelu administracyjnego. Edycja robocza pozostaje w
+`prosty-admin.html`, a przegląd kandydatów ze źródeł w `event-review.html`.
+
 ## Struktura
 
 ```

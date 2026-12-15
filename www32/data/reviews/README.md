@@ -14,6 +14,13 @@ Obecne zbiory:
   `star-wars-x-wing-gra-figurkowo-planszowa-swiecie-2026`,
   `wigilijne-spotkanie-tczewian-tczew-2026`); `autoPublish: false`.
 
+Raporty z osobnej strony `zatwierdzanie.html` używają formatu
+`kociewie-content-approval-v1`. Zawierają decyzje dla treści, danych i
+multimediów oraz statusy `pending`, `approved`, `changes`, `rejected` i
+`outdated`. Status `outdated` oznacza, że katalog zmienił się po decyzji —
+takiego wpisu nie wolno publikować bez ponownej akceptacji. Eksport również
+ma `autoPublish: false` i wymaga ręcznego zastosowania.
+
 ## Jak zastosować
 1. Sprawdzić każdą zmianę względem `data/events.json` (3 pozycje z tego zbioru już
    są na liście i mają identyczne pola — jedyną różnicą są decyzje zdjęć).

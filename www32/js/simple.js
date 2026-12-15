@@ -1,5 +1,5 @@
 import { loadData, baseEvents, categories, locations, news, getState } from './core/data.js';
-import { formatDate, formatTime, todayISO } from './core/format.js';
+import { formatDate, formatTime, pluralPl, todayISO, addDays } from './core/format.js';
 import { esc } from './core/dom.js';
 import { picture, approvedEventThumbnail } from './components/cards.js';
 
@@ -210,19 +210,167 @@ function renderLocationsPage(showMap = false) {
 }
 
 function renderCalendarPage(month = todayISO().slice(0, 7)) {
-  const monthEvents = events.filter((event) => event.startDate?.slice(0, 7) === month).sort((a, b) => a.startDate.localeCompare(b.startDate) || a.title.localeCompare(b.title, 'pl'));
-  const dayGroups = new Map();
-  monthEvents.forEach((event) => dayGroups.set(event.startDate, [...(dayGroups.get(event.startDate) || []), event]));
-  const days = [...dayGroups.entries()].map(([date, dayEvents]) => `<section class="agenda-day"><h2>${esc(formatDate(date, 'long'))}<span>${dayEvents.length} ${dayEvents.length === 1 ? 'wydarzenie' : 'wydarzeń'}</span></h2><div class="event-grid">${dayEvents.map(cardMarkup).join('')}</div></section>`).join('');
-  document.querySelector('#main').innerHTML = `<div class="simple-subpage">${subpageHeader('Planer', 'Kalendarz wydarzeń', 'Przeglądaj wydarzenia miesiąc po miesiącu. Wybierz dowolny wpis, aby przejść do prostych szczegółów.')}
-    <div class="simple-calendar-controls"><button type="button" data-month-step="-1" aria-label="Poprzedni miesiąc">←</button><label for="simpleMonth">Miesiąc</label><input id="simpleMonth" type="month" value="${esc(month)}"><button type="button" data-month-step="1" aria-label="Następny miesiąc">→</button></div>
-    ${days ? `<div class="agenda-list">${days}</div>` : '<div class="simple-empty">W tym miesiącu nie ma wydarzeń w katalogu. Wybierz inny miesiąc.</div>'}</div>`;
-  document.querySelector('#simpleMonth')?.addEventListener('change', (event) => renderCalendarPage(event.target.value));
-  document.querySelectorAll('[data-month-step]').forEach((button) => button.addEventListener('click', () => {
-    const [year, number] = month.split('-').map(Number);
-    const date = new Date(Date.UTC(year, number - 1 + Number(button.dataset.monthStep), 1));
-    renderCalendarPage(`${date.getUTCFullYear()}-${String(date.getUTCMonth() + 1).padStart(2, '0')}`);
-  }));
+  document.querySelector('.simple-header__calendar')?.setAttribute('aria-current', 'page');
+  const safeMonth = /^\d{4}-\d{2}$/.test(month) ? month : todayISO().slice(0, 7);
+  const params = new URLSearchParams(location.search);
+  const requestedCategory = params.get('category') || 'all';
+  const activeCalendarCategory = requestedCategory === 'all' || categories().some((category) => category.id === requestedCategory) ? requestedCategory : 'all';
+  const requestedLocation = params.get('location') || 'all';
+  const activeCalendarLocation = requestedLocation === 'all' || locations().some((item) => item.id === requestedLocation) ? requestedLocation : 'all';
+  const query = params.get('q') || '';
+  const categoryOptions = [{ id: 'all', label: 'Wszystkie kategorie' }, ...categories()].map((category) =>
+    `<option value="${esc(category.id)}"${category.id === activeCalendarCategory ? ' selected' : ''}>${esc(category.label)}</option>`).join('');
+  const locationOptions = [{ id: 'all', name: 'Całe Kociewie' }, ...locations()].map((item) =>
+    `<option value="${esc(item.id)}"${item.id === activeCalendarLocation ? ' selected' : ''}>${esc(item.name)}</option>`).join('');
+
+  document.querySelector('#main').innerHTML = `<div class="simple-subpage simple-calendar-page">
+    ${subpageHeader('Planer', 'Kalendarz wydarzeń', 'Miesiąc, tydzień albo lista — wszystkie imprezy z prostego katalogu w jednym kalendarzu. Kliknij wydarzenie, aby zobaczyć szczegóły.')}
+    <section class="calendar-panel" aria-label="Kalendarz imprez">
+      <div class="calendar-filters">
+        <label class="search-box calendar-filters__search" for="calendarSearch">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+          <input id="calendarSearch" type="search" placeholder="Szukaj imprezy lub miejscowości" autocomplete="off" value="${esc(query)}">
+        </label>
+        <label class="calendar-filters__select"><span class="visually-hidden">Kategoria</span>
+          <select id="calendarCategory" aria-label="Filtruj kalendarz po kategorii">${categoryOptions}</select>
+        </label>
+        <label class="calendar-filters__select"><span class="visually-hidden">Miejscowość</span>
+          <select id="calendarLocation" aria-label="Filtruj kalendarz po miejscowości">${locationOptions}</select>
+        </label>
+      </div>
+      <div class="calendar-results-head">
+        <p id="calendarResultsCount" aria-live="polite">Wczytywanie wydarzeń…</p>
+        <a href="prosty.html?section=wydarzenia">Wróć do listy ↗</a>
+      </div>
+      <div class="fullcalendar" id="fullCalendar"></div>
+    </section>
+  </div>`;
+
+  const mount = document.querySelector('#fullCalendar');
+  const CalendarClass = window.FullCalendar?.Calendar;
+  if (!CalendarClass) {
+    mount.innerHTML = '<div class="simple-empty">Nie udało się uruchomić kalendarza. <a href="prosty.html?section=wydarzenia">Przejdź do listy wydarzeń</a>.</div>';
+    return;
+  }
+
+  const searchField = document.querySelector('#calendarSearch');
+  const categoryField = document.querySelector('#calendarCategory');
+  const locationField = document.querySelector('#calendarLocation');
+  const countLabel = document.querySelector('#calendarResultsCount');
+  const isMobile = mobileQuery.matches;
+
+  const fold = (value) => String(value || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').toLocaleLowerCase('pl');
+  const textColour = (hex) => {
+    const match = String(hex || '').match(/^#([0-9a-f]{6})$/i);
+    if (!match) return '#ffffff';
+    const value = Number.parseInt(match[1], 16);
+    const red = (value >> 16) & 255;
+    const green = (value >> 8) & 255;
+    const blue = value & 255;
+    return (red * 0.299 + green * 0.587 + blue * 0.114) > 165 ? '#111827' : '#ffffff';
+  };
+  const asCalendarEvent = (event) => {
+    const allDay = !event.startTime;
+    const endDate = event.endDate || event.startDate;
+    let end;
+    if (allDay && endDate > event.startDate) end = addDays(endDate, 1);
+    if (!allDay && event.endTime) {
+      const eventEnd = endDate === event.startDate && event.endTime <= event.startTime ? addDays(endDate, 1) : endDate;
+      end = `${eventEnd}T${event.endTime}`;
+    }
+    const colour = event.categoryMeta?.color || '#2858e8';
+    return {
+      id: event.id,
+      title: event.title,
+      start: allDay ? event.startDate : `${event.startDate}T${event.startTime}`,
+      ...(end ? { end } : {}),
+      allDay,
+      backgroundColor: colour,
+      borderColor: colour,
+      textColor: textColour(colour),
+      extendedProps: {
+        slug: event.slug,
+        city: event.city,
+        venue: event.venue,
+        category: event.categoryMeta?.label || event.category,
+        categoryIds: [...new Set([event.category, ...(event.categories || []).map((item) => item?.id)].filter(Boolean))],
+      },
+    };
+  };
+  const filteredEvents = () => {
+    const search = fold(searchField.value.trim());
+    const category = categoryField.value;
+    const place = locationField.value;
+    return events
+      .filter((event) => event.startDate)
+      .filter((event) => category === 'all' || event.category === category || (event.categories || []).some((item) => item?.id === category))
+      .filter((event) => place === 'all' || event.locationId === place)
+      .filter((event) => !search || fold([event.title, event.city, event.venue, event.shortDescription, event.categoryMeta?.label].join(' ')).includes(search))
+      .sort((a, b) => a.startDate.localeCompare(b.startDate) || String(a.startTime || '99:99').localeCompare(String(b.startTime || '99:99')) || a.title.localeCompare(b.title, 'pl'));
+  };
+  const syncUrl = (date) => {
+    if (!window.history?.replaceState || !window.location?.href) return;
+    const url = new URL(window.location.href);
+    const viewDate = date || calendar?.getDate?.() || new Date(`${safeMonth}-01T12:00:00`);
+    url.searchParams.set('section', 'kalendarz');
+    url.searchParams.set('month', `${viewDate.getFullYear()}-${String(viewDate.getMonth() + 1).padStart(2, '0')}`);
+    for (const [key, field, fallback] of [['category', categoryField, 'all'], ['location', locationField, 'all'], ['q', searchField, '']]) {
+      if (field.value && field.value !== fallback) url.searchParams.set(key, field.value);
+      else url.searchParams.delete(key);
+    }
+    window.history.replaceState(null, '', `${url.pathname}${url.search}${url.hash}`);
+  };
+  const refreshEvents = () => {
+    const filtered = filteredEvents();
+    countLabel.textContent = `${filtered.length} ${pluralPl(filtered.length, 'wydarzenie', 'wydarzenia', 'wydarzeń')}`;
+    calendar.removeAllEvents();
+    calendar.addEventSource(filtered.map(asCalendarEvent));
+    syncUrl();
+  };
+
+  let calendar;
+  calendar = new CalendarClass(mount, {
+    locale: 'pl',
+    initialDate: `${safeMonth}-01`,
+    initialView: isMobile ? 'listMonth' : 'dayGridMonth',
+    headerToolbar: isMobile
+      ? { left: 'prev,next', center: 'title', right: 'today' }
+      : { left: 'prev,next today', center: 'title', right: 'dayGridMonth,timeGridWeek,listMonth' },
+    footerToolbar: isMobile ? { center: 'dayGridMonth,timeGridWeek,listMonth' } : false,
+    buttonText: { today: 'Dziś' },
+    views: {
+      dayGridMonth: { buttonText: 'Miesiąc' },
+      timeGridWeek: { buttonText: 'Tydzień' },
+      listMonth: { buttonText: 'Lista' },
+    },
+    firstDay: 1,
+    height: 'auto',
+    fixedWeekCount: false,
+    dayMaxEvents: isMobile ? 2 : 3,
+    moreLinkClick: 'popover',
+    moreLinkText: (count) => `+${count} więcej`,
+    noEventsText: 'Brak wydarzeń w tym okresie.',
+    allDayText: 'cały dzień',
+    eventTimeFormat: { hour: '2-digit', minute: '2-digit', hour12: false },
+    displayEventEnd: true,
+    eventOrder: 'start,title',
+    events: filteredEvents().map(asCalendarEvent),
+    eventDidMount: (info) => {
+      const meta = info.event.extendedProps;
+      info.el.title = [info.event.title, info.timeText, meta.city, meta.venue].filter(Boolean).join('\n');
+    },
+    eventClick: (info) => {
+      info.jsEvent.preventDefault();
+      const slug = info.event.extendedProps.slug;
+      if (slug) window.location.href = `prosty.html?event=${encodeURIComponent(slug)}`;
+    },
+    datesSet: (info) => syncUrl(info.view.currentStart),
+  });
+  calendar.render();
+  countLabel.textContent = `${filteredEvents().length} ${pluralPl(filteredEvents().length, 'wydarzenie', 'wydarzenia', 'wydarzeń')}`;
+  searchField.addEventListener('input', refreshEvents);
+  categoryField.addEventListener('change', refreshEvents);
+  locationField.addEventListener('change', refreshEvents);
 }
 
 function renderNewsPage(newsId = '') {
@@ -347,7 +495,8 @@ window.addEventListener('resize', syncView, { passive: true });
 document.addEventListener('keydown', (event) => {
   if (event.key === '/' && !['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement?.tagName)) {
     event.preventDefault();
-    searchInput.focus();
+    const activeSearch = document.querySelector('#eventSearch') || document.querySelector('#calendarSearch');
+    activeSearch?.focus();
   }
 });
 
