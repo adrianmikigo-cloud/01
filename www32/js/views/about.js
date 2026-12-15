@@ -124,7 +124,7 @@ export function render(root, ctx) {
         <div>
           <span class="eyebrow">Przejrzystość</span>
           <h2>Wersja demonstracyjna danych</h2>
-          <p>Baza zawiera ${stats.upcoming} nadchodzących wydarzeń przeniesionych z wcześniejszych wersji portalu (${esc(config.dataUpdatedAt || '2026-12-01')}). To dane rzeczywiste, ale zamrożone — nie są odświeżane automatycznie. Archiwum i wydarzenia odwołane są oznaczone osobno.</p>
+          <p>Baza zawiera ${stats.upcoming} nadchodzących i trwających wydarzeń (migawka: ${esc(config.dataUpdatedAt || '2026-12-15')}). Treści i grafiki są odświeżane z oryginalnych stron wydarzeń, a nowe propozycje publikowane po akceptacji redakcyjnej. Zakończone wydarzenia są usuwane z aktywnego katalogu.</p>
         </div>
         <div class="callout__actions">
           <a class="btn btn--outline" href="${link('/zrodla')}">Źródła danych</a>
