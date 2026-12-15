@@ -1,42 +1,32 @@
-[2026-12-15 18:42:18] WARNING: Proxy 'None' failed (attempt 1) | Retrying in 1 seconds...
-[2026-12-15 18:42:39] ERROR: Failed after 2 attempts: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
-Traceback (most recent call last):
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/requests/session.py", line 1016, in _request_once
-    self._run_blocking(c.perform)
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/requests/session.py", line 621, in _run_blocking
-    return fn()
-           ^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/curl.py", line 633, in perform
-    self._check_error(ret, "perform")
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/curl.py", line 353, in _check_error
-    raise error
-curl_cffi.curl.CurlError: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
-
-The above exception was the direct cause of the following exception:
-
-Traceback (most recent call last):
-  File "/home/runner/work/01/01/www32/scripts/debug_extraction.py", line 308, in <module>
-    main()
-  File "/home/runner/work/01/01/www32/scripts/debug_extraction.py", line 291, in main
-    client.load_robots()
-  File "/home/runner/work/01/01/www32/scripts/scrapling_scraper.py", line 398, in load_robots
-    data, _ = self.get(urljoin(self.base, '/robots.txt'), 'robots')
-              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/home/runner/work/01/01/www32/scripts/scrapling_scraper.py", line 384, in get
-    response = Fetcher.get(url, timeout=20, retries=2, follow_redirects=False, impersonate=None,
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scrapling/fetchers/requests.py", line 33, in get
-    return __FetcherClientInstance__.get(url, **_merge_selector_config(cls, kwargs))
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scrapling/engines/static.py", line 342, in get
-    return self._make_request("GET", stealth=stealthy_headers, url=url, **kwargs)
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scrapling/engines/static.py", line 290, in _make_request
-    response = session.request(method, **request_args)
-               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/requests/session.py", line 1097, in request
-    return self._request_once(
-           ^^^^^^^^^^^^^^^^^^^
-  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/requests/session.py", line 1023, in _request_once
-    raise error(str(e), e.code, rsp) from e
-curl_cffi.requests.exceptions.Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+[2026-12-15 18:45:58] WARNING: Proxy 'None' failed (attempt 1) | Retrying in 1 seconds...
+[2026-12-15 18:46:19] ERROR: Failed after 2 attempts: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Skipping source after robots error kociewie24 Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+[2026-12-15 18:46:20] INFO: Fetched (200) <GET https://czarna-woda.pl/robots.txt> (referer: None)
+Inspecting koncert-swiateczny-w-czarnej-wodzie-2026
+[2026-12-15 18:46:21] INFO: Fetched (200) <GET https://czarna-woda.pl/wydarzenia/9850/koncert-swiateczny-27-grudnia-2026od-1700-do-1900> (referer: None)
+[2026-12-15 18:46:22] INFO: Fetched (200) <GET https://mok.pelplin.pl/robots.txt> (referer: None)
+Inspecting orszak-trzech-kroli-2027-pelplin
+[2026-12-15 18:46:23] INFO: Fetched (200) <GET https://mok.pelplin.pl/wydarzenie-334-orszak_trzech_kroli_2027-szczegoly-10164.html> (referer: None)
+Inspecting 35-final-wosp-w-pelplinie-2027
+[2026-12-15 18:46:24] INFO: Fetched (200) <GET https://mok.pelplin.pl/aktualnosc-344-35_final_wosp_gramy_razem_w_pelplinie.html> (referer: None)
+[2026-12-15 18:46:44] WARNING: Proxy 'None' failed (attempt 1) | Retrying in 1 seconds...
+[2026-12-15 18:47:05] ERROR: Failed after 2 attempts: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Skipping source after robots error sck-starogard Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+[2026-12-15 18:47:05] INFO: Fetched (403) <GET https://biletyna.pl/robots.txt> (referer: None)
+Skipping source after robots error biletyna-starogard HTTP 403
+[2026-12-15 18:47:06] INFO: Fetched (403) <GET https://biletyna.pl/robots.txt> (referer: None)
+Skipping source after robots error biletyna-tczew HTTP 403
+[2026-12-15 18:47:06] INFO: Fetched (200) <GET https://ckswiecie.eu/robots.txt> (referer: None)
+Inspecting star-wars-x-wing-gra-figurkowo-planszowa-swiecie-2026
+[2026-12-15 18:47:08] INFO: Fetched (200) <GET https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-19/855-star-wars-x-wing-gra-figurko-planszowa> (referer: None)
+Inspecting niedziela-w-klimacie-gwiezdnych-wojen-planszowki-i-lego-swiecie-2026
+[2026-12-15 18:47:09] INFO: Fetched (200) <GET https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-20/856-niedziela-w-klimacie-gwiezdnych-wojen-gry-planszowe-i-klocki-lego-1> (referer: None)
+Inspecting od-biskupa-do-coca-coli-historia-swietego-mikolaja-swiecie-2026
+[2026-12-15 18:47:10] INFO: Fetched (200) <GET https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-20/854-niedzielne-wyklady-dla-milosnikow-historii-i-nie-tylko-od-biskupa-do-coca-coli-historia-swietego-mikolaja> (referer: None)
+Inspecting szalone-nozyczki-spektakl-komediowy-w-swieciu-swiecie-2027
+[2026-12-15 18:47:12] INFO: Fetched (200) <GET https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-10/860-spektakl-komediowy-szalone-nozyczki> (referer: None)
+Inspecting dzentelmeni-polskiej-piosenki-swiecie-2027
+[2026-12-15 18:47:13] INFO: Fetched (200) <GET https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-15/859-dzentelmeni-polskiej-piosenki> (referer: None)
+Inspecting koncert-wiedenski-johann-strauss-gala-w-swieciu-swiecie-2027
+[2026-12-15 18:47:15] INFO: Fetched (200) <GET https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-30/851-koncert-wiedenski-johann-strauss-gala> (referer: None)
+Wrote /home/runner/work/01/01/tmp/extraction-diagnostics.json records 9 skipped 4
