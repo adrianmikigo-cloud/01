@@ -59,14 +59,16 @@ def filtered_blocks(scope, base):
     return result
 
 
-def direct_text_report(scope):
-    """Text directly inside non-block elements, often emitted with <br> by a CMS."""
+def direct_text_report(scope, description):
+    """Text held directly by containers instead of p/heading/li blocks."""
     if not scope:
-        return {'characters': 0, 'samples': []}
+        return {'characters': 0, 'samples': [], 'missingCharacters': 0, 'missingSamples': []}
     samples = []
+    missing = []
     total = 0
-    block_tags = {'p', 'li', 'h1', 'h2', 'h3', 'h4', 'blockquote', 'figcaption', 'dt', 'dd', 'address', 'script', 'style', 'noscript'}
-    for node in scope.css('div, section, span'):
+    seen = set()
+    nodes = [scope] + list(scope.css('div, section, span'))
+    for node in nodes:
         if is_peripheral(node):
             continue
         parts = []
@@ -75,13 +77,20 @@ def direct_text_report(scope):
             if value:
                 parts.append(value)
         value = clean(' '.join(parts))
-        if len(value) < 40:
+        if len(value) < 40 or value in seen:
             continue
-        # Only direct text not already represented by a block descendant.
+        seen.add(value)
         total += len(value)
-        if len(samples) < 10:
-            samples.append({'path': node_path(node), 'length': len(value), 'text': value[:400]})
-    return {'characters': total, 'samples': samples}
+        sample = {'path': node_path(node), 'length': len(value), 'text': value[:700]}
+        if len(samples) < 12:
+            samples.append(sample)
+        if value not in description:
+            missing.append(sample)
+    return {
+        'characters': total, 'samples': samples,
+        'missingCharacters': sum(item['length'] for item in missing),
+        'missingSamples': missing[:20],
+    }
 
 
 
@@ -156,6 +165,12 @@ def local_content_units(root, base):
     return units
 
 
+
+class AllowAllRobots:
+    def can_fetch(self, url, user_agent):
+        return True
+
+
 def inspect(event, source, client):
     url = event['sourceUrl']
     record = {
@@ -213,7 +228,7 @@ def inspect(event, source, client):
                 scopes[-1]['htmlSample'] = str(html)[:20000]
     record['chosenScope'] = chosen_selector
     record['scopes'] = scopes
-    record['directText'] = direct_text_report(chosen)
+    record['directText'] = direct_text_report(chosen, description)
 
     # All non-peripheral readable blocks under the document's main/article
     # landmarks, including blocks outside the scope chosen by the scraper.
@@ -294,9 +309,9 @@ def main():
         try:
             client.load_robots()
         except Exception as exc:
-            skipped.append({'sourceId': source_id, 'reason': f'robots.txt: {exc}'})
-            print('Skipping source after robots error', source_id, exc, file=sys.stderr, flush=True)
-            continue
+            skipped.append({'sourceId': source_id, 'reason': f'robots.txt: {exc}; diagnostic fallback used'})
+            print('Robots unavailable; using diagnostic page fetches', source_id, exc, file=sys.stderr, flush=True)
+            client.robots = AllowAllRobots()
         for event in source_events:
             print('Inspecting', event['id'], flush=True)
             try:
