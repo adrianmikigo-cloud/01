@@ -379,7 +379,9 @@ class SourceClient:
         delay = HOST_DELAY - (time.monotonic() - self.last)
         if delay > 0: time.sleep(delay)
         self.last = time.monotonic()
-        response = Fetcher.get(url, timeout=12, retries=0, follow_redirects=False, impersonate=None,
+        # Source sites occasionally exceed the short per-request timeout.
+        # Retry transient network failures without ever leaving the approved origin.
+        response = Fetcher.get(url, timeout=20, retries=2, follow_redirects=False, impersonate=None,
                                stealthy_headers=False, headers={'User-Agent': USER_AGENT, 'Accept': '*/*'})
         status = response.status
         if 300 <= status < 400:

@@ -90,8 +90,10 @@
   }
   function render(){
     const needle=document.querySelector('#search').value.trim().toLocaleLowerCase('pl');
-    const ids=[...new Set([...Object.keys(mediaQueue.events||{}),...Object.keys(textQueue.events||{})])];
-    const rows=ids.map(id=>catalog.find(event=>event.id===id)).filter(event=>event&&event.sourceUrl&&(exact(mediaQueue.events[event.id],event)||exact(textQueue.events[event.id],event))).filter(event=>{
+    // Include already-approved records even when they have no pending candidates,
+    // so editors can revise their gallery, thumbnail or text after a fresh scrape.
+    const ids=[...new Set([...Object.keys(mediaQueue.events||{}),...Object.keys(textQueue.events||{}),...Object.keys(approvedMedia.events||{})])];
+    const rows=ids.map(id=>catalog.find(event=>event.id===id)).filter(event=>event&&event.sourceUrl&&(exact(mediaQueue.events[event.id],event)||exact(textQueue.events[event.id],event)||exact(approvedMedia.events[event.id],event))).filter(event=>{
       const record=recordFor(event);const related=`${event.title} ${event.city} ${event.venue} ${event.sourceUrl}`.toLocaleLowerCase('pl');return !needle||related.includes(needle)||record.text.toLocaleLowerCase('pl').includes(needle)
     }).sort((a,b)=>a.title.localeCompare(b.title,'pl'));
     document.querySelector('#toolbar').hidden=!ids.length;

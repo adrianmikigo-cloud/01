@@ -134,12 +134,12 @@ try {
   const allCalendarEvents = calendar.options.events.length;
   const categoryField = calendarPage.document.querySelector('#calendarCategory');
   categoryField.querySelectorAll('option').forEach((option) => {
-    if (option.getAttribute('value') === 'sport') option.setAttribute('selected', '');
+    if (option.getAttribute('value') === 'koncerty') option.setAttribute('selected', '');
     else option.removeAttribute('selected');
   });
   categoryField.dispatchEvent(new calendarPage.window.Event('change'));
   assert.ok(calendar.addedEvents.length > 0 && calendar.addedEvents.length < allCalendarEvents, 'category filters update FullCalendar events');
-  assert.ok(calendar.addedEvents.every((event) => event.extendedProps.categoryIds.includes('sport')), 'only events tagged with the selected category remain after filtering');
+  assert.ok(calendar.addedEvents.every((event) => event.extendedProps.categoryIds.includes('koncerty')), 'only events tagged with the selected category remain after filtering');
 
   const mobileCalendarPage = setupBrowser('?section=kalendarz');
   await import('../js/simple.js?fullcalendar-mobile-test');
