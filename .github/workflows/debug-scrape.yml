@@ -3,10 +3,13 @@ name: Debug scrape structure
 on:
   push:
     branches: [arena/03ab4c7e-01]
+    paths:
+      - .github/workflows/debug-scrape.yml
+      - www32/scripts/debug_extraction.py
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   inspect:
@@ -17,34 +20,11 @@ jobs:
         with:
           python-version: "3.11"
       - run: python -m pip install -r www32/scripts/scrapling-requirements.txt
-      - run: |
-          python - <<'PY'
-          from scrapling.fetchers import Fetcher
-          from scrapling.parser import Selector
-          urls = [
-            'https://sck.starogard.pl/wydarzenia/koncert-noworoczny/',
-            'https://sck.starogard.pl/wydarzenia/x-dobroczynny-bal-prezydencki/',
-            'https://biletyna.pl/kabaret/Kabaret-Neo-Nowka/IQ/Starogard-Gdanski',
-            'https://mok.pelplin.pl/aktualnosc-344-35_final_wosp_gramy_razem_w_pelplinie.html',
-            'https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-10/860-spektakl-komediowy-szalone-nozyczki',
-          ]
-          selectors = ['.entry-content','.event-description','.tribe-events-single-event-description','[itemprop="description"]','.post-content','.article-content','.event-content','article','main','#content']
-          for url in urls:
-            print('\n\n### URL', url, flush=True)
-            r = Fetcher.get(url, timeout=30, retries=1, follow_redirects=True, impersonate=None, stealthy_headers=False)
-            page = Selector(r.body, url=url)
-            for selector in selectors:
-              nodes = page.css(selector)
-              if not nodes: continue
-              print('SELECTOR', selector, 'COUNT', len(nodes))
-              for i,node in enumerate(nodes[:8]):
-                txt=' '.join(node.get_all_text(separator=' ').split())
-                print(' ',i,'len',len(txt),'class',node.attrib.get('class'),'id',node.attrib.get('id'),'start',repr(txt[:180]),'end',repr(txt[-120:]))
-            for phrase in ['Szczegóły wydarzenia','Starogard Gdański kabarety','Pelplin gra razem','Bilety dostępne']:
-              found = page.xpath(f'//*[contains(normalize-space(.), "{phrase}")]')
-              if found:
-                node=found[-1]
-                print('PHRASE',phrase,'node',node.tag,'class',node.attrib.get('class'),'id',node.attrib.get('id'))
-                for anc in list(node.xpath('ancestor::*'))[-5:]:
-                  print('  ANC',anc.tag,'class',anc.attrib.get('class'),'id',anc.attrib.get('id'),'len',len(' '.join(anc.get_all_text(separator=' ').split())))
-          PY
+      - run: python www32/scripts/debug_extraction.py
+      - name: Commit diagnostics for retrieval through Git
+        run: |
+          git add -f tmp/extraction-diagnostics.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add temporary extraction completeness diagnostics"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
