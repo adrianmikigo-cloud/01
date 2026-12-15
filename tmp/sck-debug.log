@@ -1,0 +1,6 @@
+[2026-12-15 18:55:54] INFO: Fetched (200) <GET https://sck.starogard.pl/robots.txt> (referer: None)
+Inspecting koncert-noworoczny-2027-sala-sokol-starogard
+[2026-12-15 18:55:57] INFO: Fetched (200) <GET https://sck.starogard.pl/wydarzenia/koncert-noworoczny/> (referer: None)
+Inspecting xi-dobroczynny-bal-prezydencki-starogard-2027
+[2026-12-15 18:56:00] INFO: Fetched (200) <GET https://sck.starogard.pl/wydarzenia/x-dobroczynny-bal-prezydencki/> (referer: None)
+Wrote tmp/sck-diagnostics.json records 2 skipped 0
