@@ -22,12 +22,14 @@ jobs:
       - run: python -m pip install -r www32/scripts/scrapling-requirements.txt
       - run: |
           mkdir -p tmp
+          rm -f tmp/extraction-diagnostics.json
           python www32/scripts/debug_extraction.py > tmp/debug-run.log 2>&1
         continue-on-error: true
       - name: Commit diagnostics for retrieval through Git
         if: always()
         run: |
-          git add -f tmp/extraction-diagnostics.json tmp/debug-run.log 2>/dev/null || true
+          git add -f tmp/debug-run.log
+          if [ -f tmp/extraction-diagnostics.json ]; then git add -f tmp/extraction-diagnostics.json; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Add temporary extraction completeness diagnostics" || true

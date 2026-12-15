@@ -208,6 +208,9 @@ def inspect(event, source, client):
                 'blocks': len(blocks), 'start': raw[:140], 'end': raw[-140:],
                 'containsExtracted': bool(description) and description[:min(100, len(description))] in raw,
             })
+            if len(raw) > 200 and not blocks:
+                html = getattr(node, 'html_content', '') or getattr(node, 'html', '')
+                scopes[-1]['htmlSample'] = str(html)[:20000]
     record['chosenScope'] = chosen_selector
     record['scopes'] = scopes
     record['directText'] = direct_text_report(chosen)
@@ -288,10 +291,20 @@ def main():
     records = []
     for source_id, (source, source_events) in jobs.items():
         client = SourceClient(source)
-        client.load_robots()
+        try:
+            client.load_robots()
+        except Exception as exc:
+            skipped.append({'sourceId': source_id, 'reason': f'robots.txt: {exc}'})
+            print('Skipping source after robots error', source_id, exc, file=sys.stderr, flush=True)
+            continue
         for event in source_events:
             print('Inspecting', event['id'], flush=True)
-            records.append(inspect(event, source, client))
+            try:
+                records.append(inspect(event, source, client))
+            except Exception as exc:
+                records.append({'eventId': event['id'], 'sourceUrl': event.get('sourceUrl'),
+                                'sourceId': source['id'], 'fetchOk': False, 'error': str(exc)})
+                print('Error', event['id'], exc, file=sys.stderr, flush=True)
     records.sort(key=lambda record: record['eventId'])
     result = {
         'generatedAt': datetime.now(timezone.utc).isoformat(),
