@@ -20,11 +20,15 @@ jobs:
         with:
           python-version: "3.11"
       - run: python -m pip install -r www32/scripts/scrapling-requirements.txt
-      - run: python www32/scripts/debug_extraction.py
+      - run: |
+        mkdir -p tmp
+        python www32/scripts/debug_extraction.py > tmp/debug-run.log 2>&1
+      continue-on-error: true
       - name: Commit diagnostics for retrieval through Git
+        if: always()
         run: |
-          git add -f tmp/extraction-diagnostics.json
+          git add -f tmp/extraction-diagnostics.json tmp/debug-run.log 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit -m "Add temporary extraction completeness diagnostics"
+          git commit -m "Add temporary extraction completeness diagnostics" || true
           git push origin "HEAD:${GITHUB_REF_NAME}"
