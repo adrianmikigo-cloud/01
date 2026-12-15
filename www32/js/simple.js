@@ -543,7 +543,7 @@ function renderSection(section = 'wydarzenia', params = new URLSearchParams(loca
     activeCategory = params.get('category') || 'all';
     activeLocation = params.get('location') || '';
     document.querySelector('#main').innerHTML = `<section class="simple-hero" aria-labelledby="pageTitle"><div class="simple-hero__copy"><p class="simple-eyebrow"><span class="live-dot"></span> Kalendarz regionu</p><h1 id="pageTitle">Co dzieje się <span>na Kociewiu?</span></h1><p class="simple-intro">Koncerty, spotkania, sport i wydarzenia rodzinne. Bez zbędnych dodatków — szybko znajdź coś dla siebie.</p></div><div class="simple-count" aria-live="polite"><strong id="upcomingCount">—</strong><span>nadchodzących wydarzeń</span></div></section>
-      <section class="simple-controls" aria-label="Wyszukaj i filtruj wydarzenia"><label class="search-box" for="eventSearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input id="eventSearch" type="search" placeholder="Szukaj wydarzenia lub miejscowości" autocomplete="off"><kbd>/</kbd></label><label class="range-control" for="eventRange"><span class="visually-hidden">Zakres wydarzeń</span><select id="eventRange"><option value="upcoming">Nadchodzące</option><option value="all">Wszystkie wydarzenia</option></select></label></section>
+      <section class="simple-controls" aria-label="Wyszukaj i filtruj wydarzenia"><label class="search-box" for="eventSearch"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg><input id="eventSearch" type="search" placeholder="Szukaj wydarzenia lub miejscowości" autocomplete="off"><kbd>/</kbd></label><label class="range-control" for="eventRange"><span class="visually-hidden">Zakres wydarzeń</span><select id="eventRange"><option value="all">Wszystkie wydarzenia</option></select></label></section>
       <nav class="category-strip" id="categoryStrip" aria-label="Filtruj kategorię"></nav>
       <section class="mobile-layout-picker" aria-label="Wybierz układ wydarzeń na telefonie"><span class="mobile-layout-picker__label">Układ wydarzeń</span><div class="mobile-layout-picker__choices" role="group" aria-label="Układ listy na telefonie"><button type="button" data-mobile-view-choice="compact" aria-pressed="true"><span aria-hidden="true">▤</span>Kompakt</button><button type="button" data-mobile-view-choice="photos" aria-pressed="false"><span aria-hidden="true">▧</span>Zdjęcia</button><button type="button" data-mobile-view-choice="list" aria-pressed="false"><span aria-hidden="true">☷</span>Lista</button></div></section>
       <section class="results-head" aria-live="polite"><div><p class="simple-eyebrow">W Twojej okolicy</p><h2 id="resultsTitle">Najbliższe wydarzenia</h2></div><span class="results-count" id="resultsCount">Wczytywanie…</span></section><section class="simple-results" id="eventResults" aria-live="polite"></section>`;
@@ -574,10 +574,9 @@ function renderSection(section = 'wydarzenia', params = new URLSearchParams(loca
 
 function renderEvents() {
   const query = searchInput.value.trim().toLocaleLowerCase('pl');
-  const upcomingOnly = rangeSelect.value === 'upcoming';
   const today = todayISO();
   const matching = events
-    .filter((event) => !upcomingOnly || event.startDate >= today)
+    .filter((event) => event.startDate >= today)
     .filter((event) => activeCategory === 'all' || event.category === activeCategory || (event.categories || []).includes(activeCategory))
     .filter((event) => !activeLocation || event.locationId === activeLocation)
     .filter((event) => !query || [event.title, event.city, event.venue, event.shortDescription, event.description, event.categoryMeta?.label].join(' ').toLocaleLowerCase('pl').includes(query))
@@ -586,7 +585,7 @@ function renderEvents() {
   resultsCount.textContent = `${matching.length} ${matching.length === 1 ? 'wydarzenie' : 'wydarzeń'}`;
   const categoryName = categories().find((item) => item.id === activeCategory)?.label;
   const locationName = locations().find((item) => item.id === activeLocation)?.name;
-  resultsTitle.textContent = locationName || categoryName || (upcomingOnly ? 'Najbliższe wydarzenia' : 'Wszystkie wydarzenia');
+  resultsTitle.textContent = locationName || categoryName || 'Najbliższe wydarzenia';
   results.innerHTML = matching.length
     ? `<div class="event-grid">${matching.map(cardMarkup).join('')}</div>`
     : '<div class="simple-empty">Nie znaleziono wydarzeń. Zmień wyszukiwanie lub wybierz inną kategorię.</div>';
@@ -622,7 +621,8 @@ document.addEventListener('keydown', (event) => {
 syncView();
 try {
   await loadData();
-  events = baseEvents();
+  // Prosty widok publikuje wyłącznie wydarzenia, które jeszcze się nie rozpoczęły.
+  events = baseEvents().filter((event) => event.startDate >= todayISO());
   const params = new URLSearchParams(location.search);
   const detailId = params.get('event');
   renderMenu(getState().config?.navigation || []);

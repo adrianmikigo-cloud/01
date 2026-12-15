@@ -81,7 +81,7 @@ button { color: inherit; }
 .event-card__image-link { display: block; color: inherit; text-decoration: none; }
 .event-card__image { position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: linear-gradient(135deg,#e6eee5,#f7f8f4); }
 .event-card__image picture, .event-card__image img { display: block; width: 100%; height: 100%; }
-.event-card__image img { object-fit: cover; }
+.event-card__image img { object-fit: cover; object-position: center top; }
 .event-card__placeholder { display: grid; width: 100%; height: 100%; place-content: center; gap: 6px; color: #78887e; text-align: center; }
 .event-card__placeholder b { color: var(--simple-green); font-size: 26px; }
 .event-card__placeholder span { font-size: 10px; font-weight: 750; letter-spacing: .06em; text-transform: uppercase; }
@@ -160,7 +160,7 @@ a.directory-card:hover, .directory-card--location:hover { border-color: #b4cbb9;
 .simple-detail__no-image { display: grid; min-height: 270px; place-items: center; border-radius: 17px; background: linear-gradient(135deg,#e6eee5,#f7f8f4); color: var(--simple-muted); font-size: 13px; }
 .simple-detail__gallery { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 8px; margin-top: 9px; }
 .simple-detail__gallery a { display: block; overflow: hidden; border-radius: 9px; background: #edf1eb; }
-.simple-detail__gallery img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; }
+.simple-detail__gallery img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: center top; }
 .simple-detail__content { width: min(100%, 1000px); margin: 0 auto; padding: clamp(18px,4vw,36px); border: 1px solid var(--simple-line); border-radius: 18px; background: white; box-shadow: var(--simple-shadow); }
 .simple-detail__content .simple-eyebrow { display: flex; align-items: center; gap: 7px; color: var(--simple-green); }
 .simple-detail__title-label { margin: 18px 0 5px; color: var(--simple-green); font-size: 11px; font-weight: 850; letter-spacing: .14em; text-transform: uppercase; }
@@ -1058,4 +1058,11 @@ a.directory-card:hover, .directory-card--location:hover { border-color: #c8d1f2;
   .simple-detail__share { margin-top: 21px; padding-top: 18px; }
   .simple-detail__share-actions { display: grid; grid-template-columns: 1fr 1fr; }
   .simple-share { width: 100%; min-height: 46px; padding: 0 10px; }
+}
+
+/* Kadrowanie miniaturek zawsze od góry — zachowujemy nagłówki plakatów i twarze. */
+.event-card__image img,
+.simple-detail__gallery img,
+.simple-detail__hero-image img {
+  object-position: 50% 0 !important;
 }

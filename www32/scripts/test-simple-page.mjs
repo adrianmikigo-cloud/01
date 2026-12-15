@@ -26,6 +26,11 @@ assert.match(css, /data-mobile-layout="photos"/, 'the photo-forward phone layout
 assert.match(css, /data-mobile-layout="list"/, 'the text-list phone layout has a distinct style');
 assert.match(html, /id="eventSearch"/);
 assert.match(html, /id="eventRange"/);
+assert.doesNotMatch(html, />Nadchodzące</, 'the redundant upcoming option is removed from the static page');
+assert.doesNotMatch(script, />Nadchodzące</, 'the dynamically rendered page does not restore the upcoming option');
+assert.match(script, /baseEvents\(\)\.filter\(\(event\) => event\.startDate >= todayISO\(\)\)/, 'only upcoming events are loaded into the simple view');
+assert.match(css, /\.event-card__image img \{[^}]*object-position: center top/s, 'card crops keep the top of the image visible');
+assert.match(css, /object-position: 50% 0 !important/, 'thumbnail crops stay anchored to the top even with inline crop metadata');
 assert.match(script, /approvedEventThumbnail\(event\)/, 'the simplified page uses only approved event-specific images');
 assert.match(script, /baseEvents\(\)/, 'the same public event catalog powers the simplified page');
 assert.match(script, /prosty\.html\?event=\$\{encodeURIComponent\(event\.slug\)\}/, 'event cards open details in the simplified design');
@@ -120,6 +125,10 @@ try {
   assert.equal(mobile.storage.get('kl_simple_mobile_view'), 'photos', 'the selected mobile layout is remembered');
   assert.equal(mobile.document.querySelector('[data-mobile-view-choice="photos"]').getAttribute('aria-pressed'), 'true', 'the selected layout is announced accessibly');
   assert.ok(document.querySelectorAll('.event-card').length > 0, 'the simplified listing renders events from the real catalog');
+  const today = new Date().toISOString().slice(0, 10);
+  const upcomingTitles = new Set(catalog.filter((event) => event.startDate >= today).map((event) => event.title));
+  assert.ok([...document.querySelectorAll('.event-card h3')].every((title) => upcomingTitles.has(title.textContent)), 'the listing contains only upcoming events');
+  assert.ok([...document.querySelectorAll('#eventRange option')].every((option) => option.value !== 'upcoming'), 'there is no redundant upcoming-only choice');
   assert.ok(document.querySelector('#categoryStrip [data-category]'), 'the listing provides working category filters');
   assert.ok(document.querySelectorAll('#simpleFooterNav a').length >= 11, 'the footer includes site sections plus useful shortcuts');
   assert.ok(document.querySelectorAll('#footerLocationSelect option').length > 1, 'the footer location dropdown is populated with real locations');
@@ -135,7 +144,7 @@ try {
   assert.ok(calendar?.rendered, 'FullCalendar is initialized and rendered inside the simple template');
   assert.equal(calendar.options.locale, 'pl', 'the visible calendar uses Polish localization');
   assert.equal(calendar.options.initialView, 'dayGridMonth', 'desktop opens the month view');
-  assert.equal(calendar.options.events.length, catalog.length, 'the calendar receives every current catalog event');
+  assert.equal(calendar.options.events.length, catalog.filter((event) => event.startDate >= today).length, 'the calendar receives upcoming catalog events only');
   assert.ok(calendar.options.events.every((event) => /^\d{4}-\d{2}-\d{2}/.test(event.start)), 'every calendar entry has a valid start date');
   assert.ok(calendar.options.events.some((event) => event.extendedProps?.slug === 'kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027'), 'real event slugs are retained for detail links');
   assert.match(calendarPage.document.querySelector('#calendarResultsCount').textContent, /wydarzeń|wydarzenia|wydarzenie/);
