@@ -1,14 +1,132 @@
 {
-  "generatedAt": "2026-12-15T16:22:11.073369+00:00",
+  "generatedAt": "2026-12-15T17:12:58.661162+00:00",
   "reviewRequired": true,
   "autoPublish": false,
   "events": {
+    "vi-maraton-mtb-lisim-tropem-w-skorczu-2026": {
+      "title": "VI Maraton MTB „Lisim Tropem” w Skórczu 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/vi-maraton-mtb-lisim-tropem-w-skorczu-2026/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/04/260614-mtb-lisimy-tropem-skorcz.jpg"
+      ]
+    },
+    "element-poruszajacy-spektakl-w-tczewie-2026": {
+      "title": "„ELEMENT” – Poruszający spektakl w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/element-poruszajacy-spektakl-w-tczewie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/10/261130-spektakl-element-tczew.jpg"
+      ]
+    },
+    "filmowe-soboty-w-bibliotece-grudzien-2026": {
+      "title": "Filmowe soboty w bibliotece – edycja grudniowa",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/filmowe-soboty-w-bibliotece-12/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/Filmy_biblioteka_grudzien.jpg"
+      ]
+    },
+    "jarmark-bozonarodzeniowy-w-tczewie-2026": {
+      "title": "Jarmark Bożonarodzeniowy w Tczewie 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/jarmark-bozonarodzeniowy-w-tczewie-2026/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2025/11/251206-jarmrk-bozonarodzeniowy-tczew.jpg"
+      ]
+    },
+    "charytatywne-motomikolajki-starogard-2026": {
+      "title": "Charytatywne Motomikołajki 2026 w Starogardzie Gdańskim",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/charytatywne-motomikolajki-2026-w-starogardzie-gdanskim/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261205-charytatywne-mikolajki-stg2026.jpg"
+      ]
+    },
+    "aktywni-dla-stasia-kleszczewo-koscierskie-2026": {
+      "title": "Aktywni dla Stasia – Bieg i Marsz Mikołajkowy w Kleszczewie Kościerskim",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/aktywni-dla-stasia-w-mikolajki-ruszamy-razem-w-kleszczewie-koscierskim/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261206-aktywni-dla-stasia-kleszczewo-koscierskie.jpg"
+      ]
+    },
+    "xv-owidzki-jarmark-bozonarodzeniowy-2026": {
+      "title": "XV Owidzki Jarmark Bożonarodzeniowy",
+      "sourceUrl": "https://owidz.pl/wydarzenie/xv-owidzki-jarmark-bozonarodzeniowy/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://owidz.pl/wp-content/uploads/2026/04/Baner-FB.png"
+      ]
+    },
+    "zaczarowane-guziki-muzyczne-niedziele-malucha-tczew-2026": {
+      "title": "„Zaczarowane guziki” – Muzyczne Niedziele Malucha w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/zaczarowane-guziki-muzyczne-niedziele-malucha-w-tczewie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/07/260906-muzyczne-niedziele-malucha-w-tczewie.jpg"
+      ]
+    },
+    "mikolajkowy-charytatywny-bieg-bielawki-pelplin-2026": {
+      "title": "Mikołajkowy Charytatywny Bieg i Marsz Nordic Walking w Bielawkach 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/mikolajkowy-charytatywny-bieg-i-marsz-nordic-walking-w-bielawkach-2026/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261206-mikolajkowy-charytatywny-bieg-i-marsz-pelpin.jpg"
+      ]
+    },
+    "rozswietlenie-skarszewskiej-choinki-2026": {
+      "title": "Rozświetlenie Skarszewskiej Choinki 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/rozswietlenie-skarszewskiej-choinki-2026/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261206-rzwsietlenie-skarszewskiej-choinki.jpg"
+      ]
+    },
+    "mikolajki-w-borzechowie-2026": {
+      "title": "Mikołajki w Borzechowie 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/mikolajki-w-borzechowie-2026/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261206-mikolajki-w-borzechowie.jpg"
+      ]
+    },
+    "xii-akcja-poboru-krwi-w-zblewie-2026": {
+      "title": "XII Akcja Poboru Krwi w Zblewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/xii-akcja-poboru-krwi-w-zblewie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261210-XII-akcja-poboru-krwi-w-zblewie.jpg"
+      ]
+    },
+    "dzien-seniora-spotkanie-wigilijne-w-swarozynie-2026": {
+      "title": "Dzień Seniora – Spotkanie wigilijne w Swarożynie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/dzien-seniora-spotkanie-wigilijne-w-swarozynie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261211-dzien-seniora-spotkanie-wigilijne-swarozyn.jpg"
+      ]
+    },
     "nocny-marsz-na-orientacje-malo26-kociewie": {
       "title": "Nocny Marsz na Orientację – MALO’26",
       "sourceUrl": "https://kociewie24.eu/wydarzenie/nocny-marsz-na-orientacje-malo26/",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/02/Baneru3_Malo26_1250.jpg",
         "https://kociewie24.eu/wp-content/uploads/2026/02/baner-KKT_2026_doKociewie24-12.26-Malo-1920-1200x347.jpg",
         "https://kociewie24.eu/wp-content/uploads/2020/11/00-MSTA-111-Kociewski-Klub-Turystyczny-InO-kajakowe-Starogard-PMalowany-00003-1024x303.jpg",
         "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00011-1024x577.jpg",
@@ -20,10 +138,109 @@
         "https://kociewie24.eu/wp-content/uploads/2020/11/MSTA-111-Kociewski-Klub-Turystyczny-InO-piesze-rowerowe-Starogard-PMalowany-00005-1024x681.jpg"
       ]
     },
+    "otwarty-turniej-tenisa-stolowego-gmina-tczew-2026": {
+      "title": "Otwarty Turniej Tenisa Stołowego o Puchar Wójta Gminy Tczew",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/otwarty-turniej-tenisa-stolowego-o-puchar-wojta-gminy-tczew/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261212-turniej-tenisa-stolowego-gmina-tczew.jpg"
+      ]
+    },
+    "mikolajki-dla-dzieci-zabagno-i-swarozyn-2026": {
+      "title": "Mikołajki dla dzieci z sołectw Zabagno i Swarożyn",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/mikolajki-dla-dzieci-z-solectw-zabagno-i-swarozyn/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261212-Mikolajki-Swarozyn-2026.jpg"
+      ]
+    },
+    "nie-tylko-przemyk-spektakl-w-tczewie-2026": {
+      "title": "„Nie tylko Przemyk. Historie (nie)opowiedziane” – Spektakl w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/nie-tylko-przemyk-historie-nieopowiedziane-spektakl-w-tczewie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261212-spektkal-nie-tylko-przemyk-tczew.jpg"
+      ]
+    },
+    "poranek-filmowy-pikkuli-i-swiateczny-renifer-tczew-2026": {
+      "title": "Poranek Filmowy Przyjazny Sensorycznie „Pikkuli i świąteczny renifer” w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/poranek-filmowy-przyjazny-sensorycznie-pikkuli-i-swiateczny-renifer-w-tczewie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261213-spektal-sensoryczny-rodzinny-pikkul-i-swiateczny-renifery-tczew.jpg"
+      ]
+    },
+    "pubquiz-w-swieciu-grudzien-2026": {
+      "title": "PubQuiz w Świeciu – Edycja Grudniowa 2026",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/pubquiz-w-swieciu-grudzien-2026/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2024/06/240625-pubquiz-swiecie.jpg"
+      ]
+    },
+    "staszek-z-gor-goralski-wieczor-koled-w-tczewie-2026": {
+      "title": "Staszek z Gór – „Góralski Wieczór Kolęd” w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/staszek-z-gor-goralski-wieczor-koled-w-tczewie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/261219-koncert-staszek-z-gor-tczew-1.png"
+      ]
+    },
+    "opowiesc-wigilijna-koncert-polskiej-filharmonii-ckis-tczew-2026": {
+      "title": "„Opowieść Wigilijna” – Koncert Polskiej Filharmonii Kameralnej Sopot w CKiS Tczew",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/opowiesc-wigilijna-koncert-polskiej-filharmonii-w-ckis-tczewie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/10/261220-opoweisc-wigiljna-koncert-tczew.jpg"
+      ]
+    },
+    "grupa-mocarta-wsrod-gwiazd-tczew-2027": {
+      "title": "Koncert Grupy Mocarta – „Grupa Mocarta Wśród Gwiazd” w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-grupy-mocarta-grupa-mocarta-wsrod-gwiazd-w-tczewie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/270109-koncert-grupa-mocarta-wsrod-gwiazd-tczew.jpg"
+      ]
+    },
+    "michal-wisniewski-akustycznie-2-tczew-2027": {
+      "title": "Koncert Michał Wiśniewski Akustycznie 2 – Tczew",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-michal-wisniewski-akustycznie-2-tczew/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/09/270128-koncert-michal-wisniewski-akustycznie-tczew.jpg"
+      ]
+    },
+    "koncert-the-postman-the-beatles-zamek-gniew-2027": {
+      "title": "Koncert The Postman – Autentyczny Koncert The Beatles na Zamku w Gniewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/koncert-the-postman-autentyczny-koncert-the-beatles-w-gniewie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/260407-koncert-thebeatels-trubete-to-the-beatels-zamek-gniew.jpg"
+      ]
+    },
+    "niesamowite-przygody-skarpetek-3-tczew-2027": {
+      "title": "„Niesamowite przygody skarpetek 3” – Poranek Filmowy Przyjazny Sensorycznie w Tczewie",
+      "sourceUrl": "https://kociewie24.eu/wydarzenie/niesamowite-przygody-skarpetek-3-poranek-filmowy-przyjazny-sensorycznie-w-tczewie/",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
+      "reviewRequired": true,
+      "images": [
+        "https://kociewie24.eu/wp-content/uploads/2026/11/270418-niesapmowite-przygody-skarpetek-tczew.jpg"
+      ]
+    },
     "kabaret-neo-nowka-iq-starogard-gdanski-2027": {
       "title": "Kabaret Neo-Nówka – „IQ”",
       "sourceUrl": "https://biletyna.pl/kabaret/Kabaret-Neo-Nowka/IQ/Starogard-Gdanski",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/448856"
@@ -32,7 +249,7 @@
     "michal-bajor-jeszcze-starogard-gdanski-2027": {
       "title": "Michał Bajor – „Jeszcze...”",
       "sourceUrl": "https://biletyna.pl/koncert/Michal-Bajor/Jeszcze/Starogard-Gdanski",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/430558"
@@ -41,7 +258,7 @@
     "szalone-nozyczki-czyli-kto-zabil-starogard-gdanski-2027": {
       "title": "Szalone Nożyczki – czyli kto zabił",
       "sourceUrl": "https://biletyna.pl/spektakl/Szalone-Nozyczki-czyli-kto-zabil/Starogard-Gdanski",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/149160"
@@ -50,7 +267,7 @@
     "kabaret-mlodych-panow-z-zartami-nie-ma-zartow-starogard-gdanski-2027": {
       "title": "Kabaret Młodych Panów – „Z żartami nie ma żartów”",
       "sourceUrl": "https://biletyna.pl/kabaret/Kabaret-Mlodych-Panow/20-lecie-Z-zartami-nie-ma-zartow/Starogard-Gdanski",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/196516"
@@ -59,7 +276,7 @@
     "pani-domu-jest-tylko-jedna-starogard-gdanski-2027": {
       "title": "Pani domu jest tylko jedna",
       "sourceUrl": "https://biletyna.pl/spektakl/Pani-domu-jest-tylko-jedna/Starogard-Gdanski",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/293955"
@@ -68,7 +285,7 @@
     "koncert-wiedenski-johann-strauss-gala-starogard-gdanski-2027": {
       "title": "Koncert Wiedeński – Johann Strauss Gala",
       "sourceUrl": "https://biletyna.pl/koncert/Koncert-Wiedenski-Johann-Strauss-Gala/Starogard-Gdanski",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/385161"
@@ -77,7 +294,7 @@
     "stringsi-wracaja-przeboye-i-podboje-starogard-gdanski-2027": {
       "title": "Stringsi wracają – przeBOYE i podboje",
       "sourceUrl": "https://biletyna.pl/spektakl/The-Strings/2-jada-do-USA/Starogard-Gdanski",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/431538"
@@ -86,7 +303,7 @@
     "ponad-chmurami-koncert-starogard-gdanski-2027": {
       "title": "Ponad Chmurami – koncert",
       "sourceUrl": "https://biletyna.pl/koncert/Ponad-Chmurami/Starogard-Gdanski",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/425940"
@@ -95,7 +312,7 @@
     "jutra-nie-bedzie-teatr-klika-starogard-gdanski-2027": {
       "title": "Jutra nie będzie – Teatr Klika",
       "sourceUrl": "https://biletyna.pl/spektakl/Jutra-nie-bedzie-Teatr-Klika/Starogard-Gdanski",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/429987"
@@ -104,7 +321,7 @@
     "z-muzyka-przez-wieki-orkiestra-kameralna-pro-simfonica-starogard-gdanski-2027": {
       "title": "Z muzyką przez wieki – Orkiestra Kameralna Pro Simfonica",
       "sourceUrl": "https://biletyna.pl/koncert/Z-muzyka-przez-wieki-koncert-Orkiestry-Kameralnej-Pro-Simfonica/Starogard-Gdanski",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/448360"
@@ -113,7 +330,7 @@
     "kabaret-smile-contra-tczew-2027": {
       "title": "Kabaret Smile – „Contra”",
       "sourceUrl": "https://biletyna.pl/kabaret/Kabaret-Smile/CONTRA/Tczew",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/187681"
@@ -122,7 +339,7 @@
     "star-wars-x-wing-gra-figurkowo-planszowa-swiecie-2026": {
       "title": "Star Wars X-wing – gra figurkowo-planszowa",
       "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-19/855-star-wars-x-wing-gra-figurko-planszowa",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://ckswiecie.eu/images/djevents/855-star-wars-x-wing-gra-figurko-planszowa/maj_600_x_600_px_44.png"
@@ -131,7 +348,7 @@
     "niedziela-w-klimacie-gwiezdnych-wojen-planszowki-i-lego-swiecie-2026": {
       "title": "Niedziela w klimacie Gwiezdnych Wojen – planszówki i LEGO",
       "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-20/856-niedziela-w-klimacie-gwiezdnych-wojen-gry-planszowe-i-klocki-lego-1",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://ckswiecie.eu/images/djevents/856-niedziela-w-klimacie-gwiezdnych-wojen-gry-planszowe-i-klocki-lego-1/maj_600_x_600_px_45.png"
@@ -140,7 +357,7 @@
     "od-biskupa-do-coca-coli-historia-swietego-mikolaja-swiecie-2026": {
       "title": "Od biskupa do Coca-Coli – historia Świętego Mikołaja",
       "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-20/854-niedzielne-wyklady-dla-milosnikow-historii-i-nie-tylko-od-biskupa-do-coca-coli-historia-swietego-mikolaja",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://ckswiecie.eu/images/djevents/854-niedzielne-wyklady-dla-milosnikow-historii-i-nie-tylko-od-biskupa-do-coca-coli-historia-swietego-mikolaja/maj_600_x_600_px_43.png"
@@ -149,7 +366,7 @@
     "dzentelmeni-polskiej-piosenki-swiecie-2027": {
       "title": "Dżentelmeni Polskiej Piosenki",
       "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-15/859-dzentelmeni-polskiej-piosenki",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://ckswiecie.eu/images/djevents/859-dzentelmeni-polskiej-piosenki/dzentelmeniobszar_roboczy_42x-100_1.jpg"
@@ -158,7 +375,7 @@
     "koncert-wiedenski-johann-strauss-gala-w-swieciu-swiecie-2027": {
       "title": "Koncert Wiedeński Johann Strauss Gala w Świeciu",
       "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-30/851-koncert-wiedenski-johann-strauss-gala",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://ckswiecie.eu/images/djevents/851-koncert-wiedenski-johann-strauss-gala/02_johann_strauss_kwadrat_avip_1.jpg"
@@ -167,7 +384,7 @@
     "wigilijne-spotkanie-tczewian-tczew-2026": {
       "title": "Wigilijne Spotkanie Tczewian",
       "sourceUrl": "https://kociewie24.eu/wydarzenie/wigilijne-spotkanie-tczewian-2026/",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://kociewie24.eu/wp-content/uploads/2026/12/261219-spotkanie-wigiljne-tczewian-2026-849x1200.png"
@@ -176,7 +393,7 @@
     "sylwester-miejski-na-kanonce-w-tczewie-tczew-2026": {
       "title": "Sylwester Miejski na Kanonce w Tczewie",
       "sourceUrl": "https://kociewie24.eu/wydarzenie/sylwester-miejski-2026-na-kanonce-w-tczewie/",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://kociewie24.eu/wp-content/uploads/2026/12/261231-sylwester-miejski-tczew-939x1200.jpg"
@@ -185,7 +402,7 @@
     "swiateczna-akademia-pana-kleksa-tczew-2027": {
       "title": "Świąteczna Akademia Pana Kleksa",
       "sourceUrl": "https://kociewie24.eu/wydarzenie/spektakl-swiateczna-akademia-pana-kleksa-w-tczewie/",
-      "updatedAt": "2026-12-15T16:22:11.073369+00:00",
+      "updatedAt": "2026-12-15T17:12:58.661162+00:00",
       "reviewRequired": true,
       "images": [
         "https://kociewie24.eu/wp-content/uploads/2026/12/270103-spektakl-akadmiena-pana-kleksa-tczew-1200x800.jpg"
