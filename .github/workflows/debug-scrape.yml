@@ -25,13 +25,33 @@ jobs:
           python www32/scripts/test_scrapling_scraper.py > tmp/offline-tests.log 2>&1
         continue-on-error: true
       - run: |
-          DEBUG_EVENTS=koncert-noworoczny-2027-sala-sokol-starogard,xi-dobroczynny-bal-prezydencki-starogard-2027 python www32/scripts/debug_extraction.py --out tmp/sck-diagnostics.json > tmp/sck-debug.log 2>&1
+          PYTHONPATH=www32/scripts python - <<'PY' > tmp/sck-minimal.log 2>&1
+          import json
+          from scrapling.fetchers import Fetcher
+          from scrapling.parser import Selector
+          import scrapling_scraper as scraper
+          urls = [
+            'https://sck.starogard.pl/wydarzenia/koncert-noworoczny/',
+            'https://sck.starogard.pl/wydarzenia/x-dobroczynny-bal-prezydencki/',
+          ]
+          result = []
+          for url in urls:
+            response = Fetcher.get(url, timeout=60, retries=3, follow_redirects=True,
+                                   impersonate=None, stealthy_headers=False)
+            page = Selector(response.body, url=url)
+            details = scraper.event_details(page, url)
+            result.append({'url': url, 'status': response.status,
+                           'characters': len(details['description']),
+                           'description': details['description']})
+          with open('tmp/sck-minimal.json', 'w') as f:
+            json.dump(result, f, ensure_ascii=False, indent=2)
+          PY
         continue-on-error: true
       - name: Commit diagnostics for retrieval through Git
         if: always()
         run: |
-          git add -f tmp/debug-run.log tmp/sck-debug.log tmp/offline-tests.log 2>/dev/null || true
-          if [ -f tmp/sck-diagnostics.json ]; then git add -f tmp/sck-diagnostics.json; fi
+          git add -f tmp/debug-run.log tmp/sck-debug.log tmp/offline-tests.log tmp/sck-minimal.log 2>/dev/null || true
+          if [ -f tmp/sck-minimal.json ]; then git add -f tmp/sck-minimal.json; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Add temporary extraction completeness diagnostics" || true
