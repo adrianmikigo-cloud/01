@@ -311,7 +311,7 @@ export function render(root, ctx) {
             <a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceName)} ${icon('external')}</a>
             <span>· kontrola: ${formatDate(event.verifiedAt)}</span>
           </div>
-          <p class="detail-source-note">Nie kopiujemy opisów ani zdjęć w całości — przygotowujemy własne podsumowanie i zawsze linkujemy do oryginału. Jeśli dane się zmieniły, <a href="${link('/kontakt', { temat: `${event.title} · ${event.startDate} · ${event.city} · Źródło: ${event.sourceUrl}` })}">zgłoś poprawkę do tego wydarzenia</a>. Formularz przygotuje zgłoszenie do ręcznej moderacji.</p>
+          <p class="detail-source-note">Treść i grafiki publikujemy na podstawie oryginalnej strony wydarzenia po weryfikacji redakcyjnej. Zawsze linkujemy do źródła. Jeśli dane się zmieniły, <a href="${link('/kontakt', { temat: `${event.title} · ${event.startDate} · ${event.city} · Źródło: ${event.sourceUrl}` })}">zgłoś poprawkę do tego wydarzenia</a>. Formularz przygotuje zgłoszenie do ręcznej moderacji.</p>
         </section>
       </div>
 
