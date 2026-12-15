@@ -18,6 +18,16 @@ assert.ok(queue.events[event.id].text.length > 12000, 'the full source article i
 assert.ok(queue.events[event.id].text.startsWith('Pełny rozwinięty'));
 assert.doesNotMatch(queue.events[event.id].text, /Twój kod|iframe/);
 assert.equal(Object.keys(queue.events).length, 1);
+const stableText = 'Niezmieniony pełny tekst artykułu. '.repeat(10);
+const stable = buildTextReviewQueue(
+  { generatedAt: '2026-12-15T12:00:00.000Z', candidates: [{
+    catalogEventId: event.id, updateExistingEvent: true, sourceUrl: event.sourceUrl,
+    description: stableText,
+  }] },
+  catalog,
+  { events: { [event.id]: { sourceUrl: event.sourceUrl, updatedAt: '2026-12-13T12:00:00.000Z', text: stableText } } },
+);
+assert.equal(stable.events[event.id].updatedAt, '2026-12-13T12:00:00.000Z', 'unchanged text keeps its prior version timestamp');
 const review = JSON.parse(await readFile(new URL('../data/source-event-text-review.json', import.meta.url), 'utf8'));
 assert.equal(review.reviewRequired, true);
 assert.equal(review.autoPublish, false);
@@ -42,4 +52,17 @@ const reviewPage = await readFile(new URL('../source-text-review.html', import.m
 assert.match(reviewPage, /Zatwierdzam poniższy, poprawiony tekst/);
 assert.match(reviewPage, /Pobierz JSON/);
 assert.match(reviewPage, /localStorage/);
+const currentEditSource = reviewPage.match(/function currentEdit\(id,record\)\{[\s\S]*?\n  \}\n  function count/)?.[0].replace(/\n  function count$/, '');
+assert.ok(currentEditSource, 'review page has version-aware local decision handling');
+const makeCurrentEdit = new Function('edits', `${currentEditSource}; return currentEdit;`);
+const decisions = makeCurrentEdit({
+  stale: { sourceUrl: 'https://example.test/event', text: 'Stara wersja', selected: true },
+  unchanged: { sourceUrl: 'https://example.test/event', text: 'Ta sama wersja', selected: true },
+  oldVersion: { sourceUrl: 'https://example.test/event', updatedAt: 'old', text: 'Ta sama wersja', selected: true },
+  draft: { sourceUrl: 'https://example.test/event', text: 'Robocza poprawka', selected: false },
+});
+assert.deepEqual(decisions('stale', { sourceUrl: 'https://example.test/event', updatedAt: 'new', text: 'Nowa wersja' }), { edit: {}, stale: true }, 'old approval cannot be exported as approval of changed text');
+assert.equal(decisions('unchanged', { sourceUrl: 'https://example.test/event', updatedAt: 'new', text: 'Ta sama wersja' }).edit.selected, true, 'legacy local approval remains valid when text is unchanged');
+assert.equal(decisions('oldVersion', { sourceUrl: 'https://example.test/event', updatedAt: 'new', text: 'Ta sama wersja' }).stale, true, 'version mismatch invalidates approval');
+assert.equal(decisions('draft', { sourceUrl: 'https://example.test/event', updatedAt: 'new', text: 'Nowa wersja' }).edit.text, 'Robocza poprawka', 'unsubmitted local draft is not silently discarded');
 console.log('OK: expanded source text enters an exact-source manual review queue and is not published without approval.');

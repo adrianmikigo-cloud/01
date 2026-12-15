@@ -84,6 +84,50 @@ class ScraplingTest(unittest.TestCase):
         self.assertEqual((result['venue'], result['address']), ('Sala', 'Tczew'))
         self.assertEqual(result['ticketUrl'], '')
 
+    def test_body_layout_sidebar_does_not_hide_article_paragraphs(self):
+        base = 'https://sck.starogard.pl/wydarzenia/koncert-noworoczny/'
+        page = Selector('''<html><head>
+          <meta property="og:description" content="Krótki opis zakończony […]">
+          </head><body class="wp-singular no-sidebar">
+          <div id="content"><article><div class="entry-content">
+          <p>Pierwszy pełny akapit artykułu z programem wydarzenia i informacjami dla publiczności.</p>
+          <p>Drugi akapit z programem wydarzenia, opisem wykonawców i dodatkowymi informacjami organizacyjnymi.</p>
+          <p>Trzeci akapit zawiera godziny otwarcia kas, ceny biletów oraz informacje o dostępności miejsc.</p>
+          </div></article><section class="shop"><h2>Sklep</h2><p>Produkt spoza artykułu.</p></section>
+          </div></body></html>''', url=base)
+        details = scraper.event_details(page, base)
+        self.assertIn('Pierwszy pełny akapit artykułu z programem', details['description'])
+        self.assertIn('Drugi akapit z programem wydarzenia, opisem wykonawców', details['description'])
+        self.assertNotIn('[…]', details['description'])
+        self.assertNotIn('Sklep', details['description'])
+        self.assertNotIn('Produkt spoza artykułu.', details['description'])
+
+    def test_scope_skips_metadata_and_small_ticket_widgets(self):
+        base = 'https://biletyna.pl/koncert/Przykladowy/Przykladowy/Tczew'
+        article = 'Pełny opis wydarzenia z programem, wykonawcami i informacjami organizacyjnymi. ' * 4
+        page = Selector(f'''<html><body><main>
+          <div class="event-content">Kup bilet — dostępnych jest jeszcze 50 miejsc.</div>
+          <meta itemprop="description" content="Krótki opis">
+          <p>{article}</p></main></body></html>''', url=base)
+        scope = scraper.content_scope(page)
+        self.assertEqual(str(getattr(scope, 'tag', '')).lower(), 'main')
+        details = scraper.event_details(page, base)
+        self.assertIn('Pełny opis wydarzenia', details['description'])
+
+    def test_leaf_container_fallback_keeps_lead_and_ticket_links(self):
+        base = 'https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-10/860-spektakl'
+        page = Selector('''<html><body><main>
+          <h1>Spektakl komediowy</h1>
+          <div class="djev_fulltext"><div><span>Zapraszamy na wyjątkowe przedstawienie. Czeka na Państwa pełna emocji historia, znakomita obsada i niezapomniana scenografia.</span><br>
+          <span>Bilety dostępne:</span> <a href="https://biletyna.pl/event/view/id/1">biletyna.pl</a></div></div>
+          <h3>10.01.2027</h3><h3>Sala Widowiskowa</h3>
+          </main></body></html>''', url=base)
+        details = scraper.event_details(page, base)
+        self.assertIn('Zapraszamy na wyjątkowe przedstawienie.', details['description'])
+        self.assertIn('Bilety dostępne:', details['description'])
+        self.assertIn('biletyna.pl', details['description'])
+        self.assertIn('10.01.2027', details['description'])
+
     def test_upcoming_uses_end_date_and_warsaw_boundary(self):
         today = '2026-12-15'
         self.assertTrue(scraper.is_upcoming({'startDate': '2026-12-14', 'endDate': '2026-12-19'}, today))

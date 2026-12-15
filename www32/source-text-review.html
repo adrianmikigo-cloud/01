@@ -39,22 +39,29 @@
   try{edits=JSON.parse(localStorage.getItem(storageKey)||'{}')}catch{}
   const status=document.querySelector('#status'),root=document.querySelector('#events');
   function persist(){try{localStorage.setItem(storageKey,JSON.stringify(edits))}catch{}}
-  function count(){const n=Object.values(edits).filter(x=>x?.selected&&x.text?.trim()).length;document.querySelector('#selection-count').textContent=`Zatwierdzono: ${n}`;document.querySelector('#export').disabled=!n}
+  function currentEdit(id,record){
+    const saved=edits[id];
+    if(!saved||saved.sourceUrl!==record.sourceUrl)return {edit:{},stale:false};
+    const changed=saved.updatedAt?saved.updatedAt!==record.updatedAt:(saved.text!==undefined&&saved.text!==record.text);
+    if(saved.selected===true&&changed)return {edit:{},stale:true};
+    return {edit:saved,stale:false};
+  }
+  function count(){let n=0;for(const [id,record] of Object.entries(queue.events||{})){const edit=currentEdit(id,record).edit;if(edit.selected&&edit.text?.trim())n++}document.querySelector('#selection-count').textContent=`Zatwierdzono: ${n}`;document.querySelector('#export').disabled=!n}
   function render(){
     const records=Object.entries(queue.events||{});document.querySelector('#toolbar').hidden=!records.length;
     if(!records.length){root.innerHTML='<p class="empty">Nie ma teraz rozwiniętych tekstów do sprawdzenia.</p>';count();return}
     root.innerHTML=records.map(([id,record])=>{
-      const current=catalog.get(id);const saved=edits[id]?.sourceUrl===record.sourceUrl?edits[id]:{};const text=saved.text??record.text;const selected=saved.selected===true;
+      const current=catalog.get(id);const state=currentEdit(id,record);const saved=state.edit;const text=saved.text??record.text;const selected=saved.selected===true;
       const currentText=[current?.shortDescription,current?.description].filter(Boolean).join('\n\n');
-      return `<section class="event" data-event="${esc(id)}"><div class="event-head"><div><h2>${esc(record.title||current?.title||id)}</h2><a class="source" href="${esc(record.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(record.sourceUrl)}</a></div><span class="length">${text.length} znaków</span></div>${currentText?`<div class="current"><strong>Obecny opis w katalogu:</strong><br>${esc(currentText)}</div>`:''}<label class="approve"><input type="checkbox" data-approve="${esc(id)}" ${selected?'checked':''}><span>Zatwierdzam poniższy, poprawiony tekst do rozszerzonego opisu wydarzenia</span></label><textarea data-text="${esc(id)}" aria-label="Edytuj tekst źródłowy dla ${esc(record.title||id)}">${esc(text)}</textarea><a class="source-link" href="${esc(record.sourceUrl)}" target="_blank" rel="noopener noreferrer">Otwórz artykuł źródłowy ↗</a></section>`;
+      return `<section class="event" data-event="${esc(id)}"><div class="event-head"><div><h2>${esc(record.title||current?.title||id)}</h2><a class="source" href="${esc(record.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(record.sourceUrl)}</a></div><span class="length">${text.length} znaków</span></div>${state.stale?'<div class="notice"><strong>Tekst źródłowy zmienił się od poprzedniego zatwierdzenia.</strong> Poprzednia zgoda i ewentualna stara wersja nie są już używane — sprawdź nowy tekst i zatwierdź go ponownie.</div>':''}${currentText?`<div class="current"><strong>Obecny opis w katalogu:</strong><br>${esc(currentText)}</div>`:''}<label class="approve"><input type="checkbox" data-approve="${esc(id)}" ${selected?'checked':''}><span>Zatwierdzam poniższy, poprawiony tekst do rozszerzonego opisu wydarzenia</span></label><textarea data-text="${esc(id)}" aria-label="Edytuj tekst źródłowy dla ${esc(record.title||id)}">${esc(text)}</textarea><a class="source-link" href="${esc(record.sourceUrl)}" target="_blank" rel="noopener noreferrer">Otwórz artykuł źródłowy ↗</a></section>`;
     }).join('');
-    root.querySelectorAll('textarea[data-text]').forEach(area=>area.addEventListener('input',()=>{const id=area.dataset.text;edits[id]||={sourceUrl:queue.events[id].sourceUrl,selected:false};edits[id].text=area.value;const display=area.closest('.event').querySelector('.length');display.textContent=`${area.value.length} znaków`;persist();count()}));
-    root.querySelectorAll('input[data-approve]').forEach(box=>box.addEventListener('change',()=>{const id=box.dataset.approve;edits[id]||={sourceUrl:queue.events[id].sourceUrl,text:queue.events[id].text};edits[id].selected=box.checked;persist();count()}));
+    root.querySelectorAll('textarea[data-text]').forEach(area=>area.addEventListener('input',()=>{const id=area.dataset.text;const record=queue.events[id];const state=currentEdit(id,record);if(state.stale||!edits[id]||edits[id].sourceUrl!==record.sourceUrl)edits[id]={sourceUrl:record.sourceUrl,selected:false,text:record.text};edits[id].updatedAt=record.updatedAt;edits[id].text=area.value;const display=area.closest('.event').querySelector('.length');display.textContent=`${area.value.length} znaków`;persist();count()}));
+    root.querySelectorAll('input[data-approve]').forEach(box=>box.addEventListener('change',()=>{const id=box.dataset.approve;const record=queue.events[id];const saved=currentEdit(id,record).edit;edits[id]={sourceUrl:record.sourceUrl,updatedAt:record.updatedAt,text:saved.text??record.text,selected:box.checked};persist();count()}));
     count();
   }
   function exportSelection(){
     const approved={generatedAt:new Date().toISOString(),events:{}};
-    for(const [id,record] of Object.entries(queue.events||{})){const edit=edits[id];if(edit?.selected&&edit.text?.trim()&&edit.sourceUrl===record.sourceUrl)approved.events[id]={sourceUrl:record.sourceUrl,updatedAt:record.updatedAt||approved.generatedAt,text:edit.text.trim()}}
+    for(const [id,record] of Object.entries(queue.events||{})){const edit=currentEdit(id,record).edit;if(edit?.selected&&edit.text?.trim()&&edit.sourceUrl===record.sourceUrl)approved.events[id]={sourceUrl:record.sourceUrl,updatedAt:record.updatedAt||approved.generatedAt,text:edit.text.trim()}}
     const output=JSON.stringify(approved,null,2);document.querySelector('#output').value=output;document.querySelector('#export-panel').hidden=false;document.querySelector('#export-panel').open=true;
   }
   document.querySelector('#clear').addEventListener('click',()=>{edits={};persist();render()});
