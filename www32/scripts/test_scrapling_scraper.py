@@ -128,6 +128,8 @@ class ScraplingTest(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'poza'):
                 client.get(source['url'])
         self.assertIsNone(scraper.source_for_event({'sourceUrl': 'https://ckswiecie.eu.evil.test/wydarzenie/x'}, self.sources))
+        self.assertEqual(scraper.source_for_event({'sourceUrl': 'https://mok.pelplin.pl/wydarzenie-334-orszak_trzech_kroli_2027-szczegoly-10164.html'}, self.sources)['id'], 'mok-pelplin')
+        self.assertEqual(scraper.source_for_event({'sourceUrl': 'https://mok.pelplin.pl/aktualnosc-344-35_final_wosp_gramy_razem_w_pelplinie.html'}, self.sources)['id'], 'mok-pelplin')
 
 if __name__ == '__main__':
     unittest.main()

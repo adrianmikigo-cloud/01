@@ -143,7 +143,8 @@
       "adapter": "rss",
       "url": "https://mok.pelplin.pl/aktualnosci.xml",
       "requiresManualReview": true,
-      "robotsCheckedAt": "2026-12-01"
+      "robotsCheckedAt": "2026-12-01",
+      "eventPathPattern": "^/(?:aktualnosc|wydarzenie)-\\d+-[^/]+\\.html$"
     }
   },
   {
