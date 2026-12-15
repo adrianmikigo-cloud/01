@@ -833,3 +833,129 @@ a.directory-card:hover, .directory-card--location:hover { border-color: #c8d1f2;
   .fullcalendar .fc-list-event-title a { font-size: 13px; }
   .fullcalendar .fc-list-event-time { font-size: 11px; }
 }
+
+/* Widok wydarzenia: pełna grafika wewnątrz artykułu i jedna czytelna sekcja „info”. */
+.simple-detail__content.simple-detail__article {
+  width: min(100%, 960px);
+  padding: 0;
+  overflow: hidden;
+}
+.simple-detail__header {
+  padding: clamp(26px, 5vw, 58px) clamp(24px, 5vw, 58px) 0;
+}
+.simple-detail__article-media {
+  margin: clamp(24px, 3.5vw, 38px) 0 0;
+}
+.simple-detail__article-media .simple-detail__hero-image {
+  width: 100%;
+  margin: 0;
+  border-radius: 0;
+  background: #eef1f8;
+}
+.simple-detail__article-media .simple-detail__hero-image picture,
+.simple-detail__article-media .simple-detail__hero-image img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: auto;
+  object-fit: contain;
+}
+.simple-detail__article-media figcaption {
+  padding: 11px clamp(24px, 5vw, 58px);
+  border-top: 1px solid #e7eaf2;
+  background: #fbfcff;
+  color: #778197;
+  font-size: 11px;
+  line-height: 1.5;
+}
+.simple-detail__article-body {
+  padding: clamp(24px, 4vw, 42px) clamp(24px, 5vw, 58px) clamp(28px, 5vw, 58px);
+}
+.simple-detail__article-body > .simple-detail__facts:first-child { margin-top: 0; }
+.simple-detail__story--info {
+  position: relative;
+  border-color: #e2e7f4;
+  background: linear-gradient(145deg, #fbfcff 0%, #fff 58%, #faf8ff 100%);
+  box-shadow: 0 12px 30px rgba(41, 55, 105, .045);
+}
+.simple-detail__story--info h2 { margin-bottom: 20px; }
+.simple-detail__story--info h3 {
+  margin: 1.65em 0 .65em;
+  color: #22377f;
+  font-family: var(--simple-display-font);
+  font-size: clamp(17px, 1.4vw, 20px);
+  font-weight: 780;
+  letter-spacing: -.025em;
+  line-height: 1.4;
+  text-wrap: balance;
+}
+.simple-detail__story--info h3:first-child { margin-top: 0; }
+.simple-detail__info-lead {
+  margin: 0 0 24px;
+  padding: clamp(16px, 2.5vw, 22px);
+  border-left: 4px solid #7159e9;
+  border-radius: 0 15px 15px 0;
+  background: linear-gradient(105deg, #f0f3ff, #f8f4ff);
+}
+.simple-detail__info-lead p {
+  margin: 0;
+  color: #2b3b72;
+  font-size: clamp(17px, 1.3vw, 19px);
+  font-weight: 560;
+  letter-spacing: -.012em;
+  line-height: 1.8;
+  text-wrap: pretty;
+}
+.simple-detail__info-body {
+  padding-top: 23px;
+  border-top: 1px solid #e6eaf3;
+}
+.simple-detail__info-body > :first-child { margin-top: 0; }
+.simple-detail__info-body > :last-child { margin-bottom: 0; }
+.simple-detail__story--info p {
+  text-wrap: pretty;
+  overflow-wrap: break-word;
+}
+.simple-detail__fact-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 250px), 1fr));
+  gap: 10px;
+  padding: 0;
+  list-style: none;
+}
+.simple-detail__fact-list li {
+  max-width: none;
+  padding: 13px 15px;
+  border: 1px solid #e6eaf4;
+  border-radius: 13px;
+  background: rgba(255, 255, 255, .92);
+  box-shadow: 0 5px 14px rgba(40, 56, 104, .035);
+  font-size: 14px;
+  line-height: 1.65;
+}
+.simple-detail__story--info .simple-detail__key-line {
+  border-left-color: #7159e9;
+  background: #f5f3ff;
+  line-height: 1.7;
+}
+.simple-detail__story--info .simple-detail__source-note { margin-bottom: 0; }
+
+@media (max-width: 720px) {
+  .simple-detail__content.simple-detail__article { width: 100%; }
+  .simple-detail__header { padding: 24px 20px 0; }
+  .simple-detail__article-media { margin-top: 22px; }
+  .simple-detail__article-media figcaption { padding-inline: 20px; font-size: 10px; }
+  .simple-detail__article-body { padding: 23px 20px 26px; }
+  .simple-detail__story--info h2 { margin-bottom: 16px; }
+  .simple-detail__story--info h3 { margin-top: 1.45em; font-size: 17px; }
+  .simple-detail__info-lead { margin-bottom: 20px; padding: 16px; border-radius: 0 12px 12px 0; }
+  .simple-detail__info-lead p { font-size: 16px; line-height: 1.78; }
+  .simple-detail__info-body { padding-top: 19px; }
+  .simple-detail__fact-list { grid-template-columns: 1fr; gap: 8px; }
+  .simple-detail__fact-list li { padding: 12px 13px; font-size: 14px; }
+}
+
+@media print {
+  .simple-detail__content.simple-detail__article { width: 100%; overflow: visible; }
+  .simple-detail__header, .simple-detail__article-body { padding-inline: 0; }
+  .simple-detail__article-media .simple-detail__hero-image { width: 100%; margin: 0; }
+  .simple-detail__article-media figcaption { display: none; }
+}
