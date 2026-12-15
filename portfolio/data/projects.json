@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T20:40:14.733Z",
+  "generatedAt": "2026-12-15T21:49:31.758Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7216,7 +7216,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 117 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 118 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -7271,8 +7271,8 @@
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 644,
-          "sizeKB": 71528,
+          "fileCount": 645,
+          "sizeKB": 71532,
           "children": [
             "IMAGE_VARIANTS.md",
             "covers",
@@ -7288,7 +7288,7 @@
           "name": "css/",
           "type": "dir",
           "fileCount": 14,
-          "sizeKB": 360,
+          "sizeKB": 362,
           "children": [
             "base.css",
             "calendar.css",
@@ -7330,7 +7330,7 @@
           "name": "js/",
           "type": "dir",
           "fileCount": 46,
-          "sizeKB": 520,
+          "sizeKB": 522,
           "children": [
             "app.js",
             "components",
@@ -7345,7 +7345,7 @@
           "name": "scripts/",
           "type": "dir",
           "fileCount": 42,
-          "sizeKB": 288,
+          "sizeKB": 289,
           "children": [
             "boards",
             "boards-index.mjs",
@@ -7411,7 +7411,7 @@
         {
           "name": "prosty.html",
           "type": "file",
-          "sizeKB": 4
+          "sizeKB": 5
         },
         {
           "name": "README.md",
@@ -7454,15 +7454,15 @@
         "cssFiles": 15,
         "jsFiles": 82,
         "jsonFiles": 14,
-        "totalFiles": 828,
-        "totalSizeKB": 73655,
+        "totalFiles": 829,
+        "totalSizeKB": 73664,
         "subpages": 61
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-15T20:39:13Z"
+      "lastUpdated": "2026-12-15T21:48:19Z"
     },
     {
       "folder": "www33",
