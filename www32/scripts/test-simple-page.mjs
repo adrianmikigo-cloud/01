@@ -45,6 +45,7 @@ assert.match(css, /--simple-reading-font: 'Manrope'/, 'the whole simple site use
 assert.match(css, /--simple-display-font: 'Plus Jakarta Sans'/, 'all page headings use a distinct modern display typeface');
 assert.match(css, /--simple-copy-leading: 1\.78/, 'the site uses a generous global reading rhythm');
 assert.match(css, /text-wrap: pretty/, 'paragraphs use balanced modern text wrapping');
+assert.match(css, /\.simple-detail__info-lead p,[\s\S]*?text-align: justify;/, 'the article lead and body copy are justified');
 assert.match(css, /--simple-green: #2858e8/, 'the refreshed page uses the reference cobalt palette');
 assert.match(css, /simple-hero h1 span \{[\s\S]*?linear-gradient\(100deg, #235de9[\s\S]*?background-clip: text/s, 'the main hero uses the blue-to-violet display accent');
 assert.match(css, /simple-detail__facts dt \{[^}]*font-weight: 900/s, 'important event labels are printed in bold uppercase');

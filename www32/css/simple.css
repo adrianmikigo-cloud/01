@@ -959,3 +959,14 @@ a.directory-card:hover, .directory-card--location:hover { border-color: #c8d1f2;
   .simple-detail__article-media .simple-detail__hero-image { width: 100%; margin: 0; }
   .simple-detail__article-media figcaption { display: none; }
 }
+
+/* Czytelny, wyjustowany tekst artykułu z automatycznym dzieleniem wyrazów. */
+.simple-detail__intro,
+.simple-detail__info-lead p,
+.simple-detail__story--info p {
+  text-align: justify;
+  text-align-last: left;
+  text-justify: inter-word;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
