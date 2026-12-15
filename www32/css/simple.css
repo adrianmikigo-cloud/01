@@ -1066,3 +1066,49 @@ a.directory-card:hover, .directory-card--location:hover { border-color: #c8d1f2;
 .simple-detail__hero-image img {
   object-position: 50% 0 !important;
 }
+
+/* Nowy, większy pakiet pastelowych ikon SVG dla widoku wydarzenia. */
+.simple-icon { display: block; width: 24px; height: 24px; flex: 0 0 auto; }
+.simple-detail__facts { grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); }
+.simple-detail__facts dt { gap: 10px; }
+.simple-detail__fact-icon,
+.simple-detail__section-icon {
+  display: inline-grid;
+  flex: 0 0 auto;
+  place-items: center;
+}
+.simple-detail__fact-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 13px;
+}
+.simple-detail__fact-icon .simple-icon { width: 23px; height: 23px; }
+.simple-detail__fact--calendar .simple-detail__fact-icon { background: #e8efff; color: #6680c8; }
+.simple-detail__fact--clock .simple-detail__fact-icon { background: #f2ecff; color: #9174bd; }
+.simple-detail__fact--pin .simple-detail__fact-icon { background: #ffedf1; color: #c87b90; }
+.simple-detail__fact--map .simple-detail__fact-icon { background: #e8f7f2; color: #609b87; }
+.simple-detail__fact--ticket .simple-detail__fact-icon { background: #fff4df; color: #bd934e; }
+.simple-detail__fact--building .simple-detail__fact-icon { background: #eff1f7; color: #7d899f; }
+.simple-detail__fact--clock dd,
+.simple-detail__fact--pin dd,
+.simple-detail__fact--map dd,
+.simple-detail__fact--building dd {
+  color: #1d2b5b;
+  font-weight: 850;
+}
+.simple-detail__section-icon {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+}
+.simple-detail__section-icon .simple-icon { width: 24px; height: 24px; }
+.simple-detail__section-icon--info { background: #efeaff; color: #7c68b8; }
+.simple-detail__section-icon--image { background: #e7f5f0; color: #5c9886; }
+.simple-detail__content .simple-eyebrow .simple-icon { width: 17px; height: 17px; color: #8269bd; }
+
+@media (max-width: 720px) {
+  .simple-detail__fact-icon { width: 36px; height: 36px; border-radius: 12px; }
+  .simple-detail__fact-icon .simple-icon { width: 21px; height: 21px; }
+  .simple-detail__section-icon { width: 36px; height: 36px; border-radius: 12px; }
+  .simple-detail__section-icon .simple-icon { width: 21px; height: 21px; }
+}
