@@ -34,15 +34,40 @@ jobs:
             'https://sck.starogard.pl/wydarzenia/koncert-noworoczny/',
             'https://sck.starogard.pl/wydarzenia/x-dobroczynny-bal-prezydencki/',
           ]
+          block_selector = 'h1, h2, h3, h4, p, li, blockquote, figcaption, dt, dd, address'
+          container_xpath = './/div | .//section | .//td | .//p | .//li | .//h1 | .//h2 | .//h3 | .//h4 | .//blockquote | .//figcaption | .//dt | .//dd | .//address'
           result = []
           for url in urls:
             response = Fetcher.get(url, timeout=60, retries=3, follow_redirects=True,
                                    impersonate=None, stealthy_headers=False)
             page = Selector(response.body, url=url)
             details = scraper.event_details(page, url)
+            scope = scraper.first(page, '.entry-content, .event-description, .tribe-events-single-event-description, [itemprop="description"], .post-content, .article-content, .event-content, article, main, #content') or page
+            body = scraper.first(page, 'body')
+            blocks = []
+            for node in scope.css(block_selector + ', div, section, td'):
+              tag = str(getattr(node, 'tag', '') or '').lower()
+              if tag in {'div', 'section', 'td'} and node.xpath(container_xpath):
+                continue
+              value = scraper.text(node)
+              if not value:
+                continue
+              if 'Sklep' in value or 'Śpiewnik' in value or 'Skarpetki' in value or len(blocks) < 3:
+                blocks.append({
+                  'path': ' > '.join(scraper.clean(a.attrib.get('class', '')) for a in node.xpath('ancestor-or-self::*')),
+                  'tag': tag, 'text': value[:500],
+                  'peripheral': scraper.is_peripheral(node, scope),
+                  'otherEvent': scraper.links_to_other_event(node, url),
+                })
             result.append({'url': url, 'status': response.status,
+                           'bodyClass': body.attrib.get('class', '') if body else '',
+                           'scopePath': ' > '.join(str(getattr(a, 'tag', '')) for a in scope.xpath('ancestor-or-self::*')),
+                           'scopeCharacters': len(scraper.text(scope)),
                            'characters': len(details['description']),
-                           'description': details['description']})
+                           'description': details['description'],
+                           'blocks': blocks})
+            with open('tmp/sck-scope-' + url.rstrip('/').split('/')[-1] + '.html', 'w') as f:
+              f.write(getattr(scope, 'html_content', ''))
           with open('tmp/sck-minimal.json', 'w') as f:
             json.dump(result, f, ensure_ascii=False, indent=2)
           PY
@@ -51,7 +76,7 @@ jobs:
         if: always()
         run: |
           git add -f tmp/debug-run.log tmp/sck-debug.log tmp/offline-tests.log tmp/sck-minimal.log 2>/dev/null || true
-          if [ -f tmp/sck-minimal.json ]; then git add -f tmp/sck-minimal.json; fi
+          git add -f tmp/sck-minimal.json tmp/sck-scope-*.html 2>/dev/null || true
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git commit -m "Add temporary extraction completeness diagnostics" || true
