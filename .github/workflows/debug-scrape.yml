@@ -1,6 +1,8 @@
 name: Debug scrape structure
 
 on:
+  push:
+    branches: [arena/03ab4c7e-01]
   workflow_dispatch:
 
 permissions:
