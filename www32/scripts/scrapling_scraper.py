@@ -94,9 +94,8 @@ def is_peripheral(node, boundary=None):
     """True when a node belongs to navigation, a sidebar or related content.
 
     With a content-root boundary, global layout classes on body/html do not
-    leak into the decision. WordPress sites often put ``has-sidebar`` on the
-    body even when the event body itself has no sidebar; checking every
-    ancestor would then reject every article paragraph.
+    leak into the decision. WordPress sites often put ``no-sidebar`` on the
+    body; checking every ancestor would then reject every article paragraph.
     """
     ancestors = list(node.xpath('ancestor-or-self::*'))
     if boundary is not None:
@@ -261,7 +260,7 @@ def event_details(page, base):
             # The detail page is the source of truth, but its navigation,
             # footer, sidebars and "related events" belong to the surrounding
             # website. Limit that check to the selected content root so global
-            # body classes such as "has-sidebar" do not erase the article.
+            # body classes such as "no-sidebar" do not erase the article.
             if is_peripheral(node, scope) or links_to_other_event(node, base):
                 continue
             value = text(node)

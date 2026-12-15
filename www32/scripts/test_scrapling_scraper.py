@@ -102,6 +102,18 @@ class ScraplingTest(unittest.TestCase):
         self.assertNotIn('Sklep', details['description'])
         self.assertNotIn('Produkt spoza artykułu.', details['description'])
 
+    def test_scope_skips_metadata_and_small_ticket_widgets(self):
+        base = 'https://biletyna.pl/koncert/Przykladowy/Przykladowy/Tczew'
+        article = 'Pełny opis wydarzenia z programem, wykonawcami i informacjami organizacyjnymi. ' * 4
+        page = Selector(f'''<html><body><main>
+          <div class="event-content">Kup bilet — dostępnych jest jeszcze 50 miejsc.</div>
+          <meta itemprop="description" content="Krótki opis">
+          <p>{article}</p></main></body></html>''', url=base)
+        scope = scraper.content_scope(page)
+        self.assertEqual(str(getattr(scope, 'tag', '')).lower(), 'main')
+        details = scraper.event_details(page, base)
+        self.assertIn('Pełny opis wydarzenia', details['description'])
+
     def test_leaf_container_fallback_keeps_lead_and_ticket_links(self):
         base = 'https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-10/860-spektakl'
         page = Selector('''<html><body><main>
