@@ -22,12 +22,15 @@ jobs:
       - run: python -m pip install -r www32/scripts/scrapling-requirements.txt
       - run: |
           mkdir -p tmp
+          python www32/scripts/test_scrapling_scraper.py > tmp/offline-tests.log 2>&1
+        continue-on-error: true
+      - run: |
           DEBUG_EVENTS=koncert-noworoczny-2027-sala-sokol-starogard,xi-dobroczynny-bal-prezydencki-starogard-2027 python www32/scripts/debug_extraction.py --out tmp/sck-diagnostics.json > tmp/sck-debug.log 2>&1
         continue-on-error: true
       - name: Commit diagnostics for retrieval through Git
         if: always()
         run: |
-          git add -f tmp/debug-run.log tmp/sck-debug.log 2>/dev/null || true
+          git add -f tmp/debug-run.log tmp/sck-debug.log tmp/offline-tests.log 2>/dev/null || true
           if [ -f tmp/sck-diagnostics.json ]; then git add -f tmp/sck-diagnostics.json; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

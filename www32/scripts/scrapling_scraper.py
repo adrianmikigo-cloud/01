@@ -85,9 +85,19 @@ def links_to_other_event(node, base):
     return False
 
 
-def is_peripheral(node):
-    """True when a node belongs to navigation, a sidebar or related content."""
-    for element in node.xpath('ancestor-or-self::*'):
+def is_peripheral(node, boundary=None):
+    """True when a node belongs to navigation, a sidebar or related content.
+
+    With a content-root boundary, global layout classes on body/html do not
+    leak into the decision. WordPress sites often put ``has-sidebar`` on the
+    body even when the event body itself has no sidebar; checking every
+    ancestor would then reject every article paragraph.
+    """
+    ancestors = list(node.xpath('ancestor-or-self::*'))
+    if boundary is not None:
+        depth = len(boundary.xpath('ancestor-or-self::*'))
+        ancestors = ancestors[-depth:] if depth else []
+    for element in ancestors:
         tag = str(getattr(element, 'tag', '') or '').lower()
         if tag in PERIPHERAL_TAGS:
             return True
@@ -211,20 +221,39 @@ def event_details(page, base):
     if urlsplit(base).hostname == 'kaliska.pl':
         title = text(first(page, 'main h2, #mainContent h2, .event h2')) or title
     scope = first(page, '.entry-content, .event-description, .tribe-events-single-event-description, [itemprop="description"], .post-content, .article-content, .event-content, article, main, #content') or page
-    paragraphs = []
-    for node in scope.css('h1, h2, h3, h4, p, li, blockquote, figcaption, dt, dd, address'):
-        # The detail page is the source of truth, but its navigation, footer,
-        # sidebars and "related events" belong to the surrounding website.
-        if is_peripheral(node) or links_to_other_event(node, base):
-            continue
-        value = text(node)
-        if not value or value in paragraphs:
-            continue
-        if RELATED_SECTION.fullmatch(value):
-            break
-        if value in BOILERPLATE_LINES:
-            continue
-        paragraphs.append(value)
+    block_selector = 'h1, h2, h3, h4, p, li, blockquote, figcaption, dt, dd, address'
+    container_xpath = './/div | .//section | .//td | .//p | .//li | .//h1 | .//h2 | .//h3 | .//h4 | .//blockquote | .//figcaption | .//dt | .//dd | .//address'
+    def collect_blocks(include_leaf_containers=False):
+        values = []
+        nodes = list(scope.css(block_selector + (', div, section, td' if include_leaf_containers else '')))
+        if include_leaf_containers:
+            nodes = [scope, *nodes]
+        for node in nodes:
+            tag = str(getattr(node, 'tag', '') or '').lower()
+            if include_leaf_containers and tag in {'div', 'section', 'td'} and node.xpath(container_xpath):
+                continue
+            # The detail page is the source of truth, but its navigation,
+            # footer, sidebars and "related events" belong to the surrounding
+            # website. Limit that check to the selected content root so global
+            # body classes such as "has-sidebar" do not erase the article.
+            if is_peripheral(node, scope) or links_to_other_event(node, base):
+                continue
+            value = text(node)
+            if not value or value in values:
+                continue
+            if RELATED_SECTION.fullmatch(value):
+                break
+            if value in BOILERPLATE_LINES:
+                continue
+            values.append(value)
+        return values
+    paragraphs = collect_blocks()
+    # Some CMS templates put the lead and ticket links directly in a leaf
+    # div (often with <br>) instead of paragraphs. Only use that broader pass
+    # for a real content root and when the normal pass looks incomplete.
+    scope_length = len(text(scope))
+    if scope is not page and scope_length and sum(map(len, paragraphs)) < scope_length * 0.5:
+        paragraphs = collect_blocks(include_leaf_containers=True) or paragraphs
     description = '\n\n'.join(paragraphs) or clean(re.sub(r'<[^>]+>', ' ', str(event.get('description') or ''))) or attr(page, 'meta[property="og:description"]', 'content')
     start_value = event.get('startDate') or attr(page, '[itemprop="startDate"], time[datetime]:not([itemprop="datePublished"])', 'datetime') or text(first(page, '.tribe-event-date-start, .event-date'))
     end_value = event.get('endDate') or attr(page, '[itemprop="endDate"]', 'datetime') or text(first(page, '.tribe-event-date-end'))
@@ -274,7 +303,7 @@ def event_details(page, base):
             return False
         return True
     for node in scope.css('img, a[href]'):
-        if is_peripheral(node):
+        if is_peripheral(node, scope):
             continue
         if not belongs_to_event(node):
             continue

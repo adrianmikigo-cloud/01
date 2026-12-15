@@ -84,6 +84,34 @@ class ScraplingTest(unittest.TestCase):
         self.assertEqual((result['venue'], result['address']), ('Sala', 'Tczew'))
         self.assertEqual(result['ticketUrl'], '')
 
+    def test_body_layout_sidebar_does_not_hide_article_paragraphs(self):
+        base = 'https://sck.starogard.pl/wydarzenia/koncert-noworoczny/'
+        page = Selector('''<html><head>
+          <meta property="og:description" content="Krótki opis zakończony […]">
+          </head><body class="wp-singular has-sidebar">
+          <article><div class="entry-content">
+          <p>Pierwszy pełny akapit artykułu.</p>
+          <p>Drugi akapit z programem wydarzenia.</p>
+          </div></article></body></html>''', url=base)
+        details = scraper.event_details(page, base)
+        self.assertIn('Pierwszy pełny akapit artykułu.', details['description'])
+        self.assertIn('Drugi akapit z programem wydarzenia.', details['description'])
+        self.assertNotIn('[…]', details['description'])
+
+    def test_leaf_container_fallback_keeps_lead_and_ticket_links(self):
+        base = 'https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-10/860-spektakl'
+        page = Selector('''<html><body><main>
+          <h1>Spektakl komediowy</h1>
+          <div class="djev_fulltext"><div><span>Zapraszamy na wyjątkowe przedstawienie.</span><br>
+          <span>Bilety dostępne:</span> <a href="https://biletyna.pl/event/view/id/1">biletyna.pl</a></div></div>
+          <h3>10.01.2027</h3><h3>Sala Widowiskowa</h3>
+          </main></body></html>''', url=base)
+        details = scraper.event_details(page, base)
+        self.assertIn('Zapraszamy na wyjątkowe przedstawienie.', details['description'])
+        self.assertIn('Bilety dostępne:', details['description'])
+        self.assertIn('biletyna.pl', details['description'])
+        self.assertIn('10.01.2027', details['description'])
+
     def test_upcoming_uses_end_date_and_warsaw_boundary(self):
         today = '2026-12-15'
         self.assertTrue(scraper.is_upcoming({'startDate': '2026-12-14', 'endDate': '2026-12-19'}, today))
