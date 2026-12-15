@@ -48,6 +48,22 @@ class ScraplingTest(unittest.TestCase):
             'https://kociewie24.eu/wp-content/uploads/2026/second-photo.jpg',
         ])
         self.assertFalse(details['imagesVerified'])
+        page = Selector('''<html><body><main>
+          <div class="skip-link">Przejdź do treści</div>
+          <div class="breadcrumbs">Wydarzenia</div>
+          <article><div class="entry-content"><h1>Koncert</h1><p>Właściwy opis wydarzenia.</p>
+          <h2>Program</h2><p>Koncert i spotkanie z wykonawcami.</p>
+          <h2>Zobacz również</h2><p>Inne wydarzenie z kalendarza.</p></div>
+          <div class="main-navigation"><p>Menu serwisu</p></div>
+          <div class="site-footer"><p>Portal turystyczny Kociewie24.eu tel. 601 633 292</p></div>
+          </article></main></body></html>''', url='https://kociewie24.eu/wydarzenie/test/')
+        details = scraper.event_details(page, 'https://kociewie24.eu/wydarzenie/test/')
+        self.assertIn('Właściwy opis wydarzenia.', details['description'])
+        self.assertIn('Koncert i spotkanie z wykonawcami.', details['description'])
+        self.assertNotIn('Inne wydarzenie', details['description'])
+        self.assertNotIn('Menu serwisu', details['description'])
+        self.assertNotIn('Portal turystyczny', details['description'])
+        self.assertNotIn('Przejdź do treści', details['description'])
         page = Selector('''<html><head><meta property="og:image" content="https://biletyna.pl/file/get/id/1"></head>
           <body><main><article><h1>Kabaret</h1><a href="/kabaret/Inny/Tczew"><img src="https://biletyna.pl/file/get/id/2"></a>
           <a href="/kabaret/Ten/Tczew"><img src="https://biletyna.pl/file/get/id/3"></a>
@@ -65,6 +81,12 @@ class ScraplingTest(unittest.TestCase):
         self.assertEqual((result['startDate'], result['startTime']), ('2026-12-12', '19:00'))
         self.assertEqual((result['venue'], result['address']), ('Sala', 'Tczew'))
         self.assertEqual(result['ticketUrl'], '')
+
+    def test_upcoming_uses_end_date_and_warsaw_boundary(self):
+        today = '2026-12-15'
+        self.assertTrue(scraper.is_upcoming({'startDate': '2026-12-14', 'endDate': '2026-12-19'}, today))
+        self.assertTrue(scraper.is_upcoming({'startDate': '2026-12-15'}, today))
+        self.assertFalse(scraper.is_upcoming({'startDate': '2026-12-14'}, today))
 
     def test_ical_rss(self):
         ics = b'BEGIN:VCALENDAR\r\nBEGIN:VEVENT\r\nUID:123\r\nDTSTART;VALUE=DATE:20270410\r\nDTEND;VALUE=DATE:20270412\r\nSUMMARY:Festiwal\r\nURL:https://owidz.pl/wydarzenia/festiwal/\r\nEND:VEVENT\r\nEND:VCALENDAR'

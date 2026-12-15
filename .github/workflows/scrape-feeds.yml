@@ -12,6 +12,11 @@ on:
         type: boolean
         required: false
         default: false
+      upcoming_only:
+        description: Przy odświeżaniu katalogu pobieraj tylko wydarzenia trwające i nadchodzące
+        type: boolean
+        required: false
+        default: false
       publish_media_review:
         description: Zapisz wszystkie zebrane obrazy jako NIEZATWIERDZONE propozycje do redakcyjnego podglądu na bieżącej gałęzi
         type: boolean
@@ -78,13 +83,18 @@ jobs:
           SOURCE: ${{ inputs.source }}
           EVENT: ${{ inputs.event }}
           CATALOG_DETAILS: ${{ inputs.catalog_details }}
+          UPCOMING_ONLY: ${{ inputs.upcoming_only }}
           SCRAPE_OUT: ${{ runner.temp }}/scrape-inbox/latest.json
         run: |
           mkdir -p "$(dirname "$SCRAPE_OUT")"
           if [[ -n "$EVENT" ]]; then
             python www32/scripts/scrapling_scraper.py --event "$EVENT" --out "$SCRAPE_OUT"
           elif [[ "$CATALOG_DETAILS" == "true" ]]; then
-            python www32/scripts/scrapling_scraper.py --catalog-details --out "$SCRAPE_OUT"
+            if [[ "$UPCOMING_ONLY" == "true" ]]; then
+              python www32/scripts/scrapling_scraper.py --catalog-details --upcoming-only --out "$SCRAPE_OUT"
+            else
+              python www32/scripts/scrapling_scraper.py --catalog-details --out "$SCRAPE_OUT"
+            fi
           elif [[ "$SOURCE" == "all" ]]; then
             python www32/scripts/scrapling_scraper.py --out "$SCRAPE_OUT"
           else
