@@ -2,6 +2,7 @@
 """Temporary diagnostic: compare saved event text with the readable detail-page DOM."""
 import argparse
 import json
+import os
 import re
 import sys
 from collections import Counter
@@ -183,7 +184,22 @@ def inspect(event, source, client):
         record['htmlBytes'] = len(body)
     except Exception as exc:
         record['error'] = str(exc)
-        return record
+        # Diagnostic-only fallback: the production run already fetched every
+        # page successfully; retry a transient robots/page timeout directly.
+        try:
+            from scrapling.fetchers import Fetcher
+            response = Fetcher.get(url, timeout=60, retries=3, follow_redirects=True,
+                                   impersonate=None, stealthy_headers=False,
+                                   headers={'User-Agent': 'KociewieLive/1.0 (+https://adrianmikigo-cloud.github.io/01/www32/; contact via portal)', 'Accept': '*/*'})
+            if not 200 <= response.status < 300:
+                raise ValueError(f'HTTP {response.status}')
+            body = response.body
+            record['fetchOk'] = True
+            record['htmlBytes'] = len(body)
+            record['diagnosticFallback'] = True
+        except Exception as fallback_exc:
+            record['fallbackError'] = str(fallback_exc)
+            return record
 
     from scrapling.parser import Selector
     page = Selector(body, url=url)
@@ -294,6 +310,9 @@ def main():
     parser.add_argument('--out', default=str(ROOT.parent / 'tmp/extraction-diagnostics.json'))
     options = parser.parse_args()
     events = json.loads((ROOT / 'data/events.json').read_text())
+    selected = set(filter(None, os.environ.get('DEBUG_EVENTS', '').split(',')))
+    if selected:
+        events = [event for event in events if event['id'] in selected]
     sources = json.loads((ROOT / 'data/sources.json').read_text())
     jobs = {}
     skipped = []
