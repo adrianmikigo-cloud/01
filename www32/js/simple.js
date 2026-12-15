@@ -124,29 +124,101 @@ function editorialParagraphs(text) {
   const factIconStart = new RegExp(`(?=${factIcons})`, 'u');
   const startsWithFactIcon = new RegExp(`^(?:${factIcons})`, 'u');
   const hasEmoji = /\p{Extended_Pictographic}/u;
-  return String(text || '').replace(/\r/g, '').split(/\n\s*\n/).map((block) => block.trim()).filter(Boolean).map((block) => {
+  const label = '(?:DATA|TERMIN|GODZINA|GODZINY|GODZ\\.|MIEJSCE|GDZIE|LOKALIZACJA|NAZWA WYDARZENIA|WSTĘP|WPISOWE|ORGANIZATOR(?:ZY)?|BILETY|CENA|CENY|ZAPISY|REZERWACJA|SPRZEDAŻ|ADRES|KONTAKT|TELEFON|E-MAIL|EMAIL|STRONA|PATRONAT|PATRONI(?: MEDIALNI)?|PARTNER(?:ZY)?(?: MEDIALNI)?|SCENARIUSZ(?: I REŻYSERIA)?|REŻYSERIA|OBSADA|W OBSADZIE|ZESPÓŁ INSTRUMENTALNY|KATEGORIA WIEKOWA|CZAS TRWANIA|PRODUKCJA|WERSJA JĘZYKOWA|SCENOGRAFIA|MUZYKA|KOSTIUMY|ONLINE|STACJONARNIE|DOSTĘPNE BILETY|INFORMACJE O FILMIE|TWÓRCY|ILUSTRACJA)';
+  const keyLine = new RegExp(`^(${label})\\s*[:–—-]\\s*(.*)$`, 'iu');
+  const inlineLabel = new RegExp(`(^|\\s)(${label})(:)`, 'giu');
+  const bulletMarker = /^[-–—*•▪◦●]\s+/u;
+  const numberedMarker = /^\d+[.)]\s+/u;
+  const formatInline = (value) => esc(value).replace(inlineLabel, '$1<strong>$2$3</strong>');
+  const isHeading = (line) => {
+    if (line.length > 96 || line.includes(':')) return false;
+    const emoji = hasEmoji.test(line);
+    if (!emoji) return !/[.,;?]/u.test(line);
+    return line.length <= 72 && !/[.,;]/u.test(line) && /[?!]$/u.test(line);
+  };
+  const isListItem = (line) => !hasEmoji.test(line)
+    && !isHeading(line)
+    && (bulletMarker.test(line)
+      || numberedMarker.test(line)
+      || (/^\p{Ll}/u.test(line) && line.length <= 120)
+      || /[,;]$/u.test(line));
+  const stripMarker = (line) => line.replace(bulletMarker, '').replace(numberedMarker, '');
+
+  const renderBlock = (block) => {
     const lines = block.split('\n').map((line) => line.trim()).filter(Boolean);
     if (lines.length === 1) {
       const line = lines[0];
       // Etykieta „Opis wydarzenia” powtarza nagłówek sekcji — pomijamy ją.
       if (/^opis(?: wydarzenia)?$/iu.test(line)) return '';
-      const looksLikeHeading = line.length <= 96
-        && !hasEmoji.test(line)
-        && !line.includes(':')
-        && !/[.,;?]/u.test(line);
-      if (looksLikeHeading) return `<h3>${esc(line)}</h3>`;
+      if (isHeading(line)) return `<h3>${esc(line)}</h3>`;
+      if (bulletMarker.test(line) || numberedMarker.test(line)) {
+        return `<p>${formatInline(stripMarker(line))}</p>`;
+      }
+    }
+    if (lines.length > 1 && lines.every((line) => isListItem(line))) {
+      return `<ul class="simple-detail__bullet-list">${lines.map((line) => `<li>${formatInline(stripMarker(line))}</li>`).join('')}</ul>`;
     }
     const parts = block.split(factIconStart).map((part) => part.trim()).filter(Boolean);
     if (parts.length > 1 && parts.every((part) => startsWithFactIcon.test(part) && /[\p{L}\p{N}]/u.test(part))) {
-      return `<ul class="simple-detail__bullet-list simple-detail__fact-list">${parts.map((part) => `<li>${esc(part)}</li>`).join('')}</ul>`;
+      return `<ul class="simple-detail__bullet-list simple-detail__fact-list">${parts.map((part) => `<li>${formatInline(part)}</li>`).join('')}</ul>`;
     }
     return lines.map((line) => {
-      const keyLine = line.match(/^(DATA|TERMIN|GODZINA|MIEJSCE|GDZIE|LOKALIZACJA|NAZWA WYDARZENIA|WSTĘP|ORGANIZATOR)\s*[:–—-]\s*(.*)$/iu);
-      return keyLine
-        ? `<p class="simple-detail__key-line"><strong>${esc(keyLine[1])}:</strong> ${esc(keyLine[2])}</p>`
-        : `<p>${esc(line)}</p>`;
+      const match = line.match(keyLine);
+      return match
+        ? `<p class="simple-detail__key-line"><strong>${esc(match[1])}:</strong> ${formatInline(match[2])}</p>`
+        : `<p>${formatInline(line)}</p>`;
     }).join('');
-  }).join('');
+  };
+
+  const blocks = String(text || '').replace(/\r/g, '').split(/\n\s*\n/).map((block) => block.trim()).filter(Boolean);
+  const nodes = [];
+  for (let index = 0; index < blocks.length;) {
+    if (isListItem(blocks[index])) {
+      const items = [];
+      while (index < blocks.length && isListItem(blocks[index])) {
+        items.push(stripMarker(blocks[index]));
+        index += 1;
+      }
+      nodes.push(items.length > 1
+        ? `<ul class="simple-detail__bullet-list">${items.map((item) => `<li>${formatInline(item)}</li>`).join('')}</ul>`
+        : renderBlock(items[0]));
+      continue;
+    }
+    nodes.push(renderBlock(blocks[index]));
+    index += 1;
+  }
+  return nodes.filter(Boolean).join('');
+}
+
+function eventShareUrl(event) {
+  try {
+    return new URL(`wydarzenia/${encodeURIComponent(event.slug)}.html`, location.href).href;
+  } catch {
+    return location.href;
+  }
+}
+
+async function copyShareText(value) {
+  try {
+    if (navigator.clipboard?.writeText) {
+      await navigator.clipboard.writeText(value);
+      return true;
+    }
+  } catch { /* fallback poniżej */ }
+  try {
+    const field = document.createElement('textarea');
+    field.value = value;
+    field.setAttribute('readonly', '');
+    field.style.position = 'fixed';
+    field.style.opacity = '0';
+    document.body.append(field);
+    field.select();
+    const copied = typeof document.execCommand === 'function' && document.execCommand('copy');
+    field.remove();
+    return Boolean(copied);
+  } catch {
+    return false;
+  }
 }
 
 function renderDetail(event) {
@@ -182,6 +254,10 @@ function renderDetail(event) {
   ].filter(Boolean);
   const sourceNotice = event.sourceUrl ? `<p class="simple-detail__source-note">Szczegóły i ewentualne zmiany sprawdź u organizatora: <a href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">${esc(event.sourceName || 'oficjalne źródło')} ↗</a>.</p>` : '';
   const mediaCaption = detailImage ? `<figcaption>Grafika wydarzenia${event.sourceName ? ` · ${esc(event.sourceName)}` : ''}</figcaption>` : '';
+  const shareUrl = eventShareUrl(event);
+  const facebookShareUrl = `https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(shareUrl)}`;
+  const facebookIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.1h-3.1V8.9c0-.9.3-1.5 1.6-1.5h1.7V4.6c-.3 0-1.3-.1-2.5-.1-2.5 0-4.2 1.5-4.2 4.3v2.1H7.4V14h2.7v8h3.4z"/></svg>';
+  const instagramIcon = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.7" r="1.2" fill="currentColor"/></svg>';
 
   main.innerHTML = `<article class="simple-detail">
       <div class="simple-detail__content simple-detail__article">
@@ -200,10 +276,30 @@ function renderDetail(event) {
             ${event.ticketUrl ? `<a class="simple-action simple-action--primary" href="${esc(event.ticketUrl)}" target="_blank" rel="noopener noreferrer">Bilety ↗</a>` : ''}
             ${event.sourceUrl ? `<a class="simple-action" href="${esc(event.sourceUrl)}" target="_blank" rel="noopener noreferrer">Oryginalna strona wydarzenia ↗</a>` : ''}
           </div>
+          <div class="simple-detail__share">
+            <p class="simple-detail__share-title"><strong>Udostępnij wydarzenie</strong></p>
+            <div class="simple-detail__share-actions">
+              <a class="simple-share simple-share--facebook" href="${esc(facebookShareUrl)}" target="_blank" rel="noopener noreferrer" aria-label="Udostępnij wydarzenie na Facebooku">${facebookIcon}<span>Facebook</span></a>
+              <button class="simple-share simple-share--instagram" type="button" data-share-instagram aria-label="Udostępnij na Instagramie — skopiuj link i otwórz Instagram">${instagramIcon}<span>Instagram</span></button>
+            </div>
+            <p class="simple-detail__share-status" data-share-status role="status" aria-live="polite"></p>
+          </div>
         </div>
       </div>
       ${gallery ? `<section class="simple-detail__gallery-block" aria-label="Galeria zdjęć"><h2><span aria-hidden="true">▧</span> Zdjęcia z wydarzenia</h2><div class="simple-detail__gallery">${gallery}</div></section>` : ''}
     </article>`;
+  main.querySelector('[data-share-instagram]')?.addEventListener('click', async () => {
+    const status = main.querySelector('[data-share-status]');
+    // Instagram nie ma publicznego adresu do udostępniania linków jak Facebook.
+    // Otwieramy serwis i kopiujemy gotowy adres do wklejenia w poście lub bio.
+    window.open('https://www.instagram.com/', '_blank', 'noopener,noreferrer');
+    const copied = await copyShareText(shareUrl);
+    if (status) {
+      status.textContent = copied
+        ? 'Link wydarzenia skopiowany — wklej go w Instagramie.'
+        : 'Nie udało się skopiować automatycznie. Skopiuj adres strony z paska przeglądarki.';
+    }
+  });
   document.title = `${event.title} — ${event.city} | KOCIEWIE LIVE`;
 }
 
