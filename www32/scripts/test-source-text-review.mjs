@@ -52,4 +52,17 @@ const reviewPage = await readFile(new URL('../source-text-review.html', import.m
 assert.match(reviewPage, /Zatwierdzam poniższy, poprawiony tekst/);
 assert.match(reviewPage, /Pobierz JSON/);
 assert.match(reviewPage, /localStorage/);
+const currentEditSource = reviewPage.match(/function currentEdit\(id,record\)\{[\s\S]*?\n  \}\n  function count/)?.[0].replace(/\n  function count$/, '');
+assert.ok(currentEditSource, 'review page has version-aware local decision handling');
+const makeCurrentEdit = new Function('edits', `${currentEditSource}; return currentEdit;`);
+const decisions = makeCurrentEdit({
+  stale: { sourceUrl: 'https://example.test/event', text: 'Stara wersja', selected: true },
+  unchanged: { sourceUrl: 'https://example.test/event', text: 'Ta sama wersja', selected: true },
+  oldVersion: { sourceUrl: 'https://example.test/event', updatedAt: 'old', text: 'Ta sama wersja', selected: true },
+  draft: { sourceUrl: 'https://example.test/event', text: 'Robocza poprawka', selected: false },
+});
+assert.deepEqual(decisions('stale', { sourceUrl: 'https://example.test/event', updatedAt: 'new', text: 'Nowa wersja' }), { edit: {}, stale: true }, 'old approval cannot be exported as approval of changed text');
+assert.equal(decisions('unchanged', { sourceUrl: 'https://example.test/event', updatedAt: 'new', text: 'Ta sama wersja' }).edit.selected, true, 'legacy local approval remains valid when text is unchanged');
+assert.equal(decisions('oldVersion', { sourceUrl: 'https://example.test/event', updatedAt: 'new', text: 'Ta sama wersja' }).stale, true, 'version mismatch invalidates approval');
+assert.equal(decisions('draft', { sourceUrl: 'https://example.test/event', updatedAt: 'new', text: 'Nowa wersja' }).edit.text, 'Robocza poprawka', 'unsubmitted local draft is not silently discarded');
 console.log('OK: expanded source text enters an exact-source manual review queue and is not published without approval.');
