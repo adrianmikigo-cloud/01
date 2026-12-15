@@ -1,0 +1,42 @@
+[2026-12-15 18:42:18] WARNING: Proxy 'None' failed (attempt 1) | Retrying in 1 seconds...
+[2026-12-15 18:42:39] ERROR: Failed after 2 attempts: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+Traceback (most recent call last):
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/requests/session.py", line 1016, in _request_once
+    self._run_blocking(c.perform)
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/requests/session.py", line 621, in _run_blocking
+    return fn()
+           ^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/curl.py", line 633, in perform
+    self._check_error(ret, "perform")
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/curl.py", line 353, in _check_error
+    raise error
+curl_cffi.curl.CurlError: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "/home/runner/work/01/01/www32/scripts/debug_extraction.py", line 308, in <module>
+    main()
+  File "/home/runner/work/01/01/www32/scripts/debug_extraction.py", line 291, in main
+    client.load_robots()
+  File "/home/runner/work/01/01/www32/scripts/scrapling_scraper.py", line 398, in load_robots
+    data, _ = self.get(urljoin(self.base, '/robots.txt'), 'robots')
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/01/01/www32/scripts/scrapling_scraper.py", line 384, in get
+    response = Fetcher.get(url, timeout=20, retries=2, follow_redirects=False, impersonate=None,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scrapling/fetchers/requests.py", line 33, in get
+    return __FetcherClientInstance__.get(url, **_merge_selector_config(cls, kwargs))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scrapling/engines/static.py", line 342, in get
+    return self._make_request("GET", stealth=stealthy_headers, url=url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scrapling/engines/static.py", line 290, in _make_request
+    response = session.request(method, **request_args)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/requests/session.py", line 1097, in request
+    return self._request_once(
+           ^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/curl_cffi/requests/session.py", line 1023, in _request_once
+    raise error(str(e), e.code, rsp) from e
+curl_cffi.requests.exceptions.Timeout: Failed to perform, curl: (28) Connection timed out after 20001 milliseconds. See https://curl.se/libcurl/c/libcurl-errors.html first for more details.
