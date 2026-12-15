@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-13T17:44:48.837409+00:00",
+  "generatedAt": "2026-12-15T16:04:47.029132+00:00",
   "reviewRequired": true,
   "autoPublish": false,
   "events": {
@@ -138,7 +138,7 @@
     "xv-owidzki-jarmark-bozonarodzeniowy-2026": {
       "title": "XV Owidzki Jarmark Bożonarodzeniowy",
       "sourceUrl": "https://owidz.pl/wydarzenie/xv-owidzki-jarmark-bozonarodzeniowy/",
-      "updatedAt": "2026-12-13T07:19:58.323Z",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://owidz.pl/wp-content/uploads/2022/05/01-Widok-z-lotu-ptaka-na-Grodzisko-Owidz-zdj..jpg",
@@ -1150,7 +1150,7 @@
     "kabaret-neo-nowka-iq-starogard-gdanski-2027": {
       "title": "Kabaret Neo-Nówka – „IQ”",
       "sourceUrl": "https://biletyna.pl/kabaret/Kabaret-Neo-Nowka/IQ/Starogard-Gdanski",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/448856",
@@ -1164,13 +1164,15 @@
         "https://biletyna.pl/file/get/w/260/id/385141/filename/01585f85bdce2642e16cd7daac3e61a1.jpg",
         "https://biletyna.pl/file/get/w/260/id/426900/filename/9135a26a7f593cc648effc83b11a7a5c.jpg",
         "https://biletyna.pl/file/get/w/260/id/399751/filename/e0374ff913e6a6301b656f4886dad6c2.png",
-        "https://biletyna.pl/file/get/w/260/id/331182/filename/a041cc2911beae004fc72c37a2fcb7c2.jpg"
+        "https://biletyna.pl/file/get/w/260/id/331182/filename/a041cc2911beae004fc72c37a2fcb7c2.jpg",
+        "https://biletyna.pl/file/get/w/260/id/449964/filename/6a77935f918ab0134fe618f5550264d2.png",
+        "https://biletyna.pl/file/get/w/260/id/66303/filename/c05ead2080d129c8c0cfd085be557dfd.jpg"
       ]
     },
     "michal-bajor-jeszcze-starogard-gdanski-2027": {
       "title": "Michał Bajor – „Jeszcze...”",
       "sourceUrl": "https://biletyna.pl/koncert/Michal-Bajor/Jeszcze/Starogard-Gdanski",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/430558",
@@ -1184,13 +1186,15 @@
         "https://biletyna.pl/file/get/w/260/id/149158/filename/ff4b84a16b29d0b4f2410252168c03dd.jpg",
         "https://biletyna.pl/file/get/w/260/id/196515/filename/a7c693d184e0a324ad2505ed6965bc31.jpg",
         "https://biletyna.pl/file/get/w/260/id/391248/filename/756555ed88af3388b3e50029ec0d7911.jpg",
-        "https://biletyna.pl/file/get/w/260/id/293033/filename/995b96162df6cb815122ac07e112c236.jpeg"
+        "https://biletyna.pl/file/get/w/260/id/293033/filename/995b96162df6cb815122ac07e112c236.jpeg",
+        "https://biletyna.pl/file/get/id/449964/w/450",
+        "https://biletyna.pl/file/get/w/260/id/450802/filename/8398c10db3f419e86fccc26fc0e422a1.jpg"
       ]
     },
     "szalone-nozyczki-czyli-kto-zabil-starogard-gdanski-2027": {
       "title": "Szalone Nożyczki – czyli kto zabił",
       "sourceUrl": "https://biletyna.pl/spektakl/Szalone-Nozyczki-czyli-kto-zabil/Starogard-Gdanski",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/149160",
@@ -1204,13 +1208,16 @@
         "https://biletyna.pl/file/get/w/260/id/448855/filename/74dcc3a6eb5d8a2144d7cc966e690260.png",
         "https://biletyna.pl/file/get/w/260/id/430557/filename/d4a19b8b9902f87434fac8e83d0c8c1a.jpg",
         "https://biletyna.pl/file/get/w/260/id/196515/filename/a7c693d184e0a324ad2505ed6965bc31.jpg",
-        "https://biletyna.pl/file/get/w/260/id/385141/filename/01585f85bdce2642e16cd7daac3e61a1.jpg"
+        "https://biletyna.pl/file/get/w/260/id/385141/filename/01585f85bdce2642e16cd7daac3e61a1.jpg",
+        "https://biletyna.pl/file/get/w/260/id/66303/filename/c05ead2080d129c8c0cfd085be557dfd.jpg",
+        "https://biletyna.pl/file/get/w/260/id/449964/filename/6a77935f918ab0134fe618f5550264d2.png",
+        "https://biletyna.pl/file/get/w/260/id/399751/filename/e0374ff913e6a6301b656f4886dad6c2.png"
       ]
     },
     "kabaret-mlodych-panow-z-zartami-nie-ma-zartow-starogard-gdanski-2027": {
       "title": "Kabaret Młodych Panów – „Z żartami nie ma żartów”",
       "sourceUrl": "https://biletyna.pl/kabaret/Kabaret-Mlodych-Panow/20-lecie-Z-zartami-nie-ma-zartow/Starogard-Gdanski",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/196516",
@@ -1224,13 +1231,15 @@
         "https://biletyna.pl/file/get/w/260/id/385141/filename/01585f85bdce2642e16cd7daac3e61a1.jpg",
         "https://biletyna.pl/file/get/w/260/id/426900/filename/9135a26a7f593cc648effc83b11a7a5c.jpg",
         "https://biletyna.pl/file/get/w/260/id/399751/filename/e0374ff913e6a6301b656f4886dad6c2.png",
-        "https://biletyna.pl/file/get/w/260/id/331182/filename/a041cc2911beae004fc72c37a2fcb7c2.jpg"
+        "https://biletyna.pl/file/get/w/260/id/331182/filename/a041cc2911beae004fc72c37a2fcb7c2.jpg",
+        "https://biletyna.pl/file/get/w/260/id/449964/filename/6a77935f918ab0134fe618f5550264d2.png",
+        "https://biletyna.pl/file/get/w/260/id/66303/filename/c05ead2080d129c8c0cfd085be557dfd.jpg"
       ]
     },
     "pani-domu-jest-tylko-jedna-starogard-gdanski-2027": {
       "title": "Pani domu jest tylko jedna",
       "sourceUrl": "https://biletyna.pl/spektakl/Pani-domu-jest-tylko-jedna/Starogard-Gdanski",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/293955",
@@ -1244,13 +1253,16 @@
         "https://biletyna.pl/file/get/w/260/id/448855/filename/74dcc3a6eb5d8a2144d7cc966e690260.png",
         "https://biletyna.pl/file/get/w/260/id/430557/filename/d4a19b8b9902f87434fac8e83d0c8c1a.jpg",
         "https://biletyna.pl/file/get/w/260/id/196515/filename/a7c693d184e0a324ad2505ed6965bc31.jpg",
-        "https://biletyna.pl/file/get/w/260/id/385141/filename/01585f85bdce2642e16cd7daac3e61a1.jpg"
+        "https://biletyna.pl/file/get/w/260/id/385141/filename/01585f85bdce2642e16cd7daac3e61a1.jpg",
+        "https://biletyna.pl/file/get/w/260/id/66303/filename/c05ead2080d129c8c0cfd085be557dfd.jpg",
+        "https://biletyna.pl/file/get/w/260/id/449964/filename/6a77935f918ab0134fe618f5550264d2.png",
+        "https://biletyna.pl/file/get/w/260/id/399751/filename/e0374ff913e6a6301b656f4886dad6c2.png"
       ]
     },
     "koncert-wiedenski-johann-strauss-gala-starogard-gdanski-2027": {
       "title": "Koncert Wiedeński – Johann Strauss Gala",
       "sourceUrl": "https://biletyna.pl/koncert/Koncert-Wiedenski-Johann-Strauss-Gala/Starogard-Gdanski",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/385161",
@@ -1264,13 +1276,15 @@
         "https://biletyna.pl/file/get/w/260/id/196515/filename/a7c693d184e0a324ad2505ed6965bc31.jpg",
         "https://biletyna.pl/file/get/w/260/id/391248/filename/756555ed88af3388b3e50029ec0d7911.jpg",
         "https://biletyna.pl/file/get/w/260/id/293033/filename/995b96162df6cb815122ac07e112c236.jpeg",
-        "https://biletyna.pl/file/get/w/260/id/426900/filename/9135a26a7f593cc648effc83b11a7a5c.jpg"
+        "https://biletyna.pl/file/get/w/260/id/426900/filename/9135a26a7f593cc648effc83b11a7a5c.jpg",
+        "https://biletyna.pl/file/get/w/260/id/449964/filename/6a77935f918ab0134fe618f5550264d2.png",
+        "https://biletyna.pl/file/get/w/260/id/450802/filename/8398c10db3f419e86fccc26fc0e422a1.jpg"
       ]
     },
     "stringsi-wracaja-przeboye-i-podboje-starogard-gdanski-2027": {
       "title": "Stringsi wracają – przeBOYE i podboje",
       "sourceUrl": "https://biletyna.pl/spektakl/The-Strings/2-jada-do-USA/Starogard-Gdanski",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/431538",
@@ -1284,13 +1298,15 @@
         "https://biletyna.pl/file/get/w/260/id/368040/filename/d10d26fc1351c6daf5373ce4698e69e8.png",
         "https://biletyna.pl/file/get/w/260/id/448855/filename/74dcc3a6eb5d8a2144d7cc966e690260.png",
         "https://biletyna.pl/file/get/w/260/id/430557/filename/d4a19b8b9902f87434fac8e83d0c8c1a.jpg",
-        "https://biletyna.pl/file/get/w/260/id/196515/filename/a7c693d184e0a324ad2505ed6965bc31.jpg"
+        "https://biletyna.pl/file/get/w/260/id/196515/filename/a7c693d184e0a324ad2505ed6965bc31.jpg",
+        "https://biletyna.pl/file/get/w/260/id/66303/filename/c05ead2080d129c8c0cfd085be557dfd.jpg",
+        "https://biletyna.pl/file/get/w/260/id/449964/filename/6a77935f918ab0134fe618f5550264d2.png"
       ]
     },
     "ponad-chmurami-koncert-starogard-gdanski-2027": {
       "title": "Ponad Chmurami – koncert",
       "sourceUrl": "https://biletyna.pl/koncert/Ponad-Chmurami/Starogard-Gdanski",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/425940",
@@ -1304,13 +1320,15 @@
         "https://biletyna.pl/file/get/w/260/id/196515/filename/a7c693d184e0a324ad2505ed6965bc31.jpg",
         "https://biletyna.pl/file/get/w/260/id/391248/filename/756555ed88af3388b3e50029ec0d7911.jpg",
         "https://biletyna.pl/file/get/w/260/id/293033/filename/995b96162df6cb815122ac07e112c236.jpeg",
-        "https://biletyna.pl/file/get/w/260/id/426900/filename/9135a26a7f593cc648effc83b11a7a5c.jpg"
+        "https://biletyna.pl/file/get/w/260/id/426900/filename/9135a26a7f593cc648effc83b11a7a5c.jpg",
+        "https://biletyna.pl/file/get/w/260/id/449964/filename/6a77935f918ab0134fe618f5550264d2.png",
+        "https://biletyna.pl/file/get/w/260/id/450802/filename/8398c10db3f419e86fccc26fc0e422a1.jpg"
       ]
     },
     "jutra-nie-bedzie-teatr-klika-starogard-gdanski-2027": {
       "title": "Jutra nie będzie – Teatr Klika",
       "sourceUrl": "https://biletyna.pl/spektakl/Jutra-nie-bedzie-Teatr-Klika/Starogard-Gdanski",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/429987",
@@ -1324,13 +1342,15 @@
         "https://biletyna.pl/file/get/w/260/id/448855/filename/74dcc3a6eb5d8a2144d7cc966e690260.png",
         "https://biletyna.pl/file/get/w/260/id/430557/filename/d4a19b8b9902f87434fac8e83d0c8c1a.jpg",
         "https://biletyna.pl/file/get/w/260/id/196515/filename/a7c693d184e0a324ad2505ed6965bc31.jpg",
-        "https://biletyna.pl/file/get/w/260/id/385141/filename/01585f85bdce2642e16cd7daac3e61a1.jpg"
+        "https://biletyna.pl/file/get/w/260/id/385141/filename/01585f85bdce2642e16cd7daac3e61a1.jpg",
+        "https://biletyna.pl/file/get/w/260/id/66303/filename/c05ead2080d129c8c0cfd085be557dfd.jpg",
+        "https://biletyna.pl/file/get/w/260/id/449964/filename/6a77935f918ab0134fe618f5550264d2.png"
       ]
     },
     "z-muzyka-przez-wieki-orkiestra-kameralna-pro-simfonica-starogard-gdanski-2027": {
       "title": "Z muzyką przez wieki – Orkiestra Kameralna Pro Simfonica",
       "sourceUrl": "https://biletyna.pl/koncert/Z-muzyka-przez-wieki-koncert-Orkiestry-Kameralnej-Pro-Simfonica/Starogard-Gdanski",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/448360",
@@ -1344,13 +1364,15 @@
         "https://biletyna.pl/file/get/w/260/id/196515/filename/a7c693d184e0a324ad2505ed6965bc31.jpg",
         "https://biletyna.pl/file/get/w/260/id/391248/filename/756555ed88af3388b3e50029ec0d7911.jpg",
         "https://biletyna.pl/file/get/w/260/id/293033/filename/995b96162df6cb815122ac07e112c236.jpeg",
-        "https://biletyna.pl/file/get/w/260/id/426900/filename/9135a26a7f593cc648effc83b11a7a5c.jpg"
+        "https://biletyna.pl/file/get/w/260/id/426900/filename/9135a26a7f593cc648effc83b11a7a5c.jpg",
+        "https://biletyna.pl/file/get/w/260/id/449964/filename/6a77935f918ab0134fe618f5550264d2.png",
+        "https://biletyna.pl/file/get/w/260/id/450802/filename/8398c10db3f419e86fccc26fc0e422a1.jpg"
       ]
     },
     "kabaret-smile-contra-tczew-2027": {
       "title": "Kabaret Smile – „Contra”",
       "sourceUrl": "https://biletyna.pl/kabaret/Kabaret-Smile/CONTRA/Tczew",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://biletyna.pl/file/get/id/187681",
@@ -1364,13 +1386,14 @@
         "https://biletyna.pl/file/get/w/260/id/283877/filename/a5a8a4214bfdf9fb6fcf61d9371df6d6.jpg",
         "https://biletyna.pl/file/get/w/260/id/196515/filename/a7c693d184e0a324ad2505ed6965bc31.jpg",
         "https://biletyna.pl/file/get/w/260/id/161142/filename/ad44152640abbf5e1f78a672fd4c3cf6.png",
-        "https://biletyna.pl/file/get/w/260/id/323199/filename/3f44324a3912d1d60ef22fdce4120cda.jpg"
+        "https://biletyna.pl/file/get/w/260/id/323199/filename/3f44324a3912d1d60ef22fdce4120cda.jpg",
+        "https://biletyna.pl/file/get/w/260/id/348578/filename/ffe10bf0eb2cb139af3428245da77fed.jpg"
       ]
     },
     "star-wars-x-wing-gra-figurkowo-planszowa-swiecie-2026": {
       "title": "Star Wars X-wing – gra figurkowo-planszowa",
       "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-19/855-star-wars-x-wing-gra-figurko-planszowa",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://ckswiecie.eu/media/djevents/images/855-star-wars-x-wing-gra-figurko-planszowa/770x512-crop-80-maj_600_x_600_px_44.png",
@@ -1380,7 +1403,7 @@
     "niedziela-w-klimacie-gwiezdnych-wojen-planszowki-i-lego-swiecie-2026": {
       "title": "Niedziela w klimacie Gwiezdnych Wojen – planszówki i LEGO",
       "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-20/856-niedziela-w-klimacie-gwiezdnych-wojen-gry-planszowe-i-klocki-lego-1",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://ckswiecie.eu/media/djevents/images/856-niedziela-w-klimacie-gwiezdnych-wojen-gry-planszowe-i-klocki-lego-1/770x512-crop-80-maj_600_x_600_px_45.png",
@@ -1390,7 +1413,7 @@
     "od-biskupa-do-coca-coli-historia-swietego-mikolaja-swiecie-2026": {
       "title": "Od biskupa do Coca-Coli – historia Świętego Mikołaja",
       "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2026-12-20/854-niedzielne-wyklady-dla-milosnikow-historii-i-nie-tylko-od-biskupa-do-coca-coli-historia-swietego-mikolaja",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://ckswiecie.eu/media/djevents/images/854-niedzielne-wyklady-dla-milosnikow-historii-i-nie-tylko-od-biskupa-do-coca-coli-historia-swietego-mikolaja/770x512-crop-80-maj_600_x_600_px_43.png",
@@ -1400,7 +1423,7 @@
     "dzentelmeni-polskiej-piosenki-swiecie-2027": {
       "title": "Dżentelmeni Polskiej Piosenki",
       "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-15/859-dzentelmeni-polskiej-piosenki",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://ckswiecie.eu/media/djevents/images/859-dzentelmeni-polskiej-piosenki/770x512-crop-80-dzentelmeniobszar_roboczy_42x-100_1.jpg",
@@ -1410,7 +1433,7 @@
     "koncert-wiedenski-johann-strauss-gala-w-swieciu-swiecie-2027": {
       "title": "Koncert Wiedeński Johann Strauss Gala w Świeciu",
       "sourceUrl": "https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-30/851-koncert-wiedenski-johann-strauss-gala",
-      "updatedAt": "2026-12-13T17:44:48.837409+00:00",
+      "updatedAt": "2026-12-15T16:04:47.029132+00:00",
       "reviewRequired": true,
       "images": [
         "https://ckswiecie.eu/media/djevents/images/851-koncert-wiedenski-johann-strauss-gala/770x512-crop-80-02_johann_strauss_kwadrat_avip_1.jpg",
