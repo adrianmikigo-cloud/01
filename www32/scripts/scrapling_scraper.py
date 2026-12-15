@@ -278,7 +278,9 @@ def event_details(page, base):
     # div (often with <br>) instead of paragraphs. Only use that broader pass
     # for a real content root and when the normal pass looks incomplete.
     scope_length = len(text(scope))
-    if scope is not page and scope_length and sum(map(len, paragraphs)) < scope_length * 0.5:
+    extracted_length = sum(map(len, paragraphs))
+    if (scope is not page and scope_length and extracted_length < 400
+            and extracted_length < scope_length * 0.6):
         paragraphs = collect_blocks(include_leaf_containers=True) or paragraphs
     description = '\n\n'.join(paragraphs) or clean(re.sub(r'<[^>]+>', ' ', str(event.get('description') or ''))) or attr(page, 'meta[property="og:description"]', 'content')
     start_value = event.get('startDate') or attr(page, '[itemprop="startDate"], time[datetime]:not([itemprop="datePublished"])', 'datetime') or text(first(page, '.tribe-event-date-start, .event-date'))
