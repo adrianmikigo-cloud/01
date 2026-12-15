@@ -6,6 +6,6 @@
   },
   "scripts": {
     "moderation": "node scrape-server.mjs",
-    "test": "node test-scrape-feeds.mjs && node test-scrape-server.mjs && node test-admin-pages.mjs && node test-event-links-page.mjs && node test-source-media.mjs && node test-source-media-review.mjs && node test-source-media-review-page.mjs && node test-source-text-review.mjs && node test-event-review-page.mjs && node test-event-review-assignments.mjs && node test-review-loading.mjs && node test-service-worker-cache.mjs && node test-prosty-admin.mjs && node test-simple-page.mjs"
+    "test": "node test-scrape-feeds.mjs && node test-scrape-server.mjs && node test-admin-pages.mjs && node test-event-links-page.mjs && node test-source-media.mjs && node test-source-media-review.mjs && node test-source-media-review-page.mjs && node test-source-text-review.mjs && node test-event-review-page.mjs && node test-event-review-assignments.mjs && node test-review-loading.mjs && node test-service-worker-cache.mjs && node test-prosty-admin.mjs && node test-approval-page.mjs && node test-simple-page.mjs"
   }
 }

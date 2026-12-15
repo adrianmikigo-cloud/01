@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex,nofollow">
+  <meta name="theme-color" content="#f3f6f3">
+  <meta name="description" content="Robocza kolejka akceptacji treści, multimediów i danych wydarzeń Kociewie Live.">
+  <title>Akceptacja treści i multimediów | KOCIEWIE LIVE</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/zatwierdzanie.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Przejdź do akceptacji</a>
+  <header class="approval-header">
+    <div class="approval-header__inner">
+      <a class="brand" href="prosty.html" aria-label="Kociewie Live — widok strony">
+        <span class="brand__mark" aria-hidden="true">K</span>
+        <span>KOCIEWIE<i>·</i>LIVE</span>
+      </a>
+      <nav aria-label="Narzędzia redakcyjne">
+        <a href="prosty-admin.html">Edycja wydarzeń</a>
+        <a href="event-review.html">Przegląd zdjęć i tekstów</a>
+        <a href="prosty.html">Widok strony ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="approval-shell" id="main">
+    <section class="approval-hero" aria-labelledby="pageTitle">
+      <div class="approval-hero__copy">
+        <p class="eyebrow">Strefa redakcji / Akceptacja</p>
+        <h1 id="pageTitle">Treści i multimedia <em>przed publikacją.</em></h1>
+        <p>Osobna kolejka do sprawdzania opisów, zdjęć, galerii oraz danych wydarzeń z katalogu. Decyzje dotyczą konkretnej wersji materiału i można je wyeksportować do ręcznej publikacji.</p>
+      </div>
+      <div class="hero-progress">
+        <strong id="progressPercent">—</strong>
+        <span>wpisów zaakceptowanych</span>
+        <progress id="approvalProgress" max="100" value="0" aria-label="Postęp akceptacji">0%</progress>
+      </div>
+    </section>
+
+    <div class="notice" role="note">
+      <strong>To nie jest panel publikacji.</strong>
+      <p>Strona jest publiczna i nie ma logowania. Decyzje oraz uwagi zapisują się tylko w tej przeglądarce (localStorage). Eksport tworzy raport z <code>autoPublish: false</code> — nie zmienia <code>data/events.json</code> ani publicznej strony. Przed wdrożeniem redakcja musi ręcznie sprawdzić i zastosować zatwierdzone materiały.</p>
+    </div>
+
+    <div class="status-message" id="statusMessage" role="status" aria-live="polite">
+      Wczytuję wydarzenia i multimedia z data/events.json…
+    </div>
+
+    <section id="workspace" aria-label="Kolejka akceptacji" hidden>
+      <div class="stats" aria-label="Podsumowanie decyzji">
+        <div class="stat"><strong id="statTotal">0</strong><span>Wszystkie wpisy</span></div>
+        <div class="stat"><strong id="statPending">0</strong><span>Do decyzji</span></div>
+        <div class="stat stat--approved"><strong id="statApproved">0</strong><span>Zaakceptowane</span></div>
+        <div class="stat stat--warning"><strong id="statAttention">0</strong><span>Poprawa / nieaktualne</span></div>
+        <div class="stat stat--danger"><strong id="statRejected">0</strong><span>Odrzucone</span></div>
+        <div class="stat"><strong id="statMedia">0</strong><span>Multimedia do decyzji</span></div>
+      </div>
+
+      <div class="toolbar">
+        <label class="search-field" for="searchInput">
+          <span>Szukaj w katalogu</span>
+          <input id="searchInput" type="search" placeholder="Tytuł, miejscowość, miejsce lub ID…" autocomplete="off">
+        </label>
+        <label for="statusFilter">
+          <span>Status akceptacji</span>
+          <select id="statusFilter">
+            <option value="all">Wszystkie statusy</option>
+            <option value="pending">Do decyzji</option>
+            <option value="approved">Zaakceptowane</option>
+            <option value="changes">Do poprawy</option>
+            <option value="outdated">Nieaktualne decyzje</option>
+            <option value="rejected">Odrzucone</option>
+          </select>
+        </label>
+        <label for="sortSelect">
+          <span>Sortowanie</span>
+          <select id="sortSelect">
+            <option value="date">Data wydarzenia</option>
+            <option value="title">Tytuł A–Z</option>
+            <option value="status">Status decyzji</option>
+          </select>
+        </label>
+        <button class="button button--primary" id="exportButton" type="button" disabled>Eksportuj raport decyzji ↓</button>
+      </div>
+
+      <div class="summary-line">
+        <span id="resultCount" aria-live="polite">Wydarzenia: 0</span>
+        <span class="save-state" id="saveState" role="status" aria-live="polite">Decyzje zapisują się lokalnie</span>
+      </div>
+
+      <div class="workspace-grid">
+        <aside class="queue-panel" aria-labelledby="queueTitle">
+          <div class="queue-panel__head">
+            <h2 id="queueTitle">Kolejka wydarzeń</h2>
+            <p>Treść, multimedia i dane — każdy obszar osobno.</p>
+          </div>
+          <div class="event-list" id="eventList"></div>
+        </aside>
+        <section class="review-panel" id="reviewPanel" aria-label="Szczegóły akceptacji"></section>
+      </div>
+    </section>
+
+    <noscript>
+      <div class="notice"><strong>Wymagany JavaScript.</strong> Włącz obsługę JavaScript, aby wczytać katalog i zapisywać decyzje akceptacji.</div>
+    </noscript>
+
+    <footer class="page-footer">
+      Źródło materiałów: <code>www32/data/events.json</code>. Zatwierdzenie w tej kolejce jest decyzją roboczą, nie publikacją w serwisie.
+    </footer>
+  </main>
+
+  <script type="module" src="js/zatwierdzanie.js"></script>
+</body>
+</html>

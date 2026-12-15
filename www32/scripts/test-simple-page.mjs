@@ -9,6 +9,7 @@ const eventDetailCss = await readFile(new URL('../css/views.css', import.meta.ur
 const home = await readFile(new URL('../index.html', import.meta.url), 'utf8');
 const header = await readFile(new URL('../js/components/header.js', import.meta.url), 'utf8');
 const serviceWorker = await readFile(new URL('../sw.js', import.meta.url), 'utf8');
+const polishLocale = await readFile(new URL('../assets/vendor/fullcalendar/pl.global.min.js', import.meta.url), 'utf8');
 
 assert.match(html, /matchMedia\('\(max-width: 720px\)'\)\.matches\s*;[\s\S]*?mobile\s*\?\s*'mobile'/, 'the mobile layout is selected automatically before first paint');
 assert.match(html, /data-view-choice="cards"/);
@@ -49,9 +50,19 @@ assert.match(css, /@media print/, 'event details have a clean print stylesheet')
 assert.match(script, /NAZWA WYDARZENIA/, 'event title gets a clear editorial label');
 assert.match(home, /location\.replace\('prosty\.html'\)/, 'the Pages home opens the simplified version automatically on phones');
 assert.match(header, /assetRoot\(\)\}prosty\.html/, 'desktop site navigation links to the simplified page');
-assert.match(serviceWorker, /kl-www32-v17/);
+assert.match(serviceWorker, /kl-www32-v18/);
 assert.match(serviceWorker, /'\.\/prosty\.html'/, 'the simplified page is included in the offline cache');
+assert.match(serviceWorker, /assets\/vendor\/fullcalendar\/index\.global\.min\.js/, 'FullCalendar is available offline');
 assert.match(serviceWorker, /source-event-media\.json[\s\S]*source-event-text\.json/, 'approved image and text data are cached for offline use');
+assert.match(html, /assets\/vendor\/fullcalendar\/index\.global\.min\.js/, 'the simple page loads the local FullCalendar bundle');
+assert.match(html, /assets\/vendor\/fullcalendar\/pl\.global\.min\.js/, 'the simple page loads the Polish FullCalendar locale');
+assert.match(polishLocale, /code:"pl"/, 'the Polish locale is bundled locally');
+assert.match(html, /href="prosty\.html\?section=kalendarz"/, 'the header links directly to the event calendar');
+assert.match(script, /new CalendarClass\(mount, \{/, 'the calendar section initializes FullCalendar');
+assert.match(script, /locale: 'pl'/, 'FullCalendar uses Polish labels');
+assert.match(script, /dayGridMonth,timeGridWeek,listMonth/, 'the calendar offers month, week and list views');
+assert.match(script, /prosty\.html\?event=\$\{encodeURIComponent\(slug\)\}/, 'calendar events open the matching simple event details');
+assert.match(css, /\.fullcalendar \.fc-toolbar-title/, 'FullCalendar is styled to match the simple page');
 
 const originalFetch = globalThis.fetch;
 const setupBrowser = (search = '', mobile = true) => {
@@ -59,12 +70,28 @@ const setupBrowser = (search = '', mobile = true) => {
   const media = { matches: mobile, addEventListener() {} };
   window.matchMedia = () => media;
   window.__KOCIEWIE_ROOT__ = '';
+  window.__calendarInstances = [];
+  window.FullCalendar = {
+    Calendar: class {
+      constructor(element, options) {
+        this.element = element;
+        this.options = options;
+        this.addedEvents = null;
+        window.__calendarInstances.push(this);
+      }
+      render() { this.rendered = true; this.element.innerHTML = '<div class="fc-test-calendar"></div>'; }
+      removeAllEvents() { this.options.events = []; }
+      addEventSource(events) { this.addedEvents = events; }
+      getDate() { return new Date(2026, 11, 1); }
+    },
+  };
+  if (window.history) window.history.replaceState = () => {};
   globalThis.document = document;
   globalThis.window = window;
   globalThis.location = { hostname: 'adrianmikigo-cloud.github.io', origin: 'https://adrianmikigo-cloud.github.io', pathname: '/01/www32/prosty.html', href: `https://adrianmikigo-cloud.github.io/01/www32/prosty.html${search}`, search };
   const storage = new Map();
   globalThis.localStorage = { getItem: (key) => storage.get(key) || null, setItem: (key, value) => storage.set(key, String(value)), removeItem: (key) => storage.delete(key) };
-  return { document, media, storage };
+  return { document, window, media, storage };
 };
 
 globalThis.fetch = async (resource) => {
@@ -92,6 +119,31 @@ try {
     await import(`../js/simple.js?section-${section}`);
     assert.ok(document.querySelector('#main .simple-subpage'), `${section} opens inside the simple template`);
   }
+
+  const calendarPage = setupBrowser('?section=kalendarz&month=2026-12', false);
+  await import('../js/simple.js?fullcalendar-test');
+  const calendar = calendarPage.window.__calendarInstances.at(-1);
+  assert.ok(calendar?.rendered, 'FullCalendar is initialized and rendered inside the simple template');
+  assert.equal(calendar.options.locale, 'pl', 'the visible calendar uses Polish localization');
+  assert.equal(calendar.options.initialView, 'dayGridMonth', 'desktop opens the month view');
+  assert.ok(calendar.options.events.length > 90, 'the calendar receives the real event catalog');
+  assert.ok(calendar.options.events.every((event) => /^\d{4}-\d{2}-\d{2}/.test(event.start)), 'every calendar entry has a valid start date');
+  assert.ok(calendar.options.events.some((event) => event.extendedProps?.slug === 'kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027'), 'real event slugs are retained for detail links');
+  assert.match(calendarPage.document.querySelector('#calendarResultsCount').textContent, /wydarzeń|wydarzenia|wydarzenie/);
+  const allCalendarEvents = calendar.options.events.length;
+  const categoryField = calendarPage.document.querySelector('#calendarCategory');
+  categoryField.querySelectorAll('option').forEach((option) => {
+    if (option.getAttribute('value') === 'sport') option.setAttribute('selected', '');
+    else option.removeAttribute('selected');
+  });
+  categoryField.dispatchEvent(new calendarPage.window.Event('change'));
+  assert.ok(calendar.addedEvents.length > 0 && calendar.addedEvents.length < allCalendarEvents, 'category filters update FullCalendar events');
+  assert.ok(calendar.addedEvents.every((event) => event.extendedProps.categoryIds.includes('sport')), 'only events tagged with the selected category remain after filtering');
+
+  const mobileCalendarPage = setupBrowser('?section=kalendarz');
+  await import('../js/simple.js?fullcalendar-mobile-test');
+  const mobileCalendar = mobileCalendarPage.window.__calendarInstances.at(-1);
+  assert.equal(mobileCalendar?.options.initialView, 'listMonth', 'phones open a readable event list instead of a cramped month grid');
 
   setupBrowser('?event=fleak-futrzak-i-ja-poranek-filmowy-tczew-2027');
   await import('../js/simple.js?detail-test');

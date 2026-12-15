@@ -1,4 +1,4 @@
-const VERSION = 'kl-www32-v17';
+const VERSION = 'kl-www32-v18';
 const CORE_CACHE = `${VERSION}-core`;
 const DATA_CACHE = `${VERSION}-data`;
 const IMAGE_CACHE = `${VERSION}-images`;
@@ -6,6 +6,7 @@ const MAX_IMAGES = 120;
 
 const CORE_FILES = [
   './', './index.html', './prosty.html', './manifest.webmanifest', './assets/icons/favicon.svg',
+  './assets/vendor/fullcalendar/index.global.min.js', './assets/vendor/fullcalendar/pl.global.min.js',
   './assets/vendor/lenis.min.js', './assets/vendor/leaflet/leaflet.js', './assets/vendor/leaflet/leaflet.css',
   './assets/vendor/leaflet/images/layers.png', './assets/vendor/leaflet/images/layers-2x.png',
   './assets/vendor/leaflet/images/marker-icon.png', './assets/vendor/leaflet/images/marker-icon-2x.png', './assets/vendor/leaflet/images/marker-shadow.png',
