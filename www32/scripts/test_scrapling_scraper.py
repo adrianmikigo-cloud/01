@@ -53,6 +53,7 @@ class ScraplingTest(unittest.TestCase):
           <div class="breadcrumbs">Wydarzenia</div>
           <article><div class="entry-content"><h1>Koncert</h1><p>Właściwy opis wydarzenia.</p>
           <h2>Program</h2><p>Koncert i spotkanie z wykonawcami.</p>
+          <p><a href="/wydarzenie/inne-wydarzenie/">20 urodziny Kulturalni</a></p>
           <h2>Zobacz również</h2><p>Inne wydarzenie z kalendarza.</p></div>
           <div class="main-navigation"><p>Menu serwisu</p></div>
           <div class="site-footer"><p>Portal turystyczny Kociewie24.eu tel. 601 633 292</p></div>
@@ -61,6 +62,7 @@ class ScraplingTest(unittest.TestCase):
         self.assertIn('Właściwy opis wydarzenia.', details['description'])
         self.assertIn('Koncert i spotkanie z wykonawcami.', details['description'])
         self.assertNotIn('Inne wydarzenie', details['description'])
+        self.assertNotIn('20 urodziny Kulturalni', details['description'])
         self.assertNotIn('Menu serwisu', details['description'])
         self.assertNotIn('Portal turystyczny', details['description'])
         self.assertNotIn('Przejdź do treści', details['description'])

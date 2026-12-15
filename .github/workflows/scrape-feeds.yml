@@ -131,6 +131,8 @@ jobs:
             return `${id}=${Number(run.candidateCount) || 0}${run.error ? '(blad)' : ''}`;
           }).join(', ');
           console.log(`::notice::Scrapling: ${result.candidates.length} kandydatow; bez daty ${result.candidates.filter(c => !c.startDate).length}; bledy szczegolow ${result.candidates.filter(c => c.detailError).length}. Zrodla: ${sources}`);
+          const errors = (result.runs || []).filter(run => run.error).map(run => `${run.sourceId}: ${run.error}`);
+          if (errors.length) console.log(`::error::Bledy zrodel: ${errors.join(' | ').slice(0, 6000)}`);
           await import('node:fs/promises').then(({ appendFile }) => appendFile(process.env.GITHUB_STEP_SUMMARY, `${summary}\n`));
           NODE
 

@@ -3,7 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { buildReviewQueue } from './build-source-media-review.mjs';
 
 const catalog = JSON.parse(await readFile(new URL('../data/events.json', import.meta.url), 'utf8'));
-const event = catalog.find(item => item.id === 'kiszewski-jarmark-bozonarodzeniowy-2026');
+const event = catalog.find(item => item.id === 'kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027');
 const oldReview = { events: { [event.id]: {
   sourceUrl: event.sourceUrl, images: ['https://kociewie24.eu/wp-content/uploads/2020/old.jpg'],
 } } };

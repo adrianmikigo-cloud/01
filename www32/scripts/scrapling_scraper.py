@@ -72,6 +72,19 @@ RELATED_SECTION = re.compile(
     r'wydarzenia powiązane|warto zobaczyć|rekomendowane)[:]?$', re.I)
 
 
+def links_to_other_event(node, base):
+    """True for links to another event page, such as a related-event card."""
+    anchors = list(node.xpath('ancestor-or-self::a[href]')) + list(node.css('a[href]'))
+    for anchor in anchors:
+        target = url_for(anchor.attrib.get('href'), base)
+        if not target or target == base or origin(target) != origin(base):
+            continue
+        path = urlsplit(target).path
+        if re.match(r'^/(?:wydarzenie|wydarzenia|kalendarz-wydarzen)(?:/|$)|/details/', path, re.I):
+            return True
+    return False
+
+
 def is_peripheral(node):
     """True when a node belongs to navigation, a sidebar or related content."""
     for element in node.xpath('ancestor-or-self::*'):
@@ -202,7 +215,7 @@ def event_details(page, base):
     for node in scope.css('h1, h2, h3, h4, p, li, blockquote, figcaption, dt, dd, address'):
         # The detail page is the source of truth, but its navigation, footer,
         # sidebars and "related events" belong to the surrounding website.
-        if is_peripheral(node):
+        if is_peripheral(node) or links_to_other_event(node, base):
             continue
         value = text(node)
         if not value or value in paragraphs:

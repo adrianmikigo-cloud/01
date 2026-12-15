@@ -5,8 +5,9 @@ Skarszewy, Zblewo, Skórcz i inne miejscowości). Działa na GitHub Pages bez ba
 
 - **Adres docelowy:** https://adrianmikigo-cloud.github.io/01/www32/
 - **Domyślny wygląd:** Event Premium + Midnight
-- **Dane:** 76 wydarzeń (60 nadchodzących/trwających, 16 archiwalnych), 16 kategorii,
-  15 miejscowości, 18 źródeł bezpośrednich + 1 źródło ograniczone (14 włączonych adapterów scrapera), 9 aktualności.
+- **Dane:** 51 wydarzeń (nadchodzące i trwające; archiwum jest usuwane przy odświeżaniu),
+  16 kategorii, 15 miejscowości, 18 źródeł bezpośrednich + 1 źródło ograniczone
+  (14 włączonych adapterów scrapera), 5 aktualności.
 
 ## Uruchomienie lokalne
 
@@ -32,7 +33,7 @@ jest buforowany przez service workera.
 ## Osobna akceptacja treści i multimediów
 
 `zatwierdzanie.html` jest samodzielną, nieindeksowaną kolejką akceptacji opartą na
-`data/events.json`. Dla każdego z 103 wydarzeń pozwala osobno ocenić:
+`data/events.json`. Dla każdego z 51 aktualnych wydarzeń pozwala osobno ocenić:
 
 - **treść** — tytuł, krótki opis i pełny opis,
 - **multimedia** — grafikę główną oraz każdy plik galerii (także odrzucić pojedynczy plik),
@@ -55,7 +56,7 @@ zabezpieczonego panelu administracyjnego. Edycja robocza pozostaje w
 ```
 www32/
 ├── index.html                 # powłoka aplikacji (hash routing)
-├── wydarzenia/<slug>.html     # 76 statycznych kart wydarzeń (SEO + JSON-LD)
+├── wydarzenia/<slug>.html     # 51 statycznych kart wydarzeń (SEO + JSON-LD)
 ├── 404.html
 ├── sitemap.xml, robots.txt, manifest.webmanifest
 ├── css/                       # fonts, tokens, base, components, calendar, map,
@@ -179,15 +180,15 @@ Kafle kategorii mają własne okładki `keyframe panorama` w `assets/covers/`
 ## Testy wykonane
 
 - 56 kombinacji układ × motyw (DOM/jsdom): hero, nagłówek, karty, stopka.
-- 300 renderów tras układów + wszystkie 76 kart, 16 kategorii, 15 miejscowości,
-  9 aktualności.
+- 300 renderów tras układów + wszystkie 51 kart, 16 kategorii, 15 miejscowości,
+  5 aktualności.
 - Interakcje: filtry, sortowanie, widok lista/siatka, „pokaż więcej”, kalendarz
   (miesiąc/tydzień/lista), mapa z Leaflet 1.9.4 (29 znaczników, filtry, tryby),
   ulubione, panel wyglądu, newsletter, kontakt, panel redakcyjny.
 - Statyczne karty: canonical, Open Graph, JSON-LD `Event`, preload ID.
 - `scripts/test-slider.mjs` — 13 slajdów, kolejność, 10 układów slidera (w tym 5 nowych) i ich reguły CSS.
 - `scripts/test-image-variants.mjs` — wariant `panorama: true` wybiera kadr 16:9 dla fotografii, a plakat zachowuje pełny obraz.
-- HTML: html-validate (index, 404, wszystkie 76 kart) — bez błędów.
+- HTML: html-validate (index, 404, wszystkie 51 kart) — bez błędów.
 - CSS: css-tree — bez błędów składni; wszystkie `url()` istnieją.
 - Dostępność: alt, etykiety pól, nazwy przycisków/linków, unikalne ID, jeden `h1`.
 - Linki wewnętrzne: 122 sprawdzone, bez martwych tras.

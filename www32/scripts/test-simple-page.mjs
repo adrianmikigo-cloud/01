@@ -9,6 +9,7 @@ const eventDetailCss = await readFile(new URL('../css/views.css', import.meta.ur
 const home = await readFile(new URL('../index.html', import.meta.url), 'utf8');
 const header = await readFile(new URL('../js/components/header.js', import.meta.url), 'utf8');
 const serviceWorker = await readFile(new URL('../sw.js', import.meta.url), 'utf8');
+const catalog = JSON.parse(await readFile(new URL('../data/events.json', import.meta.url), 'utf8'));
 const polishLocale = await readFile(new URL('../assets/vendor/fullcalendar/pl.global.min.js', import.meta.url), 'utf8');
 
 assert.match(html, /matchMedia\('\(max-width: 720px\)'\)\.matches\s*;[\s\S]*?mobile\s*\?\s*'mobile'/, 'the mobile layout is selected automatically before first paint');
@@ -126,7 +127,7 @@ try {
   assert.ok(calendar?.rendered, 'FullCalendar is initialized and rendered inside the simple template');
   assert.equal(calendar.options.locale, 'pl', 'the visible calendar uses Polish localization');
   assert.equal(calendar.options.initialView, 'dayGridMonth', 'desktop opens the month view');
-  assert.ok(calendar.options.events.length > 90, 'the calendar receives the real event catalog');
+  assert.equal(calendar.options.events.length, catalog.length, 'the calendar receives every current catalog event');
   assert.ok(calendar.options.events.every((event) => /^\d{4}-\d{2}-\d{2}/.test(event.start)), 'every calendar entry has a valid start date');
   assert.ok(calendar.options.events.some((event) => event.extendedProps?.slug === 'kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027'), 'real event slugs are retained for detail links');
   assert.match(calendarPage.document.querySelector('#calendarResultsCount').textContent, /wydarzeń|wydarzenia|wydarzenie/);
@@ -151,19 +152,19 @@ try {
   assert.ok(document.querySelector('.simple-detail__hero-image')?.getAttribute('href')?.includes('270124-spektal-sensoryczny'), 'the detail image opens the approved original photo');
   assert.ok(document.querySelector('#simpleFooterNav a[href*=\"section=wydarzenia\"]'), 'the footer menu links back to the event list');
 
-  setupBrowser('?event=cysterski-jarmark-bozonarodzeniowy-pelplin-2026');
-  await import('../js/simple.js?pelplin-detail-test');
-  const pelplinDetail = document.querySelector('.simple-detail');
-  const pelplinText = pelplinDetail.textContent;
-  assert.ok(pelplinText.includes('Pelplin') && pelplinText.includes('9:00') && pelplinText.includes('15:00'), 'the event page shows all available Pelplin facts and the matched editorial text');
-  assert.doesNotMatch(pelplinText, /Kiszewski|Starej Kiszewie/, 'a source-text record for a different town is not shown on this event');
-  assert.equal(pelplinDetail.children[0].className, 'simple-detail__media', 'the full event graphic remains first');
-  assert.equal(pelplinDetail.children[1].className, 'simple-detail__content', 'complete event content follows the hero immediately');
-  assert.equal(pelplinDetail.querySelector('details'), null, 'event information is visible without a collapsed text disclosure');
-  assert.ok(pelplinDetail.querySelector('.simple-detail__facts dt span'), 'event facts use consistent icons');
-  assert.ok(pelplinDetail.querySelector('.simple-detail__title-label'), 'the event name is clearly identified');
-  assert.ok([...pelplinDetail.querySelectorAll('.simple-detail__facts dt')].some((label) => label.textContent.includes('Data')), 'date is clearly labeled');
-  assert.ok([...pelplinDetail.querySelectorAll('.simple-detail__facts dt')].some((label) => label.textContent.includes('Gdzie')), 'location is clearly labeled');
+  setupBrowser('?event=kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027');
+  await import('../js/simple.js?kayah-detail-test');
+  const kayahDetail = document.querySelector('.simple-detail');
+  const kayahText = kayahDetail.textContent;
+  assert.ok(kayahText.includes('Tczew') && kayahText.includes('17:00') && kayahText.includes('Kayah'), 'the event page shows all available Tczew facts and the matched editorial text');
+  assert.doesNotMatch(kayahText, /Pelplin|Kiszewski|Starej Kiszewie/, 'a source-text record for a different town is not shown on this event');
+  assert.equal(kayahDetail.children[0].className, 'simple-detail__media', 'the full event graphic remains first');
+  assert.equal(kayahDetail.children[1].className, 'simple-detail__content', 'complete event content follows the hero immediately');
+  assert.equal(kayahDetail.querySelector('details'), null, 'event information is visible without a collapsed text disclosure');
+  assert.ok(kayahDetail.querySelector('.simple-detail__facts dt span'), 'event facts use consistent icons');
+  assert.ok(kayahDetail.querySelector('.simple-detail__title-label'), 'the event name is clearly identified');
+  assert.ok([...kayahDetail.querySelectorAll('.simple-detail__facts dt')].some((label) => label.textContent.includes('Data')), 'date is clearly labeled');
+  assert.ok([...kayahDetail.querySelectorAll('.simple-detail__facts dt')].some((label) => label.textContent.includes('Gdzie')), 'location is clearly labeled');
   console.log('OK: simplified event pages put the full graphic first, then complete, structured and city-matched event details.');
 } finally {
   globalThis.fetch = originalFetch;

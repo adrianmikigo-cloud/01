@@ -23,6 +23,7 @@ const cleanText = value => {
     .map(line => line.trimEnd());
   const related = lines.findIndex(line => RELATED_SECTION.test(line.trim()));
   if (related >= 0) lines.length = related;
+  while (lines.length && /^Portal turystyczny Kociewie24\.eu\b/i.test(lines.at(-1).trim())) lines.pop();
   return lines
     .filter(line => !BOILERPLATE_LINES.has(line.trim()))
     .join('\n')
