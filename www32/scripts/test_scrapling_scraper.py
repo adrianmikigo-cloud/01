@@ -48,6 +48,17 @@ class ScraplingTest(unittest.TestCase):
             'https://kociewie24.eu/wp-content/uploads/2026/second-photo.jpg',
         ])
         self.assertFalse(details['imagesVerified'])
+        page = Selector('''<html><head><meta property="og:image" content="https://biletyna.pl/file/get/id/1"></head>
+          <body><main><article><h1>Kabaret</h1><a href="/kabaret/Inny/Tczew"><img src="https://biletyna.pl/file/get/id/2"></a>
+          <a href="/kabaret/Ten/Tczew"><img src="https://biletyna.pl/file/get/id/3"></a>
+          <img src="https://biletyna.pl/file/get/id/4"></article></main></body></html>''',
+          url='https://biletyna.pl/kabaret/Ten/Tczew')
+        details = scraper.event_details(page, 'https://biletyna.pl/kabaret/Ten/Tczew')
+        self.assertEqual(details['images'], [
+            'https://biletyna.pl/file/get/id/1',
+            'https://biletyna.pl/file/get/id/3',
+            'https://biletyna.pl/file/get/id/4',
+        ])
         data = '''<script type="application/ld+json">{"@type":"Event", "name":"Koncert", "startDate":"2026-12-12T18:00:00Z", "location":{"name":"Sala", "address":{"addressLocality":"Tczew"}}}</script>'''
         result = scraper.event_details(Selector(data, url=base), base)
         self.assertEqual(result['title'], 'Koncert')

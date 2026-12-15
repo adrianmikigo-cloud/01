@@ -212,8 +212,21 @@ def event_details(page, base):
     meta_images = [node.attrib.get('content', '') for node in page.css(
         'meta[property="og:image"], meta[property="og:image:secure_url"], meta[name="twitter:image"]')]
     content_images = []
+    event_path = urlsplit(base).path.rstrip('/')
+    def belongs_to_event(node):
+        for anchor in node.xpath('ancestor::a[1]'):
+            target = url_for(anchor.attrib.get('href'), base)
+            if not target:
+                continue
+            path = urlsplit(target).path.rstrip('/')
+            if re.search(r'\.(?:jpe?g|png|webp|avif)$', path, re.I) or path == event_path:
+                return True
+            return False
+        return True
     for node in scope.css('img, a[href]'):
         if node.xpath('ancestor-or-self::*[self::nav or self::header or self::footer or self::aside or self::form or contains(@class,"related") or contains(@class,"sidebar") or contains(@class,"menu") or contains(@class,"cookie")]'):
+            continue
+        if not belongs_to_event(node):
             continue
         if node.tag == 'a':
             value = node.attrib.get('href', '')
