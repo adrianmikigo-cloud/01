@@ -88,15 +88,18 @@ class ScraplingTest(unittest.TestCase):
         base = 'https://sck.starogard.pl/wydarzenia/koncert-noworoczny/'
         page = Selector('''<html><head>
           <meta property="og:description" content="Krótki opis zakończony […]">
-          </head><body class="wp-singular has-sidebar">
-          <article><div class="entry-content">
+          </head><body class="wp-singular no-sidebar">
+          <div id="content"><article><div class="entry-content">
           <p>Pierwszy pełny akapit artykułu.</p>
           <p>Drugi akapit z programem wydarzenia.</p>
-          </div></article></body></html>''', url=base)
+          </div></article><section class="shop"><h2>Sklep</h2><p>Produkt spoza artykułu.</p></section>
+          </div></body></html>''', url=base)
         details = scraper.event_details(page, base)
         self.assertIn('Pierwszy pełny akapit artykułu.', details['description'])
         self.assertIn('Drugi akapit z programem wydarzenia.', details['description'])
         self.assertNotIn('[…]', details['description'])
+        self.assertNotIn('Sklep', details['description'])
+        self.assertNotIn('Produkt spoza artykułu.', details['description'])
 
     def test_leaf_container_fallback_keeps_lead_and_ticket_links(self):
         base = 'https://ckswiecie.eu/wydarzenia/kalendarz/details/2027-01-10/860-spektakl'

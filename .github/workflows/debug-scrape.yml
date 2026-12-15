@@ -42,7 +42,7 @@ jobs:
                                    impersonate=None, stealthy_headers=False)
             page = Selector(response.body, url=url)
             details = scraper.event_details(page, url)
-            scope = scraper.first(page, '.entry-content, .event-description, .tribe-events-single-event-description, [itemprop="description"], .post-content, .article-content, .event-content, article, main, #content') or page
+            scope = scraper.content_scope(page)
             body = scraper.first(page, 'body')
             blocks = []
             for node in scope.css(block_selector + ', div, section, td'):

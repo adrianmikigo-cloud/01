@@ -28,6 +28,11 @@ USER_AGENT = 'KociewieLive/1.0 (+https://adrianmikigo-cloud.github.io/01/www32/;
 MAX_BYTES = 4 * 1024 * 1024
 HOST_DELAY = 1.0
 DATE_FIELDS = ('startDate', 'startTime', 'endDate', 'endTime')
+CONTENT_SCOPE_SELECTORS = (
+    '.entry-content', '.event-description', '.tribe-events-single-event-description',
+    '[itemprop="description"]', '.post-content', '.article-content', '.event-content',
+    'article', 'main', '#content',
+)
 
 
 def clean(value):
@@ -113,6 +118,19 @@ def is_peripheral(node, boundary=None):
 def first(page, selector):
     nodes = page.css(selector)
     return nodes[0] if nodes else None
+
+
+def content_scope(page):
+    """Return the first available content root in selector-priority order.
+
+    A comma selector returns matches in document order, so an outer ``#content``
+    would otherwise win over the more specific ``.entry-content`` inside it.
+    """
+    for selector in CONTENT_SCOPE_SELECTORS:
+        node = first(page, selector)
+        if node is not None:
+            return node
+    return page
 
 
 def attr(page, selector, name):
@@ -220,7 +238,7 @@ def event_details(page, base):
     # IDCOM pages use a site-wide h1. Prefer a page's actual event heading.
     if urlsplit(base).hostname == 'kaliska.pl':
         title = text(first(page, 'main h2, #mainContent h2, .event h2')) or title
-    scope = first(page, '.entry-content, .event-description, .tribe-events-single-event-description, [itemprop="description"], .post-content, .article-content, .event-content, article, main, #content') or page
+    scope = content_scope(page)
     block_selector = 'h1, h2, h3, h4, p, li, blockquote, figcaption, dt, dd, address'
     container_xpath = './/div | .//section | .//td | .//p | .//li | .//h1 | .//h2 | .//h3 | .//h4 | .//blockquote | .//figcaption | .//dt | .//dd | .//address'
     def collect_blocks(include_leaf_containers=False):
