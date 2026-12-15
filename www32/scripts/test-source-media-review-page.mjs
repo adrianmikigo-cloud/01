@@ -24,7 +24,14 @@ for (const [id, record] of Object.entries(queue.events || {})) {
     assert.equal(image.origin, origin, `review image must be same-origin: ${imageUrl}`);
   }
 }
-assert.ok(queue.events['kiszewski-jarmark-bozonarodzeniowy-2026']?.images?.length >= 2, 'Kiszewski source page candidates must be reviewable');
+assert.ok(Object.keys(queue.events).length > 0, 'source page candidates must be reviewable');
+const approved = JSON.parse(await readFile(new URL('../data/source-event-media.json', import.meta.url), 'utf8'));
+for (const [id, record] of Object.entries(queue.events || {})) {
+  const approvedImages = new Set(approved.events?.[id]?.images || []);
+  for (const imageUrl of record.images || []) {
+    assert.ok(!approvedImages.has(imageUrl), `already approved image must not reappear in review: ${imageUrl}`);
+  }
+}
 const main = await readFile(new URL('../linki-do-wydarzen.html', import.meta.url), 'utf8');
 assert.doesNotMatch(main, /source-event-media-review\.json/, 'unapproved candidates must never load in the public event gallery');
 console.log('OK: review page offers local manual selection/export; public event listing does not load unapproved candidates.');

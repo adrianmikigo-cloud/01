@@ -67,6 +67,7 @@ async function main(args) {
   };
   const inboxPath = arg('--inbox');
   const outPath = arg('--out') || path.join(root, 'data', 'source-event-media-review.json');
+  const fresh = args.includes('--fresh');
   if (!inboxPath) throw new Error('Użycie: node build-source-media-review.mjs --inbox latest.json [--out file.json]');
   const [inbox, catalog, approved] = await Promise.all([
     readFile(path.resolve(inboxPath), 'utf8').then(JSON.parse),
@@ -74,7 +75,9 @@ async function main(args) {
     readFile(path.join(root, 'data', 'source-event-media.json'), 'utf8').then(JSON.parse),
   ]);
   let existing = {};
-  try { existing = JSON.parse(await readFile(path.resolve(outPath), 'utf8')); } catch { /* first review batch */ }
+  if (!fresh) {
+    try { existing = JSON.parse(await readFile(path.resolve(outPath), 'utf8')); } catch { /* first review batch */ }
+  }
   const output = buildReviewQueue(inbox, catalog, approved, existing);
   await writeFile(path.resolve(outPath), `${JSON.stringify(output, null, 2)}\n`, 'utf8');
   console.log(`Zapisano kandydatów do ręcznej weryfikacji dla ${Object.keys(output.events).length} wydarzeń.`);
