@@ -55,13 +55,16 @@ async function main(args) {
   const arg = name => { const index = args.indexOf(name); return index < 0 ? '' : args[index + 1] || ''; };
   const inboxPath = arg('--inbox');
   const outPath = arg('--out') || path.join(root, 'data', 'source-event-text-review.json');
+  const fresh = args.includes('--fresh');
   if (!inboxPath) throw new Error('Użycie: node build-source-text-review.mjs --inbox latest.json [--out file.json]');
   const [inbox, catalog] = await Promise.all([
     readFile(path.resolve(inboxPath), 'utf8').then(JSON.parse),
     readFile(path.join(root, 'data', 'events.json'), 'utf8').then(JSON.parse),
   ]);
   let existing = {};
-  try { existing = JSON.parse(await readFile(path.resolve(outPath), 'utf8')); } catch { /* first review batch */ }
+  if (!fresh) {
+    try { existing = JSON.parse(await readFile(path.resolve(outPath), 'utf8')); } catch { /* first review batch */ }
+  }
   const output = buildTextReviewQueue(inbox, catalog, existing);
   await writeFile(path.resolve(outPath), `${JSON.stringify(output, null, 2)}\n`, 'utf8');
   console.log(`Zapisano rozwinięte teksty źródłowe do ręcznej weryfikacji dla ${Object.keys(output.events).length} wydarzeń.`);

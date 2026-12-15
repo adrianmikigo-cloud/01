@@ -189,27 +189,60 @@ def event_details(page, base):
                     start, start_time = date_parts(value)
                     break
     images = []
-    def add_image(value):
+    def normalized_image(value):
         value = url_for(value, base)
-        if value and value not in images and not re.search(r'(?:^|[\/_.-])(?:logo|avatar|favicon|icon|placeholder|spinner|pixel|emoji)(?:[\/_.-]|$)|\.(?:svg|gif)$', urlsplit(value).path, re.I):
+        if value and not re.search(r'(?:^|[\/_.-])(?:logo|avatar|favicon|icon|placeholder|spinner|pixel|emoji)(?:[\/_.-]|$)|\.(?:svg|gif)$', urlsplit(value).path, re.I):
+            return value
+        return ''
+    def add_image(value):
+        value = normalized_image(value)
+        if value and value not in images:
             images.append(value)
+            return value
+        return ''
+
+    # The page's representative image is the event image. Only fall back to
+    # content thumbnails when the source does not expose one. This avoids
+    # picking sidebars, "recommended places" and other unrelated page images.
+    primary_image = ''
+    primary_image_source = ''
     event_images = event.get('image') or []
-    for image in event_images if isinstance(event_images, list) else [event_images]:
-        add_image((image.get('contentUrl') or image.get('url')) if isinstance(image, dict) else image)
-    for node in page.css('meta[property="og:image"], meta[name="twitter:image"], meta[property="og:image:secure_url"]'):
-        add_image(node.attrib.get('content'))
+    json_ld_images = [(image.get('contentUrl') or image.get('url')) if isinstance(image, dict) else image
+                      for image in (event_images if isinstance(event_images, list) else [event_images])]
+    meta_images = [node.attrib.get('content', '') for node in page.css(
+        'meta[property="og:image"], meta[property="og:image:secure_url"], meta[name="twitter:image"]')]
+    content_images = []
     for node in scope.css('img, a[href]'):
+        if node.xpath('ancestor-or-self::*[self::nav or self::header or self::footer or self::aside or self::form or contains(@class,"related") or contains(@class,"sidebar") or contains(@class,"menu") or contains(@class,"cookie")]'):
+            continue
         if node.tag == 'a':
             value = node.attrib.get('href', '')
-            if re.search(r'\.(?:jpe?g|png|webp|avif)(?:[?#]|$)', value, re.I): add_image(value)
+            if re.search(r'\.(?:jpe?g|png|webp|avif)(?:[?#]|$)', value, re.I): content_images.append(value)
         else:
-            add_image(node.attrib.get('data-full-url') or node.attrib.get('data-src') or node.attrib.get('src'))
+            content_images.append(node.attrib.get('data-full-url') or node.attrib.get('data-src') or node.attrib.get('src'))
+    for source_name, candidates in (
+        ('open-graph', meta_images),
+        ('json-ld', json_ld_images),
+        ('content', content_images),
+    ):
+        for candidate_image in candidates:
+            value = add_image(candidate_image)
+            if value:
+                primary_image, primary_image_source = value, source_name
+                break
+        if primary_image:
+            break
+    # Keep the primary image first, then the remaining unique candidates.
+    for candidate_image in [*json_ld_images, *meta_images, *content_images]:
+        add_image(candidate_image)
     price = str(offers.get('price', ''))
     if price: price = clean(price + ' ' + str(offers.get('priceCurrency', '')))
     return dict(title=title, description=description, startDate=start, startTime=start_time, endDate=end, endTime=end_time,
                 venue=label(loc) or text(first(page, '.tribe-venue, .event-location')),
                 address=clean(address), organizer=label(event.get('organizer')), price=price,
-                ticketUrl=url_for(offers.get('url', ''), base), images=images[:12])
+                ticketUrl=url_for(offers.get('url', ''), base), images=images[:12],
+                primaryImage=primary_image, primaryImageSource=primary_image_source,
+                imageEvidence=f'Pobrano ze strony szczegółowej wydarzenia: {base}', imagesVerified=False)
 
 
 def parse_rss(body, source):

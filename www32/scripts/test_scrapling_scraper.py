@@ -34,6 +34,20 @@ class ScraplingTest(unittest.TestCase):
         self.assertEqual((details['title'], details['startDate'], details['startTime']), ('Wykład', '2026-12-20', '15:00'))
         self.assertEqual(details['images'], ['https://ckswiecie.eu/poster.png'])
         self.assertNotIn('Reklama', details['description'])
+        page = Selector('''<html><head>
+          <meta property="og:image" content="https://kociewie24.eu/wp-content/uploads/2026/event-poster.jpg">
+          </head><body><main><article><h1>Maraton</h1><p>Opis właściwego wydarzenia.</p>
+          <div class="entry-content"><img src="/wp-content/uploads/2026/second-photo.jpg"></div>
+          <section class="related"><h2>Polecane miejsca</h2><img src="/wp-content/uploads/2020/other-place.jpg"></section>
+          </article><aside><img src="/wp-content/uploads/2020/sidebar.jpg"></aside></main></body></html>''', url='https://kociewie24.eu/wydarzenie/maraton/')
+        details = scraper.event_details(page, 'https://kociewie24.eu/wydarzenie/maraton/')
+        self.assertEqual(details['primaryImage'], 'https://kociewie24.eu/wp-content/uploads/2026/event-poster.jpg')
+        self.assertEqual(details['primaryImageSource'], 'open-graph')
+        self.assertEqual(details['images'], [
+            'https://kociewie24.eu/wp-content/uploads/2026/event-poster.jpg',
+            'https://kociewie24.eu/wp-content/uploads/2026/second-photo.jpg',
+        ])
+        self.assertFalse(details['imagesVerified'])
         data = '''<script type="application/ld+json">{"@type":"Event", "name":"Koncert", "startDate":"2026-12-12T18:00:00Z", "location":{"name":"Sala", "address":{"addressLocality":"Tczew"}}}</script>'''
         result = scraper.event_details(Selector(data, url=base), base)
         self.assertEqual(result['title'], 'Koncert')
