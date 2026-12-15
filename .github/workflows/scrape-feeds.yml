@@ -12,6 +12,11 @@ on:
         type: boolean
         required: false
         default: false
+      upcoming_only:
+        description: Przy odświeżaniu katalogu pobieraj tylko wydarzenia trwające i nadchodzące
+        type: boolean
+        required: false
+        default: false
       publish_media_review:
         description: Zapisz wszystkie zebrane obrazy jako NIEZATWIERDZONE propozycje do redakcyjnego podglądu na bieżącej gałęzi
         type: boolean
@@ -78,13 +83,18 @@ jobs:
           SOURCE: ${{ inputs.source }}
           EVENT: ${{ inputs.event }}
           CATALOG_DETAILS: ${{ inputs.catalog_details }}
+          UPCOMING_ONLY: ${{ inputs.upcoming_only }}
           SCRAPE_OUT: ${{ runner.temp }}/scrape-inbox/latest.json
         run: |
           mkdir -p "$(dirname "$SCRAPE_OUT")"
           if [[ -n "$EVENT" ]]; then
             python www32/scripts/scrapling_scraper.py --event "$EVENT" --out "$SCRAPE_OUT"
           elif [[ "$CATALOG_DETAILS" == "true" ]]; then
-            python www32/scripts/scrapling_scraper.py --catalog-details --out "$SCRAPE_OUT"
+            if [[ "$UPCOMING_ONLY" == "true" ]]; then
+              python www32/scripts/scrapling_scraper.py --catalog-details --upcoming-only --out "$SCRAPE_OUT"
+            else
+              python www32/scripts/scrapling_scraper.py --catalog-details --out "$SCRAPE_OUT"
+            fi
           elif [[ "$SOURCE" == "all" ]]; then
             python www32/scripts/scrapling_scraper.py --out "$SCRAPE_OUT"
           else
@@ -121,6 +131,8 @@ jobs:
             return `${id}=${Number(run.candidateCount) || 0}${run.error ? '(blad)' : ''}`;
           }).join(', ');
           console.log(`::notice::Scrapling: ${result.candidates.length} kandydatow; bez daty ${result.candidates.filter(c => !c.startDate).length}; bledy szczegolow ${result.candidates.filter(c => c.detailError).length}. Zrodla: ${sources}`);
+          const errors = (result.runs || []).filter(run => run.error).map(run => `${run.sourceId}: ${run.error}`);
+          if (errors.length) console.log(`::error::Bledy zrodel: ${errors.join(' | ').slice(0, 6000)}`);
           await import('node:fs/promises').then(({ appendFile }) => appendFile(process.env.GITHUB_STEP_SUMMARY, `${summary}\n`));
           NODE
 
@@ -143,7 +155,7 @@ jobs:
             echo "Unapproved review data must be generated on a work branch, not main."
             exit 1
           fi
-          node www32/scripts/build-source-media-review.mjs --inbox "$SCRAPE_OUT" --fresh
+          node www32/scripts/build-source-media-review.mjs --inbox "$SCRAPE_OUT"
           git add www32/data/source-event-media-review.json
           if git diff --cached --quiet; then
             echo "No new unapproved image candidates."
@@ -164,7 +176,7 @@ jobs:
             echo "Unapproved review data must be generated on a work branch, not main."
             exit 1
           fi
-          node www32/scripts/build-source-text-review.mjs --inbox "$SCRAPE_OUT" --fresh
+          node www32/scripts/build-source-text-review.mjs --inbox "$SCRAPE_OUT"
           git add www32/data/source-event-text-review.json
           if git diff --cached --quiet; then
             echo "No new source-text candidates."

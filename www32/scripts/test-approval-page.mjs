@@ -99,9 +99,9 @@ function stored(app, id = 'one') {
 let app = await mount(new Map(), { events: catalog, failFirst: true });
 let { document, click, input } = app;
 assert.equal(app.fetchCount(), 2, 'invalid first response is retried');
-assert.equal(document.querySelectorAll('[data-event-id]').length, catalog.length, 'all 103 events are in the separate queue');
+assert.equal(document.querySelectorAll('[data-event-id]').length, catalog.length, 'all current catalog events are in the separate queue');
 assert.equal(document.querySelector('#workspace').hidden, false);
-assert.equal(document.querySelector('#statTotal').textContent, '103');
+assert.equal(document.querySelector('#statTotal').textContent, String(catalog.length));
 const realId = catalog[0].id;
 const realMediaCount = new Set([
   catalog[0].image?.jpg,

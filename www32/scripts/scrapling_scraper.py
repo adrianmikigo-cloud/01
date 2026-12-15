@@ -57,6 +57,49 @@ def text(node):
     return clean(node.get_all_text(separator=' ')) if node else ''
 
 
+PERIPHERAL_LABEL = re.compile(
+    r'breadcrumb|navigation|(^|[-_ ])(?:nav|menu|sidebar|widget|related|recommend|share|social|'
+    r'advert|cookie|banner|pagination|popup|modal|comment|newsletter|sponsor|promo|footer|'
+    r'skip-link|site-info)([-_ ]|$)', re.I)
+PERIPHERAL_TAGS = {'nav', 'header', 'footer', 'aside', 'form'}
+PERIPHERAL_ROLES = {'navigation', 'complementary', 'contentinfo'}
+BOILERPLATE_LINES = {
+    'Przejdź do treści', 'Strona główna', 'Wydarzenia', 'Kalendarz wydarzeń',
+    'Menu', 'Szukaj', 'Udostępnij', 'Do pobrania',
+}
+RELATED_SECTION = re.compile(
+    r'^(?:zobacz również|podobne wydarzenia|inne wydarzenia|polecane wydarzenia|'
+    r'wydarzenia powiązane|warto zobaczyć|rekomendowane)[:]?$', re.I)
+
+
+def links_to_other_event(node, base):
+    """True for links to another event page, such as a related-event card."""
+    anchors = list(node.xpath('ancestor-or-self::a[href]')) + list(node.css('a[href]'))
+    for anchor in anchors:
+        target = url_for(anchor.attrib.get('href'), base)
+        if not target or target == base or origin(target) != origin(base):
+            continue
+        path = urlsplit(target).path
+        if re.match(r'^/(?:wydarzenie|wydarzenia|kalendarz-wydarzen)(?:/|$)|/details/', path, re.I):
+            return True
+    return False
+
+
+def is_peripheral(node):
+    """True when a node belongs to navigation, a sidebar or related content."""
+    for element in node.xpath('ancestor-or-self::*'):
+        tag = str(getattr(element, 'tag', '') or '').lower()
+        if tag in PERIPHERAL_TAGS:
+            return True
+        role = clean(element.attrib.get('role', '')).lower()
+        if role in PERIPHERAL_ROLES:
+            return True
+        label = f"{element.attrib.get('class', '')} {element.attrib.get('id', '')}"
+        if PERIPHERAL_LABEL.search(label):
+            return True
+    return False
+
+
 def first(page, selector):
     nodes = page.css(selector)
     return nodes[0] if nodes else None
@@ -170,11 +213,18 @@ def event_details(page, base):
     scope = first(page, '.entry-content, .event-description, .tribe-events-single-event-description, [itemprop="description"], .post-content, .article-content, .event-content, article, main, #content') or page
     paragraphs = []
     for node in scope.css('h1, h2, h3, h4, p, li, blockquote, figcaption, dt, dd, address'):
-        # Exclude menus, sidebars and related links using ancestors.
-        if node.xpath('ancestor-or-self::*[self::nav or self::header or self::footer or self::aside or self::form or contains(@class,"related") or contains(@class,"sidebar") or contains(@class,"menu") or contains(@class,"cookie")]'):
+        # The detail page is the source of truth, but its navigation, footer,
+        # sidebars and "related events" belong to the surrounding website.
+        if is_peripheral(node) or links_to_other_event(node, base):
             continue
         value = text(node)
-        if value and value not in paragraphs: paragraphs.append(value)
+        if not value or value in paragraphs:
+            continue
+        if RELATED_SECTION.fullmatch(value):
+            break
+        if value in BOILERPLATE_LINES:
+            continue
+        paragraphs.append(value)
     description = '\n\n'.join(paragraphs) or clean(re.sub(r'<[^>]+>', ' ', str(event.get('description') or ''))) or attr(page, 'meta[property="og:description"]', 'content')
     start_value = event.get('startDate') or attr(page, '[itemprop="startDate"], time[datetime]:not([itemprop="datePublished"])', 'datetime') or text(first(page, '.tribe-event-date-start, .event-date'))
     end_value = event.get('endDate') or attr(page, '[itemprop="endDate"]', 'datetime') or text(first(page, '.tribe-event-date-end'))
@@ -224,7 +274,7 @@ def event_details(page, base):
             return False
         return True
     for node in scope.css('img, a[href]'):
-        if node.xpath('ancestor-or-self::*[self::nav or self::header or self::footer or self::aside or self::form or contains(@class,"related") or contains(@class,"sidebar") or contains(@class,"menu") or contains(@class,"cookie")]'):
+        if is_peripheral(node):
             continue
         if not belongs_to_event(node):
             continue
@@ -329,7 +379,9 @@ class SourceClient:
         delay = HOST_DELAY - (time.monotonic() - self.last)
         if delay > 0: time.sleep(delay)
         self.last = time.monotonic()
-        response = Fetcher.get(url, timeout=12, retries=0, follow_redirects=False, impersonate=None,
+        # Source sites occasionally exceed the short per-request timeout.
+        # Retry transient network failures without ever leaving the approved origin.
+        response = Fetcher.get(url, timeout=20, retries=2, follow_redirects=False, impersonate=None,
                                stealthy_headers=False, headers={'User-Agent': USER_AGENT, 'Accept': '*/*'})
         status = response.status
         if 300 <= status < 400:
@@ -411,6 +463,10 @@ def scrape_source(source, output, event=None):
 def config_url(source): return source['scrape']['url']
 
 
+def is_upcoming(event, today):
+    return (event.get('endDate') or event.get('startDate') or '') >= today
+
+
 def source_for_event(event, sources):
     url = event.get('sourceUrl', '')
     try:
@@ -429,8 +485,12 @@ def main(argv=None):
     group.add_argument('--source')
     group.add_argument('--event')
     group.add_argument('--catalog-details', action='store_true')
+    parser.add_argument('--upcoming-only', action='store_true',
+                        help='Przy --catalog-details pomija wydarzenia, które zakończyły się przed dzisiejszą datą w Warszawie.')
     parser.add_argument('--out', default=str(ROOT / 'data/scrape-inbox/latest.json'))
     options = parser.parse_args(argv)
+    if options.upcoming_only and not options.catalog_details:
+        parser.error('--upcoming-only wymaga trybu --catalog-details.')
     output = Path(options.out).resolve()
     sources = json.loads((ROOT / 'data/sources.json').read_text())
     events = json.loads((ROOT / 'data/events.json').read_text()) if options.event or options.catalog_details else []
@@ -445,7 +505,9 @@ def main(argv=None):
         jobs = [(source, event)]
     elif options.catalog_details:
         jobs = []
-        for event in events:
+        today = datetime.now(ZoneInfo('Europe/Warsaw')).date().isoformat()
+        selected = [event for event in events if not options.upcoming_only or is_upcoming(event, today)]
+        for event in selected:
             source = source_for_event(event, sources)
             if source: jobs.append((source, event))
             else: skipped.append(dict(eventId=event.get('id'), title=event.get('title'), sourceUrl=event.get('sourceUrl'), reason='Link nie pasuje do aktywnego źródła ani wzorca strony wydarzenia.'))
@@ -465,7 +527,9 @@ def main(argv=None):
     items = list({item['candidateId']: item for item in items}.values())
     result = dict(generatedAt=datetime.now(timezone.utc).isoformat(), reviewRequired=True, autoPublish=False, runs=runs, candidates=items)
     if options.catalog_details:
-        result.update(mode='catalog-details', eventsScanned=len(events), detailPageCount=len(items), detailFailures=sum(bool(c.get('detailError')) for c in items), skippedEvents=skipped)
+        result.update(mode='catalog-details', eventsScanned=len(selected), detailPageCount=len(items),
+                      detailFailures=sum(bool(c.get('detailError')) for c in items), skippedEvents=skipped,
+                      upcomingOnly=options.upcoming_only, catalogEventCount=len(events))
     output.parent.mkdir(parents=True, exist_ok=True)
     output.write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     return 1 if not options.catalog_details and any(run.get('error') for run in runs) else 0

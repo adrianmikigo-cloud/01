@@ -7,11 +7,11 @@ przez `js/core/data.js`. Nie ma backendu, bazy danych ani panelu logowania.
 
 | Plik | Zawartość | Uwagi |
 | --- | --- | --- |
-| `data/events.json` | 76 wydarzeń (migracja z `www23`) | model: id, slug, daty, źródło, współrzędne, status |
+| `data/events.json` | 51 aktualnych wydarzeń (migracja z `www23` + odświeżanie źródeł) | model: id, slug, daty, źródło, współrzędne, status |
 | `data/categories.json` | 16 kategorii + grupy, kolory, ikony | `label` do wyświetlania, `group` do katalogu |
 | `data/locations.json` | 15 miejscowości Kociewia | współrzędne, zabytki, opis |
 | `data/sources.json` | 18 źródeł bezpośrednich + jedno źródło pośrednie | zasięg, typy, wiarygodność, kontrola |
-| `data/news.json` | 9 materiałów redakcyjnych | własne zapowiedzi + link do źródła |
+| `data/news.json` | 5 aktualnych materiałów redakcyjnych | własne zapowiedzi + link do źródła |
 | `data/config.json` | konfiguracja portalu | nawigacja, URL, domyślny wygląd |
 | `data/reviews/` | zbiory zatwierdzone edytorsko (`*-editorial-review-*.json`) | artefakty robocze; nie zmieniają `events.json` |
 
@@ -20,11 +20,17 @@ przez `js/core/data.js`. Nie ma backendu, bazy danych ani panelu logowania.
 1. **Każde wydarzenie ma źródło** (`sourceUrl`, `sourceName`) i datę kontroli (`verifiedAt`).
 2. **Nie wymyślamy danych.** Brak godziny, ceny lub współrzędnych zostaje brakiem;
    interfejs pokazuje „Sprawdź szczegóły u organizatora”.
-3. **Nie kopiujemy opisów w całości.** `shortDescription` i `description` to własne
-   podsumowania; link do oryginału jest zawsze widoczny.
+3. **Treść pochodzi z oryginalnej strony wydarzenia.** Scraping przechodzi przez
+   link `STRONA WYDARZENIA` / `sourceUrl`, a nie przez nawigację, paski boczne ani
+   polecane wydarzenia. Pełny tekst trafia najpierw do kolejki ręcznej akceptacji;
+   `shortDescription` i `description` pozostają polami katalogu, a link do oryginału
+   jest zawsze widoczny.
 4. **Statusy:** `scheduled` (zaplanowane), `cancelled` (odwołane). Faza
    (`upcoming` / `ongoing` / `past`) liczona jest z daty i strefy Europe/Warsaw.
-5. **Archiwum** nie znika z bazy — jest filtrowane w widokach.
+5. **Archiwum jest usuwane przy odświeżaniu.** Wydarzenia, których `endDate`
+   (lub `startDate` przy braku końca) jest wcześniejsza niż bieżąca data w strefie
+   Europe/Warsaw, są usuwane z aktywnego katalogu wraz z osieroconymi stronami
+   i powiązanymi danymi pochodnymi. Wydarzenia trwające pozostają w katalogu.
 
 ## Źródła bezpośrednie
 

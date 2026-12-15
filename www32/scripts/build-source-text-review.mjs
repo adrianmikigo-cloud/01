@@ -10,12 +10,27 @@ const safeHttps = value => {
     return url.protocol === 'https:' && !url.username && !url.password && url.href.length <= 2048 ? url.href : '';
   } catch { return ''; }
 };
-const cleanText = value => String(value || '')
-  .replace(/\r/g, '')
-  .replace(/\n\s*Twój kod do umieszczenia na własnej stronie WWW:[\s\S]*$/i, '')
-  .replace(/[\t ]+\n/g, '\n')
-  .replace(/\n{3,}/g, '\n\n')
-  .trim();
+const BOILERPLATE_LINES = new Set([
+  'Przejdź do treści', 'Strona główna', 'Wydarzenia', 'Kalendarz wydarzeń',
+  'Menu', 'Szukaj', 'Udostępnij', 'Do pobrania',
+]);
+const RELATED_SECTION = /^(?:zobacz również|podobne wydarzenia|inne wydarzenia|polecane wydarzenia|wydarzenia powiązane|warto zobaczyć|rekomendowane):?$/i;
+const cleanText = value => {
+  const lines = String(value || '')
+    .replace(/\r/g, '')
+    .replace(/\n\s*Twój kod do umieszczenia na własnej stronie WWW:[\s\S]*$/i, '')
+    .split('\n')
+    .map(line => line.trimEnd());
+  const related = lines.findIndex(line => RELATED_SECTION.test(line.trim()));
+  if (related >= 0) lines.length = related;
+  while (lines.length && /^Portal turystyczny Kociewie24\.eu\b/i.test(lines.at(-1).trim())) lines.pop();
+  return lines
+    .filter(line => !BOILERPLATE_LINES.has(line.trim()))
+    .join('\n')
+    .replace(/[\t ]+\n/g, '\n')
+    .replace(/\n{3,}/g, '\n\n')
+    .trim();
+};
 
 export function buildTextReviewQueue(inbox, catalog, existing = {}) {
   const eventsById = new Map(catalog.map(event => [event.id, event]));

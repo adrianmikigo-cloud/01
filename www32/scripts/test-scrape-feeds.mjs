@@ -210,12 +210,12 @@ try {
   assert.equal(await readFile(path.join(tempDir, feedDownloads[0].file), 'utf8'), 'poster');
   assert.match(feedDownloads[1].error, /robots/);
   assert.equal(await readFile(path.join(tempDir, feedDownloads[2].file), 'utf8'), 'full image');
-  const slug = 'nie-tylko-przemyk-spektakl-w-tczewie-2026';
+  const slug = 'kayah-i-harcerska-orkiestra-deta-ckis-tczew-2027';
   globalThis.fetch = async url => {
     assert.equal(url.origin, 'https://kociewie24.eu');
     if (url.pathname === '/robots.txt') return new Response('User-agent: *\nDisallow: /foto.webp');
     if (url.pathname === '/poster.jpg') return new Response('poster', { headers: { 'content-type': 'image/jpeg' } });
-    if (url.pathname.startsWith('/wydarzenie/nie-tylko-przemyk-')) return new Response(page.replace('full.png 1200w', 'https://cdn.example.org/full.png 1200w'));
+    if (url.pathname.startsWith('/wydarzenie/kayah-i-harcerska-orkiestra-deta-')) return new Response(page.replace('full.png 1200w', 'https://cdn.example.org/full.png 1200w'));
     throw new Error('Unexpected path');
   };
   assert.equal(await runScrape(['--event', `https://adrianmikigo-cloud.github.io/01/www32/#/wydarzenie/${slug}`, '--out', outputPath]), 0);
