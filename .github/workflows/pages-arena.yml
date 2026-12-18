@@ -22,10 +22,12 @@ jobs:
         uses: actions/checkout@v4
       - name: Configure Pages
         uses: actions/configure-pages@v5
-      - name: Upload site (www35)
+      - name: Assemble static-site dependency closure
+        run: python3 .github/scripts/build-pages-artifact.py --source . --destination "$RUNNER_TEMP/pages-site" --max-mib 950
+      - name: Upload site artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: www35
+          path: ${{ runner.temp }}/pages-site
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
