@@ -8,6 +8,20 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="assets/hero-team.jpg">
 <link rel="stylesheet" href="css/desktop.css">
+<script>
+/* Stan modułów przed pierwszym malowaniem — brak migotania */
+(function () {
+  try {
+    var m = Object.assign({ slider: 'on', gallery: 'normal', ticker: 'on', scrollAnim: 'on' },
+      JSON.parse(localStorage.getItem('reksio-mods') || '{}'));
+    var d = document.documentElement;
+    d.dataset.modSlider = m.slider;
+    d.dataset.modGallery = m.gallery;
+    d.dataset.modTicker = m.ticker;
+    d.dataset.modScroll = m.scrollAnim;
+  } catch (e) {}
+})();
+</script>
 </head>
 <body>
 
@@ -28,9 +42,44 @@
   </nav>
   <div class="head-actions">
     <a class="btn" href="#zapisy">Zapisz się</a>
+    <button class="btn ver-switch" id="modBtn" aria-expanded="false" aria-controls="modPanel" title="Włącz/wyłącz moduły strony">Moduły</button>
     <a class="btn ver-switch" href="tel.html" title="Wersja mobilna">Tel</a>
   </div>
 </header>
+
+<!-- ===== MENU MODUŁÓW (osobne, z przełącznikami) ===== -->
+<aside class="mod-panel" id="modPanel" aria-label="Ustawienia modułów strony">
+  <div class="mod-head">
+    <b>Moduły strony</b>
+    <button class="mod-close" id="modClose" aria-label="Zamknij panel">✕</button>
+  </div>
+
+  <div class="mod-row">
+    <span class="mod-label">Slider GSAP (hero)</span>
+    <button class="mod-toggle" data-mod="slider" role="switch" aria-checked="true"><i></i></button>
+  </div>
+
+  <div class="mod-row mod-col">
+    <span class="mod-label">Galeria</span>
+    <div class="mod-seg" data-mod="gallery" role="radiogroup" aria-label="Tryb galerii">
+      <button data-val="scroll" role="radio">GSAP przewijania</button>
+      <button data-val="normal" role="radio">GSAP normalna</button>
+      <button data-val="off" role="radio">Wyłączona</button>
+    </div>
+  </div>
+
+  <div class="mod-row">
+    <span class="mod-label">Pasek ticker</span>
+    <button class="mod-toggle" data-mod="ticker" role="switch" aria-checked="true"><i></i></button>
+  </div>
+
+  <div class="mod-row">
+    <span class="mod-label">Animacje przewijania</span>
+    <button class="mod-toggle" data-mod="scrollAnim" role="switch" aria-checked="true"><i></i></button>
+  </div>
+
+  <p class="mod-note">Ustawienia zapisują się lokalnie w tej przeglądarce. Zmiana galerii i włączenie animacji przewijania wymaga odświeżenia strony (nastąpi automatycznie).</p>
+</aside>
 
 <main id="top">
 

@@ -427,3 +427,103 @@ footer { background: #060608; border-top: 1px solid var(--line); padding: 46px 0
   .trainer-card { grid-template-columns: 1fr; }
   .trainer-img { min-height: 300px; }
 }
+
+/* =========================================================================
+   1) TEKST WYJUSTOWANY
+========================================================================= */
+.hero-desc, .sec-sub, .lead, .about-text .body, .pillar p, .disc-body p,
+.trainer-bio, .news-body p, .car-intro, .car-result p, .car-facts dd,
+.ch-desc, .venue-info p, .c-seat, .footer-meta, .sess-name {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+
+/* =========================================================================
+   2) MENU MODUŁÓW — osobny panel z przełącznikami
+========================================================================= */
+.mod-panel {
+  position: fixed; top: 0; right: 0; height: 100vh; width: min(360px, 92vw);
+  background: #0c0c10; border-left: 3px solid var(--red); z-index: 10001;
+  transform: translateX(105%); transition: transform .45s cubic-bezier(.65,0,.35,1);
+  padding: 26px 24px 30px; display: flex; flex-direction: column; gap: 20px;
+  overflow-y: auto; box-shadow: -30px 0 60px rgba(0,0,0,.55);
+}
+.mod-panel.open { transform: translateX(0); }
+.mod-head {
+  display: flex; justify-content: space-between; align-items: center;
+  border-bottom: 2px solid var(--red); padding-bottom: 14px;
+}
+.mod-head b {
+  font-family: var(--disp); font-size: 16px; letter-spacing: .18em; text-transform: uppercase;
+}
+.mod-close {
+  width: 40px; height: 40px; border: 2px solid var(--line); font-size: 16px;
+  transition: .25s; border-radius: 0;
+}
+.mod-close:hover { border-color: var(--red); background: var(--red); }
+.mod-row {
+  display: flex; justify-content: space-between; align-items: center; gap: 14px;
+  border: 1px solid var(--line); padding: 14px 16px; background: var(--bg2);
+}
+.mod-row.mod-col { flex-direction: column; align-items: stretch; }
+.mod-label {
+  font-family: var(--disp); font-size: 11.5px; letter-spacing: .16em;
+  text-transform: uppercase; color: var(--txt);
+}
+/* przełącznik prostokątny (border-radius: 0) */
+.mod-toggle {
+  width: 56px; height: 28px; border: 2px solid var(--line); background: #0c0c0f;
+  position: relative; flex: 0 0 auto; transition: border-color .3s, background-color .3s;
+}
+.mod-toggle i {
+  position: absolute; top: 2px; left: 2px; width: 20px; height: 20px;
+  background: var(--mut); transition: transform .3s cubic-bezier(.65,0,.35,1), background-color .3s;
+}
+.mod-toggle.on { border-color: var(--red); background: rgba(230,57,70,.15); }
+.mod-toggle.on i { transform: translateX(28px); background: var(--red); }
+/* segmentowany wybór (galeria) */
+.mod-seg { display: flex; flex-direction: column; gap: 8px; }
+.mod-seg button {
+  border: 2px solid var(--line); padding: 11px 14px; text-align: left;
+  font-family: var(--disp); font-size: 11px; letter-spacing: .14em;
+  text-transform: uppercase; color: var(--mut); transition: .25s; border-radius: 0;
+}
+.mod-seg button:hover { border-color: var(--red); color: var(--txt); }
+.mod-seg button.active { background: var(--red); border-color: var(--red); color: #fff; }
+.mod-note { font-size: 12px; color: var(--mut); line-height: 1.55; border-top: 1px dashed var(--line); padding-top: 14px; }
+
+/* Stan modułów z localStorage (ustawiany skryptem w <head>) */
+html[data-mod-slider="off"] .hero-cap { display: none; }
+html[data-mod-ticker="off"] .ticker { display: none; }
+html[data-mod-gallery="off"] #galeria { display: none; }
+html[data-mod-scroll="off"] .reveal { opacity: 1 !important; transform: none !important; }
+
+/* =========================================================================
+   3) GALERIA — tryb „GSAP przewijania" (poziomy scrollytelling)
+========================================================================= */
+#galeria.gmode-scroll {
+  height: 100vh; padding: 88px 0 44px; overflow: hidden;
+  display: flex; align-items: stretch;
+}
+#galeria.gmode-scroll .wrap { width: 100%; max-width: none; margin: 0; display: flex; flex-direction: column; }
+#galeria.gmode-scroll .sec-head { margin-bottom: 26px; max-width: 100%; }
+#galeria.gmode-scroll .sec-title { font-size: clamp(28px, 3vw, 42px); margin-bottom: 8px; }
+#galeria.gmode-scroll .sec-sub { display: none; }
+#galeria.gmode-scroll .gal-grid {
+  display: flex; flex-wrap: nowrap; align-items: stretch; gap: 16px;
+  width: max-content; height: 58vh; padding: 0 40px; will-change: transform;
+}
+#galeria.gmode-scroll .gal-item {
+  height: 100%; width: auto; min-width: 400px; aspect-ratio: auto; flex: 0 0 auto;
+  border: 1px solid var(--line);
+}
+#galeria.gmode-scroll .gal-item.span-wide { min-width: 820px; }
+#galeria.gmode-scroll .gal-item.span-medium { min-width: 600px; }
+#galeria.gmode-scroll .gal-item figcaption { opacity: 1; transform: none; }
+#galeria.gmode-scroll .gal-hint {
+  margin-top: 18px; font-family: var(--disp); font-size: 11px; letter-spacing: .26em;
+  text-transform: uppercase; color: var(--red); display: flex; align-items: center; gap: 12px;
+}
+#galeria.gmode-scroll .gal-hint::after { content: "→"; font-size: 18px; animation: hintmove 1.4s ease-in-out infinite; }
+@keyframes hintmove { 50% { transform: translateX(10px); } }

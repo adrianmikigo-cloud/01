@@ -357,3 +357,12 @@ footer { background: #060608; border-top: 1px solid var(--line); padding: 34px 0
   .ticker-track { animation: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- TEKST WYJUSTOWANY ---------- */
+.hero-desc, .sec-sub, .lead, .about-text .body, .pillar p, .disc-body p,
+.trainer-bio, .news-body p, .car-intro, .car-result p, .car-facts dd,
+.ch-desc, .venue-info p, .c-seat, .footer-meta, .sess-name {
+  text-align: justify;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
