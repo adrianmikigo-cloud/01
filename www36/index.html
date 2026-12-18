@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pl" class="no-js">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>REKSIO FIGHT TEAM — Boks · Kickboxing PZKb · Skarszewy & Starogard Gdański</title>
+<meta name="description" content="Oficjalna strona Stowarzyszenia REKSIO Fight Team Skarszewy — licencjonowany klub PZKb. Boks, kickboxing, kettlebell i fitness. Treningi dla dzieci, młodzieży i dorosłych w Skarszewach i Starogardzie Gdańskim.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/hero-team.jpg">
+<link rel="stylesheet" href="css/desktop.css">
+<script>
+/* Stan modułów przed pierwszym malowaniem — brak migotania */
+(function () {
+  try {
+    var m = Object.assign({ slider: 'on', gallery: 'normal', ticker: 'on', scrollAnim: 'on' },
+      JSON.parse(localStorage.getItem('reksio-mods') || '{}'));
+    var d = document.documentElement;
+    d.dataset.modSlider = m.slider;
+    d.dataset.modGallery = m.gallery;
+    d.dataset.modTicker = m.ticker;
+    d.dataset.modScroll = m.scrollAnim;
+  } catch (e) {}
+})();
+</script>
+</head>
+<body>
+
+<!-- ===== MENU — ZAWSZE NA WIERZCHU, ZAWSZE PRZEZROCZYSTE ===== -->
+<header class="site-header">
+  <a class="brand" href="#top">
+    <img src="assets/reksio-profil.png" alt="REKSIO Fight Team — logo">
+    <span class="brand-txt"><b>REKSIO</b><i>Fight Team</i></span>
+  </a>
+  <nav class="nav-desktop" aria-label="Menu główne">
+    <a href="#o-klubie">O klubie</a>
+    <a href="#dyscypliny">Dyscypliny</a>
+    <a href="#trenerzy">Trenerzy</a>
+    <a href="#grafik">Grafik</a>
+    <a href="#galeria">Galeria</a>
+    <a href="#kariera">Kariera</a>
+    <a href="#zapisy">Kontakt</a>
+  </nav>
+  <div class="head-actions">
+    <a class="btn" href="#zapisy">Zapisz się</a>
+    <button class="btn ver-switch" id="modBtn" aria-expanded="false" aria-controls="modPanel" title="Włącz/wyłącz moduły strony">Moduły</button>
+    <a class="btn ver-switch" href="tel.html" title="Wersja mobilna">Tel</a>
+  </div>
+</header>
+
+<!-- ===== MENU MODUŁÓW (osobne, z przełącznikami) ===== -->
+<aside class="mod-panel" id="modPanel" aria-label="Ustawienia modułów strony">
+  <div class="mod-head">
+    <b>Moduły strony</b>
+    <button class="mod-close" id="modClose" aria-label="Zamknij panel">✕</button>
+  </div>
+
+  <div class="mod-row">
+    <span class="mod-label">Slider GSAP (hero)</span>
+    <button class="mod-toggle" data-mod="slider" role="switch" aria-checked="true"><i></i></button>
+  </div>
+
+  <div class="mod-row mod-col">
+    <span class="mod-label">Galeria</span>
+    <div class="mod-seg" data-mod="gallery" role="radiogroup" aria-label="Tryb galerii">
+      <button data-val="scroll" role="radio">GSAP przewijania</button>
+      <button data-val="normal" role="radio">GSAP normalna</button>
+      <button data-val="off" role="radio">Wyłączona</button>
+    </div>
+  </div>
+
+  <div class="mod-row">
+    <span class="mod-label">Pasek ticker</span>
+    <button class="mod-toggle" data-mod="ticker" role="switch" aria-checked="true"><i></i></button>
+  </div>
+
+  <div class="mod-row">
+    <span class="mod-label">Animacje przewijania</span>
+    <button class="mod-toggle" data-mod="scrollAnim" role="switch" aria-checked="true"><i></i></button>
+  </div>
+
+  <p class="mod-note">Ustawienia zapisują się lokalnie w tej przeglądarce. Zmiana galerii i włączenie animacji przewijania wymaga odświeżenia strony (nastąpi automatycznie).</p>
+</aside>
+
+<main id="top">
+
+  <!-- ===== HERO ===== -->
+  <section class="hero" id="hero">
+    <div class="hero-slides"></div>
+    <div class="hero-cap"></div>
+    <div class="hero-inner">
+      <p class="hero-eyebrow">Licencjonowany klub PZKB · Skarszewy &amp; Starogard Gdański</p>
+      <h1>
+        <span class="line-top">Prawdziwy charakter,</span>
+        <span class="impact">Twarda gra.</span>
+        <span class="sub">Reksio Fight Team</span>
+      </h1>
+      <p class="hero-desc">Boks, kickboxing, kettlebell i fitness pod okiem Przemysława „Reksia” Rekowskiego — brązowego medalisty Mistrzostw Świata WAKO 2005, zwycięzcy turnieju GROMDA 9 i walki na gali Fight Mode 2 — oraz Mariny Marzeny Soczek. Od pierwszego kroku na macie po starty w Pucharze DFN i Mistrzostwach Polski PZKb.</p>
+      <div class="hero-cta">
+        <a class="btn btn-solid" href="#zapisy">Zapisz się na trening</a>
+        <a class="btn" href="#grafik">Sprawdź grafik zajęć</a>
+      </div>
+      <div class="hero-facts"></div>
+    </div>
+  </section>
+
+  <!-- ===== TICKER ===== -->
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-track">
+      <span>Siła</span><span>Dyscyplina</span><span>Szacunek</span><span>Determinacja</span><span>Wspólnota</span><span>Reksio Fight Team</span>
+    </div>
+  </div>
+
+  <section id="o-klubie"><div class="wrap" data-render="about"></div></section>
+  <section id="dlaczego"><div class="wrap" data-render="why"></div></section>
+  <section id="dyscypliny"><div class="wrap" data-render="disciplines"></div></section>
+  <section id="trenerzy"><div class="wrap" data-render="trainers"></div></section>
+  <section id="grafik"><div class="wrap" data-render="schedule"></div></section>
+  <section id="statystyki"><div data-render="stats"></div></section>
+  <section id="galeria"><div class="wrap" data-render="gallery"></div></section>
+  <section id="aktualnosci"><div class="wrap" data-render="news"></div></section>
+  <section id="kariera"><div class="wrap" data-render="career"></div></section>
+  <section id="zapisy"><div class="wrap" data-render="contact"></div></section>
+
+</main>
+
+<footer>
+  <div class="footer-in">
+    <div class="footer-brand">
+      <b>REKSIO FIGHT TEAM</b>
+      <span>Skarszewy &amp; Starogard Gdański</span>
+    </div>
+    <div class="footer-meta">
+      Stowarzyszenie REKSIO Fight Team Skarszewy · Licencjonowany klub Polskiego Związku Kickboxingu (PZKb) ·
+      Siedziba: ul. Druha Grzybka 2, 83-207 Kokoszkowy · <a href="mailto:reksiofight@icloud.com">reksiofight@icloud.com</a><br>
+      Wersja: <a href="index.html">komputer</a> · <a href="tel.html">telefon</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== LIGHTBOX ===== -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Podgląd zdjęcia">
+  <button class="lb-close" aria-label="Zamknij">✕</button>
+  <button class="lb-prev" aria-label="Poprzednie">←</button>
+  <img src="" alt="">
+  <p class="lb-cap"></p>
+  <button class="lb-next" aria-label="Następne">→</button>
+</div>
+
+<script src="js/data.js"></script>
+<script src="js/render.js"></script>
+<script src="vendor/gsap.min.js"></script>
+<script src="vendor/ScrollTrigger.min.js"></script>
+<script src="js/desktop.js"></script>
+</body>
+</html>
