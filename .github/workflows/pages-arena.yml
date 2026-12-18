@@ -11,15 +11,12 @@ permissions:
   id-token: write
 
 concurrency:
-  group: github-pages
+  group: pages-www35
   cancel-in-progress: true
 
 jobs:
   deploy:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
