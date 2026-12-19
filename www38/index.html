@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STUDIO NAPISÓW PRO — projektant ubrań · Fabric.js</title>
+<meta name="description" content="Zaawansowany projektant napisów na ubraniach: bluza, t-shirt, longsleeve. Wiele warstw, upload logo, cień i kontur, cofanie, zapis projektu, eksport PNG/SVG. Silnik Fabric.js.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a0a0c'/><text x='50' y='70' font-size='56' text-anchor='middle' fill='%23e63946' font-family='Arial Black'>P</text></svg>">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="brand">
+    <span class="brand-mark">P</span>
+    <span class="brand-txt"><b>STUDIO NAPISÓW PRO</b><i>silnik fabric.js · wojny warstw · eksport</i></span>
+  </div>
+  <div class="top-actions">
+    <button class="btn ghost" id="btnUndo" title="Cofnij (Ctrl+Z)">⟲ Cofnij</button>
+    <button class="btn ghost" id="btnRedo" title="Przywróć (Ctrl+Shift+Z)">⟳ Przywróć</button>
+    <button class="btn" id="btnPngTee">PNG · nadruk</button>
+    <button class="btn btn-solid" id="btnPng">Pobierz PNG</button>
+  </div>
+</header>
+
+<main class="layout">
+
+  <!-- ===== LEWY PANEL ===== -->
+  <aside class="panel">
+
+    <section class="mod">
+      <h2><span>01</span> Dodaj element</h2>
+      <div class="grid2">
+        <button class="btn wide" id="addText">＋ Napis</button>
+        <button class="btn wide" id="addImage">＋ Obraz / logo</button>
+        <button class="btn wide" id="addRect">＋ Prostokąt</button>
+        <button class="btn wide" id="addCircle">＋ Koło</button>
+        <button class="btn wide" id="addStar">＋ Gwiazdka</button>
+        <button class="btn wide" id="btnSvg">SVG</button>
+      </div>
+      <input type="file" id="fileIn" accept="image/*" hidden>
+      <p class="tip">Napis <b>edytujesz podwójnym kliknięciem</b>. Uchwyty w rogach zmieniają rozmiar, strzałka nad obiektem — obraca.</p>
+    </section>
+
+    <section class="mod">
+      <h2><span>02</span> Ubranie</h2>
+      <div class="seg" id="garmentSeg"></div>
+      <div class="swatches" id="clothColors"></div>
+      <label class="inline">Własny kolor
+        <input type="color" id="clothColor" value="#17171a">
+      </label>
+    </section>
+
+    <section class="mod" id="props">
+      <h2><span>03</span> Właściwości zaznaczenia</h2>
+      <p class="none-sel" id="noneSel">Zaznacz obiekt na płótnie, aby edytować jego właściwości.</p>
+
+      <div class="props-body" id="propsBody" hidden>
+        <div class="props-row text-only">
+          <label>Czcionka
+            <select id="pFont">
+              <option value="Arial Black">Arial Black</option>
+              <option value="Impact">Impact</option>
+              <option value="Trebuchet MS">Trebuchet MS</option>
+              <option value="Times New Roman">Times New Roman</option>
+              <option value="Courier New">Courier New</option>
+              <option value="Georgia">Georgia</option>
+            </select>
+          </label>
+        </div>
+        <div class="props-row text-only">
+          <label>Grubość / kursywa
+            <span class="btn-group">
+              <button class="tbtn" id="pBold"><b>B</b></button>
+              <button class="tbtn" id="pItalic"><i>I</i></button>
+            </span>
+          </label>
+          <label>Rozmiar <output id="pSizeOut">64</output>
+            <input type="range" id="pSize" min="12" max="180" value="64">
+          </label>
+        </div>
+        <div class="props-row">
+          <label>Kolor wypełnienia
+            <input type="color" id="pFill" value="#ffffff">
+          </label>
+          <label class="chk"><input type="checkbox" id="pStroke"> Kontur</label>
+          <label>Kolor konturu
+            <input type="color" id="pStrokeColor" value="#0a0a0c">
+          </label>
+        </div>
+        <div class="props-row">
+          <label class="chk"><input type="checkbox" id="pShadow"> Cień</label>
+          <label>Rozmycie <output id="pBlurOut">8</output>
+            <input type="range" id="pBlur" min="0" max="30" value="8">
+          </label>
+        </div>
+        <div class="props-row">
+          <button class="btn wide" id="pCenterX">↕ Wyśrodkuj poziomo</button>
+          <button class="btn wide" id="pCenterY">↔ Wyśrodkuj pionowo</button>
+        </div>
+      </div>
+    </section>
+
+  </aside>
+
+  <!-- ===== PŁÓTNO ===== -->
+  <section class="stage-wrap">
+    <div class="stage" id="stage">
+      <canvas id="c" width="600" height="660"></canvas>
+    </div>
+    <p class="stage-hint">Przeciągnij · zmień rozmiar uchwytami · obróć strzałką</p>
+    <p class="boot" id="bootStatus">silnik: fabric 7.4 · inicjalizacja…</p>
+  </section>
+
+  <!-- ===== PRAWY PANEL ===== -->
+  <aside class="panel right">
+    <section class="mod">
+      <h2><span>04</span> Warstwy</h2>
+      <ul class="layers" id="layers"><li class="empty">Brak obiektów — dodaj napis lub obraz.</li></ul>
+      <div class="grid2">
+        <button class="btn wide" id="layUp">▲ Wyżej</button>
+        <button class="btn wide" id="layDown">▼ Niżej</button>
+        <button class="btn wide" id="layDup">⧉ Duplikuj</button>
+        <button class="btn wide danger" id="layDel">✕ Usuń</button>
+      </div>
+    </section>
+
+    <section class="mod">
+      <h2><span>05</span> Szybkie napisy</h2>
+      <div class="presets" id="presets"></div>
+    </section>
+
+    <section class="mod">
+      <h2><span>06</span> Projekt</h2>
+      <div class="grid2">
+        <button class="btn wide" id="btnSave">Zapisz</button>
+        <button class="btn wide" id="btnLoad">Wczytaj</button>
+        <button class="btn wide" id="btnClear">Wyczyść</button>
+        <button class="btn wide" id="btnRandom">Losuj</button>
+      </div>
+      <p class="tip" id="saveInfo">Projekt zapisuje się automatycznie w tej przeglądarce.</p>
+    </section>
+  </aside>
+
+</main>
+
+<footer>
+  WWW38 · Studio Napisów PRO — oparte na <b>Fabric.js</b> (silnik używany przez projekty z GitHub, m.in.
+  <a href="https://github.com/ikuaitu/vue-fabric-editor" target="_blank" rel="noopener">ikuaitu/vue-fabric-editor · 8016★</a>,
+  <a href="https://github.com/salgum1114/react-design-editor" target="_blank" rel="noopener">salgum1114/react-design-editor · 1708★</a>,
+  <a href="https://github.com/dromara/yft-design" target="_blank" rel="noopener">dromara/yft-design · 1694★</a>).
+  Bez serwera — wszystko dzieje się w przeglądarce.
+</footer>
+
+<script src="vendor/fabric.min.js"></script>
+<script src="js/garments.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
