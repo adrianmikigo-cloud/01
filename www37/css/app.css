@@ -1,0 +1,175 @@
+/* =========================================================================
+   STUDIO NAPISÓW — www37 · projektant ubrań
+   Ciemny motyw · wersaliki · prostokątne przyciski (rodzina www35/36)
+========================================================================= */
+:root {
+  --bg: #0a0a0c; --bg2: #101014; --bg3: #16161c; --line: #26262e;
+  --txt: #f2f2f4; --mut: #9a9aa5; --red: #e63946;
+  --disp: "Arial Black", "Helvetica Neue", Helvetica, Impact, sans-serif;
+  --body: system-ui, "Segoe UI", Roboto, Arial, sans-serif;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  background: var(--bg); color: var(--txt); font-family: var(--body);
+  min-height: 100vh; display: flex; flex-direction: column;
+  -webkit-font-smoothing: antialiased;
+}
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; }
+::selection { background: var(--red); color: #fff; }
+
+h2, .btn, .brand-txt b, .brand-txt i, .seg button, .presets button,
+.stage-hint, footer, .inline, label, .chk {
+  text-transform: uppercase; letter-spacing: .1em;
+}
+
+/* ---------- HEADER ---------- */
+.top {
+  position: sticky; top: 0; z-index: 50;
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 14px 26px; background: rgba(10,10,12,.92);
+  border-bottom: 2px solid var(--red); backdrop-filter: blur(6px);
+}
+.brand { display: flex; align-items: center; gap: 14px; }
+.brand-mark {
+  width: 44px; height: 44px; display: grid; place-items: center;
+  background: var(--red); font-family: var(--disp); font-size: 24px; color: #fff;
+}
+.brand-txt { display: flex; flex-direction: column; line-height: 1.15; }
+.brand-txt b { font-family: var(--disp); font-size: 17px; letter-spacing: .12em; }
+.brand-txt i { font-style: normal; font-size: 9.5px; letter-spacing: .3em; color: var(--red); font-weight: 700; }
+.top-actions { display: flex; gap: 10px; }
+
+/* ---------- PRZYCISKI PROSTOKĄTNE ---------- */
+.btn {
+  padding: 12px 20px; border: 2px solid var(--white, #fff); border-radius: 0;
+  font-family: var(--disp); font-size: 11.5px; letter-spacing: .14em;
+  position: relative; overflow: hidden; z-index: 0; transition: color .3s, border-color .3s;
+}
+.btn::before {
+  content: ""; position: absolute; inset: 0; background: var(--red);
+  transform: scaleX(0); transform-origin: left; transition: transform .3s; z-index: -1;
+}
+.btn:hover::before { transform: scaleX(1); }
+.btn:hover { border-color: var(--red); color: #fff; }
+.btn-solid { background: var(--red); border-color: var(--red); }
+.btn-solid::before { background: #fff; }
+.btn-solid:hover { color: #111; border-color: #fff; }
+
+/* ---------- LAYOUT ---------- */
+.layout {
+  flex: 1; display: grid; grid-template-columns: 380px 1fr;
+  gap: 0; min-height: 0;
+}
+
+/* ---------- PANEL ---------- */
+.panel {
+  border-right: 1px solid var(--line); background: var(--bg2);
+  padding: 22px 20px 40px; display: flex; flex-direction: column; gap: 26px;
+  max-height: calc(100vh - 74px); overflow-y: auto;
+}
+.mod { display: flex; flex-direction: column; gap: 12px; }
+.mod h2 {
+  font-family: var(--disp); font-size: 13px; letter-spacing: .2em;
+  display: flex; align-items: center; gap: 10px; color: var(--txt);
+  border-bottom: 1px solid var(--line); padding-bottom: 10px;
+}
+.mod h2 span { color: var(--red); }
+label { display: flex; flex-direction: column; gap: 7px; font-size: 10px; font-weight: 700; color: var(--mut); }
+label.inline { flex-direction: row; align-items: center; justify-content: space-between; }
+input[type="color"] {
+  width: 56px; height: 34px; padding: 0; border: 2px solid var(--line);
+  background: #0c0c0f; border-radius: 0; cursor: pointer;
+}
+input[type="color"]::-webkit-color-swatch-wrapper { padding: 3px; }
+input[type="color"]::-webkit-color-swatch { border: 0; }
+select, textarea {
+  background: #0c0c0f; border: 2px solid var(--line); border-radius: 0;
+  padding: 12px 13px; font-size: 14.5px; width: 100%; letter-spacing: normal;
+  text-transform: none; transition: border-color .25s;
+}
+select:focus, textarea:focus { outline: none; border-color: var(--red); }
+textarea { resize: vertical; min-height: 64px; font-weight: 700; }
+
+/* segmentowany wybór kroju */
+.seg { display: grid; grid-template-columns: 1fr; gap: 8px; }
+.seg button {
+  border: 2px solid var(--line); padding: 13px 14px; text-align: left;
+  font-family: var(--disp); font-size: 11.5px; letter-spacing: .12em; color: var(--mut);
+  transition: .25s; border-radius: 0;
+}
+.seg button:hover { border-color: var(--red); color: var(--txt); }
+.seg button.active { background: var(--red); border-color: var(--red); color: #fff; }
+
+/* presetki */
+.presets { display: flex; flex-wrap: wrap; gap: 8px; }
+.presets button {
+  border: 1px solid var(--line); padding: 8px 11px; font-size: 9.5px;
+  font-weight: 700; color: var(--mut); letter-spacing: .12em; transition: .2s;
+}
+.presets button:hover { border-color: var(--red); color: var(--red); }
+
+/* suwaki */
+.grid2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+input[type="range"] {
+  -webkit-appearance: none; appearance: none; width: 100%; height: 4px;
+  background: var(--line); border-radius: 0; outline: none;
+}
+input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none; width: 18px; height: 18px; background: var(--red);
+  border: 2px solid #fff; border-radius: 0; cursor: grab;
+}
+input[type="range"]::-moz-range-thumb {
+  width: 16px; height: 16px; background: var(--red); border: 2px solid #fff;
+  border-radius: 0; cursor: grab;
+}
+output { color: var(--red); font-family: var(--disp); font-size: 11px; margin-left: auto; }
+.chk { flex-direction: row; align-items: center; gap: 9px; font-size: 10.5px; align-self: end; padding-bottom: 4px; }
+.chk input { width: 20px; height: 20px; accent-color: var(--red); border-radius: 0; }
+
+/* próbki kolorów */
+.swatches { display: flex; flex-wrap: wrap; gap: 8px; }
+.swatch {
+  width: 34px; height: 34px; border: 2px solid var(--line); border-radius: 0;
+  transition: transform .15s, border-color .15s; position: relative;
+}
+.swatch:hover { transform: translateY(-2px); }
+.swatch.active { border-color: var(--red); box-shadow: inset 0 0 0 2px var(--bg2); }
+
+.actions { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.tip { font-size: 12.5px; color: var(--mut); line-height: 1.55; border-left: 3px solid var(--red); padding-left: 12px; }
+.tip b { color: var(--txt); }
+
+/* ---------- STAGE ---------- */
+.stage-wrap {
+  display: flex; flex-direction: column; align-items: center; justify-content: center;
+  padding: 30px 24px 20px; gap: 14px; min-width: 0;
+  background:
+    radial-gradient(ellipse at 50% 38%, #17171d 0%, var(--bg) 68%);
+}
+.stage {
+  width: min(620px, 100%); aspect-ratio: 600/660;
+  filter: drop-shadow(0 30px 50px rgba(0,0,0,.55));
+  touch-action: none; user-select: none; -webkit-user-select: none;
+}
+.stage svg { width: 100%; height: 100%; display: block; }
+.stage-hint {
+  font-size: 10.5px; letter-spacing: .28em; color: var(--mut); font-weight: 700;
+}
+.stage-hint::before { content: "↔ "; color: var(--red); }
+
+footer {
+  padding: 16px 26px; border-top: 1px solid var(--line);
+  font-size: 10px; letter-spacing: .18em; color: var(--mut); text-align: center;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 980px) {
+  .layout { grid-template-columns: 1fr; }
+  .panel { order: 2; border-right: 0; border-top: 1px solid var(--line); max-height: none; }
+  .stage-wrap { order: 1; padding-top: 22px; }
+  .top { padding: 12px 16px; }
+  .brand-txt i { display: none; }
+  .btn { padding: 10px 14px; font-size: 10.5px; }
+}
