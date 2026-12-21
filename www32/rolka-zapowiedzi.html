@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Zapowiedź nadchodzących wydarzeń na Kociewiu — nagrania audio i napisy do rolki.">
+  <title>Zapowiedź wydarzeń — Kociewie Live</title>
+  <style>
+    :root{color-scheme:dark;--bg:#111827;--panel:#1f2937;--ink:#f9fafb;--muted:#cbd5e1;--accent:#fbbf24}
+    *{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#273449,var(--bg) 60%);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif;min-height:100vh;padding:32px 18px}
+    main{max-width:720px;margin:0 auto}.eyebrow{color:var(--accent);font-size:.8rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase}h1{font-size:clamp(2rem,7vw,3.4rem);line-height:1.05;margin:.5rem 0 1rem}p{color:var(--muted)}.card{background:var(--panel);border:1px solid #ffffff18;border-radius:18px;padding:22px;margin:18px 0}h2{font-size:1.15rem;margin:0 0 12px}audio{width:100%;display:block;margin:12px 0}a{color:var(--accent);font-weight:700}.downloads{display:flex;flex-wrap:wrap;gap:16px;margin-top:18px}.note{font-size:.88rem;color:#aebaca}footer{margin-top:28px;color:var(--muted);font-size:.9rem}
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">Kociewie Live · zapowiedź</div>
+    <h1>Wydarzenia na Kociewiu</h1>
+    <p>Posłuchaj dwóch części zapowiedzi i pobierz napisy do rolki.</p>
+    <section class="card" aria-labelledby="adina-title">
+      <h2 id="adina-title">Część 1 · Adina</h2>
+      <audio controls preload="metadata"><source src="assets/audio/rolka-zapowiedzi-1-adina.mp3" type="audio/mpeg">Twoja przeglądarka nie obsługuje odtwarzania audio.</audio>
+    </section>
+    <section class="card" aria-labelledby="jessica-title">
+      <h2 id="jessica-title">Część 2 · Jessica</h2>
+      <audio controls preload="metadata"><source src="assets/audio/rolka-zapowiedzi-2-jessica.mp3" type="audio/mpeg">Twoja przeglądarka nie obsługuje odtwarzania audio.</audio>
+    </section>
+    <section class="card">
+      <h2>Napisy</h2>
+      <p class="note">Plik SRT zawiera napisy do obu części. Czasy są orientacyjne i mogą wymagać dopasowania w edytorze wideo.</p>
+      <div class="downloads"><a href="assets/audio/rolka-zapowiedzi.srt" download>Pobierz napisy (SRT)</a><a href="assets/audio/rolka-zapowiedzi-1-adina.mp3" download>Pobierz część 1</a><a href="assets/audio/rolka-zapowiedzi-2-jessica.mp3" download>Pobierz część 2</a></div>
+    </section>
+    <footer>Kociewie Live · wydarzenia, kultura i lokalne historie</footer>
+  </main>
+</body>
+</html>
