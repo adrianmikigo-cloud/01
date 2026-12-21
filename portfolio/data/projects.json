@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:18:07.542Z",
+  "generatedAt": "2026-12-21T21:36:27.035Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7276,8 +7276,8 @@
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 648,
-          "sizeKB": 71676,
+          "fileCount": 650,
+          "sizeKB": 71782,
           "children": [
             "IMAGE_VARIANTS.md",
             "audio",
@@ -7431,7 +7431,7 @@
         {
           "name": "rolka-kociewie-demo.html",
           "type": "file",
-          "sizeKB": 8
+          "sizeKB": 10
         },
         {
           "name": "rolka-zapowiedzi.html",
@@ -7469,15 +7469,15 @@
         "cssFiles": 15,
         "jsFiles": 82,
         "jsonFiles": 14,
-        "totalFiles": 834,
-        "totalSizeKB": 73818,
+        "totalFiles": 836,
+        "totalSizeKB": 73927,
         "subpages": 63
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-21T21:16:51Z"
+      "lastUpdated": "2026-12-21T21:35:20Z"
     },
     {
       "folder": "www33",
