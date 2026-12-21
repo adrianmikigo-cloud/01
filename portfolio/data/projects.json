@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T20:10:42.861Z",
+  "generatedAt": "2026-12-21T21:08:04.295Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7269,7 +7269,7 @@
         },
         {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "62 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "63 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
@@ -7429,6 +7429,11 @@
           "sizeKB": 1
         },
         {
+          "name": "rolka-kociewie-demo.html",
+          "type": "file",
+          "sizeKB": 9
+        },
+        {
           "name": "rolka-zapowiedzi.html",
           "type": "file",
           "sizeKB": 3
@@ -7460,19 +7465,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 62,
+        "htmlFiles": 63,
         "cssFiles": 15,
         "jsFiles": 82,
         "jsonFiles": 14,
-        "totalFiles": 833,
-        "totalSizeKB": 73811,
-        "subpages": 62
+        "totalFiles": 834,
+        "totalSizeKB": 73820,
+        "subpages": 63
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-21T20:09:14Z"
+      "lastUpdated": "2026-12-21T21:06:48Z"
     },
     {
       "folder": "www33",
