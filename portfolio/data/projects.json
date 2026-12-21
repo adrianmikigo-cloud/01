@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:08:04.295Z",
+  "generatedAt": "2026-12-21T21:18:07.542Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7431,7 +7431,7 @@
         {
           "name": "rolka-kociewie-demo.html",
           "type": "file",
-          "sizeKB": 9
+          "sizeKB": 8
         },
         {
           "name": "rolka-zapowiedzi.html",
@@ -7470,14 +7470,14 @@
         "jsFiles": 82,
         "jsonFiles": 14,
         "totalFiles": 834,
-        "totalSizeKB": 73820,
+        "totalSizeKB": 73818,
         "subpages": 63
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-21T21:06:48Z"
+      "lastUpdated": "2026-12-21T21:16:51Z"
     },
     {
       "folder": "www33",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T21:08:17+00:00",
+  "generatedAt": "2026-12-21T21:18:18+00:00",
   "scope": "Static source audit only. Known development bootstrap pages (app.html, vite-entry.html, and the LLGames/llg01 source root) are excluded from public-page checks. No browser rendering, live URL checks, Lighthouse, or production Pages verification.",
   "scoring": "100-point heuristic: SEO 20, accessibility 20, integrity 30, responsiveness 15, performance 10, security indicators 5. A low score is a triage aid, not a certification.",
   "repository": "adrianmikigo-cloud/01",
@@ -20,7 +20,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:04+00:00",
+      "generatedAt": "2026-12-21T21:18:07+00:00",
       "entryFile": "anna-mikulewicz-website/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -58,7 +58,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:04+00:00",
+      "generatedAt": "2026-12-21T21:18:07+00:00",
       "entryFile": "audio-creative-studio/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -117,7 +117,7 @@
       "status": "attention",
       "statusLabel": "Wymaga uwagi",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:04+00:00",
+      "generatedAt": "2026-12-21T21:18:07+00:00",
       "entryFile": "CINEMATIC_ANIMATIONS_10_SHOTS/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -197,7 +197,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:04+00:00",
+      "generatedAt": "2026-12-21T21:18:07+00:00",
       "entryFile": "designer/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -249,7 +249,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:05+00:00",
+      "generatedAt": "2026-12-21T21:18:08+00:00",
       "entryFile": "flex-und-flora-4/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -301,7 +301,7 @@
       "status": "attention",
       "statusLabel": "Wymaga uwagi",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:05+00:00",
+      "generatedAt": "2026-12-21T21:18:08+00:00",
       "entryFile": "FLOW-JOGA-MOTYWACJA/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -381,7 +381,7 @@
       "status": "attention",
       "statusLabel": "Wymaga uwagi",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:05+00:00",
+      "generatedAt": "2026-12-21T21:18:08+00:00",
       "entryFile": "FLOW-MOTYWACJA-WEWNETRZNA/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -454,7 +454,7 @@
       "status": "risk",
       "statusLabel": "Wymaga naprawy",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:05+00:00",
+      "generatedAt": "2026-12-21T21:18:08+00:00",
       "entryFile": "g001/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -534,7 +534,7 @@
       "status": "attention",
       "statusLabel": "Wymaga uwagi",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:05+00:00",
+      "generatedAt": "2026-12-21T21:18:08+00:00",
       "entryFile": "GRAFIKA INTERFEJSU 01/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -607,7 +607,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:05+00:00",
+      "generatedAt": "2026-12-21T21:18:08+00:00",
       "entryFile": "IMAGE-STUDIO/index.html",
       "excludedDevelopmentFiles": [
         "IMAGE-STUDIO/app.html"
@@ -675,7 +675,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:06+00:00",
+      "generatedAt": "2026-12-21T21:18:09+00:00",
       "entryFile": "LLGames/index.html",
       "excludedDevelopmentFiles": [
         "LLGames/llg01/index.html",
@@ -716,7 +716,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:06+00:00",
+      "generatedAt": "2026-12-21T21:18:09+00:00",
       "entryFile": "LokiStudio/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -761,7 +761,7 @@
       "status": "attention",
       "statusLabel": "Wymaga uwagi",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:06+00:00",
+      "generatedAt": "2026-12-21T21:18:09+00:00",
       "entryFile": "m001/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -813,7 +813,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:06+00:00",
+      "generatedAt": "2026-12-21T21:18:09+00:00",
       "entryFile": "nowe-projekty/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -865,7 +865,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:07+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "open-knowledge-hub/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -910,7 +910,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:07+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "PRIME_MMA_LUKASZ_BIELON/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -948,7 +948,7 @@
       "status": "attention",
       "statusLabel": "Wymaga uwagi",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:07+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "rolka-bielon/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1007,7 +1007,7 @@
       "status": "attention",
       "statusLabel": "Wymaga uwagi",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:07+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "rolka-bielon-s002/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1066,7 +1066,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:08+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "signal-form/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1118,7 +1118,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:08+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "slad-dzwieku/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1177,7 +1177,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:08+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "ujecia/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1215,7 +1215,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:08+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "WARSAW-FIVE/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1245,7 +1245,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:08+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "www01/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1297,7 +1297,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:08+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "www02/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1349,7 +1349,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:08+00:00",
+      "generatedAt": "2026-12-21T21:18:10+00:00",
       "entryFile": "www03/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1401,7 +1401,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:08+00:00",
+      "generatedAt": "2026-12-21T21:18:11+00:00",
       "entryFile": "www04/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1439,7 +1439,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:08+00:00",
+      "generatedAt": "2026-12-21T21:18:11+00:00",
       "entryFile": "www05/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1477,7 +1477,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:08+00:00",
+      "generatedAt": "2026-12-21T21:18:11+00:00",
       "entryFile": "www06/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1515,7 +1515,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:09+00:00",
+      "generatedAt": "2026-12-21T21:18:11+00:00",
       "entryFile": "www07/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1553,7 +1553,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:09+00:00",
+      "generatedAt": "2026-12-21T21:18:11+00:00",
       "entryFile": "www08/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1619,7 +1619,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:09+00:00",
+      "generatedAt": "2026-12-21T21:18:11+00:00",
       "entryFile": "www09/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1685,7 +1685,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:09+00:00",
+      "generatedAt": "2026-12-21T21:18:11+00:00",
       "entryFile": "www11/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1723,7 +1723,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:09+00:00",
+      "generatedAt": "2026-12-21T21:18:11+00:00",
       "entryFile": "www13/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1775,7 +1775,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:10+00:00",
+      "generatedAt": "2026-12-21T21:18:12+00:00",
       "entryFile": "www13BETA/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1827,7 +1827,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:10+00:00",
+      "generatedAt": "2026-12-21T21:18:12+00:00",
       "entryFile": "www14/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1865,7 +1865,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:10+00:00",
+      "generatedAt": "2026-12-21T21:18:12+00:00",
       "entryFile": "www15/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -1917,7 +1917,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:11+00:00",
+      "generatedAt": "2026-12-21T21:18:13+00:00",
       "entryFile": "www16/index.html",
       "excludedDevelopmentFiles": [
         "www16/app.html"
@@ -1985,7 +1985,7 @@
       "status": "attention",
       "statusLabel": "Wymaga uwagi",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:11+00:00",
+      "generatedAt": "2026-12-21T21:18:13+00:00",
       "entryFile": "www17/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2058,7 +2058,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:11+00:00",
+      "generatedAt": "2026-12-21T21:18:13+00:00",
       "entryFile": "www18/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2117,7 +2117,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:11+00:00",
+      "generatedAt": "2026-12-21T21:18:13+00:00",
       "entryFile": "www19/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2176,7 +2176,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:11+00:00",
+      "generatedAt": "2026-12-21T21:18:13+00:00",
       "entryFile": "www20/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2235,7 +2235,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:12+00:00",
+      "generatedAt": "2026-12-21T21:18:13+00:00",
       "entryFile": "www21/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2280,7 +2280,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:12+00:00",
+      "generatedAt": "2026-12-21T21:18:14+00:00",
       "entryFile": "www22/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2318,7 +2318,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:13+00:00",
+      "generatedAt": "2026-12-21T21:18:14+00:00",
       "entryFile": "www23/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2348,7 +2348,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:14+00:00",
+      "generatedAt": "2026-12-21T21:18:15+00:00",
       "entryFile": "www28/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2378,7 +2378,7 @@
       "status": "risk",
       "statusLabel": "Wymaga naprawy",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:14+00:00",
+      "generatedAt": "2026-12-21T21:18:15+00:00",
       "entryFile": "www30/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2458,7 +2458,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:14+00:00",
+      "generatedAt": "2026-12-21T21:18:15+00:00",
       "entryFile": "www31/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2503,7 +2503,7 @@
       "status": "risk",
       "statusLabel": "Wymaga naprawy",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:16+00:00",
+      "generatedAt": "2026-12-21T21:18:17+00:00",
       "entryFile": "www32/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2512,7 +2512,7 @@
         "cssFiles": 14,
         "javascriptFilesChecked": 78,
         "jsonFilesChecked": 15,
-        "images": 7,
+        "images": 4,
         "imagesMissingAlt": 0,
         "controls": 35,
         "controlsWithLabels": 35,
@@ -2541,7 +2541,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:17+00:00",
+      "generatedAt": "2026-12-21T21:18:18+00:00",
       "entryFile": "www33/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
@@ -2586,7 +2586,7 @@
       "status": "ok",
       "statusLabel": "Kontrola statyczna OK",
       "auditType": "static-source",
-      "generatedAt": "2026-12-21T21:08:17+00:00",
+      "generatedAt": "2026-12-21T21:18:18+00:00",
       "entryFile": "www34/index.html",
       "excludedDevelopmentFiles": [],
       "metrics": {
