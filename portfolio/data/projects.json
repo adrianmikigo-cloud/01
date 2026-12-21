@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-15T21:59:24.761Z",
+  "generatedAt": "2026-12-21T20:10:42.861Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7211,6 +7211,7 @@
         "Zapisywanie danych",
         "Integracje z API i danymi",
         "Moduły administracyjne",
+        "Odtwarzacz multimediów i sesji",
         "Podstrony i SEO Open Graph"
       ],
       "featureDetails": [
@@ -7263,25 +7264,29 @@
           "evidence": "Panel administracyjny, panel sprzedawcy lub moduł importu feedów"
         },
         {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        },
+        {
           "name": "Podstrony i SEO Open Graph",
-          "evidence": "61 plików HTML, metadane Open Graph / mapa strony"
+          "evidence": "62 plików HTML, metadane Open Graph / mapa strony"
         }
       ],
       "structure": [
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 645,
-          "sizeKB": 71532,
+          "fileCount": 648,
+          "sizeKB": 71676,
           "children": [
             "IMAGE_VARIANTS.md",
+            "audio",
             "covers",
             "fonts",
             "generated",
             "icons",
             "images",
-            "large",
-            "panorama"
+            "large"
           ]
         },
         {
@@ -7424,6 +7429,11 @@
           "sizeKB": 1
         },
         {
+          "name": "rolka-zapowiedzi.html",
+          "type": "file",
+          "sizeKB": 3
+        },
+        {
           "name": "sitemap.xml",
           "type": "file",
           "sizeKB": 24
@@ -7450,19 +7460,19 @@
         }
       ],
       "stats": {
-        "htmlFiles": 61,
+        "htmlFiles": 62,
         "cssFiles": 15,
         "jsFiles": 82,
         "jsonFiles": 14,
-        "totalFiles": 829,
-        "totalSizeKB": 73665,
-        "subpages": 61
+        "totalFiles": 833,
+        "totalSizeKB": 73811,
+        "subpages": 62
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-15T21:57:56Z"
+      "lastUpdated": "2026-12-21T20:09:14Z"
     },
     {
       "folder": "www33",
