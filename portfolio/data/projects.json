@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T22:15:10.550Z",
+  "generatedAt": "2026-12-24T17:07:17.116Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
@@ -7111,8 +7111,8 @@
         {
           "name": "assets/",
           "type": "dir",
-          "fileCount": 31,
-          "sizeKB": 4789,
+          "fileCount": 32,
+          "sizeKB": 4825,
           "children": [
             "druzyna-worki.jpg",
             "druzyna-worki.webp",
@@ -7166,15 +7166,15 @@
         "cssFiles": 4,
         "jsFiles": 12,
         "jsonFiles": 0,
-        "totalFiles": 49,
-        "totalSizeKB": 5115,
+        "totalFiles": 50,
+        "totalSizeKB": 5152,
         "subpages": 1
       },
       "status": "published",
       "statusLabel": "Opublikowany",
       "verifiedOnline": true,
       "verificationMethod": "http-200",
-      "lastUpdated": "2026-12-01T23:23:43Z"
+      "lastUpdated": "2026-12-24T18:05:22+01:00"
     },
     {
       "folder": "www32",
