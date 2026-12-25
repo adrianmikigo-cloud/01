@@ -214,3 +214,15 @@ Skala odnosi się do pliku `src/rNN_*.py` w repo `reksio`, katalog
 - **Kolory:** zieleń `#94C11F`, szarości `#575656`/`#9D9D9C`; światła po linearyzacji
   `(sRGB/255)^2.2` jak w `konfig.py`.
 - **Logo:** `Logo_Wuebbe_weiss.svg` bez zmian kształtu i kolorów.
+
+---
+
+## Realizacja produkcyjna (25.12.2026)
+
+- Gotowe są wszystkie dziesięć filmów oraz okładki, podglądy i ruchome tła w lokalnej
+  paczce [`103-112/`](103-112/). Wyniki QA: [`103-112/QA.md`](103-112/QA.md).
+- W aktualnym `reksio` numery 103–112 są już zajęte innymi rolkami. Nie nadpisano
+  tych plików; nowa paczka ma własne, względne adresy w galerii `01`.
+- Wspólny finał dodaje miękkie tło pod logo, nie zmieniając jego kształtu ani kolorów.
+  Plik `Logo_Wuebbe_weiss.svg` jest wersją biało-zieloną (kolorową), co odnotowano
+  również w `103-112/OPIS.md`.

@@ -1,0 +1,6 @@
+pillow
+numpy
+opencv-python-headless
+numba
+resvg-py
+imageio-ffmpeg

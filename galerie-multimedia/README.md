@@ -5,14 +5,14 @@ Nowoczesne galerie internetowe do prezentowania multimediów dla dwóch projekt�
 
 | Galeria (ten katalog) | Oryginał | Zawartość |
 | --- | --- | --- |
-| `wuebbe-animacje/` | `reksio/projects/wuebbe-animacje/` | 52 pionowe rolki MP4 z logo WUEBBE (51–102) |
+| `wuebbe-animacje/` | `reksio/projects/wuebbe-animacje/` | 62 pionowe rolki MP4 z logo WUEBBE (51–112; 103–112 w lokalnej paczce) |
 | `tla-i-tekstury/` | `reksio/media/grafika/tla-i-tekstury/` | 45 ruchomych MP4 + 36 pionowych JPG + 15 kwadratowych JPG |
 
 Obie galerie korzystają z **identycznego silnika** (`style.css` + `slider.js`),
 różnią się tylko danymi (`data.js`) i kolorem akcentu (WUEBBE: zieleń marki `#94c11f`,
-REKSIO: czerwień `#e8322a`). Pliki mediów nie są kopiowane — `data.js` wskazuje
-oryginalne adresy na GitHub Pages, więc galerie działają od razu tu i po wgraniu
-do repo `reksio`.
+REKSIO: czerwień `#e8322a`). Starsze media wskazują oryginalne adresy na GitHub Pages.
+Nowa paczka WUEBBE **103–112** ma własne pliki w `wuebbe-animacje/103-112/` i względne
+adresy w `data.js`; nie nadpisuje istniejących rolek o tych samych numerach w `reksio`.
 
 ## Co potrafi slider (oba projekty)
 
