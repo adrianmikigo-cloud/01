@@ -5,6 +5,29 @@ Ta paczka zawiera dziesięć nowych, pionowych animacji powstałych według
 `adrianmikigo-cloud/reksio`: w jego aktualnej wersji numery te są już zajęte
 innymi efektami. Dlatego galeria `01` używa tutaj względnych adresów `103-112/`.
 
+## Mapowanie numerów względem upstream
+
+To jest lokalny zestaw według briefu `../POMYSLY-103-112.md`, **nie odtworzenie
+rolek z `reksio`**. W upstream `projects/wuebbe-animacje/OPIS.md` te same numery
+opisują inne koncepcje. Tabela rozdziela oba źródła (efekt / zdjęcie):
+
+| Nr | Upstream `reksio` | Lokalna paczka `103-112` |
+|---|---|---|
+| 103 | świt / `plac` | promienie / `forwarder` |
+| 104 | ostrość / `galezie` | kałuża / `naczepa` |
+| 105 | malowanie światłem / `tory` | pył / `droga` |
+| 106 | cień chmury / `pole` | śnieg / `drzewo` |
+| 107 | woda / `transport` | deszcz 2 / `transport` |
+| 108 | pyłek / `zniwa-dron` | wióry / `rebak` |
+| 109 | dolly zoom / `rebak` | iskry 2 / `plac` |
+| 110 | pseudo-3D / `deere` | mgła / `lot` |
+| 111 | anamorficzny / `ciezarowka` | mapa / `tory` |
+| 112 | ołówek / `crambo` | tęcza 2 / `pole` |
+
+W briefie 106 przewidywano nowe zimowe zdjęcie; lokalna realizacja używa
+istniejącego `drzewo`, więc jest to udokumentowana różnica między brief a paczką,
+nie upstream 106. Pozostałe lokalne koncepcje są zgodne z wariantami z briefu.
+
 ## Filmy
 
 | Nr | Plik bazowy | Zdjęcie | Efekt |

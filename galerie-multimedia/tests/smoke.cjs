@@ -49,7 +49,7 @@ const wait = (ms) => new Promise(r => setTimeout(r, ms));
   assert("siatka = 62 karty", d.getElementById("grid").children.length === 62, d.getElementById("grid").children.length);
   assert("filmstrip = 62 miniatury", d.getElementById("filmstrip").children.length === 62);
   key(dom, "ArrowRight");
-  assert("ArrowRight -> Deszcz 2/62", d.getElementById("itemTitle").textContent === "Deszcz" && d.getElementById("counter").textContent === "2 / 62", d.getElementById("itemTitle").textContent);
+  assert("ArrowRight -> 94 Deszcz/62", d.getElementById("itemTitle").textContent === "Deszcz" && d.getElementById("counter").textContent === "2 / 62", d.getElementById("itemTitle").textContent);
   assert("aria-live oglasza Deszcz", d.getElementById("liveRegion").textContent.includes("Deszcz"), d.getElementById("liveRegion").textContent);
   key(dom, "ArrowLeft");
   assert("ArrowLeft -> wraca 1/62", d.getElementById("counter").textContent === "1 / 62");
@@ -67,7 +67,7 @@ const wait = (ms) => new Promise(r => setTimeout(r, ms));
   await wait(300);
   assert("wyczyszczenie szukania -> 62 karty", d.getElementById("grid").children.length === 62, d.getElementById("grid").children.length);
   const chips = d.getElementById("chips").children;
-  chips[1].click(); // grupa 93-102
+  chips[1].click(); // pierwsza grupa po "Wszystkie": 93-102, zgodnie z kolejnością items
   assert("chip grupy 93-102 -> 10 kart", d.getElementById("grid").children.length === 10, d.getElementById("grid").children.length);
   assert("chip aria-pressed=true", chips[1].getAttribute("aria-pressed") === "true");
   assert("fokus wraca na klikniety chip", d.activeElement === d.getElementById("chips").children[1], d.activeElement && d.activeElement.className);

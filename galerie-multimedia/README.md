@@ -60,14 +60,17 @@ python3 -m http.server 8000 --bind 0.0.0.0
 # http://localhost:8000/tla-i-tekstury/
 ```
 
-## Jak opublikować na żywych adresach (repo `reksio`)
+## Jak opublikować na żywych adresach
 
-1. Skopiuj `index.html`, `style.css`, `slider.js`, `data.js` z `wuebbe-animacje/`
-   do `projects/wuebbe-animacje/` w repo `reksio` (nadpisując `index.html`).
-2. Skopiuj analogicznie pliki z `tla-i-tekstury/` do `media/grafika/tla-i-tekstury/`.
-3. Gotowe — adresy mediów w `data.js` są absolutne (GitHub Pages), więc działają
-   bez zmian. Jeśli wolisz ścieżki względne wewnątrz repo, usuń prefiks domeny
-   z pól `src`/`poster`/`download`/`download2`/`thumb` w `data.js`.
+W tej lokalnej wersji wdróż cały katalog `galerie-multimedia/`, włącznie z
+`wuebbe-animacje/103-112/`. Starsze media nadal korzystają z absolutnych adresów
+GitHub Pages; nowa paczka musi być dostępna pod względną ścieżką
+`wuebbe-animacje/103-112/` względem galerii.
+
+Jeżeli wdrożenie ma trafić do `reksio/projects/wuebbe-animacje/`, skopiuj również
+lokalny katalog `103-112/` obok plików silnika. Nie nadpisuj istniejących w upstream
+plików rolek 103–112; same pliki `index.html` i `data.js` bez tej paczki nie wystarczą.
+Pliki `tla-i-tekstury/` można wdrożyć analogicznie do `media/grafika/tla-i-tekstury/`.
 
 > Uwaga: oryginalne strony w repo `reksio` miały też przyciski „ZIP" paczek grup —
 > w nowej galerii zastąpiono je bezpośrednim pobieraniem pojedynczych plików.

@@ -5,7 +5,7 @@ window.GALLERY_DATA = {
   "id": "wuebbe-animacje",
   "title": "Rolki z logo WUEBBE",
   "kicker": "WÜBBE GmbH · Galeria multimediów",
-  "intro": "62 pionowe filmy 1080 × 1920 px na Facebooka i Instagrama, z logo WUEBBE GmbH. Najnowsze, 103–112, powstały na kolejnych prawdziwych zdjęciach maszyn i pracy firmy: promienie, kałuża, pył, śnieg, deszcz, wióry, iskry, mgła, mapa i tęcza. Wcześniejsze 93–102 i 83–92 również pokazują prawdziwe miejsca; w starszych (51–82) tła są generowane. Filmy nie mają dźwięku, więc muzykę dodasz w aplikacji.",
+  "intro": "62 pionowe filmy 1080 × 1920 px na Facebooka i Instagrama, z logo WUEBBE GmbH. Najnowszy lokalny zestaw 103–112 (osobny od istniejących rolek upstream) powstał na prawdziwych zdjęciach maszyn i pracy firmy: promienie, kałuża, pył, śnieg, deszcz, wióry, iskry, mgła, mapa i tęcza. Wcześniejsze 93–102 i 83–92 również pokazują prawdziwe miejsca; w starszych (51–82) tła są generowane. Filmy nie mają dźwięku, więc muzykę dodasz w aplikacji.",
   "baseNote": "62 pionowe filmy 1080 × 1920 · podgląd na żywo, pełna jakość w pliku do pobrania",
   "otherGallery": "../tla-i-tekstury/",
   "otherLabel": "Tła i tekstury →",
