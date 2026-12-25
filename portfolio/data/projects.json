@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-25T10:33:44.332Z",
+  "generatedAt": "2026-12-25T11:54:50.002Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
     "totalDetected": 51,
-    "publishedCount": 50,
-    "unpublishedCount": 1,
+    "publishedCount": 51,
+    "unpublishedCount": 0,
     "thumbnailsCount": 51,
     "skippedDirectories": [
       {
@@ -1178,7 +1178,7 @@
       "featureDetails": [
         {
           "name": "Responsywny design",
-          "evidence": "Meta viewport + 10 reguł @media w arkuszach CSS"
+          "evidence": "Meta viewport + 12 reguł @media w arkuszach CSS"
         },
         {
           "name": "Nawigacja",
@@ -1274,14 +1274,14 @@
         "jsFiles": 4,
         "jsonFiles": 0,
         "totalFiles": 13,
-        "totalSizeKB": 249,
+        "totalSizeKB": 250,
         "subpages": 3
       },
-      "status": "unpublished",
-      "statusLabel": "Niedostępny online",
-      "verifiedOnline": false,
-      "verificationMethod": "http-404",
-      "lastUpdated": "2026-12-25T10:32:14Z"
+      "status": "published",
+      "statusLabel": "Opublikowany",
+      "verifiedOnline": true,
+      "verificationMethod": "http-200",
+      "lastUpdated": "2026-12-25T11:53:21Z"
     },
     {
       "folder": "GRAFIKA INTERFEJSU 01",
