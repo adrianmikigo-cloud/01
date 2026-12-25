@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Galerie multimediów — WUEBBE i REKSIO</title>
+<meta name="description" content="Dwie nowoczesne galerie multimediów ze sliderem: rolki WUEBBE z logo oraz tła i tekstury REKSIO bez logo.">
+<meta name="theme-color" content="#0c0d0e">
+<style>
+  :root{color-scheme:dark;--bg:#0c0d0e;--line:rgba(255,255,255,.13);--muted:#a8abad;--text:#f5f5f1;--ease:cubic-bezier(0.23,1,0.32,1)}
+  *{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{max-width:1080px;margin:0 auto;padding:44px 20px 60px}
+  h1{font-size:clamp(1.7rem,5vw,2.6rem);letter-spacing:-.02em;line-height:1.1;margin:0 0 10px}
+  .lead{color:var(--muted);max-width:68ch;margin:0 0 30px}
+  .cards{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .card{display:block;text-decoration:none;color:inherit;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:#141518;transition:transform 200ms var(--ease),border-color 200ms var(--ease)}
+  .card:active{transform:scale(.985)}
+  .card img{width:100%;aspect-ratio:16/10;object-fit:cover;display:block;background:#000}
+  .card-body{padding:18px 20px 20px}
+  .kicker{margin:0;font-size:.72rem;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+  .card h2{margin:5px 0 6px;font-size:1.35rem;letter-spacing:-.01em}
+  .card p:last-child{margin:0;color:var(--muted);font-size:.93rem}
+  .k-green{color:#94c11f}.k-red{color:#ff5a4e}
+  @media(hover:hover) and (pointer:fine){.card:hover{transform:translateY(-5px);border-color:rgba(255,255,255,.32)}}
+  @media(prefers-reduced-motion:reduce){*{transition-duration:.01ms !important}}
+</style>
+</head>
+<body>
+<main>
+  <h1>Galerie multimediów</h1>
+  <p class="lead">Dwa nowoczesne podglądy ze wspólnym silnikiem: slider ze strzałkami po bokach, przycisk pełnego ekranu, materiał zawsze dopasowany do okna przeglądarki (bez przycinania — rolki 9:16 z ambient tłem), miniatury, filtry grup, wyszukiwarka, obsługa klawiaturą i gestami.</p>
+  <div class="cards">
+    <a class="card" href="wuebbe-animacje/">
+      <img src="https://adrianmikigo-cloud.github.io/reksio/projects/wuebbe-animacje/okladki/wuebbe_rolka-93-zlota-godzina_v1.jpg" alt="Okładka rolki WUEBBE — Złota godzina">
+      <span class="card-body" style="display:block">
+        <span class="kicker k-green">WUEBBE GmbH · 52 rolki MP4</span>
+        <h2>Rolki z logo WUEBBE</h2>
+        <p>Pionowe filmy 1080×1920 na Facebooka i Instagrama — od szablonów 51–60 po najnowsze zdjęcia firmy 93–102.</p>
+      </span>
+    </a>
+    <a class="card" href="tla-i-tekstury/">
+      <img src="https://adrianmikigo-cloud.github.io/reksio/media/grafika/tla-i-tekstury/ruchome/tlo_drift_9x16.jpg" alt="Podgląd tła ruchomego — Drift">
+      <span class="card-body" style="display:block">
+        <span class="kicker k-red">REKSIO · 45 MP4 + 51 JPG</span>
+        <h2>Tła bez logo</h2>
+        <p>Ruchome tła 9:16 w pętli oraz grafiki pionowe i kwadratowe — dodasz na nie własny napis lub logo.</p>
+      </span>
+    </a>
+  </div>
+</main>
+</body>
+</html>
