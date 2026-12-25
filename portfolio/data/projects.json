@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-24T17:07:17.116Z",
+  "generatedAt": "2026-12-25T10:33:44.332Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalDetected": 50,
+    "totalDetected": 51,
     "publishedCount": 50,
-    "unpublishedCount": 0,
-    "thumbnailsCount": 50,
+    "unpublishedCount": 1,
+    "thumbnailsCount": 51,
     "skippedDirectories": [
       {
         "folder": "02",
@@ -1145,6 +1145,143 @@
       "verifiedOnline": true,
       "verificationMethod": "http-200",
       "lastUpdated": "2026-12-02T00:14:53Z"
+    },
+    {
+      "folder": "galerie-multimedia",
+      "displayCode": "GALERIE-MULTIMEDIA",
+      "title": "Galerie multimediów — WUEBBE i REKSIO",
+      "description": "Dwie nowoczesne galerie multimediów ze sliderem: rolki WUEBBE z logo oraz tła i tekstury REKSIO bez logo.",
+      "url": "https://adrianmikigo-cloud.github.io/01/galerie-multimedia/",
+      "repoUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/galerie-multimedia",
+      "thumbnail": "portfolio/thumbnails/galerie-multimedia.webp",
+      "thumbnailFallback": "portfolio/thumbnails/galerie-multimedia.jpg",
+      "hasThumbnail": true,
+      "entryFile": "index.html",
+      "redirectTarget": null,
+      "technologies": [
+        "HTML5",
+        "CSS3",
+        "CSS Variables",
+        "JavaScript"
+      ],
+      "features": [
+        "Responsywny design",
+        "Nawigacja",
+        "Wyszukiwarka",
+        "Animacje",
+        "Galerie zdjęć",
+        "Interaktywne elementy",
+        "Integracje z API i danymi",
+        "Odtwarzacz multimediów i sesji",
+        "Podstrony i SEO Open Graph"
+      ],
+      "featureDetails": [
+        {
+          "name": "Responsywny design",
+          "evidence": "Meta viewport + 10 reguł @media w arkuszach CSS"
+        },
+        {
+          "name": "Nawigacja",
+          "evidence": "Semantyczna nawigacja z obsługą sekcji i widoków mobilnych"
+        },
+        {
+          "name": "Wyszukiwarka",
+          "evidence": "Wyszukiwanie dynamiczne po frazach i opisach w czasie rzeczywistym"
+        },
+        {
+          "name": "Animacje",
+          "evidence": "Animacje CSS @keyframes, IntersectionObserver / rAF lub choreografia ruchu"
+        },
+        {
+          "name": "Galerie zdjęć",
+          "evidence": "Galeria wizualna z powiększaniem kadrów lub Lightboxem"
+        },
+        {
+          "name": "Interaktywne elementy",
+          "evidence": "Modale, szuflady, zakładki, slidery lub skróty klawiaturowe"
+        },
+        {
+          "name": "Integracje z API i danymi",
+          "evidence": "Pobieranie danych przez Fetch API, RSS/JSON, geolokalizację lub mapy"
+        },
+        {
+          "name": "Odtwarzacz multimediów i sesji",
+          "evidence": "Wbudowany odtwarzacz wideo/audio, YouTube Shorts lub zegar sesji"
+        },
+        {
+          "name": "Podstrony i SEO Open Graph",
+          "evidence": "3 plików HTML, metadane Open Graph / mapa strony"
+        }
+      ],
+      "structure": [
+        {
+          "name": "tests/",
+          "type": "dir",
+          "fileCount": 1,
+          "sizeKB": 8,
+          "children": [
+            "smoke.cjs"
+          ]
+        },
+        {
+          "name": "tla-i-tekstury/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 121,
+          "children": [
+            "data.js",
+            "index.html",
+            "slider.js",
+            "style.css"
+          ]
+        },
+        {
+          "name": "wuebbe-animacje/",
+          "type": "dir",
+          "fileCount": 4,
+          "sizeKB": 93,
+          "children": [
+            "data.js",
+            "index.html",
+            "slider.js",
+            "style.css"
+          ]
+        },
+        {
+          "name": "index.html",
+          "type": "file",
+          "sizeKB": 3
+        },
+        {
+          "name": "PLAN-WDROZENIA.md",
+          "type": "file",
+          "sizeKB": 5
+        },
+        {
+          "name": "PLAN.md",
+          "type": "file",
+          "sizeKB": 12
+        },
+        {
+          "name": "README.md",
+          "type": "file",
+          "sizeKB": 7
+        }
+      ],
+      "stats": {
+        "htmlFiles": 3,
+        "cssFiles": 2,
+        "jsFiles": 4,
+        "jsonFiles": 0,
+        "totalFiles": 13,
+        "totalSizeKB": 249,
+        "subpages": 3
+      },
+      "status": "unpublished",
+      "statusLabel": "Niedostępny online",
+      "verifiedOnline": false,
+      "verificationMethod": "http-404",
+      "lastUpdated": "2026-12-25T10:32:14Z"
     },
     {
       "folder": "GRAFIKA INTERFEJSU 01",
