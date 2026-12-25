@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-13T19:36:37.833Z",
+  "generatedAt": "2026-12-25T10:33:33.983Z",
   "repository": "adrianmikigo-cloud/01",
   "pagesBaseUrl": "https://adrianmikigo-cloud.github.io/01/",
   "summary": {
-    "totalFiles": 1412,
-    "totalProjects": 185,
-    "totalBytes": 993376715,
+    "totalFiles": 1414,
+    "totalProjects": 186,
+    "totalBytes": 993394232,
     "totalSizeFormatted": "947 MB",
     "excludedWwwCount": 28,
     "excludedWwwDirectories": [
@@ -1869,14 +1869,14 @@
       "ANIMATION": 2,
       "LOGOS & BRANDING": 88,
       "3D PROJECTS": 0,
-      "DOCUMENTS": 92,
+      "DOCUMENTS": 94,
       "PRESENTATIONS": 7,
       "OTHER CREATIVE WORK": 0
     },
     "formatCounts": {
       "PDF": 17,
       "JPG": 234,
-      "MD": 34,
+      "MD": 36,
       "PNG": 307,
       "MP4": 77,
       "TXT": 58,
@@ -1887,7 +1887,7 @@
       "MP3": 12
     },
     "mediaTypeCounts": {
-      "document": 109,
+      "document": 111,
       "image": 1184,
       "video": 77,
       "design": 4,
@@ -3669,7 +3669,7 @@
         "JPG",
         "PNG"
       ],
-      "lastModified": "2026-12-13T19:36:03.378Z",
+      "lastModified": "2026-12-25T10:33:04.294Z",
       "coverThumbnail": "../multimedia/thumbnails/m_8627538b5952.webp",
       "coverMediaType": "image",
       "coverExt": "jpg",
@@ -3802,6 +3802,39 @@
         "m_ba4b62cd3ad3",
         "m_0b5e37996545",
         "m_d15159054103"
+      ]
+    },
+    {
+      "id": "proj_63b7fc7355",
+      "title": "Galerie multimediów — WUEBBE + Tła REKSIO",
+      "sourceDir": "galerie-multimedia",
+      "rootFolder": "galerie-multimedia",
+      "repoDirUrl": "https://github.com/adrianmikigo-cloud/01/tree/main/galerie-multimedia",
+      "description": "Nowoczesne galerie internetowe do prezentowania multimediów dla dwóch projektów",
+      "fileCount": 2,
+      "totalBytes": 17517,
+      "totalSizeFormatted": "17 KB",
+      "categories": [
+        "DOCUMENTS"
+      ],
+      "primaryCategory": "DOCUMENTS",
+      "mediaTypes": [
+        "document"
+      ],
+      "filterGroups": [
+        "documents"
+      ],
+      "extensions": [
+        "MD"
+      ],
+      "lastModified": "2026-12-25T10:32:14Z",
+      "coverThumbnail": null,
+      "coverMediaType": "document",
+      "coverExt": "md",
+      "coverAssetId": "m_b56422313673",
+      "assetIds": [
+        "m_b56422313673",
+        "m_17315a4f4cd8"
       ]
     },
     {
@@ -6377,7 +6410,7 @@
       "extensions": [
         "MP3"
       ],
-      "lastModified": "2026-12-13T19:36:04.009Z",
+      "lastModified": "2026-12-25T10:33:04.845Z",
       "coverThumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "coverMediaType": "audio",
       "coverExt": "mp3",
@@ -19871,7 +19904,7 @@
       "sizeBytes": 21456,
       "sizeFormatted": "21 KB",
       "sha1": "459462ceb9d7",
-      "lastModified": "2026-12-13T19:36:03.377Z",
+      "lastModified": "2026-12-25T10:33:04.294Z",
       "thumbnail": "../multimedia/thumbnails/m_98f6ca517de5.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_98f6ca517de5.webp",
       "previewSupported": true,
@@ -20031,7 +20064,7 @@
       "sizeBytes": 20575,
       "sizeFormatted": "20 KB",
       "sha1": "0a1e198b36f3",
-      "lastModified": "2026-12-13T19:36:03.378Z",
+      "lastModified": "2026-12-25T10:33:04.294Z",
       "thumbnail": "../multimedia/thumbnails/m_b40ad19e40cb.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_b40ad19e40cb.webp",
       "previewSupported": true,
@@ -20430,6 +20463,70 @@
       ],
       "projectId": "proj_bf89e4379d",
       "projectTitle": "G001 — SOCIAL MEDIA · YOUTUBE"
+    },
+    {
+      "id": "m_b56422313673",
+      "title": "PLAN WDROZENIA",
+      "fileName": "PLAN-WDROZENIA.md",
+      "relPath": "galerie-multimedia/PLAN-WDROZENIA.md",
+      "url": "../galerie-multimedia/PLAN-WDROZENIA.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/galerie-multimedia/PLAN-WDROZENIA.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/galerie-multimedia/PLAN-WDROZENIA.md",
+      "dirPath": "galerie-multimedia",
+      "rootFolder": "galerie-multimedia",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 4966,
+      "sizeFormatted": "4.8 KB",
+      "sha1": "dc4a90a10580",
+      "lastModified": "2026-12-25T10:32:14Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 76,
+        "wordCount": 652,
+        "documentHeading": "Plan wdrożenia galerii na GitHub Pages — krok po kroku",
+        "excerpt": "Cel: opublikować obie galerie (wuebbe-animacje/, tla-i-tekstury/) na GitHub Pages"
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_63b7fc7355",
+      "projectTitle": "Galerie multimediów — WUEBBE + Tła REKSIO"
+    },
+    {
+      "id": "m_17315a4f4cd8",
+      "title": "PLAN",
+      "fileName": "PLAN.md",
+      "relPath": "galerie-multimedia/PLAN.md",
+      "url": "../galerie-multimedia/PLAN.md",
+      "pagesUrl": "https://adrianmikigo-cloud.github.io/01/galerie-multimedia/PLAN.md",
+      "repoBlobUrl": "https://github.com/adrianmikigo-cloud/01/blob/main/galerie-multimedia/PLAN.md",
+      "dirPath": "galerie-multimedia",
+      "rootFolder": "galerie-multimedia",
+      "ext": "md",
+      "mediaType": "document",
+      "sizeBytes": 12551,
+      "sizeFormatted": "12 KB",
+      "sha1": "a745322ce26a",
+      "lastModified": "2026-12-25T10:32:14Z",
+      "thumbnail": null,
+      "thumbnailRepoPath": null,
+      "previewSupported": true,
+      "metadata": {
+        "lineCount": 153,
+        "wordCount": 1859,
+        "documentHeading": "Plan działania — dalszy rozwój galerii WUEBBE i Tła REKSIO",
+        "excerpt": "Dokument powstał po dokładnym, powtórnym audycie obu galerii (kod, dane, runtime)."
+      },
+      "category": "DOCUMENTS",
+      "filterGroups": [
+        "documents"
+      ],
+      "projectId": "proj_63b7fc7355",
+      "projectTitle": "Galerie multimediów — WUEBBE + Tła REKSIO"
     },
     {
       "id": "m_04b8883dff2e",
@@ -35187,7 +35284,7 @@
       "sizeBytes": 3973393,
       "sizeFormatted": "3.8 MB",
       "sha1": "96bd8a383674",
-      "lastModified": "2026-12-13T19:36:04.009Z",
+      "lastModified": "2026-12-25T10:33:04.845Z",
       "thumbnail": "../multimedia/thumbnails/m_6b916ba9e242.webp",
       "thumbnailRepoPath": "multimedia/thumbnails/m_6b916ba9e242.webp",
       "previewSupported": true,
