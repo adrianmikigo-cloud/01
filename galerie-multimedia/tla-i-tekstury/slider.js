@@ -31,7 +31,7 @@
   $("kicker").textContent = DATA.kicker || "";
   $("brandTitle").textContent = DATA.title || "Galeria";
   $("introText").textContent = DATA.intro || "";
-  $("footerNote").textContent = (DATA.baseNote || "") + ". Strzałki zmieniają materiał, przycisk w prawym górnym rogu podglądu włącza pełny ekran — materiał sam dopasowuje się do okna.";
+  $("footerNote").textContent = (DATA.baseNote || "") + ". Strzałki pod rolką zmieniają materiał, przycisk pełnego ekranu w tym samym pasku włącza pełny ekran — materiał sam dopasowuje się do okna.";
   var other = $("otherGallery");
   if (DATA.otherGallery) { other.href = DATA.otherGallery; other.textContent = DATA.otherLabel || "Druga galeria →"; }
   var sourceLink = $("sourceLink");
@@ -219,6 +219,15 @@
     }
   }
 
+  /* Przyciski pobierania są ikonowe (kwadratowe) — etykieta trafia do .btn-label,
+     aria-label i title, żeby ikonę zastępowała zamiana textContent całego przycisku. */
+  function setDownloadLabel(btn, label) {
+    var lab = btn.querySelector(".btn-label");
+    if (lab) lab.textContent = label;
+    btn.setAttribute("aria-label", label);
+    btn.title = label;
+  }
+
   /* ---------- Wyświetlanie bieżącego materiału ---------- */
   function setItem(opts) {
     opts = opts || {};
@@ -268,11 +277,11 @@
     document.title = it.title + " — " + (DATA.title || "Galeria");
 
     dlBtn.href = it.download || it.src;
-    dlBtn.textContent = it.downloadLabel || "Pobierz";
+    setDownloadLabel(dlBtn, it.downloadLabel || "Pobierz");
     dlBtn.hidden = !it.download;
     if (it.download2) {
       dl2Btn.href = it.download2;
-      dl2Btn.textContent = it.download2Label || "Pobierz JPG";
+      setDownloadLabel(dl2Btn, it.download2Label || "Pobierz JPG");
       dl2Btn.hidden = false;
     } else dl2Btn.hidden = true;
 
@@ -390,7 +399,7 @@
   });
   stage.addEventListener("click", function (e) {
     if (suppressClick) return;
-    if (e.target.closest("button,a,.info,.filmstrip")) return;
+    if (e.target.closest("button,a,.panel,.filmstrip")) return;
     togglePlay();
     hideHint();
   });
@@ -457,7 +466,7 @@
   /* ---------- Gest przeciągania (1:1 za palcem) ---------- */
   var drag = null;
   stage.addEventListener("pointerdown", function (e) {
-    if (e.target.closest("button,a,.info")) return;
+    if (e.target.closest("button,a,.panel")) return;
     if (e.pointerType === "mouse" && e.button !== 0) return;
     drag = { x0: e.clientX, t0: performance.now(), id: e.pointerId, moved: false, pts: [{ x: e.clientX, t: performance.now() }] };
     try { stage.setPointerCapture(e.pointerId); } catch (err) { /* noop */ }

@@ -39,47 +39,55 @@
         </span>
       </div>
 
-      <button type="button" class="nav-btn nav-prev" id="prevBtn" aria-label="Poprzedni materiał">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
-      </button>
-      <button type="button" class="nav-btn nav-next" id="nextBtn" aria-label="Następny materiał">
-        <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
-      </button>
-
-      <div class="stage-top">
-        <p class="counter" id="counter" aria-label="Licznik materiałów">– / –</p>
-        <span class="badge" id="itemBadge">MP4 · 9:16</span>
-        <button type="button" class="icon-btn" id="fsBtn" aria-label="Tryb pełnoekranowy" aria-pressed="false">
-          <svg class="ic-fs-enter" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
-          <svg class="ic-fs-exit" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
-        </button>
-      </div>
-
-      <div class="info" id="infoPanel">
-        <p class="info-group" id="itemGroup">—</p>
-        <h1 class="info-title" id="itemTitle">Ładowanie…</h1>
-        <p class="info-desc" id="itemDesc"></p>
-        <p class="info-meta" id="itemMeta"></p>
-        <div class="info-actions">
-          <button type="button" class="btn btn-primary" id="playBtn" aria-pressed="false">
-            <svg class="ic-play" viewBox="0 0 24 24" width="16" height="16" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>
-            <svg class="ic-pause" viewBox="0 0 24 24" width="16" height="16" fill="currentColor" hidden><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
-            <span id="playLabel">Pauza</span>
-          </button>
-          <button type="button" class="btn" id="showBtn" aria-pressed="false">
-            <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg>
-            <span>Pokaz</span>
-          </button>
-          <a class="btn btn-accent" id="dlBtn" href="#" download>Pobierz MP4</a>
-          <a class="btn" id="dl2Btn" href="#" download>Okładka</a>
-        </div>
-      </div>
-
-      <p class="sr-only" id="liveRegion" aria-live="polite"></p>
-      <p class="hint" id="hint">Przeciągnij palcem lub klikaj strzałki · ← → zmieniają materiał · Spacja gra/pauza · F pełny ekran</p>
-      <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
     </div>
 
+    <!-- Panel POD rolką (opis, licznik, przyciski) — w zwykłym przepływie, za sceną.
+         Nic z niego nie nachodzi na wyświetlany materiał: rolka/grafika jest zawsze na wierzchu. -->
+    <div class="panel" id="infoPanel">
+      <div class="progress" aria-hidden="true"><span id="progressBar"></span></div>
+      <div class="panel-top">
+        <p class="counter" id="counter" aria-label="Licznik materiałów">– / –</p>
+        <span class="badge" id="itemBadge">MP4 · 9:16</span>
+        <p class="info-group" id="itemGroup">—</p>
+        <p class="hint" id="hint">Przeciągnij, aby zmienić materiał · Spacja gra/pauza · F pełny ekran</p>
+      </div>
+      <div class="panel-main">
+        <div class="panel-text">
+          <h1 class="info-title" id="itemTitle">Ładowanie…</h1>
+          <p class="info-line"><span class="info-desc" id="itemDesc"></span><span class="info-meta" id="itemMeta"></span></p>
+        </div>
+        <div class="info-actions">
+          <button type="button" class="btn btn-square" id="prevBtn" aria-label="Poprzedni materiał" title="Poprzedni materiał">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button type="button" class="btn btn-square btn-primary" id="playBtn" aria-pressed="false" title="Odtwórz / Pauza (Spacja)">
+            <svg class="ic-play" viewBox="0 0 24 24" width="18" height="18" fill="currentColor"><path d="M7 4.5v15l13-7.5z"/></svg>
+            <svg class="ic-pause" viewBox="0 0 24 24" width="18" height="18" fill="currentColor" hidden><rect x="6" y="4" width="4" height="16" rx="1"/><rect x="14" y="4" width="4" height="16" rx="1"/></svg>
+            <span class="sr-only" id="playLabel">Pauza</span>
+          </button>
+          <button type="button" class="btn btn-square" id="showBtn" aria-pressed="false" aria-label="Pokaz slajdów" title="Pokaz slajdów">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z" fill="currentColor" stroke="none"/></svg>
+            <span class="sr-only">Pokaz</span>
+          </button>
+          <button type="button" class="btn btn-square" id="nextBtn" aria-label="Następny materiał" title="Następny materiał">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+          <a class="btn btn-square btn-accent" id="dlBtn" href="#" download aria-label="Pobierz MP4" title="Pobierz MP4">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v11m0 0l-4-4m4 4l4-4"/><path d="M4 17v2a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-2"/></svg>
+            <span class="sr-only btn-label">Pobierz MP4</span>
+          </a>
+          <a class="btn btn-square" id="dl2Btn" href="#" download aria-label="Okładka" title="Okładka">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="10" r="1.6"/><path d="M3 17l5-4 4 3 3-2 6 4"/></svg>
+            <span class="sr-only btn-label">Okładka</span>
+          </a>
+          <button type="button" class="btn btn-square" id="fsBtn" aria-label="Tryb pełnoekranowy" aria-pressed="false" title="Pełny ekran (F)">
+            <svg class="ic-fs-enter" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+            <svg class="ic-fs-exit" viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" hidden><path d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5"/></svg>
+          </button>
+        </div>
+      </div>
+      <p class="sr-only" id="liveRegion" aria-live="polite"></p>
+    </div>
     <div class="filmstrip" id="filmstrip" role="tablist" aria-label="Miniatury materiałów"></div>
   </section>
 

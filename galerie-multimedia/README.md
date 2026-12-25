@@ -16,9 +16,12 @@ do repo `reksio`.
 
 ## Co potrafi slider (oba projekty)
 
-- **Proste strzałki ‹ › po bokach** podglądu — poprzedni / następny materiał (zapętlone),
-  licznik `n / N`, nazwa grupy, tytuł, opis i metadane (czas/rozmiar).
-- **Przycisk pełnego ekranu ⛶** (prawy górny róg podglądu, klawisz `F`) — pełny ekran
+- **Panel pod rolką** (minimalistyczny, w zwykłym przepływie za sceną — nigdy nie
+  nachodzi na wyświetlany materiał, który zawsze jest na wierzchu): licznik `n / N`,
+  badge formatu (np. `MP4 · 9:16`), nazwa grupy, tytuł, krótki opis i metadane
+  (czas/rozmiar) oraz rząd małych, kwadratowych przycisków: strzałki ‹ › (poprzedni /
+  następny materiał, zapętlone), gra/pauza, pokaz slajdów, pobieranie MP4/JPG i okładki.
+- **Przycisk pełnego ekranu ⛶** (w panelu pod rolką, klawisz `F`) — pełny ekran
   obejmuje slider z paskiem miniatur; fallback `position:fixed`, gdy przeglądarka
   nie wspiera Fullscreen API dla elementów.
 - **Dopasowanie do okna przeglądarki** — podgląd ma wysokość okna (`100dvh`),
@@ -37,7 +40,7 @@ do repo `reksio`.
 - **Pokaz slajdów** — automatyczne przechodzenie co 6 s (przycisk „Pokaz").
 - **Linkowanie** — aktywny materiał w adresie `#id` (np. `#93`), działa odnośnik bezpośredni.
 - **Dostępność i mobile** — `prefers-reduced-motion` wyłącza autoplay i animacje,
-  cele dotykowe ≥ 44 px, `:focus-visible`, aria-labels, bezpieczne strefy ekranu,
+  kwadratowe przyciski sterowania 40 px pod materiałem, `:focus-visible`, aria-labels, bezpieczne strefy ekranu,
   hover tylko na urządzeniach z prawdziwym kursorem.
 
 ## Animacje (wg skilli `emil-design-eng`, `animate`, `gestures`, `mobile-native`)
